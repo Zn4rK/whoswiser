@@ -1,230 +1,242 @@
 [
  {
-  "id": "mus-0035",
-  "question": "Var hölls Woodstockfestivalen?"
+  "id": "musd-0095",
+  "question": "Vilket musikaliskt uttryck är motsatsen till crescendo?"
  },
  {
-  "id": "mus-0036",
-  "question": "Vad spelade Jimi Hendrix i en berömd tolkning på Woodstockfestivalen?"
+  "id": "musd-0027",
+  "question": "Vilket instrument spelade Louis Armstrong i början av sin bana?"
  },
  {
-  "id": "mus-0111",
-  "question": "Med vilken låt vann Sverige Eurovision Song Contest 2023?"
+  "id": "musc-0094",
+  "question": "Vem är sångare i popgruppen a-ha?"
  },
  {
-  "id": "musa-0027",
-  "question": "Vilket smeknamn har Mozarts sista symfoni?"
+  "id": "musc-0126",
+  "question": "Vilken samisk sångerska från Karasjok i Norge har förnyat sitt folks musik med jazz och rock?"
  },
  {
-  "id": "musa-0032",
-  "question": "Vem tänkte Beethoven först tillägna sin tredje symfoni?"
+  "id": "musc-0180",
+  "question": "Varifrån kommer namnet på musikgruppen Hoola Bandoola Band?"
  },
  {
-  "id": "musb-0037",
-  "question": "Vem var The Rolling Stones ledare i gruppens första tid?"
+  "id": "musc-0181",
+  "question": "Vilket band gav ut albumen Livet är en fest och Barn av vår tid?"
  },
  {
-  "id": "musa-0143",
-  "question": "Över vilket vatten försvann en känd amerikansk storbandsledare spårlöst 1944?"
+  "id": "musc-0143",
+  "question": "Vilket band spelade först in låten som Ebba Grön gjorde känd som Staten & kapitalet?"
  },
  {
-  "id": "mus-0096",
-  "question": "Vad kallas den lugnare jazzstil som Miles Davis var med och utveckla?"
+  "id": "mytd-0062",
+  "question": "Vilken indisk gud tror vissa att den kinesiske sagohjälten Sun Wukong bygger på?"
  },
  {
-  "id": "musa-0134",
-  "question": "Vilket år gjordes de första kända jazzinspelningarna?"
+  "id": "mytd-0201",
+  "question": "Vem jagade enligt myten eldgudinnan Pele från Tahiti?"
  },
  {
-  "id": "musa-0162",
-  "question": "Vilket av dessa instrument spelas med en dragbygel?"
+  "id": "mytc-0065",
+  "question": "Hur tog sig bonden Lalli i kapp biskop Henrik enligt legenden?"
  },
  {
-  "id": "musa-0159",
-  "question": "Vilket av dessa blåsinstrument har enkelt rörblad?"
- },
- {
-  "id": "musa-0160",
-  "question": "Vilket stort blåsinstrument har ett resonansrör som är vikt dubbelt?"
- },
- {
-  "id": "mus-0142",
-  "question": "Vilket är det högsta av de vanliga manliga röstlägena i en kör?"
- },
- {
-  "id": "musa-0250",
-  "question": "Vad kallas det lägre kvinnliga röstläget i en kör?"
- },
- {
-  "id": "mus-0086",
-  "question": "Vem skrev texten till den svenska nationalsången 1844?"
- },
- {
-  "id": "mus-0049",
-  "question": "Vem organiserade Live Aid tillsammans med Midge Ure?"
- },
- {
-  "id": "musa-0132",
-  "question": "Vilket stycke inleder det svenska jazzalbumet Jazz på svenska?"
- },
- {
-  "id": "musa-0117",
-  "question": "Vad heter Edvard Griegs villa, där han bosatte sig 1885?"
- },
- {
-  "id": "myta-0115",
-  "question": "Till vilket land seglade Jason på sitt stora äventyr?"
- },
- {
-  "id": "myta-0116",
-  "question": "Vilken trolldomskunnig kungadotter hjälpte Jason på hans stora uppdrag?"
- },
- {
-  "id": "myta-0141",
-  "question": "I vilken flod doppades Akilles som barn för att bli osårbar?"
- },
- {
-  "id": "myta-0156",
-  "question": "Vilket namn uppgav Odysseus för cyklopen?"
- },
- {
-  "id": "myta-0096",
-  "question": "Hur kunde Perseus se Medusa utan att skadas av hennes blick?"
- },
- {
-  "id": "mytb-0033",
-  "question": "Vilken av gudarna födde Odens häst?"
- },
- {
-  "id": "mytb-0044",
-  "question": "Vilka slags väsen smidde Tors hammare?"
- },
- {
-  "id": "mytb-0010",
-  "question": "Vilken gudasläkt tillhör Frej och Freja?"
- },
- {
-  "id": "mytb-0090",
-  "question": "Vem fick i uppdrag att lämna tillbaka Excalibur till sjön när Artur dog?"
- },
- {
-  "id": "mytb-0137",
-  "question": "Vilket djur är guden Ganeshas ständige följeslagare?"
- },
- {
-  "id": "mytb-0161",
-  "question": "Vart drog sig den japanska solgudinnan tillbaka så att hela världen förmörkades?"
- },
- {
-  "id": "myta-0121",
-  "question": "Vad gjorde kungen i Thebe när han fick veta sanningen om sitt förflutna?"
- },
- {
-  "id": "myta-0152",
-  "question": "Vilken gud gav Priamos dotter förmågan att se framtiden?"
- },
- {
-  "id": "myta-0103",
-  "question": "Vilken hjälte red på den bevingade hästen och besegrade monstret Chimaira?"
- },
- {
-  "id": "myta-0079",
-  "question": "Vad var det enda som fanns kvar i den berömda asken i den grekiska myten när den stängdes?"
- },
- {
-  "id": "myta-0182",
-  "question": "Vad lade man i den dödes mun som betalning till färjkarlen över dödsrikets flod?"
- },
- {
-  "id": "myta-0206",
-  "question": "Vem fick köra sin fars solvagn men förlorade kontrollen över den?"
- },
- {
-  "id": "myta-0047",
-  "question": "Vilken månad har fått sitt namn efter den romerske guden för början och slut?"
- },
- {
-  "id": "myta-0024",
-  "question": "Vad hette Artemis hos romarna?"
- },
- {
-  "id": "mytb-0247",
-  "question": "Vilket djur förledde Eva att äta av den förbjudna frukten?"
- },
- {
-  "id": "myta-0089",
-  "question": "Vad hette draken som vaktade hesperidernas äpplen?"
- },
- {
-  "id": "natb-0173",
-  "question": "Vid vilken vinkel från solen eller månen syns den vanligaste ljusringen?"
- },
- {
-  "id": "natb-0102",
-  "question": "Vad kallas en kulle av jordtäckt is som växer fram i kalla trakter med ständigt frusen mark?"
- },
- {
-  "id": "natb-0030",
-  "question": "Vilken zon i Kalifornien utgör gränsen mellan Stillahavsplattan och Nordamerikanska plattan?"
- },
- {
-  "id": "natb-0068",
-  "question": "Vilket mineral är smaragden en variant av?"
- },
- {
-  "id": "natb-0070",
-  "question": "Vilken färg har ädelstenen safir vanligen?"
- },
- {
-  "id": "nata-0029",
-  "question": "Efter vem har världens största blomma fått sitt släktnamn?"
- },
- {
-  "id": "nata-0097",
-  "question": "Vilken av dessa växtgrupper saknar kärl för vattentransport?"
- },
- {
-  "id": "natb-0019",
+  "id": "natc-0059",
   "question": null
  },
  {
-  "id": "natb-0049",
-  "question": "Vad hette det världshav som omgav den forna superkontinenten?"
+  "id": "natc-0089",
+  "question": "Vad kallas fält av rundslipade stenar som vågorna format på forntida stränder?"
  },
  {
-  "id": "dju-0096",
-  "question": "Vad hette den senaste superkontinenten, som delades upp i dagens kontinenter?"
+  "id": "natc-0132",
+  "question": "Vad kallas havsvikar i olika stadier av att snöras av från Östersjön?"
  },
  {
-  "id": "natb-0130",
-  "question": "Vad kallas fronten som bildas när en snabbare front hinner ikapp en långsammare och lyfter upp varmluften?"
+  "id": "natc-0231",
+  "question": "Vilket fartyg gjorde 1872–1876 en expedition som lade grunden för den moderna havsforskningen?"
  },
  {
-  "id": "natb-0134",
-  "question": "Vad kallas det tunna lager iskristaller som bildas på marken och växter en klar, kall natt?"
+  "id": "natc-0232",
+  "question": "Vad kallas ett område i havsisen som hålls öppet hela vintern av starka strömmar?"
  },
  {
-  "id": "natb-0177",
-  "question": "Efter vilken sagogestalt har den berömda synvillan Fata Morgana fått sitt namn?"
+  "id": "natc-0038",
+  "question": "Vad kallas med ett gemensamt namn havsdjur som aktivt simmar, som valar, bläckfiskar och fiskar?"
  },
  {
-  "id": "nata-0153",
-  "question": "Vad är Gunung Mulu nationalpark mest berömd för?"
+  "id": "natc-0178",
+  "question": "Vad kallas nivån i marken där alla hålrum nedanför är fyllda med vatten?"
  },
  {
-  "id": "natb-0120",
-  "question": "Vilken siffra på Beaufortskalan motsvarar den starkaste vindstyrkan?"
+  "id": "natc-0218",
+  "question": "Vad kallas en geologisk bildning som lagrar vatten under jord och släpper igenom det så väl att det kan utvinnas?"
  },
  {
-  "id": "nata-0239",
-  "question": "Vad kallas överföringen av pollen från hanorganen till honorganet i blomman?"
+  "id": "natc-0225",
+  "question": "Vad kallas en landspets som sticker ut i vattnet?"
  },
  {
-  "id": "natb-0246",
-  "question": "Från vilket språk har vi lånat ordet för en stor, långsamt rörlig ismassa?"
+  "id": "dju-0098",
+  "question": "Vad kallas en ringformig ö av korall?"
  },
  {
-  "id": "nata-0044",
-  "question": "Vilken svensk sägs ofta vara den moderna svampkunskapens fader?"
+  "id": "natc-0086",
+  "question": "Vad kallas korallrev som löper längs en kust men en bit ut i havet?"
+ },
+ {
+  "id": "natb-0073",
+  "question": "Vad kallas vanligt salt när det förekommer som mineral?"
+ },
+ {
+  "id": "natd-0010",
+  "question": "Vilka färgämnen ger kantarellen dess färg?"
+ },
+ {
+  "id": "natd-0087",
+  "question": "SKIP"
+ },
+ {
+  "id": "natd-0084",
+  "question": "Varför kan solen synas hela natten en bit söder om norra polcirkeln kring midsommar?"
+ },
+ {
+  "id": "natd-0106",
+  "question": "Vilken fågel är känd för att gömma ekollon i marken och på så vis sprida träden?"
+ },
+ {
+  "id": "natd-0207",
+  "question": "Vid ungefär vilken ålder börjar en ek bära frukt?"
+ },
+ {
+  "id": "natd-0182",
+  "question": null
+ },
+ {
+  "id": "natd-0248",
+  "question": "Vilket besvär har avkok på så kallad islandsmossa använts mot?"
+ },
+ {
+  "id": "natd-0229",
+  "question": "Vad kallas det när ett helt stycke av snötäcket lossnar på en gång?"
+ },
+ {
+  "id": "natb-0144",
+  "question": "I vilket land ligger Tornado Alley?"
+ },
+ {
+  "id": "natd-0228",
+  "question": "SKIP"
+ },
+ {
+  "id": "natd-0181",
+  "question": "Vilka av dessa växter bildar aldrig frön?"
+ },
+ {
+  "id": "natb-0198",
+  "question": "Vilken bergart går ofta i dagen på de karga markerna på södra Öland?"
+ },
+ {
+  "id": "nata-0096",
+  "question": "Vilken vävnad transporterar vatten och mineraler upp genom växten?"
+ },
+ {
+  "id": "dju-0124",
+  "question": "Vad kallas det yttersta skiktet på en björkstam?"
+ },
+ {
+  "id": "natd-0205",
+  "question": "SKIP"
+ },
+ {
+  "id": "dju-0066",
+  "question": "Vad kallas metoden att åldersbestämma trä med hjälp av mönstret i veden?"
+ },
+ {
+  "id": "natd-0102",
+  "question": "Var i trädstammen finns den yngsta veden?"
+ },
+ {
+  "id": "rymc-0054",
+  "question": "Vilken NASA-flygledare är mest känd för sin insats under Apollo 13?"
+ },
+ {
+  "id": "rymc-0144",
+  "question": "Vilken högtid inföll under Apollo 8:s färd?"
+ },
+ {
+  "id": "rymc-0147",
+  "question": "Vad heter rymdkapseln som ska föra astronauterna i NASA:s nya månprogram?"
+ },
+ {
+  "id": "rymc-0148",
+  "question": "Vilket land utöver USA fick med en astronaut i den månbesättning som NASA presenterade 2023?"
+ },
+ {
+  "id": "rymc-0216",
+  "question": "Vilken raket är den huvudsakliga bärraketen i NASA:s nya månprogram?"
+ },
+ {
+  "id": "rymd-0144",
+  "question": "Vad kallas förutsägelser som bygger på stjärntecknen?"
+ },
+ {
+  "id": "rymd-0142",
+  "question": "Hur många grader av himlen omfattar varje stjärntecken?"
+ },
+ {
+  "id": "rymc-0231",
+  "question": "Vad var rymdstationen Mirs huvudsakliga uppgift?"
+ },
+ {
+  "id": "rymc-0201",
+  "question": "Med vilket rymdföretags farkost flög Andreas Mogensen till ISS 2023?"
+ },
+ {
+  "id": "rymb-0250",
+  "question": "Vad kallades det amerikansk-sovjetiska Apollo-Sojuz-projektet 1975 i pressen?"
+ },
+ {
+  "id": "rymd-0197",
+  "question": "Vad kallas punkten på himmelssfären rakt under betraktaren?"
+ },
+ {
+  "id": "rymd-0233",
+  "question": "Vad kallas den himmelskoordinat som motsvarar latituden på jorden?"
+ },
+ {
+  "id": "rymd-0103",
+  "question": "SKIP"
+ },
+ {
+  "id": "rymc-0033",
+  "question": "Vad betyder namnet på rymdstationen Tiangong?"
+ },
+ {
+  "id": "rymc-0237",
+  "question": "Vad skilde ESA:s sond Rosetta från tidigare kometsonder?"
+ },
+ {
+  "id": "rymc-0232",
+  "question": "Vad var kosmonauten Aleksej Leonov också verksam som?"
+ },
+ {
+  "id": "rymc-0010",
+  "question": "Varför hade kosmonauten Aleksej Leonov svårt att ta sig tillbaka in i luftslussen på sin farkost?"
+ },
+ {
+  "id": "rymc-0230",
+  "question": "Vilket datum 1961 gjorde Jurij Gagarin sin rymdfärd?"
+ },
+ {
+  "id": "rymc-0041",
+  "question": "Vad betyder Valentina Teresjkovas anropsnamn Tjajka?"
+ },
+ {
+  "id": "rymd-0129",
+  "question": "Vad trodde man att solen huvudsakligen bestod av innan Cecilia Payne 1925 visade något annat?"
+ },
+ {
+  "id": "rymc-0015",
+  "question": "Ungefär hur länge varade Alan Shepards första rymdfärd?"
  }
 ]

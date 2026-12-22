@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "spec-0001",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0002",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0003",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0004",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0005",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0006",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0007",
+  "answer": 3,
+  "confidence": "low",
+  "flag": "Goomba is not officially a specific edible mushroom; best guess champignon/brown mushroom"
+ },
+ {
+  "id": "spec-0008",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0009",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0010",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0011",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0012",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0013",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0014",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0015",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0016",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0017",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0018",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0019",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0020",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0021",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Triforce = power, wisdom, courage; option order differs"
+ },
+ {
+  "id": "spec-0022",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0023",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0024",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0025",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0026",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0027",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0028",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0029",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0030",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0031",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0032",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0033",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0034",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0035",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0036",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0037",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0038",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0039",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0040",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0041",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0042",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0043",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0044",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0045",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0046",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0047",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Kirby sprite began as placeholder; wording loose"
+ },
+ {
+  "id": "spec-0048",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0049",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0050",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0051",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0052",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0053",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0054",
+  "answer": 3,
+  "confidence": "high",
+  "flag": "Smash uses damage % and knockouts, not a health meter"
+ },
+ {
+  "id": "spec-0055",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0056",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0057",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0058",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0059",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0060",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0061",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0062",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0063",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0064",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0065",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0066",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0067",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0068",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0069",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "spec-0070",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0071",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0072",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0073",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0074",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0075",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0076",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0077",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0078",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0079",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0080",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0081",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0082",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0083",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0084",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0085",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0086",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0087",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0088",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0089",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0090",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0091",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0092",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0093",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0094",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0095",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0096",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0097",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0098",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0099",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0100",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0101",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0102",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "spec-0103",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0104",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0105",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0106",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0107",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0108",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0109",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0110",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0111",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0112",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0113",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0114",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0115",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0116",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0117",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0118",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0119",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0120",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0121",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0122",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0123",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0124",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0125",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0126",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0127",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0128",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0129",
+  "answer": 0,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "spec-0130",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0131",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0132",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0133",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0134",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0135",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0136",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0137",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0138",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0139",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0140",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0141",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": ""
+ },
+ {
+  "id": "spec-0142",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Fall Guys are jelly-bean shaped; options 'gelégodis' and 'bönor' both arguably fit"
+ },
+ {
+  "id": "spec-0143",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0144",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0145",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0146",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0147",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0148",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0149",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0150",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0151",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0152",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0153",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0154",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0155",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0156",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0157",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0158",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0159",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0160",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0161",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0162",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0163",
+  "answer": 2,
+  "confidence": "medium",
+  "flag": "Unsure of Magicka horse reference"
+ },
+ {
+  "id": "spec-0164",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0165",
+  "answer": 3,
+  "confidence": "medium",
+  "flag": "Crusader Kings I starts 1066"
+ },
+ {
+  "id": "spec-0166",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0167",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0168",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0169",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0170",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0171",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0172",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0173",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "Broadcaster uncertain"
+ },
+ {
+  "id": "spec-0174",
+  "answer": 1,
+  "confidence": "low",
+  "flag": "City uncertain"
+ },
+ {
+  "id": "spec-0175",
+  "answer": 2,
+  "confidence": "low",
+  "flag": "Closure year uncertain"
+ },
+ {
+  "id": "spec-0176",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0177",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0178",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0179",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0180",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0181",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0182",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0183",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0184",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0185",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0186",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0187",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0188",
+  "answer": 3,
+  "confidence": "high",
+  "flag": "Zangief represents the USSR (Soviet Union), now outdated country"
+ },
+ {
+  "id": "spec-0189",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0190",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0191",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0192",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0193",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0194",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0195",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0196",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0197",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0198",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0199",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0200",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0201",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0202",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0203",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0204",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0205",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0206",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0207",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0208",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0209",
+  "answer": 0,
+  "confidence": "high",
+  "flag": "Category first awarded 2023 (Baba Yetu's 2011 Grammy was a different category)"
+ },
+ {
+  "id": "spec-0210",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0211",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0212",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0213",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0214",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0215",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0216",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0217",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0218",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0219",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0220",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0221",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0222",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0223",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0224",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0225",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0226",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0227",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0228",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0229",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0230",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0231",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0232",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0233",
+  "answer": 1,
+  "confidence": "high",
+  "flag": "Remedy made Death Rally; Max Payne followed"
+ },
+ {
+  "id": "spec-0234",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0235",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0236",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0237",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0238",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0239",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0240",
+  "answer": 0,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0241",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0242",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0243",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0244",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0245",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0246",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0247",
+  "answer": 1,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0248",
+  "answer": 2,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0249",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ },
+ {
+  "id": "spec-0250",
+  "answer": 3,
+  "confidence": "high",
+  "flag": ""
+ }
+]

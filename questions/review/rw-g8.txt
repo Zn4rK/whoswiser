@@ -1,0 +1,32 @@
+REWORD vetd-0062: Vilken sjukdom bekämpas fortfarande med DDT, som då sprejas på husväggar inomhus? | options: Kolera / Malaria / Tuberkulos / Polio | correct: Malaria
+   GIVES AWAY vetc-0111: Vilket ämne upptäckte schweizaren Paul Hermann Müller kunde användas som insektsgift? → DDT
+   note: names DDT used against insects
+REWORD vetd-0067: Vilken dag beslutade FN:s miljökonferens i Stockholm 1972 skulle bli Världsmiljödagen? | options: 22 april / 16 september / 10 december / 5 juni | correct: 5 juni
+   GIVES AWAY vetd-0066: I vilken stad hölls FN:s första miljökonferens år 1972? → Stockholm
+   note: states conference was in Stockholm 1972
+REWORD vetd-0171: I vilken stad släcktes lamporna för den allra första Earth Hour, år 2007? | options: Toronto / San Francisco / Sydney / Amsterdam | correct: Sydney
+   GIVES AWAY vetd-0172: Vad uppmanas människor att göra under kampanjen Earth Hour? → Släcka belysningen
+   note: states lights were switched off for Earth Hour
+REWORD vetd-0196: Med hur många decibel ska ljudet ha minskat när man mäter ett rums efterklangstid? | options: 60 / 10 / 30 / 100 | correct: 60
+   GIVES AWAY vetd-0195: Vad kallas ljudet som dröjer kvar och tonar ut i en kyrka när musiken har tystnat? → Efterklang
+   note: names efterklang
+   GIVES AWAY veta-0225: I vilken enhet uttrycks ett ljuds ljudnivå? → Decibel
+   note: names decibel for sound
+REWORD vetd-0036: Hur många gånger större effekt innebär en ökning med 10 decibel? | options: 2 gånger / 3 gånger / 100 gånger / 10 gånger | correct: 10 gånger
+   GIVES AWAY veta-0225: I vilken enhet uttrycks ett ljuds ljudnivå? → Decibel
+   note: names decibel for sound
+REWORD vetd-0076: Vilket grundämne, som frigörs ur freoner, är det som bryter ned ozonet över Antarktis? | options: Fluor / Kväve / Svavel / Klor | correct: Klor
+   GIVES AWAY vetc-0063: Vilket ämnes bildning och nedbrytning i atmosfären forskade Crutzen, Molina och Rowland om? → Ozon
+   note: ozone breakdown stated
+REWORD vetd-0077: Under vilken antarktisk årstid är ozonhålet som störst? | options: Sommaren / Hösten / Vintern / Våren | correct: Våren
+   GIVES AWAY vetc-0063: Vilket ämnes bildning och nedbrytning i atmosfären forskade Crutzen, Molina och Rowland om? → Ozon
+   note: names ozone hole
+REWORD vetd-0173: Vad händer med ljudet från en geigermätare när strålningen blir starkare? | options: Tonen blir mörkare / Ljudet försvinner / Tonen blir ljusare / Knäppandet blir tätare | correct: Knäppandet blir tätare
+   GIVES AWAY veta-0089: Vad mäter en geigermätare? → Radioaktivitet
+   note: states geiger counter reacts to radiation
+REWORD veta-0009: Enligt Arkimedes princip är lyftkraften på ett föremål i en vätska lika stor som vad? | options: Tyngden av den undanträngda vätskan / Vätskans totala tyngd / Vätskans tryck vid ytan / Föremålets egen tyngd | correct: Tyngden av den undanträngda vätskan
+   GIVES AWAY vetd-0086: Vilken princip förklarar varför en luftballong lyfter? → Arkimedes princip
+   note: names Arkimedes princip for lift
+REWORD vetd-0056: Varför luktar hushålls- och fordonsgas illa, fast metan i sig är luktfri? | options: Man tillsätter illaluktande svavelföreningar / Gasen förorenas av rör av koppar / Metan bildar ammoniak med luften / Gasen innehåller rester av ruttna växter | correct: Man tillsätter illaluktande svavelföreningar
+   GIVES AWAY vetd-0202: Vilken gas består fossilgas, eller naturgas, huvudsakligen av? → Metan
+   note: says household/vehicle gas is methane

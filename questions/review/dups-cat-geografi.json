@@ -1,34 +1,45 @@
-[
- {
-  "keep": "geo-0183",
-  "drop": [
-   "geob-0228"
-  ],
-  "why": "Both test that the Rub al-Khali desert lies on the Arabian Peninsula (each wording names the other's answer)."
- },
- {
-  "reword": "geob-0112",
-  "because_of": "geo-0136",
-  "note": "'efter Bajkalsjön' states that Bajkal is the deepest lake, the answer to geo-0136."
- },
- {
-  "reword": "geo-0054",
-  "because_of": "geo-0055",
-  "note": "'känd för sina raukar' gives away the answer 'Raukar' (Gotland limestone stacks)."
- },
- {
-  "reword": "geob-0238",
-  "because_of": "geo-0213",
-  "note": "'Agra, staden med Taj Mahal' gives away that Taj Mahal is in Agra."
- },
- {
-  "reword": "geob-0178",
-  "because_of": "geo-0207",
-  "note": "'USA:s 50:e' gives away that the US has 50 states."
- },
- {
-  "reword": "geoa-0152",
-  "because_of": "geoa-0153",
-  "note": "Names Marmarasjön, the answer to geoa-0153, and states the Dardanelles link Aegean and Marmara."
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "geod-0032",
+   "because_of": "geo-0142",
+   "note": "'efter Ladoga och Onega' avslöjar Europas största sjö"
+  },
+  {
+   "reword": "geod-0032",
+   "because_of": "geoa-0173",
+   "note": "'efter Ladoga och Onega' avslöjar näst största"
+  },
+  {
+   "reword": "geod-0106",
+   "because_of": "geoa-0149",
+   "note": "'efter Storbritannien' avslöjar Europas största ö"
+  },
+  {
+   "reword": "geoc-0069",
+   "because_of": "geo-0164",
+   "note": "'efter Kuba' avslöjar Karibiens största ö"
+  },
+  {
+   "reword": "geoc-0228",
+   "because_of": "geob-0162",
+   "note": "'efter ön Hawaii' avslöjar största Hawaiiön"
+  },
+  {
+   "reword": "geoc-0212",
+   "because_of": "geoc-0112",
+   "note": "namnger Río de la Plata mellan Montevideo och Buenos Aires"
+  },
+  {
+   "reword": "geoc-0209",
+   "because_of": "geoc-0005",
+   "note": "säger att Missouri förenas med Mississippi"
+  },
+  {
+   "reword": "geoc-0049",
+   "because_of": "geoc-0048",
+   "note": "namnger Californiaviken"
+  }
+ ]
+}

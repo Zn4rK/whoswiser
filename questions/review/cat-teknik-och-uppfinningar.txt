@@ -1,9 +1,20 @@
+* tekd-0128 [3D-utskrift] Vad kallas tillverkning där föremål byggs upp lager på lager, som i en 3D-skrivare? → Additiv tillverkning
+* tekd-0147 [AI och framtiden] Vilken bok om artificiell intelligens gav den svensk-amerikanske fysikern Max Tegmark ut 2017? → Liv 3.0
+* tekd-0188 [AI som hittar på] Vad kallas det när en AI-modell som ChatGPT presenterar falsk information som om det vore fakta? → Hallucination
+* tekd-0039 [AI-företag] Vilket företag köpte det brittiska AI-företaget Deepmind år 2014? → Google
+* tekd-0104 [AI-förfalskningar] Vad kallas förfalskade videor där AI ger personer någon annans ansikte och röst? → Deepfakes
 tekb-0027 [Adresser på nätet] Hur många bitar består en IPv4-adress av? → 32
 tekb-0197 [Adresser på nätet] Vad står IP för i IP-adress? → Internet Protocol
+* tekd-0247 [Akademier] Vilken svensk akademi, grundad 1919, är världens äldsta akademi inom sitt område? → Ingenjörsvetenskapsakademien
+* tekd-0025 [Allt som kan gå fel] Vad experimenterade ingenjören Edward A. Murphy med när Murphys lag fick sitt namn? → Raketslädar
+* tekd-0209 [Allt som kan gå fel] Vilket av dessa svenska uttryck används för Murphys lag? → Lagen om alltings inneboende ondska
 teka-0006 [Antika mysterier] Utanför vilket lands kust hittades den antika Antikytheramekanismen år 1901? → Grekland
 teka-0184 [Antikens uppfinnare] Vilken grekisk tänkare har gett namn åt en skruv som kan lyfta vatten från en lägre nivå till en högre? → Arkimedes
 teka-0005 [Antikens ånga] Vem beskrev på första århundradet e.Kr. en ångdriven snurrande kula, den äldsta kända ångmaskinen? → Heron från Alexandria
 tekb-0044 [Appar i koden] Vilket företag lanserade programspråket Swift år 2014? → Apple
+* tekd-0244 [Arbetarhistoria] Vid vilka slags anläggningar strejkade arbetarna i Sundsvallsstrejken 1879, en av Sveriges första stora strejker? → Sågverk
+* tekd-0227 [Arbetsliv] Vad kallas stridsåtgärden när en arbetsgivare stänger ute de anställda från arbetsplatsen? → Lockout
+* tekd-0180 [Arbetsmiljö] Vad kallas läran om att anpassa arbete och arbetsmiljö efter människans behov och förutsättningar? → Ergonomi
 teka-0079 [Astronomiska ur] Vilken melodi spelar det astronomiska uret Horologium mirabile Lundense i Lunds domkyrka? → In dulci jubilo
 teka-0228 [Astronomiska ur] Vilken av figurerna på det astronomiska uret i Prag ringer i klockan varje timme? → Döden
 tekb-0014 [Babbages maskin] Vilket år byggdes en fungerande differensmaskin efter Charles Babbages ritningar? → 1991
@@ -11,39 +22,84 @@ teka-0023 [Badrummet] Vilken engelsman, gudson till drottning Elisabet I, anses 
 teka-0024 [Badrummet] Vilket yrke hade mannen i London som 1775 kom på att sätta toalettens vattenbehållare på väggen ovanför stolen? → Urmakare
 teka-0039 [Badrummet] Vad var nytt med den rakhyvel som King Camp Gillette lanserade 1903? → Utbytbara rakblad
 teka-0153 [Badrummet] Vad var borsten gjorda av på den första kända tandborsten, från Kina år 1498? → Svinhår
+* tekc-0174 [Badrumsteknik] Vad stänger av vattnet när tanken till en toalettstol är fylld? → En flottör
+* tekc-0234 [Badrumsteknik] Vad har en vanlig elektrisk rakapparat ovanför klingorna? → En tunn plåt med massor av hål
+* tekc-0245 [Badrumsteknik] Vad kallas apparaten som värmer vattnet till dusch och bad i ett hus, ibland förkortad VVB? → Varmvattenberedare
+* tekd-0250 [Barn i fabriken] Under vilken period nådde barnarbetet sin topp, då barn arbetade långa dagar i smutsiga och osäkra fabriker? → Industriella revolutionen
 tekb-0208 [Batterier] Vilket grundämnes joner vandrar mellan elektroderna i de vanliga uppladdningsbara batterierna i mobiler? → Litium
+* tekc-0011 [Batterier] Vad kallas ett batteri som är avsett att laddas upp igen? → Ackumulator
+* tekc-0012 [Batterier] Vilken metall, i form av pulver, utgör minuspolen i ett vanligt alkaliskt batteri? → Zink
+* tekc-0013 [Batterier] Vilken svensk uppfann nickel-kadmiumackumulatorn år 1899? → Waldemar Jungner
+* tekc-0014 [Batterier] Vad kallas det när ett NiCd-batteri tappar kapacitet för att det upprepade gånger laddas innan det är urladdat? → Minneseffekten
+* tekc-0015 [Batterier] Hur många seriekopplade celler finns i ett vanligt 12-voltsbilbatteri av blytyp? → Sex
+* tekc-0016 [Batterier] Vilken fransman uppfann blyackumulatorn år 1859? → Gaston Planté
+* tekc-0066 [Belysning] Av vilket material var glödtråden i den lampa som Edison fick patent på 1880 och som höll över 1 200 timmar? → Förkolnad bambu
+* tekc-0067 [Belysning] Från vilket land kom företaget Tungsram, som först marknadsförde lampor med volframtråd 1905? → Ungern
+* tekc-0116 [Belysning] Vilken amerikan konstruerade 1959 en dimmer för att variera ljusstyrkan i belysning? → Joe Spira
+* tekc-0185 [Belysning] Vilka bränslen görs levande ljus vanligtvis av? → Stearin, paraffin eller vax
+* tekc-0186 [Belysning] Vad kallas de smala, oftast vita stearinljusen som är gjorda för ljuskronor? → Kronljus
+* tekc-0225 [Belysning] Vad kallas en lampa med lysdioder i en vanlig sockel, gjord för att ersätta glödlampor? → LED-lampa
 tekb-0170 [Betala med mobilen] Vad kopplas bankkontots nummer ihop med i den svenska betaltjänsten Swish? → Mobilnumret
+* tekd-0107 [Bild-AI] Vad skapar OpenAI:s AI-modell DALL-E utifrån en textbeskrivning? → Bilder
 tekb-0167 [Bildpunkter] Vilka två engelska ord har bildat ordet pixel? → Picture element
+* tekd-0245 [Bilstaden] Vilken stad fick under 1900-talet status som världens bilhuvudstad? → Detroit
 tekb-0181 [Blippa] Vad kallas standarden för kontaktlöst utbyte av data över mycket korta avstånd, som vid blippbetalning? → NFC
+* tekc-0007 [Blixtlåset] Vilken amerikansk symaskinskonstruktör tog redan 1851 patent på ett tidigt blixtlås? → Elias Howe
+* tekc-0008 [Blixtlåset] Vad kallas den del av ett blixtlås som dras mellan de två raderna av häktor? → Löpare
+* tekc-0009 [Blixtlåset] Vid vilket svenskt bruk började man tillverka blixtlås år 1931? → Gusums bruk
+* tekc-0010 [Blixtlåset] Vad kom Gideon Sundbäck på som gjorde blixtlåsen mycket enklare att tillverka? → Att stansa ut häktorna och klämma fast dem på tygband
 teka-0201 [Bläck och bläckpennor] Vilka två krafter för bläcket till stiftet i en reservoarpenna? → Gravitation och kapillärkraft
 teka-0232 [Bläck och bläckpennor] Från vilken fågel kom fjädrarna som oftast användes till fjäderpennor? → Gås
 teka-0242 [Bläck och bläckpennor] Vilket pigment ger traditionellt svart tusch dess färg? → Sot
-teka-0062 [Boktryckarkonst] Hur många rader per blad har den version av Gutenbergs bibel som man vanligen menar? → 42
+teka-0062 [Boktryckarkonst] Hur många rader per blad har den första stora tryckta bibeln i Europa? → 42
 teka-0063 [Boktryckarkonst] I vilken stad tryckte William Caxton den första engelskspråkiga boken omkring 1474? → Brygge
 teka-0064 [Boktryckarkonst] Boktryckaren Johann Snell tryckte den första boken i både Sverige och vilket annat land? → Danmark
+* tekc-0069 [Brandskydd] Vilken bokstav betecknar brandklassen för bränder i matfett och matolja? → F
+* tekc-0070 [Brandskydd] Av vilket material är en brandfilt oftast gjord? → Glasfiber
+* tekc-0071 [Brandskydd] Vad sitter ofta i ett sprinklerhuvud och spricker när det blir tillräckligt varmt? → En glasampull med vätska
+* tekc-0072 [Brandskydd] Vid ungefär vilken temperatur löser ett vanligt sprinklerhuvud ut? → 68 °C
+* tekc-0122 [Brandskydd] Varför sätts brandvarnare i allmänhet upp i taket? → Röken stiger uppåt
+* tekc-0172 [Brandskydd] Vilken storlek på pulversläckare rekommenderas för hemmet? → 6 kilo
+* tekd-0083 [Brobyggare] Vilken sjukdom drabbade chefsingenjören för Brooklyn Bridge efter arbete i en kassun under bygget? → Dykarsjuka
+* tekd-0192 [Brobyggare] Vilken svensk bro ritades av Joseph Strauss, mannen bakom Golden Gate-bron? → Järnvägsbron i Vänersborg
+* tekd-0161 [Brobygge] Vad kallas konstruktionen av trianglar som ger broar låg vikt men god bärighet? → Fackverk
+* tekd-0086 [Broras] Varför rasade Taybron i Skottland 1879, enligt den utredning som följde? → Den klarade inte kraftig vind
 tekb-0104 [Broraset] Vilken bro rasade 1980 efter att ha påseglats av fartyget Star Clipper? → Almöbron
 tekb-0107 [Broraset] Vilket smeknamn fick Tacoma Narrows-bron innan den rasade 1940? → Galloping Gertie
 tekb-0182 [Brotyper] Vilken typ av bro är Golden Gate-bron? → Hängbro
 tekb-0210 [Brotyper] Vad kallas en bro där brobanan är fäst direkt i pylonerna med sneda kablar? → Snedkabelbro
 tekb-0239 [Brotyper] Vad kallas en bro som leder väg eller järnväg över land, till exempel över en dalgång? → Viadukt
+* tekd-0121 [Bruken] Vad kallas de svenska samhällen som växte fram kring ett järn-, pappers- eller glasbruk? → Bruksorter
+* tekd-0151 [Bruken] Vad kallades ägaren till ett svenskt järnbruk? → Brukspatron
+* tekd-0204 [Bruksord] Vad kallas en smältugn för metall eller glas, ett äldre svenskt ord även för masugn? → Hytta
+* tekd-0004 [Brunels bravader] Vad konstruerade ingenjören Isambard Kingdom Brunel under Krimkriget? → Ett prefabricerat fältsjukhus
+* tekd-0197 [Brunels bravader] Vilka djur åt enligt uppgift upp lädertätningen på Brunels atmosfäriska järnväg? → Råttor
 tekb-0095 [Bränsleceller] Vilken engelsman konstruerade den första fungerande bränslecellen? → William Robert Grove
 sam-0054 [Buggjakt] Vilken amerikansk datorpionjär hittade 1947 den första dokumenterade buggen i en dator? → Grace Hopper
+* tekc-0241 [Burkar och lådor] Vilket yrke hade John Landis Mason, som gett namn åt den klassiska glasburken med skruvlock för konservering? → Plåtslagare
 tekb-0155 [Bygg själv] I vilket land startade projektet med mikrokontrollerkortet Arduino 2005? → Italien
 teka-0173 [Byggmaterial] Vilket fibrigt mineral, förr vanligt i byggmaterial, förbjöds inom EU 2005 eftersom det kan orsaka cancer? → Asbest
 teka-0219 [Byggmaterial] Vad försökte William Mason först tillverka av restflis innan han kom på masonit 1924? → Papper
+* tekc-0074 [Byggmaterial] Vilken bergart är portlandcement vanligtvis gjort av? → Kalksten
+* tekc-0075 [Byggmaterial] Vilken metall tillsätts som pulver när man tillverkar gasbetong, så att materialet blir poröst? → Aluminium
+* tekc-0076 [Byggmaterial] Vad kallade tillverkaren Yxhult sin lättbetong? → Ytong
+* tekc-0077 [Byggmaterial] Vad är en gipsskiva klädd med på båda sidorna? → Papp
+* tekc-0086 [Byggmaterial] I vilket land började korslimmat trä, KL-trä, massproduceras på 1980-talet? → Österrike
+* tekc-0162 [Byggmaterial] Vad kallas de vågräta delarna av en I-balk? → Flänsar
 teka-0104 [Byggteknik] Vad gjorde trädgårdsmästaren Joseph Monier av järnförstärkt betong, som han fick patent på 1867? → Blomkrukor
 teka-0190 [Byggteknik] Hur tillverkas murtegel? → Genom att bränna lera
 tekb-0163 [Dammbyggen] Efter vilken amerikansk president är Hooverdammen uppkallad? → Herbert Hoover
 tekb-0103 [Danska broar] Vilka två öar förbinds av Stora Bältbron? → Fyn och Själland
 tekb-0035 [Danska koder] Vilken dansk datavetare utvecklade programspråket C++? → Bjarne Stroustrup
 tekb-0047 [Danska koder] Vilken dansk programmerare skapade Turbo Pascal och ledde utvecklingen av C#? → Anders Hejlsberg
+* tekd-0127 [Datavetenskapens pris] Vilket pris brukar kallas datavetenskapens Nobelpris? → Turingpriset
 vet-0054 [Datorer] Vilket operativsystems kärna skapade finländaren Linus Torvalds 1991? → Linux
 vet-0072 [Datorer] Vad hette Sveriges första elektroniska dator, som blev klar 1953? → BESK
 vet-0136 [Datorer] Vem lanserade programspråket Python år 1991? → Guido van Rossum
 vet-0153 [Datorer] Vilket versionshanteringssystem började Linus Torvalds utveckla år 2005? → Git
 tekb-0001 [Datorhistoria] Vilken tysk ingenjör byggde 1941 den programmerbara datorn Z3 i Berlin? → Konrad Zuse
 tekb-0237 [Datorhistoria] Vad hette den amerikanska digitala datorn som Presper Eckert och John Mauchly fick klar 1946? → ENIAC
-vrl-0110 [Datorhistoria] Vilken poet var far till matematikern Ada Lovelace? → Lord Byron
+vrl-0110 [Datorhistoria] Vilken poet var far till en berömd kvinnlig matematiker? → Lord Byron
 sam-0049 [Datorns historia] Vem uppfann datormusen på 1960-talet? → Douglas Engelbart
 sam-0052 [Datorns historia] Vad är det som enligt Moores lag växer exponentiellt? → Antalet transistorer på ett chip
 sam-0053 [Datorns historia] I vilken webbläsare dök programspråket Javascript upp för första gången 1995? → Netscape Navigator
@@ -52,6 +108,7 @@ tekb-0034 [Datorns klocka] Från vilken tidpunkt räknas sekunderna i så kallad
 tekb-0125 [Datorns minne] Vilket minne kallas datorns korttidsminne och töms när datorn stängs av? → RAM
 vet-0069 [Datorns språk] Vilka två siffror används i det binära talsystemet? → 0 och 1
 vet-0127 [Datorns språk] Hur många bitar består en byte normalt av? → 8
+* tekd-0101 [Den första chattboten] Vems beteende skulle programmet Eliza från 1966 efterlikna? → En psykologs
 tekb-0174 [Digital gisslan] Vad kallas skadlig kod som krypterar filer och kräver en lösensumma? → Ransomware
 sam-0061 [Digitala pengar] Under vilket namn, troligen en pseudonym, skapades kryptovalutan Bitcoin 2009? → Satoshi Nakamoto
 tekb-0177 [Digitala pengar] Vad kallas digitala valutor som Bitcoin, som saknar en central utgivare? → Kryptovalutor
@@ -59,14 +116,47 @@ tekb-0012 [Djävulskt pris] Vilket pris i dollar hade Apples första dator, Appl
 tekb-0131 [Dokument och ljud] Vilket företag utvecklade dokumentformatet PDF, som introducerades 1993? → Adobe
 tekb-0132 [Dokument och ljud] I vilket land utvecklades ljudformatet MP3? → Tyskland
 tekb-0184 [Ebb och flod] Vad kallas ett kraftverk som utnyttjar havets ebb och flod? → Tidvattenkraftverk
+* tekd-0026 [Eiffels verk] Vad anlitades Gustave Eiffel 1887 för att konstruera i ett misslyckat franskt kanalbygge? → Slussarna
+* tekd-0027 [Eiffels verk] Vad byggde Gustave Eiffel vid foten av Eiffeltornet för sin forskning? → En vindtunnel
 tekb-0066 [Ekon i luften] Vilken skotsk fysiker lade 1935 grunden till den moderna radartekniken? → Robert Watson-Watt
 tekb-0067 [Ekon i luften] Vad kallades radar i Sverige när tekniken kom hit på 1940-talet? → Ekoradio
+* tekc-0192 [El i hemmet] Vad är fördelen med en dvärgbrytare, automatsäkring, jämfört med en vanlig smältsäkring? → Den kan återställas i stället för att bytas
+* tekc-0202 [El i hemmet] Vad drivs ner i marken för att ge en byggnads elsystem skyddsjordning? → Ett kopparspett
 tekb-0226 [El och värme] Vad kallas en anläggning som producerar både elektricitet och fjärrvärme? → Kraftvärmeverk
+* tekc-0055 [Elcentralen] Vad händer med den tunna tråden i en traditionell säkring när strömmen blir för stor? → Den smälter av
+* tekc-0056 [Elcentralen] Vad brukar falla ner i änden av en propp när säkringen har löst ut? → En liten färgad bricka
+* tekc-0057 [Elcentralen] Vad jämför en jordfelsbrytare för att avgöra om den ska bryta strömmen? → Strömmen i fasen och i neutralledaren
+* tekc-0058 [Elcentralen] Vilken färg har skyddsjordsledare enligt internationell standard? → Grön och gul
+* tekc-0171 [Elcentralen] Vad kallas en smältsäkring av porslin i bostadens elcentral i dagligt tal? → Propp
+* tekc-0184 [Elcentralen] Vilken amerikan patenterade 1904 en tidig stickkontakt med uttag och två stift? → Harvey Hubbell
+* tekc-0189 [Eld och lågor] Vad gnids metallen mot i en vanlig tändare för att det ska bildas gnistor? → En tändsten
+* tekc-0190 [Eld och lågor] Vad kom först, tändaren eller tändstickan? → Tändaren
+* tekc-0173 [Elden släcks] Var bör man inte sätta upp en brandvarnare, eftersom den lätt ger falsklarm? → I kök och badrum
+* tekc-0235 [Elden släcks] Vilken sorts brand är en brandfilt särskilt bra på att släcka? → Brand i kläder
+* tekc-0136 [Eldstaden] Vad kallas det när sotlagret på insidan av en skorsten tar eld? → Soteld
+* tekc-0137 [Eldstaden] Vad kallas luckan i rökkanalen som stängs när kaminen inte används, så att varmluften inte försvinner? → Spjäll
+* tekc-0138 [Eldstaden] Hur skiljer sig en kamin av metall från en kakelugn när det gäller värmen? → Den värmer snabbt men håller inte värmen länge
+* tekc-0139 [Eldstaden] Vad kallas det när skorstenen drar förbränningsluft till eldstaden utan fläkt? → Självdrag
+* tekc-0244 [Eldstaden] Vad heter yrket som rengör skorstenar från sot? → Sotare
 vet-0118 [Elektricitet] Vem räknas som uppfinnaren av det elektriska batteriet? → Alessandro Volta
+* tekd-0051 [Elektricitetens barndom] Vilket smeknamn fick Jonas Wenströms första dynamomaskin? → Sköldpaddan
 tekb-0191 [Elnätet] Vilket statligt affärsverk förvaltar Sveriges stamnät för el? → Svenska kraftnät
+* tekc-0037 [Elverktyg] I vilken tysk stad tillverkade Wilhelm Fein en av de första elektriska borrmaskinerna 1895? → Stuttgart
+* tekc-0094 [Elverktyg] Vilket elverktyg med en snabbt roterande skiva används för att slipa och kapa metall och sten? → Vinkelslip
+* tekd-0249 [Engelsk patenträtt] Vilket år antog Englands parlament Statute of Monopolies, den första lagfästa engelska patenträtten? → 1624
 teka-0143 [Enkla maskiner] Vilket av dessa redskap fungerar som en hävstång? → Nötknäpparen
 teka-0167 [Ensamrätt] Vad kallas den tidsbegränsade ensamrätt till en uppfinning som en uppfinnare kan få? → Patent
 teka-0168 [Ensamrätt] Hur många år kan ett patent som längst gälla? → 20 år
+* tekd-0106 [Fabriker] Vad kallas industriell tillverkning av varor i stor skala, som utvecklades under industriella revolutionen? → Massproduktion
+* tekd-0068 [Fabrikernas början] Inom vilken industri kom det tidiga fabriksgenombrottet i Storbritannien? → Textilindustrin
+* tekd-0069 [Fabrikernas början] I vilket engelskt grevskap växte de första fabrikerna fram under senare delen av 1700-talet? → Lancashire
+* tekd-0071 [Fabrikernas början] Var placerades de tidiga fabrikerna, innan ångmaskinen hade införts? → Vid vattenfall
+* tekd-0167 [Fabrikernas början] Vilka två fördelar tog de tidiga hantverksfabrikerna vara på, trots att arbetet fortfarande gjordes för hand? → Arbetsdelning och stordrift
+* tekd-0246 [Fabriksbranden] I vilken stad omkom 146 textilarbetare när klädfabriken Triangle Shirtwaist brann år 1911? → New York
+* tekd-0241 [Fabriksflickorna] Vilka var de unga kvinnor som textilfabrikerna i Lowell, Massachusetts, först rekryterade? → Bönders döttrar från New England
+* tekd-0016 [Fabriksgolvet] Vilken sorts stål utvecklade Frederick Winslow Taylor och Maunsel White vid Bethlehem Steel? → Snabbstål
+* tekd-0017 [Fabriksgolvet] Vad kallade Frederick Winslow Taylor sin metod för att effektivisera arbetet i fabriker? → Vetenskaplig arbetsledning
+* tekd-0212 [Fabriksgolvet] Vilken del av arbetet ville Frederick Taylor flytta från verkstadsgolvet till planeringsavdelningar? → Tankearbetet
 teka-0099 [Fickkniven] Vem fick ge namn åt kniv- och verktygsmärket Victorinox, tillsammans med franskans ord för rostfri? → Grundarens mor
 teka-0084 [Fickuret] I vilken stad verkade urmakaren Peter Henlein, som tidigt på 1500-talet gjorde ur som kunde bäras i fickan? → Nürnberg
 teka-0191 [Fickuret] Var bar man vanligtvis sitt fickur? → I en urficka i västen
@@ -75,11 +165,18 @@ tekb-0128 [Fildelning] Vad laddade användarna främst ner via fildelningsprogra
 tekb-0194 [Film och musik på nätet] Vad kallas det när ljud och video spelas upp samtidigt som filerna överförs över internet? → Strömning
 tekb-0135 [Finsk kod] I vilken finländsk stad skapades chattsystemet IRC 1988? → Uleåborg
 tekb-0136 [Finsk kod] I vilket land utvecklade Tatu Ylönen säkerhetsprotokollet SSH 1995? → Finland
+* tekd-0079 [Fjärde revolutionen] Vilket lands regering gav namnet Industri 4.0 åt sin strategi för den smarta fabriken? → Tyskland
+* tekd-0080 [Fjärde revolutionen] Vad förknippas den tredje industriella revolutionen med, enligt den vanliga indelningen? → Elektroniken
+* tekd-0155 [Flyga utan pilot] Vad kallas en luftfarkost utan pilot ombord som flyger autonomt eller fjärrstyrs? → Drönare
+* tekd-0060 [Flygdrömmar] Vad ritade naturforskaren Emanuel Swedenborg år 1716, långt före bröderna Wright? → Ett flygplan
 tekb-0081 [Folkomröstningen] Vad kallades de tre alternativen i den svenska folkomröstningen om kärnkraft 1980? → Linje 1, 2 och 3
+* tekd-0092 [Fords djungelstad] Vilken råvara skulle Henry Fords stad Fordlândia i Amazonas förse bilfabrikerna med? → Gummi
+* tekd-0019 [Fords jättefabrik] I vilken stad i Michigan låg Fords jättefabrik Rouge Plant, där bilarna byggdes från råvara? → Dearborn
 teka-0001 [Forntida teknik] Ungefär när tycks hjulet ha införts på flera håll, bland annat i Mesopotamien och Centraleuropa? → Runt 3500 f.Kr.
 teka-0237 [Forntida teknik] Vad speglade sig rika egyptier i under forntiden? → Polerat silver
 teka-0248 [Forntida teknik] Vilket 6 000 år gammalt föremål med axel har hittats i Mesopotamien, där hjulet länge ansågs ha uppstått? → En drejskiva
-tekb-0142 [Fri kunskap] Vilka två personer grundade Wikipedia 2001? → Jimmy Wales och Larry Sanger
+* tekd-0229 [Framtidens AI] Vad kallas den hypotetiska tidpunkt då självförbättrande AI ger teknologiska framsteg utan motstycke? → Teknologisk singularitet
+tekb-0142 [Fri kunskap] Vilka två personer grundade Wikipedia? → Jimmy Wales och Larry Sanger
 tekb-0052 [Fri programvara] Vad står den rekursiva förkortningen GNU för? → GNU's Not Unix
 tekb-0201 [Fri programvara] Vad kallas programvara vars källkod vem som helst får läsa, ändra och sprida? → Öppen källkod
 teka-0150 [Friluftsliv] Vad gör ett goretexmembran, förutom att stänga ute vatten? → Släpper igenom fukt och luft
@@ -87,15 +184,35 @@ tekb-0215 [Från kod till maskin] Vad kallas programmet som översätter kod skr
 sam-0043 [Full ånga] Vem byggde 1712 den första robusta ångmaskinen för att pumpa vatten ur gruvor? → Thomas Newcomen
 tekb-0090 [Fusion] I vilket land byggs den internationella fusionsreaktorn Iter? → Frankrike
 tekb-0091 [Fusion] I vilket land uppfanns fusionsmaskinen tokamak på 1950-talet? → Sovjetunionen
+* tekd-0007 [Fyrar] Vilken fyr utanför Englands sydkust återuppförde ingenjören John Smeaton 1757–1759? → Eddystonefyren
 teka-0171 [Fyrfärgstryck] Vilken färg står bokstaven K för i tryckfärgssystemet CMYK? → Svart
+* tekc-0158 [Färg och lack] Vilken är den enda absolut nödvändiga beståndsdelen i målarfärg? → Bindemedlet
 teka-0057 [Färg på bilden] Vilken fysiker tog det första permanenta färgfotografiet år 1861? → James Clerk Maxwell
 teka-0058 [Färg på bilden] Vilka bröder introducerade 1907 färgfotoprocessen autochrome? → Bröderna Lumière
+* tekd-0226 [Färgindustrin] Vilket var det första organiska färgämnet som framställdes syntetiskt, av William Perkin 1856? → Mauvein
+* tekc-0177 [Fästelement] Varför har vissa roterande maskindelar vänstergänga? → Så att de inte skruvas ur av sig själva
+* tekc-0081 [Fönster] Vilka gaser fyller man i regel moderna isolerglasrutor med? → Argon eller krypton
+* tekc-0082 [Fönster] Hur märker man att en förseglad isolerruta har blivit otät? → Det bildas kondens mellan glasen
+* tekc-0083 [Fönster] På vad får glasmassan flyta när planglas tillverkas med floatglasmetoden? → Smält tenn
+* tekc-0206 [Fönster] Vilket brittiskt företag utvecklade floatglasmetoden på 1950-talet? → Pilkington
+* tekc-0238 [Fönster] Vilket beslag kan stänga och låsa ett öppningsbart fönster? → Spanjolett
+* tekd-0235 [Före fabrikerna] Vilken ordning stod manufakturerna utanför, till skillnad från vanliga hantverkare? → Skråordningen
+* tekd-0242 [Före fabrikerna] Vad kallas växlingen mellan hemtillverkning på vintern och jordbruk på sommaren före industrialiseringen? → Protoindustrialisering
 teka-0212 [Före kylskåpet] Vad täckte man de stora ishögarna med för att isen till isskåpen skulle hålla hela året? → Sågspån
+* tekd-0148 [Före miniräknaren] Vilket räkneredskap med logaritmiska skalor var vanligt innan miniräknaren kom? → Räknestickan
 tekb-0185 [Förkortningar] Vad står förkortningen IT för? → Informationsteknik
 tekb-0186 [Förkortningar] Vad står VR för, som i VR-glasögon? → Virtual reality
+* tekd-0099 [Förkortningar] Vad står GPT för i namnet ChatGPT? → Generative Pre-trained Transformer
 teka-0109 [Förpackat] Vad innehöll den allra första tetran som släpptes på marknaden 1952? → Grädde
 teka-0110 [Förpackat] Vilket land kom ingenjören Sten Gustaf Thulin från, han som skapade den moderna plastpåsen? → Sverige
 teka-0162 [Förpackat] Vilken metall är de flesta dryckesburkar gjorda av? → Aluminium
+* tekc-0157 [Förpackningar] Vad betyder tyskans Welle, som har gett wellpappen dess namn? → Våg
+* tekc-0187 [Förpackningar] Vilka verktyg behövde man för att öppna de allra första, mycket tjocka konservburkarna? → Hammare och stämjärn
+* tekc-0188 [Förpackningar] Vad kallas en konserv i hermetiskt tillsluten burk som inte har steriliserats? → Halvkonserv
+* tekc-0211 [Förpackningar] Vilka mått har en hel europapall? → 800 × 1 200 mm
+* tekc-0212 [Förpackningar] Vad kallades europapallen först, när den togs fram i Sverige i slutet av 1940-talet? → SJ-pallen
+* tekc-0231 [Förpackningar] Vilket fordon används ofta för att lyfta och flytta lastpallar? → Gaffeltruck
+* tekd-0064 [Förpackningar] Var befann sig Erik Wallenberg när han 1944 kom på lösningen till Tetra Paks tetraederform? → I sjuksängen med feber
 teka-0047 [Första bilden] Vem tog omkring 1826 det äldsta bevarade fotografiet, en utsikt från ett fönster? → Nicéphore Niépce
 teka-0048 [Första bilden] Med ånga av vilket ämne framkallade Louis Daguerre sina bilder, en upptäckt han gjorde 1837? → Kvicksilver
 teka-0049 [Första bilden] Vad gjorde den franska staten med daguerreotypin efter att ha köpt uppfinningen 1839? → Skänkte den till mänskligheten
@@ -103,26 +220,58 @@ teka-0050 [Första bilden] Vad kallade Henry Fox Talbot den fotografiska metod s
 teka-0216 [Första bilden] Vad betyder ordet fotografi ordagrant, enligt sitt grekiska ursprung? → Rita med ljus
 tekb-0065 [Första mobilsamtalet] Vem ringde ingenjören Sture Lauhrén i det första svenska mobilsamtalet 1950? → Fröken Ur
 tekb-0199 [Gamla mobiler] Vad stod T9 för, tekniken för textinmatning på gamla knappmobiler? → Text on 9 keys
+* tekc-0123 [Gasol och gas] Vilka gaser består gasol främst av? → Propan och butan
+* tekc-0247 [Gasol och gas] Vad kallas gasol internationellt, efter de engelska orden för kondenserad petroleumgas? → LPG
 tekb-0108 [Genom Alperna] I vilket land invigdes 2016 Gotthardbastunneln, världens längsta järnvägstunnel? → Schweiz
 teka-0152 [Genomskinligt] Vilken typ av material är plexiglas? → Akrylplast
 tekb-0023 [Glada gubbar] Vem föreslog 1982 i ett meddelande att använda emotikoner som :-) på nätet? → Scott Fahlman
 teka-0156 [Glas] Vad håller ihop glasskivorna i laminerat säkerhetsglas? → En plastfolie
 teka-0194 [Glas] Hur går härdat glas sönder, till skillnad från vanligt glas? → I små bitar
+* tekc-0213 [Glasögon] Varför bar kinesiska domare på 1100-talet glasögon med mörk kvarts? → Så att vittnen inte skulle se deras känslor
+* tekc-0214 [Glasögon] Vilka gjorde solglasögon moderna i början av 1900-talet? → Stumfilmsstjärnor
+* tekc-0160 [Golv] Vad är det mönsterskikt som får ett laminatgolv att likna trä? → Ett fotografiskt papper
+* tekc-0161 [Golv] Vad kallas ett trägolv som ursprungligen lades av massiva stavar, ofta i mönster? → Parkettgolv
+* tekc-0141 [Grillen] Vad styr man med spjället nedtill på en kolgrill? → Hur mycket syre som kommer in
+* tekd-0223 [Gruvans byggnader] Vad kallas överbyggnaden till ett gruvschakt, där gruvspelet finns? → Lave
 teka-0046 [Gruvans ljus] Vad omgav lågan i Humphry Davys säkerhetslampa för gruvor från 1815? → Ett metalltrådsnät
+* tekd-0122 [Gruvbygd] Vilken svensk region har sedan medeltiden varit känd för gruvdrift och metallindustri? → Bergslagen
+* tekd-0175 [Gruvor] Vad kallas gruvbrytning som sker ovan jord i en öppen grop? → Dagbrott
+* tekd-0176 [Gruvor] Vad kallas mineral som innehåller ett värdefullt ämne i så hög halt att det lönar sig att bryta? → Malm
+* tekd-0225 [Gruvor] Vad kallas anläggningen där brytningens malm renas till koncentrat innan den skickas vidare? → Anrikningsverk
+* tekd-0116 [Gruvstaden] Varför beslutade man 2004 att flytta Kiruna stad? → Gruvans sprickor närmade sig staden
+* tekd-0144 [Gruvstaden] Vem var LKAB:s förste disponent i Kiruna och formade det nya samhället? → Hjalmar Lundbohm
 tekb-0189 [Grön energi] Vad kallas förnybara bränslen som framställs av biomassa? → Biobränslen
 tekb-0234 [Grön energi] Vad kallas energi från källor som naturligt fylls på, till exempel vind, sol och vatten? → Förnybar energi
 teka-0252 [Guld och glans] Vad kallas de tunna guldflagor som läggs på vid förgyllning? → Bladguld
 teka-0090 [Gummi] Vilket ämne använde Charles Goodyear när han 1839 lyckades härda gummi? → Svavel
 teka-0189 [Gummi] Vad kallas mjölksaften från gummiträdet Hevea brasiliensis? → Latex
+* tekc-0110 [Gummi] Vad fästs ofta under skåran i barken för att samla upp gummivätskan från gummiträd? → Ett halvt kokosnötskal
+* tekc-0111 [Gummi] Vilket företag äger varumärket Neoprene för syntetiskt gummi, först sålt som Duprene? → DuPont
+* tekd-0098 [Gående robotar] Vilket japanskt företag skapade den gående roboten ASIMO år 2000? → Honda
+* tekd-0239 [Gående robotar] Vad står namnet ASIMO officiellt för, den japanska gående roboten från 2000? → Advanced Step in Innovative Mobility
 tekb-0050 [Hej världen] Vem använde frasen hello world i en programmeringstext för första gången 1972? → Brian Kernighan
 tekb-0007 [Hemdatorer] Vilken hemdator från 1982 räknas som den mest sålda datormodellen genom tiderna? → Commodore 64
+* tekd-0082 [Hemindustri] Vad kallas systemet där en uppköpare lämnade ut material till hemarbetande vävare och sedan sålde varorna? → Förlagssystem
+* tekc-0095 [Hemma hos] Vad kallas beslaget som gör att en dörr kan svänga i förhållande till karmen? → Gångjärn
+* tekc-0115 [Hemma hos] Vilken hushållsapparat bygger på samma princip som en kondensationsavfuktare? → Kylskåpet
+* tekc-0125 [Hemma hos] Vad fungerar en karuselldörr också som, vilket är praktiskt vid entréer till varuhus? → En luftsluss
+* tekc-0222 [Hemma hos] Vilken relativ luftfuktighet rekommenderas inomhus? → 30–60 procent
 tekb-0060 [Hitta rätt] Vilket lands försvarsdepartement utvecklade satellitnavigeringssystemet GPS? → USA
 tekb-0061 [Hitta rätt] Vilket land startade satellitnavigeringssystemet Glonass, med en första uppskjutning 1982? → Sovjetunionen
 tekb-0250 [Hitta rätt] Vad heter det system för satellitnavigering som utvecklas av EU och ESA? → Galileo
+* tekc-0145 [Hjälpmedel] Vem uppfann rullatorn år 1978? → Aina Wifalk
+* tekd-0189 [Holländska kvarnar] Vad var syftet med de 19 väderkvarnarna som uppfördes vid Kinderdijk omkring 1740? → Att dränera poldern
+* tekc-0087 [Husfärger] Varifrån måste pigmentet komma för att en färg ska få kallas Falu rödfärg? → Falu koppargruva
 tekb-0098 [Hängbroar] I vilket land ligger Akashi Kaikyō-bron, som var världens längsta hängbro när den öppnade 1998? → Japan
 tekb-0099 [Hängbroar] I vilket land öppnade 2022 den hängbro som blev längre än Akashi Kaikyō-bron? → Turkiet
 tekb-0013 [Hålkort] Vilken amerikansk ingenjör konstruerade på 1800-talet hålkortsmaskiner för databehandling? → Herman Hollerith
 tekb-0220 [Höga broar] I vilket land ligger Millauviadukten, som stod klar 2004 och länge var världens högsta bro? → Frankrike
+* tekc-0054 [I badrummet] Efter vad har hårfönen fått sitt namn? → En varm fallvind
+* tekc-0073 [I badrummet] Vad kan termostaten i en duschblandare bestå av, som öppnar och stänger när den utvidgar sig? → En vaxpropp
+* tekc-0124 [I badrummet] Vilka bakterier vill man förhindra genom att hålla varmvattenberedaren på omkring 60 grader? → Legionellabakterier
+* tekc-0143 [I badrummet] Hur laddas de flesta eltandborstar utan att några metallkontakter behöver mötas? → Med elektromagnetisk induktion
+* tekc-0144 [I badrummet] Vilket företag stod bakom rakapparaten Philishave med roterande rakblad? → Philips
+* tekc-0146 [I badrummet] Vad kallas torrtoaletten där avfallet bryts ned av mikroorganismer till kompost? → Mulltoalett
 teka-0120 [I butiken] I vilken amerikansk delstat togs de första kundvagnarna i bruk 1937? → Oklahoma
 teka-0121 [I butiken] Vilket yrke hade amerikanen James Ritty, som uppfann kassaapparaten? → Barägare
 teka-0124 [I butiken] Vad anger de första två eller tre siffrorna i en EAN-13-streckkod? → Landet där numret registrerats
@@ -131,6 +280,12 @@ teka-0027 [I köket] Vilken köksapparat gav Charles Strite 1919 en timer som st
 teka-0131 [I köket] Ungefär hur mycket vägde den första kommersiella mikrovågsugnen från 1947? → 340 kilo
 teka-0151 [I köket] Vilket värmetåligt glas, vanligt i ugnsformar, tillverkades först av Corning 1915? → Pyrex
 teka-0253 [I köket] Vad gör de flesta vattenkokare automatiskt när vattnet har kokat upp? → Stänger av sig
+* tekc-0044 [I köket] Vad heter komponenten som alstrar mikrovågorna i en mikrovågsugn? → Magnetron
+* tekc-0045 [I köket] I vilken svensk stad tillverkade Philips mikrovågsugnar fram till 2014? → Norrköping
+* tekc-0050 [I köket] Vilken färg har lågan på en gasspis där gasen blandas med luft innan den antänds? → Blå
+* tekc-0051 [I köket] Vilken sorts spis infördes i hemmen vid 1800-talets mitt och revolutionerade matlagningen? → Vedspisen
+* tekc-0112 [I köket] Varför har aluminiumfolie en blank och en matt sida? → Den valsas ut två lager i taget
+* tekc-0113 [I köket] Vilken tunn metallfolie har aluminiumfolien nästan helt ersatt? → Stanniol
 sam-0055 [I mobilen] Hur många tecken kan ett vanligt sms högst innehålla? → 160
 sam-0056 [I mobilen] På vilket företag arbetade Martin Cooper när han ringde det första mobilsamtalet 1973? → Motorola
 sam-0123 [I mobilen] Vilket år presenterades den första Iphonen? → 2007
@@ -142,39 +297,73 @@ tekb-0139 [I reaktorn] Vad kallas klyvningen av atomkärnor som ger energin i et
 tekb-0140 [I reaktorn] Vilket grundämne används framför allt som bränsle i kärnkraftverk? → Uran
 teka-0037 [I skafferiet] Vilket år fick britten Peter Durand patent på att förvara mat i lufttäta plåtburkar? → 1810
 teka-0140 [I skogen] Vem presenterade 1929 en enmansmotorsåg som blev en milstolpe? → Andreas Stihl
+* tekd-0129 [I skogen] Vad framställer man i en kolmila? → Träkol
 teka-0222 [I staden] Vad är ett vattentorns huvudsyfte? → Att ge rätt tryck i vattenledningarna
 teka-0010 [I tryckeriet] Av vilket material gjorde kinesen Bi Sheng sina rörliga trycktyper på 1000-talet? → Lera
 teka-0061 [I tryckeriet] På vilket material tecknades motivet ursprungligen vid tryckmetoden litografi? → Kalksten
 teka-0215 [I tryckeriet] Vad överför färgen från tryckplåten till papperet vid offsettryck? → En gummiklädd cylinder
 teka-0128 [I trädgården] I vilket land uppfanns gräsklipparen år 1830? → Storbritannien
 teka-0236 [I trädgården] Hur många hjul har en skottkärra vanligen? → Ett
+* tekd-0170 [Industriarv] Vilken uppfinnares bomullsspinneri ligger bakom världsarvet Derwent Valley Mills i Derbyshire? → Richard Arkwright
+* tekd-0171 [Industriarv] Vilket svenskt järnbruk i Västmanland utsågs till världsarv år 1993? → Engelsbergs bruk
+* tekd-0159 [Industriella revolutionen] Vilken period brukar den industriella revolutionens kärnperiod i England avgränsas till? → 1750–1850
+* tekd-0230 [Industrimuseer] Vilket museum ligger i den gamla fabriksbyggnaden Strykjärnet i Norrköping? → Arbetets museum
+* tekd-0072 [Industrin sprids] Vilket land blev det tidigaste centrumet för industriell produktion på det europeiska fastlandet? → Belgien
+* tekd-0073 [Industrin sprids] Vilket land blev efter Meijirestaurationen 1868 den första asiatiska ekonomin med modern ekonomisk tillväxt? → Japan
+* tekd-0067 [Industrins bränsle] Vilket bränsle blev den viktigaste energikällan för ångmaskiner och masugnar under industriella revolutionen? → Kol
+* tekd-0146 [Industriolyckor] I vilket land inträffade gasutsläppet från en bekämpningsmedelsfabrik i Bhopal 1984? → Indien
+* tekd-0219 [Industriregioner] I vilket land ligger den gamla industriregionen Rostbältet, präglad av stål- och fordonsindustri? → USA
+* tekd-0220 [Industriregioner] I vilket land ligger storstads- och industriområdet Ruhr? → Tyskland
+* tekd-0075 [Industrispionage] Hur fick textilpionjären Samuel Slater med sig de brittiska maskinernas konstruktion till USA 1789? → Han lärde sig dem utantill
+* tekd-0125 [Ingenjörens ring] I vilket land bär många ingenjörer en järnring som påminnelse om yrkets ansvar? → Kanada
+* tekd-0110 [Ingenjörer] Vilken yrkesgrupp utgjorde de första ingenjörerna i Sverige, vilket förklarar ordet civilingenjör? → Militärer
+* tekd-0228 [Ingenjörspriser] Vad belönas med det svenska Polhemspriset? → Teknisk innovation
+* tekd-0059 [Ingenjörsskolan] Vilken skola för ingenjörer grundade Christopher Polhem i Stockholm år 1697? → Laboratorium mechanicum
 teka-0119 [Inomhusklimat] Vad är amerikanen Willis Carrier mest känd för att ha uppfunnit? → Luftkonditioneringen
 teka-0179 [Inomhusklimat] Hur överförs, trots namnet, merparten av värmen från en radiator till rummet? → Genom konvektion
 tekb-0164 [Inuti datorn] Vad står förkortningen CPU för i en dator? → Central processing unit
 tekb-0203 [Inuti datorn] Vad kallas datorns flashbaserade lagringsminne som i många datorer har ersatt hårddisken? → SSD
 tekb-0204 [Inuti datorn] Vad kallas processorn på grafikkortet som är specialiserad på grafik? → GPU
 tekb-0205 [Inuti datorn] Vad heter det grundläggande programmet som körs först när en pc startas? → BIOS
+* tekc-0078 [Isolering] Vilka är de två huvudtyperna av mineralull? → Glasull och stenull
+* tekc-0079 [Isolering] Varför isolerar mineralull så bra mot värme? → Den håller luften stilla
 tekb-0092 [Jordens värme] I vilket land testades världens första geotermiska generator 1904? → Italien
 tekb-0168 [Jordens värme] Vad kallas energin som finns lagrad i jordskorpan och kan användas till värme och el? → Geotermisk energi
 tekb-0218 [Jordens värme] Vilket nordiskt land fick redan 2004 mer än 15 procent av sin el från geotermisk energi? → Island
+* tekd-0002 [Järn och eld] Vilket bränsle började Abraham Darby elda sin masugn i Coalbrookdale med år 1709? → Koks
+* tekd-0074 [Järn till England] Från vilket land kom det mesta av det järn som England importerade på 1730-talet? → Sverige
+* tekd-0131 [Järnets former] Vad kallas råjärn med en kolhalt på över fyra procent, traditionellt gjutet i avlånga block? → Tackjärn
+* tekd-0143 [Järnets organisation] Vilken organisation för de svenska järnbruken fick sitt första reglemente år 1747? → Jernkontoret
 tekb-0037 [Kaffe och kod] Vad hette programspråket Java innan det bytte till sitt slutliga namn? → Oak
 tekb-0038 [Kaffe och kod] Vilket företag presenterade programspråket Java 1995? → Sun Microsystems
+* tekc-0052 [Kaffe och te] Ungefär vilket tryck arbetar en espressomaskin med, jämfört med mokabryggarens 1,5–2 bar? → 9 bar
+* tekc-0053 [Kaffe och te] Vilken italienare utvecklade 1945 den kolvdrivna espressomaskinen med hävstång? → Achille Gaggia
+* tekc-0200 [Kaffe och te] Var placeras en mokabryggare när kaffet ska bryggas? → Direkt på spisplattan
+* tekc-0201 [Kaffe och te] Vad brukar det kallas att göra kaffe med en espressomaskin med hävstång? → Att dra en kopp
 teka-0031 [Kaffepaus] Vad använde Melitta Bentz som filter när hon uppfann kaffefiltret 1908? → Läskpapper
+* tekc-0159 [Kakel och klinker] Vilka plattor tål frost bäst? → Klinker
+* tekc-0230 [Kakel och klinker] I vilka rum i hemmet används kakel främst? → Badrum och kök
+* tekc-0249 [Kakel och klinker] Vad kallas de dekorerade kakelplattor som ofta pryder byggnader i Spanien och Portugal? → Azulejos
 tekb-0010 [Kalkylark] Till vilken dator släpptes VisiCalc, världens första kalkylprogram, 1979? → Apple II
+* tekd-0035 [Kalla perioder] Vad kallas perioder då pengarna och intresset för AI-forskning har sinat? → AI-vinter
 teka-0059 [Kamerans hemlighet] Vad betyder camera obscura på latin? → Mörkt rum
 teka-0060 [Kamerans hemlighet] Vad innebär ett lågt bländartal, till exempel f/2, på ett kameraobjektiv? → En stor bländaröppning
 teka-0055 [Kameror] Vad är kameramärket Leica en förkortning av? → Leitz camera
 teka-0056 [Kameror] Vilken filmbredd utgick Oskar Barnack från när han konstruerade småbildskameran Leica? → 35 mm
 teka-0198 [Kameror] Vad kallas ett kameraobjektiv med steglöst justerbar brännvidd? → Zoomobjektiv
+* tekd-0006 [Kanalbygge] Vilken brittisk ingenjör bjöds in till Sverige 1806 för att projektera Göta kanal? → Thomas Telford
+* tekd-0236 [Kanalbygge] Vilka utförde största delen av grävarbetet när Göta kanal byggdes? → Indelta soldater
+* tekd-0056 [Kanalens verkstad] Vilken verkstad grundades 1822 för att ge bygget av Göta kanal lokal teknisk kompetens? → Motala Verkstad
 tekb-0241 [Kanaler] Vad kallas vattenbassängen som lyfter och sänker båtar mellan olika vattennivåer i en kanal? → Sluss
 vrl-0060 [Kanaler] Vilket år öppnades Panamakanalen? → 1914
 mus-0070 [Karaoke] Vilken japansk musiker har hävdat att han byggde den första karaokemaskinen 1971? → Daisuke Inoue
 teka-0126 [Kemi i burk] Vilka gaser användes förr som drivgas i sprejburkar men förbjöds eftersom de bryter ned ozon? → Freoner
+* tekd-0191 [Kemiindustri] Vilket tyskt företag fick monopol på ammoniaktillverkning genom Haber-Boschmetoden? → BASF
 teka-0002 [Kinesiska uppfinningar] Vem brukar få äran för att ha utvecklat papperstillverkningen i Kina runt år 100 e.Kr.? → Cai Lun
 teka-0003 [Kinesiska uppfinningar] I vilket land tillverkades svartkrut redan på 800-talet? → Kina
 teka-0007 [Kinesiska uppfinningar] Vilken uppfinning tillskrivs den kinesiske vetenskapsmannen Zhang Heng? → Seismometern
 tekb-0116 [Kiseldalen] Vilket grundämne har gett Silicon Valley i Kalifornien dess namn? → Kisel
-teka-0116 [Klart att se] Vilken amerikansk statsman lät göra de första bifokala glasögonen, så kallade Franklinglas? → Benjamin Franklin
+teka-0116 [Klart att se] Vilken amerikansk statsman lät göra de första bifokala glasögonen? → Benjamin Franklin
 teka-0221 [Klart att se] Vad kallas glaset med bara en lins som man klämmer fast framför ena ögat? → Monokel
 teka-0072 [Klistrigt] Vad försökte Spencer Silver skapa när han i stället fick fram klistret till Post-it-lappar? → Ett superlim
 teka-0073 [Klistrigt] Vad var bubbelplasten egentligen tänkt att bli när den uppfanns i ett garage 1957? → En tapet
@@ -182,6 +371,7 @@ teka-0074 [Klistrigt] Vad skulle silvertejpen skydda mot fukt när den började 
 teka-0078 [Klockrent] I vilket skogsområde i Tyskland började man tillverka gökur på 1700-talet? → Schwarzwald
 teka-0164 [Klockrent] Hur många varv går timvisaren runt urtavlan på en vanlig klocka under ett dygn? → Två
 teka-0075 [Kläder och knappar] Vad fastnar i öglorna på den ena sidan av ett kardborreband? → Små krokar
+* tekc-0179 [Knappar och knäppen] Var har man funnit den tidigaste kända användningen av tryckknappsprincipen? → I terrakottaarmén
 tekb-0032 [Kodens pionjärer] Vem skapade det funktionella programspråket Lisp 1958? → John McCarthy
 tekb-0033 [Kodens pionjärer] Vem utvecklade programspråket C vid Bell Labs kring 1970? → Dennis Ritchie
 tekb-0041 [Kodens pionjärer] Vilken schweizisk datavetare skapade programspråket Pascal 1970? → Niklaus Wirth
@@ -190,43 +380,89 @@ tekb-0002 [Kodknäckarna] Vid vilken brittisk anläggning byggdes kodknäckardat
 tekb-0235 [Kol och olja] Vad kallas bränslen som kol, olja och naturgas, som bildats av forntida växter och djur? → Fossila bränslen
 tekb-0154 [Komponenter] Vad betyder förleden di i ordet diod? → Två
 tekb-0123 [Kontakten] Vad står förkortningen USB för? → Universal Serial Bus
+* tekd-0043 [Kontorshjälp] Vilken digital assistent i Microsoft Office byggde delvis på expertsystemteknik? → Gemet
+* tekd-0150 [Kontorsmaskiner] Vad ledde till att räknemaskinstillverkaren Facit i Åtvidaberg hamnade i kris i början av 1970-talet? → Övergången till elektroniska maskiner
+* tekd-0057 [Kopparberget] Hur stor del av Europas kopparproduktion stod Falu gruva för under medeltiden? → Två tredjedelar
 tekb-0233 [Kraft ur havet] Vad kallas utvinning av energi ur havets vattenvågor? → Vågkraft
 tekb-0087 [Kraftledningar] Vilken spänning hade Harsprångslinjen från 1952, den första kraftledningen i världen av sitt slag? → 400 kV
+* tekd-0013 [Kraftmaskiner] Inom vilket område gjorde britten Charles Parsons sina mest kända uppfinningar? → Ångturbiner
+* tekd-0210 [Kraftmaskiner] Vad används ångturbiner framför allt till i dag? → Att driva elgeneratorer i kraftverk
 tekb-0004 [Kretsar] Vem tillverkade den första integrerade kretsen 1958 och fick Nobelpriset i fysik för det år 2000? → Jack Kilby
+* tekd-0145 [Krigsindustri] Ungefär hur lång tid tog det att bygga ett av de amerikanska standardlastfartyg som massproducerades under andra världskriget? → Cirka 40 dagar
+* tekd-0178 [Kvalitetsarbete] Vilket företag var först med kvalitetsprogrammet Sex sigma, år 1987? → Motorola
+* tekd-0179 [Kvalitetsarbete] I vilket land instiftades 1951 ett pris efter den amerikanske kvalitetsexperten W. Edwards Deming? → Japan
 teka-0004 [Kvarnar] Var uppfanns väderkvarnen omkring år 600 e.Kr.? → Persien
 teka-0240 [Kvarnar] Vilket folk uppfann vattenhjulet och kugghjulsväxeln, vattenkvarnens två huvuddelar? → Grekerna
 teka-0076 [Kvarts och atomer] Med vilken frekvens vibrerar kvartskristallen i ett vanligt kvartsur? → 32 768 Hz
 teka-0077 [Kvarts och atomer] Vilket grundämne utgår atomur ofta från, till exempel isotopen med masstal 133? → Cesium
 teka-0188 [Kvarts och atomer] Vilken sorts batteri sitter vanligen i ett kvartsur? → Knappcell
+* tekd-0168 [Kvinnliga pionjärer] Vem blev 1917 Sveriges första kvinnliga ingenjör utexaminerad från Chalmers? → Vera Sandberg
 teka-0026 [Kvinnliga uppfinnare] Vem tog 1886 patent på en diskmaskin som arbetade med vattentryck? → Josephine Cochrane
 teka-0181 [Kvinnliga uppfinnare] Vad tillverkade den maskin som Margaret Knight vann en patentstrid om år 1871? → Papperspåsar med platt botten
 teka-0182 [Kvinnliga uppfinnare] Vad uppfann amerikanskan Mary Anderson år 1903? → Vindrutetorkaren
+* tekc-0046 [Kyl och frys] Vilket köldmedium, med kokpunkten -11,7 grader, används i de flesta moderna kylskåp? → Isobutan
+* tekc-0047 [Kyl och frys] Vilken temperatur rekommenderas i ett vanligt kylskåp? → 4–5 °C
+* tekc-0048 [Kyl och frys] Vilken temperatur rekommenderas i frysen för långtidsförvaring av mat? → -18 °C eller kallare
+* tekc-0166 [Kyl och frys] Vad kallas det när isen som bildats inne i ett kylskåp smälts bort? → Avfrostning
+* tekc-0198 [Kyl och frys] Vad kallas ett kylskåp för 8–12 grader, som numera ersatts av grönsakslådor? → Svalskåp
+* tekc-0233 [Kyl och frys] Vad kallas en större frys med lucka på ovansidan, som ofta står i förrådet? → Frysbox
 teka-0134 [Kylan] Var på ett vanligt kylskåp avges den värme som förs bort från insidan? → På baksidan
 teka-0206 [Kylan] Vilken del av ett modernt kylskåp höjer köldmediets tryck? → Kompressorn
 tekb-0096 [Kända broar] Vilket år invigdes Golden Gate-bron i San Francisco? → 1937
 tekb-0097 [Kända broar] Över vilken flod går Brooklyn Bridge i New York? → East River
 tekb-0100 [Kända broar] I vilket land ligger den röda järnvägsbron Forth Bridge från 1890? → Skottland
 tekb-0101 [Kända broar] Vad kallas Sydney Harbour Bridge lokalt på grund av sin bågform? → Galgen
+* tekd-0222 [Kända broar] Över vilken flod går The Iron Bridge från 1781, världens första stora bro av gjutjärn? → Severn
+* tekd-0036 [Kända datorer] Efter vem är IBM:s AI-system Watson uppkallat? → IBM:s grundare
+* tekd-0133 [Kända torn] Vad fanns ursprungligen på Eiffeltornets tredje plan, 276 meter ovanför marken? → En lägenhet för Gustave Eiffel
+* tekd-0089 [Kända uppfinnare] Vad patenterade amerikanen Samuel Colt år 1835? → Revolvern
+* tekd-0090 [Kända uppfinnare] Vilken medicinsk apparat hör, vid sidan av kulsprutan, till Hiram Maxims mest kända uppfinningar? → Inhalatorn
 tekb-0074 [Kärnkraftsolyckor] Vilket år inträffade reaktorolyckan i Tjernobyl? → 1986
 tekb-0075 [Kärnkraftsolyckor] Nära vilken stad ligger Tjernobyls kärnkraftverk i Ukraina? → Prypjat
 tekb-0076 [Kärnkraftsolyckor] Vilken naturkatastrof utlöste kärnkraftsolyckan i Fukushima 2011? → En jordbävning
 tekb-0077 [Kärnkraftsolyckor] I vilken amerikansk delstat ligger kärnkraftverket Three Mile Island, som drabbades av ett haveri 1979? → Pennsylvania
+* tekc-0114 [Köksmaskiner] Vilken syra kan pappersmassan köras igenom när bakplåtspapper tillverkas? → Svavelsyra
+* tekc-0118 [Köksmaskiner] Vad användes elvispen till när den var ny i USA i början av 1900-talet? → Att blanda milkshake i glassbarer
+* tekc-0119 [Köksmaskiner] Hur roterar de två visparna på en vanlig elvisp i förhållande till varandra? → Åt motsatta håll
+* tekc-0120 [Köksmaskiner] Vilken form har våfflorna från ett traditionellt svenskt våffeljärn? → Hjärtformade
+* tekc-0121 [Köksmaskiner] Vad gör en elektrisk riskokare automatiskt när riset är färdigt? → Slår över till varmhållning
+* tekc-0140 [Köksmaskiner] Vad gör att en varmluftsugn ger jämnare värme än en vanlig ugn? → En fläkt som cirkulerar luften
 tekb-0207 [Lagra energi] Vad kallas vattenkraftverk som lagrar energi genom att pumpa upp vatten till en högre reservoar? → Pumpkraftverk
 tekb-0228 [Lagring] Vad kallas det lilla flashbaserade lagringsmediet som också kallas minnessticka eller minnespinne? → USB-minne
 tekb-0122 [Lagring förr] Hur mycket data rymde en vanlig 3,5-tums HD-diskett? → 1,44 MB
 tekb-0248 [Lagring förr] Vilket företag lanserade disketten kommersiellt 1971? → IBM
+* tekc-0020 [Lampor och ljus] Vilken sorts strålning skapas först inne i ett lysrör, innan lyspulvret gör om den till synligt ljus? → Ultraviolett strålning
+* tekc-0021 [Lampor och ljus] I vilken enhet anges en lampas färgtemperatur, där 2 700 motsvarar varmt glödljus? → Kelvin
+* tekc-0022 [Lampor och ljus] Varför håller glödtråden i en halogenlampa längre än i en vanlig glödlampa? → Förångade atomer återgår till glödtråden
+* tekc-0023 [Lampor och ljus] Vad kallades det lilla böjda lysröret med skruvsockel när det marknadsfördes brett? → Lågenergilampa
+* tekc-0024 [Lampor och ljus] Vad ändrade man på för att justera ljusstyrkan i en fotogenlampa? → Vekens höjd
+* tekc-0025 [Lampor och ljus] Vilken österrikare fick 1885 patent på glödstrumpan, som gjorde gasljuset mycket starkare? → Carl Auer von Welsbach
+* tekd-0088 [Lantbrukets maskiner] Vad började smeden John Deere tillverka av gjutstål år 1837? → Plogar
 tekb-0124 [Laserljus] Vilken färg har laserljuset som läser en Blu-ray-skiva? → Violettblått
+* tekc-0088 [Legeringar] Vilka två metaller består mässing av? → Koppar och zink
+* tekc-0089 [Legeringar] Vad kallades mässing förr ibland, eftersom den kunde förväxlas med guld? → Fattigmansguld
+* tekc-0090 [Legeringar] Vilken metall blandas vanligen med koppar för att få brons? → Tenn
+* tekc-0208 [Legeringar] Vilka slagverksinstrument tillverkas ofta av brons? → Cymbaler
 tekb-0089 [Likström till Gotland] Till vilken ö drogs 1954 världens första kommersiella kraftöverföring med högspänd likström? → Gotland
 teka-0170 [Ljud på skiva] Vilken tysk-amerikansk uppfinnare skapade grammofonen 1887? → Emile Berliner
 teka-0234 [Ljud på skiva] Vilket varvtal per minut gav namn åt den äldre grammofonskiva som också kallas stenkaka? → 78
 teka-0235 [Ljud på skiva] Vilket skivbolag lanserade LP-skivan den 21 juni 1948? → Columbia
 tekb-0062 [Ljus i glas] För vilken teknik fick Charles Kao Nobelpriset i fysik 2009? → Optiska fibrer
 tekb-0231 [Ljus i glas] Vad är det som leds genom de optiska fibrerna i en fiberkabel? → Ljus
+* tekc-0239 [Ljus i mörkret] Vilket år utvecklades den första lysdioden med synligt ljus? → 1962
+* tekc-0240 [Ljus i mörkret] Vilken fransk fysiker experimenterade med fluorescerande ljus, lysrörslampans princip, redan 1857? → Edmond Becquerel
 teka-0178 [Ljus i staden] Vilken var den första svenska staden som fick gasbelysning, år 1846? → Göteborg
 teka-0145 [Ljus över havet] Var användes fransmannen Augustin Fresnels tunna linser ursprungligen? → I fyrar
+* tekc-0026 [Ljuskällor] Vilken gas brinner med kraftig vit låga i en karbidlampa? → Acetylen
+* tekc-0061 [Ljuskällor] Vad var den första ficklampan från 1898 egentligen tänkt att användas till? → Att belysa krukväxter
+* tekc-0062 [Ljuskällor] Vad är det som stiger och sjunker i en lavalampa när den värms upp? → Vax
+* tekc-0063 [Ljuskällor] Vilken engelsman uppfann lavalampan, som lanserades 1963? → Edward Craven-Walker
+* tekc-0064 [Ljuskällor] Ungefär hur mycket energi drar en lysdiodlampa jämfört med en vanlig glödlampa? → En tiondel
+* tekc-0065 [Ljuskällor] Vad skulle hända med glödtråden om glödlampans kolv innehöll syrgas? → Den skulle brinna upp direkt
 tekb-0171 [Logga in] Vad heter det svenska e-legitimationssystem som ägs av flera banker? → BankID
 tekb-0172 [Logga in] Vad kallas inloggning som kräver flera slags bevis, till exempel lösenord plus en kod i mobilen? → Multifaktorautentisering
 tekb-0106 [London] Vilken typ av bro är Tower Bridge i London? → Klaffbro
+* tekd-0126 [London luktar] Vad kallades sommaren 1858, då lukten från Themsen blev outhärdlig i London? → Den stora stanken
 teka-0239 [Luft och vakuum] Vad konstruerade Magdeburgs borgmästare Otto von Guericke omkring år 1650? → En luftpump
 tekb-0173 [Lurendrejare] Vad kallas ett datorprogram som utger sig för att vara nyttigt men gör något helt annat? → Trojansk häst
 tekb-0126 [Lysdioder] Vilken färg på lysdioder gav Nobelpriset i fysik 2014? → Blå
@@ -235,22 +471,44 @@ teka-0172 [Lätt som luft] Hur stor del av expanderad polystyren, i Sverige kall
 tekb-0105 [Långa broar] Vilken bro i Portugal blev 1998 Europas längsta och tog över titeln från Ölandsbron? → Vasco da Gama-bron
 tekb-0221 [Långa broar] Ungefär hur lång är Danyang–Kunshan-bron i Kina, världens längsta bro enligt Guinness sedan 2011? → Cirka 165 km
 teka-0114 [Lås och nycklar] Vilken sorts lås är ett polhemslås? → Hänglås
+* tekc-0001 [Lås och nycklar] Vad kallas verktyget som man kan använda för att öppna ett lås utan nyckel? → Dyrk
+* tekc-0002 [Lås och nycklar] I vilket land fanns fallregellåset, en föregångare till cylinderlåset, redan omkring 2000 f.Kr.? → Egypten
+* tekc-0003 [Lås och nycklar] Vilken amerikansk uppfinnare förknippas med cylinderlåset från 1800-talet? → Linus Yale
+* tekc-0004 [Lås och nycklar] Vad kallas tillhållarlåset, som ofta sitter som extra lås på ytterdörrar, även i vardagligt tal? → Polislås
+* tekc-0005 [Lås och nycklar] Vad sägs ha gett Emil Henriksson idén till det finska Abloylåset 1907? → Räknemaskinernas roterande hjul
+* tekc-0006 [Lås och nycklar] Vad kallas de utskjutande delarna på en nyckel, som gör att den kan vrida om låset? → Ax
+* tekc-0164 [Låst och reglat] Vilken sorts cykellås liknar ett stort hänglås och hör till de säkraste? → Bygellås
+* tekc-0193 [Låst och reglat] Vad ska innehållet i ett kassaskåp klara, förutom inbrottsförsök? → Hög värme vid brand
+* tekc-0194 [Låst och reglat] Hur många siffror har portkoden till de enklaste kodlåsen i portar? → Fyra
+* tekc-0217 [Låst och reglat] Vad kallas flera nycklar som sitter ihop på en nyckelring? → Nyckelknippa
+* tekd-0018 [Löpande band] Inom vilken bransch användes löpande band redan på 1860-talet, långt före bilindustrin? → Slakterier
+* tekd-0132 [Magert och effektivt] Vad syftar engelskans lean på i begreppet lean production? → Kött utan fett
 tekb-0119 [Maskin mot människa] Vilket datorprogram besegrade 2016 Go-spelaren Lee Se-dol med 4–1? → Alphago
 tekb-0179 [Maskin mot människa] I vilket frågesportprogram besegrade IBM:s datorsystem Watson tidigare mästare 2011? → Jeopardy!
-tekb-0130 [Maskoter] Vilket djur är operativsystemet Linux maskot Tux? → En pingvin
+* tekc-0100 [Maskinelement] Vad händer med varvtalet när ett litet kugghjul driver ett större? → Det blir lägre
+* tekc-0178 [Maskinelement] Vad kallas den vanliga runda tätningsringen av gummi? → O-ring
+* tekc-0216 [Maskinelement] Vad får man ge upp när en talja gör att man behöver dra med mindre kraft? → Man måste dra in längre lina
+tekb-0130 [Maskoter] Vilket djur föreställer den kända maskoten Tux? → En pingvin
 teka-0101 [Material] Vad är den viktigaste råvaran i vanligt glas? → Sand
 teka-0106 [Material] Vilken metall var under 1800-talet dyrare än guld, eftersom den var så svår att renframställa? → Aluminium
 teka-0149 [Material] Vilken olja är en huvudingrediens i golvmaterialet linoleum? → Linolja
 teka-0165 [Material] Vilket tungt ämne tillsätts traditionellt i kristallglas? → Blyoxid
+* tekc-0203 [Material] Vilket material hör till de lättaste fasta materialen och ser ut som svagt genomskinlig rök? → Aerogel
+* tekd-0063 [Medicinsk teknik] Vilken teknik använde Rune Elmqvists registreringsapparat mingografen från 1948? → Bläckstråleteknik
+* tekd-0045 [Mekaniska djur] Vilka djur föreställde Jacques de Vaucansons berömda automater som kunde äta och flaxa med vingarna? → Ankor
 tekb-0158 [Mellan två världsdelar] Under vilket sund går järnvägstunneln Marmaray i Istanbul? → Bosporen
+* tekc-0219 [Metallarbete] Vad kallas det när metallstycken hettas upp och smälts samman till ett förband? → Svetsning
+* tekc-0134 [Metaller] Ungefär hur mycket kol innehåller gjutjärn? → 2–4 procent
+* tekc-0135 [Metaller] I vilket land framställde man gjutjärn redan omkring 500 f.Kr.? → Kina
 teka-0160 [Metallerna] Vilken metall beläggs stål med vid galvanisering, för att skydda mot rost? → Zink
 teka-0161 [Metallerna] Vilken metall är den tunna stålplåten i bleckplåt belagd med? → Tenn
+* tekd-0224 [Metallurgi] Vad kallas den ometalliska biprodukten som bildas när metall framställs ur malm? → Slagg
 tekb-0005 [Mikrochip] Vilket företag lanserade 1971 världens första mikroprocessor? → Intel
 tekb-0006 [Mikrochip] Vilken sorts apparat skulle Intels första mikroprocessor 4004 sitta i från början? → Miniräknare
 tekb-0011 [Mikrodatorer] Vilken byggsatsdator från 1974 brukar räknas som världens första mikrodator? → Altair 8800
 tekb-0118 [Millenniebuggen] Vad står K:et för i Y2K, smeknamnet på millenniebuggen? → Kilo
 tekb-0057 [Mobilens barndom] Vilket mobiltelefonsystem, gemensamt för de nordiska länderna, invigdes 1981? → NMT
-tekb-0216 [Mobilens barndom] Vilken mobilstandard gjorde sms möjligt och införde SIM-kortet? → GSM
+tekb-0216 [Mobilens barndom] Vilken digital mobilstandard gjorde sms möjligt? → GSM
 tekb-0137 [Mobiltelefoner] I vilket land har mobiltelefontillverkaren Nokia sitt ursprung? → Finland
 tekb-0043 [Moderna språk] Vilket företag utvecklade programspråket Go? → Google
 tekb-0045 [Moderna språk] I vilket land utvecklade Yukihiro Matsumoto programspråket Ruby? → Japan
@@ -261,20 +519,44 @@ teka-0098 [Motorer] I vilken stad föddes den tyske ingenjören Rudolf Diesel, d
 teka-0163 [Motorer] Hur många takter hade motorn som beskrevs i Nicolaus Ottos patent? → Fyra
 teka-0174 [Motorer] Vilka svenska fartyg drivs bland annat av stirlingmotorer? → Ubåtar
 teka-0175 [Motorer] Vilken form har rotorn i en wankelmotor? → Trekantig
+* tekc-0080 [Murning] Vilken blandning är vanlig i murbruk? → En del cement och tre delar sand
+* tekc-0205 [Murning] Vad kallas det tunna skiktet av bruk på en husfasad? → Puts
+* tekc-0229 [Murning] Vilket verktyg använder en murare för att lägga på murbruk? → Murslev
 tekb-0156 [Musik i fickan] Vilket år introducerades Sonys första Walkman i Japan? → 1979
 sam-0062 [Musik på skiva] Vilka två företag lanserade cd-skivan 1982? → Sony och Philips
+* tekd-0181 [Människa och maskin] Vad kallas en organism som består av både biologisk vävnad och syntetiska delar? → Cyborg
 teka-0138 [Mät noga] Vad kallas den extra skala på ett skjutmått som gör att man kan mäta tiondels millimeter? → Nonieskala
 teka-0142 [Mätinstrument] Vilket instrument, en föregångare till termometern, demonstrerade Galileo Galilei omkring år 1600? → Termoskopet
 teka-0238 [Mätinstrument] Vad mäter en manometer? → Tryck
+* tekc-0068 [Mätinstrument] Ungefär vid vilken temperatur slutar en kvicksilvertermometer att fungera, eftersom kvicksilvret fryser? → −38 °C
+* tekc-0101 [Mätinstrument] Vilken mätning kräver att en analog multimeter har ett batteri? → Mätning av resistans
+* tekc-0191 [Mätinstrument] Vad är ett besman? → En handhållen hävstångsvåg
+* tekd-0065 [Måttets mästare] Vilket smeknamn fick uppfinnaren Carl Edvard Johansson, skaparen av passbitarna? → Mått-Johansson
+* tekd-0066 [Måttets mästare] Vilken amerikansk bilfabrikant köpte C.E. Johanssons amerikanska bolag? → Henry Ford
+* tekd-0169 [Mönstersamhällen] Vilken sorts fabrik låg i centrum av det viktorianska mönstersamhället Saltaire i England? → En textilfabrik
+* tekd-0177 [Mönstersamhällen] Vad var förbjudet att sälja i Cadburyfamiljens mönstersamhälle Bournville utanför Birmingham? → Alkohol
 tekb-0046 [Namn i koden] Efter vilken person är programspråket Ada uppkallat? → Ada Lovelace
 teka-0144 [Namnet säger allt] Vilket plagg har fått sitt namn efter skotten Charles Macintosh, som 1823 gjorde vattentätt tyg? → Regnrocken
 teka-0147 [Namnet säger allt] Vad har bubbelbadet jacuzzi fått sitt namn efter? → Sin uppfinnare
 tekb-0008 [Namnets ursprung] Vad har Apples dator Macintosh fått sitt namn efter? → En äppelsort
+* tekc-0097 [Naturmaterial] Vad är naturkork tillverkat av? → Korkekens bark
+* tekc-0204 [Naturmaterial] Vad kallas processen där djurhud omvandlas till läder? → Garvning
+* tekd-0040 [Neuronnät] Vem uppfann perceptronen, en tidig modell för artificiella neuronnät, år 1958? → Frank Rosenblatt
+* tekd-0182 [Neuronnät] Vilket organ försöker artificiella neuronnät efterlikna funktionen hos? → Hjärnan
+* tekd-0183 [Neuronnät] Vad kännetecknar djupinlärning inom artificiell intelligens? → Neurala nätverk med flera lager
+* tekd-0037 [Nobel och AI] Vilket Nobelpris gick 2024 till utvecklingen av AI-modellen AlphaFold? → Nobelpriset i kemi
+* tekd-0038 [Nobel och AI] Vilket Nobelpris tilldelades AI-pionjären Geoffrey Hinton år 2024? → Fysik
 teka-0195 [Nordisk design] Vilket finländskt företag hade fram till år 2010 sålt över en miljard saxar med orangefärgade handtag? → Fiskars
+* tekd-0221 [Nordisk industri] Tillverkningen av vilken metall har gjort Island till ett europeiskt centrum tack vare billig energi? → Aluminium
 tekb-0021 [Nordisk webb] I vilket land utvecklades webbläsaren Opera? → Norge
+* tekd-0173 [Nordiska gruvor] Vilken metall bröts och smältes i den norska bergsstaden Røros från 1644? → Koppar
+* tekd-0208 [Nordiska gruvor] Vilken metall bröts i gruvorna kring norska Kongsberg från 1623? → Silver
+* tekd-0117 [Nordiska uppfinnare] Vad uppfann den norskfödde Ole Evinrude, som grundade sitt företag i Milwaukee 1910? → Utombordsmotorn
+* tekd-0118 [Nordiska uppfinnare] Vilken apparat räknas Valdemar Poulsens telegrafon från 1898 som den viktigaste föregångaren till? → Bandspelaren
 teka-0125 [Nordiska uppfinningar] Vilket köksredskap uppfann den norske möbelsnickaren Thor Bjørklund 1925? → Osthyveln
 teka-0224 [Nordiska uppfinningar] Vilken produkt är danska Danfoss mest känt för, uppfunnen av grundaren Mads Clausen? → Termostatventilen till element
 tekb-0111 [Norska tunnlar] I vilket land ligger Lærdalstunneln, den 24,5 kilometer långa vägtunneln från år 2000? → Norge
+* tekd-0077 [Nästa revolution] Vad präglade, tillsammans med förbränningsmotorn och stålet, den andra industriella revolutionen? → Elektriciteten
 tekb-0129 [Nätbedrägerier] Vad kallas bedrägeriförsöken där falska mejl ska lura av mottagaren lösenord och kortuppgifter? → Nätfiske
 tekb-0015 [Nätets fäder] Vem räknas tillsammans med Bob Kahn som en av internets skapare? → Vint Cerf
 sam-0036 [Nätets historia] Vad hette den allra första videon som laddades upp på Youtube 2005? → Me at the zoo
@@ -289,16 +571,35 @@ teka-0033 [Nål och tråd] Vem patenterade säkerhetsnålen år 1849? → Walter
 teka-0034 [Nål och tråd] Vilket yrke hade fransmannen Barthélemy Thimonnier, som 1830 fick patent på en symaskin? → Skräddare
 teka-0035 [Nål och tråd] Vilken uppfinnare tillägnades Beatles-filmen Help! som den som 1846 uppfann symaskinen? → Elias Howe
 teka-0036 [Nål och tråd] Var startade symaskinstillverkningen i Sverige år 1872? → Vid Husqvarna vapenfabrik
-teka-0223 [Nål och tråd] Var sitter ögat på en symaskinsnål, enligt den princip som Elias Howe använde? → Vid spetsen
+teka-0223 [Nål och tråd] Var sitter ögat på en symaskinsnål? → Vid spetsen
 tekb-0056 [Nödsignaler] Vilken äldre nödsignal ersattes av SOS år 1908? → CQD
 teka-0148 [Nöjesfältet] I vilken stad byggdes världens första moderna pariserhjul till världsutställningen 1893? → Chicago
 teka-0226 [Omöjliga maskiner] Vad är en Rube Goldberg-maskin? → En onödigt omständlig manick för en enkel uppgift
 teka-0227 [Omöjliga maskiner] Vilken dansk tecknare ritade, liksom Rube Goldberg, onödigt omständliga maskiner? → Storm P.
 tekb-0051 [Operativsystem] Vilket äldre operativsystem drev namnet Unix med? → Multics
-tekb-0053 [Operativsystem] Vad hette operativsystemet som Microsoft köpte och gjorde om till MS-DOS? → QDOS
+tekb-0053 [Operativsystem] Vad hette det operativsystem som Microsoft köpte och gjorde om till sitt eget? → QDOS
 tekb-0229 [Operativsystem] Vad heter Apples operativsystem för Mac-datorer? → macOS
 teka-0118 [Optik] Vad sitter i båda ändarna av ett enkelt periskop? → Snedställda speglar
+* tekc-0215 [Optik] Vad anger den första siffran i en kikarbeteckning som 8 × 42? → Förstoringen
+* tekd-0042 [Ordens ursprung] Vad betyder det grekiska ord som gett namn åt cybernetiken? → Rorsman
+* tekd-0216 [Ordens ursprung] Vilket latinskt ord, med betydelsen klokhet, är ytterst ursprunget till ordet ingenjör? → Ingenium
+* tekd-0217 [Ordens ursprung] Vad avsåg ordet patent ursprungligen, långt före det moderna patentväsendet? → Öppna brev och kungörelser
+* tekd-0218 [Ordens ursprung] Vad betyder latinets industria, som gett oss ordet industri? → Flit
+* tekc-0149 [Papper] Från vilka träd får man de längsta pappersfibrerna? → Barrträd
+* tekc-0150 [Papper] Hur länge ska svenskt godkänt arkivpapper minst hålla? → 100 år
+* tekc-0218 [Papper] Vad tillverkas papper av? → Växtfibrer
+* tekd-0140 [Papperets historia] Vilken var pappersbrukens viktigaste råvara fram till mitten av 1800-talet? → Lump
 tekb-0114 [Partikeljakt] Ungefär hur lång är tunneln där protonerna accelereras i Cerns Large Hadron Collider? → 27 kilometer
+* tekd-0095 [Patent] Vilken svensk myndighet vänder man sig till för att söka patent på en uppfinning? → Patent- och registreringsverket
+* tekd-0096 [Patent] Vad kallas kravet att en uppfinning ska skilja sig väsentligt från känd teknik för att kunna patenteras? → Uppfinningshöjd
+* tekd-0097 [Patent] I vilken stad har FN-organet WIPO, som arbetar med immateriella rättigheter, sitt säte? → Genève
+* tekd-0138 [Patent] Vilket krav måste en uppfinning bland annat uppfylla för att kunna få patent? → Den måste vara ny
+* tekd-0139 [Patent] Vad offentliggörs när ett patent beviljas? → Hur uppfinningen fungerar
+* tekd-0214 [Patent i Europa] I vilken stad träffades den europeiska patentkonventionen år 1973? → München
+* tekd-0093 [Patentens historia] Vilken stat fick 1474 den första lagstadgade patentordningen i Europa? → Republiken Venedig
+* tekd-0094 [Patentens historia] Vilken blivande president satt i USA:s första patentnämnd år 1790? → Thomas Jefferson
+* tekd-0215 [Patentens historia] Vilket ämbetsverk beviljade tidigare patenten i Sverige, före dagens patentmyndighet? → Kommerskollegium
+* tekd-0149 [Patentkrig] Vad kallas nedsättande den som driver patent aggressivt utan avsikt att själv tillverka uppfinningen? → Patenttroll
 tekb-0230 [Peka och svep] Vad kallas en bildskärm som också fungerar som inenhet när man rör vid den? → Pekskärm
 teka-0122 [Pengar ur väggen] I vilken stad installerades världens första uttagsautomat år 1967? → London
 teka-0123 [Pengar ur väggen] I vilken svensk stad kom Sveriges första uttagsautomat av modern typ i juli 1967? → Uppsala
@@ -307,23 +608,39 @@ teka-0071 [Pennan] I vilket land upptäcktes 1564 den grafit som de första blye
 teka-0199 [Pennan] Vad är de flesta radergummin tillverkade av i dag? → Plast
 teka-0200 [Pennan] Vad är spetsen i en tuschpenna oftast gjord av? → Filt
 tekb-0009 [Persondatorn] Vilket år presenterade IBM sin första persondator, IBM PC? → 1981
+* tekd-0041 [Pionjärer] Vilket slags mikroskop är AI-pionjären Marvin Minsky upphovsman till? → Konfokalmikroskopet
+* tekc-0098 [Plast] Vad kallas plaster som inte kan smältas om utan att strukturen förstörs? → Härdplaster
+* tekc-0108 [Plast] Vilket är det vanligaste materialet i skrov till fritidsbåtar? → Glasfiberarmerad plast
+* tekc-0109 [Plast] Vad står förkortningen PVC för? → Polyvinylklorid
+* tekc-0147 [Plast] Vad betyder grekiskans plastikos, som gett plasten dess namn? → Formbar
+* tekc-0148 [Plast] Vad kallas de små molekyler som binds ihop till plastens långa polymerkedjor? → Monomerer
+* tekc-0209 [Plast] Vilken sportutrustning görs av glasfiber på grund av materialets styvhet? → Innebandyklubbor
 teka-0146 [Plast i köket] Hur säljs plastburkarna från Tupperware traditionellt? → Vid demonstrationer hemma hos en värd
 teka-0085 [Plastens tid] Vilket material räknas som den första plasten som framställdes i industriell skala? → Bakelit
 teka-0086 [Plastens tid] På vilket företag arbetade Wallace Carothers när han tog fram nylon 1935? → DuPont
 teka-0087 [Plastens tid] Vad såldes för första gången den 15 maj 1940, den så kallade N-day? → Nylonstrumpor
-teka-0088 [Plastens tid] Vem upptäckte teflon av misstag år 1938? → Roy Plunkett
+teka-0088 [Plastens tid] Vem upptäckte av misstag år 1938 det non-stick-ämne som används i stekpannor? → Roy Plunkett
 teka-0100 [Porslin och keramik] Vilken lera skiljer porslin från andra keramiska material? → Kaolin
 tekb-0198 [Post på nätet] Vad står e:et för i ordet e-post? → Elektronisk
+* tekd-0100 [Prata med datorn] Vad kallas datorprogram som kan föra textbaserade samtal med människor? → Chattbotar
 tekb-0120 [Prata med en AI] Vilket år lanserades chattroboten ChatGPT? → 2022
 sam-0044 [Prickar och streck] Mellan vilka städer sände Samuel Morse sitt första telegram 1844? → Washington och Baltimore
+* tekd-0153 [Produktutveckling] Vad kallas en första testmodell som tas fram när man utvecklar en ny produkt? → Prototyp
 tekb-0036 [Programspråk] I vilket land togs det objektorienterade programspråket Simula fram på 1960-talet? → Norge
+* tekd-0185 [Programvarans pionjär] Vilken amerikansk datavetare ledde utvecklingen av flygprogramvaran till Apolloprogrammets styrdator? → Margaret Hamilton
+* tekd-0024 [Projektplanering] Inom vilket område används Gantt-schemat, uppkallat efter amerikanen Henry Gantt? → Projektledning
 teka-0080 [På armen] Åt vem tillverkade urmakaren Breguet det första armbandsuret år 1810? → Napoleons syster
 teka-0081 [På armen] Under vilket krig blev armbandsuret populärt bland officerare i skyttegravarna? → Första världskriget
 teka-0082 [På armen] Vilken figur prydde det första armbandsuret för barn, som tillverkades 1933? → Musse Pigg
 teka-0083 [På armen] Vad spänner fjädern i ett automatiskt mekaniskt armbandsur? → En vikt som rör sig med armen
 teka-0217 [På armen] Vad kallas en klocka som också har stoppursfunktion? → Kronograf
 teka-0229 [På armen] Vilket år var det premiär för digitala armbandsur? → 1972
-teka-0068 [På kontoret] Vem fick patent på den kopieringsteknik som företaget Xerox byggde sina kopiatorer på? → Chester Carlson
+* tekd-0198 [På bygget] Vilken krantyp, fixerad vid marken, ger oftast bäst kombination av lastförmåga och lyfthöjd? → Tornkranen
+* tekd-0154 [På grekiska] Vad betyder grekiskans automatos, som gett ordet automation? → På egen hand
+* tekd-0020 [På japanska] Vad betyder det japanska ordet kaizen, ett begrepp från Toyotas produktionssystem? → Förbättring
+* tekd-0022 [På japanska] Vad betyder det japanska ordet kanban bokstavligen? → Teckentavla
+* tekd-0165 [På jobbet] Vad kallas uret som används på arbetsplatser för att registrera när de anställda börjar och slutar? → Stämpelur
+teka-0068 [På kontoret] Vem fick patent på den torra kopieringstekniken som de första kopiatorerna byggde på? → Chester Carlson
 teka-0069 [På kontoret] Vilken nationalitet hade Johan Vaaler, som ofta felaktigt utpekas som gemets skapare? → Norsk
 teka-0183 [På kontoret] Vilket företagsnamn används på engelska som ett vardagsord för en fotokopia? → Xerox
 teka-0202 [På kontoret] Hur många gafflar har en gaffelpärm med det svenska triosystemet? → Fyra
@@ -333,6 +650,7 @@ teka-0127 [På landet] I vilket köksredskap lekte bonden Joseph Glidden med st�
 teka-0129 [På landet] Vad skapade den engelske jordbrukspionjären Jethro Tull år 1701? → En såmaskin
 teka-0213 [På landet] Vilka tre moment utför en skördetröska? → Skördar, tröskar och rensar
 teka-0220 [På landet] Vilken sorts maskin konstruerade Cyrus McCormick från 1831 och tog patent på 1834? → En skördemaskin
+* tekd-0081 [På latin] Vad betyder latinets manu facere, som gett ordet manufaktur? → Tillverka för hand
 tekb-0016 [På nätet] Vilket system översätter domännamn som example.com till IP-adresser? → DNS
 tekb-0187 [På nätet] Vilka två engelska ord har bildat ordet blogg? → Web och log
 tekb-0209 [På radion] Vad står FM för i FM-radio? → Frekvensmodulering
@@ -344,11 +662,38 @@ tekb-0247 [Radions historia] Vad hette Sveriges Radio mellan 1925 och 1957? → 
 sam-0045 [Radiovågor] Vilken italiensk radiopionjär fick Nobelpriset i fysik 1909? → Guglielmo Marconi
 tekb-0160 [Radiovågor] Vad uppfann den amerikanske elektroingenjören Edwin Armstrong? → FM-radion
 tekb-0161 [Radiovågor] Vilket instrument spelades i den första radiosändningen med röst och musik, julafton 1906? → Fiol
+* tekd-0048 [Raketteknik] Var används principen i Gustaf de Lavals munstycke från omkring 1890 fortfarande i dag? → I raketmotorer
 teka-0176 [Regn och sol] Vilka fick använda paraplyer och parasoller hos forntidens egyptier, kineser och indier? → Furstar och högt uppsatta
 teka-0028 [Rent hus] Vilken brittisk ingenjör uppfann den första motordrivna dammsugaren? → Hubert Cecil Booth
 teka-0095 [Renässansgeni] Vems spegelvänt skrivna anteckningsböcker innehöll skisser av flygmaskiner, en dykardräkt och en stridsvagn? → Leonardo da Vinci
 tekb-0219 [Ring ring] Vad ersattes fingerskivan på fasta telefoner alltmer av fram till 1990-talet? → Knappar
+* tekd-0195 [Ritbordet] Vad står förkortningen CAD för, när konstruktioner ritas med datorprogram? → Computer-aided design
 teka-0225 [Robotar] Vad betyder det slaviska ordet robota, som gett roboten dess namn? → Arbete
+* tekd-0134 [Robotar] Vad kallas läran om robotar och mekaniska automatiserade anordningar? → Robotik
+* tekd-0164 [Robotar i Västerås] Vilket företag tillverkar industrirobotar i Västerås? → ABB
+* tekd-0032 [Robotar i dikten] Vem anlitas för att bygga mekaniska slåttermän i Selma Lagerlöfs dikt Slåtterkarlarna på Ekolsund? → Christopher Polhem
+* tekd-0108 [Robotar i fabriken] Vilken industri var den stora användaren av de första industrirobotarna? → Bilindustrin
+* tekd-0109 [Robotar i fabriken] Vilken arbetsprocess nämns ofta som typexempel på vad industrirobotar utför i tillverkningen? → Svetsning
+* tekd-0047 [Robotar i hemmet] Vilket företag var först med att producera en robotdammsugare för den kommersiella marknaden? → Electrolux
+* tekd-0136 [Robotar i hemmet] Vilket företag tillverkar robotdammsugaren Roomba? → iRobot
+* tekd-0135 [Robotar i trädgården] Vad hindrar en robotgräsklippare från att köra utanför gräsmattan? → En begränsningskabel
+* tekd-0102 [Robotar och känslor] Vad kallas fenomenet att nästan, men inte helt, människolika robotar väcker obehag? → Kusliga dalen
+* tekd-0123 [Robotar och lagar] Vilket land gav 2017 roboten Sophia medborgarskap? → Saudiarabien
+* tekd-0233 [Robotar och lagar] Vilken filmstjärna var en av förebilderna för roboten Sophias utseende? → Audrey Hepburn
+* tekd-0156 [Robotbilar] Vilken nivå på SAE:s skala innebär att ett självkörande fordon är helt autonomt? → Nivå 5
+* tekd-0046 [Robotdjur] Vilket djur liknar Boston Dynamics fyrbenta robot Spot? → En hund
+* tekd-0124 [Robotdjur] Vilket företag tillverkade robothunden AIBO, som lanserades 1999? → Sony
+* tekd-0207 [Robotdjur] Vilket djur är förebilden för den japanska terapiroboten Paro? → Grönlandssäl
+* tekd-0200 [Robotens delar] Vad kallas den rörliga armen i ett robotsystem, det man oftast kallar själva roboten? → Manipulator
+* tekd-0029 [Robotens historia] Vad föreställer den äldsta bevarade robotritningen, gjord av Leonardo da Vinci? → En riddare
+* tekd-0030 [Robotens historia] I vilket företags fabrik togs Unimate, den första industriroboten, i drift 1961? → General Motors
+* tekd-0231 [Robotens historia] Vilken sökalgoritm, viktig för vägplanering, blev ett av resultaten från robotprojektet Shakey? → A*
+* tekd-0237 [Robotens historia] Vilket företag byggde roboten Elektro, som visades på världsutställningen i New York 1939? → Westinghouse
+* tekd-0238 [Robotens historia] Vilket begrepp bildade namnet Unimation, företaget bakom den första industriroboten? → Universal automation
+* tekd-0201 [Robotens rörelser] Hur många frihetsgrader behöver en industrirobot för att kunna utföra alla rörelser? → Sex
+* tekd-0193 [Robotsport] I vilken sport ska ett robotlag enligt projektet RoboCup en dag slå de mänskliga världsmästarna? → Fotboll
+* tekd-0105 [Robottyper] Vad kallas en robot vars kropp är byggd för att likna människans, med huvud, armar och ben? → Humanoid robot
+* tekd-0211 [Robottävlingar] Vilken gren, uppkallad efter en japansk brottningsform, tävlar autonoma robotar i på Robot-SM? → Sumobrottning
 tekb-0169 [Romersk ingenjörskonst] Vad kallas en vattenledning som leds över dalar på bågar, som romarna byggde? → Akvedukt
 teka-0102 [Romersk teknik] Vilket byggmaterial kallade romarna opus caementicium? → Betong
 teka-0103 [Romersk teknik] Vilket material från trakten kring Pozzuoli blandade romarna i sin betong? → Vulkanaska
@@ -356,8 +701,11 @@ teka-0241 [Romersk teknik] Vilken metall användes till vattenledningar i hushå
 sam-0046 [Rutan] Vilken skotsk uppfinnare får ofta äran för att ha uppfunnit televisionen? → John Logie Baird
 sam-0050 [Rutor och prickar] I vilket land utvecklades QR-koden 1994? → Japan
 tekb-0178 [Räknemaskiner] Vilken fransk tänkare byggde pascalinen, den första räknemaskinen som såldes? → Blaise Pascal
+* tekd-0061 [Räknemaskiner] Vilka svenskar byggde 1843 en fungerande räknemaskin med tryckenhet efter Babbages idéer? → Georg och Edvard Scheutz
+* tekd-0062 [Räknemaskiner] I vilken stad grundade svensken Willgodt Odhner sin räknemaskinsfabrik 1876? → Sankt Petersburg
 teka-0141 [Rätt riktning] Vad flöt den magnetiska järnbiten på i de enkla kompasser som fanns i Europa på 1100-talet? → Ett halmstrå
 teka-0230 [Råvaror] Vilken är den huvudsakliga råvaran när man tillverkar plast? → Råolja
+* tekd-0070 [Råvaror] Vilken råvara importerade den brittiska textilindustrin från slavplantager i Amerika? → Bomull
 tekb-0153 [Rör och transistorer] I vilken utrustning används elektronrör fortfarande i konkurrens med halvledare? → Gitarrförstärkare
 tekb-0183 [Rör och transistorer] Vilken komponent ersatte elektronröret i de flesta apparater vid mitten av 1900-talet? → Transistorn
 tekb-0232 [Samtal över nätet] Vad kallas röstsamtal som skickas i datapaket via internetprotokollet? → IP-telefoni
@@ -367,21 +715,41 @@ tekb-0148 [Skadlig kod] Vad hette den första internetmasken, som släpptes lös
 tekb-0149 [Skadlig kod] Vilket datorvirus med en falsk kärleksförklaring spreds våren 2000? → ILOVEYOU
 tekb-0150 [Skadlig kod] Vilka maskiner i Natanz fick kortare livslängd av datormasken Stuxnet? → Centrifuger
 tekb-0151 [Skadlig kod] Vilket år slog utpressningsprogrammet WannaCry till mot datorer i 150 länder? → 2017
+* tekd-0157 [Skapande AI] Vad kallas AI som kan skapa nya texter, bilder och videor utifrån instruktioner? → Generativ AI
+* tekc-0084 [Skivmaterial] Vad är en spånskiva gjord av? → Kutterspån och lim
+* tekc-0085 [Skivmaterial] Vad står förkortningen MDF för, som i MDF-skiva? → Medium Density Fibreboard
+* tekc-0207 [Skivmaterial] Vilket slags trä tillverkas MDF-skivor av? → Barrträ
 tekb-0195 [Skivor] Vad står förkortningen dvd för? → Digital versatile disc
+* tekd-0141 [Skogsindustrin] Vilken råvara använder massa- och pappersindustrin för att tillverka pappersmassa? → Ved
 teka-0065 [Skrivmaskinen] Vem tog 1868 patent på den skrivmaskin som räknas som den första moderna, med QWERTY-tangenter? → Christopher Latham Sholes
 teka-0066 [Skrivmaskinen] Varför placerade Sholes vanliga bokstavspar, som t och h, isär på sitt tangentbord? → Så att typarmarna inte skulle fastna
 teka-0067 [Skrivmaskinen] Vilket yrke hade dansken Rasmus Malling-Hansen, som 1865 uppfann skrivkulan? → Präst
 teka-0207 [Skrivmaterial] Vad är pergament gjort av? → Djurhud
 teka-0208 [Skrivmaterial] Varför började man enligt traditionen tillverka pergament i staden Pergamon? → Egyptierna slutade sälja papyrus
+* tekd-0010 [Skruvar och gängor] Vilken engelsk ingenjör lanserade 1841 ett enhetligt system för skruvgängor som blev industristandard? → Joseph Whitworth
+* tekc-0030 [Skruvar och spik] Vilken form har försänkningen i huvudet på en torxskruv? → Stjärnformig med sex uddar
+* tekc-0031 [Skruvar och spik] Vilket engelskt ord anspelar skruvsystemet Torx namn på? → Torque
+* tekc-0035 [Skruvar och spik] Vad kallas den träplugg som förr användes i stället för spik vid timring och båtbygge? → Dymling
+* tekc-0091 [Skruvar och spik] Hur många sidor har en vanlig mutter utvändigt? → Sex
+* tekc-0092 [Skruvar och spik] Vad kallas en mutter som är gjord för att dras åt med fingrarna? → Vingmutter
+* tekc-0176 [Skruvar och spik] Åt vilket håll vrider man en vanlig skruv för att dra åt den? → Medurs
 tekb-0213 [Skydda datorn] Vad kallas skyddet som ska avvärja dataintrång genom att kontrollera nätverkstrafiken? → Brandvägg
 tekb-0214 [Skydda datorn] Vad kallas program som utan lov samlar in information om användaren och skickar den vidare? → Spionprogram
 tekb-0238 [Skärmar] Vad står O:et för i skärmtekniken OLED? → Organisk
 teka-0038 [Skål!] Vem fick 1892 patent på kapsylen för ölflaskor? → William Painter
+* tekd-0194 [Smedernas stad] I vilken stad anlades på 1650-talet den finsmidesmanufaktur som i dag kallas Rademachersmedjorna? → Eskilstuna
 tekb-0028 [Smulor i datorn] Vad kallas de små datapaket som webbplatser sparar i besökarens webbläsare? → Kakor
 tekb-0022 [Små bilder] I vilket land lanserades emojier för mobiltelefoner 1999? → Japan
+* tekd-0186 [Småländsk företagsamhet] Vilken småländsk bygd har gett namn åt en särskild anda av flit och småföretagande? → Gnosjö
 tekb-0072 [Snabbare mobilnät] I vilka två städer öppnade Telia Sonera världens första kommersiella 4G-nät 2009? → Oslo och Stockholm
 tekb-0073 [Snabbare mobilnät] Vilket år togs de första 5G-näten i kommersiell drift? → 2019
 tekb-0024 [Snabbt på nätet] Vem skapade 1995 den allra första wikin? → Ward Cunningham
+* tekc-0036 [Snickarboden] Vad kallas en kofot också? → Bräckjärn
+* tekc-0093 [Snickarboden] Vilket verktyg sitter ofta på arbetsbänken och håller fast ett arbetsstycke medan man bearbetar det? → Skruvstycke
+* tekc-0117 [Snickarboden] Vad kallas medlet som används vid lödning för att förhindra oxidering och få lodet att flyta? → Fluss
+* tekc-0129 [Snickarboden] Vad gäller för kornen på ett slippapper? → Större korn ger grövre slipning
+* tekc-0130 [Snickarboden] Vilka mineral är det som kallas sand i riktigt sandpapper? → Kvarts eller flinta
+* tekc-0131 [Snickarboden] Vilket verktyg använder man för att dra åt till exempel bultarna i bilens topplock exakt lagom hårt? → Momentnyckel
 teka-0186 [Snickeriet] Vilket verktyg använder snickaren för att skära bort det yttersta lagret av en träbit och jämna till ytan? → Hyvel
 teka-0187 [Snickeriet] Varför var den första moderna tumstocken från 1883 graderad i både tum och centimeter? → Den kom under övergången till metersystemet
 teka-0218 [Snickeriet] Hur ligger de tunna träskikten, fanéren, i en plywoodskiva? → Korsvis
@@ -389,25 +757,58 @@ teka-0231 [Snickeriet] Vilken form har en vinkelhake? → En rätvinklig triange
 tekb-0025 [Sociala medier] På vilken tjänst fick hashtaggar sitt stora genomslag efter att de infördes 2007? → Twitter
 tekb-0249 [Solel] Vad kallas apparaten som gör om solcellernas likström till elnätets växelström? → Växelriktare
 tekb-0088 [Solkraft] Var användes solceller först, när tekniken ännu var mycket dyr? → I rymden
-teka-0180 [Sprängstoff] Vad fick Alfred Nobel svenskt patent på 1864, tre år före dynamiten? → Tändhatten
+* tekd-0003 [Spinnmaskiner] Vems spinnmaskin kombinerade Samuel Crompton med spinning jenny när han konstruerade sin mule jenny? → Richard Arkwright
+* tekc-0168 [Spis och ugn] Vad heter apparaten över spisen som suger ut matos? → Köksfläkt
+* tekc-0199 [Spis och ugn] Vad kallas en enkel eldstad för matlagning gjord av ett oljefat eller en stubbe? → Luffarspis
+* tekc-0210 [Spis och ugn] Varför bör tallrikar med guld- eller silverkant inte värmas i mikrovågsugnen? → Dekoren kan missfärgas eller försvinna
+* tekc-0232 [Spis och ugn] Vilken fördel har en gasspis jämfört med en elspis? → Värmen ändras direkt när man vrider på reglaget
+* tekd-0058 [Sprängkraft] Vilket ämne suger upp nitroglycerinet i Alfred Nobels ursprungliga dynamit? → Kiselgur
+teka-0180 [Sprängstoff] Vad fick Alfred Nobel svenskt patent på 1864? → Tändhatten
 teka-0105 [Starka fibrer] Vad skulle kevlar ursprungligen användas till när det uppfanns 1965? → Däck
 tekb-0054 [Startljudet] Vilken musiker skapade ljudet som spelades när Windows 95 startade? → Brian Eno
+* tekc-0059 [Stickkontakter] Vad fick Philip Labre idén till 1928, när en katt hade dragit ur kontakten till en fläkt? → Ett jordstift i stickkontakten
+* tekc-0060 [Stickkontakter] Vad kallas ett kontaktdon med hål, hylsor, som ett vägguttag? → Honkontaktdon
 tekb-0068 [Stjärna och uppfinnare] Vilken Hollywoodstjärna fick 1942 patent på ett system för automatiskt frekvensbyte? → Hedy Lamarr
 tekb-0192 [Stockholms broar] Över vilken ö passerar Västerbron mellan Södermalm och Kungsholmen? → Långholmen
+* tekd-0028 [Stora bygget] Vilket kanalbygge ledde Ferdinand de Lesseps från 1879, ett projekt som gick i konkurs? → Panamakanalen
+* tekd-0213 [Stora bygget] Vilka sjukdomar plågade särskilt arbetarna vid bygget av Panamakanalen? → Malaria och gula febern
 tekb-0082 [Stora dammar] Vid vilken flod ligger De tre ravinernas damm i Kina? → Yangtze
 tekb-0083 [Stora dammar] Vilken flod dämmer Hooverdammen upp? → Coloradofloden
 tekb-0236 [Stora dammar] Vilken flod dämmer Assuandammen i Egypten upp? → Nilen
 tekb-0188 [Stora tal] Vilket tal står prefixet tera för, som i terabyte? → En biljon
+* tekd-0166 [Stort och billigt] Vad kallas de lägre styckkostnader som uppstår när man producerar i stor skala? → Stordriftsfördelar
+* tekc-0041 [Strykning] Vad var de strykjärn som nämns i Kina redan på 300-talet fyllda med? → Glödande träkol
+* tekc-0042 [Strykning] Vilket år kom ångstrykjärnet, två år efter termostatstrykjärnet? → 1926
+* tekc-0043 [Strykning] I vilken sörmländsk ort finns ett museum helt ägnat åt strykjärn? → Malmköping
+* tekc-0017 [Ström i fickan] Vad anger de två första siffrorna i knappcellsbeteckningen CR2025? → Diametern
+* tekc-0018 [Ström i fickan] Hur aktiveras en zink-luft-knappcell till en hörapparat? → Man drar bort en plastfilm
+* tekc-0019 [Ström i fickan] Vilken spänning har ett vanligt torrbatteri med en enda cell, som ett AA-batteri? → Cirka 1,5 volt
+* tekc-0223 [Ström i fickan] Vad är en powerbank? → Ett bärbart batteripack för att ladda till exempel mobiler
+* tekc-0226 [Ström i fickan] Vilken är den vanligaste storleken på alkaliska batterier, som sitter i bland annat ficklampor? → AA
+* tekc-0227 [Ström i fickan] Vilken sorts batteri är vanligast som startbatteri i bilar med förbränningsmotor? → Blybatteri
 tekb-0224 [Ström och spänning] Vilken komponent omvandlar elektrisk energi mellan olika spänningsnivåer genom induktion? → Transformator
 tekb-0225 [Ström och spänning] Vad kallas kopplingen av dioder som omvandlar växelström till likström? → Likriktare
+* tekd-0196 [Strömkriget] Vid vilka vattenfall låg kraftverket som från 1896 försåg staden Buffalo med växelström? → Niagarafallen
 tekb-0093 [Strömmens pionjärer] Vem konstruerade den första växelströmsmotorn 1882? → Nikola Tesla
 tekb-0094 [Strömmens pionjärer] Var invigdes 1893 världens första kommersiella kraftöverföring med växelström? → Hällsjön
+* tekc-0165 [Städning] Var hamnar dammet i en vanlig dammsugare? → I en dammsugarpåse
+* tekc-0170 [Städning] I vilket land utvecklades högtryckstvättarna under 1930-talet? → USA
+* tekc-0197 [Städning] Vad gör en modern robotdammsugare när den behöver laddas? → Åker själv till laddningsstationen
 teka-0091 [Stål och järn] Vilken metall gör rostfritt stål motståndskraftigt mot rost? → Krom
 teka-0092 [Stål och järn] I vilken engelsk stad uppfanns rostfritt stål 1912? → Sheffield
 teka-0093 [Stål och järn] Vad framställde man med den metod som engelsmannen Henry Bessemer utvecklade 1856? → Stål
 teka-0094 [Stål och järn] Vilken svensk köpte Bessemers patent och provade metoden vid Edskens masugn 1857? → Göran Fredrik Göransson
 teka-0251 [Stål och järn] Vad kallas den höga schaktugn där järnmalm reduceras till råjärn? → Masugn
+* tekd-0120 [Stålbaroner] Till vilket nybildat bolag sålde Andrew Carnegie sitt stålimperium år 1901? → U.S. Steel
+* tekd-0008 [Stålets historia] Vilket yrke hade Benjamin Huntsman, som omkring 1740 utvecklade degelstålet? → Urmakare
+* tekd-0009 [Stålets historia] Vilken sorts järnmalm blev användbar för ståltillverkning tack vare Thomasprocessen från 1878? → Fosforrik malm
+* tekd-0202 [Stålets historia] Vad blåser man genom det smälta järnet i Bessemermetoden för att bränna bort kolet? → Luft
+* tekd-0119 [Stålstäder] Vilken amerikansk stad kallas ibland Stålstaden? → Pittsburgh
+* tekd-0005 [Störst i Storbritannien] Vilken ingenjör kom tvåa efter Winston Churchill när BBC:s tittare 2002 röstade om den störste britten? → Isambard Kingdom Brunel
 tekb-0144 [Surfplattan] Vilket år presenterade Apple den första Ipaden? → 2010
+* tekd-0078 [Svensk export] Vilka tre produkter dominerade svensk export under den andra industriella revolutionen? → Havre, trä och järn
+* tekd-0130 [Svensk export] Vilken vara gick om kopparen som Sveriges viktigaste exportvara under 1600-talets senare hälft? → Stångjärn
+* tekd-0243 [Svensk industri] Vilket år fick Sverige sin första aktiebolagslag, en viktig förutsättning för industrins genombrott? → 1848
 tekb-0040 [Svensk kod] Vilket svenskt telebolag utvecklade programspråket Erlang? → Ericsson
 tekb-0078 [Svensk kärnkraft] Vilket kärnkraftverk vid Öresund hade sina två reaktorer i drift fram till 1999 och 2005? → Barsebäck
 tekb-0079 [Svensk kärnkraft] Nära vilken stad ligger kärnkraftverket Ringhals? → Varberg
@@ -424,9 +825,13 @@ tekb-0244 [Svenska broar] I vilken stad ligger hängbron Älvsborgsbron från 19
 tekb-0133 [Svenska datorer] Vilket svenskt företag sålde datorn ABC 80 från 1978? → Luxor
 tekb-0134 [Svenska datorer] Vad hette reformen som lät anställda i Sverige hyra en dator skattefritt via arbetsgivaren? → Hem-PC-reformen
 tekb-0146 [Svenska datorer] Vad hette Sveriges första dator, byggd av telefonreläer och klar 1950? → BARK
-teka-0247 [Svenska kameror] I vilken stad grundade Victor Hasselblad sitt kameraföretag år 1948? → Göteborg
+teka-0247 [Svenska kameror] I vilken stad grundade en svensk fotograf och köpman ett kameraföretag år 1948? → Göteborg
+* tekd-0203 [Svenska masugnar] Vilket bränsle användes i de flesta svenska masugnar fram till slutet av 1940-talet? → Träkol
 vet-0094 [Svenska pionjärer] Vilken gröda visade Eva Ekeblad på 1700-talet att man kunde göra mjöl och brännvin av? → Potatis
+* tekd-0031 [Svenska robotar] Vilket svenskt företag presenterade 1973 världens första helt elektriska mikrodatorstyrda industrirobot? → ASEA
 tekb-0112 [Svenska tunnlar] Genom vilken ås går den järnvägstunnel som invigdes 2015 efter 23 års bygge? → Hallandsåsen
+* tekd-0049 [Svenska uppfinnare] Vilken uppfinning av Fredrik Ljungström utsågs 1995 till en världshistorisk milstolpe av ASME? → Luftförvärmaren
+* tekd-0050 [Svenska uppfinnare] Vilken känd uppfinnare stöttade bröderna Ljungströms tidiga projekt Sveacykeln? → Alfred Nobel
 sam-0047 [Svenska uppfinningar] Vilken svensk stad blev världskänd för sina säkerhetständstickor? → Jönköping
 sam-0048 [Svenska uppfinningar] Vilket amerikanskt pansarfartyg i inbördeskriget konstruerades av svensken John Ericsson? → USS Monitor
 sam-0058 [Svenska uppfinningar] Vilket Lundaföretag byggde på läkaren Nils Alwalls konstgjorda njure för dialys? → Gambro
@@ -437,13 +842,17 @@ teka-0112 [Svenska uppfinningar] Vilken nobelpristagare uppfann den värmelagran
 teka-0113 [Svenska uppfinningar] Vem kallas ofta "den svenska mekanikens fader"? → Christopher Polhem
 teka-0249 [Svenska uppfinningar] Vilka fick 1767 i uppdrag att ta fram en mer vedsnål kakelugn? → Fabian Wrede och Carl Johan Cronstedt
 var-0027 [Svenska uppfinningar] Vilken svensk ingenjör utvecklade Volvos trepunktsbälte? → Nils Bohlin
-var-0028 [Svenska uppfinningar] Vilken av dessa uppfinningar gjorde nobelpristagaren Gustaf Dalén? → Solventilen
+var-0028 [Svenska uppfinningar] Vilken av dessa uppfinningar gjordes av en svensk nobelpristagare i fysik? → Solventilen
 var-0051 [Svenska uppfinningar] Vilket sprängämne uppfann Alfred Nobel på 1860-talet? → Dynamit
 var-0126 [Svenska uppfinningar] Vilken svensk fick 1892 patent på den skiftnyckel som används än i dag? → Johan Petter Johansson
 var-0127 [Svenska uppfinningar] Vilken vardagsuppfinning utvecklade svenskamerikanen Gideon Sundbäck? → Blixtlåset
 vet-0093 [Svenska uppfinningar] Vad uppfann KTH-studenterna Baltzar von Platen och Carl Munters 1922? → Absorptionskylskåpet
+* tekd-0023 [Svenska uttryck] Vad kallas produktionsfilosofin just-in-time ibland på svenska? → Lager på hjul
 teka-0107 [Svenska verktyg] Vilket verktyg patenterade Carl Richard Nyberg 1881, först kallat gasoljelödlampa? → Blåslampan
-teka-0139 [Svenska verktyg] Vilket verktyg uppfann Johan Petter Johansson år 1888? → Rörtången
+teka-0139 [Svenska verktyg] Vilket av dessa verktyg uppfanns av en svensk år 1888? → Rörtången
+* tekd-0174 [Svenskt kol] Kring vilken ort i nordvästra Skåne finns Sveriges mest kända stenkolsfyndighet? → Höganäs
+* tekd-0248 [Sveriges första lok] Vilken verkstad byggde Förstlingen, det första ånglok som byggdes och användes i Sverige? → Munktells mekaniska verkstad
+* tekd-0160 [Svetsningens historia] Vad uppfann sjömaskinisten Oscar Kjellberg när han sökte sätt att täta ångpannor? → En elektrisk svetsanordning
 teka-0243 [Sybehör] På vilket finger träs fingerborgen vid handsömnad? → Långfingret
 teka-0244 [Sybehör] Vad tillverkades synålar av innan de började göras av stål? → Trä eller ben
 teka-0051 [Säg cheese] Vilket år registrerade George Eastman varumärket Kodak och tog patent på sin rullfilmskamera? → 1888
@@ -455,24 +864,51 @@ teka-0025 [Så funkar det] Vad är huvudsyftet med vattenlåset i avloppet under
 teka-0029 [Så funkar det] Vad finns mellan termosflaskans dubbla väggar och hindrar värmen från att ledas bort? → Vakuum
 teka-0130 [Så funkar det] Vilka molekyler i maten är det främst som värms upp i en mikrovågsugn? → Vattenmolekyler
 teka-0132 [Så funkar det] Vilken del är det som blir varm när man lagar mat på en induktionshäll? → Kastrullen
+* tekc-0127 [Sågar] Vilken typ av såg har en rund, roterande sågklinga? → Cirkelsåg
+* tekc-0128 [Sågar] Vad består sågbladet i en bandsåg av? → Ett ändlöst stålband med tänder
+* tekc-0180 [Sågar] Vilken såg med tunt blad i en spännbåge används för att såga ut snäva kurvor, till exempel snickarglädje? → Lövsåg
+* tekc-0181 [Sågar] Vilket folk introducerade de första sågarna, gjorda av brons? → Egyptierna
+* tekd-0205 [Sågverk] Vad drev länge de flesta sågar i Sverige, innan 1800-talets ångsågar kom? → Vattenkraft
+* tekc-0102 [Taket] Vilka byggnader fick först taktegel i Norden, före 1100-talets slut? → Klosterbyggnader
+* tekc-0182 [Taket] Vad lade man under torven som undertak på traditionella torvtak? → Björknäver
+* tekc-0220 [Taket] Vad kallas rännan vid takfoten som samlar upp regnvattnet? → Hängränna
+* tekc-0221 [Taket] Vad kan regnvattnet från en hängränna ledas ned längs, i stället för ett stuprör? → En lodrätt upphängd kätting
+* tekd-0044 [Talande maskiner] Vad försökte Wolfgang von Kempelen, skaparen av schackturken, också efterlikna med en maskin? → Människans tal
+* tekc-0106 [Tejp och lim] Vilket yrke hade Horace Day, som tog fram den första tejpen 1845? → Kirurg
+* tekc-0107 [Tejp och lim] Vilket material används ofta för att täta fogar, eftersom det är mjukt innan det härdar och stöter bort vatten? → Silikon
+* tekc-0153 [Tejp och lim] Vilket slags lim är fast i rumstemperatur och smälts i en limpistol? → Smältlim
+* tekc-0242 [Tejp och lim] Av vilket material var den första genomskinliga tejpen, som Richard Drew på 3M tog fram 1930? → Cellofan
+* tekc-0243 [Tejp och lim] Vad betydde det i USA på 1920-talet att kalla någon ”Scotch”, vilket gav tejpen sitt namn? → Att personen var snål
 var-0163 [Teknik] Vem presenterade idén till World Wide Web vid forskningscentret Cern 1989? → Tim Berners-Lee
+* tekd-0114 [Teknikens museum] Vilket museum i München var förebild för Tekniska museet i Stockholm? → Deutsches Museum
+* tekd-0111 [Tekniska högskolor] Vad står förkortningen KTH för? → Kungliga Tekniska högskolan
+* tekd-0112 [Tekniska högskolor] Under vilket namn grundades KTH år 1827? → Teknologiska institutet
+* tekd-0113 [Tekniska högskolor] I vilken stad ligger Chalmers tekniska högskola, grundad 1829? → Göteborg
 tekb-0152 [Telefonens fader] Vilket yrke hade Alexander Graham Bell vid sidan av sina uppfinningar? → Dövlärare
 tekb-0063 [Telefonens fader?] Vilken italiensk-amerikansk uppfinnare konstruerade en telefon redan omkring 1849? → Antonio Meucci
+* tekd-0052 [Telefonens historia] Vad kombinerade Lars Magnus Ericssons mikrotelefon från 1885? → Mikrofon och hörtelefon
 tekb-0064 [Telefonistorna] I vilket område automatiserades Sveriges sista manuella telefonstation 1972? → Arjeplog
-tekb-0145 [Teoretiska datorer] Vad kallas den teoretiska beräkningsmodell som Alan Turing beskrev 1936? → Turingmaskin
+tekb-0145 [Teoretiska datorer] Vad kallas den teoretiska beräkningsmodell från 1936 som består av ett band och ett läs- och skrivhuvud? → Turingmaskin
 teka-0032 [Tepaus] Av vilket material var de små påsar som teimportören Thomas Sullivan skickade varuprover i 1908? → Silke
+* tekc-0096 [Textilier] Vilket varumärke för elastan har blivit ett vardagsord för töjbart tyg? → Lycra
+* tekc-0155 [Textilier] Vilket material är fleece nästan alltid tillverkat av? → Polyester
+* tekc-0156 [Textilier] Vilka förbrukade förpackningar kan malas ned, smältas och spinnas till fleece? → PET-flaskor
+* tekc-0246 [Textilier] Ungefär hur många gånger sin ursprungliga längd kan elastan tänjas? → Sex gånger
 teka-0019 [Textilrevolutionen] Vem uppfann spinnmaskinen spinning jenny år 1764? → James Hargreaves
 teka-0020 [Textilrevolutionen] Vilken uppfinning gjorde John Kay år 1733, så att vävare kunde arbeta mycket snabbare? → Den flygande skytteln
 teka-0021 [Textilrevolutionen] Vad styrde mönstret i den automatiska vävstol som fransmannen Joseph Marie Jacquard visade upp 1801? → Hålkort
 teka-0022 [Textilrevolutionen] Vilken råvara rensades från frön av den maskin som Eli Whitney patenterade 1793? → Bomull
 teka-0177 [Textilrevolutionen] Vad tillverkar man med en spinnrock? → Tråd
 teka-0245 [Textilrevolutionen] Vem uppfann den första stickmaskinen år 1589? → William Lee
+* tekd-0115 [Textilstaden] Vilken svensk stad stod år 1830 för 70 procent av landets klädestillverkning? → Norrköping
+* tekd-0187 [Textilstäder] Vilken svensk stad har smeknamnen textilstaden och knallestaden? → Borås
 tekb-0058 [Textmeddelanden] I vilket land skickades världens första sms år 1992? → England
+* tekd-0137 [Textrobotar] Vad kallas de AI-modeller som tränats på enorma mängder text och ligger bakom textrobotar? → Stora språkmodeller
 tekb-0030 [Tidig kod] Vilket företag utvecklade programspråket Fortran på 1950-talet? → IBM
 tekb-0031 [Tidig kod] Vad står B:et för i det gamla programspråket COBOL? → Business
 tekb-0042 [Tidig kod] Vilka var programspråket BASIC från 1964 främst tänkt för? → Nybörjare
 teka-0008 [Tidmätning] Vad betyder ordet klepsydra, ett gammalt namn på vattenur, ordagrant på grekiska? → Vattentjuv
-teka-0009 [Tidmätning] Från vilket århundrade finns de första säkra beläggen för att timglas användes? → 1300-talet
+teka-0009 [Tidmätning] Från vilket århundrade finns de första säkra beläggen för ett tidmätande instrument med sand som rinner mellan två glaskolvar? → 1300-talet
 teka-0012 [Tidmätning] Vem konstruerade det första pendeluret år 1656? → Christiaan Huygens
 teka-0196 [Tidmätning] Vad kallas ett instrument som visar tiden med hjälp av solens skugga? → Solur
 teka-0197 [Tidmätning] Vad är sandur ett annat ord för? → Timglas
@@ -481,12 +917,27 @@ teka-0013 [Till sjöss] Vilket problem löste urmakaren John Harrison med sin ma
 teka-0014 [Till sjöss] Till vilken ö gick den första provresan 1761 med John Harrisons kronometer H4? → Jamaica
 teka-0115 [Till sjöss] Vad fick svensken John Ericsson patent på i England den 13 juli 1836? → En skruvpropeller
 teka-0117 [Till sjöss] Vad mäter man främst med en sextant vid navigation till sjöss? → Solens höjd över horisonten
+* tekd-0076 [Till staden] Vad kallas folkförflyttningen från landsbygd till städer som tog fart med industrialiseringen? → Urbanisering
+* tekc-0183 [Timmerhus] Vad kallas de uthuggna haken i hörnen där stockarna i ett timmerhus fogas samman? → Knutar
 tekb-0200 [Tjock-tv] Vilken bildskärmsteknik satt i de gamla tjock-tv-apparaterna? → Katodstrålerör
-teka-0169 [Trollkarlen] Hur många patent tog Thomas Edison i USA under sin livstid? → 1 093
+* tekd-0021 [Toyotas fabrik] Vem brukar kallas fadern till Toyotas produktionssystem? → Taiichi Ohno
+* tekd-0234 [Toyotas fabrik] Vilken sorts amerikanska butiker gav namn åt ett system för materialflödet i Toyotas produktionssystem? → Livsmedelsaffärer
+teka-0169 [Trollkarlen] Hur många patent tog den amerikanske glödlampsuppfinnaren i USA under sin livstid? → 1 093
+* tekc-0236 [Trädgården] Vilket redskap har en vikt kant upptill på bladet att trampa på? → Spade
 tekb-0165 [Trådlöst] Vad är Wi-Fi? → En teknik för trådlösa nätverk
 vet-0055 [Trådlöst] I vilken svensk stad började utvecklingen av det som blev Bluetooth år 1989? → Lund
+* tekd-0011 [Tunga maskiner] Vilken maskin uppfann engelsmannen Joseph Bramah år 1796? → Den hydrauliska pressen
+* tekd-0012 [Tunga maskiner] Vilken kraftfull smidesmaskin finns bland skotten James Nasmyths uppfinningar? → Ånghammaren
 tekb-0227 [Tunnelbygge] Vad kallas maskinen som borrar en tunnel till full diameter på en gång, på engelska förkortad TBM? → Fullortsborrmaskin
+* tekc-0250 [Tvätt och tork] Var används torkskåp ofta för att torka barnens ytterkläder efter utevistelsen? → I skolor och förskolor
 teka-0211 [Tvättstugan] Vad gör man med en mangel? → Stryker slät tvätten
+* tekc-0038 [Tvättstugan] Vad kallas det när tvättmaskinens trumma snurrar mycket fort för att pressa ut vattnet ur kläderna? → Centrifugering
+* tekc-0049 [Tvättstugan] I vilket land finns en tradition med torkskåp även för disk? → Finland
+* tekc-0099 [Tvättstugan] Vilken sorts torktumlare samlar vattnet i en tank i stället för att kopplas till ventilationen? → Kondenstumlare
+* tekc-0126 [Tvättstugan] Vilken religiös grupp i USA anses ha uppfunnit den första klädnypan på 1800-talet? → Shakers
+* tekc-0196 [Tvättstugan] Vilken typ av tvättmaskin, med en rund lucka framtill, är vanligast? → Frontmatad
+* tekc-0224 [Tvättstugan] Vad kallas det när torktumlaren står ovanpå tvättmaskinen? → Tvättpelare
+* tekd-0015 [Tyska industrijättar] Med vem grundade Werner von Siemens 1847 det företag som blev Siemens AG? → Johann Georg Halske
 teka-0040 [Tänd en tändsticka] Vilket yrke hade engelsmannen John Walker, som på 1820-talet uppfann den första strykstickan? → Apotekare
 teka-0041 [Tänd en tändsticka] Vilken svensk patenterade säkerhetständstickan år 1844? → Gustaf Erik Pasch
 teka-0042 [Tänd en tändsticka] Vilket ämne gjorde säkerhetständstickan populär i världen när det blev billigt på 1860-talet? → Röd fosfor
@@ -497,30 +948,42 @@ teka-0044 [Tänd lampan] Vad kallas den vanliga skruvsockeln på glödlampor, me
 teka-0045 [Tänd lampan] Vilket giftigt ämne innehåller lysrör, vilket räknas som en nackdel med dem? → Kvicksilver
 teka-0166 [Tänd lampan] Vilken gas fylls glödlampor ofta med för att skydda glödtråden? → Argon
 tekb-0003 [Tänkande maskiner] Vem utformade 1950 ett berömt test för att avgöra om en maskin kan anses tänka? → Alan Turing
+* tekd-0033 [Tänkande maskiner] Vem myntade begreppet artificiell intelligens år 1956? → John McCarthy
+* tekd-0034 [Tänkande maskiner] Vid vilket amerikanskt college bildades forskningsområdet AI under en konferens sommaren 1956? → Dartmouth College
+* tekd-0103 [Tänkande maskiner] Vad heter filosofen John Searles tankeexperiment från 1980 som kritiserar Turingtestet? → Det kinesiska rummet
+* tekd-0184 [Tänkande maskiner] Vad kallas AI som inte är byggd för en enda uppgift utan ska klara i princip alla situationer? → Generell artificiell intelligens
+* tekd-0240 [Tänkande maskiner] Vilket pris, instiftat 1990, delades årligen ut till det program som bäst simulerade mänskligt beteende? → Loebnerpriset
 tekb-0059 [Under Atlanten] Mellan vilka två platser lades den första varaktiga transatlantiska telegrafkabeln 1866? → Irland och Newfoundland
+* tekd-0084 [Under London] Vad byggde ingenjören Joseph Bazalgette i London 1858–1865? → Ett stort kloaksystem
 tekb-0162 [Under Stockholm] Vilket år började tågen gå i Citybanan, pendeltågstunneln under Stockholm? → 2017
 tekb-0159 [Under floden] Under vilken flod byggdes världens första undervattenstunnel på 1800-talet? → Themsen
 tekb-0110 [Under havet] Vilka två japanska öar förbinds av Seikantunneln? → Honshu och Hokkaido
+* tekd-0087 [Under jorden] Vilka slags lok drog tågen på världens första tunnelbanelinje när den öppnade? → Ånglok
 tekb-0109 [Under kanalen] Vid vilken engelsk stad mynnar Kanaltunneln på den brittiska sidan? → Folkestone
 tekb-0245 [Under kanalen] Vilket engelskt smeknamn har Kanaltunneln mellan Storbritannien och Frankrike? → The Chunnel
-teka-0133 [Under tryck] Ungefär vilken temperatur når innehållet i en modern tryckkokare för hemmabruk? → 120 grader
+teka-0133 [Under tryck] Ungefär vilken temperatur når innehållet i en modern kastrull för hemmabruk med tätslutande lock och ventil? → 120 grader
 tekb-0113 [Under Östersjön] Vilket land erbjöd sig att ensamt finansiera tunneln under Fehmarn Bält? → Danmark
 tekb-0180 [Universitetsnätet] Vad heter datornätverket som kopplar samman Sveriges universitet och högskolor? → Sunet
 teka-0096 [Upp och ner] Vilken maskin gjorde Elisha Otis säker med en uppfinning som visades på världsutställningen 1853? → Hissen
 teka-0154 [Upp och ner] Var invigdes Jesse Renos rulltrappa 1897, som en nöjesattraktion? → Coney Island
-teka-0214 [Upp och ner] Vad har de flesta hissar för att motorn inte ska behöva lyfta så tungt? → En motvikt
+teka-0214 [Upp och ner] Vad har de flesta passagerarlyftar i höghus för att motorn inte ska behöva lyfta så tungt? → En motvikt
 sam-0042 [Uppfinnare] Vilken engelsman fick 1878 brittiskt patent på en glödlampa, året innan Edison visade sin? → Joseph Swan
 var-0075 [Uppfinnare] Vilka bröder gjorde den första kontrollerade motorflygningen 17 december 1903? → Bröderna Wright
 var-0076 [Uppfinnare] Vem fick 1876 patent på den första praktiskt användbara telefonen? → Alexander Graham Bell
 var-0175 [Uppfinnare] Vem fulländade på 1450-talet konsten att trycka böcker med lösa typer? → Johannes Gutenberg
 var-0176 [Uppfinnare] Vilken nationalitet hade Georges de Mestral, som uppfann kardborrbandet 1941? → Schweizisk
 vet-0038 [Uppfinnare] Vem brukar räknas som barometerns uppfinnare? → Evangelista Torricelli
-vet-0131 [Uppfinnare] Vilken apparat, en föregångare till grammofonen, uppfann Thomas Edison? → Fonografen
+vet-0131 [Uppfinnare] Vilken apparat, en föregångare till grammofonen, uppfann den amerikanske glödlampsuppfinnaren? → Fonografen
 vet-0133 [Uppfinnare] Vem konstruerade den första åskledaren år 1752? → Benjamin Franklin
 vrl-0113 [Uppfinnare] Vilken uppfinnare kallades Trollkarlen från Menlo Park? → Thomas Edison
 mat-0121 [Uppfinningar] Vem uppfann mikrovågsugnen? → Percy Spencer
 mat-0122 [Uppfinningar] Vilken svensk ingenjör tog 1878 patent på mjölkseparatorn, gräddskummaren? → Gustaf de Laval
 tekb-0202 [Uppkopplade saker] Vad kallas det när vardagsföremål som hushållsapparater kopplas upp och utbyter data över nätet? → Sakernas internet
+* tekc-0103 [Uppvärmning] Ungefär hur djupa är borrhålen för bergvärme till ett vanligt enfamiljshus? → 90–200 meter
+* tekc-0104 [Uppvärmning] Vad gör en solfångare, till skillnad från en solcell? → Tar tillvara solens värme
+* tekc-0105 [Uppvärmning] Ungefär hur hög kan värmefaktorn, den skenbara verkningsgraden, bli i en värmepump? → 500 procent
+* tekc-0142 [Uppvärmning] Vilka tre typer av golvvärme finns? → Luftburen, vattenburen och elektrisk
+* tekc-0248 [Uppvärmning] Vad kallas vätskan som cirkulerar genom borrhålet i en bergvärmeanläggning? → Köldbärare
 teka-0192 [Urmakarland] Vilket land är känt för klockmärken som Patek Philippe, Rolex och Omega? → Schweiz
 teka-0209 [Urmakarland] Från vilket landskap kommer moraklockan? → Dalarna
 teka-0015 [Varmt och kallt] Vad började Daniel Gabriel Fahrenheit använda i stället för sprit i sina termometrar? → Kvicksilver
@@ -529,17 +992,47 @@ teka-0204 [Varmt och kallt] Vad händer med en bimetall när den värms upp? →
 teka-0205 [Varmt och kallt] Vad är en termostats uppgift? → Att hålla en jämn temperatur
 teka-0250 [Varmt och kallt] Varför behövde Sverige mer vedsnåla kakelugnar på 1700-talet? → Det rådde vedbrist
 teka-0089 [Varumärkesnamn] Vilket ämne har tillsammans med aluminium gett namn åt köksvarumärket Tefal? → Teflon
+* tekd-0172 [Varven] Vad kallas krisperioden 1969–1985 då de stora svenska skeppsvarven slogs ut? → Varvskrisen
+* tekc-0154 [Vatten i huset] Vad gör en hydrofor i ett hus med egen brunn? → Håller ett förråd av vatten under tryck
+* tekc-0175 [Vatten i huset] Vad gör en backventil? → Släpper bara igenom flödet i en riktning
 tekb-0084 [Vattenkraft] Vilket fornminne fick flyttas när Assuandammen skapade Nassersjön? → Abu Simbel
 tekb-0085 [Vattenkraft] Vilka två länder delar på vattenkraftverket Itaipu? → Brasilien och Paraguay
 tekb-0190 [Vattenkraft] Vad kallas maskinen som drivs av strömmande vatten och genererar el i ett vattenkraftverk? → Vattenturbin
 tekb-0246 [Vattenkraft] Vilket år färdigställdes De tre ravinernas damm i Kina? → 2012
+* tekc-0132 [Verkstaden] Vilken form har tappen som hylsorna fästs på i en hylsnyckelsats? → Fyrkantig
+* tekc-0133 [Verkstaden] Vad gör man med en gängtapp? → Skär gängor inne i ett hål
+* tekc-0151 [Verkstaden] Vad kallas veterinärernas måttband som räknar om magens omkrets till djurets vikt? → Viktband
+* tekc-0152 [Verkstaden] Vilket verktyg med rakt eller skålformat metallskär används för att hugga loss bitar ur trä? → Stämjärn
+* tekc-0195 [Verkstaden] Vad kallas en skruvmejsel med extremt kort klinga? → Stubbmejsel
+* tekc-0228 [Verkstaden] Vilket verktyg används framför allt för att pressa ihop arbetsstycken när de limmas? → Tving
+* tekd-0152 [Verkstaden] Vad kallas tillverkningsmetoden där ett flytande material fyller en form och får stelna? → Gjutning
+* tekd-0158 [Verkstaden] Vad står förkortningen CNC för, som i CNC-fräs? → Computer numerical control
+* tekd-0206 [Verkstaden] Vad händer med ett metallstycke som körs genom valsarna i ett valsverk? → Det blir tunnare
+* tekd-0232 [Verkstadens fader] Vilken maskin uppfann Henry Maudslay omkring 1800, som gjorde standardiserade skruvgängor möjliga? → En metallsvarv
+* tekd-0055 [Verkstadsindustrin] Vilken engelsman har kallats den svenska verkstadsindustrins fader? → Samuel Owen
 teka-0135 [Verktygslådan] Vad tittar man på i ett vattenpass för att se om något är vågrätt? → En bubbla
 teka-0136 [Verktygslådan] Vilken form har tvärsnittet på en insexnyckel? → Sexkantigt
 teka-0137 [Verktygslådan] Från vilket svenskt skruvföretags varumärke kommer ordet insexnyckel? → Bulten
 teka-0158 [Verktygslådan] Vad används en domkraft till? → Att lyfta tunga föremål
 teka-0185 [Verktygslådan] Vilket material är en bågfil främst avsedd att såga i? → Metall
 teka-0210 [Verktygslådan] Vad används en avbitartång till? → Att klippa av till exempel tråd
+* tekc-0027 [Verktygslådan] Efter vem har den vanliga krysspårsskruven phillipsskruv fått sitt namn? → Henry Phillips
+* tekc-0028 [Verktygslådan] Vilken är den äldsta typen av skruvhuvud bland dessa? → Spårskruv
+* tekc-0029 [Verktygslådan] Vad kallas de utbytbara spetsarna till en skruvmejsel eller skruvdragare? → Bits
+* tekc-0032 [Verktygslådan] Vad kallas en riktigt tung hammare? → Slägga
+* tekc-0033 [Verktygslådan] Vad kallas den kluvna delen av en snickarhammare som används för att dra ut spik? → Klo
+* tekc-0034 [Verktygslådan] Vilket utländskt träslag anses vara det bästa till hammarskaft? → Hickory
+* tekc-0169 [Vinter] Vad kallas det motordrivna redskap som samlar upp snö och kastar ut den genom luften? → Snöslunga
+* tekc-0039 [Vitvaror] Ungefär hur lång tid tar det för en storköksdiskmaskin att diska en back med disk? → Cirka 30 sekunder
+* tekc-0040 [Vitvaror] Vad gjorde användaren av den diskmaskin som Joel Houghton patenterade 1850? → Vevade för att spruta vatten på disken
+* tekc-0167 [Vitvaror] Ungefär hur lång tid tar ett vanligt diskprogram i en diskmaskin för hemmet? → 2–3 timmar
+* tekc-0237 [Vitvaror] Vilka två huvudtyper av diskmaskiner finns för hushåll? → Bänkdiskmaskiner och golvdiskmaskiner
 tekb-0240 [Vägar för fisk] Vad kallas anläggningen som hjälper vandrande fisk som lax förbi dammar vid vattenkraftverk? → Fisktrappa
+* tekc-0163 [Vägbygge] Vilket bindemedel håller ihop stenmaterialet i asfalt? → Bitumen
+* tekd-0199 [Vägbygge] Vad användes en ångvält till? → Att packa och jämna ut underlag vid vägbyggen
+* tekd-0162 [Världsutställningar] Vilken drottning öppnade världsutställningen i London 1851? → Victoria
+* tekd-0163 [Världsutställningar] Vilket av dessa museer byggdes med överskottet från världsutställningen i London 1851? → Science Museum
+* tekd-0001 [Vävstolens präst] Vilket yrke hade Edmund Cartwright, som 1785 tog patent på en mekanisk vävstol? → Präst
 tekb-0017 [Webbens barndom] Vilket år blev världens första webbplats tillgänglig för allmänheten? → 1991
 tekb-0039 [Webbens språk] Vad stod PHP för när Rasmus Lerdorf skapade språket 1994? → Personal Home Page
 tekb-0049 [Webbens språk] Vad hette Javascript allra först när Brendan Eich utvecklade språket? → Mocha
@@ -551,8 +1044,15 @@ tekb-0211 [Webbläsare] Vilket företag utvecklar webbläsaren Safari? → Apple
 tekb-0212 [Webbläsare] Vilken webbläsare ersatte Internet Explorer som standardwebbläsare i Windows 10? → Microsoft Edge
 teka-0011 [Äldst i tryck] Vilken bok från år 868 räknas som världens äldsta kända tryckta bok? → Diamantsutran
 tekb-0029 [Är du en robot?] Vid vilket universitet myntades ordet captcha år 2000? → Carnegie Mellon University
+* tekd-0014 [Ångans kompanjoner] Vilken fabrikör i Birmingham blev James Watts kompanjon år 1775? → Matthew Boulton
+* tekd-0053 [Ångans pionjärer] Vid vilken gruva byggde Mårten Triewald Sveriges första kommersiellt använda ångmaskin på 1720-talet? → Dannemora
+* tekd-0091 [Ångans pionjärer] Vilket år tillverkade engelsmannen Thomas Savery sin ångdrivna maskin för att pumpa vatten ur gruvor? → 1698
+* tekd-0142 [Ångans teknik] Vad skiljer ångmaskinen från förbränningsmotorn, enligt den tekniska indelningen? → Den har yttre förbränning
 teka-0017 [Ångans tid] Vad var James Watts viktigaste förbättring av ångmaskinen på 1760-talet? → Ett separat kondenseringskärl
 teka-0018 [Ångans tid] Vad fick James Watt patent på år 1780, vid sidan av sitt arbete med ångmaskiner? → En kopieringsmaskin för brev
 teka-0193 [Ångans tid] Vad omvandlar en ångmaskin värmeenergi till? → Mekaniskt arbete
+* tekd-0054 [Ångbåtar] Vad kallades Sveriges första ångbåt från 1816, eftersom den ansågs nästan som trolleri? → Stockholmshäxan
 tekb-0141 [Öresundsförbindelsen] Vad heter den konstgjorda ön i Öresund där tunneln och bron i Öresundsförbindelsen möts? → Pepparholm
-tekb-0176 [Över Atlanten] Vilket år tog man på Newfoundland emot Marconis första radiosignaler över Atlanten? → 1901
+tekb-0176 [Över Atlanten] Vilket år tog man på Newfoundland emot de första radiosignalerna över Atlanten? → 1901
+* tekd-0085 [Översvämningsskydd] Vilken händelse låg bakom bygget av översvämningsbarriären Thames Barrier i London? → Stormfloden i Nordsjön 1953
+* tekd-0190 [Översvämningsskydd] Vilken stad ska översvämningsbarriären MOSE skydda? → Venedig

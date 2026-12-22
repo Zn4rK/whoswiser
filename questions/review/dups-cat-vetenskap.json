@@ -1,72 +1,126 @@
-[
- {
-  "reword": "veta-0075",
-  "because_of": "veta-0074",
-  "note": "Names the positron, which is the answer to the antiparticle question"
- },
- {
-  "reword": "veta-0108",
-  "because_of": "veta-0107",
-  "note": "Names plasma, which is the answer to the most-common-state question"
- },
- {
-  "reword": "veta-0008",
-  "because_of": "veta-0007",
-  "note": "Names the lever (Hävstången), the answer to the Archimedes quote question"
- },
- {
-  "reword": "veta-0250",
-  "because_of": "veta-0189",
-  "note": "Uses the word eko, the answer to the echo-definition question"
- },
- {
-  "reword": "vetb-0154",
-  "because_of": "vet-0095",
-  "note": "Says diamond and graphite are of carbon, giving away that diamond is Kol"
- },
- {
-  "reword": "vetb-0119",
-  "because_of": "vetb-0208",
-  "note": "Mentions spelteorin, the answer to the prisoner's dilemma question"
- },
- {
-  "reword": "vetb-0252",
-  "because_of": "vetb-0261",
-  "note": "Says 'en lösning bildas', giving away the answer Lösning"
- },
- {
-  "reword": "veta-0154",
-  "because_of": "veta-0033",
-  "note": "Names entropi, the answer to the quantity-S question"
- },
- {
-  "reword": "vetb-0183",
-  "because_of": "vetb-0255",
-  "note": "Contains the word geometri, the answer to the branch-of-mathematics question"
- },
- {
-  "reword": "veta-0022",
-  "because_of": "veta-0237",
-  "note": "Asks for the density symbol, naming densitet which is the answer to mass/volume"
- },
- {
-  "reword": "veta-0216",
-  "because_of": "vet-0033",
-  "note": "Names the unit ohm, the answer to the resistance-unit question"
- },
- {
-  "reword": "vetb-0199",
-  "because_of": "vet-0046",
-  "note": "Names holmium, the answer to the element-named-after-Stockholm question"
- },
- {
-  "reword": "vetb-0141",
-  "because_of": "vet-0057",
-  "note": "States year 1901, the answer to the first-Nobel-year question"
- },
- {
-  "reword": "vet-0102",
-  "because_of": "vet-0057",
-  "note": "States year 1901, the answer to the first-Nobel-year question"
- }
-]
+{
+ "duplicates": [
+  {
+   "keep": "veta-0090",
+   "drop": "vetd-0206",
+   "note": "Fusion = merging nuclei, reversed"
+  },
+  {
+   "keep": "vetc-0021",
+   "drop": "vetd-0114",
+   "note": "Gabor, holography, Nobel 1971"
+  },
+  {
+   "keep": "vetb-0019",
+   "drop": "vetd-0160",
+   "note": "chlorine named for Greek yellow-green, reversed"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "vetc-0102",
+   "because_of": "vet-0057",
+   "note": "states first Nobel prize 1901"
+  },
+  {
+   "reword": "vetc-0206",
+   "because_of": "vet-0057",
+   "note": "states first Nobel prizes 1901"
+  },
+  {
+   "reword": "vetb-0140",
+   "because_of": "vetc-0147",
+   "note": "names alchemists"
+  },
+  {
+   "reword": "vetd-0058",
+   "because_of": "vetd-0130",
+   "note": "states biogas forms without oxygen"
+  },
+  {
+   "reword": "vetd-0191",
+   "because_of": "vetd-0190",
+   "note": "calls the rain smell earthy (geosmin)"
+  },
+  {
+   "reword": "vetd-0192",
+   "because_of": "vetd-0191",
+   "note": "names petrichor"
+  },
+  {
+   "reword": "vetd-0052",
+   "because_of": "veta-0228",
+   "note": "states water vapour condenses"
+  },
+  {
+   "reword": "vetd-0010",
+   "because_of": "vetd-0009",
+   "note": "names glycol as antifreeze"
+  },
+  {
+   "reword": "vetd-0004",
+   "because_of": "vetb-0058",
+   "note": "names natronlut"
+  },
+  {
+   "reword": "vetd-0108",
+   "because_of": "vetd-0107",
+   "note": "names tomatoes as lycopene source"
+  },
+  {
+   "reword": "vetd-0062",
+   "because_of": "vetc-0111",
+   "note": "names DDT used against insects"
+  },
+  {
+   "reword": "vetd-0067",
+   "because_of": "vetd-0066",
+   "note": "states conference was in Stockholm 1972"
+  },
+  {
+   "reword": "vetd-0171",
+   "because_of": "vetd-0172",
+   "note": "states lights were switched off for Earth Hour"
+  },
+  {
+   "reword": "vetd-0196",
+   "because_of": "vetd-0195",
+   "note": "names efterklang"
+  },
+  {
+   "reword": "vetd-0036",
+   "because_of": "veta-0225",
+   "note": "names decibel for sound"
+  },
+  {
+   "reword": "vetd-0196",
+   "because_of": "veta-0225",
+   "note": "names decibel for sound"
+  },
+  {
+   "reword": "vetd-0076",
+   "because_of": "vetc-0063",
+   "note": "ozone breakdown stated"
+  },
+  {
+   "reword": "vetd-0077",
+   "because_of": "vetc-0063",
+   "note": "names ozone hole"
+  },
+  {
+   "reword": "vetd-0173",
+   "because_of": "veta-0089",
+   "note": "states geiger counter reacts to radiation"
+  },
+  {
+   "reword": "veta-0009",
+   "because_of": "vetd-0086",
+   "note": "names Arkimedes princip for lift"
+  },
+  {
+   "reword": "vetd-0056",
+   "because_of": "vetd-0202",
+   "note": "says household/vehicle gas is methane"
+  }
+ ]
+}

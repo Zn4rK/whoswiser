@@ -1,4 +1,12 @@
 hisb-0155 [1800-talets Sverige] Vilket år invigdes Göta kanal? → 1832
+* hisd-0078 [1968] Mot vilket land skulle Sverige spela Davis Cup-tennis i Båstad 1968 när demonstranter stoppade matchen? → Rhodesia
+* hisd-0079 [1968] Vad kallas studenternas ockupation av sitt eget hus vid Holländargatan i Stockholm i maj 1968? → Kårhusockupationen
+* hisd-0008 [1989] Vad kallas omvälvningen som fick kommunistpartiet i Tjeckoslovakien att lämna ifrån sig makten 1989? → Sammetsrevolutionen
+* hisd-0009 [1989] Vad kallades manifestationen för självständighet i Estland, Lettland och Litauen den 23 augusti 1989? → Baltiska kedjan
+* hisd-0017 [1989] I vilken stad började den rumänska revolutionen i december 1989? → Timișoara
+* hisd-0120 [Afghanistan] Vilket år lämnade de sista sovjetiska trupperna Afghanistan? → 1989
+* hisc-0200 [Afrika] Vilken sydafrikansk politisk organisation bildades den 8 januari 1912? → ANC
+* hisd-0057 [Afrika] Vilket år grundades Organisationen för afrikansk enhet (OAU)? → 1963
 hisb-0174 [Afrikas delning] Vad kallas de europeiska stormakternas uppdelning av Afrika från 1880-talet? → Kapplöpningen om Afrika
 hisa-0032 [Afrikas forntid] I vilket nuvarande land låg det forntida riket Kush, även kallat Nubien? → Sudan
 hisb-0112 [Afrikas historia] Vilket folk tillfogade britterna ett svårt nederlag vid Isandlwana 1879? → Zuluerna
@@ -12,6 +20,10 @@ hisa-0190 [Afrikas riken] Vilket afrikanskt land har tagit sitt namn från en me
 hisa-0192 [Afrikas riken] Vilken västafrikansk stad blev på 1300-talet en mötesplats för poeter, arkitekter och lärde? → Timbuktu
 hisa-0193 [Afrikas riken] Vad betydde ordet ghana, som gett namn åt det medeltida Ghanariket? → Kung
 hisa-0074 [Alla vägar] Vilken antik väg var den viktigaste tillfartsvägen till Rom söderifrån? → Via Appia
+* hisc-0127 [Allianser] Vilka två länder slöt Atlantdeklarationen i augusti 1941? → Storbritannien och USA
+* hisc-0128 [Allianser] Vad kallades den amerikanska lag från 1941 som lät USA förse de allierade med krigsmateriel? → Lend-Lease Act
+* hisc-0129 [Allianser] Vad kallades alliansen mellan Tyskland, Italien och Japan under andra världskriget? → Axelmakterna
+* hisd-0032 [Alliansfria] I vilken stad hölls det första toppmötet för Alliansfria rörelsen 1961? → Belgrad
 hisb-0042 [Amerikanska revolutionen] Vilken brittisk general kapitulerade vid Yorktown 1781? → Charles Cornwallis
 hisb-0044 [Amerikanska revolutionen] Vilket slag 1775 brukar ses som startskottet för amerikanska frihetskriget? → Slaget vid Lexington och Concord
 hisb-0045 [Amerikanska revolutionen] Vilket kompani ägde teet som förstördes vid tebjudningen i Boston 1773? → Brittiska Ostindiska kompaniet
@@ -38,19 +50,53 @@ hisa-0064 [Antikens epoker] Vad kallas epoken som började med Alexander den sto
 hisa-0031 [Antikens lärdom] I vilken stad låg antikens största bibliotek? → Alexandria
 vrl-0047 [Antikens underverk] Utanför vilken stad låg antikens fyrtorn på Faros? → Alexandria
 vrl-0048 [Antikens underverk] I vilken stad sägs de hängande trädgårdarna, ett av världens sju underverk, ha legat? → Babylon
+* hisd-0053 [Apartheid] Mot vilket undervisningsspråk protesterade skolelever i Soweto 1976? → Afrikaans
+* hisd-0152 [Apartheid] Vad kallades Transkei, Ciskei och de andra områden som apartheidregimen avsatte åt svarta folkgrupper? → Bantustan
+* hisd-0153 [Apartheid] Vilken ANC-ledare fick Nobels fredspris 1960? → Albert Luthuli
+* hisd-0160 [Arabvärlden] Från vilket europeiskt lands inflytande frigjorde sig Förenade arabemiraten 1971? → Storbritannien
+* hisc-0172 [Arbetarrörelsen] Vilket år genomfördes storstrejken i Sverige, som pågick i exakt en månad? → 1909
+* hisc-0173 [Arbetarrörelsen] I vilken norrländsk dalgång sköt militär mot demonstrerande arbetare i maj 1931? → Ådalen
 his-0079 [Arbetsmarknad] Vilket avtal slöt LO och SAF år 1938? → Saltsjöbadsavtalet
 hisa-0056 [Arkeologer] Vilken brittisk arkeolog ledde utgrävningarna av palatset i Knossos? → Arthur Evans
 his-0145 [Arkeologi] Vilken antik stad grävde Heinrich Schliemann ut i nuvarande Turkiet? → Troja
+* hisc-0083 [Asien] Vilket land utropades till folkrepublik 1924, när den buddhistiska härskaren Bogd Khan dog? → Mongoliet
+* hisc-0138 [Asien 1942] Vilken brittisk stad i Sydostasien erövrades av japanska trupper i februari 1942? → Singapore
 vrl-0070 [Asiens historia] Vem utropade Folkrepubliken Kina 1949? → Mao Zedong
+* hisc-0140 [Atombomberna] Vad hette B-29-planet som fällde den första atombomben i augusti 1945? → Enola Gay
+* hisc-0141 [Atombomberna] Över vilken stad fälldes den andra atombomben den 9 augusti 1945? → Nagasaki
+* hisc-0142 [Atombomberna] I vilken amerikansk delstat provsprängdes den första atombomben i juli 1945? → New Mexico
+* hisc-0194 [Atombomberna] Vilket grundämne användes som sprängmaterial i atombomben Little Boy? → Uran
+* hisc-0243 [Atombomberna] Över vilken stad fälldes den första atombomben den 6 augusti 1945? → Hiroshima
 hisb-0183 [Attentat] I vilken teater i Washington sköts Abraham Lincoln år 1865? → Fordteatern
 hisb-0205 [Attentat] Vem mördade revolutionären Jean-Paul Marat år 1793? → Charlotte Corday
 vrl-0067 [Australiens historia] Vilka två städer rivaliserade om att bli Australiens huvudstad innan Canberra valdes? → Sydney och Melbourne
 hisa-0246 [Australiens urfolk] Hur länge har Australiens aboriginer levt i Australien? → Minst 40 000 år
+* hisd-0026 [Avkolonisering] Vilket slag 1954 blev det avgörande i Indokinakriget mellan Frankrike och Viet Minh? → Slaget vid Dien Bien Phu
+* hisd-0031 [Avkolonisering] I vilket land hölls konferensen i Bandung 1955 mellan stater från Afrika och Asien? → Indonesien
+* hisd-0050 [Avkolonisering] Vad kallades gerillarörelsen som gjorde uppror mot kolonialmakten i Kenya på 1950-talet? → Mau-Mau
+* hisd-0051 [Avkolonisering] Vem ledde Rhodesia när landet ensidigt förklarade sig självständigt från Storbritannien 1965? → Ian Smith
+* hisd-0056 [Avkolonisering] Vid vilken fransk kurort slöts freden 1962 som ledde till Algeriets självständighet? → Évian
+* hisd-0012 [Avspänning] I vilken stad avslutades Europeiska säkerhetskonferensen (ESK) i augusti 1975? → Helsingfors
 hisa-0195 [Aztekerna] Vad kallade aztekerna sig själva? → Mexica
-vrl-0052 [Aztekerna] Vilken aztekisk härskare sände gåvor till Hernán Cortés när denne kom till Mexiko? → Moctezuma II
+vrl-0052 [Aztekerna] Vilken aztekisk härskare sände gåvor till den spanske conquistadoren när denne kom till Mexiko? → Moctezuma II
+* hisd-0123 [Bakom järnridån] Vilket land leddes av János Kádár från 1956 till 1988? → Ungern
+* hisd-0124 [Bakom järnridån] Vilket land leddes av kommunisten Todor Zjivkov från 1954 till 1989? → Bulgarien
+* hisd-0114 [Balkan] Vilket krig fick ett slut genom Daytonavtalet 1995? → Kriget i Bosnien och Hercegovina
+* hisd-0122 [Balkan] Vilken militärallians bombade Jugoslavien under Kosovokriget 1999? → Nato
+* hisd-0205 [Balkan] Vilken huvudstad belägrades av serbiska styrkor från 1992 till 1996? → Sarajevo
+* hisd-0206 [Balkan] Vad heter den Natoledda fredsstyrka som gick in i Kosovo i juni 1999? → KFOR
+* hisd-0207 [Balkan] I vilken stad avled Slobodan Milošević 2006 medan han stod inför krigsförbrytartribunalen? → Haag
+* hisd-0221 [Barnens rätt] Vilket land blev 1979 det första i världen att förbjuda barnaga? → Sverige
 hisa-0042 [Belägringar] Mot vilka höll judiska motståndsmän stånd under den långa belägringen av Masada? → Romarna
+* hisc-0165 [Beredskapstiden] Vilket djur blev symbol för den svenska vaksamhetskampanjen som startade 1941? → En tiger
 vrl-0024 [Bergsbestigare] Vem nådde toppen av Mount Everest tillsammans med Edmund Hillary 1953? → Tenzing Norgay
+* hisc-0045 [Berlin 1933] Vilken byggnad i Berlin härjades av en brand i februari 1933, kort efter nazisternas maktövertagande? → Riksdagshuset
+* hisc-0201 [Berlin 1945] Vilken sovjetisk marskalk ledde tillsammans med Ivan Konev striderna om Berlin 1945? → Georgij Zjukov
+* hisd-0002 [Berömda tal] Vem gjorde begreppet järnridån känt genom ett tal i USA 1946? → Winston Churchill
+* hisd-0004 [Berömda tal] Vilken amerikansk president sa Ich bin ein Berliner i ett tal i Västberlin 1963? → John F. Kennedy
+* hisd-0005 [Berömda tal] Framför vilket landmärke i Berlin uppmanade Ronald Reagan 1987 Gorbatjov att riva muren? → Brandenburger Tor
 hisa-0079 [Bevingade ord] Efter vilket slag sägs Julius Caesar ha sagt Veni, vidi, vici? → Slaget vid Zela
+* hisd-0117 [Blyåren] Vilken terrorgrupp kidnappade Italiens förre premiärminister Aldo Moro 1978? → Röda brigaderna
 hisb-0117 [Boerkriget] Mot vilket land kämpade boerrepublikerna Transvaal och Oranjefristaten 1899–1902? → Storbritannien
 hisb-0232 [Boerkriget] Vilken färg hade de brittiska soldaternas rockar, som gjorde dem till lätta mål i boerkriget? → Röd
 hisb-0245 [Boerkriget] Vilket försvarshinder användes för första gången i större skala under andra boerkriget? → Taggtråd
@@ -71,7 +117,11 @@ hisb-0138 [Bruk och gruvor] Vad hände i Falu koppargruva på midsommardagen 168
 hisa-0130 [Bysantinska riket] Vilket rike använde det fruktade brandvapnet grekisk eld? → Bysantinska riket
 hisa-0140 [Bysantinska riket] Vilken stad var huvudstad i Bysantinska riket? → Konstantinopel
 hisa-0212 [Bysantinska riket] Vilka besegrade den bysantinska armén i slaget vid Manzikert 1071? → Seldjukerna
+* hisc-0012 [Byte av sida] Vilket land lämnade sina allierade Tyskland och Österrike-Ungern och gick med i ententen 1915? → Italien
+* hisc-0087 [Börskraschen] Vad kallas dagen då börskraschen på Wall Street inleddes i oktober? → Svarta torsdagen
 hisa-0069 [Caesars krig] Vilken gallisk ledare besegrades av Julius Caesar i slaget vid Alesia 52 f.Kr.? → Vercingetorix
+* hisc-0091 [Centralamerika] Vilken upprorsledare mot USA i Nicaragua 1927–1933 har gett namn åt sandinisterna? → Augusto César Sandino
+* hisc-0231 [Centralmakterna] Vilket balkanland ingick i centralmakterna tillsammans med Tyskland, Österrike-Ungern och Osmanska riket? → Bulgarien
 his-0053 [Conquistadorer] Vilken spansk conquistador erövrade aztekernas rike? → Hernán Cortés
 his-0055 [Conquistadorer] Vad hette aztekernas huvudstad? → Tenochtitlán
 his-0056 [Conquistadorer] Vilket rike erövrades av Francisco Pizarro på 1530-talet? → Inkariket
@@ -80,6 +130,15 @@ hisb-0015 [Conquistadorer] Vilken spanjor brukar kallas Amazonflodens upptäckar
 hisb-0016 [Conquistadorer] Vilken stor flod utforskade spanjoren Hernando de Soto, som också dog vid den 1542? → Mississippifloden
 hisb-0243 [Conquistadorer] Vilken stad grundade conquistadoren Pedro de Valdivia år 1541? → Santiago
 vrl-0054 [Conquistadorer] Vilken stad grundades av conquistadoren Francisco Pizarro? → Lima
+* hisc-0108 [Dagen D] Vad var kodnamnet för den allierade invasion av Frankrike som inleddes på Dagen D? → Operation Overlord
+* hisc-0109 [Dagen D] Vilket datum ägde de allierades landstigning på Dagen D rum? → 6 juni 1944
+* hisc-0110 [Dagen D] Vilket lands trupper hade till uppgift att inta Juno Beach på Dagen D? → Kanadas
+* hisc-0158 [Danmark] Vilket område återfick Danmark genom en folkomröstning 1920? → Norra Schleswig
+* hisd-0231 [Danmark] Vilket år efterträdde Margrethe II sin far på Danmarks tron? → 1972
+* hisd-0232 [Danmark] Vilket område fick hemstyre av Danmark i maj 1979? → Grönland
+* hisd-0233 [Danmark] Vad ville Mogens Glistrup och hans Fremskridtsparti avskaffa i Danmark? → Inkomstskatten
+* hisd-0244 [Danmark] Vem var Danmarks statsminister från 1982 till 1993? → Poul Schlüter
+* hisc-0225 [Danmark 1945] Vilken dansk ö bombades av Sovjetunionen i krigets slutskede i maj 1945? → Bornholm
 hisb-0151 [Danmarks historia] Vilket slag 1864 avgjorde Danmarks nederlag mot Preussen? → Slaget vid Dybbøl
 hisb-0152 [Danmarks historia] Vilket land hade kolonin Trankebar i Indien fram till 1845? → Danmark
 hisb-0153 [Danmarks historia] Vilket år förbjöds slavhandeln i Danmark? → 1792
@@ -88,39 +147,86 @@ hisb-0207 [Danmarks historia] Vilket år avskaffades Öresundstullen? → 1857
 hisa-0016 [Danska fynd] I vad låg Egtvedflickan begravd när hon hittades i en dansk bronsåldershög 1921? → En ekkista
 hisa-0017 [Danska fynd] Vilket djur drar solskivan på den danska bronsåldersskulpturen Trundholmsvagnen? → Häst
 hisa-0174 [Danska skatter] Vad hände med guldhornen från Gallehus natten mellan den 4 och 5 maj 1802? → De stals
+* hisd-0128 [Delade länder] Vilka två stater bildades när Tjeckoslovakien delades 1993? → Tjeckien och Slovakien
+* hisd-0169 [Delade länder] Vem var Sydvietnams förste president? → Ngo Dinh Diem
 hisa-0127 [Digerdöden] Vilken stad på Sicilien nådde digerdöden hösten 1347, troligen med fartyg från Krim? → Messina
-hisa-0142 [Digerdöden] Vilken sjukdom var det som härjade under digerdöden? → Pest
+hisa-0142 [Digerdöden] Vilken sjukdom orsakade Europas stora farsot på 1300-talet? → Pest
 hisa-0175 [Digerdöden] Vilket år spreds digerdöden till Sverige? → 1350
+* hisd-0125 [Diktatorer] Vad lämnade Enver Hoxhas regim efter sig i hundratusental i det albanska landskapet? → Bunkrar
+* hisd-0189 [Diktatorer] Vilket land styrdes av generalen Alfredo Stroessner mellan 1954 och 1989? → Paraguay
+* hisc-0047 [Diktatorns titel] Vilken titel antog Hitler 1934 när han slog ihop ämbetena som rikskansler och rikspresident? → Führer
+* hisd-0250 [Diplomati] Vem var Sveriges utrikesminister under större delen av 1950-talet? → Östen Undén
+* hisd-0134 [Dubbelspel] För vilket lands räkning arbetade den brittiske dubbelagenten Kim Philby? → Sovjetunionen
 hisb-0132 [Dyr fästning] Vilken fästning fick Sverige betala Danmark för att få tillbaka både 1570 och 1613? → Älvsborg
-var-0194 [EU] Vilka två länder gick med i EU samtidigt som Sverige 1995? → Finland och Österrike
+var-0194 [EU] Vilka två länder gick med i EU samtidigt som Sverige? → Finland och Österrike
+* hisd-0067 [EU-kunskap] Vilken fransman var Europeiska kommissionens ordförande 1985–1995? → Jacques Delors
+* hisd-0068 [EU-kunskap] Vilket år gick Storbritannien, Danmark och Irland med i EG? → 1973
+* hisd-0070 [EU-kunskap] Vilket land blev medlem i EG 1981, fem år före Spanien och Portugal? → Grekland
+* hisc-0013 [Efter kriget] Vilken stad blev genom Versaillesfreden en fri stad under Nationernas förbunds beskydd? → Danzig
+* hisc-0021 [Efter kriget] Vilket land förlorade över två tredjedelar av sin yta genom Trianonfördraget 1920? → Ungern
+* hisc-0132 [Efter kriget] I vilken stad hölls den internationella rättegången mot ledande nazister 1945–1946? → Nürnberg
+* hisc-0184 [Efter kriget] Vilket land fick tillbaka Elsass-Lothringen efter första världskriget? → Frankrike
+* hisd-0145 [Efter kriget] Vilken post hade George Marshall när han gav namn åt Marshallplanen? → Utrikesminister
+* hisd-0075 [Efterkrigstid] Från vilken svensk hamn fördes de utlämnade balterna till Sovjetunionen i januari 1946? → Trelleborg
 hisa-0035 [Egypten och Rom] Vilket år blev Egypten en provins i det romerska riket? → 30 f.Kr.
 hisa-0245 [Egyptens kalender] Hur många dagar hade ett år i den forntida egyptiska kalendern? → 365
 hisb-0159 [Emigranter] Vilken svensk sektledare grundade kolonin Bishop Hill i Illinois 1846? → Erik Jansson
 hisb-0087 [Emigration] Vilken ö i New Yorks hamn tog emot miljontals immigranter från 1892? → Ellis Island
+* hisd-0162 [Enade länder] Vilket land på Arabiska halvön bildades 1990 när en nordlig och en sydlig stat gick samman? → Jemen
 hisb-0034 [Engelska inbördeskriget] Vad kallades parlamentets anhängare under engelska inbördeskriget? → Rundhuvuden
 hisb-0035 [Engelska inbördeskriget] Vilken titel bar Oliver Cromwell som statschef från 1653? → Lordprotektor
 his-0070 [England] Vilka två ätter stred om den engelska tronen i rosornas krig? → Lancaster och York
 his-0073 [England] Vilket år seglade den spanska armadan mot England? → 1588
+* hisc-0023 [Ententen] Vilka tre stormakter ingick i trippelententen vid första världskrigets utbrott? → Storbritannien, Frankrike och Ryssland
 hisb-0160 [Erövrarna] Vad kallades de spanska och portugisiska erövrarna i Amerika på 1500-talet? → Conquistadorer
+* hisc-0031 [Ett nytt land] Vilket år utropades Sovjetunionen? → 1922
+* hisd-0064 [Euron] Vilket år blev euron officiell valuta, först utan sedlar och mynt? → 1999
+* hisd-0059 [Europa enas] Vilken fransk utrikesminister lade fram den europeiska samarbetsplan från 1950 som bär hans namn? → Robert Schuman
+* hisd-0060 [Europa enas] Vem blev 1952 den förste ordföranden för Höga myndigheten, föregångaren till EU-kommissionen? → Jean Monnet
+* hisd-0062 [Europa enas] Vilket EG-fördrag undertecknades i Luxemburg och Haag i februari 1986? → Europeiska enhetsakten
+* hisd-0066 [Europa enas] Vilket av dessa länder var ett av de sex som undertecknade Parisfördraget 1951, grunden för EU-samarbetet? → Luxemburg
+* hisd-0069 [Europa enas] Vilken fransk president stoppade Storbritanniens ansökningar om medlemskap i EEG på 1960-talet? → Charles de Gaulle
 sam-0006 [Europas union] Vilket fördrag från 1957 skapade Europeiska ekonomiska gemenskapen, EEG? → Romfördraget
 sam-0007 [Europas union] I vilken stad undertecknades 1992 fördraget som skapade Europeiska unionen? → Maastricht
 sam-0021 [Europas union] Vilket år hölls det första direkta valet till Europaparlamentet? → 1979
 sam-0022 [Europas union] Vilka två råvaror gällde det samarbete som blev EU:s föregångare 1951? → Kol och stål
+* hisd-0170 [FN-chefer] Från vilket land kom U Thant, FN:s generalsekreterare 1961–1971? → Burma
+* hisd-0171 [FN-chefer] Från vilket land kom FN:s generalsekreterare Javier Pérez de Cuéllar? → Peru
+* hisd-0172 [FN-chefer] Vilken egyptier var FN:s generalsekreterare 1992–1996? → Boutros Boutros-Ghali
+* hisd-0197 [Falklandskriget] Vilket argentinskt krigsfartyg sänktes av en brittisk ubåt under Falklandskriget? → General Belgrano
 his-0009 [Faraoner] Vilken faraos grav upptäcktes av Howard Carter 1922? → Tutankhamon
 his-0016 [Fartyg] Vilket år sjönk Titanic? → 1912
+* hisc-0040 [Fascismen] Vad kallades Mussolinis fascistiska milis efter sin klädsel? → Svartskjortorna
+* hisc-0041 [Fascismen] Vad bestod fasces av, den romerska maktsymbol som gett fascismen dess namn? → Ett knippe träspön
+* hisd-0237 [Fel man] Vilken underrättelsetjänst dödade av misstag en oskyldig kypare i Lillehammer 1973? → Mossad
 hisa-0213 [Fenicierna] Vilken spansk stad anlades av fenicierna omkring 1100 f.Kr.? → Cádiz
 hisa-0050 [Filosofernas Aten] Vilket gift sägs Sokrates ha druckit när han dömts till döden? → Odört
 hisa-0051 [Filosofernas Aten] Vem grundade Akademien i Aten omkring 387 f.Kr.? → Platon
 hisa-0219 [Filosofernas Aten] I vilken filosofs krets rörde sig Platon i sin ungdom? → Sokrates
+* hisc-0145 [Finland] Vilket år utkämpades finska inbördeskriget? → 1918
+* hisd-0083 [Finland] Med vilket land slöt Finland ett avtal om vänskap, samarbete och ömsesidigt bistånd 1948? → Sovjetunionen
+* hisd-0084 [Finland] Vilket område nära Helsingfors arrenderades till Sovjetunionen fram till 1956? → Porkala
+* hisd-0234 [Finland] Till vilket land betalade Finland krigsskadestånd fram till 1952? → Sovjetunionen
+* hisd-0235 [Finland] Vem efterträdde Urho Kekkonen som Finlands president? → Mauno Koivisto
+* hisd-0240 [Finland] Vad kallas krisen 1961 då Sovjetunionen krävde nya förhandlingar om VSB-avtalet med Finland? → Notkrisen
+* hisc-0230 [Finland 1918] Vilken stad fungerade som det vita Finlands huvudstad under inbördeskriget 1918? → Vasa
+* hisc-0150 [Finland i kriget] Mot vilket land utkämpade Finland Lapplandskriget 1944–1945? → Tyskland
+* hisc-0185 [Finland i kriget] Mot vilket land utkämpade Finland fortsättningskriget 1941–1944? → Sovjetunionen
 hisb-0147 [Finlands historia] I vilken stad svor Finlands ständer den ryske kejsaren trohet år 1809? → Borgå
 hisb-0149 [Finlands historia] I vilket finländskt landskap utkämpades klubbekriget 1596–1597? → Österbotten
 hisb-0208 [Finlands historia] Vilket år infördes den finska marken som valuta? → 1860
 hisa-0169 [Finlands medeltid] Vilken finsk stads historia brukar räknas från ett påvebrev 1229 om att flytta biskopssätet? → Åbo
 hisb-0148 [Finska kriget] Vilken svensk havsfästning kapitulerade till ryssarna i maj 1808? → Sveaborg
 hisb-0005 [Floder och namn] Vilken flod i New York är uppkallad efter en engelsk sjöfarare som utforskade den 1609? → Hudsonfloden
+* hisd-0246 [Flygkapning] På vilken flygplats ägde en uppmärksammad flygkapning rum i september 1972? → Bulltofta
 hisa-0005 [Folk som gav namn] Vilket germanskt folk har gett namn åt den italienska regionen Lombardiet? → Langobarderna
 hisa-0196 [Folk som gav namn] Efter vilken germansk stam har England fått sitt namn? → Anglerna
 hisa-0197 [Folk som gav namn] Vilket germanskt folk har gett namn åt Frankrike? → Frankerna
+* hisc-0170 [Folkhemmet] Vilket år fattade riksdagen beslut om en allmän folkpension? → 1913
+* hisc-0171 [Folkhemmet] Hur lång semester gav den första svenska semesterlagen 1938? → Två veckor
+* hisc-0055 [Folkomröstningar] Vilket område röstade 1935 med över 90 procent för att förenas med Tyskland? → Saarland
+* hisd-0071 [Folkomröstningar] Vilket EG-land röstade nej till fördraget om Europeiska unionen i en folkomröstning 1992? → Danmark
+* hisd-0091 [Folkomröstningar] Vad gällde den svenska folkomröstningen 1957, där väljarna fick välja mellan tre linjer? → Pensionssystemet
 hisa-0105 [Folkvandringstiden] Vilket folk besegrades av Västrom och visigoterna i slaget på Katalauniska fälten år 451? → Hunnerna
 hisa-0030 [Fornfolk] Mot vilket folk stred egyptierna i slaget vid Kadesh på 1200-talet f.Kr.? → Hettiterna
 hisa-0037 [Fornfolk] Vilken färg var fenicierna berömda för att framställa ur snäckor? → Purpur
@@ -138,6 +244,11 @@ hisa-0217 [Forskarnas verktyg] Vad kallas vetenskapen som studerar de materiella
 vrl-0151 [Forskningsresor] Vad hette fartyget som tog Charles Darwin jorden runt? → Beagle
 hisa-0108 [Frankerriket] Vilken frankisk ledare besegrade en arabisk armé i slaget vid Tours år 732? → Karl Martell
 hisa-0125 [Frankerriket] Genom vilket fördrag delades Frankerriket i tre delar år 843? → Fördraget i Verdun
+* hisc-0099 [Frankrike 1940] I vilket radiobolags sändningar manade de Gaulle fransmännen att fortsätta kampen den 18 juni 1940? → BBC
+* hisc-0226 [Frankrike 1940] Till vilken stad flydde den franska regeringen när tyskarna närmade sig Paris i juni 1940? → Bordeaux
+* hisc-0247 [Frankrike 1942] Vad hette operationen då Tyskland och Italien i november 1942 ockuperade den fria zonen i södra Frankrike? → Operation Anton
+* hisc-0131 [Frankrike 1944] Vilken månad 1944 befriades Paris från den tyska ockupationen? → Augusti
+* hisc-0213 [Frankrike 1944] I vilken del av Frankrike landsteg de allierade i Operation Dragoon i augusti 1944? → Södra Frankrike
 hisb-0196 [Fransk hjälp] Vilket land hjälpte de amerikanska rebellerna med trupper vid Yorktown 1781? → Frankrike
 hisb-0197 [Fransk hjälp] Vilken fransk markis stred i kontinentalarmén under den amerikanska revolutionen? → Lafayette
 hisb-0067 [Fransk-tyska kriget] Vid vilken stad tvingades en fransk armé med kejsaren att kapitulera i september 1870? → Sedan
@@ -147,6 +258,12 @@ hisb-0048 [Franska revolutionen] I vilken sorts lokal svor den franska nationalf
 hisb-0049 [Franska revolutionen] Efter vilken läkare har giljotinen fått sitt namn? → Joseph Guillotin
 hisb-0050 [Franska revolutionen] Vad krävde kvinnorna som tågade från Paris till Versailles i oktober 1789? → Lägre brödpriser
 hisb-0053 [Franska revolutionen] Vad kallades jakobinerna efter sina platser högt upp i nationalkonventet? → Berget
+* hisc-0062 [Fredsavtal] I vilken schweizisk stad förhandlades 1925 fram avtal som skulle säkra freden i Västeuropa? → Locarno
+* hisc-0063 [Fredsavtal] Vad förband sig länderna att inte använda i Briand–Kellogg-pakten från 1928? → Anfallskrig
+* hisc-0203 [Fredsavtal] I vilken italiensk stad slöt Tyskland och Sovjetunionen ett fördrag 1922? → Rapallo
+* hisd-0041 [Fredsavtal] I vilken stad undertecknades det första Osloavtalet officiellt i september 1993? → Washington
+* hisc-0169 [Fredspriset] Vilken svensk ärkebiskop fick Nobels fredspris 1930 för sitt ekumeniska arbete? → Nathan Söderblom
+* hisd-0146 [Fredspristagare] Vem fick Nobels fredspris 1979 för sitt arbete bland fattiga i Indien? → Moder Teresa
 his-0032 [Fredsslut] Genom vilken fred blev Skåne svenskt 1658? → Freden i Roskilde
 his-0038 [Fredsslut] Vilket landområde förlorade Sverige till Ryssland 1809? → Finland
 his-0076 [Fredsslut] Vilken fred avslutade stora nordiska kriget 1721? → Freden i Nystad
@@ -157,6 +274,8 @@ hisb-0036 [Fredsslut] Genom vilken fred blev Gibraltar brittiskt år 1713? → F
 hisb-0229 [Fredsslut] Vilken region skulle stormakterna främst organisera vid Berlinkongressen 1878? → Balkan
 hisb-0235 [Fredsslut] I vilken stad undertecknades freden som avslutade amerikanska frihetskriget 1783? → Paris
 hisb-0241 [Fredsslut] Vilka norska landskap fick Sverige genom freden i Brömsebro 1645? → Jämtland och Härjedalen
+* hisc-0010 [Fredsslut] Genom vilken fred lämnade Ryssland första världskriget i mars 1918? → Freden i Brest-Litovsk
+* hisd-0061 [Frihandel] I vilken stad skrev sju länder under konventionen som grundade frihandelsorganisationen Efta? → Stockholm
 hisb-0043 [Frihetshjältar] Vilket yrke hade frihetshjälten Paul Revere? → Silversmed
 hisb-0069 [Frihetskamp] Mot vilket rike utkämpade grekerna sitt frihetskrig 1821–1829? → Osmanska riket
 hisb-0070 [Frihetskamp] I vilken grekisk stad dog poeten Lord Byron år 1824? → Missolonghi
@@ -170,17 +289,37 @@ vrl-0107 [Fysikens giganter] I vilken italiensk stad föddes Galileo Galilei? �
 his-0035 [Fältslag] Var besegrades Karl XII:s armé av ryssarna 1709? → Poltava
 his-0062 [Fältslag] Vilket år besegrade Vilhelm Erövraren engelsmännen vid Hastings? → 1066
 his-0108 [Fältslag] Vid vilken stad led Tyskland ett avgörande nederlag vintern 1942–1943? → Stalingrad
+* hisc-0084 [Förbudstiden] Vad var förbjudet att tillverka och sälja i USA under förbudstiden 1920–1933? → Alkoholhaltiga drycker
+* hisd-0141 [Förbundskanslern] Vem efterträdde Konrad Adenauer som västtysk förbundskansler 1963? → Ludwig Erhard
+* hisd-0142 [Förbundskanslern] I vilken stad var Willy Brandt borgmästare innan han blev förbundskansler? → Västberlin
 sam-0002 [Före FN] Vilken amerikansk president tog initiativ till Nationernas förbund? → Woodrow Wilson
 hisa-0124 [Före reformationen] Vilken böhmisk reformator dömdes vid kyrkomötet i Konstanz och dog där 1415? → Jan Hus
 hisa-0091 [Före romarna] Vilket folk har gett namn åt den italienska regionen Toscana? → Etruskerna
+* hisd-0173 [Förenta nationerna] Vilket europeiskt land, känt för sin neutralitet, gick med i FN först 2002? → Schweiz
+* hisc-0119 [Förintelsen] I vilken förort till Berlin höll ledande nazister en ökänd konferens i januari 1942? → Wannsee
+* hisc-0120 [Förintelsen] Vilket datum 1945 befriades koncentrationslägret Auschwitz av Röda armén? → 27 januari
+* hisc-0121 [Förintelsen] I vilken stad levde Anne Frank och hennes familj när de gick under jorden? → Amsterdam
+* hisc-0188 [Förintelsen] I vilket nuvarande land ligger platsen för koncentrationslägret Auschwitz? → Polen
 his-0017 [Första världskriget] Mellan vilka år pågick första världskriget? → 1914–1918
 his-0102 [Första världskriget] I vilken stad mördades ärkehertig Franz Ferdinand 1914? → Sarajevo
+* hisc-0001 [Första världskriget] Vem avlossade skotten som dödade den österrikiske tronföljaren Franz Ferdinand 1914? → Gavrilo Princip
+* hisc-0003 [Första världskriget] Hur fördes delar av Paris garnison ut till fronten under slaget vid Marne 1914? → Med taxibilar
+* hisc-0219 [Första världskriget] Vad kallades första världskriget ofta i samtiden, innan nästa världskrig bröt ut? → Det stora kriget
+* hisc-0168 [Försvaret] Vilket år infördes värnplikt i Sverige? → 1901
+* hisc-0216 [Försvaret] Vilket år bildades Svenska Lottakåren? → 1924
+* hisd-0144 [Försvarsallianser] Vilket år upplöstes Warszawapakten formellt? → 1991
+* hisc-0097 [Försvarslinjer] Vad hette befästningslinjen som Frankrike byggde mot Tyskland under mellankrigstiden? → Maginotlinjen
+* hisd-0227 [Försvunnen] Vilket lands myndigheter grep Raoul Wallenberg i Budapest i januari 1945? → Sovjetunionens
 hisa-0157 [Gamla Uppsala] Vad kallas de tre stora gravhögarna i Gamla Uppsala oftast? → Kungshögarna
 vrl-0012 [Gamla huvudstäder] Vilken stad var Japans huvudstad från 794 till 1868? → Kyoto
 vrl-0058 [Gamla huvudstäder] Vilken stad var Brasiliens huvudstad fram till 1960, då Brasília tog över? → Rio de Janeiro
+* hisc-0080 [Gandhi] Vad kallas filosofin om icke-våldsligt motstånd som utvecklades i Indiens frihetskamp? → Satyagraha
+* hisc-0085 [Gangstrar] För vilket brott dömdes gangsterkungen Al Capone till slut? → Skattebrott
 hisb-0078 [Generaler] Från vilken stad inledde nordstatsgeneralen Sherman sin marsch mot havet 1864? → Atlanta
 hisb-0190 [Generaler] Vem var sydstaternas överbefälhavare under amerikanska inbördeskriget? → Robert E. Lee
 hisa-0070 [Germanerna] Hur många romerska legioner förintades i slaget i Teutoburgerskogen år 9? → Tre
+* hisd-0154 [Gisslandrama] I vilket land fritog israeliska kommandosoldater gisslan på en flygplats i juli 1976? → Uganda
+* hisc-0199 [Glada 20-talet] Vad kallades 1920-talets unga kvinnor med kort kjol och bobfrisyr som lyssnade på jazz? → Flapper
 his-0040 [Grannländer] Vilket år upplöstes unionen mellan Sverige och Norge? → 1905
 his-0099 [Grannländer] Vilket år förklarade sig Finland självständigt? → 1917
 his-0101 [Grannländer] Vilken finsk marskalk ledde Finlands försvar i vinterkriget? → Gustaf Mannerheim
@@ -192,13 +331,19 @@ hisa-0062 [Grekiska kolonier] Vilken nuvarande storstad började som den grekisk
 hisa-0225 [Grekiska krigare] Vad kallades de tungt bepansrade fotsoldaterna i antikens Grekland? → Hopliter
 hisa-0202 [Grekiska städer] Vad kallades torget och mötesplatsen i antika grekiska städer? → Agora
 hisa-0203 [Grekiska städer] Vad kallas en befäst stad på en klipphöjd i antikens Grekland? → Akropol
+* hisd-0180 [Gripen] Under vilket namn blev bombmannen Ted Kaczynski känd i USA? → Unabombaren
 his-0028 [Grottkonst] I vilket land finns de berömda grottmålningarna i Lascaux? → Frankrike
 hisa-0001 [Grottkonst] I vilket land ligger grottan Altamira med sina berömda målningar från stenåldern? → Spanien
 sam-0090 [Grundlagar] I vilken stad antogs USA:s konstitution 1787? → Philadelphia
 hisb-0150 [Grönland] Vilken norsk präst grundade Godthåb, nuvarande Nuuk, på Grönland år 1728? → Hans Egede
+* hisc-0160 [Grönland] Vilket land byggde militärflygplatser på Grönland 1941? → USA
+* hisd-0242 [Grönland] Vilken typ av amerikanskt bombplan havererade nära Thulebasen på Grönland 1968? → B-52
 hisb-0084 [Guldfeber] Vad kallades de som drog till Kalifornien under guldrushen, efter året 1849? → Forty-niners
 hisb-0085 [Guldfeber] I vilket kanadensiskt territorium låg Klondike, mål för en guldrusch på 1890-talet? → Yukon
 hisb-0233 [Guldfeber] I vilken nuvarande delstat bröt den stora guldrushen ut 1848? → Kalifornien
+* hisd-0044 [Gulfkriget] Vilket land invaderades av Irak den 2 augusti 1990? → Kuwait
+* hisd-0045 [Gulfkriget] Vad var USA:s kodnamn för anfallet mot Irak under Kuwaitkriget 1991? → Operation Desert Storm
+* hisd-0161 [Gulfkriget] Vad satte irakierna i brand när de drevs ut ur Kuwait 1991? → Oljekällor
 hisb-0133 [Gustavianska tiden] Mot vilket land utkämpades sjöslaget vid Svensksund 1790? → Ryssland
 hisb-0215 [Gustavianska tiden] Mot vilken kung riktade sig officerarnas Anjalaförbund 1788? → Gustav III
 hisa-0002 [Gåtfulla stenar] I vilket nuvarande land ligger Göbekli Tepe, en av världens äldsta kända kultplatser av sten? → Turkiet
@@ -212,16 +357,27 @@ hisb-0222 [Handelsposter] Vilket europeiskt land grundade kolonin Macao i Kina �
 vrl-0079 [Handelsvägar] Vad kallas det nätverk av handelsvägar som förband Kina och Europa genom Centralasien? → Sidenvägen
 his-0022 [Hansan] Vilken stad räknas som Hansans viktigaste? → Lübeck
 hisa-0244 [Hansan] Vilken skeppstyp etablerades av den tyska Hansan under medeltiden? → Kogg
+* hisc-0028 [Hemlig polis] Vad hette den säkerhetspolis som Lenins regering grundade i december 1917? → Tjekan
+* hisc-0009 [Hemliga telegram] Vilket land föreslog Tyskland i Zimmermanntelegrammet skulle gå i krig mot USA? → Mexiko
+* hisc-0192 [Hemmafronten] Vad hette den fiktiva symbolfiguren för kvinnor i den amerikanska krigsindustrin? → Rosie the Riveter
+* hisd-0166 [Himalaya] Vilket Himalayarike blev en indisk delstat efter en folkomröstning 1975? → Sikkim
 hisa-0048 [Historiens fäder] Vilken grek brukar räknas som historieämnets fader? → Herodotos
 hisa-0049 [Historiens fäder] Vem skrev verket Historia om det peloponnesiska kriget? → Thukydides
+* hisc-0234 [Hitlers Alper] Vad kallas Hitlers bergshus Kehlsteinhaus ovanför Berchtesgaden populärt? → Örnnästet
 his-0060 [Hjältar] I vilken stad räddade Raoul Wallenberg tusentals judar 1944? → Budapest
-hisa-0120 [Hundraårskriget] Mellan vilka två länder utkämpades hundraårskriget 1337–1453? → England och Frankrike
+hisa-0120 [Hundraårskriget] Mellan vilka två länder utkämpades kriget 1337–1453? → England och Frankrike
 hisa-0121 [Hundraårskriget] Med vilket vapen var de flesta i den engelska hären vid Azincourt 1415 beväpnade? → Långbåge
 hisa-0122 [Hundraårskriget] Jeanne d'Arc kallas Jungfrun av vilken stad? → Orléans
-hisa-0018 [Hällristningar] Från vilken tidsålder kommer hällristningarna i Tanum i Bohuslän? → Bronsåldern
+hisa-0018 [Hällristningar] Från vilken tidsålder kommer de berömda ristningarna i Tanum i Bohuslän? → Bronsåldern
 hisa-0206 [Hällristningar] Vad kallas figurer som under forntiden höggs in på berghällar? → Hällristningar
 hisb-0039 [Häxjakt] I vilken nuvarande amerikansk delstat ägde häxprocesserna i Salem rum 1692–1693? → Massachusetts
 hisb-0136 [Häxjakt] Vad kallas den våg av häxprocesser som drabbade Sverige 1668–1676? → Det stora oväsendet
+* hisd-0131 [I Kreml] Vilken sovjetisk ledare tog avstånd från personkulten kring Stalin i ett berömt tal 1956? → Nikita Chrusjtjov
+* hisd-0132 [I Kreml] Vem var chef för Stalins säkerhetstjänst NKVD från 1938 och avrättades 1953? → Lavrentij Berija
+* hisd-0133 [I Kreml] Vilken post hade Andrej Gromyko i Sovjetunionen från 1957 till 1985? → Utrikesminister
+* hisd-0082 [I butiken] Vilken ölsort fick säljas i vanliga svenska livsmedelsbutiker mellan 1965 och 1977? → Mellanöl
+* hisd-0218 [I etern] Vad för slags station var Radio Nord, som sände 1961–1962? → En piratradio på ett fartyg
+* hisc-0032 [I exil] I vilket land mördades revolutionären Lev Trotskij 1940? → Mexiko
 var-0113 [I riksdagen] Vilket år övergav Sverige tvåkammarriksdagen för en enda kammare? → 1971
 his-0097 [Ickevåld] Vem ledde den berömda saltmarschen i Indien 1930? → Mahatma Gandhi
 hisb-0164 [Idéhistoria] Vad kallas 1700-talets idérörelse som satte människans förnuft i centrum? → Upplysningen
@@ -231,11 +387,16 @@ his-0058 [Imperier] Vilket rike grundade Djingis khan? → Mongolväldet
 his-0095 [Imperier] Vilket år blev Indien självständigt från Storbritannien? → 1947
 his-0128 [Imperier] Vilken stad belägrade osmanerna utan framgång 1683? → Wien
 hisb-0180 [Imperier] Vilket amerikanskt fartyg sjönk i Havannas hamn 1898 och utlöste spansk-amerikanska kriget? → USS Maine
+* hisc-0029 [Inbördeskrig] Vilka två sidor stod huvudsakligen mot varandra i ryska inbördeskriget 1918–1921? → De röda och de vita
+* hisd-0163 [Inbördeskrig] I vilket land utkämpades ett långt inbördeskrig mellan 1975 och 1990? → Libanon
 hisb-0073 [Inbördeskriget] Mellan vilka år pågick det amerikanska inbördeskriget? → 1861–1865
 hisb-0074 [Inbördeskriget] Vid vilket fort i South Carolina inleddes amerikanska inbördeskriget 1861? → Fort Sumter
 hisb-0075 [Inbördeskriget] Vilken stad var huvudstad för sydstaterna under större delen av inbördeskriget? → Richmond
 hisb-0076 [Inbördeskriget] Vilket slag i juli 1863 var det blodigaste i det amerikanska inbördeskriget? → Slaget vid Gettysburg
-vrl-0078 [Indiens historia] Vilken ny stat bildades när Brittiska Indien delades 1947? → Pakistan
+* hisc-0236 [Indien] Vilken indisk politiker ledde Indian National Army, som stred på axelmakternas sida? → Subhas Chandra Bose
+* hisd-0030 [Indien] Vilket år mördades Mahatma Gandhi? → 1948
+* hisd-0164 [Indien] Av vilka mördades Indiens premiärminister Indira Gandhi 1984? → Sina egna livvakter
+vrl-0078 [Indiens historia] Vilken ny stat bildades när Brittiska Indien delades? → Pakistan
 vrl-0158 [Indiens historia] Vem blev Pakistans förste generalguvernör 1947? → Muhammad Ali Jinnah
 hisa-0183 [Indusdalen] Kring vilken flod uppstod en högkultur omkring 2600 f.Kr. i nuvarande Pakistan? → Indus
 his-0014 [Industrialisering] I vilket land började den industriella revolutionen? → Storbritannien
@@ -248,14 +409,29 @@ hisa-0221 [Inkariket] Vilket djur var mycket betydelsefullt för inkafolkets civ
 vrl-0051 [Inkariket] Vilken stad var inkarikets huvudstad? → Cusco
 vrl-0053 [Inkariket] Vilken inkahärskare tog Francisco Pizarro som gisslan 1532? → Atahualpa
 vrl-0062 [Inkariket] Vilken historiker från Yale gjorde inkastaden Machu Picchu känd för omvärlden? → Hiram Bingham
+* hisc-0037 [Internationalen] I vilken stad bildades Kommunistiska internationalen, Komintern, 1919? → Moskva
 hisb-0139 [Invandring] Vilken jordbruksmetod förknippas med skogsfinnarna som flyttade till svenska skogsbygder? → Svedjebruk
+* hisd-0042 [Iran] Hur många dagar hölls amerikanska diplomater som gisslan i Teheran 1979–1981? → 444
+* hisc-0058 [Irland] I vilken stad hade påskupproret 1916 sitt centrum? → Dublin
+* hisc-0059 [Irland] Vad kallades den irländska stat som fanns mellan 1922 och 1937? → Irländska fristaten
 hisb-0009 [Ishavet] Vilken ögrupp upptäckte nederländaren Willem Barents på sin tredje expedition? → Svalbard
 vrl-0082 [Islam] Till vilken stad flydde Muhammed från Mecka med sina anhängare? → Medina
 hisa-0099 [Islams guldålder] I vilken stad låg Visdomens hus, ett berömt bibliotek och en akademi under medeltiden? → Bagdad
 hisa-0176 [Island] Vilket år inrättades tinget på Þingvellir, som gett namn åt Islands alltinget? → 930
 hisa-0177 [Island] Vem var enligt islänningasagorna den förste nordbo som bosatte sig permanent på Island? → Ingolf Arnarson
+* hisc-0159 [Island] Vilket land ockuperade först Island i maj 1940? → Storbritannien
+* hisd-0087 [Island] Mot vilket land utkämpade Island de så kallade torskkrigen 1948–1976? → Storbritannien
+* hisd-0236 [Island] I vilken nordisk huvudstad möttes Ronald Reagan och Michail Gorbatjov 1986? → Reykjavik
 hisa-0205 [Ismannen] Vad var ismannen Ötzis dyrbaraste föremål? → En kopparyxa
+* hisc-0107 [Italien 1943] Vilken ö erövrade de allierade i Operation Husky 1943? → Sicilien
+* hisc-0210 [Italien 1943] Efter vilken ort vid Gardasjön kallas Mussolinis tyskstödda republik 1943–1945? → Salò
+* hisc-0246 [Italien 1943] Vem utnämndes till Italiens regeringschef när Mussolini avsattes i juli 1943? → Pietro Badoglio
 hisb-0071 [Italiens enande] Till vilken ö seglade Garibaldi med sina tusen frivilliga år 1860? → Sicilien
+* hisd-0155 [Jakten på nazister] I vilket land greps Adolf Eichmann av israeliska agenter 1960? → Argentina
+* hisd-0156 [Jakten på nazister] Vad ägnade Simon Wiesenthal sitt liv åt efter andra världskriget? → Att spåra nazistiska krigsförbrytare
+* hisc-0068 [Japan expanderar] Vilken kinesisk region invaderade Japan efter Mukdenincidenten 1931? → Manchuriet
+* hisc-0069 [Japan expanderar] Vilken incident nära Peking 1937 brukar ses som inledningen på andra kinesisk-japanska kriget? → Marco Polo-broincidenten
+* hisc-0072 [Japan expanderar] Vilket år slöts det avtal genom vilket Japan annekterade Korea? → 1910
 hisa-0101 [Japans historia] Vad kallades de adliga krigarna i det feodala Japan? → Samurajer
 hisa-0102 [Japans historia] Vilken japansk stad blev landets huvudstad år 710? → Nara
 hisa-0103 [Japans historia] Vilken period i Japans historia inleddes när Minamoto no Yoritomo utnämndes till shogun 1192? → Kamakuraperioden
@@ -266,20 +442,43 @@ hisb-0099 [Japans historia] Vad kallades kommendör Perrys amerikanska fartyg so
 hisb-0100 [Japans historia] Vilken samurajledare stod i spetsen för Satsumaupproret 1877? → Saigō Takamori
 hisb-0172 [Japans historia] Vilken krigarklass förlorade 1868 sina privilegier, bland annat rätten att bära två svärd? → Samurajerna
 hisa-0004 [Jordbrukets början] I vilket område i Mellanöstern började människan tidigt med jordbruk och boskapsskötsel? → Bördiga halvmånen
+* hisc-0008 [Julen 1914] Vilken sport spelade fiendesoldater mot varandra under julfreden 1914? → Fotboll
+* hisc-0218 [Julikrisen] Mot vilket land förklarade Österrike-Ungern krig den 28 juli 1914? → Serbien
+* hisd-0109 [Järnridån faller] Nära vilken ungersk stad hölls Paneuropeiska picknicken vid gränsen mot Österrike i augusti 1989? → Sopron
 hisb-0086 [Järnvägsbygget] I vilken delstat slogs den sista spiken av guld i den första transamerikanska järnvägen 1869? → Utah
 hisa-0208 [Kalifaten] Till vilken stad flyttade umayyaderna sitt rikes huvudstad? → Damaskus
 his-0005 [Kalla kriget] Vilket år föll Berlinmuren? → 1989
 his-0109 [Kalla kriget] Vilket år inträffade Kubakrisen? → 1962
 his-0114 [Kalla kriget] Vilket år bröt Koreakriget ut? → 1950
 his-0116 [Kalla kriget] Vilket år föll Saigon, vilket avslutade Vietnamkriget? → 1975
+* hisd-0001 [Kalla kriget] Vilken stad försörjdes via en luftbro när Sovjetunionen spärrade vägarna dit 1948? → Västberlin
+* hisd-0011 [Kalla kriget] I vilken stad föll Willy Brandt på knä vid ett minnesmonument 1970? → Warszawa
+* hisd-0019 [Kalla kriget] Vilken amerikansk president talade om dominoteorin vid en presskonferens 1954? → Dwight D. Eisenhower
+* hisd-0074 [Kalla kriget] Vad kallas krisen 1952 då ett svenskt räddningsflygplan sköts ned av sovjetiskt jaktflyg? → Catalinaaffären
+* hisd-0085 [Kalla kriget] Vad kallas det när ett stort land får starkt inflytande över ett mindre grannlands politik, efter Finlands efterkrigstid? → Finlandisering
+* hisd-0178 [Kalla krigets USA] För vilket brott dömdes makarna Julius och Ethel Rosenberg i USA? → Spionage
+* hisd-0037 [Kambodja] Vilket lands styrkor intog Phnom Penh i januari 1979 och störtade Röda khmererna? → Vietnam
 hisb-0195 [Kanada] Vilket år bildades Kanada som en självstyrande dominion? → 1867
+* hisd-0193 [Kanada] Vad gällde den stora folkomröstningen i den kanadensiska provinsen Québec 1980? → Provinsens självständighet
 his-0123 [Kanaler] Vilket år invigdes Suezkanalen? → 1869
 hisb-0111 [Kaplandet] Vilken nederländare grundade 1652 den bosättning som blev Kapstaden? → Jan van Riebeeck
 his-0015 [Karl XII] Vid vilken norsk fästning dödades Karl XII 1718? → Fredriksten
+* hisd-0139 [Kartan ritas om] Till vilken sovjetrepublik överfördes Krim från den ryska sovjetrepubliken 1954? → Ukraina
 hisb-0038 [Katastrofer] Vilken stad drabbades av en förödande jordbävning på allhelgonadagen 1755? → Lissabon
+* hisc-0094 [Katastrofer] I vilken kanadensisk hamnstad kolliderade två fartyg 1917 och orsakade en våldsam explosion? → Halifax
+* hisd-0248 [Katastrofer] I vilken svensk stad inträffade det stora Tuveraset i november 1977? → Göteborg
 hisb-0219 [Kejsare blir republik] Vilket år blev Brasilien republik? → 1889
 hisb-0058 [Kejsarens fall] Vilket slag 1813 kallas på tyska Völkerschlacht, folkslaget? → Slaget vid Leipzig
+* hisd-0174 [Kennedyåren] Vilken organisation för amerikanska volontärer i utvecklingsländer grundade president Kennedy 1961? → Fredskåren
+* hisd-0185 [Kidnappad] Vilken tidningsarvtagerska kidnappades 1974 och deltog sedan i ett bankrån? → Patty Hearst
 his-0031 [Kina] Nära vilken kinesisk stad finns terrakottaarmén? → Xi'an
+* hisc-0065 [Kina] Vilken kejsardynasti störtades genom Xinhairevolutionen i Kina 1911? → Qingdynastin
+* hisc-0066 [Kina] Vilken provins, som Japan fick överta i Versaillesfreden, väckte protesterna i Kinas fjärde maj-rörelse 1919? → Shandong
+* hisc-0067 [Kina] I vilken stad grundades Kinas kommunistiska parti 1921? → Shanghai
+* hisc-0205 [Kina] Vad kallas Kuomintangs fälttåg 1926–1928 som slutade med att Peking erövrades? → Norra expeditionen
+* hisd-0029 [Kina] Vilket datum 1989 slogs protesterna på Himmelska fridens torg i Peking ned av armén? → 4 juni
+* hisd-0033 [Kina] Vad kallades Kinas industri- och jordbruksprojekt åren 1958–1962? → Stora språnget
+* hisc-0212 [Kina i kriget] Vilken stad blev Republiken Kinas provisoriska huvudstad 1938, under kriget mot Japan? → Chongqing
 vrl-0071 [Kinas dynastier] Vilken kinesisk dynasti grundades av Khubilai khan? → Yuandynastin
 hisb-0101 [Kinas historia] Vem ledde det blodiga Taipingupproret i Kina 1850–1864? → Hong Xiuquan
 hisb-0102 [Kinas historia] I vilket land utbröt boxarupproret kring år 1900? → Kina
@@ -303,6 +502,8 @@ hisb-0224 [Kolonialism] Vilket europeiskt land koloniserade Angola? → Portugal
 hisb-0225 [Kolonialism] I vilken stad residerade vicekungen i Nya Spanien? → Mexico City
 hisb-0234 [Kolonialism] Vilket europeiskt land hade Indonesien som koloni fram till 1949? → Nederländerna
 hisb-0248 [Kolonialism] Vilket land förklarade Madagaskar som sin koloni 1896? → Frankrike
+* hisc-0042 [Kolonialkrig] Vilket afrikanskt land anfölls av Mussolinis Italien i oktober 1935? → Etiopien
+* hisc-0081 [Kolonialtiden] Vilket land hade suveränitet över Filippinerna från 1898 till självständigheten 1946? → USA
 vrl-0018 [Kolonialtiden] Vilket land i Sydostasien koloniserades aldrig av någon europeisk makt? → Thailand
 vrl-0042 [Kolonialtiden] Vilket år blev Algeriet självständigt från Frankrike? → 1962
 vrl-0068 [Kolonialtiden] Vilket år lämnade Storbritannien över Hongkong till Kina? → 1997
@@ -310,10 +511,15 @@ vrl-0069 [Kolonialtiden] I samband med vilket krig blev Hongkong brittiskt? → 
 his-0118 [Kolonier] Vid vilken flod låg den svenska kolonin Nya Sverige? → Delawarefloden
 his-0146 [Kolonier] Till vilket land sålde Danmark sina öar i Västindien? → USA
 hisb-0144 [Kolonier] Vilken karibisk ö var svensk koloni 1784–1878? → Saint-Barthélemy
-hisb-0145 [Kolonier] Vilket år friköptes de sista slavarna på svenska Saint-Barthélemy? → 1847
+hisb-0145 [Kolonier] Vilket år friköptes de sista slavarna i Sveriges karibiska koloni? → 1847
+* hisc-0181 [Kolonier] Vilket europeiskt land tog Libyen från Osmanska riket genom kriget 1911–1912? → Italien
+* hisd-0036 [Kolonier] Vilket år överlämnades Macao från Portugal till Kina? → 1999
 hisb-0217 [Kolonisatörer] Vilken engelsk kväkare grundade kolonin Pennsylvania? → William Penn
 hisb-0119 [Kongo] Vilket lands kung ägde Kongostaten som privat egendom fram till 1908? → Belgiens
 hisb-0184 [Korea] Vilket land invaderade Korea två gånger mellan 1592 och 1598? → Japan
+* hisd-0023 [Koreakriget] Vilken amerikansk general ledde FN-styrkorna i Koreakriget tills Truman tog ifrån honom befälet 1951? → Douglas MacArthur
+* hisd-0024 [Koreakriget] Vid vilken hamnstad nära Seoul landsteg amerikanska styrkor i september 1950? → Inchon
+* hisd-0025 [Koreakriget] I vilken by på gränsen mellan Nord- och Sydkorea undertecknades vapenstilleståndet i Koreakriget? → Panmunjom
 vrl-0076 [Koreas historia] Vilken breddgrad bestämdes 1945 som gräns mellan ockupationszonerna i Korea? → 38:e breddgraden
 vrl-0077 [Koreas historia] Vilket år ingicks vapenstilleståndet i Koreakriget? → 1953
 hisa-0111 [Korstågen] Vilket slag 1187 lade grunden för Saladins erövring av Jerusalem? → Slaget vid Hattin
@@ -326,20 +532,46 @@ hisb-0116 [Kortaste kriget] Hur länge varade kriget mellan Storbritannien och Z
 hisb-0026 [Krig i Europa] Vilken stad skövlades 1527 av kejsar Karl V:s legoknektar? → Rom
 his-0074 [Krig och fred] Mot vilket land utkämpade Sverige sitt senaste krig, 1814? → Norge
 hisb-0186 [Kriget 1812] Vilket land brände stora delar av Washington och Vita huset år 1814? → Storbritannien
+* hisc-0019 [Krigets kanoner] Vad var Tjocka Bertha under första världskriget? → En tysk mörsare
+* hisc-0245 [Krigets kanoner] Vilken stad kunde tyskarna 1918 beskjuta från västfronten med en kanon som nådde 130 kilometer? → Paris
 sam-0025 [Krigets regler] Vilket år kom den första Genèvekonventionen, om sårade soldater i krig? → 1864
+* hisc-0177 [Krigföring] Vad kallas den rörliga krigföring med stridsvagnar som Heinz Guderian införde i tyska armén? → Blixtkrig
+* hisc-0151 [Krigsbarnen] Ungefär hur många finska barn reste till Sverige under vinterkriget och fortsättningskriget? → 70 000
+* hisc-0235 [Krigsindustri] Vad kallades de amerikanska lastfartyg som massproducerades 1941–1945? → Libertyfartyg
+* hisc-0002 [Krigsplaner] Genom vilket land skulle den tyska huvudstyrkan enligt Schlieffenplanen gå in i Frankrike? → Belgien
+* hisc-0101 [Krigsplaner] Vad hette Tysklands aldrig genomförda plan att invadera Storbritannien? → Operation Sjölejon
+* hisc-0204 [Krigsskadestånd] Efter vem uppkallades 1924 års plan för Tysklands krigsskadestånd? → Charles G. Dawes
+* hisc-0130 [Krigsslutet] Vilket datum firas segerdagen 1945 i större delen av Europa? → 8 maj
+* hisc-0143 [Krigsslutet] Vem meddelade Japans kapitulation i ett inspelat radiotal den 15 augusti 1945? → Kejsar Hirohito
+* hisc-0239 [Krigsslutet] Vilket datum undertecknades Japans kapitulation formellt? → 2 september 1945
+* hisc-0095 [Krigsutbrottet] Vilket land anföll Tyskland den 1 september 1939? → Polen
+* hisc-0096 [Krigsutbrottet] I vilken stad undertecknades Molotov–Ribbentrop-pakten i augusti 1939? → Moskva
+* hisc-0244 [Krigsutbrottet] Vilka två stormakter förklarade krig mot Tyskland den 3 september 1939? → Storbritannien och Frankrike
 his-0122 [Krimkriget] Under vilket krig blev sjuksköterskan Florence Nightingale berömd? → Krimkriget
 hisb-0062 [Krimkriget] Vid vilken stad på Krim red Lätta brigaden sitt ödesdigra anfall 1854? → Balaklava
 hisb-0063 [Krimkriget] Vilken rysk fästning på Åland förstördes under Krimkriget 1854? → Bomarsund
+* hisc-0217 [Krispolitik] Vad kallas skämtsamt krisuppgörelsen 1933 mellan Socialdemokraterna och Bondeförbundet? → Kohandeln
+* hisd-0219 [Kristider] Vilket var det sista livsmedlet att ransoneras i Sverige, fram till augusti 1951? → Kaffe
 hisa-0159 [Kristnandet] Vilken missionär har kallats Nordens apostel? → Ansgar
 hisa-0209 [Kristnandet] Vilket år blev kristendomen officiell religion i Kievriket? → 988
+* hisd-0090 [Kronkrisen] Till vilken nivå höjde Riksbanken marginalräntan i september 1992 för att försvara kronan? → 500 procent
 hisb-0033 [Krutkonspirationen] Vilken byggnad i London planerade Guy Fawkes och hans medsammansvurna att spränga 1605? → Westminsterpalatset
+* hisd-0107 [Kubakrisen] Hur många dagar varade Kubakrisen? → 13
+* hisd-0108 [Kubakrisen] Från vilket land drog USA i hemlighet tillbaka kärnvapenrobotar som en del av lösningen på Kubakrisen? → Turkiet
+* hisd-0111 [Kuppförsök] Vilket lands parlament ockuperades av beväpnade gendarmer under ett kuppförsök den 23 februari 1981? → Spanien
+* hisd-0212 [Kvinnor i politiken] Vilken ministerpost fick Karin Söder 1976 som första kvinna i Sverige? → Utrikesminister
+* hisd-0213 [Kvinnor i politiken] Vilken svensk politiker fick Nobels fredspris 1982 för sitt arbete för nedrustning? → Alva Myrdal
 hisa-0166 [Kyrkan i Norden] Vilken stad blev ärkebiskopssäte för hela Norden i början av 1100-talet? → Lund
 hisa-0182 [Kyrkan i Norden] Vilket år fick Sverige en egen ärkebiskop, med säte i Uppsala? → 1164
 hisa-0123 [Kyrkans splittring] Vilket år skildes den östortodoxa och den romersk-katolska kyrkan åt i den stora schismen? → 1054
+* hisd-0140 [Kända döttrar] Vilken diktator var far till Svetlana Allilujeva? → Josef Stalin
 hisa-0041 [Kända fynd] Nära vilken utgrävningsplats hittades Dödahavsrullarna? → Qumran
 hisa-0058 [Kända fynd] Vad är Antikytheramekanismen, som hittades i ett grekiskt skeppsvrak år 1901? → En analog dator
 hisa-0250 [Kända fynd] Vilket folk anlade begravningsplatsen Sutton Hoo i östra England? → Anglosaxarna
 vrl-0026 [Kärlekens monument] Till minne av vem lät Shah Jahan uppföra Taj Mahal? → Mumtaz Mahal
+* hisd-0014 [Kärnvapen] Vad kallas det största kärnvapen som någonsin testats, sprängt av Sovjetunionen 1961? → Tsarbomben
+* hisd-0021 [Kärnvapen] Vilket år provsprängde Sovjetunionen sin första atombomb? → 1949
+* hisd-0200 [Kärnvapen] På vilken atoll i Stilla havet genomförde Frankrike kärnvapenprov ända in på 1990-talet? → Moruroa
 hisb-0206 [Lag och rätt] Vilken fransk lagbok började gälla år 1804? → Code Napoléon
 hisa-0045 [Lagens historia] I vilket museum förvaras stelen med Hammurabis lagar i dag? → Louvren
 hisa-0249 [Lagens historia] Vad kallas den lagsamling som publicerades 529–534 på uppdrag av den bysantinske kejsaren Justinianus? → Corpus juris civilis
@@ -351,14 +583,36 @@ hisb-0094 [Latinamerika] Vilken europeisk armé slog mexikanerna tillbaka vid Pu
 hisb-0096 [Latinamerika] Vilket land avskaffade slaveriet genom den så kallade Gyllene lagen 1888? → Brasilien
 hisb-0182 [Latinamerika] Från vilket land kom frihetshjälten José de San Martín? → Argentina
 hisb-0227 [Latinamerika] I vilket land är Bernardo O'Higgins nationalhjälte? → Chile
+* hisd-0106 [Latinamerika] Vilket datum 1973 störtades Chiles president Salvador Allende i en militärkupp? → 11 september
+* hisd-0190 [Latinamerika] I vilket land var Óscar Romero ärkebiskop när han mördades 1980? → El Salvador
+* hisd-0191 [Latinamerika] I vilket land verkade stadsgerillan Tupamaros? → Uruguay
+* hisd-0192 [Latinamerika] Vilken drogkartell leddes av Pablo Escobar? → Medellínkartellen
 vrl-0055 [Latinamerikas historia] Vem ledde den regering som tog makten på Kuba efter revolutionen 1959? → Fidel Castro
 vrl-0057 [Latinamerikas historia] Från vilket land blev Brasilien självständigt 1822? → Portugal
+* hisc-0103 [Leningrad] Ungefär hur länge varade belägringen av Leningrad under andra världskriget? → Cirka 900 dagar
+* hisc-0104 [Leningrad] Över vilken sjö gick isvägen livets väg till det belägrade Leningrad? → Ladoga
+* hisc-0100 [Luftkriget] Vad kallas den tyska bombkampanjen mot London som inleddes i september 1940? → Blitzen
+* hisc-0178 [Luftkriget] Vilket slags luftfarkoster använde tyskarna för att bomba Storbritannien under första världskriget? → Zeppelinare
+* hisc-0196 [Luftkriget] Vem ledde det tyska flygvapnet Luftwaffe under andra världskriget? → Hermann Göring
+* hisc-0208 [Luftkriget] Vilken engelsk stad drabbades av ett förödande tyskt bombanfall den 14 november 1940? → Coventry
+* hisc-0233 [Luftkriget] Vilket brittiskt jaktplan deltog i större antal än Spitfire i slaget om Storbritannien? → Hawker Hurricane
+* hisc-0125 [Luftlandsättning] Vilken grekisk ö erövrade Tyskland 1941 genom en stor luftburen invasion? → Kreta
+* hisd-0177 [Läckan] Vad kallas de hemliga dokument om Vietnamkriget som Daniel Ellsberg läckte? → Pentagon Papers
 hisa-0165 [Lärosäten] Vilket är Nordens äldsta universitet, grundat 1477? → Uppsala universitet
 hisa-0210 [Lärosäten] Vilket är det äldsta universitetet i den engelskspråkiga världen? → Oxford
 hisb-0142 [Lärosäten] Vilket universitet grundades 1666, kort efter att Skåne blivit svenskt? → Lunds universitet
+* hisd-0149 [Maos Kina] Vad kallades de unga radikaler som stödde Mao under kulturrevolutionen? → Rödgardister
+* hisd-0150 [Maos Kina] Vad kallades maktgruppen kring Maos fru Jiang Qing under kulturrevolutionen? → De fyras gäng
 hisa-0143 [Mayafolket] Vilken kultur byggde staden Chichén Itzá på Yucatánhalvön? → Mayakulturen
 hisa-0194 [Mayafolket] Vilket tal byggde mayafolkets talsystem på? → 20
 his-0113 [Medborgarrätt] I vilken stad höll Martin Luther King talet I Have a Dream 1963? → Washington D.C.
+* hisd-0092 [Medborgarrätt] Vem vägrade 1955 att lämna sin sittplats på en buss i Montgomery till en vit man? → Rosa Parks
+* hisd-0093 [Medborgarrätt] Ungefär hur länge varade bussbojkotten i Montgomery som inleddes 1955? → Drygt ett år
+* hisd-0094 [Medborgarrätt] Vilken organisation var Malcolm X en av de mest kända medlemmarna i? → Nation of Islam
+* hisd-0100 [Medborgarrätt] I vilken stad mördades Martin Luther King 1968? → Memphis
+* hisd-0157 [Medelhavet] Vilken kyrkoman blev det självständiga Cyperns förste president 1960? → Makarios III
+* hisd-0158 [Medelhavet] Vilket lands militära intervention 1974 ledde till att Cypern delades? → Turkiet
+* hisd-0159 [Medelhavet] Vilket land styrdes av en militärjunta, den så kallade Översteregimen, 1967–1974? → Grekland
 hisa-0227 [Medeltida böcker] Vilket språk var romarrikets skriftspråk och dominerade Europas skrift under medeltiden? → Latin
 hisa-0135 [Medeltida resenärer] I vilken stad föddes den medeltida världsresenären Ibn Battuta? → Tanger
 his-0012 [Medeltiden] Vilken pandemi drabbade Europa hårt i mitten av 1300-talet? → Digerdöden
@@ -374,6 +628,15 @@ hisa-0136 [Medeltidens samhälle] Vad kallas det medeltida samhällssystem som b
 hisa-0230 [Medeltidens samhälle] Vad kallas systemet där bönder var lagligen bundna till ett gods och inte fick flytta därifrån? → Livegenskap
 his-0119 [Mellankrigstiden] Vilket år kraschade Wall Street och inledde den stora depressionen? → 1929
 his-0120 [Mellankrigstiden] Vilken general segrade i spanska inbördeskriget? → Francisco Franco
+* hisc-0039 [Mellankrigstiden] Vilken stat återupprättades genom Lateranfördragen mellan Italien och påven 1929? → Vatikanstaten
+* hisc-0076 [Mellanöstern] Vilket uttalande från 1917 stödde ett judiskt nationalhem i Palestina? → Balfourdeklarationen
+* hisc-0077 [Mellanöstern] Vilka två länder slöt det hemliga Sykes-Picot-avtalet om Mellanöstern 1916? → Frankrike och Storbritannien
+* hisc-0183 [Mellanöstern] Vilket land förvaltade Palestina på uppdrag av Nationernas förbund 1920–1948? → Storbritannien
+* hisd-0039 [Mellanöstern] Vilket år utkämpades Sexdagarskriget mellan Israel och dess arabiska grannar? → 1967
+* hisd-0040 [Mellanöstern] Under vilken judisk helgdag anföll Egypten och Syrien Israel i oktober 1973? → Jom kippur
+* hisd-0043 [Mellanöstern] Vilket år tog Iran–Irak-kriget slut? → 1988
+* hisd-0047 [Mellanöstern] Vilket år bildades Palestinska befrielseorganisationen PLO? → 1964
+* hisd-0048 [Mellanöstern] I vilken stad sköts Israels premiärminister Yitzhak Rabin i november 1995? → Tel Aviv
 hisa-0191 [Mesoamerika] Vilken kultur har kallats Mesoamerikas modercivilisation? → Olmekerna
 hisa-0014 [Mesopotamien] Vid vilken flod låg den sumeriska staden Uruk? → Eufrat
 hisa-0036 [Mesopotamien] I vilket nuvarande land ligger huvuddelen av det forntida Mesopotamien? → Irak
@@ -381,18 +644,32 @@ hisa-0043 [Mesopotamien] Vilket mesopotamiskt rike brukar kallas världens förs
 hisa-0044 [Mesopotamien] Vilket folk uppfann talsystemet med bas 60, som gett timmen dess 60 minuter? → Sumererna
 vrl-0049 [Mesopotamien] Mellan vilka två floder låg Mesopotamien? → Eufrat och Tigris
 hisa-0233 [Metallernas tid] Vad kallas den kopparstenålder som i vissa områden räknas mellan stenåldern och bronsåldern? → Kalkolitikum
+* hisd-0198 [Miljökatastrofer] Vilken sorts fartyg var Torrey Canyon, som gick på grund utanför Cornwall 1967? → En oljetanker
 hisa-0095 [Mongolerna] Vad kallades det mongoliska rike som på 1200-talet erövrade östra Europa? → Gyllene horden
 hisa-0096 [Mongolerna] Vilka besegrade mongolerna i slaget vid Ain Jalut år 1260? → Mamlukerna
 hisa-0097 [Mongolerna] Vilken stad var under en period huvudort i Mongolväldet? → Karakorum
 hisa-0098 [Mongolerna] Vilka erövrade Bagdad år 1258? → Mongolerna
 hisa-0231 [Mongolerna] Vilket rike blev år 1279 världshistoriens största sammanhängande imperium? → Mongolväldet
-hisa-0092 [Mordet på Caesar] Vilken av Caesars förtrogna fanns bland de sammansvurna som mördade honom? → Marcus Junius Brutus
+* hisd-0095 [Mordet i Dallas] Efter vem fick kommissionen som utredde mordet på John F. Kennedy sitt namn? → Earl Warren
+* hisd-0096 [Mordet i Dallas] Vem sköt Lee Harvey Oswald två dagar efter mordet på president Kennedy? → Jack Ruby
+hisa-0092 [Mordet på Caesar] Vilken av Roms diktators förtrogna fanns bland de sammansvurna som mördade honom? → Marcus Junius Brutus
 hisa-0109 [Morerna i Spanien] Vilken stad var morernas sista fäste i Spanien, tills den föll 1492? → Granada
 hisa-0110 [Morerna i Spanien] Vilket år nådde den islamiska expansionen Iberiska halvön? → 711
 hisa-0198 [Morerna i Spanien] Vad kallade muslimerna de områden de kontrollerade på Iberiska halvön? → al-Andalus
 hisa-0248 [Morerna i Spanien] Vad kallades de muslimer som erövrade och bebodde Iberiska halvön från 700-talet? → Morer
 hisa-0015 [Mossliken] I vilken del av Danmark hittades mossliket Tollundmannen år 1950? → Jylland
+* hisc-0052 [Mot kriget] Vilket område lät Hitler besätta med trupper i mars 1936, i strid med Versaillesfördraget? → Rhenlandet
+* hisc-0053 [Mot kriget] Vilket tyskt ord används för Nazitysklands anslutning av sitt södra grannland i mars 1938? → Anschluss
+* hisc-0054 [Mot kriget] Vilket område fick Tjeckoslovakien avstå till Tyskland enligt Münchenöverenskommelsen 1938? → Sudetlandet
+* hisc-0211 [Mot kriget] Vilka tre länder slöt Stresafronten 1935 för att stoppa Nazitysklands ambitioner? → Frankrike, Storbritannien och Italien
+* hisc-0241 [Mot kriget] Vilket område återförenades med Tyskland i mars 1939, efter att Litauen förgäves sökt stöd? → Memelland
+* hisc-0117 [Motstånd] Vem placerade bomben i attentatet mot Hitler den 20 juli 1944? → Claus von Stauffenberg
+* hisc-0118 [Motstånd] Vilken motståndsgrupp bildade studenter i München, bland dem syskonen Hans och Sophie Scholl? → Vita rosen
+* hisd-0003 [Muren] Vilket år började Berlinmuren byggas? → 1961
+* hisd-0022 [Muren] Vad kallades Berlinmuren officiellt i Östblocket? → Antifascistiska skyddsvallen
+* hisd-0006 [Murens fall] Vilken östtysk partifunktionär meddelade 1989 av misstag att gränserna var öppna? → Günter Schabowski
 vrl-0063 [Mystiska statyer] Vad kallas de stora stenstatyerna på Påskön? → Moai
+* hisc-0022 [Myter] Vad fick den tyska armén enligt en efterkrigsmyt i ryggen av politikerna och hemmafronten? → En dolkstöt
 hisb-0020 [Myteri] Vem ledde myteriet på det brittiska skeppet Bounty år 1789? → Fletcher Christian
 hisb-0021 [Myteri] På vilken obebodd ö slog sig myteristerna från Bounty ned? → Pitcairn
 dju-0131 [Människans ursprung] I vilket land hittades det berömda fossilet Lucy år 1974? → Etiopien
@@ -401,6 +678,7 @@ hisa-0025 [Människans ursprung] Vilken art av förmänniska tillhörde fossilen
 hisa-0204 [Människans ursprung] I vilken världsdel tros vår art, Homo sapiens, ha utvecklats? → Afrika
 hisa-0243 [Människans ursprung] Vilken art tillhörde det berömda fossilet Lucy? → Australopithecus afarensis
 sam-0091 [Mänskliga rättigheter] Vilket land antog 1789 Deklarationen om människans och medborgarens rättigheter? → Frankrike
+* hisc-0209 [Märkliga resor] Vilken högt uppsatt nazist flög på egen hand till Skottland i maj 1941? → Rudolf Hess
 hisb-0218 [Namnens historia] Vilken amerikansk delstat har fått sitt namn efter jungfrudrottningen Elisabet I? → Virginia
 his-0091 [Napoleon] Vilket år besegrades Napoleon slutgiltigt vid Waterloo? → 1815
 hisb-0055 [Napoleonkrigen] Vilket slag 1805 kallas trekejsarslaget? → Slaget vid Austerlitz
@@ -410,18 +688,59 @@ hisb-0061 [Napoleonkrigen] Till vilken ö i Medelhavet förvisades Napoleon år 
 hisb-0228 [Napoleonkrigen] Vilken preussisk fältmarskalk kom Wellington till hjälp vid Waterloo 1815? → Gebhard von Blücher
 hisb-0146 [Napoleontiden] Genom vilken fred 1814 avträdde Danmark Norge till Sveriges kung? → Freden i Kiel
 hisb-0052 [Nationalsånger] I vilken stad framfördes Marseljäsen offentligt för första gången 1792? → Strasbourg
+* hisc-0014 [Nationernas förbund] Vilket år blev Tyskland medlem i Nationernas förbund? → 1926
+* hisc-0073 [Nationernas förbund] Vilka två länder lämnade Nationernas förbund år 1933? → Tyskland och Japan
+* hisc-0043 [Nazismens väg] I vilken stad gjorde Hitler och hans parti ett misslyckat kuppförsök i november 1923? → München
+* hisc-0044 [Nazismens väg] Var befann sig Hitler när han dikterade första delen av Mein Kampf? → I fängelset i Landsberg
+* hisc-0046 [Nazismens väg] Vilken nazistisk organisation drabbades av utrensningen under de långa knivarnas natt 1934? → SA
+* hisc-0048 [Nazityskland] Vad var Gestapo i Nazityskland? → Den hemliga statspolisen
+* hisc-0049 [Nazityskland] Vem var Nazitysklands propagandaminister? → Joseph Goebbels
+* hisc-0050 [Nazityskland] I vilken stad presenterades de antisemitiska raslagarna 1935 under en partidag? → Nürnberg
+* hisc-0051 [Nazityskland] Vad kallas pogromen mot judar i Tyskland natten mellan den 9 och 10 november 1938? → Kristallnatten
+* hisc-0175 [Nazityskland] Vad hette Nazitysklands ungdomsorganisation, ofta förkortad HJ? → Hitlerjugend
+* hisd-0119 [Nedrustning] Vilken sorts kärnvapen avskaffades genom INF-avtalet mellan USA och Sovjetunionen 1987? → Medeldistansrobotar
+* hisd-0201 [Nedrustning] Vilken amerikansk president undertecknade ABM-avtalet med Leonid Brezjnev 1972? → Richard Nixon
+* hisd-0202 [Nedrustning] Vilket land föreslog det som blev Icke-spridningsavtalet om kärnvapen från 1968? → Irland
+* hisc-0190 [Neutralitet] Vilket nordiskt land förklarade sig neutralt och höll sig utanför andra världskriget? → Sverige
+* hisc-0206 [New Deal] Vilken amerikansk myndighet grundades 1933 för att bygga ut infrastruktur i en hel floddal? → Tennessee Valley Authority
 hisb-0201 [Nilens källa] Vilken sjö pekade John Speke ut som Nilens källa på 1860-talet? → Victoriasjön
+* hisd-0028 [Nobels fredspris] Vilken vietnamesisk förhandlare avböjde Nobels fredspris 1973, som han skulle ha delat med Henry Kissinger? → Le Duc Tho
+* hisd-0054 [Nobels fredspris] Vilken sydafrikansk ärkebiskop fick Nobels fredspris 1984? → Desmond Tutu
+* hisd-0058 [Nobels fredspris] Vilket år fick Nelson Mandela Nobels fredspris? → 1993
+* hisd-0101 [Nobels fredspris] Vilket år fick Martin Luther King Nobels fredspris? → 1964
+* hisc-0207 [Nordafrika 1942] Var landsteg de allierade i Operation Torch i november 1942? → Algeriet och Marocko
 hisa-0188 [Nordamerikas forntid] I vilken nuvarande amerikansk delstat låg den förcolumbianska staden Cahokia? → Illinois
+* hisc-0152 [Norden 1940] Vilket datum 1940 anföll Tyskland Danmark och Norge? → 9 april
+* hisc-0249 [Norden 1940] Vad var kodnamnet för Tysklands invasion av Danmark och Norge 1940? → Operation Weserübung
+* hisd-0065 [Norden och EU] Vilket område lämnade 1985 som första region Europeiska gemenskapen? → Grönland
+* hisd-0112 [Nordirland] I vilken stad i Nordirland ägde Blodiga söndagen rum den 30 januari 1972? → Londonderry
+* hisd-0113 [Nordirland] Vilket år slöts Långfredagsavtalet om Nordirland? → 1998
 hisb-0126 [Nordisk union] Vilket år upphörde Kalmarunionen? → 1523
 hisa-0163 [Nordiska unioner] Vilka tre riken förenades i Kalmarunionen 1397? → Danmark, Norge och Sverige
+* hisd-0228 [Norge] Vad var det demonstranterna i Alta i norra Norge försökte stoppa kring 1980? → En vattenkraftsutbyggnad
+* hisd-0229 [Norge] För vad greps norrmannen Arne Treholt på Oslos flygplats 1984? → Spioneri
+* hisd-0230 [Norge] Vilken FN-organisation ledde Gro Harlem Brundtland 1998–2003? → WHO
+* hisd-0238 [Norge] Vem efterträdde Haakon VII som Norges kung 1957? → Olav V
+* hisd-0239 [Norge] Vilket år blev Harald V kung av Norge? → 1991
+* hisc-0153 [Norge 1940] Vilket tyskt krigsfartyg sänktes i Oslofjorden vid Drøbak när Tyskland anföll Norge 1940? → Blücher
+* hisc-0154 [Norge 1940] Vilken nordnorsk hamnstad var skådeplats för hårda strider mellan april och juni 1940? → Narvik
 hisa-0155 [Norges historia] I vilket slag år 1030 stupade Olof Haraldsson, senare känd som Olav den helige? → Slaget vid Stiklestad
 hisb-0154 [Norges historia] Vad hette Norges huvudstad Oslo mellan 1624 och 1924? → Christiania
 hisb-0023 [Nya Nederländerna] Vilken ö köpte Peter Minuit av ursprungsbefolkningen år 1626? → Manhattan
 hisb-0189 [Nya Nederländerna] Vilken stad hette från början Nieuw Amsterdam? → New York
 hisa-0089 [Nya Rom] Till vilken stad flyttade Konstantin den store Romarrikets huvudstad år 330? → Byzantion
 hisb-0024 [Nya Sverige] Vilken amerikansk stad ligger där Nya Sveriges Fort Christina låg? → Wilmington
+* hisc-0074 [Nya Turkiet] Vilken huvudbonad förbjöds i Turkiet 1925 som ett avståndstagande från det osmanska arvet? → Fez
+* hisc-0075 [Nya Turkiet] Vilket fredsavtal från 1923 fastställde i stort den moderna turkiska statens gränser? → Lausannefreden
+* hisc-0248 [Nya Turkiet] Vilket år avskaffade Kemal Atatürk det osmanska kalifatet? → 1924
+* hisc-0193 [Nya gränser] Vilket land fick Sydtyrolen genom freden i Saint-Germain 1919? → Italien
+* hisc-0034 [Nya namn] Vad döptes Sankt Petersburg om till 1914 för att slippa ett tyskklingande namn? → Petrograd
 hisb-0239 [Nya nationer] Vilket afrikanskt land bildades 1847 för frigivna amerikanska slavar? → Liberia
+* hisc-0064 [Nya stater] Vad hette Jugoslavien när landet bildades 1918? → Serbernas, kroaternas och slovenernas kungarike
+* hisc-0088 [Nya stater] Från vilket land fick Panama sin slutliga självständighet 1903? → Colombia
+* hisd-0038 [Nya stater] Vilket år bröt sig Östpakistan ur Pakistan och bildade Bangladesh? → 1971
 hisb-0141 [Nya städer] Vilken skånsk stad grundades 1614 av den danske kungen Kristian IV? → Kristianstad
+* hisc-0006 [Nya vapen] I vilket slag 1916 användes stridsvagnen för första gången? → Slaget vid Somme
 hisb-0007 [Nya världen] Vilken stad i Kanada grundades av fransmannen Samuel de Champlain? → Québec
 hisb-0191 [Nya världen] Vilken bosättning från 1607 var den första permanenta engelska kolonin i nuvarande USA? → Jamestown
 hisb-0192 [Nya världen] Vilken engelsk kapten och kolonist i Jamestown har blivit känd för sitt möte med Pocahontas? → John Smith
@@ -429,23 +748,38 @@ hisb-0221 [Nya världen] Vilken stad i nuvarande USA anlades av fransmännen 171
 hisb-0230 [Nya världen] Vilken gröda gjorde till slut den engelska kolonin Jamestown lönsam? → Tobak
 hisb-0244 [Nya världen] Vilken spanjor anlade Buenos Aires år 1536? → Pedro de Mendoza
 hisb-0088 [Nybyggare] Hur stor mark kunde en nybyggare få enligt den amerikanska homesteadlagen 1862? → 160 acres
+* hisd-0136 [Nära ögat] Vad lät den sovjetiske officeren Stanislav Petrov bli att göra när varningssystemet visade missiler på väg 1983? → Slå larm
 hisb-0121 [Oceanien] Vilket folk slöt Waitangifördraget med Storbritannien år 1840? → Maorierna
 hisb-0122 [Oceanien] Vad var den första brittiska bosättningen i Australien, grundad 1788? → En straffkoloni
 hisb-0123 [Oceanien] Vilket år annekterades Hawaii av USA? → 1898
+* hisc-0126 [Ockupation] Vilka ögrupper under brittiska kronan ockuperades av Tyskland under andra världskriget? → Kanalöarna
+* hisd-0168 [Ockupation] Vilket land invaderade Östtimor i december 1975? → Indonesien
 hisb-0018 [Okänd kust] Vilken brittisk sjöfarare seglade runt Australien 1801–1803 och kallade kontinenten Australia? → Matthew Flinders
+* hisd-0127 [Oliktänkande] Vad kallades gruppen av tjeckoslovakiska regimkritiker som bildades på 1970-talet? → Charta 77
+* hisd-0137 [Oliktänkande] Till vilket land utvisades författaren Aleksandr Solzjenitsyn från Sovjetunionen 1974? → Västtyskland
+* hisd-0138 [Oliktänkande] Till vilken stad förvisades fredspristagaren Andrej Sacharov efter kritik mot kriget i Afghanistan? → Gorkij
+* hisd-0226 [Olof Palme] Vilken stad handlade Olof Palmes omtalade jultal 1972 om? → Hanoi
+* hisd-0182 [Olösta fall] Vilken amerikansk fackföreningsledare försvann spårlöst 1975? → Jimmy Hoffa
+* hisd-0183 [Olösta fall] Hur flydde den så kallade D.B. Cooper från flygplanet han kapade i USA 1971? → Med fallskärm
+* hisd-0184 [Olösta fall] Vad gjorde Australiens premiärminister Harold Holt när han försvann spårlöst 1967? → Simmade i havet
 hisb-0250 [Opiumkrigen] Vilken kinesisk ämbetsman lät förstöra tjugotusen kistor opium år 1839? → Lin Zexu
 hisb-0047 [Ord som förändrade] Vilken skrift av Thomas Paine argumenterade 1776 för koloniernas frigörelse från Storbritannien? → Common Sense
+* hisc-0220 [Ord ur historien] Vad betyder det ryska ordet sovjet, som gav Sovjetunionen dess namn? → Råd
 hisb-0193 [Ordets ursprung] Efter vem har brittiska poliser fått smeknamnet bobby? → Robert Peel
 hisb-0170 [Organisationer] Vem grundade Frälsningsarmén i London år 1865? → William Booth
 hisa-0107 [Osmanerna] Vilket rike stred mot serberna i slaget på Trastfältet 1389? → Osmanska riket
 hisb-0027 [Osmanska riket] Vilket kungarikes armé krossades av osmanerna i slaget vid Mohács 1526? → Ungerns
 hisb-0173 [Osmanska riket] Vilket rike kallades Europas sjuke man under 1800-talet? → Osmanska riket
 hisb-0175 [Osmanska riket] Vad kallades den osmanske sultanens elitinfanteri? → Janitsjarer
+* hisd-0135 [Oväntat besök] Nära vilken plats landade den unge tysken Mathias Rust sitt sportflygplan 1987? → Röda torget
+* hisd-0088 [Palmemordet] I korsningen mellan Sveavägen och vilken gata sköts Olof Palme 1986? → Tunnelgatan
+* hisd-0216 [Palmemordet] Vilken film hade Olof och Lisbeth Palme sett på bio kvällen då han mördades? → Bröderna Mozart
+* hisd-0217 [Palmemordet] Vilken polischef ledde den första spaningen efter Olof Palmes mördare? → Hans Holmér
 hisa-0039 [Pengarnas historia] I vilket antikt rike präglades de första kända mynten, omkring 600 f.Kr.? → Lydien
 his-0107 [Penningväsen] Vilket år grundades Riksbanken, världens äldsta centralbank? → 1668
 hisa-0234 [Perserkrigen] Vad kallas krigen mellan grekerna och perserriket som började omkring 490 f.Kr.? → Perserkrigen
 hisa-0040 [Perserriket] Vilket persiskt rike hade Persepolis som huvudstad? → Akemeniderriket
-hisb-0242 [Pilgrimsfäderna] Från vilken engelsk hamnstad seglade Mayflower år 1620? → Plymouth
+hisb-0242 [Pilgrimsfäderna] Från vilken engelsk hamnstad seglade skeppet med pilgrimsfäderna år 1620? → Plymouth
 hisb-0161 [Pirater] Vilken ökänd pirat hette egentligen Edward Teach? → Svartskägg
 hisb-0162 [Pirater] Vilken hamnstad på Jamaica, känd som tillhåll för sjörövare, förstördes av en jordbävning 1692? → Port Royal
 his-0121 [Polarforskare] Vad hette vätgasballongen i Andrées polarexpedition 1897? → Örnen
@@ -453,12 +787,21 @@ his-0124 [Polarforskare] Vem ledde den första expeditionen som nådde Sydpolen 
 his-0126 [Polarforskare] Med vilket fartyg seglade Nordenskiöld genom Nordostpassagen 1878–1880? → Vega
 his-0140 [Polarforskare] Vem ledde den första expeditionen över Grönlands inlandsis 1888? → Fridtjof Nansen
 hisb-0213 [Polarforskning] På vilken ö hittades kvarlevorna efter Andrées ballongexpedition år 1930? → Vitön
-hisb-0214 [Polarforskning] Vad hette fartyget som byggdes för Fridtjof Nansens polarfärd 1893? → Fram
+hisb-0214 [Polarforskning] Vad hette fartyget som byggdes för den norska polarexpeditionen 1893? → Fram
 hisb-0238 [Polen] Hur många gånger delades Polen upp mellan grannstaterna under 1700-talet? → Tre
+* hisd-0080 [Politisk strid] Mot vad hölls en stor demonstration i Stockholm den 4 oktober 1983? → Löntagarfonderna
 hisa-0132 [Portugals expansion] Vilken nordafrikansk stad erövrades av portugiserna år 1415? → Ceuta
+* hisd-0126 [Pragvåren] Pragvårens reformer beskrevs som socialism med ett mänskligt … vad? → Ansikte
+* hisd-0175 [Presidenten] Vilken skådespelare ville John Hinckley imponera på när han sköt president Reagan? → Jodie Foster
+* hisd-0176 [Presidenten] Vilken amerikansk president ställdes inför riksrätt men frikändes 1999? → Bill Clinton
+* hisd-0188 [Presidenten] Vilken amerikansk president benådade sin företrädare Richard Nixon 1974? → Gerald Ford
 hisb-0247 [Puritaner] Vilken stad grundades av puritanska kolonisatörer i Massachusetts 1630? → Boston
 his-0019 [Pyramider] Vid vilken stad ligger de stora pyramiderna? → Giza
+* hisd-0147 [På flykt] Från vilken stad flydde Dalai lama till fots i mars 1959? → Lhasa
 hisa-0137 [Påvar] I vilken fransk stad residerade påvarna 1309–1377? → Avignon
+* hisd-0116 [Påvar] Från vilket land kom påven Johannes Paulus II? → Polen
+* hisd-0103 [Reaganåren] Vilka rebeller i Nicaragua finansierades i hemlighet med pengar från vapenförsäljning till Iran? → Contras
+* hisd-0104 [Reaganåren] Vad kallades Reagans planerade robotförsvar SDI i dagligt tal? → Star Wars
 his-0069 [Reformationen] Vilket år publicerade Martin Luther sina 95 teser? → 1517
 hisb-0198 [Reformationen] I vilken stad hölls det katolska kyrkomötet 1545–1563, kyrkans svar på reformationen? → Trento
 hisb-0199 [Reformationen] Vilken katolsk orden stadfästes av påven Paulus III år 1540? → Jesuitorden
@@ -467,11 +810,14 @@ hisb-0249 [Reformationen] I vilken schweizisk stad utvecklades Huldrych Zwingli 
 hisb-0029 [Religionskrig] Vilken grupp drabbades av massakern under Bartolomeinatten i Paris 1572? → Hugenotterna
 hisb-0030 [Religionskrig] Vilket år utfärdade Henrik IV ediktet i Nantes, som gav hugenotterna samvetsfrihet? → 1598
 his-0075 [Renässansen] I vilken stad hade släkten Medici sin maktbas? → Florens
+* hisc-0024 [Revolution i Tyskland] Vem utropade på eget bevåg den tyska republiken i november 1918? → Philipp Scheidemann
 his-0023 [Revolutioner] Vilket år ägde den ryska oktoberrevolutionen rum? → 1917
 his-0138 [Revolutioner] Vilket land blev 1804 självständigt efter ett slavuppror mot Frankrike? → Haiti
 hisb-0064 [Revolutioner] Vilket år svepte den revolutionsvåg som kallas Nationernas vår över Europa? → 1848
 hisb-0065 [Revolutioner] I vilken stad gavs Kommunistiska manifestet ut år 1848? → London
 hisb-0066 [Revolutioner] Vilket år styrdes Paris av den revolutionära Pariskommunen? → 1871
+* hisd-0052 [Revolutioner] Vad kallas revolutionen i Portugal den 25 april 1974? → Nejlikerevolutionen
+* hisd-0105 [Revolutionärer] I vilket land dödades Che Guevara 1967? → Bolivia
 hisa-0115 [Riddarordnar] Vilken dag år 1307 fängslades större delen av tempelherreorden i Frankrike? → Fredagen den 13 oktober
 hisa-0116 [Riddarordnar] Vilken riddarorden besegrades av Polen och Litauen i slaget vid Grunwald 1410? → Tyska orden
 hisa-0237 [Riddarordnar] I vilket nuvarande land ligger Malbork, med Tyska ordens stora borg Marienburg? → Polen
@@ -479,8 +825,13 @@ hisa-0144 [Riddartid] Vilken medeltida titel stod närmast under riddare i rang?
 hisa-0145 [Riddartid] Vad kallades riddarnas tävlingar i kamp till häst under medeltiden? → Tornerspel
 hisa-0201 [Riddartid] Vad kallas skyddsplagget av sammanlänkade metallringar som bars av medeltida krigare? → Ringbrynja
 hisb-0158 [Riksdagen] Vilket år avskaffades ståndsriksdagen i Sverige? → 1866
+* hisc-0174 [Riksdagen] Vem blev den första kvinnan i riksdagens första kammare? → Kerstin Hesselgren
+* hisd-0208 [Riksdagen] Vad kallades riksdagen 1973–1976, när de båda blocken hade exakt lika många mandat? → Lotteririksdagen
+* hisd-0209 [Riksdagen] Vems ställning och befogenheter gjorde partierna upp om i Torekovskompromissen 1971? → Kungens
+* hisd-0210 [Riksdagen] Vilket parti kom in i riksdagen i valet 1988, ett år präglat av säldöd och algblomning? → Miljöpartiet
+* hisd-0211 [Riksdagen] Vem grundade partiet Ny demokrati tillsammans med Bert Karlsson 1991? → Ian Wachtmeister
 hisa-0067 [Rom mot Karthago] Under vilket krig utkämpades slaget vid Cannae år 216 f.Kr.? → Andra puniska kriget
-hisa-0068 [Rom mot Karthago] Vilken romersk fältherre besegrade Hannibal i slaget vid Zama 202 f.Kr.? → Scipio Africanus
+hisa-0068 [Rom mot Karthago] Vilken romersk fältherre besegrade Karthagos fältherre i slaget vid Zama 202 f.Kr.? → Scipio Africanus
 hisa-0214 [Romarnas nöjen] Vad kallades de slagskämpar som tvingades kämpa inför publik i antikens Rom? → Gladiatorer
 hisa-0229 [Romarnas nöjen] Vad kallades de stora romerska badanläggningarna? → Termer
 his-0011 [Romarriket] Vem mördades i den romerska senaten år 44 f.Kr.? → Julius Caesar
@@ -510,34 +861,66 @@ hisa-0076 [Roms fall] Vilket år plundrade vandalerna Rom? → 455
 hisa-0126 [Rosornas krig] Vilket slag år 1485 brukar räknas som slutet på rosornas krig? → Slaget vid Bosworth
 his-0129 [Runor] Vilken svensk runsten har världens längsta kända runinskrift? → Rökstenen
 hisa-0160 [Runristningar] Vilken sagohjälte avbildas på Ramsundsristningen i Södermanland? → Sigurd Fafnesbane
-hisa-0154 [Runstenar] Vad kallas den stora runstenen i Jelling ofta, eftersom den förkunnar kungens dop? → Danmarks dopattest
+hisa-0154 [Runstenar] Vad kallas den stora stenen i Jelling ofta, eftersom den förkunnar kungens dop? → Danmarks dopattest
 hisa-0216 [Runstenar] Vad kallas en sten som försetts med inhuggna runor? → Runsten
+* hisc-0070 [Rysk-japanska kriget] I vilket sjöslag 1905 förstörde Japan större delen av den ryska flottan? → Slaget vid Tsushima
+* hisc-0071 [Rysk-japanska kriget] Om vilken hamnstad på Liaodonghalvön stod striderna främst i rysk-japanska kriget? → Port Arthur
 hisb-0056 [Ryska fälttåget] Vilken rysk general ledde armén mot Napoleon i slaget vid Borodino 1812? → Michail Kutuzov
 hisb-0057 [Ryska fälttåget] Vilken stad låg öppen för Napoleon efter slaget vid Borodino 1812? → Moskva
+* hisc-0026 [Ryska revolutionen] Genom vilket krigförande land fick Lenin resa i ett plomberat tåg på väg hem 1917? → Tyskland
+* hisc-0027 [Ryska revolutionen] Från vilket fartyg signalerades anfallet mot Vinterpalatset under oktoberrevolutionen? → Kryssaren Aurora
+* hisc-0189 [Ryska revolutionen] Vilket parti tog under Lenins ledning makten i oktoberrevolutionen 1917? → Bolsjevikerna
+* hisc-0238 [Ryska revolutionen] Vad kallas de direktiv Lenin utfärdade när han återvände till Ryssland från exilen 1917? → Aprilteserna
 hisb-0236 [Ryssland] Vem ledde det stora kosackupproret i Ryssland 1773–1775? → Jemeljan Pugatjov
 hisb-0237 [Ryssland] Vilken kosackledare erövrade Sibirien åt Ivan den förskräcklige på 1580-talet? → Jermak
+* hisc-0025 [Ryssland 1905] I vilken stad sköts demonstranter ner på blodiga söndagen i januari 1905? → Sankt Petersburg
+* hisc-0038 [Ryssland 1905] Vad lovade tsar Nikolaj II i oktobermanifestet 1905, efter revolutionen samma år? → Ett parlament med lagstiftande makt
+* hisc-0122 [Räddare] Vilken japansk diplomat utfärdade 1940 tusentals visum till judiska flyktingar? → Chiune Sugihara
+* hisc-0089 [Rättegångar] Vad hade läraren John Scopes undervisat om när han åtalades i den så kallade approcessen 1925? → Utvecklingsläran
+* hisd-0186 [Rättegångar] Vilken före detta idrottsstjärna frikändes för mord 1995 efter en rättegång som följdes av hela USA? → O.J. Simpson
+* hisc-0228 [Rättshistoria] Vilket år avskaffades dödsstraffet i fredstid i Sverige? → 1921
 hisb-0072 [Röda korset] Vilket blodigt slag 1859 fick Henri Dunant att verka för det som blev Röda korset? → Slaget vid Solferino
+* hisd-0179 [Rörelser] I vilken amerikansk stad grundades Svarta pantrarna 1966? → Oakland
 his-0046 [Rösträtt] Vilket år fick kvinnor för första gången rösta i ett svenskt riksdagsval? → 1921
 his-0117 [Rösträtt] Vilket land blev 1893 först i världen med kvinnlig rösträtt i nationella val? → Nya Zeeland
+* hisc-0061 [Rösträtt] Vem ledde den brittiska suffragettrörelsen som kämpade för kvinnors rösträtt? → Emmeline Pankhurst
+* hisc-0086 [Rösträtt] Vilket år infördes kvinnlig rösträtt i hela USA genom det 19:e tillägget till konstitutionen? → 1920
+* hisc-0144 [Rösträtt] Vilket land blev 1906 det första i Europa med rösträtt för kvinnor i nationella val? → Finland
+* hisc-0157 [Rösträtt] Vilket år fick kvinnor rösträtt i Norge? → 1913
+* hisc-0195 [Rösträtt] Vilket år införde Storbritannien kvinnlig rösträtt? → 1918
+* hisc-0237 [Rösträtt] Vilket år infördes rösträtt för män och proportionella val till andra kammaren i Sverige? → 1909
+* hisc-0155 [Sabotage] Vad tillverkades vid Vemork i Telemark som de allierade försökte stoppa under kriget? → Tungt vatten
 vrl-0074 [Samurajernas Japan] Vilken titel bar de härskare som i praktiken styrde Japan under Tokugawatiden? → Shogun
+* hisc-0092 [Samväldet] Vilket år blev Australiens sex kolonier en federation? → 1901
+* hisc-0093 [Samväldet] Vilket år bildades Sydafrikanska unionen? → 1910
+* hisc-0240 [Satellitstater] Vilken stat var allierad med Nazityskland från mars 1939 till maj 1945? → Slovakien
 hisb-0209 [Silverfeber] Från vilken gruvstad i nuvarande Bolivia kom det mesta av Spaniens silver? → Potosí
 his-0134 [Sju underverk] Vilket av antikens sju underverk står fortfarande kvar? → Cheopspyramiden
 hisa-0059 [Sju underverk] Vad förstörde Kolossen på Rhodos år 226 f.Kr.? → En jordbävning
 hisa-0065 [Sju underverk] Vem brände ned Artemistemplet i Efesos år 356 f.Kr. för att bli berömd? → Herostratos
 hisb-0040 [Sjuårskriget] Mellan vilka år pågick det europeiska sjuårskriget? → 1756–1763
 hisb-0041 [Sjuårskriget] Mellan vilka två länder stod slaget på Abrahams slätter vid Québec 1759? → Storbritannien och Frankrike
+* hisc-0078 [Självständighet] Vilket land blev självständigt efter tredje anglo-afghanska kriget 1919? → Afghanistan
+* hisc-0079 [Självständighet] Vilket år blev Egypten formellt självständigt från Storbritannien? → 1922
+* hisc-0082 [Självständighet] Vem utropade Demokratiska republiken Vietnams självständighet i september 1945? → Ho Chi Minh
+* hisd-0203 [Självständighet] Vilket land fick Samora Machel som sin förste president 1975? → Moçambique
+* hisd-0204 [Självständighet] Vilket land styrdes av Hastings Banda i tre decennier från 1964? → Malawi
 his-0083 [Sjöfarare] Vem seglade som förste europé runt Godahoppsudden 1488? → Bartolomeu Dias
 his-0088 [Sjöfarare] Vilken skotsk missionär utforskade södra Afrika och beskrev Victoriafallen? → David Livingstone
 his-0143 [Sjöfarare] Vad hette Thor Heyerdahls flotte som seglade över Stilla havet 1947? → Kon-Tiki
 hisb-0008 [Sjöfarare] Från vilket land kom Vitus Bering, som utforskade Beringsundet i rysk tjänst? → Danmark
 his-0084 [Sjöfart] Vad hette Columbus flaggskepp på resan 1492? → Santa María
 his-0086 [Sjöfart] Vad hette skeppet som förde pilgrimsfäderna till Amerika 1620? → Mayflower
+* hisd-0089 [Sjöolyckor] Mellan vilka två städer gick färjan M/S Estonia när hon förliste i Östersjön? → Tallinn och Stockholm
 hisb-0028 [Sjöslag] Vilken flotta besegrades i sjöslaget vid Lepanto 1571? → Den osmanska
 hisb-0054 [Sjöslag] Vilken brittisk amiral stupade under sin seger vid Trafalgar 1805? → Horatio Nelson
+* hisd-0214 [Skandaler] Vilken svensk politiker lämnade regeringen 1995 efter Tobleroneaffären? → Mona Sahlin
+* hisd-0215 [Skandaler] Vilken justitieminister tvingades avgå 1988 på grund av Ebbe Carlsson-affären? → Anna-Greta Leijon
+* hisd-0220 [Skatter] Vad kallades systemet där makars inkomster beskattades gemensamt, slopat i Sverige 1971? → Sambeskattning
 hisa-0131 [Skottlands frihet] Vilken skotsk frihetskämpe besegrade en engelsk armé vid Stirling år 1297? → William Wallace
 hisa-0220 [Skråväsendet] Vad kallas en hantverkare som har avlagt ett godkänt gesällprov? → Gesäll
 hisb-0128 [Skånska kriget] Under vilket krig utkämpades det blodiga slaget vid Lund 1676? → Skånska kriget
-hisb-0231 [Slagfält] I vilket nuvarande land ligger Waterloo, där Napoleon besegrades 1815? → Belgien
+hisb-0231 [Slagfält] I vilket nuvarande land ligger Waterloo, där Napoleon besegrades slutgiltigt? → Belgien
 hisb-0077 [Slaveriets slut] Vilket år förbjöds slaveriet i hela USA genom konstitutionens trettonde tillägg? → 1865
 hisb-0079 [Slaveriets slut] Vad kallades nätverket som hjälpte slavar att fly till nordstaterna och Kanada? → Underjordiska järnvägen
 hisb-0080 [Slaveriets slut] Vilken frihetskämpe kallades Moses of her People? → Harriet Tubman
@@ -546,8 +929,26 @@ hisb-0194 [Slaveriets slut] Vilket år antogs den brittiska lag som avskaffade s
 hisb-0246 [Slaveriets slut] Vilket år förbjöd Storbritannien slavhandeln, men ännu inte själva slaveriet? → 1807
 hisb-0179 [Slavhandel] Mellan vilka områden gick den så kallade triangelhandeln över Atlanten? → Västeuropa, Västafrika och Nordamerika
 hisa-0073 [Slavupproret] Från vilket område kom slavupprorets ledare Spartacus? → Thrakien
+* hisc-0030 [Sovjetekonomi] Vad kallades den politik som 1921 tillät viss privat handel i Sovjetryssland? → NEP
+* hisc-0035 [Sovjetekonomi] Vilket år beslutades Sovjetunionens första femårsplan? → 1928
+* hisc-0221 [Sovjetekonomi] Vad kallades kollektivjordbruken i Sovjetunionen? → Kolchoser
+* hisd-0129 [Sovjets fall] Vilken sovjetrepublik var först med att utropa sin självständighet, i mars 1990? → Litauen
+* hisd-0130 [Sovjets fall] I vilken månad 1991 försökte en grupp kuppmakare ta makten i Sovjetunionen? → Augusti
+* hisd-0010 [Sovjets slut] Vilken sammanslutning skapade Ryssland, Ukraina och Belarus när de upplöste Sovjetunionen 1991? → Oberoende staters samvälde
+* hisc-0056 [Spanien] Mellan vilka år pågick spanska inbördeskriget? → 1936–1939
+* hisc-0057 [Spanien] Vad kallades de utländska frivilliga förband som stred på regeringssidan i spanska inbördeskriget? → Internationella brigaderna
 hisa-0063 [Sparta] Vad kallades den livegna befolkning som odlade jorden åt spartanerna? → Heloter
+* hisd-0015 [Spionage] Vilken typ av amerikanskt spaningsplan sköts ned över Sovjetunionen den 1 maj 1960? → U-2
+* hisd-0073 [Spionage] Vilken svensk överste dömdes 1964 för grovt spioneri till livstids straffarbete? → Stig Wennerström
+* hisd-0110 [Spionage] Vilken östtysk spion avslöjades som nära medarbetare till Willy Brandt, vilket ledde till hans avgång 1974? → Günter Guillaume
+* hisc-0020 [Spioner] Under vilket namn blev den nederländska dansösen Margaretha Zelle känd? → Mata Hari
+* hisd-0225 [Spioner] Till vilken stad rymde den svenske spionen Stig Bergling under en permission 1987? → Moskva
 hisb-0037 [Stadsbränder] På vilken gata låg bageriet där stora branden i London startade 1666? → Pudding Lane
+* hisc-0036 [Stalintiden] Vad kallas Stalins förföljelse av verkliga och inbillade statsfiender under 1930-talet? → Stora utrensningen
+* hisd-0249 [Statsbesök] Vilken sovjetisk ledare fick åka i Harpsundsekan med Tage Erlander 1964? → Nikita Chrusjtjov
+* hisd-0167 [Statskupper] Vilken general tog makten i Burma genom en militärkupp 1962? → Ne Win
+* hisd-0187 [Statskupper] I vilket centralamerikanskt land störtades presidenten Jacobo Árbenz i en CIA-styrd kupp 1954? → Guatemala
+* hisd-0247 [Statskupper] Vilken generalstabschef grep makten i Pakistan genom en kupp 1977? → Zia ul-Haq
 his-0027 [Stenåldern] I vilken bergskedja hittades den nedfrusna ismannen Ötzi 1991? → Alperna
 hisa-0021 [Stenåldern] Vad kallas den första och längsta perioden av stenåldern? → Paleolitikum
 hisa-0022 [Stenåldern] Vad etablerades i samhället under den yngre stenåldern, neolitikum? → Jordbruk och boskapsskötsel
@@ -555,19 +956,37 @@ hisa-0211 [Stenåldern] Varför kallas stenåldern just stenåldern? → De fles
 hisa-0232 [Stenåldern] Vad kallas samhällen där människor livnär sig helt på jakt, fiske och insamling av växter? → Jägar- och samlarsamhällen
 hisa-0242 [Stenåldern] Vilken bergart användes främst för att göra redskap under stenåldern? → Flinta
 hisa-0007 [Stenåldersbyar] På vilken ögrupp ligger den välbevarade stenåldersbyn Skara Brae? → Orkneyöarna
+* hisc-0134 [Stilla havet] Vilket slag i juni 1942 blev en vändpunkt för kriget i Stilla havet? → Slaget vid Midway
+* hisc-0135 [Stilla havet] I vilken ögrupp ligger Guadalcanal, där de allierade inledde en stor offensiv i augusti 1942? → Salomonöarna
+* hisc-0136 [Stilla havet] Vilken stad bombades vid den amerikanska Doolittleräden? → Tokyo
+* hisc-0137 [Stilla havet] Vem var överbefälhavare för den japanska flottan under andra världskrigets första år? → Isoroku Yamamoto
+* hisc-0139 [Stilla havet] Vilken japansk ö var skådeplats för ett stort slag mellan april och juni 1945? → Okinawa
+* hisc-0222 [Stilla havet] Vilket land använde jaktplanet Mitsubishi A6M Zero under andra världskriget? → Japan
 vet-0081 [Stjärnskådare] Vad förlorade den danske astronomen Tycho Brahe i en duell 1566? → En del av näsan
 hisa-0168 [Stockholm] Vilket år nämns Stockholm för första gången i skrift? → 1252
+* hisd-0081 [Stockholm] I vilken park i Stockholm utspelade sig Almstriden 1971? → Kungsträdgården
+* hisd-0224 [Stockholm] Vilket lands ambassad i Stockholm ockuperades av Röda armé-fraktionen 1975? → Västtysklands
+* hisd-0245 [Stockholm] Vilka kvarter revs till stor del i Stockholm när city byggdes om efter kriget? → Klarakvarteren
 hisb-0011 [Stora affärer] Från vilket land köpte USA Louisianaterritoriet år 1803? → Frankrike
 hisb-0129 [Stora nordiska kriget] Vid vilken stad i nuvarande Estland besegrade Karl XII en rysk armé år 1700? → Narva
 hisb-0130 [Stora nordiska kriget] Över vilka fjäll gick karolinernas dödsmarsch vid nyåret 1719? → Tydalsfjällen
 hisb-0131 [Stora nordiska kriget] Vad kallas den ryska ockupationen av Finland 1713–1721? → Stora ofreden
 hisb-0177 [Storbritannien] Vid vilket slag 1746 besegrades jakobiterna slutgiltigt i Skottland? → Slaget vid Culloden
+* hisc-0060 [Storbritannien] Vilket år lamslogs Storbritannien av en nio dagar lång generalstrejk? → 1926
+* hisd-0194 [Storbritannien] Vilket brott gjorde britten Ronnie Biggs känd 1963? → Det stora tågrånet
+* hisd-0195 [Storbritannien] Vilken post tvingades John Profumo lämna efter en skandal 1963? → Försvarsminister
+* hisd-0196 [Storbritannien] I vilken del av Storbritannien ligger Lockerbie, där ett attentat fällde en jumbojet 1988? → Skottland
 his-0007 [Stormaktstiden] Vilket regalskepp sjönk på sin jungfrufärd i Stockholm 1628? → Vasa
 hisb-0127 [Stormaktstiden] Över vad fördes den svenska armén vid tåget över Bält 1658? → Isen mellan Jylland och Själland
 hisb-0156 [Stormaktstiden] Vilken stad intogs av Gustav II Adolf 1621 och blev en del av det svenska riket? → Riga
 hisb-0157 [Stormaktstiden] Vilken period i Sveriges historia följde direkt på stormaktstiden? → Frihetstiden
 hisb-0110 [Stormoguler] Vid vilken by i Indien besegrade Babur Delhisultanatet 1526? → Panipat
+* hisd-0223 [Strejk] Vid vilket statligt bolag bröt en stor vild strejk ut i december 1969? → LKAB
+* hisc-0018 [Stridsgaser] Efter vilken belgisk stad har stridsgasen yperit, även kallad senapsgas, fått sitt namn? → Ypern
+* hisc-0182 [Stridsvagnar] Vilket land tillverkade stridsvagnen T-34, som var stommen i dess pansarstyrkor under kriget? → Sovjetunionen
 hisa-0129 [Städers födelse] Vilken nuvarande huvudstad grundades år 1147 som ett fort vid en flodstrand? → Moskva
+* hisd-0016 [Supermakterna] Vad kallades den direkta förbindelsen mellan Washington och Moskva som öppnades 1963? → Heta linjen
+* hisd-0086 [Svart guld] Vilket land har oljefältet Ekofisk, som upptäcktes 1969? → Norge
 his-0010 [Svensk 1900-talshistoria] Vilket år gick Sverige över till högertrafik? → 1967
 hisa-0019 [Svensk forntid] Av hur många stenar består skeppssättningen Ales stenar på Österlen? → 59
 hisa-0020 [Svensk forntid] I vilket skånskt fiskeläge ligger den stora bronsåldersgraven Kungagraven? → Kivik
@@ -577,42 +996,85 @@ mat-0029 [Svensk mathistoria] Vilket stånd i riksdagen drev igenom Sveriges kaf
 hisa-0162 [Svensk medeltid] Vad kallas händelsen 1317 då kung Birger fängslade sina bröder på Nyköpingshus? → Nyköpings gästabud
 hisa-0180 [Svensk medeltid] Vad kallades de samhällsgrupper som under medeltiden var befriade från att betala skatt? → Frälse
 var-0156 [Svensk samhällshistoria] Vilket år avskaffades motboken i Sverige? → 1955
+* hisd-0076 [Svenska affärer] Vilken journalist, senare känd författare, var med och avslöjade underrättelseorganisationen IB 1973? → Jan Guillou
+* hisd-0077 [Svenska kyrkan] Vilket år prästvigdes de första kvinnorna i Svenska kyrkan? → 1960
 hisa-0158 [Svenska städer] Vilken stad vid Mälaren grundades enligt traditionen av Erik Segersäll omkring år 980? → Sigtuna
 hisb-0212 [Svenska upptäckare] Vilken öken korsade Sven Hedin 1895, då han fann ruinerna av buddhistiska städer? → Taklamakan
+* hisd-0049 [Svenskar i FN] I vilken stad mördades den svenske FN-medlaren Folke Bernadotte 1948? → Jerusalem
+* hisd-0055 [Svenskar i FN] Nära vilken stad i dagens Zambia omkom Dag Hammarskjöld 1961? → Ndola
 his-0065 [Svenskar i världen] Vilken svensk var FN:s generalsekreterare 1953–1961? → Dag Hammarskjöld
 his-0051 [Svenskt 1900-tal] Vilket år mördades statsminister Olof Palme? → 1986
 his-0068 [Svenskt 1900-tal] Vilket år blev Sverige medlem i EU? → 1995
 his-0115 [Svenskt 1900-tal] Vem blev 1947 Sveriges första kvinnliga statsråd? → Karin Kock
 his-0137 [Svenskt 1900-tal] Vilket år blev Sverige medlem i Nato? → 2024
+* hisc-0161 [Sverige 1914] Vad kallas demonstrationen i februari 1914 då över 30 000 bönder tågade till slottet i Stockholm? → Bondetåget
+* hisc-0224 [Sverige 1917] Vilken svensk statsminister under första världskriget fick öknamnet Hungerskjöld? → Hjalmar Hammarskjöld
+* hisc-0163 [Sverige i kriget] Vilken tysk division fick resa genom Sverige från Norge till Finland vid midsommar 1941? → Engelbrechtdivisionen
+* hisc-0164 [Sverige i kriget] Vad kallades transporterna av tyska soldater på svensk järnväg 1940–1943? → Permittenttrafiken
+* hisc-0166 [Sverige i kriget] Mellan vilka hamnar gick passagerarfartyget Hansa när det sänktes av en sovjetisk ubåt 1944? → Nynäshamn och Visby
+* hisc-0167 [Sverige i kriget] Vilken råvara var Sverige Nazitysklands största exportör av under andra världskriget? → Järnmalm
+* hisc-0215 [Sverige i kriget] I vilket lands hamnar låg de norska kvarstadsbåtarna vid Tysklands angrepp på Norge 1940? → Sveriges
+* hisd-0046 [Sverige i världen] Vad bidrog Sverige med till koalitionen i Kuwaitkriget 1991? → Ett fältsjukhus
+* hisd-0063 [Sverige och EU] Hur stor andel röstade ja till EU-medlemskap i Sveriges folkomröstning 1994? → 52,3 procent
+* hisc-0162 [Sverige och spriten] Hur slutade den svenska folkomröstningen om rusdrycksförbud 1922? → Nej-sidan vann knappt
 hisb-0169 [Svält] Vilken gröda slogs ut av sjukdom och orsakade den stora svälten på Irland 1845–1852? → Potatis
 his-0111 [Sydafrika] På vilken fängelseö satt Nelson Mandela som politisk fånge? → Robben Island
+* hisc-0090 [Sydamerika] Vilka två länder utkämpade Chacokriget 1932–1935? → Bolivia och Paraguay
 hisb-0092 [Sydamerikas krig] Vilket land förlorade två tredjedelar av sin befolkning i trippelallianskriget 1864–1870? → Paraguay
 hisb-0093 [Sydamerikas krig] Vilket land förlorade hela sin kust mot Stilla havet i salpeterkriget 1879–1884? → Bolivia
 hisa-0104 [Sydostasien] Vilket rike hade Angkor som huvudstad och religiöst centrum? → Khmerriket
 hisb-0109 [Sydostasien] Vilken stad grundade britten Stamford Raffles år 1819? → Singapore
+* hisc-0176 [Symboler] Vilken symbol placerade Hitler 1920 i en vit cirkel på nazistpartiets röda fana? → Ett hakkors
+* hisd-0243 [Sápmi] På vilken svensk ort antogs den samiska flaggan vid en konferens 1986? → Åre
 hisb-0022 [Söderhavet] Vilken nederländsk sjöfarare gav Påskön dess namn år 1722? → Jacob Roggeveen
 vrl-0065 [Söderhavets historia] På vilken ö dog upptäcktsresanden James Cook 1779? → Hawaii
+* hisd-0115 [Thatcheråren] Vem ledde de brittiska gruvarbetarnas fackförbund under den stora strejken 1984–1985? → Arthur Scargill
 hisb-0143 [Tidningar] Vilken svensk tidning från 1645 räknas som världens äldsta som utkommit regelbundet? → Post- och Inrikes Tidningar
 hisa-0013 [Till Amerika] Mellan vilka två nuvarande områden gick landbryggan Beringia under istiden? → Alaska och Sibirien
+* hisc-0016 [Till minne] Under vilket monument i Paris begravdes en okänd soldat från första världskriget 1920? → Triumfbågen
+* hisc-0017 [Till minne] Vilken blomma bärs i Storbritannien till minne av de stupade i första världskriget? → Vallmo
+* hisc-0250 [Till minne] Vid vilket minnesmonument i London hålls två tysta minuter på stilleståndsdagen? → Kenotafen
 hisb-0002 [Till sjöss] Vad hette Francis Drakes skepp under världsomseglingen 1577–1580? → Golden Hind
 hisb-0019 [Till sjöss] Vad hette fartyget som James Cook seglade på under sin första stora resa 1768–1771? → Endeavour
 hisb-0187 [Till sjöss] Vilket brittiskt linjeskepp från 1765 är det äldsta örlogsfartyget som ännu är i tjänst? → HMS Victory
 hisb-0210 [Till sjöss] Vilken svensk ostindiefarare sjönk vid Hunnebådan utanför Göteborg år 1745? → Götheborg
 hisb-0211 [Till sjöss] Vilket svenskt regalskepp kapsejsade och exploderade vid Ölands södra udde 1676? → Kronan
-his-0025 [Trettioåriga kriget] Vilken fred avslutade trettioåriga kriget 1648? → Westfaliska freden
+* hisc-0007 [Till sjöss] Vilket sjöslag 1916 var den enda fullskaliga drabbningen mellan slagskepp under första världskriget? → Skagerrakslaget
+* hisc-0015 [Till sjöss] Var sänkte den internerade tyska flottan sina egna fartyg i juni 1919? → Scapa Flow
+* hisc-0123 [Till sjöss] I vilken flodmynning sänkte besättningen det tyska pansarskeppet Admiral Graf Spee 1939? → Río de la Plata
+* hisc-0156 [Till sjöss] Utanför vilken norsk stad sänktes det tyska slagskeppet Tirpitz i november 1944? → Tromsø
+* hisc-0198 [Till sjöss] Vad kallades den taktik där tyska ubåtar samlades i grupper för att anfalla konvojer? → Vargflockstaktik
+* hisd-0241 [Till sjöss] Vilket passagerarfartyg eldhärjades i Skagerrak i april 1990? → Scandinavian Star
+* hisc-0186 [Titanic] Vilken stad var slutmålet för Titanics jungfruresa? → New York
+* hisc-0187 [Titanic] Från vilken engelsk hamn avgick Titanic på sin jungfruresa? → Southampton
+* hisd-0222 [Tjernobyl] Vid vilket svenskt kärnkraftverk upptäcktes förhöjd radioaktivitet efter Tjernobylolyckan 1986? → Forsmark
+* hisc-0114 [Toppmöten] På vilken halvö ligger Jalta, där de allierade ledarna möttes i februari 1945? → Krim
+* hisc-0115 [Toppmöten] I vilken stad möttes Roosevelt, Churchill och Stalin i november 1943? → Teheran
+* hisc-0116 [Toppmöten] På vilket slott hölls segrarmakternas konferens i Potsdam sommaren 1945? → Cecilienhof
+* hisc-0197 [Tredje riket] Vem var chef för SS från 1929 till 1945? → Heinrich Himmler
+* hisc-0242 [Tredje riket] Vad hette Nazitysklands samlade stridskrafter åren 1935–1945? → Wehrmacht
+his-0025 [Trettioåriga kriget] Vilken fred slöts 1648 och avslutade ett långt krig i Europa? → Westfaliska freden
 hisb-0031 [Trettioåriga kriget] Vilket krig fick sin upptakt i defenestrationen i Prag 1618? → Trettioåriga kriget
-hisb-0032 [Trettioåriga kriget] Vilken kejserlig fältherre stod mot Gustav II Adolf i slaget vid Lützen 1632? → Albrecht von Wallenstein
+hisb-0032 [Trettioåriga kriget] Vilken kejserlig fältherre stod mot Sveriges kung Gustav II Adolf i slaget vid Lützen 1632? → Albrecht von Wallenstein
 his-0110 [Tryckfrihet] Vilket år fick Sverige sin första tryckfrihetsförordning? → 1766
 hisb-0025 [Två världar möts] I vilket land dog Pocahontas år 1617? → England
+* hisd-0143 [Tysk ekonomi] Vilken uppgift hade myndigheten Treuhandanstalt, grundad i Östtyskland 1990? → Att privatisera statliga företag
 hisb-0171 [Tysklands enande] Vilket år enades Tyskland till ett kejsardöme? → 1871
+* hisd-0097 [USA 1968] I vilken stad mördades Robert F. Kennedy under valkampanjen 1968? → Los Angeles
+* hisc-0179 [USA i kriget] Vilket år förklarade USA krig mot centralmakterna i första världskriget? → 1917
+* hisd-0020 [USA på 1950-talet] Vilken amerikansk senator har gett namn åt kampanjerna mot misstänkta kommunister kring 1950? → Joseph McCarthy
 his-0089 [USA:s historia] Vilket år antogs USA:s självständighetsförklaring? → 1776
 his-0147 [USA:s historia] Från vilket land köpte USA Alaska 1867? → Ryssland
-hisb-0216 [Unionen] Vilket avtal avslutade kriget mellan Sverige och Norge år 1814? → Konventionen i Moss
+* hisd-0072 [Ubåtsjakt] Vilket lands ubåt gick på grund i Karlskronas skärgård i oktober 1981? → Sovjetunionen
+hisb-0216 [Unionen] Vilket avtal avslutade Sveriges sista krig? → Konventionen i Moss
 his-0018 [Uppfinnare] Vilken svensk uppfann dynamiten? → Alfred Nobel
-vet-0145 [Uppfinnare] I vilken stad föddes Alfred Nobel år 1833? → Stockholm
+vet-0145 [Uppfinnare] I vilken stad föddes dynamitens uppfinnare år 1833? → Stockholm
 hisa-0106 [Uppfinningars väg] Efter vilket slag år 751 började kinesiska krigsfångar tillverka papper i Samarkand? → Slaget vid Talas
 his-0071 [Uppror] Vem ledde ett bondeuppror mot Gustav Vasa i Småland 1542? → Nils Dacke
 hisb-0095 [Uppror] Under vilket namn ledde José Gabriel Condorcanqui ett uppror mot spanjorerna i Peru 1780? → Túpac Amaru II
+* hisc-0033 [Uppror] Var gjorde matroser i mars 1921 uppror mot bolsjevikregimen? → Kronstadt
+* hisc-0113 [Uppror] I vilken huvudstad inledde motståndsrörelsen ett stort uppror mot tyskarna den 1 augusti 1944? → Warszawa
+* hisd-0181 [Uppror] Vad var Stonewall Inn i New York, där ett uppror för homosexuellas rättigheter började 1969? → En bar
 hisa-0071 [Upproret i Britannien] Vilket keltiskt folk i Britannien leddes av Boudicca i upproret mot romarna? → Icenerna
 hisa-0066 [Upptäcktsresande] Vilken grek från Massalia blev omkring 325 f.Kr. den förste att beskriva midnattssolen? → Pytheas
 hisa-0134 [Upptäcktsresande] Vilken sjöfarare seglade från Bristol 1497 och nådde Nordamerikas kust? → John Cabot
@@ -627,7 +1089,7 @@ hisb-0003 [Upptäcktsresor] Vilken nederländsk sjöfarare var 1642 den förste 
 hisb-0004 [Upptäcktsresor] Vad döpte Abel Tasman den ö till som i dag heter Tasmanien? → Van Diemens land
 hisb-0006 [Upptäcktsresor] Vilken fransk upptäcktsresande utforskade från 1534 Saint Lawrencefloden i Kanada? → Jacques Cartier
 hisb-0017 [Upptäcktsresor] Vilken fransyska förklädde sig till man och deltog i Bougainvilles världsomsegling 1766–1769? → Jeanne Baret
-vrl-0043 [Upptäcktsresor] Vilken journalist fann den saknade upptäcktsresanden David Livingstone 1871? → Henry Morton Stanley
+vrl-0043 [Upptäcktsresor] Vilken journalist fann den saknade skotske missionären och upptäcktsresanden 1871? → Henry Morton Stanley
 vrl-0064 [Upptäcktsresor] I vilket nuvarande land dog Ferdinand Magellan 1521? → Filippinerna
 hisb-0081 [Urfolk] Vilken nuvarande delstat blev slutmålet för Tårarnas väg på 1830-talet? → Oklahoma
 hisb-0089 [Urfolk] Vilket folk tillhörde krigsledaren Geronimo? → Apacherna
@@ -637,14 +1099,22 @@ hisa-0009 [Urmänniskor] I vilket land ligger Olduvaiklyftan, känd för fynd av
 hisa-0010 [Urmänniskor] På vilken ö har man hittat den lilla människoarten Homo floresiensis, kallad hobbiten? → Flores
 hisa-0011 [Urmänniskor] I vilket land ligger Denisovagrottan, där en tidigare okänd människoform upptäcktes 2010? → Ryssland
 hisa-0024 [Urmänniskor] Vilken tidig människoart kallas den händiga människan? → Homo habilis
-var-0130 [Val och demokrati] Vilket år hölls det första riksdagsvalet där svenska kvinnor fick rösta? → 1921
+* hisd-0151 [Utbrytarstater] Från vilket land försökte Biafra bryta sig loss 1967? → Nigeria
+* hisc-0011 [Vapenvila] I vad skrevs vapenstilleståndet 1918 under, något Hitler lät upprepa med Frankrike 1940? → En järnvägsvagn
 hisb-0124 [Vasatiden] Vilket år kom den första översättningen av hela Bibeln till svenska? → 1541
 hisb-0125 [Vasatiden] Vilken riksdag år 1527 brukar kallas reformationsriksdagen? → Västerås riksdag
+* hisc-0232 [Vedergällningsvapen] Vilken stad var det första målet för de tyska V-1-robotarna i juni 1944? → London
+* hisc-0223 [Versaillesfreden] Vad hände med Tysklands kolonier enligt Versaillesfördraget 1919? → Tyskland förlorade alla
 hisa-0072 [Vesuvius år 79] Vilken romersk författare och flottchef omkom vid Vesuvius utbrott år 79? → Plinius den äldre
+* hisd-0027 [Vietnamkriget] Vad kallas den stora offensiv som inleddes under det vietnamesiska nyåret i januari 1968? → Têtoffensiven
+* hisd-0034 [Vietnamkriget] Vad kallades de vietnameser som i stort antal flydde sjövägen i slutet av 1970-talet? → Båtflyktingar
+* hisd-0035 [Vietnamkriget] Vad kallades transportsystemet från Nordvietnam till Sydvietnam genom Laos och Kambodja? → Ho Chi Minhleden
+* hisd-0148 [Vietnamkriget] Vad var Agent Orange, som USA använde under Vietnamkriget? → Ett avlövningsmedel
+* hisd-0102 [Vietnamprotester] I vilken amerikansk delstat sköt nationalgardet mot studenter vid ett universitet i maj 1970? → Ohio
 hisa-0147 [Vikingar i väst] Vilken fransk provins har fått sitt namn efter vikingar som fick den som län år 911? → Normandie
 hisa-0149 [Vikingar i väst] På vilken ö ligger L'Anse aux Meadows, den enda säkra vikingabosättningen i Nordamerika? → Newfoundland
 hisa-0150 [Vikingar i väst] Vad kallades den del av England som stod under danska herrars överhöghet på 800- och 900-talen? → Danelagen
-hisa-0151 [Vikingar i väst] Vem namngav Grönland och var far till Leif Eriksson? → Erik Röde
+hisa-0151 [Vikingar i väst] Vem gav Grönland dess namn? → Erik Röde
 hisa-0241 [Vikingar i väst] Vad kallades tributen som anglosaxiska kungar betalade för att slippa vikingarnas plundring? → Danagäld
 hisa-0148 [Vikingar i öst] Vad kallades den bysantinske kejsarens elitgarde av nordiska legosoldater? → Väringagardet
 hisa-0156 [Vikingaskatter] På vilken ö hittades Spillingsskatten, världens största vikingatida silverskatt? → Gotland
@@ -659,20 +1129,49 @@ his-0090 [Vikingatiden] I vilken stad bjöds varjagen Rurik enligt traditionen i
 hisa-0224 [Vikingatiden] Vad kallas den period i Nordens historia som varade från slutet av 700-talet till mitten av 1000-talet? → Vikingatiden
 hisa-0178 [Vikingatidens samhälle] Vad kallades de församlingar där man stiftade lag och dömde i det forntida Norden? → Ting
 hisa-0179 [Vikingatidens samhälle] Vad kallades en slav under nordisk järnålder och medeltid? → Träl
-hisa-0185 [Vikingatidens slut] Vilket slag år 1066 markerar enligt brittisk tradition slutet på vikingatiden? → Slaget vid Stamford Bridge
+hisa-0185 [Vikingatidens slut] Vilket slag markerar enligt brittisk tradition slutet på vikingatiden? → Slaget vid Stamford Bridge
 hisb-0010 [Vilda västern] Vilken president tog initiativet till Lewis och Clarks expedition 1804–1806? → Thomas Jefferson
 hisb-0082 [Vilda västern] Vilken känd gränsman dog i slaget vid Alamo 1836? → Davy Crockett
 hisb-0083 [Vilda västern] Från vilket land frigjorde sig Texas år 1836? → Mexiko
 hisb-0203 [Vilda västern] Vilken shoshonekvinna följde med Lewis och Clarks expedition och var tolk? → Sacajawea
+* hisc-0147 [Vinterkriget] Vilket år inleddes vinterkriget? → 1939
+* hisc-0148 [Vinterkriget] Efter vilken sovjetisk politiker döpte finländarna en brandbomb under vinterkriget? → Vjatjeslav Molotov
+* hisc-0149 [Vinterkriget] Vilken stad på Karelska näset förlorade Finland genom Moskvafreden 1940? → Viborg
+* hisc-0214 [Vinterkriget] Ungefär hur många man ur Svenska frivilligkåren hann komma till Finland under vinterkriget? → 8 000
 hisa-0133 [Världen delas] Vilka två länder delade upp sina utomeuropeiska besittningar i Tordesillasfördraget 1494? → Spanien och Portugal
 hisb-0185 [Världshaven] Vilken sjöfarare gav Stilla havet dess namn år 1520? → Ferdinand Magellan
 hisb-0012 [Världsomseglingen] Vem förde Magellans expedition hem till Spanien 1522 sedan Magellan dödats? → Juan Sebastián Elcano
 hisb-0013 [Världsomseglingen] Vilket var det enda av Magellans fem fartyg som fullbordade hela världsomseglingen? → Victoria
 var-0169 [Världspolitik] Vilket år grundades Förenta nationerna? → 1945
 vrl-0100 [Världsreligioner] Vem grundade sikhismen? → Guru Nanak
+* hisc-0005 [Västfronten] Vid vilken fransk stad utkämpades ett av krigshistoriens längsta slag under första världskriget? → Verdun
+* hisc-0098 [Västfronten] Vad kallas perioden 1939–1940 då inga större strider förekom på västfronten? → Låtsaskriget
+* hisc-0180 [Västfronten] Vad grävde de allierade och tyska arméerna ned sig i längs västfronten från hösten 1914? → Skyttegravar
+* hisc-0191 [Västfronten 1918] Vilken fransk marskalk blev de allierades överbefälhavare på västfronten 1918? → Ferdinand Foch
+* hisc-0229 [Västfronten 1940] Vilken nederländsk stad bombades av Luftwaffe den 14 maj 1940? → Rotterdam
+* hisc-0111 [Västfronten 1944] Vid vilken stad skulle fallskärmstrupper ta bron över Rhen i Operation Market Garden 1944? → Arnhem
+* hisc-0112 [Västfronten 1944] I vilket bergsområde inledde Tyskland en överraskande motoffensiv i december 1944? → Ardennerna
 hisa-0218 [Västroms sista tid] Till vilken stad flyttades Västroms huvudstad år 402, bland annat för att den var omgiven av träsk? → Ravenna
+* hisd-0118 [Västtyskland] Vilken västtysk vänsterextrem grupp kallades tidigt Baader-Meinhof-ligan? → Röda armé-fraktionen
 nat-0089 [Växtriket] I vilket land utspelade sig den så kallade tulpanmanin på 1630-talet? → Nederländerna
+* hisd-0098 [Watergate] Vilken tidnings journalister avslöjade att Vita huset låg bakom inbrottet i Watergate? → The Washington Post
+* hisd-0099 [Watergate] Vad var täcknamnet på Watergatereportrarnas hemliga källa, som 2005 visade sig vara Mark Felt? → Deep Throat
 hisb-0108 [Ädelstenar] Vad betyder namnet på den indiska diamanten Koh-i-noor? → Ljusberget
 hisb-0220 [Äldst i USA] Vilken stad i Florida, grundad av spanjorer 1565, är den äldsta kontinuerligt bebodda europeiska staden på USA:s fastland? → St. Augustine
+* hisc-0146 [Ålandsfrågan] Vilken internationell organisation beslutade 1921 att Åland skulle tillhöra Finland? → Nationernas förbund
+* hisd-0165 [Året 1968] Vilken västtysk studentledare utsattes för ett mordförsök i Västberlin 1968? → Rudi Dutschke
+* hisd-0199 [Året 1968] I vilket land utbröt den så kallade majrevolten 1968? → Frankrike
+* hisc-0105 [Ökenkriget] Vilken tysk general kallades populärt för Ökenräven? → Erwin Rommel
+* hisc-0106 [Ökenkriget] Vid vilken egyptisk ort utkämpades slaget som blev en vändpunkt i ökenkriget hösten 1942? → el-Alamein
+* hisc-0227 [Ökenkriget] Vad kallades den tyska armékår som stred i Nordafrika under andra världskriget? → Afrikakåren
+* hisd-0007 [Östblocket] Vad hette den polska fackförening som bildades 1980 med Lech Wałęsa bland ledarna? → Solidaritet
+* hisd-0013 [Östblocket] Vilken ekonomisk samarbetsorganisation startade östblocket 1949 som motsvarighet till Marshallplanen? → Comecon
+* hisd-0018 [Östblocket] Vilken sovjetisk ledare har gett namn åt doktrinen om rätten att ingripa i hotade kommunistländer? → Leonid Brezjnev
+* hisd-0121 [Östblocket] Vilket land uteslöts ur Kominform 1948 sedan dess ledare brutit med Stalin? → Jugoslavien
 hisa-0161 [Österled] Vad kallas det svenska vikingatåg i österled 1036–1041 som slutade i en katastrof? → Ingvarståget
 hisa-0181 [Österled] Vad kallades vikingarnas färder österut mot Ryssland och Konstantinopel? → Österled
+* hisc-0004 [Östfronten] Vilket lands armé led ett förkrossande nederlag mot Tyskland i slaget vid Tannenberg 1914? → Ryssland
+* hisc-0102 [Östfronten] Vad var kodnamnet för Tysklands anfall på Sovjetunionen den 22 juni 1941? → Operation Barbarossa
+* hisc-0124 [Östfronten] Vilken tysk fältmarskalk blev i februari 1943 den förste i kriget att kapitulera? → Friedrich Paulus
+* hisc-0133 [Östfronten] Vid vilken rysk stad utkämpades slaget som tyskarna kallade Operation Zitadelle 1943? → Kursk
+* hisc-0202 [Östfronten 1916] Efter vilken rysk general är den stora ryska offensiven sommaren 1916 uppkallad? → Aleksej Brusilov

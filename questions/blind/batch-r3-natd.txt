@@ -1,0 +1,250 @@
+natd-0001 [Giftigt i skogen] Vad bör man undvika i flera dagar efter att ha ätit grå bläcksvamp? | 0) Kaffe / 1) Mjölkprodukter / 2) Alkohol / 3) Starkt solljus
+natd-0002 [Elden förr] Vilket lättantändligt material, framställt ur tickor, bar ismannen Ötzi med sig? | 0) Björktjära / 1) Kåda / 2) Fnöske / 3) Näver
+natd-0003 [Svampar på engelska] Vilken trädsvamp kallas på engelska chicken-of-the-woods? | 0) Fårticka / 1) Sprängticka / 2) Svavelticka / 3) Fnöskticka
+natd-0004 [Svartsvamp] På vilket trädslag växer sprängtickan, som säljs som hälsokost under namnet chaga? | 0) Gran / 1) Tall / 2) Björk / 3) Ek
+natd-0005 [Giftsvampar] Vilket organ skadas av giftet orellanin i toppig giftspindling? | 0) Hjärtat / 1) Lungorna / 2) Levern / 3) Njurarna
+natd-0006 [Svampplockning] Vilken matsvamp har förväxlats med den dödligt giftiga toppiga giftspindlingen? | 0) Blodriska / 1) Fårticka / 2) Trattkantarell / 3) Karljohanssvamp
+natd-0007 [Dödlig svamp] Vilken romersk kejsare sägs ha dödats av lömsk flugsvamp år 54? | 0) Caligula / 1) Claudius / 2) Nero / 3) Tiberius
+natd-0008 [Under hatten] Vad sitter på undersidan av karljohanssvampens hatt? | 0) Åsar / 1) Rör / 2) Skivor / 3) Taggar
+natd-0009 [Bitter förväxling] Vilken sopp liknar karljohanssvampen men har en starkt bitter smak? | 0) Smörsopp / 1) Tegelsopp / 2) Björksopp / 3) Gallsopp
+natd-0010 [Skogens guld] Vilka färgämnen ger kantarellen dess gula färg? | 0) Klorofyller / 1) Karotenoider / 2) Antocyaner / 3) Melaniner
+natd-0011 [Röd med vita prickar] Vilken metall kan röd flugsvamp ta upp i stora mängder ur vanlig mark? | 0) Vanadin / 1) Bly / 2) Kadmium / 3) Kvicksilver
+natd-0012 [Bärsärkar och svamp] Vilken 1700-talsforskare låg bakom idén att bärsärkarna åt röd flugsvamp? | 0) Samuel Ödmann / 1) Carl von Linné / 2) Olof Rudbeck d.ä. / 3) Pehr Kalm
+natd-0013 [I svampkorgen] Vilken svamp har använts som ersättning för tryffel, bland annat i leverpastej? | 0) Champinjon / 1) Kantarell / 2) Trattkantarell / 3) Fårticka
+natd-0014 [Latinska namn] Vad betyder blodriskans latinska artnamn deterrimus? | 0) Bäst / 1) Blodig / 2) Sämst / 3) Brandgul
+natd-0015 [Lavar] Vad användes varglaven till förr i tiden? | 0) Som renfoder / 1) Som sårförband / 2) Som varggift / 3) Som färgämne
+natd-0016 [Inte en mossa] Vad är den så kallade islandsmossan egentligen för slags organism? | 0) En lav / 1) En ormbunke / 2) En alg / 3) En mossa
+natd-0017 [Lavar] Vilken lav används för att datera till exempel moräner, en metod kallad lichenometri? | 0) Kartlav / 1) Islandslav / 2) Renlav / 3) Skägglav
+natd-0018 [Vårens blommor] Vilket organ syftar blåsippans släktnamn Hepatica på? | 0) Lungan / 1) Njuren / 2) Hjärtat / 3) Levern
+natd-0019 [Vårens blommor] Vilken gul vårblomma får sina blad först när blomningen är över? | 0) Svalört / 1) Hästhov / 2) Vårlök / 3) Gullviva
+natd-0020 [På myren] Vilket halvgräs har bomullsliknande vita ax och växer på myrar i hela Sverige? | 0) Blåtåtel / 1) Ängsull / 2) Tuvtåtel / 3) Kaveldun
+natd-0021 [Vild vitlök] Vilken vårväxts blad liknar ramslökens så mycket att de kan förväxlas? | 0) Kirskål / 1) Vitsippa / 2) Gullviva / 3) Liljekonvalj
+natd-0022 [Landskapsblommor] Vilken växt är Norrbottens landskapsblomma? | 0) Lingon / 1) Åkerbär / 2) Kråkbär / 3) Hjortron
+natd-0023 [Darrande löv] Varför dallrar aspens löv i minsta vind? | 0) Bladskaftet är mycket kort / 1) Bladen är täckta av vax / 2) Bladen är ihåliga / 3) Bladskaftet är tillplattat
+natd-0024 [Bär i frosten] Varför brukar man vänta med att plocka rönnbär tills efter första frostnatten? | 0) Färgen blir rödare / 1) Syrligheten mildras / 2) Fröna blir giftfria / 3) Bären växer sig större
+natd-0025 [Botaniska bär] Vad är rönnbär botaniskt sett? | 0) Nötter / 1) Små äppelfrukter / 2) Skenfrukter av rosor / 3) Stenfrukter
+natd-0026 [Trädkunskap] Vilket träd lever i symbios med bakterien Frankia, som bildar knölar på trädets rötter? | 0) Vårtbjörk / 1) Skogsek / 2) Klibbal / 3) Asp
+natd-0027 [Giftiga träd] Vilken del av idegranen är inte giftig? | 0) Det röda fröhyllet / 1) Barren / 2) Barken / 3) Fröna
+natd-0028 [Ädla lövträd] Vilket av dessa träd räknas enligt svensk lag som ett ädellövträd? | 0) Björk / 1) Klibbal / 2) Asp / 3) Ask
+natd-0029 [Hårt virke] Vilket träslag räknas som det hårdaste och tyngsta i Sverige? | 0) Ek / 1) Bok / 2) Björk / 3) Avenbok
+natd-0030 [Nordens egna träd] Vilket av dessa träd förekommer naturligt endast i Norden? | 0) Fågelbär / 1) Hägg / 2) Oxel / 3) Rönn
+natd-0031 [Vårkänslor] Vilket träd blommar tidigt på våren och är viktigt för nyvakna humlor och bin? | 0) Lind / 1) Rönn / 2) Sälg / 3) Ek
+natd-0032 [Kottkunskap] Vilka barrträd har kottar som står upprätt på grenarna, till skillnad från granens? | 0) Ädelgranar / 1) Hemlockgranar / 2) Cypresser / 3) Tallar
+natd-0033 [På fjället] Vilket träd bildar oftast skogsgränsen i de skandinaviska fjällen? | 0) Tall / 1) Rönn / 2) Gran / 3) Fjällbjörk
+natd-0034 [Vad är ett fjäll?] Vad krävs för att ett berg ska räknas som ett fjäll? | 0) Det är över 1 000 meter högt / 1) Det ligger norr om polcirkeln / 2) Det har en glaciär / 3) Toppen når över skogsgränsen
+natd-0035 [Evig snö] Vad kallas höjdgränsen ovanför vilken marken har ett permanent snötäcke? | 0) Snögräns / 1) Trädgräns / 2) Frostgräns / 3) Isgräns
+natd-0036 [Högt upp] I vilket land finns världens högsta trädgräns, på omkring 5 000 meters höjd? | 0) Nepal / 1) Bolivia / 2) Mexiko / 3) Kenya
+natd-0037 [På fjället] Mellan ungefär vilka höjder går trädgränsen i de svenska fjällen? | 0) 1 500 och 1 900 meter / 1) 2 000 och 2 500 meter / 2) 700 och 1 100 meter / 3) 300 och 500 meter
+natd-0038 [Sjuka träd] Vad slags organism orsakar almsjukan? | 0) En rundmask / 1) En svamp / 2) En bakterie / 3) Ett virus
+natd-0039 [Sjuka träd] I vilka länder upptäcktes askskottsjukan i början av 1990-talet? | 0) Sverige och södra Norge / 1) Litauen och nordöstra Polen / 2) Danmark och norra Tyskland / 3) England och östra Irland
+natd-0040 [Skadedjur i skogen] Vilken liten skalbagge, Ips typographus, kan döda stora mängder granskog? | 0) Snytbagge / 1) Märgborre / 2) Granbarkborre / 3) Tallbock
+natd-0041 [Blå bär] Vilket ätligt bär förväxlas ibland med blåbär men är större och saftigare? | 0) Kråkbär / 1) Odon / 2) Lingon / 3) Tranbär
+natd-0042 [Bär vid havet] Vilken buske med orange, C-vitaminrika bär växer i Sverige främst längs Östersjökusten? | 0) Berberis / 1) Havtorn / 2) Hagtorn / 3) Slån
+natd-0043 [Botaniska bär] Vad är enbär egentligen, botaniskt sett? | 0) Riktiga bär / 1) Stenfrukter / 2) Nötter / 3) Bärkottar
+natd-0044 [Myrens guld] Varför kan hjortronet inte pollinera sig självt? | 0) Blommorna öppnar sig bara på natten / 1) Pollenet är sterilt / 2) Blommorna saknar nektar / 3) Han- och honblommor sitter på olika plantor
+natd-0045 [Allemansrätten] Hur sammanfattar Naturvårdsverket allemansrätten i fyra ord? | 0) Allt fritt utom eld / 1) Lämna platsen som den var / 2) Ta inget, lämna inget / 3) Inte störa – inte förstöra
+natd-0046 [Allemansrätten] Sedan vilket år står allemansrätten inskriven i regeringsformen, en av Sveriges grundlagar? | 0) 1809 / 1) 1974 / 2) 1994 / 3) 2010
+natd-0047 [Allemansrätten] Vilket nordiskt land saknar en motsvarighet till den svenska allemansrätten? | 0) Finland / 1) Norge / 2) Danmark / 3) Island
+natd-0048 [Tälta i Norge] Hur länge får man högst tälta på samma plats i Norges lågland enligt allemansrätten? | 0) Ett dygn / 1) Två dygn / 2) Fem dygn / 3) En vecka
+natd-0049 [Fri att vandra] Vilken del av Storbritannien fick 2003 en lag som ger fritt tillträde till nästan all mark? | 0) Nordirland / 1) England / 2) Wales / 3) Skottland
+natd-0050 [Allemansrätten] Under vilket årtionde etablerades uttrycket allemansrätt? | 0) 1910-talet / 1) 1940-talet / 2) 1880-talet / 3) 1970-talet
+natd-0051 [Nationalparker] Vilken nationalpark i Lappland är Sveriges största skogliga nationalpark? | 0) Sarek / 1) Padjelanta / 2) Muddus / 3) Abisko
+natd-0052 [Nationalparker] Hur många nationalparker inrättade Sverige på en gång när landets första nationalparker bildades? | 0) Tre / 1) Fem / 2) Nio / 3) Tolv
+natd-0053 [Vildmark] Ungefär hur många glaciärer finns i Sareks nationalpark? | 0) Ingen alls / 1) Omkring 300 / 2) Nästan 100 / 3) Ett tiotal
+natd-0054 [Vildmark] Vad saknar Sareks nationalpark, vilket gör den mindre lämplig för oerfarna besökare? | 0) Glaciärer / 1) Fjäll över 2 000 meter / 2) Sjöar och bäckar / 3) Övernattningsstugor
+natd-0055 [Skärgårdsparker] Vilken nationalpark består av ett antal öar i Bottenviken, bland dem Sandskär? | 0) Gotska Sandön / 1) Haparanda skärgård / 2) Skuleskogen / 3) Kosterhavet
+natd-0056 [Sjömärken] Vilket berg på Österlen, numera nationalpark, har länge varit ett viktigt sjömärke? | 0) Romeleåsen / 1) Kullaberg / 2) Söderåsen / 3) Stenshuvud
+natd-0057 [Norska parker] Vilken blev Norges första nationalpark år 1962? | 0) Rondane / 1) Femundsmarka / 2) Jotunheimen / 3) Hardangervidda
+natd-0058 [Finska parker] Efter vilken finländsk president är en stor nationalpark i Lappland uppkallad? | 0) Mauno Koivisto / 1) Carl Gustaf Mannerheim / 2) Juho Kusti Paasikivi / 3) Urho Kekkonen
+natd-0059 [Linnés resor] Vilket år gjorde Carl von Linné sin berömda resa till Lappland? | 0) 1702 / 1) 1732 / 2) 1771 / 3) 1756
+natd-0060 [Linnés böcker] Vilken bok från 1737 byggde Linné på sina iakttagelser från Lapplandsresan? | 0) Systema Naturae / 1) Species Plantarum / 2) Philosophia Botanica / 3) Flora Lapponica
+natd-0061 [Nationalblommor] Vilket land har sedan 1968 blåklinten som nationalblomma? | 0) Estland / 1) Lettland / 2) Finland / 3) Litauen
+natd-0062 [Var går gränsen?] Vad kallas den biologiska norrlandsgränsen på latin? | 0) Limes Lapponicus / 1) Limes Norrlandicus / 2) Linea Borealis / 3) Terra Nordica
+natd-0063 [Kustväder] Vad kallas fenomenet när kall luft över öppet, varmare vatten ger kraftigt snöfall in över kusten? | 0) Snörök / 1) Snödrev / 2) Snökanon / 3) Kornsnö
+natd-0064 [Snöoväder] Vilken svensk stad lamslogs av en svår snöstorm den 5 december 1998? | 0) Umeå / 1) Uppsala / 2) Gävle / 3) Sundsvall
+natd-0065 [Brinnande sommar] Vilken sommar utbröt minst ett 50-tal skogsbränder i Sverige efter en lång torka? | 0) 2010 / 1) 2022 / 2) 2006 / 3) 2018
+natd-0066 [Regnkatastrof] På vilket fjäll i Dalarna kan över 350 mm regn ha fallit vid ett skyfall i augusti 1997? | 0) Fulufjället / 1) Städjan / 2) Idrefjäll / 3) Transtrandsfjällen
+natd-0067 [Svensk värme] I vilken månad uppmättes Sveriges högsta månadsmedeltemperatur, 22,5 °C i Stockholm? | 0) Juni 1947 / 1) Augusti 2006 / 2) Juli 1994 / 3) Juli 2018
+natd-0068 [Finsk kyla] I vilket land uppmättes −51,5 °C i Kittilä den 28 januari 1999? | 0) Norge / 1) Ryssland / 2) Finland / 3) Sverige
+natd-0069 [Dansk värme] I vilken dansk stad noterades ett danskt värmerekord på 36,4 °C den 11 augusti 1975? | 0) Odense / 1) Aalborg / 2) Esbjerg / 3) Holstebro
+natd-0070 [Norsk värme] I vilken norsk ort noterades ett norskt värmerekord på 35,6 °C den 20 juni 1970? | 0) Lillehammer / 1) Oslo / 2) Bergen / 3) Nesbyen
+natd-0071 [Världsrekord i värme] Var i Libyen uppmättes 57,8 °C år 1922, en mätning som länge räknades som världsrekord? | 0) Ghadames / 1) Tobruk / 2) Benghazi / 3) El Azizia
+natd-0072 [Bitande kyla] Vilken by i Sibirien har köldrekordet för en permanent bebodd plats, −68,0 °C år 1933? | 0) Norilsk / 1) Jakutsk / 2) Ojmjakon / 3) Murmansk
+natd-0073 [Mest regn] Vilken indisk ort fick rekordmängden 26 400 mm nederbörd under tolv månader 1860–1861? | 0) Cherrapunji / 1) Darjeeling / 2) Shillong / 3) Mumbai
+natd-0074 [Stormrekord] Utanför vilket lands kust uppmättes 408 km/h i en cyklon 1996, världsrekord bortsett från tromber? | 0) Filippinerna / 1) USA / 2) Australien / 3) Japan
+natd-0075 [Lågtryck] I vilken tyfon uppmättes det lägsta lufttrycket vid havsnivån, 870 hPa, år 1979? | 0) Tyfonen Haiyan / 1) Tyfonen Vera / 2) Tyfonen Tip / 3) Tyfonen Nina
+natd-0076 [Snörekord] På vilket berg i USA föll 31,1 meter snö under tolv månader 1971–1972? | 0) Mount Whitney / 1) Mount Washington / 2) Pikes Peak / 3) Mount Rainier
+natd-0077 [Hetaste platsen] Vilken plats i Etiopien räknas som världens varmaste sett till årlig medeltemperatur? | 0) Harar / 1) Dallol / 2) Gondar / 3) Addis Abeba
+natd-0078 [Blåsigast] Vilket kustområde i Antarktis räknas som jordens blåsigaste plats i årligt genomsnitt? | 0) Grahams land / 1) Drottning Mauds land / 2) Rossön / 3) Adélie Land
+natd-0079 [Hagelrekord] I vilket land föll de största registrerade hagelkornen, som vägde över ett kilo, år 1986? | 0) USA / 1) Indien / 2) Kina / 3) Bangladesh
+natd-0080 [Soligast] Vilken stad i Arizona räknas som världens soligaste stad, med över 4 000 soltimmar om året? | 0) Yuma / 1) Phoenix / 2) Tucson / 3) Flagstaff
+natd-0081 [Skyfall] På vilken ö i Indiska oceanen föll rekordmängden 1 825 mm regn på ett dygn år 1966? | 0) Réunion / 1) Madagaskar / 2) Mauritius / 3) Sri Lanka
+natd-0082 [Polcirkeln] Åt vilket håll flyttar sig norra polcirkeln för närvarande, med cirka femton meter per år? | 0) Västerut / 1) Österut / 2) Norrut / 3) Söderut
+natd-0083 [Ljusa nätter] Vad kallas en sommarnatt då solen står strax under horisonten och det aldrig blir helt mörkt? | 0) Blå timme / 1) Gröna blixten / 2) Vit natt / 3) Polarnatt
+natd-0084 [Midnattssol] Varför kan man se midnattssol en bit söder om norra polcirkeln kring midsommar? | 0) Månen reflekterar solljuset / 1) Jordens rotation saktar in / 2) Ljusbrytningen i atmosfären / 3) Jordbanan är elliptisk
+natd-0085 [Vinterord] Vad kallas en ovanligt kall och sträng vinter i Sverige? | 0) Vargavinter / 1) Järnvinter / 2) Korpvinter / 3) Björnvinter
+natd-0086 [Höstvärme] Vad kallas en period med varma, soliga dagar kring den 7 oktober? | 0) Vårsommar / 1) Brittsommar / 2) Högsommar / 3) Försommar
+natd-0087 [Sommar på övertid] Vilket helgon har gett namn åt brittsommaren? | 0) Heliga Birgitta / 1) Heliga Lucia / 2) Sankt Olof / 3) Sankt Göran
+natd-0088 [Årstidsord] Vad betyder ordet höst ursprungligen? | 0) Storm / 1) Mörker / 2) Skörd / 3) Kyla
+natd-0089 [Samiska årstider] Hur många årstider delas året in i enligt samisk tradition? | 0) Sex / 1) Åtta / 2) Tre / 3) Tolv
+natd-0090 [Tidigast vår] Vilket är det tidigaste datum som våren kan börja enligt SMHI? | 0) 1 januari / 1) 15 februari / 2) 20 mars / 3) 1 mars
+natd-0091 [Hunddagarna] Vilken stjärnas återkomst på morgonhimlen markerade början på romarnas rötmånad? | 0) Arcturus / 1) Vega / 2) Polstjärnan / 3) Sirius
+natd-0092 [Vinterföre] Vad kallas det hårda skiktet på snön som bildas när ytan tinar och fryser igen? | 0) Skare / 1) Slask / 2) Drivsnö / 3) Pudersnö
+natd-0093 [Hårt i marken] Vad kallas det när vattnet i marken fryser till is? | 0) Skare / 1) Firn / 2) Tjäle / 3) Rimfrost
+natd-0094 [Is tar plats] Ungefär hur mycket ökar vattnets volym när det fryser till is? | 0) 9 procent / 1) 25 procent / 2) 50 procent / 3) 1 procent
+natd-0095 [Blixt utan dunder] Vad kallas en blixt som är så långt borta att man inte hör åskan? | 0) Kedjeblixt / 1) Markblixt / 2) Kornblixt / 3) Klotblixt
+natd-0096 [Bygga snögubbe] Vad kallas den fuktiga, formbara snö som är bäst för snöbollar och snögubbar? | 0) Pudersnö / 1) Kramsnö / 2) Kornsnö / 3) Skarsnö
+natd-0097 [Takdropp] Vad kallas det när vårvintersolen får snön att smälta fast luften är under noll grader? | 0) Vårflod / 1) Blidväder / 2) Islossning / 3) Dagsmeja
+natd-0098 [Solsken på snö] Vilken del av ögat är det som skadas vid snöblindhet? | 0) Synnerven / 1) Linsen / 2) Hornhinnan / 3) Näthinnan
+natd-0099 [Gula löv] Vilket färgämne försvinner ur löven på hösten så att gula nyanser träder fram? | 0) Melanin / 1) Hemoglobin / 2) Karoten / 3) Klorofyll
+natd-0100 [Röda löv] Vilka färgämnen bildar vissa träd på hösten så att löven blir röda? | 0) Melaniner / 1) Antocyaniner / 2) Klorofyller / 3) Karotenoider
+natd-0101 [Trädets ålder] Vad kan man räkna på en stubbe för att se hur många år trädet levde? | 0) Barklagren / 1) Sprickorna / 2) Kvistarna / 3) Årsringarna
+natd-0102 [Ringar i veden] Var i trädstammen finns den yngsta årsringen? | 0) Ytterst, närmast barken / 1) Innerst, i märgen / 2) Närmast roten / 3) Halvvägs in i stammen
+natd-0103 [Vita stammar] Vilket lövträd känns lättast igen på sin vita stam med svarta fläckar? | 0) Björk / 1) Lönn / 2) Bok / 3) Alm
+natd-0104 [Först på plats] Vad kallas träd som björken, som snabbt tar över kal mark efter bränder och avverkning? | 0) Överståndare / 1) Pionjärträd / 2) Klimaxträd / 3) Vårdträd
+natd-0105 [Namn på latin] Efter vilken flod har häggen fått sitt vetenskapliga artnamn padus? | 0) Po / 1) Themsen / 2) Rhône / 3) Donau
+natd-0106 [Trädgårdsmästare] Vilken fågel är känd för att sprida ekar genom att gömma ekollon i marken? | 0) Korsnäbb / 1) Sidensvans / 2) Gök / 3) Nötskrika
+natd-0107 [I bokskogen] Varför växer det så lite på marken under bokar på sommaren? | 0) Jorden är för varm / 1) Kronorna släpper ner lite ljus / 2) Bokollonen kväver växterna / 3) Rötterna är giftiga
+natd-0108 [Tidiga vårblommor] Varför blommar så många av lövskogens örter på våren? | 0) Då finns inga insekter / 1) Då är nätterna längre / 2) Då når solljuset marken / 3) Då är jorden som torrast
+natd-0109 [Palmsöndag i norr] Vilket träds kvistar fick förr ersätta palmblad på palmsöndagen i Nordeuropa? | 0) Sälg / 1) Ek / 2) Tall / 3) Lind
+natd-0110 [Nästan lingon] Vilket rött bär liknar lingon men är mjöligt och utan smak? | 0) Mjölon / 1) Hjortron / 2) Tranbär / 3) Nypon
+natd-0111 [Bär i norr] Vilken färg har mogna kråkbär? | 0) Gul / 1) Röd / 2) Vit / 3) Svart
+natd-0112 [Sura bär] I vilken miljö växer tranbär vilt? | 0) På sandstränder / 1) På torra ängar / 2) I täta granskogar / 3) På öppna mossar
+natd-0113 [Taggig buske] Vilken taggig buske blommar vitt på bar kvist och får blåsvarta bär? | 0) Berberis / 1) Slån / 2) Nypon / 3) Havtorn
+natd-0114 [På smultronstället] Vad kallas de krypande utlöpare som smultronplantan sprider sig med? | 0) Hängen / 1) Revor / 2) Rankor / 3) Klängen
+natd-0115 [Vårens nycklar] Vilken gul vårblomma heter Primula veris på latin, ungefär vårens förstling? | 0) Kabbleka / 1) Smörblomma / 2) Maskros / 3) Gullviva
+natd-0116 [Tidigast i rabatten] Vilken vit lökväxt är en av de första blommorna att visa sig på våren? | 0) Snödroppe / 1) Vit näckros / 2) Liljekonvalj / 3) Prästkrage
+natd-0117 [Fjällens blommor] Vad syftar fjällsippans latinska artnamn octopetala på? | 0) Att den blommar i oktober / 1) Att den växer på höga höjder / 2) Att den har vita blommor / 3) Att den har åtta kronblad
+natd-0118 [Nationalblommor] Vilken blomma är Norges nationalblomma tillsammans med ljungen? | 0) Fjällsippa / 1) Isranunkel / 2) Linnea / 3) Fjällbrud
+natd-0119 [Myrens kryddor] Vad har den starkt doftande växten pors använts till sedan gammalt? | 0) Som svart färg i textilier / 1) Som sötningsmedel / 2) Som krydda i öl / 3) Som surdeg
+natd-0120 [Ogräset avslöjar] Vad är mycket brännässlor ett tecken på att marken innehåller gott om? | 0) Järn / 1) Kväve / 2) Koppar / 3) Salt
+natd-0121 [Surt i skogen] Vilken syra ger harsyrans blad deras syrliga smak? | 0) Mjölksyra / 1) Oxalsyra / 2) Ättiksyra / 3) Citronsyra
+natd-0122 [Vita mattor] Vilka djur hjälper vitsippan att sprida sina frukter? | 0) Daggmaskar / 1) Harar / 2) Myror / 3) Fjärilar
+natd-0123 [Rösträttens blomma] Vilken blomma var den svenska rösträttsrörelsens symbol? | 0) Blåklint / 1) Prästkrage / 2) Röd nejlika / 3) Vit ros
+natd-0124 [Gudarnas ängar] Vilken fornnordisk gud har gett namn åt den vita ängsblomman som liknar prästkrage? | 0) Oden / 1) Tor / 2) Balder / 3) Frej
+natd-0125 [I vassen] Vilken hög vattenväxt känns igen på sina bruna, kolvliknande blomställningar? | 0) Säv / 1) Kaveldun / 2) Näckros / 3) Vass
+natd-0126 [Snöbyggen] Vad betyder iglu, som har gett oss ordet igloo, på inuiternas språk inuktitut? | 0) Rund / 1) Varm / 2) Hus / 3) Snö
+natd-0127 [Isbitar från skyn] I vilken sorts moln bildas hagel? | 0) Cumulonimbus / 1) Cirrostratus / 2) Stratus / 3) Cirrus
+natd-0128 [Åskans tid] Under vilken årstid inträffar de flesta åskväder i Sverige? | 0) Våren / 1) Vintern / 2) Hösten / 3) Sommaren
+natd-0129 [När åskan går] Vilket regnskydd är särskilt farligt att välja under ett åskväder? | 0) En bil med stängda rutor / 1) Ett hus med åskledare / 2) Ett ensamt träd / 3) En tågvagn
+natd-0130 [Blixtens offer] Hur stor andel av dem som träffas av blixten överlever enligt Nasa? | 0) 45–55 procent / 1) 80–90 procent / 2) 1–2 procent / 3) 20–30 procent
+natd-0131 [Skogstyper] Vad kallas en skog där inget trädslag dominerar, till exempel med både gran och björk? | 0) Sumpskog / 1) Urskog / 2) Blandskog / 3) Tajga
+natd-0132 [I trädgården] Hur många odlingszoner delas Sverige in i, fjällen oräknade? | 0) Fem / 1) Tre / 2) Åtta / 3) Tolv
+natd-0133 [Timmerkunskap] Varför har man helst fällt träd till timmerhus på vintern? | 0) Då är veden som mjukast / 1) Då finns minst sav i veden / 2) Då är barken tjockast / 3) Då är träden som längst
+natd-0134 [Balkans gåva] Från vilken del av Europa kommer hästkastanjen ursprungligen? | 0) Brittiska öarna / 1) Iberiska halvön / 2) Balkan / 3) Skandinavien
+natd-0135 [Långa barr] Ungefär hur långa kan barren bli på den nordamerikanska tallen Pinus palustris? | 0) 45 centimeter / 1) 2 meter / 2) 15 centimeter / 3) 8 centimeter
+natd-0136 [Nycker i skyn] Vad kallas det när vädret snabbt växlar mellan sol, regn och snö på våren? | 0) Marsväder / 1) Juniväder / 2) Aprilväder / 3) Majväder
+natd-0137 [Finska parker] Vilket djur är symbol för Noux nationalpark strax utanför Helsingfors? | 0) Flygekorre / 1) Utter / 2) Järv / 3) Skogshare
+natd-0138 [Norska toppar] Vad heter Dovrefjells högsta topp? | 0) Galdhøpiggen / 1) Gaustatoppen / 2) Snøhetta / 3) Glittertind
+natd-0139 [Mötesplatsen] Vad är speciellt med ön Tjuvholmen i Färnebofjärdens nationalpark? | 0) Där finns en vulkanrest / 1) Den flyter omkring / 2) Fyra län möts där / 3) Den saknar helt växter
+natd-0140 [Världsarv vid havet] Vilket naturfenomen gjorde Höga kusten till världsarv år 2000? | 0) Det höga tidvattnet / 1) De varma källorna / 2) De gamla korallreven / 3) Den snabba landhöjningen
+natd-0141 [Snörekord] Hur djup snö uppmättes i Kopparåsen nordväst om Kiruna i februari 1926? | 0) 127 centimeter / 1) 327 centimeter / 2) 212 centimeter / 3) 518 centimeter
+natd-0142 [Het ort] Vilken småländsk ort noterade 38 °C i juni 1947 och har en rondell med termometer? | 0) Vimmerby / 1) Målilla / 2) Alvesta / 3) Eksjö
+natd-0143 [Väderstaden] I vilken stad har SMHI haft sitt huvudkontor sedan 1975? | 0) Norrköping / 1) Karlstad / 2) Västerås / 3) Sundsvall
+natd-0144 [Blåst och kyla] Hur kallt känns −10 °C för huden om det samtidigt blåser 10 meter per sekund? | 0) Som −35 °C / 1) Som −50 °C / 2) Som −20 °C / 3) Som −12 °C
+natd-0145 [Droppe för droppe] Ungefär hur stora blir regndroppar normalt som mest? | 0) 5 millimeter / 1) 30 millimeter / 2) 15 millimeter / 3) 0,1 millimeter
+natd-0146 [När blir det storm?] Från vilken vindhastighet talar man om storm, alltså 10 på Beaufortskalan? | 0) 24,5 meter per sekund / 1) 10,8 meter per sekund / 2) 32,7 meter per sekund / 3) 17,2 meter per sekund
+natd-0147 [Marken rör sig] I vilken jordart är risken för jordskred stor? | 0) Grov sand / 1) Sten / 2) Grus / 3) Lera
+natd-0148 [Räddning i snön] Vilket djur tränas för att hitta människor som begravts av snömassor i fjällen? | 0) Hund / 1) Falk / 2) Ren / 3) Tamgris
+natd-0149 [Nödläge på fjället] På vems uppdrag rycker den svenska Fjällräddningen ut? | 0) Turistföreningens / 1) SMHI:s / 2) Försvarsmaktens / 3) Polisens
+natd-0150 [Långvandring] Ungefär hur lång är vandringsleden Kungsleden i Lapplandsfjällen? | 0) 150 mil / 1) 45 mil / 2) 90 mil / 3) 12 mil
+natd-0151 [Snustorrt] Vem beslutar om eldningsförbud i Sverige när det är torrt i markerna? | 0) Polisen / 1) Regeringen / 2) Länsstyrelsen eller kommunen / 3) SMHI
+natd-0152 [Skyddade växter] Vad innebär det att en växt är fridlyst? | 0) Den har kommit från utlandet / 1) Den är giftig / 2) Den får bara odlas i parker / 3) Den får inte plockas
+natd-0153 [Nära vattnet] Hur långt från strandlinjen sträcker sig normalt det svenska strandskyddet? | 0) 1 000 meter / 1) 10 meter / 2) 500 meter / 3) 100 meter
+natd-0154 [Äta och ätas] Vad kallas en följd av organismer där den ena blir mat åt nästa? | 0) Årsring / 1) Näringskedja / 2) Symbios / 3) Livscykel
+natd-0155 [Klimatets hjälpare] Vad kallas hav och växande skogar som tar upp mer kol än de släpper ut? | 0) Kolsänkor / 1) Kolmilor / 2) Kolfickor / 3) Kolkällor
+natd-0156 [Rik natur] Vad kallas variationen av arter, gener och ekosystem på jorden? | 0) Biologisk mångfald / 1) Naturligt urval / 2) Biologisk klocka / 3) Genetisk kod
+natd-0157 [Kort liv i rabatten] Vad kallas växter som gror, blommar, sätter frö och dör inom ett enda år? | 0) Perenner / 1) Suckulenter / 2) Epifyter / 3) Annueller
+natd-0158 [Under jord] Vilken del av växten tar normalt upp vatten och näringsämnen ur jorden? | 0) Blomman / 1) Stjälken / 2) Roten / 3) Bladet
+natd-0159 [Trädens skydd] Vad kallas det skyddande yttre skiktet på ett träds stam och grenar? | 0) Splint / 1) Bark / 2) Kärnved / 3) Märg
+natd-0160 [Snart utslaget] Vad kallas en blomma eller ett skott som ännu inte har slagit ut? | 0) Klyfta / 1) Frö / 2) Kotte / 3) Knopp
+natd-0161 [Svenskt på export] Vilket svenskt ord för karg mark på kalkberg används även av forskare utomlands? | 0) Alvar / 1) Tajga / 2) Fjärd / 3) Hagmark
+natd-0162 [Oväntat fynd] Vilken inplanterad fisk upptäcktes i en damm på Stora alvaret på 1990-talet? | 0) Guldfisk / 1) Regnbåge / 2) Piraya / 3) Karp
+natd-0163 [Norrländsk delikatess] Vilka två bär brukar åkerbärets smak jämföras med? | 0) Björnbär och tranbär / 1) Blåbär och lingon / 2) Hallon och smultron / 3) Havtorn och rönnbär
+natd-0164 [På ängen förr] Vad kallas det när man skär av ängens gräs för att få hö till djuren? | 0) Slåtter / 1) Harvning / 2) Tröskning / 3) Plöjning
+natd-0165 [Under granarna] Varför blir jorden ofta sur i en barrskog? | 0) Barren ger syror när de bryts ned / 1) Träden suger upp all kalk / 2) Djuren gödslar mer där / 3) Regnet är surare där
+natd-0166 [Skolik blomma] Till vilken växtfamilj hör guckuskon, med sin toffelliknande gula läpp? | 0) Liljeväxter / 1) Violväxter / 2) Orkidéer / 3) Ranunkelväxter
+natd-0167 [Mönstrad blomma] Vilket mönster är typiskt för kungsängsliljans hängande blommor? | 0) Randigt / 1) Rutigt / 2) Stjärnigt / 3) Krusat
+natd-0168 [Högst uppe] Vilken blomma har hittats 2 055 meter upp på Kebnekaise, svenskt höjdrekord för blommor? | 0) Lappljung / 1) Isranunkel / 2) Fjällsippa / 3) Fjällvallmo
+natd-0169 [Minimalt vide] Ungefär hur högt blir dvärgvide, som växer i mattor på kalfjället? | 0) 30–40 centimeter / 1) 1–2 meter / 2) 4–5 meter / 3) 1–5 centimeter
+natd-0170 [Träd på stationen] Vilket barrträd planterade SJ vid många norrländska järnvägsstationer? | 0) Douglasgran / 1) Lärk / 2) Cembratall / 3) Idegran
+natd-0171 [Inflyttat barrträd] Från vilken världsdel kommer contortatallen, som skogsbruket planterat i Sverige? | 0) Afrika / 1) Asien / 2) Nordamerika / 3) Sydamerika
+natd-0172 [Magisk cirkel] Vad kallas det när svampar växer i en ring på marken? | 0) Häxring / 1) Månring / 2) Jättespår / 3) Trollkrans
+natd-0173 [Puff!] Vilken svamp släpper ut ett moln av sporer när den är mogen och går sönder? | 0) Karljohanssvamp / 1) Kantarell / 2) Röksvamp / 3) Fårticka
+natd-0174 [Svamp i butiken] Vilken svamp är den mest odlade i västvärlden? | 0) Shiitake / 1) Champinjon / 2) Ostronskivling / 3) Kantarell
+natd-0175 [Svart guld i jorden] Vad kallas de nedbrutna växt- och djurdelar som gör den översta jorden mörk? | 0) Lava / 1) Krita / 2) Silt / 3) Humus
+natd-0176 [Gå djupare] Vad heter den vanligaste jordmånen i nordliga barrskogar, med ett askgrått skikt? | 0) Svartjord / 1) Lössjord / 2) Podsol / 3) Laterit
+natd-0177 [Längst i norr] Hur många gånger om året går solen upp vid Nordpolen? | 0) Tolv gånger / 1) En gång / 2) 183 gånger / 3) 365 gånger
+natd-0178 [Upp i det blå] Vilken gas fylls väderballonger ofta med eftersom den är billig? | 0) Metan / 1) Väte / 2) Syre / 3) Kväve
+natd-0179 [Mätverktyg] Vad mäter man med en pluviometer? | 0) Vindhastighet / 1) Nederbörd / 2) Solstrålning / 3) Luftfuktighet
+natd-0180 [Gult damm] Vad innehåller ett pollenkorn? | 0) Växtens rotanlag / 1) Växtens frön / 2) Växtens hanliga könsceller / 3) Växtens näringsförråd
+natd-0181 [Utan blommor] Vilka av dessa växter sprider sig med sporer i stället för frön? | 0) Gräs / 1) Rosor / 2) Granar / 3) Mossor
+natd-0182 [Samarbete] Vad bidrar algen med i en lav? | 0) Vatten från luften / 1) Energi genom fotosyntes / 2) Skydd mot kyla / 3) Fäste mot underlaget
+natd-0183 [Gamla ord i skogen] Vad betydde orm ursprungligen i växtnamnet ormbunke? | 0) Skugga / 1) Slinga / 2) Mask / 3) Rot
+natd-0184 [Öppet landskap] Vad är typiskt för naturtypen hed? | 0) Den saknar all växtlighet / 1) Den är täckt av tät lövskog / 2) Den är nästan trädlös / 3) Den ligger under vatten
+natd-0185 [Leta fyrklöver] Hur många småblad har rödklöverns blad normalt? | 0) Tre / 1) Fem / 2) Två / 3) Sju
+natd-0186 [Vid banvallen] Vilken rosalila växt, vanlig längs järnvägar, kallas även rallarros? | 0) Blåeld / 1) Mjölkört / 2) Rödklöver / 3) Renfana
+natd-0187 [Störst i Sverige] Vilken svensk vild växt har den största blomman? | 0) Kabbleka / 1) Vit näckros / 2) Gul svärdslilja / 3) Prästkrage
+natd-0188 [Resande ogräs] Vilket ogräs har i Nordamerika kallats de vitas fotspår? | 0) Vägtistel / 1) Groblad / 2) Maskros / 3) Åkerfräken
+natd-0189 [Se men inte röra] Vad kan jättelokans växtsaft orsaka om huden utsätts för solljus? | 0) Blå missfärgning / 1) Brännsårsliknande blåsor / 2) Tillfällig blindhet / 3) Svår sömnighet
+natd-0190 [Klättrare i norr] Vilken växt är en av få lianer som växer vilt i Sverige? | 0) Vildkaprifol / 1) Kråkbär / 2) Mjölon / 3) Slån
+natd-0191 [Vid bäcken] Vilken färg har kabblekans blommor vanligtvis? | 0) Lila / 1) Röd / 2) Blå / 3) Gul
+natd-0192 [Förr i skogen] Hur fraktades timmer ofta från inlandets skogar till sågverken vid kusten förr? | 0) Det rullades på landsvägar / 1) Det sköts i järnrör / 2) Det flöt på älvarna / 3) Det drogs av renar
+natd-0193 [Spår i skogen] Vilket djur har varit framme om en stubbe är gnagd till en konformad topp? | 0) Grävling / 1) Bäver / 2) Vildsvin / 3) Älg
+natd-0194 [Bostad till salu] Vilken naturlig boplats efterliknar en fågelholk oftast? | 0) En grop i marken / 1) Ett hål i ett träd / 2) En vassrugge / 3) En klipphylla
+natd-0195 [Kvällssol] I vilket väderstreck går solen ned? | 0) Öster / 1) Söder / 2) Norr / 3) Väster
+natd-0196 [Hallå där!] Ungefär hur långt bort måste en bergvägg minst ligga för att ge ett tydligt eko? | 0) 2 meter / 1) 340 meter / 2) 150 meter / 3) 17 meter
+natd-0197 [På vandring] I vilket land går den kända vandringsleden Björnrundan? | 0) Island / 1) Norge / 2) Danmark / 3) Finland
+natd-0198 [Under ytan] Vilken naturtyp, känd från varma hav, finns i Kosterhavets nationalpark? | 0) Lagun / 1) Mangroveskog / 2) Korallrev / 3) Atoll
+natd-0199 [Långt från havet] Vad är typiskt för inlandsklimat? | 0) Samma väder året runt / 1) Svala, regniga somrar / 2) Stora temperaturskillnader / 3) Milda, blöta vintrar
+natd-0200 [Nära havet] Varför är vintern ofta mildare vid kusten än inåt land? | 0) Snön hindras av saltet / 1) Solen skiner längre där / 2) Det blåser mindre där / 3) Havet lagrar värme
+natd-0201 [Lånat från norr] Från vilken språkgrupp kommer ordet tundra? | 0) Samiska / 1) Arabiska / 2) Keltiska / 3) Latin
+natd-0202 [Moln på väg] Vilka moln är ofta det första tecknet på att en varmfront närmar sig? | 0) Stackmoln / 1) Dimmoln / 2) Bymoln / 3) Fjädermoln
+natd-0203 [Sen svampkorg] När på året är det bäst att leta efter trattkantareller i Norden? | 0) På våren / 1) Vid midsommar / 2) På hösten / 3) På vårvintern
+natd-0204 [Svampens kompis] Vilket träd lever blodriskan oftast ihop med? | 0) Björk / 1) Gran / 2) Bok / 3) Ek
+natd-0205 [Björkens gåva] Vilken egenskap hos näver gjorde att den passade så bra under gamla torvtak? | 0) Den är självlysande / 1) Den är brandsäker / 2) Den är magnetisk / 3) Den är vattentät
+natd-0206 [Fråga först] Vad av detta får man inte ta fritt med stöd av allemansrätten? | 0) Lingon / 1) Blåbär / 2) Kantareller / 3) Björksav
+natd-0207 [Senfärdigt träd] Vid ungefär vilken ålder börjar en ek få ekollon? | 0) 40–50 år / 1) 10–15 år / 2) 150–200 år / 3) 3–5 år
+natd-0208 [Kottens knep] Vad gör en mogen grankotte när vädret är torrt? | 0) Den ändrar färg till röd / 1) Den faller isär i mjöl / 2) Den suger upp kåda / 3) Den spärrar ut sina fjäll
+natd-0209 [Varför blåser det?] Vad är den grundläggande orsaken till att det blåser på jorden? | 0) Träden rör på sig / 1) Haven kyler jordens inre / 2) Solen värmer jorden ojämnt / 3) Månen drar i luften
+natd-0210 [Under snötäcket] Hur hjälper ett snötäcke växterna under vintern? | 0) Det håller dem torra / 1) Det gödslar jorden / 2) Det ger dem extra ljus / 3) Det isolerar mot kyla
+natd-0211 [Snöfattigt i kylan] Varför snöar det så lite i Antarktis? | 0) Snön smälter i luften / 1) Kall luft bär lite vattenånga / 2) Havet är för salt / 3) Vinden blåser bort molnen
+natd-0212 [Glitter i luften] Vad kallas de tunna isnålar som kan sväva i luften under klar himmel? | 0) Kornsnö / 1) Firnsnö / 2) Silverdimma / 3) Diamantstoft
+natd-0213 [Äntligen plusgrader] Vad kallas det när snön smälter för att temperaturen har stigit över noll? | 0) Frost / 1) Isbark / 2) Tö / 3) Skare
+natd-0214 [Snö i rörelse] Vad kallas snö som virvlar upp från marken när det blåser kraftigt? | 0) Snöslask / 1) Snöfirn / 2) Snödrev / 3) Kramsnö
+natd-0215 [Tvärtom i söder] Vilken av dessa månader räknas som en vårmånad i Nya Zeeland? | 0) Juli / 1) Januari / 2) Oktober / 3) April
+natd-0216 [Mellan två årstider] Vad kallas övergångstiden mellan vinter och vår? | 0) Vårvinter / 1) Midvinter / 2) Sensommar / 3) Högvinter
+natd-0217 [Barr eller blad?] Vad är ett barr egentligen? | 0) En gren / 1) Ett blad / 2) Ett frö / 3) En tagg
+natd-0218 [Varmare fjäll] Åt vilket håll flyttar sig trädgränsen i fjällen när klimatet blir varmare? | 0) Inte alls / 1) Söderut / 2) Uppåt / 3) Nedåt
+natd-0219 [När berg blir till] Vad kallas processen då bergskedjor bildas? | 0) Orogenes / 1) Fotosyntes / 2) Sedimentation / 3) Kondensation
+natd-0220 [Mitt i Europa] Hur många länder har del av Alperna? | 0) Tolv / 1) Åtta / 2) Tre / 3) Fem
+natd-0221 [Härdigt ris] Ungefär hur stark kyla klarar lingonplantan? | 0) −10 °C / 1) −4 °C / 2) −15 °C / 3) −40 °C
+natd-0222 [Matt yta] Vad är det som ger blåbär deras matta, ljusblå yta? | 0) Ett tunt lager vax / 1) Små hårstrån / 2) Pollen från tall / 3) Frusen dagg
+natd-0223 [Bärplockartid] I vilken månad brukar blåbären mogna i södra Sverige? | 0) Maj / 1) Oktober / 2) Juli / 3) April
+natd-0224 [Botaniska bär] Vad består ett hallon av, botaniskt sett? | 0) Hopvuxna kottfjäll / 1) Många små stenfrukter / 2) Uppsvällda kronblad / 3) En enda nöt
+natd-0225 [I god tid] När är blåsippans blommor färdigbildade inne i knopparna? | 0) I januari / 1) Veckan före blomning / 2) När snön har smält / 3) Redan på hösten
+natd-0226 [Vårens faror] Vad kan isproppar i älvarna orsaka på våren? | 0) Värmeböljor / 1) Jordbävningar / 2) Algblomning / 3) Översvämningar
+natd-0227 [Virvelvindar] Vad kallas en tromb med ett annat ord? | 0) Passad / 1) Monsun / 2) Tyfon / 3) Tornado
+natd-0228 [Varma länder] Vilka två årstider talar man främst om i monsunområden? | 0) Vår och höst / 1) Ljusperiod och mörkerperiod / 2) Frostperiod och töperiod / 3) Regnperiod och torrperiod
+natd-0229 [Fara i backen] Vad kallas en lavin där ett helt stycke av snötäcket lossnar på en gång? | 0) Lössnölavin / 1) Flaklavin / 2) Slasklavin / 3) Dammlavin
+natd-0230 [Väder på engelska] Vad kallas en kraftig snöstorm på engelska? | 0) Drizzle / 1) Heatwave / 2) Blizzard / 3) Thunder
+natd-0231 [Trädets plåster] Vilken uppgift har kådan för ett barrträd? | 0) Att lagra regnvatten / 1) Att locka till sig bin / 2) Att färga barken / 3) Att läka skador
+natd-0232 [Skog på Grönland] Vilket av dessa träd växer vilt på Grönland? | 0) Ek / 1) Bok / 2) Björk / 3) Lönn
+natd-0233 [Mitt på jorden] Ungefär hur lång är dagen vid ekvatorn, året runt? | 0) 8 timmar / 1) 12 timmar / 2) 20 timmar / 3) 16 timmar
+natd-0234 [Efter skogsmaskinerna] Vad kallas en skogsyta där nästan alla träd har avverkats på en gång? | 0) Kalhygge / 1) Hagmark / 2) Glänta / 3) Sumpskog
+natd-0235 [Uppe i tallen] Vilken färg har tallens bark på övre delen av stammen? | 0) Silvervit / 1) Gulröd / 2) Grågrön / 3) Kolsvart
+natd-0236 [Grått ute] Vad består vanlig dimma av? | 0) Små vattendroppar / 1) Rök från skogar / 2) Osynlig ånga / 3) Fint damm
+natd-0237 [Höstens röda] Vilket av dessa träd får klasar med röda bär på hösten? | 0) Rönn / 1) Lönn / 2) Asp / 3) Alm
+natd-0238 [Vilt ursprung] Vilken frukt odlas i sorter som till stor del härstammar från fågelbärsträdet? | 0) Körsbär / 1) Aprikos / 2) Plommon / 3) Päron
+natd-0239 [Hur blir det i morgon?] Vad kallas en vetenskaplig förutsägelse om de närmaste dagarnas väder? | 0) Väderstreck / 1) Väderprognos / 2) Väderstation / 3) Väderkarta
+natd-0240 [Höstproblem] Vilket transportmedel kan få problem med lövhalka på hösten? | 0) Tåg / 1) Färjor / 2) Flygplan / 3) Luftballonger
+natd-0241 [Växtkunskap] Vad skiljer en ört från ett träd? | 0) Den saknar förvedad stam / 1) Den saknar frön / 2) Den saknar rötter / 3) Den saknar blad
+natd-0242 [Minnesblomman] Vilken färg har förgätmigejens små blommor? | 0) Blå / 1) Orange / 2) Bruna / 3) Röda
+natd-0243 [Hårt väder] Vilken av dessa vindar är starkast? | 0) Hård kuling / 1) Styv kuling / 2) Styv bris / 3) Storm
+natd-0244 [Mäta rätt] Var ska en termometer sitta för att visa lufttemperaturen rätt? | 0) Mot en varm vägg / 1) Under snön / 2) I skugga / 3) I direkt solljus
+natd-0245 [Städa efter dig] Vad kan den som skräpar ner i svensk natur få? | 0) Böter / 1) Reseförbud / 2) Yrkesförbud / 3) Körkortsspärr
+natd-0246 [Glöd i svampen] Vad använde man eldtickan till på natten förr i tiden? | 0) Lysa upp stigar / 1) Hålla elden vid liv / 2) Värma dricksvatten / 3) Hålla vargar borta
+natd-0247 [Himmelsk ört] Vad syftar kvannens latinska artnamn archangelica på? | 0) Växtens bågform / 1) Ärkeängeln Gabriel / 2) En forntida stad / 3) Ett högt berg
+natd-0248 [Naturens apotek] Vilket besvär har avkok på islandslav använts mot? | 0) Håravfall / 1) Åksjuka / 2) Hosta / 3) Tandvärk
+natd-0249 [Kvällsdoft] När på dygnet doftar vildkaprifolens blommor som starkast? | 0) Strax efter regn / 1) Mitt på dagen / 2) Tidigt på morgonen / 3) På kvällen
+natd-0250 [Snö på grenarna] Vad är det skogsarbetare kallar upplega? | 0) En hög med timmer / 1) En stig i skogen / 2) Snö på trädens grenar / 3) Is på sjöarna

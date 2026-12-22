@@ -1,18 +1,27 @@
 nata-0138 [Afrikas nationalparker] Vilken nationalpark i Kongo-Kinshasa grundades 1925 som Afrikas första? → Virunga
 nata-0124 [Afrikas natur] Vad betyder det arabiska namnet Sahel, på gränszonen söder om Sahara? → Saharas gräns
+* natd-0045 [Allemansrätten] Hur sammanfattar Naturvårdsverket allemansrätten i fyra ord? → Inte störa – inte förstöra
+* natd-0046 [Allemansrätten] Sedan vilket år står allemansrätten inskriven i regeringsformen, en av Sveriges grundlagar? → 1994
+* natd-0047 [Allemansrätten] Vilket nordiskt land saknar en motsvarighet till den svenska allemansrätten? → Danmark
+* natd-0050 [Allemansrätten] Under vilket årtionde etablerades uttrycket allemansrätt? → 1940-talet
+* natc-0097 [Allt vatten] Vad kallas samlingsnamnet på allt vatten på jorden, i hav, sjöar, is, grundvatten och luft? → Hydrosfären
 nata-0170 [Alpernas natur] I vilken nationalpark ligger Österrikes högsta berg, Großglockner? → Hohe Tauern
 nata-0171 [Alpernas natur] I vilket italienskt bergsområde fanns de sista cirka 100 alpstenbockarna kvar i början av 1800-talet? → Gran Paradiso
 nata-0251 [Amazonas] Vilket land har över 60 procent av Amazonas regnskog? → Brasilien
+* natc-0025 [Amazonas bifloder] Vad betyder namnet på Amazonflodens stora biflod Rio Negro? → Svarta floden
 nata-0157 [Amerikanska parker] I vilken delstat ligger Denali nationalpark med Nordamerikas högsta berg? → Alaska
 nata-0158 [Amerikanska parker] Vilken amerikansk nationalpark var den första som skapades för att skydda ett ömtåligt ekosystem? → Everglades
 nata-0159 [Amerikanska parker] Vilken nationalpark hade år 2003 dubbelt så många besökare som någon annan i USA? → Great Smoky Mountains
 dju-0079 [Arktis] Vad förvaras i det globala valvet som har sprängts in i ett berg på Svalbard? → Fröprover
 dju-0159 [Arktis] Var ligger världens största nationalpark? → Grönland
+* natc-0150 [Arktisk is] Ungefär hur stor del av Svalbard täcks av glaciärer? → 60 procent
 natb-0170 [Atmosfären] I vilket av atmosfärens lager finns ozonlagret? → Stratosfären
 natb-0238 [Atmosfären] Vad kallas gränsen mellan troposfären och stratosfären? → Tropopausen
 natb-0239 [Atmosfären] Med ungefär hur många grader sjunker temperaturen per kilometer uppåt i troposfären? → 6 °C
 nata-0134 [Australiens natur] Vilket annat namn har klippformationerna Kata Tjuta i Australien? → The Olgas
 nata-0250 [Australiens natur] I vilket land ligger Kakadu nationalpark? → Australien
+* natd-0134 [Balkans gåva] Från vilken del av Europa kommer hästkastanjen ursprungligen? → Balkan
+* natd-0217 [Barr eller blad?] Vad är ett barr egentligen? → Ett blad
 nata-0007 [Barrträd] I vilket land växer barrträdet brödgran, även kallat apskräck, naturligt? → Chile
 nata-0196 [Barrträd] Hos vilket barrträd sitter barren två och två på små kortskott? → Tall
 dju-0095 [Berg och sten] Vilken är jordens vanligaste lavabergart, som dominerar i oceanbottnarna? → Basalt
@@ -24,13 +33,18 @@ natb-0181 [Bergens spöken] Efter vilket tyskt berg har fenomenet där ens skugg
 natb-0142 [Bergsväder] Vad kallas området i lä om ett berg som får mindre nederbörd än omgivningen? → Regnskugga
 nata-0257 [Biologiska begrepp] Vad kallas inom biologin den miljö där en viss växt- eller djurart kan leva? → Habitat
 nata-0259 [Biologiska begrepp] Vad kallas en grupp individer av samma art inom ett visst område vid en viss tid? → Population
+* natd-0072 [Bitande kyla] Vilken by i Sibirien har köldrekordet för en permanent bebodd plats, −68,0 °C år 1933? → Ojmjakon
+* natd-0009 [Bitter förväxling] Vilken sopp liknar karljohanssvampen men har en starkt bitter smak? → Gallsopp
+* natd-0205 [Björkens gåva] Vilken egenskap hos näver gjorde att den passade så bra under gamla torvtak? → Den är vattentät
 nata-0076 [Bladets byggnad] Vad kallas de små porerna, mest på bladens undersida, som reglerar gasutbytet? → Klyvöppningar
 nata-0077 [Bladets byggnad] Vad kallas det när vatten avdunstar från växternas blad? → Transpiration
+* natd-0095 [Blixt utan dunder] Vad kallas en blixt som är så långt borta att man inte hör åskan? → Kornblixt
+* natd-0130 [Blixtens offer] Hur stor andel av dem som träffas av blixten överlever enligt Nasa? → 80–90 procent
 natb-0091 [Blixtnedslag] Vad kallas det glasrör som bildas när en blixt slår ned i sandig mark? → Fulgurit
 nata-0213 [Blommans delar] Vad kallas blommans kvinnliga könsorgan? → Pistill
 nata-0214 [Blommans delar] Vad kallas blommans hanliga organ, med knappar som innehåller pollen? → Ståndare
 nata-0215 [Blommans delar] Vad kallas den söta vätska som blommor producerar för att locka till sig pollinerare? → Nektar
-nata-0239 [Blommans liv] Vad kallas överföringen av pollen från ståndarna till pistillens märke? → Pollinering
+nata-0239 [Blommans liv] Vad kallas överföringen av pollen från hanorganen till honorganet i blomman? → Pollinering
 nat-0041 [Blommor] Vilken växt kallas även skogsnäva? → Midsommarblomster
 nat-0053 [Blommor] Vilken växt ville Skåne hellre ha som landskapsblomma än den föreslagna boken? → Prästkrage
 nat-0098 [Blommor] Vilken liten skogsblomma hade Carl von Linné i sitt sigill och sitt adliga vapen? → Linnea
@@ -38,25 +52,46 @@ nat-0099 [Blommor] Vilken blomma utsågs 2021 till Sveriges nationalblomma i en 
 nata-0038 [Blommornas namn] Vad syftar namnet passionsblomma på? → Jesu lidande
 nata-0024 [Blomsterkunskap] I vilket land har solrosen sitt ursprung? → USA
 nata-0032 [Blomsterkunskap] Var kommer de flesta arterna i fuchsiasläktet ursprungligen ifrån? → Sydamerika
+* natd-0041 [Blå bär] Vilket ätligt bär förväxlas ibland med blåbär men är större och saftigare? → Odon
+* natd-0078 [Blåsigast] Vilket kustområde i Antarktis räknas som jordens blåsigaste plats i årligt genomsnitt? → Adélie Land
 natb-0118 [Blåsigt] Mellan vilka slags områden rör sig luften när det blåser? → Från högtryck till lågtryck
 natb-0119 [Blåsigt] Vad anger namnet på en vind, till exempel nordan eller västan? → Varifrån vinden kommer
-natb-0120 [Blåsigt] Vilken siffra på Beaufortskalan motsvarar orkan? → 12
+natb-0120 [Blåsigt] Vilken siffra på Beaufortskalan motsvarar den starkaste vindstyrkan? → 12
 natb-0121 [Blåsigt] Från vilket väderstreck blåser passadvinden på norra halvklotet? → Nordost
 natb-0234 [Blåsigt] Vad kallas vind med en medelhastighet på minst 32,7 meter per sekund? → Orkan
+* natd-0144 [Blåst och kyla] Hur kallt känns −10 °C för huden om det samtidigt blåser 10 meter per sekund? → Som −20 °C
+* natc-0198 [Blöt mark] Vad kallas mark där vatten stora delar av året finns nära under, i eller strax över markytan? → Våtmark
+* natc-0140 [Blöta skogar] Vad kallas skog som växer på fuktiga marker som låglänta stränder, våtmarker och myrar? → Sumpskog
 nata-0152 [Borneo] På vilken ö ligger Kinabalu nationalpark? → Borneo
-nata-0153 [Borneo] Vad är Gunung Mulu nationalpark på Borneo mest berömd för? → Grottor
+nata-0153 [Borneo] Vad är Gunung Mulu nationalpark mest berömd för? → Grottor
+* natc-0229 [Bort med vattnet] Vad kallas en grävd ränna som leder bort överskottsvatten från till exempel åkrar och vägar? → Dike
+* natd-0194 [Bostad till salu] Vilken naturlig boplats efterliknar en fågelholk oftast? → Ett hål i ett träd
+* natd-0025 [Botaniska bär] Vad är rönnbär botaniskt sett? → Små äppelfrukter
+* natd-0043 [Botaniska bär] Vad är enbär egentligen, botaniskt sett? → Bärkottar
+* natd-0224 [Botaniska bär] Vad består ett hallon av, botaniskt sett? → Många små stenfrukter
 nata-0090 [Botaniska trädgårdar] I vilken stad ligger den botaniska trädgården Kew Gardens? → London
 nata-0188 [Botaniska trädgårdar] Vem grundade 1655 den trädgård i Uppsala som i dag heter Linnéträdgården? → Olof Rudbeck d.ä.
 nata-0189 [Botaniska trädgårdar] Vad heter Stockholms botaniska trädgård vid Brunnsviken? → Bergianska trädgården
 nata-0232 [Botaniska trädgårdar] I vilken stad ligger världens äldsta akademiska botaniska trädgård som finns kvar på sin ursprungliga plats? → Padua
+* natd-0065 [Brinnande sommar] Vilken sommar utbröt minst ett 50-tal skogsbränder i Sverige efter en lång torka? → 2018
 nata-0165 [Brittisk natur] Vilken är Storbritanniens största nationalpark? → Cairngorms
+* natc-0099 [Brunnar] Efter vilken fransk provins har artesiska brunnar fått sitt namn? → Artois
+* natc-0247 [Brunnar] Vad kallas ett grävt eller borrat hål i marken som man hämtar upp vatten ur? → Brunn
+* natd-0096 [Bygga snögubbe] Vad kallas den fuktiga, formbara snö som är bäst för snöbollar och snögubbar? → Kramsnö
+* natd-0024 [Bär i frosten] Varför brukar man vänta med att plocka rönnbär tills efter första frostnatten? → Syrligheten mildras
+* natd-0111 [Bär i norr] Vilken färg har mogna kråkbär? → Svart
 nat-0042 [Bär och frukt] Vilken växt i hallonsläktet är känd för sin brandgula frukt? → Hjortron
 nat-0095 [Bär och frukt] Vad är de små gula prickarna på utsidan av en jordgubbe botaniskt sett? → Nötter
+* natd-0042 [Bär vid havet] Vilken buske med orange, C-vitaminrika bär växer i Sverige främst längs Östersjökusten? → Havtorn
+* natd-0223 [Bärplockartid] I vilken månad brukar blåbären mogna i södra Sverige? → Juli
+* natd-0012 [Bärsärkar och svamp] Vilken 1700-talsforskare låg bakom idén att bärsärkarna åt röd flugsvamp? → Samuel Ödmann
 nata-0246 [Bönor] Av vilken böna tillverkas tofu? → Sojaböna
 nata-0184 [Danmarks natur] Vilken blev Danmarks första nationalpark år 2007? → Thy
 dju-0143 [Dansk natur] Vad heter den högsta punkten på kritklipporna Møns Klint i Danmark? → Dronningestolen
+* natd-0069 [Dansk värme] I vilken dansk stad noterades ett danskt värmerekord på 36,4 °C den 11 augusti 1975? → Holstebro
 natb-0038 [Darrande jord] Vilken japansk stad drabbades av en svår jordbävning den 17 januari 1995? → Kobe
 natb-0040 [Darrande jord] Vilken stad på Sicilien ödelades av en jordbävning och tsunami i december 1908? → Messina
+* natd-0023 [Darrande löv] Varför dallrar aspens löv i minsta vind? → Bladskaftet är tillplattat
 nata-0233 [Darwins gåta] Vilken pollinerare förutsade Darwin måste finnas när han såg orkidén madagaskarstjärnans långa sporre? → En fjäril
 nata-0085 [Det svider] Vilken syra, som också förknippas med myror, finns i färsk brännässla? → Myrsyra
 natb-0080 [Diamantjakt] Vilken bergart, som kan tyda på diamantfyndigheter, är uppkallad efter en gruvort i Sydafrika? → Kimberlit
@@ -64,16 +99,29 @@ natb-0081 [Diamantjakt] I vilket land hittades Cullinandiamanten år 1905? → S
 natb-0136 [Dimmigt] Vad kallas det när sikten genom fuktig luft är mellan en och tio kilometer? → Dis
 natb-0137 [Dimmigt] Vad är den enda principiella skillnaden mellan dimma och moln? → Moln når inte marken
 nata-0255 [Djungelns växter] Vad kallas en förvedad klätterväxt som växer upp mot trädkronorna? → Lian
+* natc-0053 [Drivgods] Vilken last spolades 1992 överbord i norra Stilla havet och har sedan dess flutit runt i världshaven? → Badleksaker av plast
+* natd-0145 [Droppe för droppe] Ungefär hur stora blir regndroppar normalt som mest? → 5 millimeter
+* natc-0175 [Där älven börjar] Vad kallas det område där ett vattendrag börjar, till exempel en källa, en myr eller en smältande glaciär? → Källflöde
+* natc-0022 [Där älven möter havet] Vad kallas en flodmynning eller vik där sötvatten gradvis blandas med saltvatten? → Estuarium
+* natc-0114 [Där älven möter havet] Vad kallas den del av en flod där den rinner ut i ett hav, en sjö eller en annan flod? → Mynning
 nata-0236 [Döda skogar] Kring vilket kärnkraftverk ligger Röda skogen, där tallarna dog av strålning? → Tjernobyl
+* natc-0042 [Döda vatten] Vilken giftig gas gör att inget djurliv finns i Svarta havets djupare vatten? → Svavelväte
+* natc-0003 [Dödlig sjö] Vilken gas vällde 1986 upp ur Nyossjön i Kamerun och dödade över 1 700 människor? → Koldioxid
+* natd-0007 [Dödlig svamp] Vilken romersk kejsare sägs ha dödats av lömsk flugsvamp år 54? → Claudius
 natb-0182 [Ebb och flod] Ungefär hur många gånger per dygn har en kustort högvatten? → Två
 natb-0183 [Ebb och flod] Vad kallas perioden då havsvattnet drar sig tillbaka från kusten och nivån sjunker? → Ebb
 natb-0184 [Ebb och flod] Vad kallas det extra höga tidvattnet vid nymåne och fullmåne? → Springflod
 natb-0185 [Ebb och flod] I vilket land ligger Fundybukten, känd för sitt mycket höga tidvatten? → Kanada
+* natc-0058 [Ebb och flod] Vad kallas det när skillnaden mellan ebb och flod blir mindre än vanligt, vid halvmåne? → Nipflod
+* natc-0059 [Ebb och flod] Hur stort är solens bidrag till tidvattnet jämfört med månens? → Knappt hälften så stort
+* natc-0217 [Ebb och flod] Vad gör friktionen från tidvattnet med jordens rotation? → Den bromsas, så att dygnet blir längre
 dju-0113 [Efter istiden] Vad kallas det när jordskorpan, som i Skandinavien efter inlandsisen, höjer sig i förhållande till havet? → Landhöjning
 dju-0114 [Efter istiden] Vad kallas långa ryggar av rundade stenar, grus och sand, som Uppsalaåsen och Badelundaåsen? → Rullstensåsar
 dju-0115 [Efter istiden] Vad kallas en urholkad fördjupning i berget, skapad av stenar som virvlat runt i strömmande vatten? → Jättegryta
 dju-0116 [Efter istiden] Vad kallas stora stenblock som har transporterats långa sträckor av isen? → Flyttblock
 dju-0146 [Efter istiden] Vilket berg på Höga kusten har världens högsta marina kustlinje, 286 meter över havet? → Skuleberget
+* natc-0077 [Efter istiden] För ungefär hur länge sedan hade isen från den senaste istiden smält bort helt från Skandinavien? → Cirka 9 700 år sedan
+* natd-0234 [Efter skogsmaskinerna] Vad kallas en skogsyta där nästan alla träd har avverkats på en gång? → Kalhygge
 nata-0115 [Ekologi] Vad kallas en art som har mycket stor betydelse för andra arters överlevnad i ett ekosystem? → Nyckelart
 nata-0116 [Ekologi] Vilka två näringsämnen orsakar vanligen övergödning av sjöar och hav? → Kväve och fosfor
 nata-0128 [Ekologi] Vilken botaniker och ekolog skapade termen ekosystem på 1930-talet? → Arthur Tansley
@@ -81,30 +129,67 @@ nata-0252 [Ekologi] Vad kallas den massiva ökningen av alger som övergödning 
 natb-0002 [Eld ur jorden] Vilken italiensk vulkanö har gett namn åt en typ av utbrott med små, regelbundna explosioner? → Stromboli
 natb-0003 [Eld ur jorden] Vilken vulkan på Hawaii är jordens största vulkan till volymen? → Mauna Loa
 natb-0020 [Eld ur jorden] Vilket land har flest aktiva vulkaner? → Indonesien
+* natd-0002 [Elden förr] Vilket lättantändligt material, framställt ur tickor, bar ismannen Ötzi med sig? → Fnöske
 nata-0099 [Eldens blommor] Vilken växt i Sverige har frön som gror först efter en kraftig skogsbrand? → Brandnäva
 nata-0167 [Europas parker] Vilken blev Tysklands första nationalpark år 1970? → Bayerischer Wald
 nata-0168 [Europas parker] I vilket land ligger Hortobágy nationalpark, ett stäppliknande slättland? → Ungern
 nata-0169 [Europas parker] I vilket land ligger Doñana nationalpark med laguner och vandrande sanddyner? → Spanien
 nata-0114 [Europas urskogar] Vilka två länder delar urskogen Białowieża? → Polen och Belarus
+* natd-0035 [Evig snö] Vad kallas höjdgränsen ovanför vilken marken har ett permanent snötäcke? → Snögräns
+* natc-0009 [Evolutionens sjö] Vilken grupp av fiskar har utvecklats till hundratals endemiska arter i Malawisjön? → Ciklider
 natb-0072 [Falskt guld] Vilket mässingsgult mineral av järn och svavel har i folkmun kallats kattguld? → Pyrit
+* natd-0229 [Fara i backen] Vad kallas en lavin där ett helt stycke av snötäcket lossnar på en gång? → Flaklavin
+* natc-0143 [Farligt vid stranden] Vad kallas en smal, stark ström som drar vatten från stranden rakt ut genom bränningarna? → Ribbström
 nata-0064 [Fiberväxter] I vilket land odlades först den bomullsart som dominerar i dag? → Mexiko
 nata-0071 [Fiberväxter] Vilken grov växtfiber från Asien används framför allt till säckar? → Jute
 nata-0072 [Fiberväxter] Fibern sisal, som används till rep, har fått sitt namn efter en stad i vilket land? → Mexiko
 nata-0161 [Filmiska skogar] Vilken nationalpark i Kalifornien blev skogsmånen Endor i Star Wars-filmen Jedins återkomst? → Redwood
 nata-0183 [Finlands natur] Vilken är Finlands största nationalpark? → Lemmenjoki
+* natd-0068 [Finsk kyla] I vilket land uppmättes −51,5 °C i Kittilä den 28 januari 1999? → Finland
+* natd-0058 [Finska parker] Efter vilken finländsk president är en stor nationalpark i Lappland uppkallad? → Urho Kekkonen
+* natd-0137 [Finska parker] Vilket djur är symbol för Noux nationalpark strax utanför Helsingfors? → Flygekorre
 nata-0135 [Fjordar] I vilket land ligger Fiordland nationalpark med fjorden Milford Sound? → Nya Zeeland
+* natd-0117 [Fjällens blommor] Vad syftar fjällsippans latinska artnamn octopetala på? → Att den har åtta kronblad
 natb-0223 [Fjällvett] Vad kallas en stor mängd snö som rasar i snabb rörelse nedför en sluttning? → Lavin
+* natc-0184 [Floden som vänder] Vad är speciellt med floden Tonle Sap i Kambodja? → Den byter riktning under året
+* natc-0028 [Floden utan hav] Vad är ovanligt med floden Okavango i södra Afrika? → Den rinner inte ut i havet
+* natc-0015 [Flodens former] Vad kallas en bågformad sjö som bildas när ett meandrande vattendrag skär av en av sina slingor? → Korvsjö
+* natc-0020 [Flodens former] Vad kallas ett vattendrag som mynnar i ett annat, större vattendrag? → Biflod
+* natc-0021 [Flodens former] Vad kallas gränsen mellan två avrinningsområden? → Vattendelare
+* natc-0169 [Flodens former] Vad kallas en slätt längs en flod som regelbundet översvämmas? → Flodslätt
+* natc-0201 [Flodens former] Vad kallas en djup dalgång mellan höga klippväggar som skurits ut av ett vattendrag? → Kanjon
+* natc-0027 [Flodens färg] Vad ger Gula floden i Kina dess färg? → Lössjord
+* natc-0171 [Floder i Afrika] Vilken är den enda stora flod som korsar ekvatorn två gånger? → Kongofloden
+* natc-0147 [Floder norrut] Vilken av dessa stora floder rinner huvudsakligen norrut? → Nilen
+* natc-0118 [Flytande byar] I vilket land ligger Inlesjön, känd för flytande byar och trädgårdar? → Myanmar
+* natc-0204 [Folk vid havet] Ungefär hur stor del av jordens befolkning bor i närheten av havet? → Omkring 40 procent
+* natc-0234 [Forntida hav] Vilket forntida hav är Medelhavet, Svarta havet och Kaspiska havet rester av? → Tethyshavet
 natb-0061 [Fossiljakt] Vad betyder det latinska ordet fossus, som har gett oss ordet fossil? → Uppgrävd
 natb-0228 [Fossiljakt] Vad kallas djur- eller växtdelar som bevarats i sediment eller sedimentära bergarter? → Fossil
 nata-0074 [Fotosyntes] Vilka två ämnen bildar växterna vid fotosyntesen? → Syre och druvsocker
 nata-0225 [Fotosyntes] Vilken gas tar växterna upp ur luften vid fotosyntesen? → Koldioxid
 nata-0162 [Fredsparker] Vilken amerikansk nationalpark ingår i en internationell fredspark tillsammans med kanadensiska Waterton? → Glacier
+* natd-0049 [Fri att vandra] Vilken del av Storbritannien fick 2003 en lag som ger fritt tillträde till nästan all mark? → Skottland
 nata-0037 [Fridlysta växter] Alla arter i vilken växtfamilj är fridlysta i hela Sverige? → Orkidéer
 natb-0129 [Fronter] Vad kallas gränsen där kall luft rör sig mot varm luft och tränger in under den? → Kallfront
-natb-0130 [Fronter] Vad kallas den väderfront som uppstår när en kallfront möter en varmfront? → Ocklusionsfront
+natb-0130 [Fronter] Vad kallas fronten som bildas när en snabbare front hinner ikapp en långsammare och lyfter upp varmluften? → Ocklusionsfront
+* natc-0066 [Frusna förråd] Var finns jordens största förråd av sötvatten? → I glaciärer och inlandsisar
+* natc-0221 [Frusna hav] Vad kallas ett litet isberg som sticker upp mindre än en meter över vattnet? → Growler
+* natc-0232 [Frusna hav] Vad kallas en vak i havsisen som hålls öppen hela vintern av starka strömmar? → Polynia
+* natd-0206 [Fråga först] Vad av detta får man inte ta fritt med stöd av allemansrätten? → Björksav
 nata-0218 [Från frö till planta] Vad kallas processen när ett frö börjar utvecklas till en ny planta? → Groning
+* natc-0095 [Från hav till moln] Vad får vattnet i haven att avdunsta och sätter igång vattnets väg via moln och regn tillbaka till havet? → Solens värme
+* natc-0096 [Från hav till moln] Ungefär hur länge stannar avdunstat vatten i atmosfären innan det faller ned igen? → Cirka 9 dagar
+* natc-0248 [Från hav till moln] Vilken sorts vatten består regn och snö av? → Sötvatten
+* natc-0067 [Från snö till is] Vad kallas grovkornig, delvis hoppackad snö som är ett mellanstadium mellan snö och glaciäris? → Firn
 nata-0234 [Fröbanker] Vilken rysk botaniker var en av de första att starta en fröbank, som en tid var världens största? → Nikolaj Vavilov
 natb-0077 [Färg ur sten] Vilket blått färgpigment tillverkades ursprungligen av lapis lazuli? → Ultramarin
+* natc-0007 [Färgglada sjöar] Vilken färg är sjön Lake Hillier i Western Australia känd för? → Rosa
+* natc-0104 [Fågelsjöar] Vilken grund sjö i Östergötland räknas som en av Nordeuropas främsta fågelsjöar? → Tåkern
+* natd-0192 [Förr i skogen] Hur fraktades timmer ofta från inlandets skogar till sågverken vid kusten förr? → Det flöt på älvarna
+* natd-0104 [Först på plats] Vad kallas träd som björken, som snabbt tar över kal mark efter bränder och avverkning? → Pionjärträd
+* natd-0183 [Gamla ord i skogen] Vad betydde orm ursprungligen i växtnamnet ormbunke? → Mask
+* natc-0089 [Gamla stränder] Vad kallas fält av rundslipade stenar som vågorna format på stränder som landhöjningen sedan lyft upp? → Klapperstensfält
 natb-0058 [Geologins pionjärer] Vilken dansk 1600-talsforskare visade att sedimentlager avsatts horisontellt, med de yngsta överst? → Nicolaus Steno
 natb-0059 [Geologins pionjärer] Vilken skotsk geolog räknas allmänt som den moderna geologins fader? → Charles Lyell
 natb-0051 [Geologisk tid] Efter vilket lands latinska namn har den geologiska perioden kambrium fått sitt namn? → Wales
@@ -112,12 +197,17 @@ natb-0052 [Geologisk tid] Efter vilken bergskedja har den geologiska perioden ju
 natb-0054 [Geologisk tid] Vad heter den nu pågående geologiska epoken, som inleddes för omkring 11 700 år sedan? → Holocen
 natb-0057 [Geologisk tid] Vad syftar namnet på den geologiska perioden trias på? → Siffran tre
 nata-0049 [Giftiga svampar] Vilket gift finns i stenmurklan? → Gyromitrin
+* natd-0027 [Giftiga träd] Vilken del av idegranen är inte giftig? → Det röda fröhyllet
 nata-0082 [Giftiga växter] Vilken giftig alkaloid är den viktigaste i odörten? → Koniin
+* natd-0001 [Giftigt i skogen] Vad bör man undvika i flera dagar efter att ha ätit grå bläcksvamp? → Alkohol
+* natd-0005 [Giftsvampar] Vilket organ skadas av giftet orellanin i toppig giftspindling? → Njurarna
 natb-0096 [Glaciärer] Vad säger man att en glaciär gör när isberg bryts loss från den i havet? → Kalvar
 natb-0098 [Glaciärer] Vad kallas en bergstopp som sticker upp ur en omgivande glaciär eller inlandsis? → Nunatak
 natb-0222 [Glaciärer] Vad kallas en stor massa av snö och is som långsamt rör sig av sin egen tyngd? → Glaciär
+* natd-0212 [Glitter i luften] Vad kallas de tunna isnålar som kan sväva i luften under klar himmel? → Diamantstoft
 natb-0071 [Glittrande stenar] Vilket mineral är ametist en lila variant av? → Kvarts
 natb-0088 [Glittrande stenar] Vilken ädelsten består av amorf, vattenhaltig kiseldioxid och skimrar i regnbågens färger? → Opal
+* natd-0246 [Glöd i svampen] Vad använde man eldtickan till på natten förr i tiden? → Hålla elden vid liv
 nata-0137 [Gorillornas land] I vilket land ligger Volcanoes nationalpark, känd för sina bergsgorillor? → Rwanda
 natb-0189 [Grottor] I vilken amerikansk delstat finns Mammoth Cave, världens längsta kända grottsystem? → Kentucky
 natb-0190 [Grottor] I vilken typ av berg bildas karstgrottor? → Kalksten
@@ -126,49 +216,102 @@ nata-0102 [Gräsmarker] Vad kallas de stora grässlätterna i centrala Nordameri
 nata-0104 [Gräsmarker] Vad kallas de vidöppna gräs- och buskmarkerna i södra Afrika? → Veld
 nata-0125 [Gräsmarker] Vad heter det stora savannområdet i Brasiliens inland? → Cerradon
 nata-0126 [Gräsmarker] Vilka två länder delar savannslätten Llanos kring floden Orinoco? → Colombia och Venezuela
+* natc-0241 [Grävda vatten] Vad kallas en grävd vattenväg för fartyg och båtar? → Kanal
+* natd-0236 [Grått ute] Vad består vanlig dimma av? → Små vattendroppar
 nata-0054 [Grödornas ursprung] I vilken del av världen domesticerades majsen? → Centralamerika
 nata-0062 [Grödornas ursprung] Från vilket land härstammar tomaten? → Peru
 nata-0069 [Gröna revolutionen] Vilken amerikansk agronom fick Nobels fredspris 1970 för sin del i den gröna revolutionen? → Norman Borlaug
+* natd-0124 [Gudarnas ängar] Vilken fornnordisk gud har gett namn åt den vita ängsblomman som liknar prästkrage? → Balder
+* natd-0099 [Gula löv] Vilket färgämne försvinner ur löven på hösten så att gula nyanser träder fram? → Klorofyll
+* natd-0180 [Gult damm] Vad innehåller ett pollenkorn? → Växtens hanliga könsceller
 nata-0073 [Gummiträdet] Vad lär det indianska ordet kautschuk, ett annat namn på gummiträdet, betyda? → Det gråtande trädet
+* natc-0017 [Gungande vatten] Vad kallas en stående våg som får vattnet att svänga fram och tillbaka i en långsmal sjö eller havsvik? → Seiche
+* natd-0176 [Gå djupare] Vad heter den vanligaste jordmånen i nordliga barrskogar, med ett askgrått skikt? → Podsol
+* natd-0079 [Hagelrekord] I vilket land föll de största registrerade hagelkornen, som vägde över ett kilo, år 1986? → Bangladesh
+* natd-0196 [Hallå där!] Ungefär hur långt bort måste en bergvägg minst ligga för att ge ett tydligt eko? → 17 meter
 natb-0047 [Havens djup] Vad heter den djupaste punkten i Marianergraven? → Challengerdjupet
+* natc-0135 [Havens lag] Vad heter den FN-konvention från 1982 som reglerar ländernas rättigheter och skyldigheter till haven? → Havsrättskonventionen
+* natc-0040 [Havens namn] Efter vilken titan i grekisk mytologi har Atlanten fått sitt namn? → Atlas
 dju-0094 [Havet] Vad orsakar framför allt tidvattnet? → Månens gravitation
 dju-0098 [Havet] Vad kallas en ringformig ö av korall som omger en lagun? → Atoll
+* natc-0057 [Havets gröna motor] Ungefär hur stor del av världens fotosyntes står växtplankton för? → Hälften
+* natc-0035 [Havets zoner] Vilken havszon, mellan cirka 200 och 1 000 meters djup, kallas skymningszonen? → Mesopelagiska zonen
+* natc-0210 [Havets zoner] Vad kallas den fria vattenmassan i havet som inte har kontakt med kust eller havsbotten? → Pelagialen
+* natc-0128 [Havsbottnen] Vad kallas ett berg som reser sig från havsbotten men inte når upp till ytan, ofta en gammal undervattensvulkan? → Djuphavsberg
+* natc-0129 [Havsbottnen] Vad kallas de långa, djupa sänkorna i havsbotten som bildas där en platta pressas ned under en annan? → Djuphavsgravar
+* natc-0130 [Havsbottnen] Vilken är jordens längsta bergskedja om man räknar med bergen på havsbotten? → De mittoceaniska ryggarna
+* natc-0131 [Havsbottnen] Vad kallas den grunda havsbotten närmast kontinenterna, i genomsnitt omkring 130 meter djup? → Kontinentalsockel
+* natc-0189 [Havsbottnen] Vad kallas ett undervattensberg med platt topp, en gammal vulkanö som eroderats vid havsytan och sedan sjunkit? → Guyot
+* natc-0231 [Havsforskning] Vilket fartyg gjorde 1872–1876 en expedition som lade grunden för oceanografin? → HMS Challenger
+* natc-0100 [Havsgrottor] På vilken italiensk ö ligger havsgrottan Grotta Azzurra, Blå grottan? → Capri
+* natc-0045 [Havsströmmar] Vilken kall havsström flyter längs Sydamerikas västkust, från södra Chile till norra Peru? → Humboldtströmmen
+* natc-0046 [Havsströmmar] Vad betyder kuroshio, det japanska namnet på den stora havsströmmen förbi Japan? → Svarta strömmen
+* natc-0047 [Havsströmmar] Vilken havsström räknas som världens största? → Antarktiska cirkumpolarströmmen
+* natc-0048 [Havsströmmar] Vilken kall havsström för på våren med sig isberg från Grönland söderut förbi Newfoundland? → Labradorströmmen
+* natc-0049 [Havsströmmar] Genom vilket sund strömmar Golfströmmen ut från Mexikanska golfen? → Floridasundet
+* natc-0050 [Havsströmmar] Vad kallas Golfströmmens fortsättning mot nordost, som når Västeuropas kuster? → Nordatlantiska driften
 nata-0006 [Heliga träd] Under vilket slags träd sägs Buddha ha suttit när han blev upplyst? → Fikus
 natb-0010 [Het lava] Vad kallas de glödheta, blixtsnabba laviner av gas, aska och sten som kan rusa nedför en vulkan? → Pyroklastiskt flöde
 natb-0018 [Het lava] Vad finns ibland i huvudkratern på vulkanen Nyiragongo i Kongo-Kinshasa? → En lavasjö
 natb-0224 [Het lava] Vad kallas smält bergartsmassa blandad med gaser och kristaller nere i jorden? → Magma
+* natd-0142 [Het ort] Vilken småländsk ort noterade 38 °C i juni 1947 och har en rondell med termometer? → Målilla
 natb-0024 [Heta källor] Vilken gejser blev 1870 den första i en nationalpark att få ett officiellt namn? → Old Faithful
 natb-0214 [Heta källor] Vad kallas en het källa som regelbundet kastar upp en fontän av kokande vatten och ånga? → Gejser
+* natc-0107 [Heta källor] Vad ger Grand Prismatic Spring i Yellowstone dess färger, från grönt till rött? → Mikroorganismer
+* natc-0185 [Heta källor] I vilket land ligger kurorten Beppu, med över 3 000 varma källor? → Japan
+* natc-0194 [Heta källor] I vilket land ligger Frying Pan Lake, en av världens största heta källor? → Nya Zeeland
+* natd-0077 [Hetaste platsen] Vilken plats i Etiopien räknas som världens varmaste sett till årlig medeltemperatur? → Dallol
 nata-0145 [Himalaya] Vilket berg ligger alldeles norr om Sagarmatha nationalpark i Nepal? → Mount Everest
 nata-0146 [Himalaya] Vilken är Nepals äldsta nationalpark, grundad 1973? → Chitwan
 nat-0054 [Himlafenomen] Vad kallas polarsken på södra halvklotet? → Sydsken
 nat-0055 [Himlafenomen] Vad orsakar norrsken? → Laddade partiklar som krockar med atmosfären
 nat-0056 [Himlafenomen] Vad kallas det när solen i norra Sverige inte går ner under horisonten på hela dygnet? → Midnattssol
-natb-0173 [Himmelsljus] Vid vilken synvinkel runt solen eller månen syns den vanligaste halon? → 22 grader
+* natd-0247 [Himmelsk ört] Vad syftar kvannens latinska artnamn archangelica på? → Ärkeängeln Gabriel
+natb-0173 [Himmelsljus] Vid vilken vinkel från solen eller månen syns den vanligaste ljusringen? → 22 grader
 natb-0174 [Himmelsljus] Varför uppfattas en månregnbåge ofta som färglös? → Ljuset är för svagt för ögats färgseende
 natb-0178 [Himmelsljus] Vilket ljusfenomen, uppkallat efter sjömännens skyddshelgon, kan lysa i masttoppar vid åskväder? → Sankt Elmseld
 natb-0247 [Himmelsljus] Vad kallas ringar och bågar som ibland syns runt solen eller månen? → Halo
 nata-0265 [Hotade arter] Vilken organisation samordnar arbetet med Rödlistan över hotade växt- och djurarter? → IUCN
 nata-0266 [Hotade arter] Vilken kategori står förkortningen CR för i rödlistan? → Akut hotad
+* natd-0091 [Hunddagarna] Vilken stjärnas återkomst på morgonhimlen markerade början på romarnas rötmånad? → Sirius
+* natd-0239 [Hur blir det i morgon?] Vad kallas en vetenskaplig förutsägelse om de närmaste dagarnas väder? → Väderprognos
+* natd-0221 [Härdigt ris] Ungefär hur stark kyla klarar lingonplantan? → −40 °C
+* natc-0091 [Hål i kalkberget] Vad kallas ett djupt, vattenfyllt slukhål i kalkberget, typiskt för Yucatánhalvön? → Cenote
 natb-0087 [Hårda fakta] Från vilket land kom Friedrich Mohs, som skapade hårdhetsskalan för mineral? → Tyskland
+* natd-0093 [Hårt i marken] Vad kallas det när vattnet i marken fryser till is? → Tjäle
+* natd-0029 [Hårt virke] Vilket träslag räknas som det hårdaste och tyngsta i Sverige? → Avenbok
+* natd-0243 [Hårt väder] Vilken av dessa vindar är starkast? → Storm
 dju-0099 [Höga berg] Vilket berg är världens högsta om man mäter från foten på havsbotten? → Mauna Kea
 natb-0122 [Höga vindar] På ungefär vilken höjd blåser jetströmmarna? → Omkring 11 kilometer
+* natd-0168 [Högst uppe] Vilken blomma har hittats 2 055 meter upp på Kebnekaise, svenskt höjdrekord för blommor? → Isranunkel
+* natc-0006 [Högt belägen] Vilken sjö är världens högst belägna sjö med reguljär båttrafik? → Titicacasjön
 natb-0115 [Högt och lågt] Åt vilket håll blåser vinden runt ett lågtryck på norra halvklotet? → Moturs
 natb-0116 [Högt och lågt] Vad kallas ett högtrycksområde med ett annat ord? → Anticyklon
 natb-0117 [Högt och lågt] Vilket väder ger ett högtryck oftast på sommaren? → Klart väder
+* natd-0036 [Högt upp] I vilket land finns världens högsta trädgräns, på omkring 5 000 meters höjd? → Bolivia
+* natd-0237 [Höstens röda] Vilket av dessa träd får klasar med röda bär på hösten? → Rönn
+* natd-0240 [Höstproblem] Vilket transportmedel kan få problem med lövhalka på hösten? → Tåg
+* natd-0086 [Höstvärme] Vad kallas en period med varma, soliga dagar kring den 7 oktober? → Brittsommar
+* natd-0107 [I bokskogen] Varför växer det så lite på marken under bokar på sommaren? → Kronorna släpper ner lite ljus
+* natd-0225 [I god tid] När är blåsippans blommor färdigbildade inne i knopparna? → Redan på hösten
 nata-0249 [I nötskal] Vad kallas hasselnötter som har två kärnor? → Filipiner
 nat-0011 [I skogen] Vilket träd får ekollon? → Ek
 nat-0040 [I skogen] Vilket trädslag är Old Tjikko på Fulufjället, en av världens äldsta kända trädkloner? → Gran
 nat-0048 [I skogen] Vilket träds vingade frukter kallas av barn för näsor? → Lönn
+* natd-0013 [I svampkorgen] Vilken svamp har använts som ersättning för tryffel, bland annat i leverpastej? → Fårticka
 nat-0012 [I svampskogen] Vilken matsvamp kallas ibland skogens guld? → Kantarell
 nat-0044 [I svampskogen] Efter vilken svensk kung har karljohansvampen fått sitt namn? → Karl XIV Johan
 nat-0045 [I svampskogen] Vilken svamp står för majoriteten av de dödliga svampförgiftningarna i Sverige? → Vit flugsvamp
 nat-0046 [I svampskogen] Vilken färg har prickarna på en röd flugsvamp? → Vita
 nata-0208 [I tekoppen] Till vilket växtsläkte hör teplantan? → Kamelia
 nata-0219 [I trädgården] Vad kallas fleråriga örtartade växter som vissnar ner på vintern och växer upp igen på våren? → Perenner
+* natd-0132 [I trädgården] Hur många odlingszoner delas Sverige in i, fjällen oräknade? → Åtta
+* natd-0125 [I vassen] Vilken hög vattenväxt känns igen på sina bruna, kolvliknande blomställningar? → Kaveldun
 nata-0147 [Indiens natur] Vilken nationalpark var den första som inrättades i Indien? → Jim Corbett
 nata-0148 [Indiens natur] Vilket djur är Kaziranga nationalpark i Assam framför allt känd för? → Pansarnoshörning
 nata-0149 [Indiens natur] Vilket kattdjur har sitt enda hem i och kring Gir nationalpark i Gujarat? → Asiatiskt lejon
+* natd-0171 [Inflyttat barrträd] Från vilken världsdel kommer contortatallen, som skogsbruket planterat i Sverige? → Nordamerika
+* natd-0016 [Inte en mossa] Vad är den så kallade islandsmossan egentligen för slags organism? → En lav
 nata-0122 [Invasiva arter] Hur många kaniner släppte Thomas Austin ut i Victoria 1859, vilket startade Australiens kaninplåga? → 24
 nata-0238 [Invasiva arter] Vilken flytande vattenväxt från Amerika har blivit ett besvärligt ogräs i tropiska vatten? → Vattenhyacint
 nata-0258 [Invasiva arter] Vad kallas en införd art som sprider sig av egen kraft och skadar ekosystemet? → Invasiv art
@@ -183,12 +326,29 @@ dju-0139 [Is och snö] Vad kallas nederbörd som består av runda ispartiklar? �
 natb-0094 [Is och snö] Ungefär hur stor del av Grönlands yta täcks av inlandsis? → 80 procent
 natb-0095 [Is och snö] Ungefär hur stor del av världens is finns i den antarktiska inlandsisen? → 90 procent
 natb-0101 [Is och snö] Vad kallas mark som inte tinar upp över noll grader under minst två år i rad? → Permafrost
-natb-0102 [Is och snö] Vad kallas en kulle av jordtäckt is som växer fram i permafrostområden? → Pingo
+natb-0102 [Is och snö] Vad kallas en kulle av jordtäckt is som växer fram i kalla trakter med ständigt frusen mark? → Pingo
 natb-0107 [Is och snö] Vad kallas glaciäris som pressats ut över havet och flyter ovanpå havsvattnet? → Shelfis
 natb-0227 [Is och snö] Vad kallas de väldiga istäcken som täcker stora delar av Grönland och Antarktis? → Inlandsis
+* natc-0065 [Is på havet] Vad händer med det mesta av saltet när havsvatten fryser till is? → Det pressas ut ur isen
+* natc-0072 [Is på havet] Vilken är världens största shelfis? → Ross shelfis
+* natc-0122 [Is på havet] Vilken del av Larsens shelfis i Antarktis kollapsade på bara 35 dagar år 2002? → Larsen B
+* natc-0181 [Is på havet] Vad kallas lösbrutna isstycken som driver med havsströmmarna, till exempel från polarhaven? → Drivis
+* natc-0206 [Is på havet] Vad kolliderade oceanångaren Titanic med när den sjönk 1912? → Ett isberg
+* natc-0139 [Is på sjön] Vad kallas den klara is som bildas i rent vatten och växer nedåt, till skillnad från snöis? → Kärnis
+* natc-0157 [Is på sjön] Vad kallas en kraftig spricka i en sjös istäcke? → Råk
+* natd-0094 [Is tar plats] Ungefär hur mycket ökar vattnets volym när det fryser till is? → 9 procent
+* natc-0074 [Is över hela jorden] Vad kallas hypotesen att hela jorden var täckt av is under en istid för mer än 540 miljoner år sedan? → Snöbollsjorden
+* natd-0127 [Isbitar från skyn] I vilken sorts moln bildas hagel? → Cumulonimbus
+* natc-0068 [Isens landskap] Vad kallas en sidodal som mynnar högt uppe i väggen på en djupare glaciärdal? → Hängande dal
+* natc-0069 [Isens landskap] Vad kallas repor i berghällar som ristats av stenar infrusna i en glaciärs botten? → Isräfflor
+* natc-0070 [Isens landskap] Vad kallas en släthyvlad, rundad berghäll eller bergkulle som slipats av inlandsisen? → Rundhäll
+* natc-0156 [Isens landskap] Vad kallas en slätt av sand och grus som glaciärälvar har avsatt nedanför en glaciär, typiskt för Island? → Sandur
+* natc-0250 [Isens landskap] Vad kallas en skålformad fördjupning i ett berg som en liten glaciär har gröpt ur? → Glaciärnisch
+* natc-0136 [Isens tjocklek] Hur tjock är Antarktis inlandsis på sina tjockaste ställen? → Över 4 800 meter
 dju-0104 [Isländsk natur] Vilket land korsas på tvären av den mittatlantiska ryggen? → Island
 dju-0144 [Isländsk natur] Vilken isländsk gejser får utbrott ungefär var tredje till femte minut? → Strokkur
 dju-0154 [Isländsk natur] Vilket år nådde utbrottet som skapade ön Surtsey söder om Island havsytan? → 1963
+* natc-0170 [Isländska stränder] Vad är stranden Reynisfjara på södra Island mest känd för? → Svart sand
 natb-0016 [Isländska vulkaner] Vilken isländsk vulkanspricka orsakade 1783 en katastrof som dödade en femtedel av Islands befolkning? → Laki
 natb-0017 [Isländska vulkaner] På vilken isländsk ö fick vulkanen Eldfell ett stort utbrott 1973? → Hemön
 natb-0211 [Isländska vulkaner] Vad kallas på isländska de väldiga vattenflöden som uppstår vid vulkanutbrott under glaciärer? → Jökulhlaup
@@ -208,8 +368,8 @@ nata-0021 [Japansk vår] Vilka träd beskådas under den japanska högtiden hana
 natb-0014 [Japanska berg] Vilket år hade vulkanen Fuji i Japan sitt senaste kända utbrott? → 1707
 dju-0093 [Jordbävningar] Vad kallas punkten på jordytan rakt ovanför en jordbävnings härd? → Epicentrum
 natb-0028 [Jordbävningar] Vilket år förstördes stora delar av San Francisco av en jordbävning? → 1906
-dju-0096 [Jorden förr] Vad hette superkontinenten som fanns innan kontinentaldriften delade upp den i dagens kontinenter? → Pangea
-natb-0030 [Jorden skakar] Vilken förkastning i Kalifornien utgör gränsen mellan Stillahavsplattan och Nordamerikanska plattan? → San Andreasförkastningen
+dju-0096 [Jorden förr] Vad hette den senaste superkontinenten, som delades upp i dagens kontinenter? → Pangea
+natb-0030 [Jorden skakar] Vilken zon i Kalifornien utgör gränsen mellan Stillahavsplattan och Nordamerikanska plattan? → San Andreasförkastningen
 natb-0037 [Jorden skakar] Vad kallas en jättevåg som uppstår när stora vattenmassor förskjuts, oftast vid ett skalv under havet? → Tsunami
 natb-0225 [Jorden skakar] Vad kallas de mindre skalv som följer efter en stor jordbävning? → Efterskalv
 natb-0256 [Jorden skakar] Vad kallas en brottzon i berggrunden där bergmassorna har förskjutits mot varandra? → Förkastning
@@ -237,23 +397,40 @@ nata-0224 [Jätteörter] Vad är bananplantan botaniskt sett, trots att den kan 
 nata-0070 [Kakaons hemligheter] Vad kallas det att kakaoträdets blommor och frukter växer direkt på stammen? → Kauliflori
 nata-0081 [Kaktusar] Vad kallas de små kuddar där kaktusens taggar sitter samlade? → Areoler
 natb-0108 [Kalla tider] Vad kallas de varmare perioderna mellan två istider? → Mellanistider
+* natc-0125 [Kallt på djupet] Ungefär vilken temperatur har havsvattnet under 1 000 meters djup, utanför polartrakterna? → Omkring 4 °C
 nata-0130 [Kanadas natur] Vilken är Kanadas första nationalpark, inrättad 1885? → Banff
 nata-0163 [Kanadas natur] Vilken är Kanadas största nationalpark? → Wood Buffalo
 nata-0013 [Kanarieöarna] Vilket träd är ön Teneriffas symbolväxt? → Drakblodsträd
 nata-0155 [Kinas natur] Vilket område i Hunan är berömt för sina cirka 3 100 höga sandstenspelare? → Wulingyuan
 nata-0156 [Kinas natur] I vilken kinesisk provins ligger Jiuzhaigou, känt för sina färgsprakande sjöar? → Sichuan
+* natc-0235 [Klart vatten] Vad mäter man genom att sänka ned en secchiskiva i en sjö? → Siktdjupet
+* natc-0075 [Klimat i isen] Hur långt tillbaka i tiden kan iskärnor från Antarktis ge uppgifter om klimatet? → Omkring 800 000 år
 natb-0165 [Klimatavtal] Vilket år slöts klimatavtalet Kyotoprotokollet? → 1997
 natb-0166 [Klimatavtal] Vilket avtal från 1987 fasar ut ämnen som bryter ned ozonskiktet? → Montrealprotokollet
 natb-0167 [Klimatavtal] Långt under hur många graders uppvärmning ska jorden hållas enligt Parisavtalet 2015? → 2 °C
 vet-0043 [Klimatet] Svante Arrhenius var först med att beräkna hur jordens temperatur påverkas av halten av vilken gas i luften? → Koldioxid
+* natd-0155 [Klimatets hjälpare] Vad kallas hav och växande skogar som tar upp mer kol än de släpper ut? → Kolsänkor
 natb-0159 [Klimatkoll] Vilken klimatolog har gett namn åt ett av de mest använda systemen för att klassificera klimat? → Wladimir Köppen
 natb-0163 [Klimatkoll] På vilket berg inledde Charles David Keeling 1958 sina mätningar av koldioxidhalten i luften? → Mauna Loa
 natb-0164 [Klimatkoll] Vilket år fick FN:s klimatpanel IPCC Nobels fredspris? → 2007
 natb-0168 [Klimatkoll] I vilket hav uppstår klimatfenomenet El Niño främst? → Stilla havet
 natb-0169 [Klimatkoll] Vilket klimat har oavbrutet torra, varma somrar och nederbördsrika vintrar? → Medelhavsklimat
 natb-0248 [Klimatkoll] Vad kallas måttet på hur stor del av infallande ljus som en yta reflekterar? → Albedo
+* natc-0082 [Klippkuster] Vilket världsarv på Englands sydkust vid Dorset är känt för klippor och fossil från mesozoikum? → Jurassic Coast
+* natc-0083 [Klippkuster] Av vilken bergart består Dovers vita klippor? → Krita
+* natc-0144 [Klippkuster] I vilket land står kalkstenspelarna De tolv apostlarna utanför kusten? → Australien
+* natc-0172 [Klippkuster] Vad för slags naturformation är Durdle Door på Englands sydkust? → En naturlig kalkstensbåge
 nata-0040 [Klätterväxter] I vilket land fann en fransk expedition på 1760-talet de klätterväxter som kallas bougainvillea? → Brasilien
+* natd-0190 [Klättrare i norr] Vilken växt är en av få lianer som växer vilt i Sverige? → Vildkaprifol
 nata-0118 [Korallrev] Vad är huvudorsaken till korallblekning? → Stigande havstemperaturer
+* natc-0086 [Korallrev] Vad kallas korallrev som löper längs en kust men en bit ut i havet, med en lagun innanför? → Barriärrev
+* natc-0145 [Korallrev] Vad kallas havsområdet kring Indonesien, Filippinerna och Papua Nya Guinea, med minst 500 arter revbyggande koraller? → Koralltriangeln
+* natc-0148 [Korallrev] Ungefär hur lång sträcka täcker Stora barriärrevet? → Cirka 2 600 kilometer
+* natc-0205 [Korallrev] Vilka små organismer har byggt upp Stora barriärrevet? → Korallpolyper
+* natd-0157 [Kort liv i rabatten] Vad kallas växter som gror, blommar, sätter frö och dör inom ett enda år? → Annueller
+* natd-0208 [Kottens knep] Vad gör en mogen grankotte när vädret är torrt? → Den spärrar ut sina fjäll
+* natd-0032 [Kottkunskap] Vilka barrträd har kottar som står upprätt på grenarna, till skillnad från granens? → Ädelgranar
+* natc-0060 [Kraft ur havet] I vilket land ligger tidvattenkraftverket La Rance? → Frankrike
 natb-0008 [Kraterkunskap] Vad heter det vulkaniska glas som oftast är svart och glänsande? → Obsidian
 natb-0009 [Kraterkunskap] Vad kallas den stora kittelformade sänka som bildas när en vulkan kollapsar? → Kaldera
 natb-0026 [Kraterkunskap] Vad kallas en grund, ofta vattenfylld krater som bildats när grundvatten kommit i kontakt med magma? → Maar
@@ -264,40 +441,85 @@ nata-0067 [Kulturväxter] Från vilken världsdel härstammar jordnöten? → Sy
 dju-0108 [Kust och hav] Vad kallas en lång, smal havsvik med branta klippsidor som har skapats av glaciärer? → Fjord
 natb-0141 [Kust och hav] Vad kallas ett högt vattenstånd vid kusten som orsakas av starka, ihållande vindar? → Stormflod
 natb-0250 [Kust och hav] Vad kallas vinden som soliga sommardagar blåser in från havet mot land? → Sjöbris
+* natc-0219 [Kustens krafter] Vad kallas vågornas nötande verkan på kuster och stränder, en form av erosion? → Abrasion
+* natd-0063 [Kustväder] Vad kallas fenomenet när kall luft över öppet, varmare vatten ger kraftigt snöfall in över kusten? → Snökanon
+* natd-0249 [Kvällsdoft] När på dygnet doftar vildkaprifolens blommor som starkast? → På kvällen
+* natd-0195 [Kvällssol] I vilket väderstreck går solen ned? → Väster
 nata-0051 [Köttätande svampar] Vilken ätlig svamp visade sig 2004 vara köttätande och fånga rundmaskar? → Fjällig bläcksvamp
 nata-0078 [Köttätande växter] Vilken köttätande växt fångar insekter i hängande kannor med nektar vid kanten? → Kannranka
 nata-0079 [Köttätande växter] Vilka köttätande vattenväxter hör till de få högre växter som helt saknar rötter? → Bläddror
+* natc-0063 [Land ur havet] Vad kallas ett markområde som vunnits genom invallning och torrläggning, särskilt i Nederländerna? → Polder
+* natc-0225 [Landet i vattnet] Vad kallas en mindre halvö eller landspets som sticker ut i vattnet? → Udde
+* natc-0226 [Landet i vattnet] Vad kallas en smal landremsa med vatten på båda sidor som förenar två större landområden? → Näs
+* natc-0239 [Landet i vattnet] Vad kallas ett landområde som omges av vatten på tre av fyra sidor? → Halvö
+* natc-0132 [Landhöjningens vikar] Vad kallas havsvikar i olika stadier av att snöras av från Östersjön genom landhöjningen? → Flador och glosjöar
 dju-0068 [Landskapsblommor] Vilken blomma är Upplands landskapsblomma? → Kungsängslilja
 nata-0190 [Landskapsblommor] Vilken klätterväxt är Gotlands landskapsblomma? → Murgröna
 nata-0191 [Landskapsblommor] Vilken städsegrön dvärgbuske är Lapplands landskapsblomma? → Fjällsippa
 nata-0192 [Landskapsblommor] Vilken orkidé är Jämtlands landskapsblomma? → Brunkulla
 nata-0193 [Landskapsblommor] Vilken växt är både Västergötlands landskapsblomma och en av Skottlands nationalblommor? → Ljung
 nata-0195 [Landskapsblommor] Vilken gammal spånadsväxt är Hälsinglands landskapsblomma? → Lin
+* natd-0022 [Landskapsblommor] Vilken växt är Norrbottens landskapsblomma? → Åkerbär
+* natd-0014 [Latinska namn] Vad betyder blodriskans latinska artnamn deterrimus? → Sämst
+* natd-0015 [Lavar] Vad användes varglaven till förr i tiden? → Som varggift
+* natd-0017 [Lavar] Vilken lav används för att datera till exempel moräner, en metod kallad lichenometri? → Kartlav
+* natd-0185 [Leta fyrklöver] Hur många småblad har rödklöverns blad normalt? → Tre
 dju-0057 [Levande fossil] I vilket land finns ginkgoträdets enda ursprungliga vilda bestånd? → Kina
 nata-0010 [Levande fossil] Vilket barrträd var känt bara som fossil tills levande träd hittades på 1940-talet? → Kinesisk sekvoja
 nata-0011 [Levande fossil] I vilket land upptäcktes år 1994 barrträdet wollemitall, tidigare känt bara som fossil? → Australien
+* natd-0060 [Linnés böcker] Vilken bok från 1737 byggde Linné på sina iakttagelser från Lapplandsresan? → Flora Lapponica
 nata-0185 [Linnés lärjungar] Vilken svensk naturforskare följde med James Cook på Endeavour och blev den förste svensken i Australien? → Daniel Solander
 nata-0186 [Linnés lärjungar] Vilken Linnélärjunge fick eftermälet den japanske Linné? → Carl Peter Thunberg
+* natd-0059 [Linnés resor] Vilket år gjorde Carl von Linné sin berömda resa till Lappland? → 1732
 nata-0088 [Linnés värld] Hur många ord består ett vetenskapligt artnamn av enligt den binomiala nomenklaturen? → Två
+* natc-0123 [Liv utan sol] Vilken process använder bakterierna vid hydrotermala källor på havsbotten för att få energi? → Kemosyntes
+* natc-0037 [Livet i havet] Vad kallas de organismer som mest driver passivt med havets strömmar? → Plankton
+* natc-0038 [Livet i havet] Vad kallas havsdjur som aktivt simmar, som valar, bläckfiskar och fiskar, till skillnad från plankton? → Nekton
+* natc-0039 [Livet i havet] Hur många av jordens 33 djurstammar har representanter i haven? → 32
 nata-0256 [Livets skikt] Vad kallas det tunna skikt kring jordklotet som hyser biologiskt liv? → Biosfären
+* natc-0087 [Livets äldsta spår] I vilken australisk bukt upptäcktes de första levande stromatoliterna på 1950-talet? → Shark Bay
+* natc-0124 [Ljud i havet] Ungefär hur många gånger snabbare färdas ljud i havsvatten än i luft? → Fyra gånger
+* natc-0188 [Ljud i havet] Vad kallas skiktet i havet där ljud fångas och kan färdas mycket långa sträckor? → SOFAR-kanalen
 dju-0087 [Ljus på himlen] Vilken färg ligger ytterst i en vanlig regnbåge? → Röd
 dju-0088 [Ljus på himlen] Vilket optiskt solfenomen har gett namn åt den gamla tavlan i Storkyrkan som visar Stockholm? → Vädersolar
+* natc-0032 [Ljus under ytan] Vilken färg i solljuset tar slut först när man dyker ned i havet? → Röd
+* natd-0083 [Ljusa nätter] Vad kallas en sommarnatt då solen står strax under horisonten och det aldrig blir helt mörkt? → Vit natt
 natb-0219 [Luften vi andas] Vad kallas blandningen av dimma och luftföroreningar som främst förekommer i storstäder? → Smog
 natb-0235 [Luften vi andas] Vilka utsläpp orsakar främst surt regn? → Svaveldioxid och kväveoxider
 vet-0083 [Luften vi andas] Vilken sorts strålning från solen absorberas av ozonlagret? → UV-strålning
+* natc-0090 [Lysande hav] Vad kallas det turkosa skenet som ibland syns i havsvattnet nattetid, orsakat av plankton? → Mareld
+* natc-0041 [Längst från land] Vad kallas punkten i södra Stilla havet som ligger längst från allt land? → Point Nemo
+* natd-0177 [Längst i norr] Hur många gånger om året går solen upp vid Nordpolen? → En gång
 nata-0002 [Lätt som en fjäder] Vilket träslag är det lättaste av alla kommersiellt vanliga träslag? → Balsa
+* natc-0162 [Låga sjöar] Vilken sjö är världens lägst belägna sötvattensjö? → Gennesaretsjön
+* natd-0075 [Lågtryck] I vilken tyfon uppmättes det lägsta lufttrycket vid havsnivån, 870 hPa, år 1979? → Tyfonen Tip
+* natd-0201 [Lånat från norr] Från vilken språkgrupp kommer ordet tundra? → Samiska
+* natd-0135 [Långa barr] Ungefär hur långa kan barren bli på den nordamerikanska tallen Pinus palustris? → 45 centimeter
+* natd-0199 [Långt från havet] Vad är typiskt för inlandsklimat? → Stora temperaturskillnader
+* natd-0150 [Långvandring] Ungefär hur lång är vandringsleden Kungsleden i Lapplandsfjällen? → 45 mil
 nata-0041 [Lökväxter] Från vilket land kommer hyacinten ursprungligen? → Turkiet
 nata-0197 [Lövträd] Vilket träd har hjärtformade blad, vilket gett en av arterna namnet cordata? → Lind
+* natd-0172 [Magisk cirkel] Vad kallas det när svampar växer i en ring på marken? → Häxring
 natb-0074 [Malm och metall] Efter en ort i vilket land har aluminiummalmen bauxit fått sitt namn? → Frankrike
 natb-0075 [Malm och metall] Vilket järnmineral kallas också blodsten? → Hematit
 natb-0076 [Malm och metall] Vilken metall utvinns ur det rödorange mineralet cinnober? → Kvicksilver
 nata-0108 [Mangroveskogar] Vilket träsk- och skogsområde i Gangesdeltat har världens största mangroveskog? → Sundarban
+* natd-0147 [Marken rör sig] I vilken jordart är risken för jordskred stor? → Lera
 nata-0242 [Maskrosen] Hur sprids maskrosens frön främst? → Med vinden
 nata-0243 [Maskrosen] Vad finns i håligheterna i maskrosens stjälkar? → Mjölksaft
+* natd-0222 [Matt yta] Vad är det som ger blåbär deras matta, ljusblå yta? → Ett tunt lager vax
+* natc-0051 [Med strömmen] Vad kallas den långsamma vattencirkulationen i världshavens djup, ibland liknad vid ett transportband? → Termohalin cirkulation
+* natc-0173 [Med strömmen] Vilken havsström, uppkallad efter en ögrupp, flyter söderut längs Nordvästafrikas kust till Senegal? → Kanarieströmmen
+* natc-0174 [Med strömmen] Vilken havsström flyter norrut längs Afrikas sydvästra kust och bidrar till Namiböknens torka? → Benguelaströmmen
+* natc-0209 [Med strömmen] Åt vilket håll drivs de stora havsströmmarna på norra halvklotet runt, på grund av corioliseffekten? → Medurs
+* natc-0211 [Med strömmen] Vid vilka fiskrika bankar utanför Kanada möter Golfströmmen en kall havsström från norr? → Stora bankarna
 nata-0123 [Medelhavsklimat] Vad kallas den buskvegetation i Kalifornien som motsvarar medelhavsområdets macchia? → Chaparral
 nata-0015 [Medicinalväxter] Vilket malariamedel har utvunnits ur barken på kinaträden i släktet Cinchona? → Kinin
 nata-0083 [Medicinalväxter] Vilken hjärtmedicin har samma namn som fingerborgsblommornas släkte? → Digitalis
 nata-0211 [Medicinalväxter] Vilken växt används för att framställa medicinskt morfin? → Opievallmo
+* natd-0216 [Mellan två årstider] Vad kallas övergångstiden mellan vinter och vår? → Vårvinter
+* natd-0073 [Mest regn] Vilken indisk ort fick rekordmängden 26 400 mm nederbörd under tolv månader 1860–1861? → Cherrapunji
+* natd-0084 [Midnattssol] Varför kan man se midnattssol en bit söder om norra polcirkeln kring midsommar? → Ljusbrytningen i atmosfären
 nata-0268 [Miljöns klassiker] Vilken amerikansk biolog skrev boken Tyst vår från 1962 om bekämpningsmedel? → Rachel Carson
 natb-0064 [Mineralriket] Vilket mineral består av kiseldioxid, SiO2? → Kvarts
 natb-0065 [Mineralriket] Vilken mineralgrupp utgör ungefär 40 procent av jordskorpan? → Fältspat
@@ -305,7 +527,12 @@ natb-0066 [Mineralriket] Vilket mineral har hårdheten 9 på Mohs skala, näst e
 natb-0073 [Mineralriket] Vad kallas mineralformen av natriumklorid, alltså vanligt salt? → Halit
 natb-0089 [Mineralriket] Vilket grönt mineral innehåller koppar? → Malakit
 natb-0090 [Mineralriket] Vilket mineral kan lätt spaltas i tunna, glänsande skivor? → Glimmer
+* natd-0169 [Minimalt vide] Ungefär hur högt blir dvärgvide, som växer i mattor på kalfjället? → 1–5 centimeter
+* natd-0242 [Minnesblomman] Vilken färg har förgätmigejens små blommor? → Blå
 nata-0091 [Minsta blomman] Vilket släkte av små flytande vattenväxter har världens minsta blommor, cirka 2 millimeter breda? → Wolffia
+* natd-0220 [Mitt i Europa] Hur många länder har del av Alperna? → Åtta
+* natd-0233 [Mitt på jorden] Ungefär hur lång är dagen vid ekvatorn, året runt? → 12 timmar
+* natd-0202 [Moln på väg] Vilka moln är ofta det första tecknet på att en varmfront närmar sig? → Fjädermoln
 dju-0083 [Molnkunskap] Vilket moln kallas också åskmoln eller bymoln? → Cumulonimbus
 natb-0152 [Molnkunskap] Vilka höga, trådlika moln består nästan helt av iskristaller? → Cirrus
 natb-0153 [Molnkunskap] Vilka blomkålsliknande moln, på svenska stackmoln, bildas genom konvektion? → Cumulus
@@ -318,45 +545,87 @@ nata-0112 [Mossor och myrar] Vilka mossor bildar torv när de nedre delarna dör
 nata-0245 [Mossor och myrar] Vad kallas en myr som bara får sitt vatten från nederbörden? → Mosse
 nata-0095 [Mot ljuset] Vilket växthormon gör att en planta böjer sig mot ljuset? → Auxin
 nata-0235 [Mot öknen] Vad ska projektet Stora gröna muren i Afrika hejda? → Ökenspridningen
+* natc-0105 [Myrar] Vad kallas en flytande matta av växter och torv som breder ut sig över vattnet från en strand? → Gungfly
+* natc-0179 [Myrar] I vilka två huvudtyper delas myrar in i Sverige? → Mossar och kärr
+* natc-0182 [Myrar] Ungefär hur stor del av nygrävd råtorv består av vatten? → Omkring 90 procent
+* natc-0213 [Myrar] Vad kan torv med tiden omvandlas till under långa geologiska tidsrymder? → Brunkol och stenkol
+* natc-0103 [Myrar i Norden] Vilket naturreservat i Lappland är Sveriges största myrområde? → Sjaunja
+* natd-0044 [Myrens guld] Varför kan hjortronet inte pollinera sig självt? → Han- och honblommor sitter på olika plantor
+* natd-0119 [Myrens kryddor] Vad har den starkt doftande växten pors använts till sedan gammalt? → Som krydda i öl
+* natd-0244 [Mäta rätt] Var ska en termometer sitta för att visa lufttemperaturen rätt? → I skugga
+* natc-0236 [Mäta vatten] Vad mäter en pegel i en sjö eller ett hav? → Vattenståndet
 natb-0032 [Mätt och vägt] Vilken jordbävningsskala från I till XII beskriver skalvets effekter på människor och byggnader? → Mercalliskalan
 natb-0033 [Mätt och vägt] Vilken skala för jordbävningar introducerades 1979 som efterföljare till Richterskalan? → Momentmagnitudskalan
 natb-0034 [Mätt och vägt] Vad heter instrumentet som registrerar rörelser i jordskorpan vid jordbävningar? → Seismograf
 natb-0035 [Mätt och vägt] Vem tog 1935 fram Richterskalan tillsammans med Charles Richter? → Beno Gutenberg
 natb-0036 [Mätt och vägt] Hur många gånger större blir skakningens amplitud för varje steg på Richterskalan? → 10 gånger
+* natd-0179 [Mätverktyg] Vad mäter man med en pluviometer? → Nederbörd
+* natd-0167 [Mönstrad blomma] Vilket mönster är typiskt för kungsängsliljans hängande blommor? → Rutigt
+* natd-0139 [Mötesplatsen] Vad är speciellt med ön Tjuvholmen i Färnebofjärdens nationalpark? → Fyra län möts där
 nata-0261 [Namn efter växter] Vilka träd gav ön Barbados namnet de skäggiga? → Fikonträd
+* natd-0105 [Namn på latin] Efter vilken flod har häggen fått sitt vetenskapliga artnamn padus? → Po
+* natc-0190 [Namn på vatten] Efter vem har Victoriasjön i Afrika fått sitt namn? → Drottning Viktoria
 dju-0064 [Nationalblommor] Vilken blomma är Indiens nationalblomma? → Lotus
 dju-0153 [Nationalblommor] Vilken blomma är Finlands nationalblomma? → Liljekonvalj
 nata-0026 [Nationalblommor] Vilken blomma är Schweiz nationalblomma? → Edelweiss
 nata-0028 [Nationalblommor] Vilket land har kungsprotean, Protea cynaroides, som nationalblomma? → Sydafrika
+* natd-0061 [Nationalblommor] Vilket land har sedan 1968 blåklinten som nationalblomma? → Estland
+* natd-0118 [Nationalblommor] Vilken blomma är Norges nationalblomma tillsammans med ljungen? → Fjällbrud
 dju-0069 [Nationalparker] Vilken nationalpark grundades 1872 och är världens äldsta? → Yellowstone
 dju-0135 [Nationalparker] I vilket land ligger Kruger nationalpark? → Sydafrika
 nata-0129 [Nationalparker] I vilken amerikansk nationalpark finns granitväggarna El Capitan och Half Dome? → Yosemite
+* natd-0051 [Nationalparker] Vilken nationalpark i Lappland är Sveriges största skogliga nationalpark? → Muddus
+* natd-0052 [Nationalparker] Hur många nationalparker inrättade Sverige på en gång när landets första nationalparker bildades? → Nio
+* natd-0248 [Naturens apotek] Vilket besvär har avkok på islandslav använts mot? → Hosta
 nata-0203 [Naturens kretslopp] Vad kallas organismer som lever på att bryta ned dött organiskt material? → Nedbrytare
 natb-0085 [Naturens under] Av vilken bergart består de sexkantiga pelarna vid Giant's Causeway i Nordirland? → Basalt
 natb-0186 [Naturens under] I vilket land ligger Pamukkale med sina vita terrasser av kalksten? → Turkiet
 natb-0187 [Naturens under] I vilket land finns det cirkelrunda havshålet Great Blue Hole? → Belize
 natb-0188 [Naturens under] Var förekommer kvicksand vanligtvis? → Vid havsstränder och flodmynningar
+* natc-0026 [Naturliga kanaler] Vilka två stora flodsystem förbinds av den naturliga kanalen Casiquiare i Venezuela? → Orinoco och Amazonfloden
 nata-0109 [Naturskydd] Vad skyddar Ramsarkonventionen från 1971? → Våtmarker
 nata-0267 [Naturskydd] Vilket år bildades Världsnaturfonden WWF? → 1961
+* natd-0030 [Nordens egna träd] Vilket av dessa träd förekommer naturligt endast i Norden? → Oxel
 natb-0206 [Nordisk sten] Vilken bergart utsågs 2008 till Norges nationalbergart? → Larvikit
 natb-0207 [Nordisk sten] Från vilket språk kommer namnet på granittypen rapakivi? → Finska
 natb-0209 [Nordisk sten] Vilken optisk effekt är den klara kalciten islandsspat känd för? → Dubbelbrytning
 natb-0212 [Nordiska forskare] Vilken norsk meteorolog ledde den så kallade Bergenskolan inom meteorologin? → Vilhelm Bjerknes
 natb-0210 [Nordiska strömmar] Vilken havsström vid Lofoten har gett upphov till ordet malström? → Moskstraumen
+* natc-0141 [Nordiska vattenfall] Vilket av dessa vattenfall ligger i Norge? → Vøringsfossen
+* natc-0142 [Nordiska vattenfall] Vad utgjorde en gång klipporna som det isländska vattenfallet Skógafoss faller ned från? → Kustlinjen
 vet-0017 [Nordiskt ljus] Anders Celsius var först med att koppla norrskenet till förändringar i vad? → Jordens magnetfält
 vet-0053 [Nordiskt ljus] Den norske fysikern Kristian Birkeland är mest känd för sina teorier om vilket fenomen? → Norrsken
 nata-0181 [Norges natur] I vilken norsk nationalpark ligger Galdhøpiggen, Nordeuropas högsta fjälltopp? → Jotunheimen
 nata-0182 [Norges natur] Vilken norsk högfjällsplatå är den största i Europa? → Hardangervidda
 dju-0141 [Norrland] Vad kallas det när solen långt i norr inte går upp alls under dygnet? → Polarnatt
+* natd-0163 [Norrländsk delikatess] Vilka två bär brukar åkerbärets smak jämföras med? → Hallon och smultron
+* natc-0243 [Norrländska älvar] Vad kallas de höga sandbranterna längs älvar som Ångermanälven? → Nipor
+* natc-0244 [Norrländska älvar] Vad kallas en del av en älv där den blir bredare och vattnet flyter lugnt? → Sel
 natb-0179 [Norrsken] Vem myntade enligt traditionen begreppet aurora borealis år 1619? → Galileo Galilei
 natb-0180 [Norrsken] Vilket grundämne ger norrskenet dess vanligaste, gulgröna färg? → Syre
+* natd-0070 [Norsk värme] I vilken norsk ort noterades ett norskt värmerekord på 35,6 °C den 20 juni 1970? → Nesbyen
+* natd-0057 [Norska parker] Vilken blev Norges första nationalpark år 1962? → Rondane
+* natd-0138 [Norska toppar] Vad heter Dovrefjells högsta topp? → Snøhetta
 nata-0136 [Nya Zeelands natur] Vilken är Nya Zeelands äldsta nationalpark, grundad 1894? → Tongariro
+* natd-0136 [Nycker i skyn] Vad kallas det när vädret snabbt växlar mellan sol, regn och snö på våren? → Aprilväder
+* natd-0219 [När berg blir till] Vad kallas processen då bergskedjor bildas? → Orogenes
+* natd-0146 [När blir det storm?] Från vilken vindhastighet talar man om storm, alltså 10 på Beaufortskalan? → 24,5 meter per sekund
+* natd-0129 [När åskan går] Vilket regnskydd är särskilt farligt att välja under ett åskväder? → Ett ensamt träd
+* natd-0200 [Nära havet] Varför är vintern ofta mildare vid kusten än inåt land? → Havet lagrar värme
+* natd-0153 [Nära vattnet] Hur långt från strandlinjen sträcker sig normalt det svenska strandskyddet? → 100 meter
+* natc-0055 [Näringsrikt djupvatten] Vad kallas det när kallt, näringsrikt vatten från djupet strömmar upp till ytan vid en kust? → Uppvällning
+* natd-0110 [Nästan lingon] Vilket rött bär liknar lingon men är mjöligt och utan smak? → Mjölon
+* natd-0149 [Nödläge på fjället] På vems uppdrag rycker den svenska Fjällräddningen ut? → Polisens
 nata-0052 [Odlingens vagga] I vilket land domesticerades riset enligt genetiska studier? → Kina
 nata-0059 [Odlingens vagga] Från vilken världsdel kommer maniok, som tapioka görs av, ursprungligen? → Sydamerika
+* natd-0120 [Ogräset avslöjar] Vad är mycket brännässlor ett tecken på att marken innehåller gott om? → Kväve
+* natc-0115 [Olja i havet] Vilken oljeplattform exploderade 2010 i Mexikanska golfen och orsakade ett enormt oljeutsläpp? → Deepwater Horizon
+* natc-0076 [Om isen smälter] Ungefär hur mycket skulle havsytan stiga om hela Grönlands inlandsis smälte? → Cirka 7 meter
+* natc-0183 [Om isen smälter] Ungefär hur mycket skulle havsytan stiga om all is på Antarktis smälte? → Cirka 58 meter
 natb-0191 [Ord från naturen] I vilket land ligger bergsplatån som har gett namn åt karstlandskap? → Slovenien
 natb-0192 [Ord från naturen] Efter vilken flod i västra Turkiet har meandern, en slingrande flodbåge, fått sitt namn? → Maiandros
 natb-0233 [Ord från naturen] Vilken flods trekantiga mynning har gett namn åt begreppet delta? → Nilen
-natb-0246 [Ord från naturen] Från vilket språk kommer ordet glaciär? → Franska
+natb-0246 [Ord från naturen] Från vilket språk har vi lånat ordet för en stor, långsamt rörlig ismassa? → Franska
 natb-0012 [Ord från vulkanen] Från vilket språk kommer ordet lahar, som betecknar en slamström från en vulkan? → Indonesiska
 natb-0025 [Ord från vulkanen] Efter vilken romersk gud har vulkanerna fått sitt namn? → Vulcanus
 natb-0193 [Ord från vulkanen] Vad betyder grekiskans krater, som har gett namn åt vulkankratrar? → Skål
@@ -364,20 +633,39 @@ nata-0022 [Ordets rötter] Vad betyder portugisiskans coco, som har gett kokosn�
 nata-0199 [Ordets rötter] Vilken växt har gett namn åt ordet papper? → Papyrus
 nata-0103 [Ordets ursprung] Från vilket språk kommer ordet stäpp? → Ryska
 nata-0144 [Ordets ursprung] Vad betyder namnet på Etosha nationalpark i Namibia? → Platsen där inga växter gror
+* natc-0197 [Outforskat djup] Hur stor del av havens djupa delar hade enligt en undersökning 2025 setts med mänskliga ögon eller kamera? → 0,001 procent
+* natd-0162 [Oväntat fynd] Vilken inplanterad fisk upptäcktes i en damm på Stora alvaret på 1990-talet? → Guldfisk
 nata-0023 [Palmer] Från vilken världsdel kommer oljepalmen ursprungligen? → Afrika
+* natd-0109 [Palmsöndag i norr] Vilket träds kvistar fick förr ersätta palmblad på palmsöndagen i Nordeuropa? → Sälg
 nata-0132 [Patagonien] I vilket land ligger nationalparken Torres del Paine? → Chile
 natb-0043 [Plattektonik] Vilken ögrupp i Atlanten utgörs av toppar på Mittatlantiska ryggen? → Azorerna
 natb-0044 [Plattektonik] Vad kallas det när en litosfärsplatta tvingas ned under en annan och sjunker ned i manteln? → Subduktion
 natb-0046 [Plattektonik] Vilken kontinentalplatta kolliderade med den eurasiska och veckade upp Himalaya? → Indiska plattan
 natb-0236 [Plattektonik] Vad kallas ställen där magma strömmar upp mot jordskorpan, till exempel under Hawaiiöarna? → Hetfläckar
 natb-0254 [Plattektonik] Vilken är den största av jordens tektoniska plattor? → Stillahavsplattan
+* natd-0082 [Polcirkeln] Åt vilket håll flyttar sig norra polcirkeln för närvarande, med cirka femton meter per år? → Norrut
 nata-0240 [Pollinatörer] Vilken djurgrupp står för den allra största delen av djurens pollinering av växter? → Insekter
+* natd-0173 [Puff!] Vilken svamp släpper ut ett moln av sporer när den är mogen och går sönder? → Röksvamp
+* natc-0208 [På botten] Vad kallas material som sjunker genom vattnet och samlas på havs- och sjöbottnar? → Sediment
+* natc-0031 [På djupet] Ungefär hur djupa är världshaven i genomsnitt? → Cirka 3 700 meter
+* natc-0119 [På djupet] Ungefär hur djupt är världshavet på sitt allra djupaste ställe? → Cirka 11 000 meter
+* natc-0120 [På djupet] Vilken filmregissör dök i mars 2012 ned i Marianergraven och hämtade prover från botten? → James Cameron
+* natd-0033 [På fjället] Vilket träd bildar oftast skogsgränsen i de skandinaviska fjällen? → Fjällbjörk
+* natd-0037 [På fjället] Mellan ungefär vilka höjder går trädgränsen i de svenska fjällen? → 700 och 1 100 meter
 nata-0084 [På italienska] Vad betyder växtnamnet belladonna på italienska? → Vacker kvinna
 nata-0164 [På kymriska] Vad betyder det kymriska namnet Eryri, på nationalparken Snowdonia i Wales? → Örnrede
+* natd-0020 [På myren] Vilket halvgräs har bomullsliknande vita ax och växer på myrar i hela Sverige? → Ängsull
+* natc-0249 [På sjökortet] Vad kallas en trafikled till sjöss, ofta utmärkt med bojar och prickar? → Farled
+* natd-0114 [På smultronstället] Vad kallas de krypande utlöpare som smultronplantan sprider sig med? → Revor
 nata-0119 [På spanska] Vad betyder namnet Galápagosöarna? → Sköldpaddsöarna
+* natd-0197 [På vandring] I vilket land går den kända vandringsleden Björnrundan? → Finland
+* natd-0164 [På ängen förr] Vad kallas det när man skär av ängens gräs för att få hö till djuren? → Slåtter
 natb-0171 [Regnbågen] Var befinner sig solen när man ser en regnbåge? → Bakom betraktaren
 natb-0172 [Regnbågen] Ungefär hur många grader ut från linjen mellan huvudet och dess skugga syns regnbågen? → Cirka 41 grader
 natb-0226 [Regnbågen] Hur många färger brukar man säga att regnbågen har? → Sju
+* natc-0098 [Regnets väg] Vad kallas regn- och smältvatten som rinner av ovanpå markytan i stället för att sjunka ned? → Ytavrinning
+* natc-0146 [Regnets väg] Vad kallas det när regnvatten tränger ned genom markytan? → Infiltration
+* natd-0066 [Regnkatastrof] På vilket fjäll i Dalarna kan över 350 mm regn ha fallit vid ett skyfall i augusti 1997? → Fulufjället
 natb-0112 [Regnmätaren] Hur många liter regn per kvadratmeter motsvarar en millimeter nederbörd? → En liter
 nata-0100 [Regnskogen] I hur många länder finns Amazonas regnskog? → Nio
 nata-0120 [Regnskogen] Ungefär hur stor andel av alla växt- och djurarter finns i den tropiska regnskogen? → Hälften
@@ -387,23 +675,89 @@ nata-0241 [Regnskogen] Vad kallas regnskogens sammanhängande lövverk där de f
 natb-0230 [Regnväder] Vad kallas den kortvariga nederbörden som faller från bymoln? → Skurar
 natb-0251 [Regnväder] Vad kallas stora mängder nederbörd, ofta regn, som faller på kort tid? → Skyfall
 natb-0252 [Regnväder] Hur uppstår snöblandat regn? → Snön hinner delvis smälta på vägen ned
+* natd-0188 [Resande ogräs] Vilket ogräs har i Nordamerika kallats de vitas fotspår? → Groblad
+* natd-0156 [Rik natur] Vad kallas variationen av arter, gener och ekosystem på jorden? → Biologisk mångfald
 nata-0012 [Riksvapen] Vilken märklig ökenväxt finns avbildad i Namibias riksvapen? → Welwitschia
+* natd-0102 [Ringar i veden] Var i trädstammen finns den yngsta årsringen? → Ytterst, närmast barken
 nata-0053 [Risodling] Vad kallas ris som odlas på vattendränkta fält? → Sumpris
 nata-0210 [Rosens frukt] Vad kallas skenfrukten hos rosor? → Nypon
+* natd-0148 [Räddning i snön] Vilket djur tränas för att hitta människor som begravts av snömassor i fjällen? → Hund
+* natd-0011 [Röd med vita prickar] Vilken metall kan röd flugsvamp ta upp i stora mängder ur vanlig mark? → Vanadin
+* natd-0100 [Röda löv] Vilka färgämnen bildar vissa träd på hösten så att löven blir röda? → Antocyaniner
+* natd-0123 [Rösträttens blomma] Vilken blomma var den svenska rösträttsrörelsens symbol? → Blåklint
 nata-0139 [Safari] Vilken nationalpark i Botswana är mest känd för sin enorma elefantpopulation? → Chobe
 nata-0140 [Safari] Vad betyder namnet Serengeti ungefär på maasaiernas språk? → Ändlös slätt
 nata-0142 [Safari] Vilken huvudstad har en nationalpark med savann inom stadsgränsen? → Nairobi
 nata-0206 [Safari] I vilket land ligger Masai Mara? → Kenya
+* natc-0034 [Salt i havet] Vilken engelsk astronom föreslog redan 1715 att havet blivit salt av salter som floderna fört dit? → Edmond Halley
+* natc-0110 [Salt i havet] Vilket salt utgör den allra största delen av saltet i havsvatten? → Natriumklorid
+* natc-0112 [Salt i havet] Vilket av dessa hav är saltast? → Medelhavet
+* natc-0159 [Salt till Östersjön] Genom vilka vatten strömmar salt vatten in i Östersjön när Kattegatt står högre? → Bälthavet och Öresund
+* natc-0010 [Salt, saltare] Ungefär hur många gånger saltare än vanligt havsvatten är Döda havet? → Omkring 9 gånger
+* natc-0011 [Salt, saltare] I vilket land ligger saltsjön Assalsjön, med en salthalt på upp till 40 procent? → Djibouti
+* natc-0004 [Saltsjöar] Vilken sjö, som oftast är torr, utgör Australiens lägst liggande område? → Eyresjön
+* natc-0109 [Saltsjöar] I vilket land ligger sodasjön Natronsjön, i Östafrikanska riftdalen? → Tanzania
+* natc-0195 [Saltsjöar] Vilken amerikansk insjö har kallats Amerikas Döda hav? → Stora Saltsjön
+* natd-0182 [Samarbete] Vad bidrar algen med i en lav? → Energi genom fotosyntes
+* natd-0089 [Samiska årstider] Hur många årstider delas året in i enligt samisk tradition? → Åtta
 natb-0128 [Sandstorm] Vad kallas en intensiv sandstorm, med ett arabiskt ord som betyder stark vind? → Haboob
+* natc-0088 [Sandöar] Vilken ö utanför Queensland i Australien är världens största sandö? → K'gari
 nata-0226 [Savannen] Vad kallas tropiska gräsmarker med högt gräs och glest utspridda buskar och träd? → Savann
+* natd-0189 [Se men inte röra] Vad kan jättelokans växtsaft orsaka om huden utsätts för solljus? → Brännsårsliknande blåsor
+* natd-0203 [Sen svampkorg] När på året är det bäst att leta efter trattkantareller i Norden? → På hösten
+* natd-0207 [Senfärdigt träd] Vid ungefär vilken ålder börjar en ek få ekollon? → 40–50 år
+* natd-0038 [Sjuka träd] Vad slags organism orsakar almsjukan? → En svamp
+* natd-0039 [Sjuka träd] I vilka länder upptäcktes askskottsjukan i början av 1990-talet? → Litauen och nordöstra Polen
+* natc-0001 [Sjöar i världen] Vilken flod är Bajkalsjöns enda utflöde? → Angara
+* natc-0002 [Sjöar i världen] Vilken sjö är världens största sötvattensjö räknat i volym? → Bajkalsjön
+* natc-0008 [Sjöar i världen] Vilken är Nya Zeelands till ytan största insjö? → Tauposjön
+* natc-0161 [Sjöar i världen] Vilka två länder delar större delen av Tanganyikasjön mellan sig? → Kongo-Kinshasa och Tanzania
+* natc-0186 [Sjöar i världen] Mellan vilka två länder ligger Kivusjön? → Kongo-Kinshasa och Rwanda
+* natc-0101 [Sjöar och odling] Vad kallas det när man sänker vattenytan i en sjö för att vinna ny odlingsmark? → Sjösänkning
+* natc-0160 [Sjöarnas forskare] Vilken sjö studerade schweizaren François-Alphonse Forel i sina banbrytande sjöstudier på 1800-talet? → Genèvesjön
+* natd-0056 [Sjömärken] Vilket berg på Österlen, numera nationalpark, har länge varit ett viktigt sjömärke? → Stenshuvud
+* natc-0203 [Sjön på hösten] Vad händer i en skiktad sjö på hösten när ytvattnet kyls ned och blir tyngre? → Vattnet blandas om
+* natc-0193 [Sjörika delstater] Vilken amerikansk delstat kallas The Land of 10,000 Lakes? → Minnesota
+* natc-0212 [Sjörika länder] Varför har länder som Kanada, Sverige och Finland så många sjöar? → De har varit nedisade
+* natc-0014 [Sjötyper] Vad kallas en näringsfattig sjö med klart vatten och stort siktdjup? → Oligotrof
+* natc-0018 [Sjötyper] Vad kallas en sjö som saknar naturligt utlopp, som Döda havet och Kaspiska havet? → Endorheisk sjö
+* natc-0137 [Sjötyper] Vad kallas en sjö som har bildats i en vulkans krater eller kaldera? → Kratersjö
+* natc-0192 [Sjötyper] Vad kallas en sjö vars vatten färgas av humusämnen från omgivande skog och myr? → Brunvattensjö
+* natd-0040 [Skadedjur i skogen] Vilken liten skalbagge, Ips typographus, kan döda stora mängder granskog? → Granbarkborre
 natb-0027 [Skalv!] I vilket land inträffade jättejordbävningen 1960, som mätte 9,5 i magnitud? → Chile
 natb-0029 [Skalv!] Utanför vilken indonesisk ö inträffade jordbävningen i Indiska oceanen annandag jul 2004? → Sumatra
 natb-0031 [Skalv!] Vilket år inträffade jordbävningen vid Tōhoku i Japan, som följdes av en förödande tsunami? → 2011
 natb-0039 [Skalv!] Nära vilken huvudstad låg epicentrum för den stora jordbävningen i Haiti 2010? → Port-au-Prince
+* natd-0232 [Skog på Grönland] Vilket av dessa träd växer vilt på Grönland? → Björk
 nata-0204 [Skogen] Vad kallas det när skogsmark permanent omvandlas till åker, bete eller annan öppen mark? → Avskogning
 nata-0244 [Skogen] Vad kallas skog som nått mycket hög ålder utan avsevärd mänsklig påverkan? → Urskog
+* natd-0010 [Skogens guld] Vilka färgämnen ger kantarellen dess gula färg? → Karotenoider
 nata-0111 [Skogstyper] Vad kallas tropisk bergsskog där moln eller dimma nästan alltid ligger i höjd med trädkronorna? → Molnskog
+* natd-0131 [Skogstyper] Vad kallas en skog där inget trädslag dominerar, till exempel med både gran och björk? → Blandskog
+* natd-0166 [Skolik blomma] Till vilken växtfamilj hör guckuskon, med sin toffelliknande gula läpp? → Orkidéer
+* natd-0152 [Skyddade växter] Vad innebär det att en växt är fridlyst? → Den får inte plockas
+* natd-0081 [Skyfall] På vilken ö i Indiska oceanen föll rekordmängden 1 825 mm regn på ett dygn år 1966? → Réunion
+* natc-0199 [Skärgården] Vad kallas en större, öppen del av en skärgård, avgränsad av öar, holmar och fastland? → Fjärd
+* natc-0200 [Skärgården] Vad kallas en liten, vanligen obebodd ö, till exempel i en skärgård? → Holme
+* natd-0055 [Skärgårdsparker] Vilken nationalpark består av ett antal öar i Bottenviken, bland dem Sandskär? → Haparanda skärgård
 nata-0270 [Skånes natur] I vilken nationalpark finns Skånes högsta punkt? → Söderåsen
+* natd-0160 [Snart utslaget] Vad kallas en blomma eller ett skott som ännu inte har slagit ut? → Knopp
+* natd-0151 [Snustorrt] Vem beslutar om eldningsförbud i Sverige när det är torrt i markerna? → Länsstyrelsen eller kommunen
+* natc-0177 [Snö i fjällen] Vad kallas en snöfläck i fjällen där snön ligger kvar långt in på sommaren? → Snölega
+* natd-0214 [Snö i rörelse] Vad kallas snö som virvlar upp från marken när det blåser kraftigt? → Snödrev
+* natd-0250 [Snö på grenarna] Vad är det skogsarbetare kallar upplega? → Snö på trädens grenar
+* natc-0056 [Snö under ytan] Vad kallas partiklarna av dött organiskt material som ständigt sjunker ned mot havsbottnen? → Marin snö
+* natd-0126 [Snöbyggen] Vad betyder iglu, som har gett oss ordet igloo, på inuiternas språk inuktitut? → Hus
+* natd-0211 [Snöfattigt i kylan] Varför snöar det så lite i Antarktis? → Kall luft bär lite vattenånga
+* natd-0064 [Snöoväder] Vilken svensk stad lamslogs av en svår snöstorm den 5 december 1998? → Gävle
+* natd-0076 [Snörekord] På vilket berg i USA föll 31,1 meter snö under tolv månader 1971–1972? → Mount Rainier
+* natd-0141 [Snörekord] Hur djup snö uppmättes i Kopparåsen nordväst om Kiruna i februari 1926? → 327 centimeter
+* natd-0080 [Soligast] Vilken stad i Arizona räknas som världens soligaste stad, med över 4 000 soltimmar om året? → Yuma
+* natd-0098 [Solsken på snö] Vilken del av ögat är det som skadas vid snöblindhet? → Hornhinnan
+* natc-0133 [Sommar i Östersjön] Vilka organismer, tidigare kallade blågröna alger, bildar de stora sommarblomningarna i Östersjön? → Cyanobakterier
+* natd-0087 [Sommar på övertid] Vilket helgon har gett namn åt brittsommaren? → Heliga Birgitta
+* natc-0016 [Spår av isen] Vad kallas en sänka som uppstått där ett kvarlämnat block av glaciäris har smält bort? → Dödisgrop
+* natd-0193 [Spår i skogen] Vilket djur har varit framme om en stubbe är gnagd till en konformad topp? → Bäver
 nata-0220 [Stapelföda] Vilket sädesslag är stapelföda för hälften av jordens befolkning? → Ris
 nata-0160 [Stenbågar] Vad heter den mest kända fristående stenbågen i Arches nationalpark i Utah? → Delicate Arch
 natb-0062 [Stenkoll] Vilka två mineral dominerar i granit? → Fältspat och kvarts
@@ -412,23 +766,40 @@ natb-0082 [Stenkoll] Vilken metamorf bergart bildas av sandsten? → Kvartsit
 natb-0083 [Stenkoll] Från stenbrotten runt vilken italiensk stad kommer en av världens mest kända marmorsorter? → Carrara
 natb-0084 [Stenkoll] Vad består bergarten krita av? → Skal från mikroskopiska alger
 natb-0086 [Stenkoll] Vad kallas processen när bergarter mekaniskt och kemiskt bryts ned till mindre partiklar på plats? → Vittring
+* natc-0127 [Stigande hav] Vilka två processer gör att den globala uppvärmningen höjer havsnivån? → Värmeutvidgning och smältande landisar
+* natc-0246 [Stigande hav] Ungefär hur mycket steg havsytan under 1900-talet? → Cirka 16 centimeter
+* natd-0074 [Stormrekord] Utanför vilket lands kust uppmättes 408 km/h i en cyklon 1996, världsrekord bortsett från tromber? → Australien
 natb-0143 [Stormvarning] Vilken skala, utvecklad 1971, används för att klassa orkaner i västra Atlanten? → Saffir–Simpsons skala
 natb-0144 [Stormvarning] I vilket land ligger Tornado Alley, där tromber är som vanligast? → USA
 natb-0145 [Stormvarning] Hur varmt måste havsvattnet minst vara för att en tropisk cyklon ska kunna bildas? → 26,5 °C
 natb-0146 [Stormvarning] Varför bildas inga tropiska cykloner precis vid ekvatorn? → Corioliskraften är för svag där
 natb-0147 [Stormvarning] Vilken stad dränktes till cirka 80 procent när skyddsvallarna brast under orkanen Katrina 2005? → New Orleans
+* natc-0126 [Strömmande vatten] Vad kallas en sträcka av ett vattendrag där bädden lutar brant och vattnet strömmar snabbt och virvlar kring stenar? → Fors
+* natc-0163 [Strömmande vatten] Vad kallas måttet på hur stort vattenflöde ett vattendrag har, till exempel i kubikmeter per sekund? → Vattenföring
+* natd-0245 [Städa efter dig] Vad kan den som skräpar ner i svensk natur få? → Böter
+* natd-0187 [Störst i Sverige] Vilken svensk vild växt har den största blomman? → Vit näckros
 natb-0048 [Superkontinenter] Vad heter den södra superkontinent som bland annat omfattade Afrika, Sydamerika, Antarktis och Australien? → Gondwana
-natb-0049 [Superkontinenter] Vad hette världshavet som omgav superkontinenten Pangea? → Panthalassa
+natb-0049 [Superkontinenter] Vad hette det världshav som omgav den forna superkontinenten? → Panthalassa
 natb-0004 [Supervulkaner] Vilken indonesisk vulkan hade för drygt 70 000 år sedan det kraftigaste utbrottet på jorden på 25 miljoner år? → Toba
 natb-0023 [Supervulkaner] I vilken amerikansk nationalpark finns en av jordens supervulkaner? → Yellowstone
+* natd-0112 [Sura bär] I vilken miljö växer tranbär vilt? → På öppna mossar
+* natc-0196 [Surare hav] Ungefär hur stor del av människans koldioxidutsläpp tas upp av haven? → Cirka 30 procent
+* natc-0207 [Surare hav] Vilken svag syra bildas när koldioxid löses i havsvatten? → Kolsyra
+* natd-0121 [Surt i skogen] Vilken syra ger harsyrans blad deras syrliga smak? → Oxalsyra
+* natd-0174 [Svamp i butiken] Vilken svamp är den mest odlade i västvärlden? → Champinjon
 nata-0048 [Svamp på säden] Vilket sädesslag drabbas oftast av den giftiga svampen mjöldryga? → Råg
+* natd-0003 [Svampar på engelska] Vilken trädsvamp kallas på engelska chicken-of-the-woods? → Svavelticka
+* natd-0204 [Svampens kompis] Vilket träd lever blodriskan oftast ihop med? → Gran
 nata-0045 [Svampjakt] Vilka djur används för att leta upp tryffel? → Grisar och hundar
+* natd-0006 [Svampplockning] Vilken matsvamp har förväxlats med den dödligt giftiga toppiga giftspindlingen? → Trattkantarell
 dju-0065 [Svampriket] Vilken svamp har ett mycel i en skog i USA som räknas som världens största kända organism? → Honungsskivling
 nata-0042 [Svampriket] Av vilket ämne, som också finns i insekters skal, består svamparnas cellväggar? → Kitin
 nata-0043 [Svampriket] Vad kallas läran om svampar? → Mykologi
 nata-0046 [Svampriket] Var tros den första jäst som människan använde ha kommit ifrån? → Skalet på vindruvor
 nata-0221 [Svampriket] Hur klassas svamparna i biologin? → Som ett eget rike
 nata-0254 [Svampriket] Vad kallas den del av en svamp som bildar sporer och som vi oftast plockar? → Fruktkropp
+* natd-0175 [Svart guld i jorden] Vad kallas de nedbrutna växt- och djurdelar som gör den översta jorden mörk? → Humus
+* natd-0004 [Svartsvamp] På vilket trädslag växer sprängtickan, som säljs som hälsokost under namnet chaga? → Björk
 natb-0197 [Svensk berggrund] Vilken färg har den kända marmorn från Kolmården? → Grön
 natb-0198 [Svensk berggrund] Vilken bergart går ofta i dagen på Stora alvaret på Öland? → Kalksten
 natb-0199 [Svensk berggrund] Vad är Vättern geologiskt sett? → En gravsänka
@@ -437,11 +808,13 @@ natb-0202 [Svensk berggrund] Vad kallas en upphöjd bergsrygg mellan förkastnin
 natb-0203 [Svensk berggrund] Vilken miljö var Gotland under silur, för omkring 400 miljoner år sedan? → Ett tropiskt korallrev
 nata-0030 [Svensk botanik] Från vilket land hämtades idén till de svenska landskapsblommorna år 1908? → USA
 natb-0194 [Svensk geologi] Vilken typ av berg är Kinnekulle i Västergötland? → Platåberg
+* natc-0052 [Svensk havsforskning] Vilken svensk oceanograf har gett namn åt spiralen som beskriver hur vinden vrider havsströmmar mot djupet? → Walfrid Ekman
 dju-0124 [Svensk natur] Vad kallas björkens vita, yttre barklager? → Näver
 dju-0147 [Svensk natur] Vilket år bröt den stora skogsbranden i Västmanland ut? → 2014
 nat-0050 [Svensk natur] Vilket år bildades Sveriges första nationalparker, bland dem Sarek och Abisko? → 1909
+* natd-0067 [Svensk värme] I vilken månad uppmättes Sveriges högsta månadsmedeltemperatur, 22,5 °C i Stockholm? → Juli 2018
 nata-0194 [Svenska blommor] Vilken vårblomma är landskapsblomma både i Närke och på Åland? → Gullviva
-nata-0044 [Svenska forskare] Vilken svensk sägs ofta vara den moderna mykologins fader? → Elias Fries
+nata-0044 [Svenska forskare] Vilken svensk sägs ofta vara den moderna svampkunskapens fader? → Elias Fries
 natb-0204 [Svenska forskare] Vilken svensk geolog upptäckte lervarven och skapade lervarvskronologin? → Gerard De Geer
 natb-0205 [Svenska forskare] Vilken svensk-amerikansk meteorolog har gett namn åt storskaliga vågrörelser i atmosfären? → Carl-Gustaf Rossby
 natb-0240 [Svenska glaciärer] På vilket fjälls sluttning ligger Storglaciären i Tarfaladalen? → Kebnekaise
@@ -458,8 +831,13 @@ nata-0175 [Svenska nationalparker] Vilken nationalpark i Småland räknas som s�
 nata-0176 [Svenska nationalparker] Vilken nationalpark i Kronobergs län bildades 2018? → Åsnen
 nata-0177 [Svenska nationalparker] Vilken är Sveriges nordligaste nationalpark? → Vadvetjåkka
 nata-0271 [Svenska nationalparker] I vilken nationalpark finns Trollkyrka och Stenkällas grotta? → Tiveden
+* natc-0116 [Svenska sjöar] Ungefär hur många sjöar större än en hektar finns det i Sverige? → Omkring 96 000
+* natc-0117 [Svenska sjöar] Vilket är det vanligaste sjönamnet i Sverige, med över 600 sjöar? → Långtjärnen
 dju-0126 [Svenska träd] I vilket landskap finns den tusenåriga Kvilleken, även kallad Rumskullaeken? → Småland
 dju-0149 [Svenska träd] Vilket träd kallas också fura? → Tall
+* natc-0151 [Svenska vatten] Vad kallas ett vattendrag som i allmänhet är större än en bäck men mindre än en älv? → Å
+* natc-0152 [Svenska vatten] Vad kallas en liten, naturligt bildad skogssjö som, till skillnad från en göl, saknar torvstränder? → Tjärn
+* natd-0161 [Svenskt på export] Vilket svenskt ord för karg mark på kalkberg används även av forskare utomlands? → Alvar
 dju-0117 [Svenskt väder] På vilken plats i Lappland uppmättes −52,6 °C den 2 februari 1966? → Vuoggatjålme
 dju-0118 [Svenskt väder] Vilken myndighet utfärdar vädervarningar i Sverige? → SMHI
 dju-0119 [Svenskt väder] Hur många dygn i sträck måste dygnsmedeltemperaturen ligga över 10 °C för att SMHI ska räkna det som sommar? → Fem
@@ -471,11 +849,23 @@ nata-0105 [Sydafrikas natur] Vad kallas den artrika buskvegetationen i Västra K
 nata-0047 [Symbios] Vad kallas symbiosen mellan en svamps mycel och en växts rötter? → Mykorrhiza
 natb-0175 [Synvillor] Vad kallas det när en torr väg ser blank och regnvåt ut en varm sommardag? → Hägring
 natb-0176 [Synvillor] I vilka delar av världen är hägringar särskilt vanliga? → Arktis och Antarktis
-natb-0177 [Synvillor] Efter vilken sagogestalt har hägringen fata morgana fått sitt namn? → Fen Morgana
+natb-0177 [Synvillor] Efter vilken sagogestalt har den berömda synvillan Fata Morgana fått sitt namn? → Fen Morgana
 nata-0066 [Sädesslag] Vilket sädesslag räknas som världens femte viktigaste och brygger öl i bland annat Nigeria? → Durra
+* natc-0222 [Säker på isen] Vilket redskap använder man för att ta sig upp om man har gått genom isen? → Isdubbar
+* natc-0238 [Säker på isen] Vad kallas en öppning i istäcket på en frusen sjö? → Vak
+* natc-0220 [Södra havet] Vad kallas zonen kring 50–60 grader syd där kallt antarktiskt vatten möter varmare havsströmmar? → Antarktiska konvergensen
 nata-0200 [Söta grödor] Vilken rotfrukt odlas för att utvinna socker i tempererade länder? → Sockerbeta
 nata-0014 [Söta träd] Från vilken lönnart görs lönnsirap oftast? → Sockerlönn
+* natc-0168 [Sött eller salt] Vilken av dessa stora sjöar har sött vatten? → Victoriasjön
+* natc-0113 [Sött och salt] Hur stor del av allt vatten på jorden är sötvatten? → Mindre än 3 procent
 nata-0057 [Sött ursprung] Var tycks sockerrörets verkliga ursprung ligga, trots att man länge trodde på Indien? → Nya Guinea
+* natd-0113 [Taggig buske] Vilken taggig buske blommar vitt på bar kvist och får blåsvarta bär? → Slån
+* natd-0097 [Takdropp] Vad kallas det när vårvintersolen får snön att smälta fast luften är under noll grader? → Dagsmeja
+* natc-0230 [Temadagar] Vad uppmärksammar FN med en internationell temadag den 22 mars varje år? → Vatten
+* natd-0108 [Tidiga vårblommor] Varför blommar så många av lövskogens örter på våren? → Då når solljuset marken
+* natd-0116 [Tidigast i rabatten] Vilken vit lökväxt är en av de första blommorna att visa sig på våren? → Snödroppe
+* natd-0090 [Tidigast vår] Vilket är det tidigaste datum som våren kan börja enligt SMHI? → 15 februari
+* natd-0133 [Timmerkunskap] Varför har man helst fällt träd till timmerhus på vintern? → Då finns minst sav i veden
 natb-0138 [Torka och hetta] Vad kallas en period med ovanligt lite nederbörd och brist på vatten? → Torka
 natb-0139 [Torka och hetta] Vad kallas inom meteorologin en period med för årstiden ovanligt varmt väder? → Värmebölja
 natb-0148 [Torka och hetta] Under vilket årtionde drabbades Great Plains i USA av torkan och sandstormarna kallade Dust Bowl? → 1930-talet
@@ -489,49 +879,117 @@ dju-0060 [Träd i världen] Vilket slags träd ger oss korken till vinflaskor? �
 dju-0061 [Träd i världen] Från vilket lands regnskogar kommer gummiträdet ursprungligen? → Brasilien
 dju-0062 [Träd i världen] Vad heter mammutträdet i Sequoia nationalpark som är världens största träd till volymen? → General Sherman
 dju-0066 [Träd i världen] Vad kallas metoden att datera trä med hjälp av årsringar? → Dendrokronologi
+* natd-0170 [Träd på stationen] Vilket barrträd planterade SJ vid många norrländska järnvägsstationer? → Cembratall
 nata-0198 [Trädens gåvor] Från vilket slags träd kommer gummi arabicum? → Akacia
+* natd-0159 [Trädens skydd] Vad kallas det skyddande yttre skiktet på ett träds stam och grenar? → Bark
 nata-0269 [Trädets byggnad] Vad kallas trädets tillväxtskikt mellan veden och floemet? → Kambium
+* natd-0231 [Trädets plåster] Vilken uppgift har kådan för ett barrträd? → Att läka skador
+* natd-0101 [Trädets ålder] Vad kan man räkna på en stubbe för att se hur många år trädet levde? → Årsringarna
 nata-0113 [Trädgränsen] Ungefär vilken medeltemperatur har den varmaste månaden där trädgränsen går i kalla områden? → 10 °C
+* natd-0106 [Trädgårdsmästare] Vilken fågel är känd för att sprida ekar genom att gömma ekollon i marken? → Nötskrika
 nata-0001 [Trädkunskap] Från vilken världsdel kommer de flesta av eukalyptusträdets nästan 600 arter? → Australien
 nata-0009 [Trädkunskap] Vilket indiskt träd bildar stora pelarsalar av luftrötter som växer ner från grenarna? → Banjan
+* natd-0026 [Trädkunskap] Vilket träd lever i symbios med bakterien Frankia, som bildar knölar på trädets rötter? → Klibbal
 nata-0005 [Trädrekord] Vilken trädart var det högsta träd som någonsin noterats, fällt vid Vancouver år 1895? → Douglasgran
 nata-0231 [Trädrekord] Vilket mexikanskt träd har den tjockaste stammen i världen? → Árbol del Tule
+* natc-0102 [Träskmarker] Vilket kräldjur är träskområdet Everglades i Florida mest känt för? → Alligator
+* natc-0121 [Träskmarker] Vad heter det väldiga träsket i Sydsudan som bildas av Vita Nilen? → Sudd
+* natc-0165 [Träskmarker] I vilket land ligger huvuddelen av de mesopotamiska träskmarkerna, där omkring 90 procent dränerades före 2003? → Irak
 nata-0212 [Tulpanens väg] Från vilket rike kom trädgårdstulpanen till Europa på 1500-talet? → Osmanska riket
+* natc-0106 [Turkosa sjöar] Vad ger Moraine Lake i Kanada dess klarblå färg? → Små partiklar från glaciärer
+* natd-0215 [Tvärtom i söder] Vilken av dessa månader räknas som en vårmånad i Nya Zeeland? → Oktober
 nata-0209 [Tyg av växter] Vilket tyg vävs av lingarn? → Linne
+* natd-0048 [Tälta i Norge] Hur länge får man högst tälta på samma plats i Norges lågland enligt allemansrätten? → Två dygn
+* natd-0165 [Under granarna] Varför blir jorden ofta sur i en barrskog? → Barren ger syror när de bryts ned
+* natd-0008 [Under hatten] Vad sitter på undersidan av karljohanssvampens hatt? → Rör
+* natc-0005 [Under isen] Vad heter den största av de sjöar som ligger dolda under Antarktis inlandsis? → Vostoksjön
+* natd-0158 [Under jord] Vilken del av växten tar normalt upp vatten och näringsämnen ur jorden? → Roten
 dju-0097 [Under jorden] Vad kallas de istappsliknande droppstenarna som hänger ner från taket i grottor? → Stalaktiter
 nata-0222 [Under jorden] Vad kallas svamparnas nätverk av trådar under jorden? → Mycel
 nata-0247 [Under jorden] Var mognar jordnötens frukt? → Nere i jorden
+* natc-0029 [Under jorden] I vilket land finns världsarvet Puerto Princesa, med en åtta kilometer lång underjordisk flod? → Filippinerna
+* natc-0094 [Under marken] Vad kallas vattnet som bildas när nederbörd sakta tränger ned genom marken och samlas under jord? → Grundvatten
+* natc-0155 [Under marken] Vad kallas en plats där vatten ständigt rinner fram ur marken? → Källa
+* natc-0178 [Under marken] Vad kallas gränsen mellan grundvattnet och markvattnet ovanför? → Grundvattenytan
+* natc-0218 [Under marken] Vad kallas en geologisk bildning som lagrar grundvatten och släpper igenom det så väl att det kan utvinnas? → Akvifer
+* natd-0210 [Under snötäcket] Hur hjälper ett snötäcke växterna under vintern? → Det isolerar mot kyla
 natb-0015 [Under vulkanen] Vilken romersk stad begravdes av Vesuvius år 79 tillsammans med Pompeji? → Herculaneum
 natb-0244 [Under vulkanen] Vilket år hade Vesuvius sitt senaste utbrott? → 1944
 nata-0110 [Under ytan] Vad kallas de stora brunalger som bildar undervattensskogar? → Kelp
+* natc-0013 [Under ytan] Vad kallas skiktet i en sjö eller ett hav där temperaturen ändras mycket snabbt med djupet? → Termoklin
+* natc-0233 [Under ytan] Vad är det som skiljer vattenmassorna åt på var sin sida om en haloklin? → Salthalten
+* natd-0198 [Under ytan] Vilken naturtyp, känd från varma hav, finns i Kosterhavets nationalpark? → Korallrev
+* natc-0176 [Undervattensängar] Vilken blomväxt bildar gräsliknande ängar på havsbottnen längs Skandinaviens kuster? → Ålgräs
 nata-0260 [Unika arter] Vad kallas det när en art bara förekommer inom ett visst begränsat område? → Endemism
+* natd-0178 [Upp i det blå] Vilken gas fylls väderballonger ofta med eftersom den är billig? → Väte
+* natc-0138 [Uppdämda sjöar] Vad kallas en konstgjord sjö bakom en fördämning, som lagrar vatten för kraftverk eller dricksvatten? → Vattenmagasin
 natb-0156 [Uppe bland molnen] Vilka moln ligger högst upp i atmosfären, på omkring 85 kilometers höjd? → Nattlysande moln
 natb-0157 [Uppe bland molnen] Vilka linsformade moln har ibland misstagits för ufon? → Lenticularis
-nata-0029 [Uppkallade växter] Efter vem har rafflesian, släktet med världens största blomma, fått sitt namn? → Stamford Raffles
+* natd-0235 [Uppe i tallen] Vilken färg har tallens bark på övre delen av stammen? → Gulröd
+nata-0029 [Uppkallade växter] Efter vem har världens största blomma fått sitt släktnamn? → Stamford Raffles
 nata-0031 [Uppkallade växter] Vilket blomsläkte är uppkallat efter den svenske botanisten Anders Dahl? → Dahlior
 nata-0035 [Uppkallade växter] Vad var Hortense Lepaute, som hortensian är uppkallad efter? → Astronom
 nata-0033 [Urgamla blommor] Vilket blomsläkte är så gammalt att det fanns redan innan det fanns bin? → Magnolior
 nata-0004 [Urgamla träd] Vilket trädslag är världens äldsta kända träd som inte är en klon, över 5 000 år gammalt? → Tall
 dju-0055 [Urtiden] Under vilken halvö ligger Chicxulubkratern, ett nedslag från slutet av kritaperioden? → Yucatánhalvön
+* natd-0181 [Utan blommor] Vilka av dessa växter sprider sig med sporer i stället för frön? → Mossor
 natb-0005 [Utbrott!] I vilket land fick vulkanen Pinatubo ett av 1900-talets största utbrott 1991? → Filippinerna
 natb-0006 [Utbrott!] I vilket land ligger vulkanen Nevado del Ruiz, vars utbrott 1985 ödelade staden Armero? → Colombia
 natb-0007 [Utbrott!] Vilken stad på Martinique förstördes när vulkanen Montagne Pelée fick utbrott 1902? → Saint-Pierre
 natb-0245 [Utbrott!] Vilken vulkan i Alaska hade 1900-talets största utbrott, år 1912? → Novarupta
+* natd-0034 [Vad är ett fjäll?] Vad krävs för att ett berg ska räknas som ett fjäll? → Toppen når över skogsgränsen
+* natd-0062 [Var går gränsen?] Vad kallas den biologiska norrlandsgränsen på latin? → Limes Norrlandicus
+* natd-0209 [Varför blåser det?] Vad är den grundläggande orsaken till att det blåser på jorden? → Solen värmer jorden ojämnt
+* natd-0228 [Varma länder] Vilka två årstider talar man främst om i monsunområden? → Regnperiod och torrperiod
+* natd-0218 [Varmare fjäll] Åt vilket håll flyttar sig trädgränsen i fjällen när klimatet blir varmare? → Uppåt
 natb-0255 [Varmare värld] Vad kallas den ökade temperaturen i jordens lägre atmosfär och hav som observerats sedan 1950-talet? → Global uppvärmning
+* natc-0214 [Vatten i kranen] Vilket av dessa områden har naturligt hårt grundvatten? → Gotland
+* natc-0245 [Vatten i stan] Vad kallas regn- och smältvatten som tillfälligt rinner av från gator och tak? → Dagvatten
+* natc-0092 [Vatten i öknen] Vad kallas ett grönskande område i en öken, där grundvatten når markytan? → Oas
+* natc-0093 [Vatten i öknen] Vad kallas en uttorkad flodbädd i öknen som bara ibland fylls med vatten? → Wadi
+* natc-0228 [Vatten på åkern] Vad kallas det när man på konstgjord väg tillför vatten till torra åkrar? → Bevattning
+* natc-0164 [Vatten under öknen] Vilket väldigt grundvattenmagasin är den enda sötvattenkällan i stora delar av Australiens inland? → Stora artesiska bassängen
+* natc-0030 [Vattenfall] Vid vilken flod ligger Khonefallen, som ofta räknas som världens bredaste vattenfall? → Mekong
+* natc-0153 [Vattenfall] I vilket land ligger Kaieteurfallen, ett av världens mäktigaste vattenfall med ett enda fritt fall? → Guyana
+* natc-0158 [Vattenfall] Vad kallas ett vattenfall som faller utför en serie terrassvis liggande klippor? → Kaskad
+* natc-0012 [Vattnets vetenskap] Vad kallas läran om sjöar, vattendrag och andra inlandsvatten? → Limnologi
+* natc-0023 [Vattnets vetenskap] Vad kallas läran om vattenförhållandena på jorden? → Hydrologi
+* natc-0078 [Vattnets vetenskap] Vad kallas läran om glaciärer och andra isfenomen? → Glaciologi
+* natc-0134 [Vattnets vetenskap] Vad kallas läran om haven? → Oceanografi
 natb-0257 [Vattnets väg] Vad kallas vattnets ständiga flöde mellan hav, atmosfär, land och levande organismer? → Vattnets kretslopp
 natb-0216 [Vetenskapens namn] Vad kallas vetenskapen om vulkaner, lava och magma? → Vulkanologi
 natb-0217 [Vetenskapens namn] Vilken vetenskap studerar jordbävningar? → Seismologi
 natb-0218 [Vetenskapens namn] Vad heter vetenskapen om atmosfärens fysik och kemi, alltså bland annat vädret? → Meteorologi
 nata-0201 [Vetenskaper] Vad kallas vetenskapen om växter? → Botanik
 nata-0202 [Vetenskaper] Vad kallas läran om samspelet mellan organismer och deras miljö? → Ekologi
+* natd-0186 [Vid banvallen] Vilken rosalila växt, vanlig längs järnvägar, kallas även rallarros? → Mjölkört
+* natd-0191 [Vid bäcken] Vilken färg har kabblekans blommor vanligtvis? → Gul
+* natc-0081 [Vid kusten] Vad kallas en smal landtunga av sand och grus som förbinder en ö med fastlandet? → Tombolo
+* natc-0085 [Vid kusten] Vad kallas ett grunt vatten som skilts från havet av smala landremsor eller korallrev? → Lagun
+* natc-0223 [Vid kusten] Vad kallas en utfyllnad av sten som byggts för att skydda en hamn från havets vågor? → Vågbrytare
+* natc-0224 [Vid kusten] Vad kallas ett smalt farvatten mellan två landområden? → Sund
+* natc-0202 [Vid stranden] Vad kallas en del av en strand med höga gräs och örter, i zonen som översvämmas vid högvatten? → Strandäng
+* natc-0036 [Vid strandkanten] Vad kallas strandzonen mellan hög- och lågvattenstånden? → Litoralzon
+* natd-0021 [Vild vitlök] Vilken vårväxts blad liknar ramslökens så mycket att de kan förväxlas? → Liljekonvalj
+* natd-0053 [Vildmark] Ungefär hur många glaciärer finns i Sareks nationalpark? → Nästan 100
+* natd-0054 [Vildmark] Vad saknar Sareks nationalpark, vilket gör den mindre lämplig för oerfarna besökare? → Övernattningsstugor
+* natd-0238 [Vilt ursprung] Vilken frukt odlas i sorter som till stor del härstammar från fågelbärsträdet? → Körsbär
 natb-0123 [Vindar med namn] Vilken het och dammig vind kommer från Nordafrikas och Arabiens öknar och kan dra in över Medelhavet? → Sirocco
 natb-0124 [Vindar med namn] Vilken hård, nordlig fallvind blåser längs Rhônedalen i Frankrike? → Mistral
 natb-0125 [Vindar med namn] Vid vilket hav blåser den kända vinden bora? → Adriatiska havet
 natb-0126 [Vindar med namn] Från vilka berg kommer den varma västanvinden chinook? → Klippiga bergen
 natb-0127 [Vindar med namn] I vilken del av Afrika blåser den torra, dammiga vinden harmattan? → Västafrika
+* natd-0092 [Vinterföre] Vad kallas det hårda skiktet på snön som bildas när ytan tinar och fryser igen? → Skare
+* natd-0085 [Vinterord] Vad kallas en ovanligt kall och sträng vinter i Sverige? → Vargavinter
+* natc-0191 [Vintertecken] Vad kallas det när sjöar och vattendrag får ett stadigvarande istäcke på vintern? → Isläggning
+* natc-0227 [Vintertecken] Vad kallas en nedåthängande spets av is som bildas när droppande vatten fryser? → Istapp
 natb-0133 [Vinterväder] Hur många armar har en klassisk snöstjärna? → Sex
-natb-0134 [Vinterväder] Vad kallas frusen dagg? → Frost
+natb-0134 [Vinterväder] Vad kallas det tunna lager iskristaller som bildas på marken och växter en klar, kall natt? → Frost
 natb-0135 [Vinterväder] Vad kallas den svåra halkan som uppstår när underkylt regn fryser på marken? → Blixthalka
+* natd-0227 [Virvelvindar] Vad kallas en tromb med ett annat ord? → Tornado
+* natc-0167 [Virvlar] Utanför vilket lands kust ligger Corryvreckan, med en av världens största tidvattenvirvlar? → Skottland
+* natd-0122 [Vita mattor] Vilka djur hjälper vitsippan att sprida sina frukter? → Myror
+* natd-0103 [Vita stammar] Vilket lövträd känns lättast igen på sin vita stam med svarta fläckar? → Björk
 dju-0090 [Vulkaner] Vilken indonesisk vulkanö slets sönder vid ett jätteutbrott i augusti 1883? → Krakatau
 dju-0091 [Vulkaner] Vilket år kallas året utan sommar, efter vulkanen Tamboras utbrott? → 1816
 dju-0092 [Vulkaner] Vilken vulkan i den amerikanska delstaten Washington vaknade och fick ett stort utbrott 1980? → Mount St. Helens
@@ -543,12 +1001,15 @@ natb-0021 [Vulkaner] Vilken mexikansk vulkan uppstod på 1940-talet och var seda
 natb-0213 [Vulkaner] Vilket av dessa berg är en vulkan? → Fuji
 natb-0237 [Vulkaner] I vilket land ligger Cotopaxi, en av världens högsta aktiva vulkaner? → Ecuador
 vet-0021 [Vulkaner] Vad kallas smält bergmassa som har nått jordytan vid ett vulkanutbrott? → Lava
+* natc-0019 [Vulkaniska sjöar] Vilken är världens största vulkaniska sjö? → Tobasjön
 natb-0242 [Vulkantyper] Vilken vulkantyp har sluttningar av varvade lager av aska och stelnad lava? → Stratovulkan
 natb-0243 [Vulkantyper] Vilken vulkantyp har fått sitt namn efter den isländska vulkanen Skjaldbreiður? → Sköldvulkan
 natb-0019 [Vulkanöar] Vad betyder namnet Anak Krakatau, på ön som steg upp ur havet 1930? → Krakataus barn
 natb-0022 [Vulkanöar] Vilken grekisk ö fick sin ringform av ett väldigt vulkanutbrott på 1600-talet f.Kr.? → Santorini
 nat-0103 [Väder och vind] Vad kallas de kraftiga stormarna i nordvästra Stilla havet och Östasien? → Tyfoner
+* natd-0230 [Väder på engelska] Vad kallas en kraftig snöstorm på engelska? → Blizzard
 natb-0140 [Väderfenomen] Vad kallas det när varm luft inte kan stiga och avgaser blir kvar nära marken? → Inversion
+* natc-0054 [Väderfenomen] Vad kallas motsatsen till El Niño, när passadvindarna över Stilla havet blir starkare än vanligt? → La Niña
 natb-0113 [Väderord] Vilken grekisk filosof myntade begreppet meteorologi? → Aristoteles
 natb-0114 [Väderord] I vilken stad har Meteorologiska världsorganisationen, WMO, sitt huvudkontor? → Genève
 natb-0221 [Väderord] Vad kallas regn, snö och hagel med ett gemensamt namn? → Nederbörd
@@ -556,6 +1017,7 @@ dju-0084 [Väderrekord] På vilken kontinent har den lägsta lufttemperaturen p�
 dju-0085 [Väderrekord] Var har den högsta temperatur som någonsin har uppmätts på jorden, 56,7 °C i skuggan, noterats? → Death Valley
 natb-0149 [Väderrekord] I vilket land ligger Mawsynram, som räknas som den plats i världen som har störst nederbörd? → Indien
 natb-0150 [Väderrekord] I vilket land ligger orten Marble Bar, där det 1923–1924 var minst 38 °C i 162 dagar i sträck? → Australien
+* natd-0143 [Väderstaden] I vilken stad har SMHI haft sitt huvudkontor sedan 1975? → Norrköping
 natb-0109 [Väderstationen] Vad mäter en hygrometer? → Luftfuktighet
 natb-0110 [Väderstationen] Vad heter instrumentet som mäter vindens hastighet? → Anemometer
 natb-0111 [Väderstationen] Vad visar en vindflöjel? → Vindriktningen
@@ -565,7 +1027,14 @@ dju-0156 [Vädret] Vad kallas det lugna området i mitten av en tropisk cyklon? 
 vet-0037 [Vädret] Vad mäter en barometer? → Lufttryck
 vet-0082 [Vädret] I vilket av atmosfärens lager äger i stort sett allt väder rum? → Troposfären
 vet-0139 [Vädret] Vad anger Beaufortskalan? → Vindstyrka
+* natc-0071 [Världens glaciärer] Vilken glaciär i Östantarktis räknas som världens längsta och största? → Lambertglaciären
+* natc-0073 [Världens glaciärer] I vilken region i Sydamerika ligger den berömda glaciären Perito Moreno? → Patagonien
+* natc-0242 [Världens glaciärer] Vilken är den enda kontinent som saknar glaciärer? → Australien
 dju-0075 [Världsarv] Vilket grunt kusthav, som delas av Danmark, Tyskland och Nederländerna, blev världsarv 2009? → Vadehavet
+* natd-0140 [Världsarv vid havet] Vilket naturfenomen gjorde Höga kusten till världsarv år 2000? → Den snabba landhöjningen
+* natc-0111 [Världshaven] Hur många världshav blir det om man räknar med både Norra ishavet och Antarktiska oceanen? → Fem
+* natd-0071 [Världsrekord i värme] Var i Libyen uppmättes 57,8 °C år 1922, en mätning som länge räknades som världsrekord? → El Azizia
+* natc-0084 [Västkustens fjord] Vilken fjord i Bohuslän är Sveriges mest utpräglade tröskelfjord? → Gullmarn
 nata-0075 [Växtcellen] I vilka organeller sker fotosyntesen i växternas celler? → Kloroplaster
 nata-0094 [Växtcellen] Vilket ämne utgör huvuddelen av växternas cellväggar och är naturens vanligaste organiska ämne? → Cellulosa
 nata-0096 [Växtens ledningar] Vilken vävnad transporterar vatten och mineraler från rötterna och ut i växten? → Xylem
@@ -579,6 +1048,7 @@ natb-0160 [Växthuset] Vilken fransk fysiker beskrev år 1824 atmosfärens förm
 natb-0161 [Växthuset] Vilka två gaser brukar nämnas som de viktigaste växthusgaserna? → Vattenånga och koldioxid
 natb-0162 [Växthuset] Vilken växthusgas står, efter koldioxid, för det näst största bidraget till den globala uppvärmningen? → Metan
 nata-0020 [Växtkunskap] Till vilken växtgrupp hör bambu? → Gräs
+* natd-0241 [Växtkunskap] Vad skiljer en ört från ett träd? → Den saknar förvedad stam
 nata-0080 [Växtparasiter] Vad är misteln, som växer högt uppe i trädkronorna? → En halvparasit
 dju-0058 [Växtriket] Vilken växt på Sumatra och Borneo har världens största blomma? → Rafflesia
 dju-0063 [Växtriket] I vilken världsdel utvecklades kaktusväxterna? → Amerika
@@ -591,24 +1061,53 @@ nata-0025 [Växtrörelser] Vad kallas det när solrosens blommor vänder sig eft
 nata-0207 [Växtsjukdomar] Vilken växtsjukdom ledde till svältkatastrof och stor utvandring på Irland? → Potatisbladmögel
 nata-0092 [Växtsystematik] Vad kallas fröväxter som barrträden, vars fröämnen sitter nakna utan frukt? → Nakenfröiga växter
 nata-0093 [Växtsystematik] Hur sprider sig ormbunkar? → Med sporer
-nata-0097 [Växtsystematik] Vilken växtgrupp saknar xylem, kärlväxternas vattenledande vävnad? → Mossor
+nata-0097 [Växtsystematik] Vilken av dessa växtgrupper saknar kärl för vattentransport? → Mossor
 nata-0098 [Växtsystematik] Vilken växtgrupp, med bland annat gräs, palmer och liljor, har groddplantor med bara ett hjärtblad? → Enhjärtbladiga växter
+* natc-0024 [Vågen i floden] Vad kallas en brytande tidvattenvåg som vid flod rusar uppför mynningen av till exempel Amazonfloden? → Bore
+* natc-0166 [Vågen i floden] Vad kallar lokalbefolkningen världens största tidvattenvåg, som rusar uppför Qiantangfloden i Kina? → Silverdraken
+* natc-0061 [Vågor] Var mättes 1995 för första gången en monstervåg, vilket bekräftade att fenomenet finns? → På en oljeplattform i Nordsjön
+* natc-0062 [Vågor] Vad kallas långa, rundade vågor som har lämnat det område där vinden skapade dem? → Dyning
+* natc-0154 [Vågor] Vad kallas en framrullande våg som bryts mot en kust eller ett grund? → Bränning
+* natc-0180 [Vågor] Vad är det enda som egentligen transporteras med vågorna över havsytan? → Energi
+* natc-0215 [Vågor] Hur rör sig vattenpartiklarna i en våg på djupt vatten? → I cirklar
+* natc-0216 [Vågor] Vad avgör, förutom vindens hastighet och hur länge den blåser, hur höga vindvågorna blir? → Sträckan vinden blåser över vattnet
 natb-0220 [Vår och smältvatten] Vad kallas det när snön smälter på våren och vattnet i sjöar och vattendrag stiger? → Vårflod
+* natd-0018 [Vårens blommor] Vilket organ syftar blåsippans släktnamn Hepatica på? → Levern
+* natd-0019 [Vårens blommor] Vilken gul vårblomma får sina blad först när blomningen är över? → Hästhov
+* natd-0226 [Vårens faror] Vad kan isproppar i älvarna orsaka på våren? → Översvämningar
+* natd-0115 [Vårens nycklar] Vilken gul vårblomma heter Primula veris på latin, ungefär vårens förstling? → Gullviva
+* natd-0031 [Vårkänslor] Vilket träd blommar tidigt på våren och är viktigt för nyvakna humlor och bin? → Sälg
+* natc-0043 [Vårt innanhav] Vad kallas vattnet i Östersjön, en blandning av salt havsvatten och sötvatten från floder? → Bräckt vatten
+* natc-0044 [Vårt innanhav] Ungefär hur djup är Östersjön på sitt djupaste ställe? → 459 meter
+* natc-0187 [Vårt innanhav] Var finns det saltaste vattnet i Östersjön? → I ett lager närmast botten
+* natc-0237 [Vårt innanhav] I vilken av dessa delar av Östersjön är vattnet minst salt? → Bottenviken
+* natc-0064 [Vårtecken] Vad kallas det när isen på älvar och sjöar bryts upp på våren? → Islossning
 nata-0106 [Våtmarker] Vilket område i Brasilien, Paraguay och Bolivia är världens största våtmark? → Pantanal
+* natc-0108 [Våtmarker] I vilket land ligger staden som har gett namn åt Ramsarkonventionen från 1971? → Iran
 nata-0050 [Zombiesvampar] Vilka djur angrips av svampen Ophiocordyceps unilateralis, som får dem att bita sig fast på ett löv? → Myror
 natb-0067 [Ädelstenar] Rubin är en röd variant av vilket mineral? → Korund
-natb-0068 [Ädelstenar] Vilket mineral är smaragden en grön variant av? → Beryll
+natb-0068 [Ädelstenar] Vilket mineral är smaragden en variant av? → Beryll
 natb-0069 [Ädelstenar] Vilken färg har ädelstenen smaragd? → Grön
-natb-0070 [Ädelstenar] Vilken färg har korund som kallas safir? → Blå
+natb-0070 [Ädelstenar] Vilken färg har ädelstenen safir vanligen? → Blå
 natb-0078 [Ädelstenar] Kring vilket hav finns de förnämsta förekomsterna av bärnsten? → Östersjön
 natb-0079 [Ädelstenar] Vilka två mineral går under det gemensamma namnet jade? → Nefrit och jadeit
+* natd-0028 [Ädla lövträd] Vilket av dessa träd räknas enligt svensk lag som ett ädellövträd? → Ask
+* natd-0213 [Äntligen plusgrader] Vad kallas det när snön smälter för att temperaturen har stigit över noll? → Tö
 nata-0055 [Äpplets ursprung] I vilken region växer det vildäpple som våra odlade äpplen härstammar från? → Centralasien
 nata-0089 [Ärftlighet] Vilka växter korsade Gregor Mendel i sina berömda ärftlighetsförsök? → Ärter
+* natd-0154 [Äta och ätas] Vad kallas en följd av organismer där den ena blir mat åt nästa? → Näringskedja
 nata-0253 [Årstider] Vad kallas växter som behåller sina blad längre än en växtsäsong? → Städsegröna
+* natd-0088 [Årstidsord] Vad betyder ordet höst ursprungligen? → Skörd
+* natd-0128 [Åskans tid] Under vilken årstid inträffar de flesta åskväder i Sverige? → Sommaren
 natb-0131 [Åskväder] Vad är det som orsakar åskmullret? → Blixtens hetta sätter luften i rörelse
 natb-0132 [Åskväder] Vad kallas den sällsynta, svävande ljusföreteelse vid åskväder vars existens ännu är omstridd? → Klotblixt
 nata-0229 [Ö-endemer] På vilken ö växer drakblodsträdet Dracaena cinnabari och ingen annanstans? → Sokotra
+* natc-0149 [Öar i floden] Vilken stor ö ligger i Amazonflodens mynning och är nästan lika stor som Schweiz? → Marajó
+* natc-0240 [Öar i mängd] Vad är en arkipelag? → En stor ögrupp
 nata-0143 [Öken och dyner] I vilket land ligger Sossusvlei, en uttorkad lerdal omgiven av höga sanddyner? → Namibia
 natb-0215 [Öken och sand] Vad kallas en kulle eller ås som har byggts upp av flygsand? → Sanddyn
 nata-0008 [Öknens växter] I vilken öken är växten Joshua tree, Yucca brevifolia, en karaktärsväxt? → Mojaveöknen
 nata-0228 [Öknens växter] I vilken öken växer den armförsedda saguarokaktusen? → Sonoraöknen
+* natd-0184 [Öppet landskap] Vad är typiskt för naturtypen hed? → Den är nästan trädlös
+* natc-0079 [Östersjöns historia] Vid vilket berg i Västergötland tömdes Baltiska issjön, så att ytan sjönk 25 meter på drygt ett år? → Billingen
+* natc-0080 [Östersjöns historia] Efter vilket djur har Littorinahavet, ett tidigt stadium av Östersjön, fått sitt namn? → Strandsnäcka

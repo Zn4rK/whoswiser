@@ -1,142 +1,340 @@
-[
- {
-  "reword": "ryma-0060",
-  "because_of": "vet-0152",
-  "note": "names Mars's moons Phobos and Deimos, the answer to vet-0152"
- },
- {
-  "reword": "ryma-0135",
-  "because_of": "ryma-0134",
-  "note": "wording names the Perseids, the answer to ryma-0134"
- },
- {
-  "reword": "ryma-0218",
-  "because_of": "ryma-0134",
-  "note": "wording names the Perseids, the answer to ryma-0134"
- },
- {
-  "reword": "ryma-0121",
-  "because_of": "ryma-0120",
-  "note": "names Edmond Halley, the answer to ryma-0120"
- },
- {
-  "reword": "ryma-0242",
-  "because_of": "ryma-0127",
-  "note": "names Hale-Bopp, the answer to ryma-0127"
- },
- {
-  "reword": "ryma-0119",
-  "because_of": "ryma-0118",
-  "note": "names the Kuiper belt, the answer to ryma-0118"
- },
- {
-  "reword": "rymb-0109",
-  "because_of": "vet-0151",
-  "note": "names the Hubble telescope, the answer to vet-0151"
- },
- {
-  "reword": "rymb-0200",
-  "because_of": "vet-0120",
-  "note": "says Michael Collins stayed in orbit, the answer to vet-0120"
- },
- {
-  "reword": "vet-0142",
-  "because_of": "sam-0068",
-  "note": "names Sputnik 1, the answer to sam-0068"
- },
- {
-  "reword": "rymb-0184",
-  "because_of": "vrl-0149",
-  "note": "names Gagarin's 1961 flight, the answer to vrl-0149"
- },
- {
-  "reword": "rymb-0230",
-  "because_of": "vet-0087",
-  "note": "names Christer Fuglesang 2006, the answer to vet-0087"
- },
- {
-  "reword": "rymb-0189",
-  "because_of": "rymb-0188",
-  "note": "names John Glenn, the answer to rymb-0188"
- },
- {
-  "reword": "rymb-0141",
-  "because_of": "rymb-0224",
-  "note": "names Falcon 9 as SpaceX's rocket, the answer to rymb-0224"
- },
- {
-  "reword": "ryma-0114",
-  "because_of": "ryma-0113",
-  "note": "names Ceres discovered 1801, the answer to ryma-0113"
- },
- {
-  "reword": "rymb-0126",
-  "because_of": "vet-0048",
-  "note": "says Tycho's observatory is on Ven, the answer to vet-0048"
- },
- {
-  "reword": "ryma-0231",
-  "because_of": "vet-0162",
-  "note": "names Copernicus and heliocentric work, the answer to vet-0162"
- },
- {
-  "reword": "rymb-0247",
-  "because_of": "vrl-0156",
-  "note": "names Proxima Centauri as nearest star, the answer to vrl-0156"
- },
- {
-  "reword": "vrl-0157",
-  "because_of": "vrl-0156",
-  "note": "names Proxima Centauri, the answer to vrl-0156"
- },
- {
-  "reword": "rymb-0046",
-  "because_of": "vrl-0120",
-  "note": "states Sirius is the brightest star, the answer to vrl-0120"
- },
- {
-  "reword": "vrl-0134",
-  "because_of": "vet-0161",
-  "note": "names Polaris, the answer to vet-0161"
- },
- {
-  "reword": "rymb-0080",
-  "because_of": "rymb-0078",
-  "note": "names big bang, the answer to rymb-0078"
- },
- {
-  "reword": "ryma-0226",
-  "because_of": "vrl-0136",
-  "note": "says Ceres is a dwarf planet, the answer to vrl-0136"
- },
- {
-  "reword": "ryma-0063",
-  "because_of": "ryma-0062",
-  "note": "names Jupiter and its day length, the answer to ryma-0062"
- },
- {
-  "reword": "ryma-0016",
-  "because_of": "ryma-0015",
-  "note": "names the astronomical unit, the answer to ryma-0015"
- },
- {
-  "reword": "rymb-0197",
-  "because_of": "rymb-0196",
-  "note": "names Apollo 8, the answer to rymb-0196"
- },
- {
-  "reword": "rymb-0030",
-  "because_of": "rymb-0029",
-  "note": "names Crab Nebula and 1054, the answer to rymb-0029"
- },
- {
-  "reword": "ryma-0067",
-  "because_of": "ryma-0066",
-  "note": "names Shoemaker-Levy 9, the answer to ryma-0066"
- },
- {
-  "reword": "rymb-0039",
-  "because_of": "rymb-0040",
-  "note": "states 88 constellations, the answer to rymb-0040"
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "rymc-0054",
+   "because_of": "rymb-0201",
+   "note": "Texten säger räddningen av besättningen"
+  },
+  {
+   "reword": "rymc-0144",
+   "because_of": "rymb-0196",
+   "note": "Texten säger Apollo 8 runt månen december 1968"
+  },
+  {
+   "reword": "rymc-0147",
+   "because_of": "rymc-0146",
+   "note": "Texten säger Artemisprogram"
+  },
+  {
+   "reword": "rymc-0148",
+   "because_of": "rymc-0146",
+   "note": "Texten säger Artemis II"
+  },
+  {
+   "reword": "rymc-0216",
+   "because_of": "rymc-0146",
+   "note": "Texten säger Artemisprogrammet"
+  },
+  {
+   "reword": "rymd-0144",
+   "because_of": "rymd-0145",
+   "note": "Texten säger astrologiska förutsägelser"
+  },
+  {
+   "reword": "rymd-0142",
+   "because_of": "rymb-0235",
+   "note": "Texten säger tolv stjärntecken"
+  },
+  {
+   "reword": "rymd-0144",
+   "because_of": "rymb-0235",
+   "note": "Texten säger tolv stjärntecken"
+  },
+  {
+   "reword": "rymc-0231",
+   "because_of": "rymb-0210",
+   "note": "Texten säger sovjetiska rymdstationen Mir"
+  },
+  {
+   "reword": "rymc-0201",
+   "because_of": "rymb-0232",
+   "note": "Texten säger dansken Andreas Mogensen"
+  },
+  {
+   "reword": "rymb-0250",
+   "because_of": "rymc-0115",
+   "note": "Texten säger dockningen"
+  },
+  {
+   "reword": "rymd-0197",
+   "because_of": "rymd-0071",
+   "note": "Texten säger zenit"
+  },
+  {
+   "reword": "rymd-0233",
+   "because_of": "rymd-0225",
+   "note": "Texten säger himmelsekvatorn"
+  },
+  {
+   "reword": "rymd-0103",
+   "because_of": "rymb-0061",
+   "note": "Texten säger Stora magellanska molnet"
+  },
+  {
+   "reword": "rymc-0033",
+   "because_of": "rymb-0217",
+   "note": "Texten säger att Tiangong är Kinas"
+  },
+  {
+   "reword": "rymc-0237",
+   "because_of": "rymb-0172",
+   "note": "Texten säger Rosetta följde med kometen"
+  },
+  {
+   "reword": "rymc-0237",
+   "because_of": "vrl-0139",
+   "note": "Texten säger kometsonden Giotto"
+  },
+  {
+   "reword": "rymc-0232",
+   "because_of": "rymb-0190",
+   "note": "Texten säger Leonov bakom första rymdpromenaden"
+  },
+  {
+   "reword": "rymc-0010",
+   "because_of": "rymb-0190",
+   "note": "Texten säger Leonovs första rymdpromenad"
+  },
+  {
+   "reword": "rymc-0230",
+   "because_of": "rymb-0184",
+   "note": "Texten säger Gagarin med Vostok 1"
+  },
+  {
+   "reword": "rymc-0041",
+   "because_of": "vet-0144",
+   "note": "Texten säger Teresjkovas rymdfärd 1963"
+  },
+  {
+   "reword": "rymd-0129",
+   "because_of": "ryma-0003",
+   "note": "Texten säger att solen mest är väte"
+  },
+  {
+   "reword": "rymc-0015",
+   "because_of": "rymc-0119",
+   "note": "Texten säger kastbanefärd"
+  },
+  {
+   "reword": "rymc-0013",
+   "because_of": "rymb-0187",
+   "note": "Texten säger Alan Shepard flög 1961"
+  },
+  {
+   "reword": "rymc-0015",
+   "because_of": "rymb-0187",
+   "note": "Texten säger Alan Shepards rymdfärd 1961"
+  },
+  {
+   "reword": "rymc-0014",
+   "because_of": "rymb-0188",
+   "note": "Texten säger Glenn kretsade runt jorden 1962"
+  },
+  {
+   "reword": "rymc-0182",
+   "because_of": "rymb-0188",
+   "note": "Texten säger Glenns bana runt jorden 1962"
+  },
+  {
+   "reword": "rymc-0029",
+   "because_of": "rymb-0219",
+   "note": "Texten säger rymdturisten Dennis Tito"
+  },
+  {
+   "reword": "rymc-0217",
+   "because_of": "rymc-0091",
+   "note": "Texten säger marsroveren Spirit"
+  },
+  {
+   "reword": "rymc-0097",
+   "because_of": "ryma-0056",
+   "note": "Texten säger marslandaren Schiaparelli"
+  },
+  {
+   "reword": "rymc-0025",
+   "because_of": "vrl-0131",
+   "note": "Texten säger landade på månen 1969"
+  },
+  {
+   "reword": "rymc-0171",
+   "because_of": "vrl-0131",
+   "note": "Texten säger Apollo 11 hem 1969"
+  },
+  {
+   "reword": "rymc-0100",
+   "because_of": "rymb-0137",
+   "note": "Texten säger Indiens månlandare 2023"
+  },
+  {
+   "reword": "rymc-0219",
+   "because_of": "rymb-0135",
+   "note": "Texten säger Johnson Space Center i Houston"
+  },
+  {
+   "reword": "rymd-0203",
+   "because_of": "rymd-0158",
+   "note": "Texten säger planetariet"
+  },
+  {
+   "reword": "rymd-0078",
+   "because_of": "rymd-0077",
+   "note": "Texten säger norrskensovalen"
+  },
+  {
+   "reword": "rymd-0227",
+   "because_of": "rymd-0226",
+   "note": "Texten säger Abisko"
+  },
+  {
+   "reword": "rymc-0069",
+   "because_of": "rymc-0161",
+   "note": "Texten säger norsk raket från Andøya"
+  },
+  {
+   "reword": "rymc-0155",
+   "because_of": "rymb-0222",
+   "note": "Texten säger SpaceX kapsel Dragon"
+  },
+  {
+   "reword": "rymc-0228",
+   "because_of": "rymb-0222",
+   "note": "Texten säger Crew Dragon-kapsel"
+  },
+  {
+   "reword": "rymc-0002",
+   "because_of": "rymc-0001",
+   "note": "Texten säger tysk V-2-raket"
+  },
+  {
+   "reword": "rymc-0208",
+   "because_of": "rymc-0001",
+   "note": "Texten säger tyska V-2-raketen"
+  },
+  {
+   "reword": "rymc-0129",
+   "because_of": "rymc-0001",
+   "note": "Texten säger V2-raket till rymden"
+  },
+  {
+   "reword": "rymc-0200",
+   "because_of": "rymc-0121",
+   "note": "Texten säger sondraketer"
+  },
+  {
+   "reword": "rymc-0226",
+   "because_of": "rymc-0121",
+   "note": "Texten säger sondraketerna"
+  },
+  {
+   "reword": "rymc-0165",
+   "because_of": "rymc-0164",
+   "note": "Texten säger första steg Super Heavy"
+  },
+  {
+   "reword": "rymc-0136",
+   "because_of": "vet-0151",
+   "note": "Texten säger Hubbleteleskopet 1990"
+  },
+  {
+   "reword": "rymc-0047",
+   "because_of": "rymb-0148",
+   "note": "Texten säger Challenger 1986"
+  },
+  {
+   "reword": "rymc-0134",
+   "because_of": "rymb-0148",
+   "note": "Texten säger Challengerolyckan 1986"
+  },
+  {
+   "reword": "rymc-0059",
+   "because_of": "vet-0087",
+   "note": "Texten säger Fuglesang i rymden 2006"
+  },
+  {
+   "reword": "rymc-0010",
+   "because_of": "rymc-0112",
+   "note": "Texten säger rymdpromenaden"
+  },
+  {
+   "reword": "rymc-0184",
+   "because_of": "rymc-0112",
+   "note": "Texten säger rymdpromenaden"
+  },
+  {
+   "reword": "rymc-0240",
+   "because_of": "rymc-0112",
+   "note": "Texten säger rymdpromenader"
+  },
+  {
+   "reword": "rymb-0191",
+   "because_of": "rymc-0112",
+   "note": "Texten säger rymdpromenad"
+  },
+  {
+   "reword": "rymb-0132",
+   "because_of": "rymc-0117",
+   "note": "Texten säger kosmodromen"
+  },
+  {
+   "reword": "rymb-0133",
+   "because_of": "rymc-0117",
+   "note": "Texten säger kosmodromen"
+  },
+  {
+   "reword": "rymc-0078",
+   "because_of": "rymc-0117",
+   "note": "Texten säger rysk kosmodrom"
+  },
+  {
+   "reword": "rymc-0210",
+   "because_of": "rymb-0226",
+   "note": "Texten säger Sojuz, ryska rymdfarkoster"
+  },
+  {
+   "reword": "rymc-0034",
+   "because_of": "rymb-0226",
+   "note": "Texten säger Sojuz 1"
+  },
+  {
+   "reword": "rymc-0035",
+   "because_of": "rymb-0226",
+   "note": "Texten säger Sojuz 11"
+  },
+  {
+   "reword": "rymc-0032",
+   "because_of": "rymb-0208",
+   "note": "Texten säger USA:s rymdstation Skylab"
+  },
+  {
+   "reword": "rymc-0031",
+   "because_of": "rymb-0208",
+   "note": "Texten säger Skylab 1973"
+  },
+  {
+   "reword": "rymc-0227",
+   "because_of": "rymc-0064",
+   "note": "Texten säger Swedish Space Corporation, tidigare Rymdbolaget"
+  },
+  {
+   "reword": "rymc-0197",
+   "because_of": "rymc-0066",
+   "note": "Texten säger Sveriges första satellit Viking"
+  },
+  {
+   "reword": "rymc-0236",
+   "because_of": "rymb-0167",
+   "note": "Texten säger rymdsonden Galileo vid Jupiter"
+  },
+  {
+   "reword": "rymc-0193",
+   "because_of": "rymb-0237",
+   "note": "Texten säger månraketen Saturn V"
+  },
+  {
+   "reword": "rymc-0218",
+   "because_of": "rymc-0109",
+   "note": "Texten säger venussond Magellan"
+  }
+ ]
+}

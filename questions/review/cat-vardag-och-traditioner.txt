@@ -3,8 +3,9 @@ vara-0132 [Advent] Vilket land kommer den elektriska adventsljusstaken med sju l
 vara-0133 [Advent] Vilket år tillverkade Oscar Andersson världens första elektriska adventsljusstake? → 1934
 vara-0134 [Advent] I vilken tysk ort utvecklades den första vitt spridda adventsstjärnan? → Herrnhut
 vara-0198 [Advent] Hur många söndagar i advent är det före jul? → Fyra
+* vard-0234 [Akta grodan!] Varför skulle man inte skada en groda enligt svensk folktro? → Den kunde vara en förtrollad människa
 varb-0235 [Allas rätt] Vad kallas principen att alla har rätt att ta del av allmänna handlingar som inte är sekretessbelagda? → Offentlighetsprincipen
-vara-0045 [Allhelgona] Vilket år flyttades alla helgons dag i Sverige till en lördag? → 1953
+vara-0045 [Allhelgona] Vilket år fick alla helgons dag i Sverige sin nuvarande placering i kalendern? → 1953
 vara-0259 [Allhelgona] Vilket datum infaller alla helgons dag i de flesta länder? → 1 november
 var-0138 [Almanackan] När börjar sommartiden i större delen av Europa? → Sista söndagen i mars
 var-0167 [Almanackan] Vilken dag är kyrkoårets första dag? → Första advent
@@ -15,28 +16,86 @@ vara-0007 [Alpernas advent] Vilken djävulslik gestalt följer Sankt Nikolaus i 
 vara-0156 [Amerikanska helgdagar] Vad firas på den amerikanska helgdagen Juneteenth? → Slaveriets slut
 vara-0157 [Amerikanska helgdagar] Vilket år blev Juneteenth en federal helgdag i USA? → 2021
 vara-0158 [Amerikanska helgdagar] Vilken måndag firas Martin Luther King-dagen i USA? → Tredje måndagen i januari
+* varc-0141 [Arbetsliv] Vad står a-kassa för? → Arbetslöshetskassa
 varb-0162 [Artighet] Vad skulle mottagaren av dricks ursprungligen göra med slanten, enligt traditionen? → Dricka en skål för givaren
 varb-0164 [Artighet] I vilket land blev visitkort vanliga under 1600-talet, som ett sätt att förenkla aristokratins artighetsvisiter? → Frankrike
+* varc-0163 [Arv] Vart går kvarlåtenskapen i Sverige om den avlidne saknar både arvingar och testamente? → Allmänna arvsfonden
+* varc-0166 [Arv] Vad kallas handlingen som redovisar en avlidens tillgångar och skulder? → Bouppteckning
 vara-0057 [Asiens nyår] Vad heter det vietnamesiska nyåret? → Tết
 vara-0058 [Asiens nyår] Vad kastar man på varandra när Thailand firar nyåret Songkran? → Vatten
 vara-0059 [Asiens nyår] I vilken månad firas det thailändska nyåret Songkran? → April
+* varc-0118 [Avdrag] Vad står RUT för i RUT-avdraget för hushållsnära tjänster? → Rengöring, underhåll och tvätt
+* varc-0119 [Avdrag] Vad står ROT för i ROT-avdraget? → Reparation, ombyggnad, tillbyggnad
+* varc-0201 [Badkläder] Vad är en badrock vanligtvis gjord av? → Frotté
+* varc-0044 [Badkultur] Varifrån kommer badtraditionen bakom det turkiska badet hamam ursprungligen? → Antikens Rom
+* varc-0229 [Badkultur] Vad kallades herravdelningen på ett turkiskt bad tidigare på svenska? → Herrturk
+* varc-0116 [Badvanor] På vilken veckodag var det i många länder vanligt att bada fram till mitten av 1900-talet? → Lördag
+* varc-0243 [Badvanor] Var badade man förr ofta om hemmet saknade badkar? → I en badbalja
 vara-0120 [Baltiska fester] Vad bär alla män som heter Jānis på huvudet under den lettiska midsommarfesten? → En ekkrans
 varb-0233 [Band för en sak] Kampen mot vilken sjukdom symboliseras av det rosa bandet, Pink Ribbon? → Bröstcancer
 varb-0234 [Band för en sak] Solidaritet med människor som lever med vilken sjukdom symboliseras av det röda bandet? → Hiv och aids
-varb-0250 [Barnens FN] Vilket år grundades FN:s barnfond Unicef? → 1946
+varb-0250 [Barnens FN] Vilket år grundades Unicef? → 1946
 vara-0191 [Bastu] Vilken finsk stad har utnämnts till världens bastuhuvudstad? → Tammerfors
+* varc-0077 [Bayerskt] I vilken tysk region har läderbyxorna lederhosen sitt ursprung? → Bayern
+* varc-0231 [Begagnat] Vad kallas en loppmarknad i dagligt tal i Sverige? → Loppis
+* varc-0194 [Belysning] Var förekommer de äldsta ljuskronorna? → I kyrkor
+* varc-0137 [Betala räkningar] Vad hette betalningstjänsten Plusgirot fram till 2005? → Postgirot
+* vard-0062 [Blått öga] Vad ska den turkiska glasamuletten nazar skydda mot? → Onda ögat
+* varc-0082 [Boende] Vad stod förkortningen HSB ursprungligen för? → Hyresgästernas sparkasse- och byggnadsförening
+* varc-0196 [Boende] Vad står förkortningen brf för? → Bostadsrättsförening
+* vard-0193 [Bondens dagar] Vem ”ger kaka” om ”Erik ger ax”, enligt det gamla talesättet? → Olof
+* vard-0194 [Bondens dagar] Vad borde vara i jorden på Potentias dag den 19 maj, enligt gammal bondevisdom? → Potatisen
+* vard-0195 [Bondens dagar] Vad gör julen om ”Anders braskar”? → Slaskar
+* vard-0196 [Bondens dagar] I vilket land gavs den gamla folkboken Bondepraktikan ut för första gången, år 1508? → Tyskland
+* vard-0197 [Bondens dagar] Vad är Bondepraktikan mest känd för att ge råd om? → Hur vädret blir
+* varc-0079 [Bostäder] Vilka använde främst tipin, det konformiga tältet, som permanent bostad? → Prärieindianerna
+* varc-0173 [Bostäder] Från vilket språk kommer ordet tipi, för det konformiga tältet? → Dakota
+* varc-0013 [Brev och kort] Vilket lands postförvaltning började 1869 ge ut färdiga brevkort, så kallade Correspondenz-Karte? → Österrike
+* varc-0239 [Brev och kort] Vad kallas ett brevkort med en bild på ena sidan och plats för adress på den andra? → Vykort
+* varc-0244 [Brev och kort] Vad kallas ett meddelande som läggs i en flaska och följer havsströmmarna? → Flaskpost
+* varc-0245 [Brev och kort] Vad kallas ett brev som mottagaren uppmanas skicka kopior av vidare till flera personer? → Kedjebrev
+* varc-0246 [Brev och kort] Vad kallas en person som man håller regelbunden brevkontakt med? → Brevvän
 sam-0111 [Brevlådan] Hur många siffror har ett svenskt postnummer? → Fem
+* varc-0011 [Brevlådan] Vilken arkitekt ritade den svenska brevlåda som infördes 1912? → Ragnar Östberg
+* varc-0012 [Brevlådan] Vilken färg fick de svenska brevlådor som från 2001 var avsedda för lokal post? → Blå
 vara-0014 [Brittisk jul] Vad kallas annandag jul i Storbritannien? → Boxing Day
 vara-0019 [Brittisk jul] Vad hälls ofta över en Christmas pudding innan den flamberas? → Brandy
+* varc-0162 [Brittisk post] Vilken färg fick alla brittiska fristående brevlådor, pillar boxes, från 1874? → Röd
 vara-0167 [Brittiska seder] Vad placeras ovanpå brasan under brittiska Guy Fawkes Night? → En halmdocka föreställande Guy Fawkes
 vara-0168 [Brittiska seder] Vilket datum firas Guy Fawkes Night? → 5 november
+* vard-0118 [Brudens krona] Vem liknades bruden symboliskt vid när hon fick bära krona vid medeltida bröllop? → Jungfru Maria
+* vard-0119 [Brudens krona] Vad gjordes brudkronorna av som tidningen Husmodern skickade till läsare under andra världskriget? → Halm
+* vard-0120 [Brudens krona] Av vilken växt gör man av tradition brudens gröna krona eller krans? → Myrten
+* vard-0099 [Brudens lista] Bruden ska enligt en engelsk ramsa bära något gammalt, något nytt, något lånat och något …? → Blått
+* vard-0100 [Brudens lista] Vad ska bruden ha i skon enligt slutet på den engelska ramsan om något gammalt och något nytt? → Ett silvermynt
+* vard-0101 [Brudens lista] Vem ska bruden låna något av för att få tur, enligt den engelska ramsan? → Ett lyckligt gift par
 vara-0179 [Bröllop] Vad gav en romersk man sin fru på deras femtionde bröllopsdag? → En guldkrans
 vara-0180 [Bröllop] Vad krossar gästerna kvällen före bröllopet enligt den tyska seden polterabend? → Porslin
 vara-0184 [Bröllop] Vad kallas brudparets första månad efter bröllopet på svenska? → Smekmånad
+* vard-0221 [Bröllop på gång] Vad kallades ett förlovat par förr? → Fästfolk
+* varc-0087 [Bröllopsdagen] Vilken brittisk drottning gifte sig i vit klänning 1840? → Viktoria
+* varc-0222 [Bröllopsdagen] Vilken drottning bar år 1600 ett av de tidigaste exemplen på en vit brudklänning? → Maria de Medici
+* vard-0102 [Bröllopsfest] Vad sägs hända den ogifta kvinna som fångar brudens bukett? → Hon står näst i tur att gifta sig
+* vard-0103 [Bröllopsfest] Vad kallas barnen som går före brudparet in i kyrkan? → Brudnäbb
+* vard-0104 [Bröllopsfest] Vad ska barnen som går före brudparet in i kyrkan symbolisera? → Livets väg
+* vard-0106 [Bröllopsfest] Vad kastade man över brudpar innan konfettin blev av papper? → Ris och sockrade mandlar
+* vard-0107 [Bröllopsfest] Vad betyder det italienska ordet confetto, som har gett oss konfetti? → Liten godisbit
+* vard-0242 [Bröllopsklänningen] Vilken brittisk prinsessas brudklänning satte fart på sagobröllopen 1981? → Dianas
+* vard-0243 [Bröllopsklänningen] Vilken färg blev vanligast på brudklänningar under andra hälften av 1800-talet? → Svart
 vara-0070 [Buddhism] Vilka tre händelser i Buddhas liv firas under högtiden vesak? → Födelse, uppvaknande och död
 vara-0192 [Bus eller godis] Vad säger barnen när de knackar på dörrar på halloween? → Bus eller godis
-vara-0154 [Chanukka] Vilken leksak hör traditionellt till chanukka? → En snurra
+* varc-0117 [Bygga och bo] Vilket år infördes reglerna om bygglovsfria attefallshus i Sverige? → 2014
+vara-0154 [Chanukka] Vilken leksak hör traditionellt till en judisk vinterhögtid? → En snurra
 vara-0155 [Chanukka] Hur många ljus får plats i chanukkans ljusstake, med tjänarljuset inräknat? → Nio
+* vard-0113 [Dagen efter] Vad kallas presenten som bruden får av sin man dagen efter bröllopet? → Morgongåva
+* vard-0114 [Dagen efter] Vad var morgongåvan från början tänkt att trygga? → Hustruns försörjning som änka
+* vard-0182 [Dagens namn] Vem har namnsdag på julafton i den svenska almanackan? → Eva
+* vard-0183 [Dagens namn] Vem har namnsdag på nyårsafton i den svenska almanackan? → Sylvester
+* vard-0184 [Dagens namn] Vem har namnsdag på Sveriges nationaldag? → Gustav
+* vard-0185 [Dagens namn] Vem delar namnsdag på trettondagen med Melker och Baltsar? → Kasper
+* vard-0247 [Dagens namn] Vem har namnsdag den 1 maj, dagen efter att de stora vårbålen har brunnit? → Valborg
+* vard-0186 [Damernas vecka] I vilken månad infaller fruntimmersveckan? → Juli
+* vard-0187 [Damernas vecka] Vilket namn inleder fruntimmersveckan i den svenska almanackan? → Sara
 varb-0033 [Datum och format] I vilken ordning skriver man vanligen datum med siffror i USA? → Månad, dag, år
 varb-0034 [Datum och format] I vilken ordning anges ett datum enligt den internationella standarden ISO 8601? → År, månad, dag
 varb-0027 [Datumgränsen] Vilken ö-nation i Stilla havet hoppade över en hel dag i december 2011 när den bytte sida om datumgränsen? → Samoa
@@ -48,11 +107,22 @@ vara-0044 [De dödas dag] Vilka minns man i första hand den 1 november under Me
 vara-0017 [De vise männen] Varför har man i västlig tradition antagit att de vise männen var just tre? → De gav tre gåvor
 vara-0254 [De vise männen] Vilken av dessa var en av de vise männens gåvor till Jesusbarnet? → Myrra
 var-0049 [Demokrati] Till vilken ålder sänktes rösträttsåldern i Sverige inför valet 1976? → 18 år
+* vard-0250 [Djur på himlen] Vilket stjärntecken heter Taurus på latin och engelska? → Oxen
+* varc-0047 [Dofter] Vilken stad syftar parfymnamnet eau de cologne på? → Köln
+* varc-0120 [Dofter] Vilken stad i sydöstra Frankrike är mest känd för sin parfymindustri? → Grasse
+* varc-0210 [Dofter] Vilken av dessa doftprodukter innehåller lägst andel parfymolja? → Eau de Cologne
+* varc-0211 [Dofter] Vad kallades de klotformade metallbehållare för doftämnen som kunde hängas runt halsen? → Pommander
 varb-0088 [Domstolar] I vilken stad har både Internationella domstolen och Internationella brottmålsdomstolen sitt säte? → Haag
 varb-0089 [Domstolar] I vilken byggnad har FN:s Internationella domstolen sitt säte? → Fredspalatset
 varb-0090 [Domstolar] I vilken stad hölls konferensen 1998 som skapade regelverket för Internationella brottmålsdomstolen? → Rom
+* varc-0057 [Duvpost] Vilka resultat spreds med hjälp av brevduvor i antikens Grekland? → Från de olympiska spelen
+* varc-0058 [Duvpost] Vart flyger en brevduva när den släpps? → Hem till sitt duvslag
+* varc-0006 [Dyra frimärken] Den gula treskillingen är ett feltryck. Vilken färg hade de vanliga frimärkena på 3 skilling banco? → Grön
 varb-0181 [EU-kunskap] Hur länge innehar ett medlemsland ordförandeskapet i Europeiska unionens råd? → Sex månader
 varb-0182 [EU-kunskap] Hur ofta hålls val till Europaparlamentet? → Vart femte år
+* vard-0058 [Efter kycklingen] Vem får sin önskan uppfylld när två personer drar isär ett önskeben? → Den som får största biten
+* vard-0059 [Efter kycklingen] Vilka ben hos människan motsvarar det Y-formade önskebenet hos fåglar? → Nyckelbenen
+* vard-0171 [Efter maten] Vad ligger inuti en lyckokaka? → En papperslapp med en spådom
 varb-0104 [Europa] I vilken stad har Europaparlamentet sitt officiella säte? → Strasbourg
 varb-0105 [Europa] I vilken stad har Europeiska unionens domstol sitt säte? → Luxemburg
 varb-0150 [Europa] Vilket år röstade britterna i en folkomröstning för att lämna EU? → 2016
@@ -60,30 +130,41 @@ varb-0151 [Europa] Vilket land höll folkomröstningar om EU-medlemskap både 19
 varb-0180 [Europa] Vilket år tilldelades Europeiska unionen Nobels fredspris? → 2012
 sam-0009 [Europas hus] I vilken stad har Europarådet sitt säte? → Strasbourg
 sam-0127 [Europas hus] I vilken stad har Europeiska kommissionen sitt säte? → Bryssel
-varb-0091 [FN-familjen] I vilken stad har Unesco sitt säte? → Paris
+* vard-0229 [Evig kalender] Vad var de gamla nordiska runstavarna? → Kalendrar
+varb-0091 [FN-familjen] I vilken stad har FN:s organisation för utbildning, vetenskap och kultur sitt säte? → Paris
 varb-0092 [FN-familjen] I vilken stad har FN:s livsmedels- och jordbruksorganisation FAO sitt huvudkontor? → Rom
 varb-0095 [FN-familjen] Vilken FN-organisation har fått Nobels fredspris två gånger, 1954 och 1981? → FN:s flyktingkommissariat
 varb-0096 [FN-familjen] Vilken FN-organisation fick Nobels fredspris 2020 för sitt arbete mot hunger? → FN:s livsmedelsprogram
 varb-0214 [FN-familjen] Vilken FN-organisation har som syfte att alla människor ska uppnå så god hälsa som möjligt? → WHO
-varb-0246 [FN-familjen] I vilken stad har FN:s flyktingkommissariat UNHCR sitt säte? → Genève
+varb-0246 [FN-familjen] I vilken stad har FN:s flyktingorgan UNHCR sitt säte? → Genève
 varb-0082 [FN-huset] Hur många stater var medlemmar i FN när organisationen grundades 1945? → 51
 varb-0086 [FN-huset] Vilken organisation var FN:s föregångare mellan 1920 och 1946? → Nationernas förbund
-varb-0178 [FN-huset] Vilken byggnad i Genève, tidigare Nationernas förbunds högkvarter, tog FN över 1946? → Nationernas palats
+varb-0178 [FN-huset] Vilken byggnad i Genève, tidigare högkvarter för FN:s föregångare, tog FN över 1946? → Nationernas palats
 varb-0239 [FN-huset] Vilken kris ledde till att FN:s första fredsbevarande styrka bildades 1956? → Suezkrisen
 varb-0244 [FN-huset] Vilket FN-organ beslutar om nya medlemsländer, efter att säkerhetsrådet tillstyrkt? → Generalförsamlingen
 varb-0249 [FN-huset] Vilken titel har den högsta tjänstemannen som leder FN-sekretariatet? → Generalsekreterare
 varb-0093 [FN:s fackorgan] I vilken stad har Internationella atomenergiorganet IAEA sitt huvudkontor? → Wien
 varb-0094 [FN:s fackorgan] Vilken organisation, i dag ett FN-organ, grundades redan 1919 och har sitt säte i Genève? → Internationella arbetsorganisationen
+* vard-0063 [Farlig blick] I vilken italiensk stad kallas det onda ögat jettatura? → Neapel
+* vard-0064 [Farlig blick] Vad sades den som hade ”onda ögat” kunna göra? → Skada andra med blicken
 vara-0101 [Fars dag] När firas fars dag i Sverige och övriga Norden? → Andra söndagen i november
 vara-0102 [Fars dag] I vilket land har fars dag sitt ursprung på 1910-talet? → USA
-vara-0081 [Fastan] Vad tecknar prästen på deltagarnas pannor under askonsdagens mässa? → Ett kors av aska
+vara-0081 [Fastan] Vad tecknar prästen på deltagarnas pannor vid en särskild mässa en onsdag i slutet av vintern? → Ett kors av aska
 vara-0082 [Fastan] Hur många dagar varar påskfastan i västkyrkan, söndagar oräknade? → 40
 vara-0250 [Fastan] Vilken dag är den första dagen i fastetiden före påsk? → Askonsdagen
 vara-0176 [Festivaler] I vilken öken hålls det årliga evenemanget Burning Man? → Black Rock Desert
 vara-0177 [Festivaler] Vad bränns rituellt under festivalen Burning Man? → En stor människofigur i trä
+* varc-0031 [Finlandssvenska] Vad kallas en overall på finlandssvenska? → Halare
+* varc-0205 [Finlandssvenska] Vad kallas en napp ofta på finlandssvenska? → Tutt
+* vard-0167 [Finns det någon här?] Vad finns tryckt på ett ouijabräde? → Bokstäver
+* vard-0168 [Finns det någon här?] Vilket spelföretag bakom Monopol och Cluedo har ägt varumärket Ouija? → Parker Brothers
 varb-0124 [Flaggor som signaler] Vad visar man med en vit flagga, parlamentärflagga, i en väpnad konflikt? → Att man kommer för att förhandla
 varb-0125 [Flaggor som signaler] Vid vilka tillfällen är det vanligt att flagga på halv stång? → Vid dödsfall och begravning
 varb-0126 [Flaggor som signaler] Vilken färg har FN-flaggan? → Ljusblå med vitt emblem
+* varc-0209 [Flyttdags] Vilket datum var traditionellt fardag, då hyresavtal upphörde att gälla? → 1 oktober
+* varc-0091 [Folkbildning] I vilket land grundades den första folkhögskolan 1844? → Danmark
+* varc-0236 [Folkbildning] Vad står förkortningen ABF för? → Arbetarnas bildningsförbund
+* varc-0035 [Folkdräkter] Vem grundade 1902 den förening som tog fram Sverigedräkten? → Märta Jörgensen
 vara-0087 [Folkfester] Vilket kungligt bröllop 1810 gav upphov till Oktoberfest? → Kronprins Ludvigs och Thereses
 vara-0088 [Folkfester] Vad heter festplatsen där Oktoberfest hålls? → Theresienwiese
 vara-0089 [Folkfester] I vilken månad börjar Oktoberfest? → September
@@ -93,9 +174,35 @@ varb-0189 [Folkvalda församlingar] Vad heter Finlands riksdag på finska? → E
 varb-0190 [Folkvalda församlingar] Vad heter Japans parlament på japanska? → Kokkai
 varb-0191 [Folkvalda församlingar] Vad heter det brittiska parlamentets överhus på engelska? → House of Lords
 vara-0018 [Fransk jul] Vad betyder bûche i det franska julbakverket bûche de Noël? → Vedträ
+* varc-0001 [Frimärken] Vem betalade vanligtvis portot för ett brev i Storbritannien innan frimärket infördes? → Mottagaren
+* varc-0002 [Frimärken] Vilken färg hade världens första frimärke, med drottning Victoria? → Svart
+* varc-0003 [Frimärken] Efter vems förslag kom världens första frimärke ut i Storbritannien? → Rowland Hill
+* varc-0004 [Frimärken] Vad föreställde de första svenska frimärkena från 1855? → Sveriges riksvapen
+* varc-0005 [Frimärken] Vilket lim satt på baksidan av svenska frimärken fram till 2017, då de blev självhäftande? → Gummi arabicum
+* varc-0206 [Frimärken] Vilken kung blev 1885 den första som porträtterades på ett svenskt frimärke? → Oscar II
+* varc-0171 [Frimärkskonst] Vad var polsk-svenske Czesław Słania främst känd för att gravera? → Frimärken
+* varc-0142 [Frivilliga] Vilken del av svenska Försvarsmakten består helt av frivilliga? → Hemvärnet
+* vard-0225 [Från och med i morgon] I vilket land uppstod traditionen att avge nyårslöften? → USA
+* vard-0115 [Från predikstolen] Vad var syftet med att ta ut lysning i kyrkan före ett bröllop? → Att upptäcka hinder för äktenskapet
+* vard-0116 [Från predikstolen] Hur många söndagar i rad skulle prästen läsa upp lysningen för ett blivande brudpar? → Tre
+* vard-0128 [Färglära] Vilken färg bär man av tradition vid sorg i flera asiatiska kulturer? → Vitt
+* vard-0129 [Färglära] Vilken färg var förbehållen den kinesiska kejsarens familj? → Gult
+* vard-0130 [Färglära] Vilken färg är hoppets, när tro är blått och kärlek är rött? → Grönt
+* vard-0132 [Färglära] Vilken färg fick en dålig klang under medeltiden genom att kopplas till Judas Iskariot? → Gult
+* vard-0133 [Färglära] Vilken färg har haft samma dystra roll som svart i sorgkläder för franska änkedrottningar? → Vitt
+* vard-0080 [Fågelramsa] Vilka fåglar räknar man i den engelska barnramsan One for Sorrow? → Skator
+* vard-0081 [Fågelramsa] Vad ska man enligt engelsk tradition göra när man möter en ensam skata? → Hälsa på den
+* vard-0175 [Född i rätt tecken] Vilket stjärntecken heter Cancer på latin? → Kräftan
+* vard-0176 [Född i rätt tecken] Vilket stjärntecken heter Libra på latin och engelska? → Vågen
+* vard-0178 [Född i rätt tecken] Vad kallas den punkt i födelsehoroskopet som ligger vid horisonten i öster? → Ascendenten
+* vard-0179 [Född i rätt tecken] Vilket av dessa är inte ett element i den västerländska astrologin? → Metall
+* vard-0226 [Född i rätt tecken] Vad behöver en astrolog veta om dig för att räkna ut ditt födelsehoroskop? → Födelsetid och födelseort
 vara-0181 [Födelsedagar] Vad hette sången Happy Birthday to You ursprungligen, när systrarna Hill skrev melodin? → Good Morning to All
 vara-0182 [Födelsedagar] Vilket år skrev systrarna Hill melodin till Happy Birthday to You? → 1893
 vara-0183 [Födelsedagar] Vad firade man förr ofta i stället för födelsedagar i Sverige? → Namnsdagar
+* vard-0022 [Födelsedagen] Vad måste födelsedagsbarnet enligt sägnen göra med sin önskan när ljusen på tårtan blåses ut? → Hålla tyst om önskningen
+* vard-0023 [Födelsedagen] Vad anses det innebära om en tårtbit står upp på tallriken utan att välta? → Att personen blir gift
+* vard-0024 [Födelsedagen] Vad skulle födelsedagsfirandet med levande ljus i forna tider skydda födelsedagsbarnet mot? → Demonerna
 varb-0116 [Föreningsliv] Vem grundade scoutrörelsen med ett läger på Brownsea Island 1907? → Robert Baden-Powell
 varb-0117 [Föreningsliv] I vilken stad grundades den första Rotaryklubben 1905? → Chicago
 sam-0003 [Förenta nationerna] I vilken stad skrevs FN-stadgan under i juni 1945? → San Francisco
@@ -115,6 +222,9 @@ varb-0102 [Försvarsallianser] Vilken artikel i Natofördraget säger att ett an
 varb-0103 [Försvarsallianser] Vilken militärallians bildade östblocket 1955 som motvikt till Nato? → Warszawapakten
 varb-0179 [Försvarsallianser] Vilket land tog president de Gaulle 1966 ur Natos militära samarbete? → Frankrike
 varb-0215 [Försvarsallianser] Vilket år blev Finland medlem i Nato? → 2023
+* varc-0098 [Förvaring] Åt vilket väderstreck byggdes en jordkällare ofta in i sluttningen? → Mot norr
+* varc-0053 [Föräldraledig] Vad kallas tillfällig föräldrapenning för vård av sjukt barn i vardagligt tal? → VAB
+* varc-0054 [Föräldraledig] Vilket år infördes föräldraförsäkringen för både mammor och pappor i Sverige? → 1974
 varb-0052 [Gamla mått] Hur många alnar var en svensk famn? → Tre
 varb-0053 [Gamla mått] Ungefär hur mycket vägde ett svenskt skålpund? → 425 gram
 varb-0012 [Gamla och nya stilen] Hur många dagar ströks ur kalendern när den gregorianska kalendern infördes 1582? → 10
@@ -124,18 +234,32 @@ varb-0199 [Gamla och nya stilen] Vad kallas datum enligt den äldre julianska ka
 sam-0098 [Grannländer] Hur många ledamöter har Finlands riksdag? → 200
 sam-0112 [Grannländer] Vilken tidszon använder Finland? → Östeuropeisk tid
 sam-0113 [Grannländer] Vilket nordiskt land har ingen sommartid? → Island
+* vard-0091 [Gratulerar!] Hur många år har paret varit gift när det firar silverbröllop? → 25
+* vard-0092 [Gratulerar!] Hur många år har paret varit gift när det firar guldbröllop? → 50
+* vard-0093 [Gratulerar!] Vilken ädelsten förknippas med den 40:e bröllopsdagen? → Rubin
+* vard-0094 [Gratulerar!] Vilken bröllopsdag är diamantbröllop? → Den 60:e
+* vard-0095 [Gratulerar!] Vilken ädelmetall hör ihop med den 70:e bröllopsdagen i engelskspråkiga länder? → Platina
+* vard-0223 [Gravens hemlighet] Vilken lord dog 1923 efter ett myggbett, vilket fick folk att tala om Tutankhamons förbannelse? → Lord Carnarvon
 sam-0099 [Grundlagar] Vilket år antogs den regeringsform som gäller i Sverige i dag? → 1974
 var-0131 [Grundlagen] Hur många grundlagar har Sverige? → Fyra
 sam-0014 [Grön kamp] I vilket land grundades miljöorganisationen Greenpeace 1971? → Kanada
+* vard-0036 [Gå runt i stället] Vad sägs det ge otur att gå under? → En stege
 vara-0034 [Halloween] Vad betyder namnet halloween ursprungligen? → Alla helgons afton
 vara-0035 [Halloween] I vilka länder har halloween sitt ursprung? → Irland och Skottland
 vara-0036 [Halloween] Vilken keltisk högtid anses vara en av halloweens rötter? → Samhain
 vara-0193 [Halloween] Vilket datum infaller halloween? → 31 oktober
+* varc-0202 [Handdukar] Vad kallas en stor badhandduk av frotté? → Badlakan
+* varc-0109 [Hattar] Vilket land anses vara kepsens ursprungsland, där den lanserades på 1880-talet? → Storbritannien
+* varc-0228 [Hattar] Inom vilken sport var kepsen den självklara huvudbonaden under sportens storhetstid? → Bandy
+* varc-0181 [Hattmode] Vilken italiensk tillverkare är känd för sina fedorahattar? → Borsalino
 vara-0002 [Helgondagar] Vilket datum är Sankt Nikolaus festdag? → 6 december
 vara-0015 [Helgondagar] Vilket helgon firas på annandag jul? → Stefanus
+* varc-0124 [Hemslöjd] Vad är inslaget i en traditionell trasmatta gjort av? → Tygtrasor
+* varc-0052 [Hesa Fredrik] Vilket klockslag testas det svenska utomhuslarmet Hesa Fredrik fyra gånger om året? → 15.00
+* vard-0052 [Hiss upp] Vilka våningar saknas i en del bostadshus i Hongkong på grund av ett oturstal? → 40 till 49
 sam-0001 [Hjälp i nöd] Vem räknas som Röda korsets grundare? → Henri Dunant
 sam-0015 [Hjälp i nöd] Efter inbördeskriget i vilket land grundades Läkare utan gränser 1971? → Nigeria
-sam-0024 [Hjälp i nöd] Vilket emblem antogs 2006 som ett neutralt alternativ till röda korset och röda halvmånen? → Röda kristallen
+sam-0024 [Hjälp i nöd] Vilket emblem antogs 2006 som ett neutralt alternativ till de äldre emblemen? → Röda kristallen
 sam-0125 [Hjälp i nöd] Vilket emblem används av många hjälporganisationer i länder där de flesta är muslimer? → Röda halvmånen
 varb-0111 [Hjälporganisationer] Hur många gånger har Internationella rödakorskommittén fått Nobels fredspris? → Tre
 varb-0112 [Hjälporganisationer] Vilken engelsk advokat grundade Amnesty International 1961? → Peter Benenson
@@ -143,8 +267,23 @@ varb-0113 [Hjälporganisationer] Vem startade den första Rädda Barnen-organisa
 varb-0114 [Hjälporganisationer] Från vilket land kom läkarna som grundade Läkare utan gränser 1971? → Frankrike
 varb-0115 [Hjälporganisationer] I vilket land har Världsnaturfonden WWF sitt huvudkontor? → Schweiz
 varb-0184 [Hjälporganisationer] Vilken amerikansk komiker blev Unicefs förste goodwillambassadör 1953? → Danny Kaye
-vara-0008 [Holländsk jul] Från vilket land anländer Sinterklaas med ångbåt till Nederländerna varje november? → Spanien
+vara-0008 [Holländsk jul] Från vilket land anländer den nederländska motsvarigheten till jultomten med ångbåt varje november? → Spanien
+* vard-0065 [Horn i handen] Vilken hårdrockssångare spred handtecknet med horn efter att ha sett det hos sin farmor? → Ronnie James Dio
+* vard-0066 [Horn i handen] Vilka fingrar sträcker man upp i handtecknet som ska likna ett par horn? → Pekfingret och lillfingret
+* vard-0155 [Hos oraklet] Hur många dagar om året gav oraklet i Delfi sina svar? → Nio
+* varc-0199 [Hos tandläkaren] Vad heter den tandvård som drivs i offentlig regi av de svenska regionerna? → Folktandvården
 var-0112 [Husmanskost] Vilken kungs dödsdag är sedan 2010 även kåldolmens dag? → Karl XII
+* varc-0023 [Huvudbonader] Vilken marockansk stad har gett namn åt den röda huvudbonaden fez? → Fès
+* varc-0024 [Huvudbonader] Vilka skulle det allra första plommonstopet skydda, när det beställdes i London på 1800-talet? → Skogvaktare
+* varc-0025 [Huvudbonader] Vad heter hatten plommonstop på brittisk engelska? → Bowler hat
+* varc-0105 [Huvudbonader] Vad kallas en hopfällbar cylinderhatt? → Chapeau-claque
+* varc-0107 [Huvudbonader] För vilken religiös grupp är turbanen en särskilt viktig religiös artefakt? → Sikher
+* varc-0108 [Huvudbonader] Från vilken region kommer namnet på den rundkulliga mössan basker? → Baskien
+* varc-0186 [Hygien] Vad betyder ordet antiperspirant? → Mot svettning
+* vard-0021 [Hälsningar] Vad betyder den franska frasen à tes souhaits, som man säger till den som nyser? → Må dina önskningar förverkligas
+* vard-0237 [Håll koll på kylen] Vad kallas den period i juli och augusti då mat sägs bli dålig extra fort? → Rötmånaden
+* varc-0138 [Hår] Vad bestod papiljotter av förr, innan plasten tog över? → Sammanrullat papper eller skinn
+* varc-0041 [Hårtvätt] Vad betyder det hindiska verb som gett schampo dess namn? → Att massera
 sam-0103 [Högtider] Påskdagen brukar sägas infalla första söndagen efter vad? → Första fullmånen efter vårdagjämningen
 var-0140 [Högtider] Var ska helgonet Lucia ha levt omkring år 300? → Sicilien
 var-0141 [Högtider] Vad kallas valborgsmässoafton på finlandssvenska? → Vappen
@@ -152,35 +291,87 @@ var-0142 [Högtider] Vilken fågel äter man traditionellt på mårtensafton? �
 vrl-0085 [Högtider] Under vilken månad i det islamiska året fastar muslimer? → Ramadan
 vrl-0098 [Högtider] Vilken judisk högtid varar i åtta dagar, med ett nytt ljus tänt varje kväll? → Chanukka
 vrl-0099 [Högtider] Vad heter den högtid då judar firar nyår? → Rosh ha-Shanah
+* vard-0039 [Höj glaset] Vad sägs det ge otur att skåla i? → Vatten
+* varc-0037 [I badrummet] Vilket ämne tillsätts ofta i tandkräm för att motverka karies? → Fluor
+* varc-0038 [I badrummet] Hur såldes Colgates första massproducerade tandkräm 1873? → På burk
+* varc-0042 [I badrummet] Vad hette den första kommersiella deodoranten, patenterad i Philadelphia i slutet av 1800-talet? → Mum
+* varc-0045 [I badrummet] Vad betydde det äldre franska ord som gett bidén dess namn? → Ponny
+* varc-0140 [I badrummet] Vilken del av luffaväxten används som badsvamp? → Fruktens inre
+* varc-0149 [I badrummet] Vem började masstillverka tandborstar i England 1780? → William Addis
+* varc-0043 [I bastun] Vilket ord är bastu en sammandragning av? → Badstuga
+* varc-0129 [I bastun] Av vilket träds ris binder man en traditionell finsk bastukvast? → Björk
+* varc-0227 [I bastun] Vad kallas det att hälla en skvätt vatten på bastuaggregatets stenar? → Att kasta bad
 varb-0176 [I bokhyllan] I vilket land skapades bokens identifieringssystem ISBN år 1966? → Storbritannien
+* vard-0131 [I färgburken] Vilken färg förknippas särskilt med religionen islam? → Grönt
+* vard-0134 [I färgburken] Efter vilken släkt har orange blivit Nederländernas färg? → Huset Oranien
+* vard-0135 [I färgburken] Vilket väderstreck stod färgen svart för i Osmanska riket? → Norr
+* varc-0026 [I garderoben] Varför kallas t-shirten just så? → Formen liknar bokstaven T
+* varc-0100 [I garderoben] Vilket plagg liknar en fyrkantig filt med ett hål i mitten för huvudet? → Poncho
+* varc-0184 [I garderoben] Vilket lands militär gjorde t-shirten till standardklädsel under andra världskriget? → USA:s
+* varc-0238 [I garderoben] Vad kallas kanten som avslutar ärmen på en skjorta? → Manschett
+* vard-0053 [I gräsmattan] Vad ska fyrklöverns fjärde blad stå för, när de andra tre är tro, hopp och kärlek? → Lycka
+* vard-0054 [I gräsmattan] Vad ska Eva enligt en legend ha tagit med sig som minne från paradiset? → En fyrklöver
 kul-0030 [I kalendern] Vilken månad är uppkallad efter Julius Caesar? → Juli
 vet-0026 [I kalendern] Hur ofta inträffar normalt ett skottår? → Vart fjärde år
 vet-0032 [I kalendern] Vilket av dessa år var inte ett skottår? → 1900
+* vard-0109 [I koppens botten] Vilken form av tebladen sägs varsla om en säker resa när man spår i en tekopp? → Ett ankare
+* vard-0148 [I koppens botten] Vilka dryckers bottensats spår man i med tasseografi? → Tets och kaffets
+* vard-0149 [I koppens botten] Från vilket land spred sig bruket att spå i kaffesump? → Turkiet
 varb-0057 [I köket] Hur många milliliter rymmer en matsked i köksmått, till exempel i Sverige och Storbritannien? → 15
 varb-0058 [I köket] I vilket land är en matsked i recept 20 milliliter i stället för 15? → Australien
 varb-0059 [I köket] Ungefär hur mycket rymmer en amerikansk kopp, cup, i köksmått? → 2,4 dl
 varb-0060 [I köket] Hur mycket rymmer en tesked i köksmått? → 5 ml
+* varc-0075 [I köket] Vilka två engelska ord har gett namn åt den svenska svampduken Wettex? → Wet textile
+* varc-0154 [I köket] Vilken möbel i köket kunde man förr fälla ut till en säng? → Kökssoffan
+* vard-0096 [I presentpåsen] Vad ger man enligt engelsk tradition varandra på den första bröllopsdagen? → Något av papper
+* vard-0097 [I presentpåsen] Vilket material hör till den femte bröllopsdagen enligt engelsk tradition? → Trä
 var-0023 [I riksdagen] Hur många ledamöter har Sveriges riksdag? → 349
 var-0048 [I riksdagen] Hur ofta hålls ordinarie val till Sveriges riksdag? → Vart fjärde år
+* varc-0165 [I rätten] Vad kallas en lekman som dömer tillsammans med lagfarna domare i en svensk tingsrätt? → Nämndeman
+* vard-0088 [I skogen] Vad är en flogrönn, som förr ansågs ha extra stark trollkraft? → En rönn som växer i ett annat träd
+* vard-0084 [I skorstenen] Vilken yrkesman ger tur åt bruden om hon möter honom på bröllopsdagen, enligt brittisk tradition? → Sotaren
+* vard-0085 [I skorstenen] Vad ska man ta på hos en sotare för att få tur, enligt sed i bland annat Tyskland och Polen? → En knapp
+* varc-0071 [I sovrummet] Från vilket land kommer madrassen futon, som traditionellt bäddas direkt på golvet? → Japan
+* varc-0139 [I sovrummet] Varför fick Charles Hall inte patent på sin vattensäng från 1968? → Den fanns redan beskriven i sf-romaner
+* varc-0193 [I sovrummet] Vad kallas en säng med en baldakin av tyg ovanför? → Himmelssäng
+* varc-0195 [I sovrummet] Vad kallas en högt belägen säng med stege, utan någon säng under? → Loftsäng
+* vard-0056 [I stallet] Var ska en hästsko sitta för att ge gården lycka enligt traditionen? → Över ytterdörren
+* vard-0057 [I stallet] Varför vill många hänga upp en hästsko med öppningen uppåt? → För att lyckan inte ska rinna ut
+* varc-0090 [I trädgården] I vilket land började trädgårdstomtar tillverkas i större skala i mitten av 1800-talet? → Tyskland
 varb-0225 [Inbjudan] Vad betyder förkortningen o.s.a. på en svensk inbjudan? → Om svar anhålles
 vara-0066 [Indiska högtider] Vilken hinduisk högtid kallas färgernas fest? → Holi
 vara-0067 [Indiska högtider] Vad tänds första dagen av holi, som symbol för brännandet av Holika? → En vårbrasa
 vara-0238 [Irland] Vad sägs Sankt Patrick ha använt den trebladiga shamrocken för att förklara? → Treenigheten
 vrl-0081 [Islam] Mot vilken stad vänder sig muslimer när de ber? → Mecka
 vrl-0160 [Islam] Hur många pelare, eller grundläggande plikter, har islam? → Fem
-vara-0138 [Islams högtider] Vilken högtid avslutar den muslimska fastemånaden ramadan? → Id al-fitr
+vara-0138 [Islams högtider] Vilken högtid avslutar den muslimska fastemånaden? → Id al-fitr
 vara-0139 [Islams högtider] Vad kallas id al-fitr i Turkiet, efter det som traditionellt serveras? → Sötsakernas fest
 vara-0140 [Islams högtider] Vems villighet att offra sin son minns muslimer under offerhögtiden id al-adha? → Ibrahims (Abrahams)
 vara-0141 [Islams högtider] Vad kallas den måltid som bryter fastan efter solnedgången under ramadan? → Iftar
 vara-0142 [Islams högtider] Med vilken frukt bryter många muslimer traditionellt fastan under ramadan? → Dadlar
 vara-0143 [Islams högtider] Ungefär hur många dagar tidigare infaller ramadan för varje år i den gregorianska kalendern? → Elva
 vara-0013 [Isländsk folktro] Vilka slukar julkatten i isländsk folktro? → De som inte fått nya kläder till jul
+* vard-0078 [Italiensk tur] Vilken form har den ofta röda italienska lyckoamuletten cornicello? → Ett horn
+* vard-0079 [Italiensk tur] Vilken grönsak, som liknar amuletten cornicello, hängs upp mot onda ögat i Syditalien? → Chilipeppar
+* vard-0105 [Ja, jag vill!] Vad kallas baldakinen som brudparet står under vid en judisk vigsel? → Chuppa
+* vard-0244 [Ja, jag vill!] Varifrån kommer seden att prästen uppmanar brudgummen att kyssa bruden? → Amerikansk film
+* vard-0245 [Ja, jag vill!] Vem håller ofta brudens bukett under själva vigseln? → Brudtärnan
+* vard-0072 [Japansk lycka] Vad målar man på en japansk darumadocka när man har bestämt sig för ett mål? → Ett öga
+* vard-0073 [Japansk lycka] Vilken buddhistisk munk föreställer den runda japanska darumadockan? → Bodhidharma
+* vard-0074 [Japansk lycka] Vad gör en japansk darumadocka när man välter den? → Reser sig upp igen
+* vard-0172 [Japansk lycka] Vad gör man av tradition med en dålig spådomslapp, omikuji, vid ett japanskt tempel? → Knyter fast den vid ett träd
+* varc-0089 [Japanska bad] Vad måste man göra innan man går ner i en japansk onsen? → Tvätta sig noggrant
+* varc-0223 [Japanska bad] Hur varmt måste vattnet minst vara för att en källa ska få kallas onsen enligt japansk lag? → 25 °C
+* varc-0078 [Japanska hem] Vad anger man i Japan ofta en bostads yta i, i stället för kvadratmeter? → Antal tatamimattor
 vara-0113 [Japanska högtider] Vilket datum firar Japan barnens dag, kodomo no hi? → 5 maj
 vara-0114 [Japanska högtider] Vad heter den japanska högtid då flickor firas den tredje dagen i tredje månaden? → Hinamatsuri
+* varc-0156 [Japanska kläder] Vad heter det traditionella bältet till en kimono? → Obi
+* varc-0170 [Japanska kläder] Vad är speciellt med de japanska strumporna tabi? → Stortån har en egen del
+* varc-0218 [Jeansens historia] Vems idé var egentligen nitarna på de första jeansen? → Jacob Davis
 varb-0036 [Jubileum] Vilken yrkesgrupps branschorganisation skapade 1937 den utökade amerikanska listan över bröllopsdagarnas gåvor? → Juvelerarnas
 vara-0148 [Judiska högtider] Vad betyder namnet på den judiska högtiden shavuot? → Veckor
 vrl-0159 [Judiska traditioner] Vad kallas den lilla runda huvudbonad som judiska män bär i synagogan? → Kippa
-vara-0152 [Judiskt nyår] Vad doppar man äpple i under judiska nyåret, rosh ha-shana? → Honung
+vara-0152 [Judiskt nyår] Vad doppar man äpple i under det judiska nyåret? → Honung
 vara-0153 [Judiskt nyår] Av vad är det horn, shofar, som blåses vid rosh ha-shana gjort? → Ett vädurshorn
 vara-0212 [Jul i Japan] Från vilken snabbmatskedja äter många japaner kyckling till jul? → Kentucky Fried Chicken
 vara-0213 [Jul i Japan] Vilket bär dekorerar den traditionella japanska julkakan? → Jordgubbar
@@ -195,11 +386,11 @@ vara-0218 [Jul i världen] Vem delar enligt sägen ut julklapparna i Frankrike? 
 vara-0219 [Jul i världen] Vem införde julgranen i Storbritannien vid mitten av 1800-talet? → Prins Albert
 vara-0209 [Jul på sommaren] Vad drar jultomtens släde i australisk jultradition? → Kängurur
 vara-0210 [Jul på sommaren] Vilken årstid är det när Australien firar jul? → Sommar
-vara-0211 [Jul på sommaren] Vilken kappsegling startar i Australien på boxing day? → Sydney–Hobart
+vara-0211 [Jul på sommaren] Vilken kappsegling startar i Australien på annandag jul? → Sydney–Hobart
 vara-0020 [Julbordet] I vilken stad sålde sötsakstillverkaren Tom Smith 1847 de första smällkaramellerna? → London
 vara-0021 [Julbordet] Vad bär man ofta på huvudet efter att ha dragit en engelsk smällkaramell? → En papperskrona
 vara-0135 [Julbordet] Vilken rätt blev vanlig på det svenska julbordet först på 1970-talet? → Köttbullar
-vara-0003 [Julens figurer] Vilket varuhus lät 1939 skapa sagan om renen Rudolf med röda mulen? → Montgomery Ward
+vara-0003 [Julens figurer] Vilket varuhus lät 1939 skapa sagan om jultomtens mest kända ren? → Montgomery Ward
 vara-0205 [Julens figurer] Vad heter jultomtens ren med röd mule? → Rudolf
 vara-0206 [Julens figurer] Hur tar sig tomten in i husen enligt dikten The Night Before Christmas från 1823? → Genom skorstenen
 vara-0207 [Julens figurer] Hur många renar drar Sankt Nikolaus släde i dikten The Night Before Christmas? → Åtta
@@ -223,10 +414,12 @@ var-0159 [Kalenderhistoria] Vilken påve har gett namn åt den kalender som anto
 var-0160 [Kalenderhistoria] Vilket år gick Sverige över till den gregorianska kalendern? → 1753
 var-0161 [Kalenderhistoria] Vilket år hade Sverige ett datum som hette 30 februari? → 1712
 varb-0020 [Kalendrar] Hur många dagar omfattade mayafolkets rituella kalender tzolkin? → 260
+* vard-0236 [Kall kung] Vad är kung Bore en personifikation av? → Vintern
+* vard-0235 [Kalla nätter] Vad är det för sorts nätter som kallas järnnätter? → Frostnätter på försommaren
 vara-0242 [Karibien] Vilket land förknippas främst med gatuparaden junkanoo? → Bahamas
 vara-0083 [Karneval] Vad betyder carne vale, som ordet karneval ofta sägs komma ifrån? → Farväl till köttet
 vara-0084 [Karneval] Vilken karneval räknas som Europas största, med uppemot två miljoner besökare? → Notting Hill-karnevalen i London
-vara-0085 [Karneval] Vilket år återuppstod karnevalen i Venedig efter nästan två sekler? → 1979
+vara-0085 [Karneval] Vilket år återuppstod karnevalen i den italienska lagunstaden efter nästan två sekler? → 1979
 vara-0086 [Karneval] Vad heter platsen där Rios sambaskolor paraderar under karnevalen? → Sambadromen
 vara-0196 [Karneval] Vilken italiensk stads karneval är berömd för sina masker? → Venedig
 vara-0197 [Karneval] Vad heter den stora karnevalen i New Orleans? → Mardi Gras
@@ -240,29 +433,67 @@ vara-0110 [Kinesiska högtider] Vilken var den första kinesiska högtiden på U
 vara-0111 [Kinesiska högtider] Vad bränner man som gåva till de döda under den kinesiska spökfesten? → Papperspengar
 vara-0053 [Kinesiskt nyår] Vad kallas det kinesiska nyåret också? → Vårfesten
 vara-0054 [Kinesiskt nyår] Varför är fisk en obligatorisk rätt vid kinesiskt nyår i stora delar av Kina? → Ordet låter som ordet för överflöd
-vara-0055 [Kinesiskt nyår] Vilken siffra bör helst ingå i nyårspengen som kinesiska barn får i ett rött kuvert? → 8
+vara-0055 [Kinesiskt nyår] Vilken siffra bör helst ingå i nyårspengen som kinesiska barn får? → 8
 vara-0056 [Kinesiskt nyår] Vilken färg har kuvertet som kinesiska barn får sina nyårspengar i? → Rött
 vara-0244 [Kinesiskt nyår] Vilket djur föreställer den kinesiska dansen sing si, som dansas på helgdagar? → Ett lejon
+* varc-0187 [Kjolar] Vilket plagg, som spände ut kjolen i klockform, var på modet åren 1855–1870? → Krinolin
 sam-0065 [Klockan] Vilket är det största landet som bara använder en enda tidszon? → Kina
 sam-0066 [Klockan] Hur många längdgrader brett är en tidszon i princip? → 15
 sam-0067 [Klockan] Hur många timmar före UTC ligger svensk normaltid på vintern? → En
 sam-0100 [Klockan] I vilket hav går datumgränsen? → Stilla havet
+* varc-0101 [Kläder i världen] I vilket land är omlottplagget sarong särskilt vanligt, för både män och kvinnor? → Indonesien
+* varc-0126 [Kläder i världen] Från vilket land kommer den traditionella dräkten áo dài? → Vietnam
+* varc-0127 [Kläder i världen] Från vilket land kommer det traditionella plagget cheongsam, även kallat qipao? → Kina
+* varc-0157 [Kläder i världen] Vad kallas den färgade pricken i pannan som traditionellt bärs av hinduiska kvinnor? → Bindi
+* varc-0158 [Kläder i världen] Vilka filmfigurers dräkter sägs ha den marockanska djellabahen som förebild? → Jediriddarnas i Star Wars
+* varc-0178 [Kläder i världen] Vilken sorts ull är en traditionell poncho vanligen vävd av? → Lamaull
 varb-0154 [Klädkod] Vilken engelsk benämning har klädkoden för smoking? → Black tie
 varb-0155 [Klädkod] Vilken brittisk kung påstås ha introducerat rökrocken, smokingens föregångare, innan han blev kung? → Edvard VII
 varb-0156 [Klädkod] Efter vad har smokingen fått sitt amerikanska namn tuxedo? → En klubb i Tuxedo Park
 varb-0157 [Klädkod] Vilken högtidsdräkt för herrar är avsedd att bäras dagtid, till exempel vid bröllop? → Jackett
 varb-0158 [Klädkod] Vad bär män om högtidsdräkt är påbjuden på kvällen enligt svensk klädkod? → Frack
+* varc-0111 [Klädkoder] Vad ska herrarna bära när inbjudan anger klädkoden kavaj? → Hel kostym
+* varc-0020 [Klädnamn] Vilket yrke hade fransmannen som gett namn åt den tajta trikån leotard? → Trapetsakrobat
+* varc-0021 [Klädnamn] Vad var enligt uppgift förbjudet på Bermuda och ledde till bermudashortsen på 1930-talet? → Att visa låren offentligt
+* varc-0022 [Klädnamn] Vilket land har gett ridbyxorna jodhpurs deras namn? → Indien
+* varc-0027 [Klädnamn] Vilket folk har gett namn åt kravatten, slipsens och flugans föregångare? → Kroaterna
+* varc-0028 [Klädnamn] Vilken italiensk hamnstad har gett namn åt jeansen, via sitt franska namn? → Genua
+* varc-0113 [Knappar] Vilket material var förr vanligt för att göra pärlemorskimrande knappar? → Musselskal
+* varc-0059 [Kolonilotten] I vilket landskap anlades de första svenska kolonilotterna 1895? → Skåne
+* varc-0060 [Kolonilotten] Vilket yrke hade Moritz Schreber, som gett namn åt de tyska koloniträdgårdarna? → Läkare
 varb-0130 [Kongressen] Hur många senatorer har varje delstat i USA:s senat? → Två
 varb-0131 [Kongressen] Hur lång är mandatperioden för en senator i USA? → Sex år
 varb-0132 [Kongressen] Hur många domare har USA:s högsta domstol? → Nio
 varb-0221 [Kongressen] Vem är ordförande i USA:s senat? → Vicepresidenten
+* vard-0142 [Konsten att spå] Vad läser den som ägnar sig åt kiromanti? → Handflator
+* vard-0143 [Konsten att spå] Vad använder den som spår med kartomanti? → Spelkort
+* vard-0144 [Konsten att spå] Vad slår man upp på måfå när man spår med bibliomanti? → En bok
+* vard-0145 [Konsten att spå] Vad kastar man upp i luften när man spår med alomanti? → Salt
+* vard-0146 [Konsten att spå] Vilka försöker en nekromantiker få kontakt med? → De döda
+* vard-0147 [Konsten att spå] Vad tolkar den som sysslar med oneiromanti? → Drömmar
+* varc-0164 [Konsument] Vilken svensk myndighet prövar tvister mellan konsumenter och företag? → Allmänna reklamationsnämnden
 vara-0115 [Koreanska högtider] Vad heter Koreas stora skördefest, då familjer besöker sina förfäders gravar? → Chuseok
+* vard-0160 [Kortleken på bordet] Vilket nummer har kortet Döden i tarotlekens stora arkana? → 13
+* vard-0161 [Kortleken på bordet] Vad var tarotkorten från början avsedda för? → Att spela kort med
+* vard-0162 [Kortleken på bordet] Vilket av dessa är ett kort i tarotlekens stora arkana? → Den hängde mannen
+* vard-0163 [Kortleken på bordet] Vilken svit i tarotleken motsvaras i vissa lekar av pentagram? → Mynt
+* varc-0103 [Kragar] Vilka bär än i dag pipkrage i den dansk-norska traditionen? → Präster
+* varc-0175 [Kragar] Vad kallas de allra största pipkragarna? → Kvarnstenskrage
+* vard-0034 [Krossat glas] Hur många års olycka sägs det ge att krossa en spegel? → Sju
 sam-0129 [Kulturarv] Vilken FN-organisation för listan över världsarv? → Unesco
+* vard-0098 [Kunglig hälsning] Vem kan ett brittiskt par få en hälsning från när det har varit gift i 60 år? → Monarken
+* varc-0134 [Kurorter] Varifrån kommer ordet spa? → En belgisk kurort
+* varc-0135 [Kurorter] Vilken räknas som Sveriges äldsta brunnsort, grundad 1678? → Medevi brunn
 vara-0103 [Kvinnodagen] Vem tog initiativet till internationella kvinnodagen 1910? → Clara Zetkin
 vara-0104 [Kvinnodagen] I vilken stad föreslogs en internationell kvinnodag vid en konferens 1910? → Köpenhamn
 vara-0105 [Kvinnodagen] Vilket datum infaller internationella kvinnodagen? → 8 mars
 vara-0162 [Kwanzaa] Vad betyder namnet på högtiden kwanzaa, från swahili? → Första frukterna
 vara-0163 [Kwanzaa] Varför stavas kwanzaa med ett extra a på slutet? → För att namnet skulle få sju bokstäver
+* varc-0130 [Kyrka och stat] Vilket år skildes Svenska kyrkan från staten? → 2000
+* vard-0138 [Kyrkans färger] Vilken färg har kyrkans textilier under fastan? → Violett
+* vard-0139 [Kyrkans färger] Vilken färg har kyrkans textilier på pingstdagen? → Rött
+* vard-0140 [Kyrkans färger] På vilken helgdag är altaret i Svenska kyrkan klätt i svart? → Långfredagen
+* vard-0141 [Kyrkans färger] Vad kallas franciskanmunkar efter färgen på sina dräkter? → Gråbröder
 vara-0201 [Kyrkoåret] Vad firar kristna på pingsten? → Att den helige Ande gavs till apostlarna
 vara-0202 [Kyrkoåret] Den hur många dagen efter påskdagen infaller Kristi himmelsfärdsdag? → 40:e
 vara-0203 [Kyrkoåret] Vad minns kyrkan på kyndelsmässodagen den 2 februari? → När Jesus bars fram i templet
@@ -273,23 +504,32 @@ vara-0094 [Kärlekens dag] Vilken naturföreteelse i mitten av februari sägs ha
 varb-0065 [Lampor och el] Vad anger siffrorna i lampsockeln E27? → Gängans diameter i millimeter
 varb-0066 [Lampor och el] Vilken nätfrekvens har elnätet i till exempel USA, till skillnad från de flesta andra länder? → 60 Hz
 var-0116 [Landet Sverige] Vad kallas chefen för en länsstyrelse? → Landshövding
+* varc-0125 [Landsbygden] Vad var syftet med ett mjölkbord, eller mjölkpall, vid landsvägen? → Att underlätta mjölkhämtningen
 vara-0166 [Latinamerika] Vilken födelsedag firas stort med en quinceañera i Latinamerika? → En flickas 15-årsdag
+* vard-0177 [Latinska himlar] Vilket stjärntecken heter Sagittarius på latin och engelska? → Skytten
 vara-0064 [Ljusfesten] Vad betyder namnet på den hinduiska högtiden diwali? → Rad av ljus
 vara-0065 [Ljusfesten] Vems återkomst till Ayodhya högtidlighåller många hinduer under diwali? → Rama
 vara-0260 [Ljusfesten] Under vilken tid på året firas diwali? → Oktober–november
 vara-0126 [Lucia] Vad symboliserar det röda bandet om luciadräktens midja? → Lucias martyrdöd
-vara-0127 [Lucia] Vilken stads skyddshelgon är Sankta Lucia? → Syrakusa
 vara-0128 [Lucia] Vad var speciellt med lucianatten i Sverige på 1300-talet? → Den var årets längsta natt
 vara-0230 [Lucia] Vad bär lucian på huvudet i luciatåget? → En ljuskrona
 vara-0231 [Lucia] Vilket datum firas lucia? → 13 december
 vara-0130 [Lussebak] Varför färgades lussekatterna gula enligt en tolkning? → För att hålla djävulen borta
 vara-0248 [Lussebak] Vilken krydda färgar lussekatter gula? → Saffran
+* vard-0031 [Lycka till] Vilka i det tyska flygvapnet ska ha önskat varandra ”Hals- und Beinbruch” som lyckönskning? → Piloterna
+* vard-0127 [Lycka till!] På vilket språk betyder mazel tov ”god lycka”? → Hebreiska
+* vard-0011 [Lyckotal] Vilket tal anses lyckosamt både i Italien och i Kina, där det låter som ”säkert liv”? → 13
+* vard-0014 [Lyckotal] Vilket klockslag startade invigningen av OS i Peking den 8 augusti 2008, med tanke på ett kinesiskt lyckotal? → 20.08
 varb-0040 [Långa avstånd] Hur många fot är en engelsk mil? → 5 280
 varb-0041 [Långa avstånd] Vad betydde det romerska mille passuum, som gett milen dess namn? → Tusen dubbelsteg
 varb-0229 [Långa avstånd] Ungefär hur lång är en engelsk mil? → 1,6 km
 vara-0160 [Långhelger] Vilken amerikansk helgdag brukar räknas som sommarsäsongens slut? → Labor Day
 vara-0161 [Långhelger] I vilket land firades Labor Day redan innan den spreds till USA? → Kanada
+* varc-0104 [Löshår] Vilka bär i vissa länder peruk som en del av ämbetsdräkten? → Domare och jurister
+* varc-0176 [Löshår] I vilket forntida land bar aristokrater peruk som skydd mot solen och som statussymbol? → Egypten
 vara-0145 [Lövhyddohögtiden] Vad bygger många familjer under den judiska högtiden sukkot? → Hyddor med lövtak
+* vard-0228 [Magiska sjuan] Varför sägs Newton ha lagt till färgen indigo i regnbågen? → För att färgerna skulle bli sju
+* vard-0227 [Magiskt glas] Vad påstås man kunna se i en kristallkula? → Framtiden
 vara-0121 [Majstången] Vad syftar ordet maj i majstång ursprungligen på? → Gröna löv och kvistar
 vara-0122 [Majstången] Från vilket land kom traditionen med majstång troligen till Sverige? → Tyskland
 vara-0249 [Majstången] Vad dansar man traditionellt runt på svensk midsommarafton? → Midsommarstången
@@ -298,6 +538,17 @@ varb-0138 [Maktens adresser] Vilken adress i London är den brittiske premiärmi
 varb-0139 [Maktens adresser] Vad heter den franske presidentens officiella residens i Paris? → Élyséepalatset
 varb-0140 [Maktens adresser] Vilken byggnad i Stockholm är säte för Sveriges regering? → Rosenbad
 varb-0237 [Maktens adresser] Vilken fästning i Moskva är hem för den ryska regeringen och presidenten? → Kreml
+* vard-0164 [Mannen som såg framåt] Från vilket land kom 1500-talets berömde siare Nostradamus? → Frankrike
+* vard-0165 [Mannen som såg framåt] Vilken sjukdom blev siaren Nostradamus känd för att behandla som läkare? → Pest
+* vard-0166 [Mannen som såg framåt] Vad släppte tyska flygplan 1940 för att skrämma fransmännen med spådomar om nederlag? → Flygblad med Nostradamus profetior
+* varc-0096 [Matlådan] Vad är en japansk bento? → En lunchlåda
+* varc-0097 [Matlådan] I vilken indisk storstad samlar dabbawalas in och levererar lunchlådor till kontorsanställda? → Mumbai
+* varc-0191 [Med flyg] Vad kallas post som skickas med båt, tåg eller bil, till skillnad från flygpost? → Ytpost
+* varc-0192 [Med flyg] Vilka färger hade kanten på klassiska flygpostkuvert ofta? → Blå och röd
+* vard-0230 [Med katten på kvasten] Vilka har svarta katter i folktron ofta kopplats ihop med? → Häxor
+* vard-0231 [Med katten på kvasten] Vad innebar en svart katt i hemmet, enligt forntida egyptisk tro? → Tur
+* varc-0144 [Med posten] Vad kallas ett brev som mottagaren måste kvittera och vars innehåll posten ansvarar för? → Rekommenderat brev
+* varc-0197 [Med posten] Vad kallas notisen som meddelar att ett paket finns att hämta? → Avi
 varb-0054 [Metersystemet] I vilket land fastställdes metersystemet efter en revolution på 1700-talet? → Frankrike
 varb-0055 [Metersystemet] Vilken bråkdel av avståndet från nordpolen till ekvatorn var metern ursprungligen tänkt att vara? → En tiomiljondel
 varb-0056 [Metersystemet] Vilket år blev metersystemet ensamt tillåtet i Sverige, efter en tioårig övergång? → 1889
@@ -312,9 +563,14 @@ vara-0170 [Minnesdagar] Vilken händelse 1915 hedras på Anzac Day i Australien 
 vara-0098 [Mors dag] Vem tog initiativet till mors dag i USA, efter sin mors död? → Anna Jarvis
 vara-0099 [Mors dag] Vilken blomma delades ut till alla besökare vid det första morsdagsfirandet 1908? → Vita nejlikor
 vara-0100 [Mors dag] Vilken söndag firas mors dag i Sverige? → Sista söndagen i maj
+* varc-0049 [Motboken] Vad kallades det svenska system där varje köpare av sprit hade en egen motbok? → Brattsystemet
+* varc-0050 [Motboken] I vilket nordiskt land fanns motboken kvar ända till 1969? → Finland
 var-0052 [Myndigheter] Vilket år inrättade riksdagen ämbetet justitieombudsman (JO)? → 1809
 var-0155 [Myndigheter] Vilket år infördes det som i dag kallas personnummer i Sverige? → 1947
 var-0166 [Myndigheter] I vilken stad ligger Sametingets huvudkansli? → Kiruna
+* varc-0092 [Myndigheter] Vad står förkortningen CSN för? → Centrala studiestödsnämnden
+* varc-0093 [Myndigheter] Vilken myndighet sköter folkbokföringen i Sverige sedan mantalsskrivningen avskaffades 1991? → Skatteverket
+* varc-0094 [Myndigheter] Vilken myndighet betalar ut barnbidrag och föräldrapenning i Sverige? → Försäkringskassan
 vara-0149 [Myndighetsfester] Vid vilken ålder når en judisk pojke sin religiösa myndighetsålder, bar mitzva? → 13 år
 vara-0150 [Myndighetsfester] Vid vilken ålder firar en judisk flicka sin bat mitzva? → 12 år
 varb-0087 [Mänskliga rättigheter] Vilket år antog FN den allmänna förklaringen om de mänskliga rättigheterna? → 1948
@@ -326,16 +582,30 @@ varb-0175 [Märkt vara] Vilken färg har ramen på de faropiktogram som enligt F
 varb-0211 [Märkt vara] Vad visar energimärkningen på till exempel en kyl eller en tvättmaskin? → Hur energikrävande varan är
 varb-0212 [Märkt vara] Vad syftar produktmärkningen Fairtrade till att förbättra? → Odlares och anställdas villkor i fattiga länder
 varb-0213 [Märkt vara] Vad är Blå Flagg, som kan hissas vid badplatser och småbåtshamnar? → En miljöutmärkelse
+* vard-0009 [Mästare i moll] Vilken italiensk tonsättare, som sades hålla både fredagar och talet 13 för otursamma, dog fredagen den 13 november 1868? → Gioachino Rossini
 varb-0195 [Månadens dagar] Hur många dagar har april? → 30
 varb-0226 [Månadens dagar] Hur många dagar har februari ett vanligt år, när det inte är skottår? → 28
 varb-0001 [Månadens namn] Efter vilken romersk kejsare har månaden augusti fått sitt namn? → Augustus
 varb-0002 [Månadens namn] Vad betyder namnet september egentligen, trots att det är årets nionde månad? → Den sjunde månaden
 varb-0003 [Månadens namn] Vilken månad var helgad åt romarnas krigsgud? → Mars
 varb-0004 [Månadens namn] Från vilken etruskisk gud kommer namnet februari? → Februus
+* vard-0198 [Månadens sten] Vad kallas ädelstenen som hör ihop med den månad då man är född? → Månadssten
+* vard-0199 [Månadens sten] Vilken röd ädelsten är månadssten för januari? → Granat
+* vard-0200 [Månadens sten] Vilken violett ädelsten är månadssten för februari? → Ametist
+* vard-0201 [Månadens sten] För vilken sommarmånad är den röda rubinen månadssten? → Juli
+* vard-0202 [Månadens sten] Vilken ädelsten är månadssten för september? → Safir
+* vard-0203 [Månadens sten] Vilken yrkesgrupp gjorde 1912 den lista över månadsstenar som i dag är mest använd? → Juvelerare
 sam-0105 [Mått och enheter] Vilka mått har ett A4-papper? → 210 mm × 297 mm
 vet-0068 [Måttenheter] Hur många kilometer är en svensk mil i dag? → 10
+* varc-0073 [Möbelhistoria] Från vilket språk kommer ordet soffa? → Arabiska
+* varc-0074 [Möbelhistoria] Vem har gett namn åt den låga soffan ottoman? → Osman I
+* varc-0232 [Möbler] Vad kallas en förvaringsmöbel som huvudsakligen består av utdragbara lådor? → Byrå
+* varc-0110 [Mössor och hattar] Vad har fedorahatten fått sitt namn efter? → En fransk teaterpjäs
+* varc-0240 [Mössor och hattar] Vad betyder namnet på den ryska pälsmössan usjanka ordagrant? → Öronlappsmössa
+* varc-0208 [Nappar] Vad kallas den napp som sitter på en nappflaska? → Dinapp
 var-0024 [Nationaldagen] Vilket datum är Sveriges nationaldag? → 6 juni
 var-0114 [Nationaldagen] Från och med vilket år är nationaldagen en helgdag i Sverige? → 2005
+* vard-0089 [Nattlig vandring] Vad ville den som gick årsgång på julnatten få veta? → Vad som skulle hända under året
 var-0025 [Nobelpriset] I vilken stad delas Nobels fredspris ut? → Oslo
 var-0050 [Nobelpriset] Vilket datum delas Nobelprisen ut varje år? → 10 december
 varb-0028 [Nollmeridianen] Vilket land avstod från att rösta när Greenwich valdes till nollmeridian 1884 och höll länge fast vid sin egen? → Frankrike
@@ -352,8 +622,12 @@ vara-0118 [Nordens midsommar] Vad kallas midsommar på finska? → Juhannus
 vara-0119 [Nordens midsommar] I vilka två länder är midsommardagen en helgdag? → Sverige och Finland
 var-0164 [Nordiska grannar] Vad heter Danmarks parlament? → Folketinget
 var-0165 [Nordiska grannar] Vilket land har Alltinget, världens äldsta existerande parlament? → Island
+* varc-0203 [Nordiska kyrkor] Vad heter Danmarks evangelisk-lutherska statskyrka? → Folkekirken
+* varc-0051 [Nordiska monopol] Vad heter Finlands statliga bolag med monopol på försäljning av starkare alkohol? → Alko
+* varc-0143 [Nordiska monopol] I vilket nordiskt land finns inget statligt alkoholmonopol, så att vanliga matbutiker säljer sprit? → Danmark
+* varc-0198 [Nordiska myndigheter] Vad heter Finlands socialförsäkringsmyndighet FPA på finska? → Kela
 vara-0039 [Nya seder] Under vilket årtionde började halloween på allvar lanseras i Sverige? → 1990-talet
-vara-0051 [Nyår] Vilken sång förknippas starkt med det skotska nyårsfirandet Hogmanay? → Auld Lang Syne
+vara-0051 [Nyår] Vilken sång förknippas starkt med det skotska nyårsfirandet? → Auld Lang Syne
 vara-0052 [Nyår] Vilken engelsk diktare skrev Nyårsklockan, som läses på Skansen strax före tolvslaget? → Alfred Tennyson
 vara-0236 [Nyår] Vad faller vid tolvslaget på Times Square i New York på nyårsafton? → En lysande boll
 vara-0237 [Nyår] Vilket år inleddes nyårsfirandet med fallande boll på Times Square? → 1907
@@ -361,7 +635,19 @@ varb-0127 [Nätet] Vad kallas ett sökord som föregås av tecknet # på sociala
 varb-0161 [Nätvett] Hur kan det uppfattas om man skriver ett inlägg på nätet med bara versaler? → Att man skriker
 var-0157 [Nödläge] Vilket nödnummer används i hela EU? → 112
 varb-0051 [Oljepriset] Ungefär hur många liter rymmer ett fat, en barrel, som oljepriset anges per? → 159 liter
+* vard-0010 [Olyckstal] I vilket land anses talet 17 vara ett otursnummer, med koppling till latinets VIXI, ”jag har levt”? → Italien
+* vard-0012 [Olyckstal] Vilket tal anses otursamt i Japan eftersom det låter som ordet för smärta? → 9
+* vard-0013 [Olyckstal] Vilket fyrsiffrigt tal anses otursamt i Kina eftersom det låter som talesättet ”nio dör, en överlever”? → 9413
+* varc-0212 [Omsorg] Vem organiserar i första hand hemtjänsten för äldre i Sverige? → Kommunerna
 vara-0214 [Ortodox jul] Vilket datum infaller juldagen enligt ortodox tradition i Ryssland? → 7 januari
+* vard-0006 [Otur i söder] Vilken veckodag är otursdag i spansktalande länder när den infaller den trettonde, i stället för fredagen? → Tisdagen
+* vard-0007 [Otur i söder] Vilken stad föll både tisdagen den 13 april 1204 och en tisdag 1453, något som stärkt grekernas tisdagsskrock? → Konstantinopel
+* vard-0001 [Otursdagen] Hur många gånger om året kan fredagen den trettonde som mest inträffa? → Tre gånger
+* vard-0002 [Otursdagen] Vad kallas rädslan för just fredagen den trettonde? → Paraskavedekatriafobi
+* vard-0003 [Otursdagen] Vilka handlar Thomas W. Lawsons roman Friday, the Thirteenth från 1907 om, som spred idén om otursdagen? → Börsmäklare på Wall Street
+* vard-0004 [Otursdagen] Under vilket århundrade kan föreställningen om fredagen den trettonde som olycksdag tidigast beläggas? → 1800-talet
+* vard-0222 [Otursåldern] Vilken av dessa artister räknas till 27 Club, de som dog vid 27 års ålder? → Janis Joplin
+* varc-0160 [Panta mera] Vilken känd sång är Returpacks reklamlåt Pantamera baserad på? → Guantanamera
 varb-0062 [Papper och format] Hur stor yta har ett pappersark i formatet A0? → En kvadratmeter
 varb-0063 [Papper och format] Vilket pappersformat används vanligen i USA och Kanada där andra länder använder A4? → Letter
 sam-0094 [Parlament] Vilket lands parlament heter Knesset? → Israel
@@ -374,27 +660,75 @@ varb-0145 [Parlament] Vilken ö har parlamentet Tynwald, som påstås ha funnits
 sam-0092 [Parlamentshus] Vad heter byggnaden i London där Storbritanniens parlament har sitt säte? → Westminsterpalatset
 sam-0093 [Parlamentshus] Vilket tyskt parlament sammanträder sedan 1999 i Riksdagshuset, Reichstag, i Berlin? → Förbundsdagen
 sam-0096 [Parlamentshus] Vad heter byggnaden i Washington där USA:s kongress sammanträder? → Kapitolium
+* vard-0136 [Partifärger] Vilken politisk rörelse är svart ensamt ofta en symbol för, medan rött och svart ihop är syndikalism? → Anarkism
+* vard-0137 [Partifärger] Vilken färg har de internationella piratpartierna valt? → Lila
 varb-0097 [Pengar och handel] Vilket handelsavtal från 1947 togs över av Världshandelsorganisationen WTO när den bildades 1995? → GATT
 varb-0098 [Pengar och handel] Vilken hjälpplan efter andra världskriget samordnade OEEC, föregångaren till OECD? → Marshallplanen
 varb-0099 [Pengar och handel] Vilket land ingick i gruppen 1997–2014, då G7 kallades G8? → Ryssland
 varb-0100 [Pengar och handel] I vilken stad har oljeexportländernas organisation Opec haft sitt högkvarter sedan 1965? → Wien
+* varc-0095 [Pension] Vilket land beslutade 1913, som först i världen, om en pensionsförsäkring för i stort sett hela befolkningen? → Sverige
+* varc-0237 [Pensionärer] Vad står förkortningen PRO för? → Pensionärernas riksorganisation
 vara-0060 [Persiskt nyår] Vid vilken tidpunkt infaller det persiska nyåret nouruz? → Vårdagjämningen
 vara-0061 [Persiskt nyår] Vad betyder ordet nouruz på persiska? → Ny dag
 vara-0062 [Persiskt nyår] På vilken bokstav ska de sju sakerna på det persiska nyårsbordet haft sin börja? → S
 vara-0063 [Persiskt nyår] Vad hoppar man över under den persiska eldfesten före nyår? → Små eldar
+* varc-0083 [Personnumret] Vad kallas det danska personnumret ofta, efter myndigheten som utfärdar det? → CPR-nummer
+* varc-0084 [Personnumret] Vad kallas personnumret i Norge? → Fødselsnummer
+* varc-0085 [Personnumret] Vilket tecken ersätter bindestrecket i ett svenskt personnummer det år man fyller 100? → Plustecken
+* varc-0086 [Personnumret] Vad visar den näst sista siffran i ett svenskt personnummer? → Juridiskt kön
 vara-0151 [Pesach] Vad påminner det osyrade brödet matza om vid sedermåltiden under pesach? → Att brödet inte hann jäsa
-vrl-0084 [Pilgrimsfärder] Vad kallas pilgrimsfärden till Mecka, som varje frisk vuxen muslim som har råd bör göra? → Hajj
+vrl-0084 [Pilgrimsfärder] Vad kallas den pilgrimsfärd som varje frisk vuxen muslim som har råd bör göra? → Hajj
+* varc-0220 [Plaggets ursprung] Från vilket språk kommer ordet sarong? → Malajiska
+* varc-0153 [Plånboken] Vad var plånboken ursprungligen, enligt ordets bakgrund? → En liten anteckningsbok
 sam-0016 [Polis utan gränser] I vilken stad har den internationella polisorganisationen Interpol sitt huvudkontor? → Lyon
+* varc-0010 [Posten] På vems initiativ grundades det svenska postverket 1636? → Axel Oxenstierna
+* varc-0099 [Posten på landet] Vilken posttjänst har ibland kallats rullande postkontor? → Lantbrevbäring
+* varc-0007 [Postnummer] Vilket år infördes postnummer i Sverige? → 1968
+* varc-0008 [Postnummer] Var ligger orten i regel, ju lägre det svenska postnumret är? → Längre söderut
+* varc-0009 [Postnummer] Vad står ZIP för i det amerikanska postnumret ZIP Code? → Zone Improvement Plan
+* varc-0188 [Postnummer] Vilket lands postnummer består av fyra siffror och två bokstäver, som i 8011 AG Zwolle? → Nederländerna
+* varc-0189 [Postnummer] Vilket land använder samma postnummersystem som Frankrike? → Monaco
+* varc-0018 [Posttermer] Vad innebär det att ett brev är adresserat poste restante? → Att det ska hämtas på postkontoret
 varb-0133 [Presidentvalet] Hur många elektorer har det amerikanska elektorskollegiet haft sedan valet 1968? → 538
 varb-0134 [Presidentvalet] Hur många gånger kan man sedan 1951 väljas till USA:s president? → Två
 varb-0135 [Presidentvalet] Vilket datum tillträder en nyvald amerikansk president sitt ämbete? → 20 januari
 varb-0136 [Presidentvalet] På vilken veckodag hålls presidentvalet i USA? → Tisdag
 varb-0222 [Presidentvalet] Hur lång är en amerikansk presidents mandatperiod? → Fyra år
+* vard-0019 [Prosit!] Vad betyder det latinska prosit, som man säger när någon nyser? → Må det gagna
+* vard-0020 [Prosit!] Vad ansågs förr ligga bakom en nysning, vilket fick folk att önska den som nös något gott? → Högre makter
+* varc-0159 [Prästkläder] Vad kallas i Sverige den prästrock som bärs av präster i Svenska kyrkan? → Kaftan
 vara-0037 [Pumpalyktor] Vad gjorde man ursprungligen halloweenlyktor av på Irland, innan pumpan tog över? → Rovor och kålrötter
 vara-0038 [Pumpalyktor] Vem bär enligt irländsk sägen den lykta som gett namn åt jack-o'-lantern? → En snål smed som lurat djävulen
 vara-0146 [Purim] Vad gör barnen när skurken Hamans namn läses upp under purim? → Skakar skallror och för oväsen
 vara-0147 [Purim] Vilken drottning står i centrum för den judiska högtiden purim? → Ester
+* varc-0032 [På fötterna] Vilket träslag används vanligtvis till träskor? → Al
+* varc-0033 [På fötterna] Vad görs sulan på en traditionell espadrill av? → Jute
+* varc-0145 [På fötterna] Vad är en galosch? → Ett skoöverdrag
+* varc-0146 [På fötterna] Vilka använde ursprungligen mockasiner? → Nordamerikas ursprungsbefolkning
+* varc-0147 [På fötterna] Vad gjordes skohorn av från början? → Djurhorn
+* varc-0155 [På fötterna] Från vilket land är den traditionella träskon helt i trä mest känd? → Nederländerna
+* varc-0180 [På huvudet] Vilket land förbjöd huvudbonaden fez år 1925? → Turkiet
+* varc-0056 [På kuvertet] Vad står förkortningen c/o för i en adress på ett brev? → Care of
+* varc-0062 [På kuvertet] Vilket kuvertformat är lagom stort för ett ovikt A4-ark? → C4
+* varc-0063 [På kuvertet] I vilket forntida land har man hittat det äldsta kända kuvertet, från omkring 2000 f.Kr.? → Babylonien
+* varc-0214 [På kuvertet] Vad kallas ett kuvert med en genomskinlig ruta där adressen syns? → Fönsterkuvert
+* vard-0060 [På lyckosam fot] Vilket djurs tass har burits som lyckobringande amulett? → Harens
+* vard-0061 [På lyckosam fot] Vad användes hartassar till i skolorna förr? → Att sudda tavlan med
 varb-0042 [På puben] Ungefär hur mycket rymmer en brittisk pint, som öl serveras i? → 0,57 liter
+* vard-0030 [På scenen] Vilken engelsk fras önskar man en skådespelare före föreställningen, eftersom ”lycka till” anses bringa otur? → Break a leg
+* vard-0032 [På scenen] Vid vilken sorts tävlingar var det enligt en artikel från 1921 otur att önska någon lycka till på väg dit? → Hästkapplöpningar
+* vard-0241 [På scenen] Vad är enligt svenskt teaterskrock bättre att ge en skådespelare än ett ”lycka till”? → En spark i baken
+* vard-0208 [På segerpallen] Vad är lagerkransen en symbol för sedan antiken? → Seger
+* varc-0039 [På toaletten] I vilket land användes papper för hygieniska ändamål redan mellan 500-talet och 900-talet? → Kina
+* varc-0040 [På toaletten] Vilken text stod förr tryckt på kanten av toalettpapper som köptes in till svenska statliga institutioner? → Tillhör Statsverket
+* varc-0151 [På toaletten] I vilket land fanns organisationen som tog initiativ till FN:s världstoalettdag? → Singapore
+* varc-0152 [På toaletten] Vilket varumärke har gett namn åt de japanska bidétoaletterna i allmänt tal? → Washlet
+* varc-0190 [På toaletten] Vad står WC för, som på skyltar till toaletter? → Water closet
+* varc-0213 [På toaletten] Vad använde många förr i stället för toalettpapper? → Sidor ur tidningar och kataloger
+* vard-0040 [På trottoaren] Vilken bokstav på brunnslock undviker många skrockfulla svenskar att kliva på? → A
+* vard-0041 [På trottoaren] Vad står K för på gatans brunnslock enligt skolbarnens skrock? → Kärlek
+* vard-0042 [På trottoaren] Vilken svensk film gav nytt liv åt skrocket om A-brunnar? → Fucking Åmål
+* vard-0055 [På tävlingsbanan] Vilken lyckosymbol har synts på Alfa Romeos tävlingsbilar sedan 1923? → Fyrklövern
 varb-0044 [På vågen] Ungefär hur många gram väger ett uns, engelska ounce? → 28 gram
 varb-0045 [På vågen] Ungefär hur många gram väger ett engelskt pund? → 454 gram
 varb-0046 [På vågen] Hur många uns går det på ett pund? → 16
@@ -408,7 +742,7 @@ vara-0075 [Påskkärringar] Vad överlämnar finskspråkiga barn traditionellt n
 vara-0257 [Påskkärringar] Vad klär sig barn i Sverige och Finland ut till vid påsk? → Påskkärringar
 vara-0076 [Påskveckan] Vad betyder skär i skärtorsdagen? → Ren
 vara-0077 [Påskveckan] Vad gjorde Jesus enligt traditionen på skärtorsdagen före måltiden? → Tvättade lärjungarnas fötter
-vara-0078 [Påskveckan] Vilket djur red Jesus på vid intåget i Jerusalem, som minns på palmsöndagen? → En åsna
+vara-0078 [Påskveckan] Vilket djur red Jesus på vid intåget i Jerusalem? → En åsna
 vara-0079 [Påskveckan] Vilken händelse minns kristna på långfredagen? → Jesu korsfästelse
 vara-0080 [Påskveckan] Vad symboliserar påskriset enligt en tolkning? → Palmbladen vid Jesu intåg i Jerusalem
 vara-0252 [Påskveckan] Vilken söndag inleder stilla veckan före påsk? → Palmsöndagen
@@ -417,19 +751,36 @@ varb-0107 [Regionala förbund] I vilken stad har Sydostasiatiska nationers förb
 varb-0185 [Regionala förbund] I vilken stad antogs 1996 den deklaration som bildade Arktiska rådet? → Ottawa
 varb-0186 [Regionala förbund] Efter vilken huvudstad är fördraget som grundade det sydamerikanska samarbetet Mercosur 1991 uppkallat? → Asunción
 varb-0242 [Regionala förbund] Vilket ord togs 1949 bort ur namnet på Samväldet för att visa att Storbritannien inte har någon särställning? → Brittiska
+* vard-0037 [Regnigt värre] Var sägs det betyda otur att fälla upp ett paraply? → Inomhus
 vrl-0161 [Religion i Indien] Vilken är den dominerande religionen i Indien? → Hinduism
+* varc-0067 [Rent och fint] Vilket ämne kokas fettet med när man tillverkar såpa, till skillnad från vanlig hård tvål? → Kaliumhydroxid
 varb-0018 [Revolutionens kalender] Hur många dagar hade veckan, dekaden, i den franska revolutionskalendern? → 10
 varb-0019 [Revolutionens kalender] Vilken kalender hade månader som brumaire, thermidor och germinal? → Franska revolutionskalendern
+* varc-0182 [Ridkläder] Vilken sport spelade britterna först i ridbyxorna jodhpurs? → Hästpolo
 varb-0128 [Ring och larma] Vilket nödnummer används i USA och Kanada? → 911
-varb-0129 [Ring och larma] Vilket nödnummer hade Sverige innan 112 infördes 1996? → 90 000
+varb-0129 [Ring och larma] Vilket nödnummer hade Sverige innan det nuvarande infördes 1996? → 90 000
 varb-0223 [Ring och larma] Vilket telefonnummer ringer man i Sverige för att kontakta polisen när det inte är akut? → 114 14
 varb-0224 [Ring och larma] Vilket nummer ringer man i Sverige för sjukvårdsrådgivning? → 1177
+* vard-0108 [Ringar på fingrar] Varför sattes ringen på vänstra ringfingret, enligt en gammal tro från Egypten? → En ven därifrån gick till hjärtat
+* vard-0110 [Ringar på fingrar] Vilket företag övertygade på 1900-talet amerikanerna om att förlovningsringen måste ha en diamant? → De Beers
+* vard-0111 [Ringar på fingrar] Vilken österrikisk ärkehertig förlovade sig 1477 med Maria av Burgund med en diamantring? → Maximilian
+* vard-0112 [Ringar på fingrar] Vad kallas en fingerring av guld eller platina som täcks av en rad lika stora diamanter? → Alliansring
 varb-0015 [Romersk tideräkning] Vilket år f.Kr. genomförde Julius Caesar sin kalenderreform? → 46 f.Kr.
+* varc-0088 [Romerska bad] Vad hette kallbadet i de romerska termerna? → Frigidarium
+* varc-0102 [Romerska kläder] Vilka fick inte bära toga i romarriket? → Icke-medborgare
+* varc-0172 [Romerska kläder] Vilket plagg bar romerska kvinnor efter hand i stället för toga? → Stola
 sam-0064 [Romerska siffror] Vilket tal står den romerska siffran D för? → 500
 varb-0120 [Romerska siffror] Vilket tal står den romerska siffran M för? → 1 000
+* vard-0150 [Romerska tecken] Vilka djurs flykt tolkade augurerna i antikens Rom för att få veta gudarnas vilja? → Fåglars
+* vard-0151 [Romerska tecken] Vilket organ hos offerdjuren studerade etruskiska teckentydare särskilt noga? → Levern
+* vard-0152 [Romerska tecken] Vilka fåglar ska tolv stycken ha flugit över platsen när Rom grundades, enligt sägnen? → Korpar
+* vard-0153 [Romerska tecken] Vilken romersk kung sägs ha köpt de sibyllinska böckerna av en spåkvinna? → Tarquinius Superbus
 vara-0241 [Rysk fastlag] Vad betyder namnet på den ryska festveckan maslenitsa? → Smörveckan
 vara-0009 [Rysk nyårsfest] Vad heter Farbror Frosts barnbarn, som följer honom när han delar ut nyårsklappar? → Snöflickan
 vara-0010 [Rysk nyårsfest] Vilken kväll delar Farbror Frost, Ded Moroz, traditionellt ut presenter i Ryssland? → Nyårsafton
+* vard-0005 [Räkna dagarna] På vilken veckodag måste en månad börja för att den ska innehålla en fredag den trettonde? → Söndag
+* vard-0047 [Räkna med otur] Vilken nordisk gud sägs som trettonde gäst ha gjort 13 till ett olyckstal? → Loke
+* vard-0051 [Räkna med otur] Vilket tal är den som lider av tetrafobi rädd för? → 4
 varb-0049 [Räkna stycken] Hur många stycken är ett bagardussin? → 13
 varb-0050 [Räkna stycken] Hur många stycken är en skock? → 60
 varb-0123 [Räkna stycken] Hur många stycken är ett dussin? → 12
@@ -437,60 +788,109 @@ sam-0106 [Räknemått] Hur många stycken är ett gross? → 144
 sam-0107 [Räknemått] Hur många stycken är ett tjog? → 20
 var-0139 [Röda dagar] Vilken veckodag infaller midsommarafton alltid? → Fredag
 var-0168 [Röda dagar] Vilken veckodag infaller alla helgons dag i Sverige? → Lördag
+* varc-0017 [Rörpost] I vilken stad togs världens första rörpostanläggning i bruk 1853? → London
+* varc-0185 [Rörpost] Var är rörpost fortfarande vanligt för att snabbt skicka till exempel prover? → På sjukhus
 varb-0192 [Rösta] I vilket av dessa länder är det plikt att rösta i allmänna val? → Australien
 varb-0193 [Rösta] I vilken månad hålls ordinarie riksdagsval i Sverige? → September
 varb-0220 [Rösta] Vad kallas en folkomröstning också, med ett latinskt ord? → Referendum
+* varc-0128 [Samisk tradition] Varför har en näbbsko en uppåtvikt näbb vid tån? → För att hålla fast skidan
+* varc-0161 [Samisk tradition] Vad bestod duken på en samisk klykstångskåta av förr? → Sammansydda renskinn
+* varc-0019 [Samlarglädje] Vad samlar en filatelist? → Frimärken
 vara-0243 [Scouter] Vilket helgon är scouternas skyddshelgon och firas den 23 april? → Sankt Göran
+* vard-0008 [Se upp!] Vilket nordiskt land har sedan 1995 en nationell olycksfallsdag som alltid infaller på en fredag den trettonde? → Finland
+* vard-0033 [Se upp!] Vad bör man enligt svenskt skrock aldrig lägga på bordet? → Nycklar
 varb-0030 [Sekund för sekund] Vad kallas den extra sekund som ibland skjuts in för att hålla klockan i takt med jordens rotation? → Skottsekund
 varb-0031 [Sekund för sekund] Hur många sekunder går det på ett dygn? → 86 400
-vara-0173 [Shoppingdagar] I vilken stad sägs namnet Black Friday ha uppstått, om trafiken dagen efter thanksgiving? → Philadelphia
+* varc-0061 [Semester] Hur många semesterdagar om året ger den svenska semesterlagen i grunden? → 25
+vara-0173 [Shoppingdagar] I vilken stad sägs namnet på dagen efter thanksgiving ha uppstått, på grund av trafiken? → Philadelphia
 vara-0253 [Shoppingdagar] Vad kallas dagen efter thanksgiving i USA, känd för sina reor? → Black Friday
+* vard-0238 [Sista natten som ogift] Vad kallas festen som väninnorna ordnar för en blivande brud? → Möhippa
+* vard-0239 [Sista natten som ogift] Vad kallas svensexor och möhippor i Finland, efter ett tyskt ord? → Polttare
 varb-0009 [Sju dagar] Vilken romersk kejsare slog år 321 fast att veckan skulle ha sju dagar uppkallade efter himlakropparna? → Konstantin den store
 varb-0010 [Sju dagar] Vilket land experimenterade 1929 med en vecka på bara fem dagar? → Sovjetunionen
 varb-0011 [Sju dagar] Vilken veckodag är veckans första enligt den internationella standarden från 1973? → Måndag
 varb-0241 [Sju dagar] Vilken veckodag räknas allmänt som veckans första i bland annat USA, Kanada och Japan? → Söndag
+* vard-0016 [Sjömansskrock] Vad var strängt förbjudet till sjöss enligt gammalt skrock, eftersom det sades frammana djävulen eller stormar? → Att vissla
+* vard-0017 [Sjömansskrock] Vilken veckodag gav det otur att avsegla på, enligt gammalt sjömansskrock? → Fredag
+* vard-0018 [Sjömansskrock] Vilken sjöfågel ansågs bära döda sjömäns själar och var därför skyddad från jakt? → Albatrossen
 vara-0129 [Skansen] Vilket år tog Skansen upp luciatraditionen i Bollnässtugan? → 1893
+* varc-0136 [Skatter] Vilket stort industriland har ingen mervärdesskatt, moms, på nationell nivå? → USA
+* varc-0200 [Skatter] Vilket år deklarerade svenskarna sin inkomst för första gången? → 1903
 varb-0061 [Skoaffären] Vad kallas enheten på två tredjedels centimeter som europeiska skostorlekar anges i? → Paris point
+* varc-0183 [Skohistoria] Från vilken bergskedja härstammar espadrillerna ursprungligen? → Pyrenéerna
+* varc-0215 [Skomode] Vad är enligt en vanlig definition ett säkert tecken på att ett skodon är en sandal? → Man ser tårna
+* varc-0169 [Skor] Från vilket språk kommer ordet pjäxa? → Finska
+* varc-0224 [Skor] Vilket djurs skinn är ett typiskt material i traditionella mockasiner? → Hjort
+* varc-0250 [Skor i vardagen] Vad kallas gymnastikskor ofta i dagligt tal? → Gympadojor
+* varc-0030 [Skotskt] Vad kallas den lilla väska som bärs framtill på en skotsk kilt? → Sporran
+* varc-0221 [Skotskt] Ungefär hur mycket tyg går det åt till en kilt? → Cirka 7 meter
 vara-0050 [Skottland] Vad heter Skottlands firande av nyårsafton? → Hogmanay
 vara-0178 [Skottland] Vilken gren är den mest kända i de skotska Highland games? → Stockstötning
 var-0136 [Skottår] I vilken månad läggs skottdagen in? → Februari
 var-0137 [Skottår] Vilket datum räknades som skottdag i Sverige fram till och med 1996? → 24 februari
+* vard-0154 [Skydda huset] Vilket tecken ristades över dörrar i Uppland för att hålla trollen ute? → Ett kors
+* vard-0067 [Skyddande hand] Vad betyder khamsa, det arabiska namnet på amuletten Fatimas hand? → Fem
+* vard-0068 [Skyddande hand] Vad kallas amuletten Fatimas hand bland judar? → Mirjams hand
+* vard-0069 [Skyddande hand] Vad är ofta avbildat mitt i handflatan på amuletten Fatimas hand? → Ett öga
+* vard-0070 [Skyddande hand] Vem var pappa till den Fatima som gett namn åt amuletten Fatimas hand? → Muhammed
 varb-0072 [Skyltar och tecken] Vilken färg har skyltar för nödutgång oftast i Europa? → Grön
 varb-0073 [Skyltar och tecken] Hur många uddar har Star of Life, den blå stjärnan på många ambulanser? → Sex
 varb-0248 [Skyltar och tecken] Vilken symbol finns i mitten av Star of Life, den blå stjärnan som märker ambulanssjukvård? → Asklepiosstaven
 varb-0121 [Skärmar och mått] Vilken längdenhet anges tv-apparaters och mobiltelefoners skärmstorlek ofta i? → Tum
+* varc-0179 [Slipsens historia] Under vilket krig föddes kravatten, enligt traditionen? → Trettioåriga kriget
+* vard-0117 [Smekmånad] Vilket bröd åt nygifta danskar i stället för rågbröd under sina ”hvedebrødsdage”? → Vetebröd
+* varc-0131 [Små barn] Vad står förkortningen BVC för? → Barnavårdscentral
+* varc-0132 [Sommarstugan] Vad är en rysk datja? → En sommarbostad
+* varc-0174 [Sommarstugan] I vilket land blev det ryska ordet datja ett vanligt lånord, medan det var okänt i grannlandet? → Östtyskland
 varb-0023 [Sommartid] I vilket land bodde George Vernon Hudson när han 1895 föreslog modern sommartid? → Nya Zeeland
 varb-0024 [Sommartid] Vilken amerikan anförs ofta anekdotiskt som sommartidens upphovsman, efter ett förslag i Paris 1784? → Benjamin Franklin
 varb-0025 [Sommartid] Under vilket krig infördes officiell sommartid för första gången? → Första världskriget
 varb-0026 [Sommartid] Vilket år infördes sommartid i Sverige igen efter det impopulära försöket 1916? → 1980
 varb-0200 [Sommartid] Vilken engelsk minnesramsa används i USA för hur klockan ställs om vår och höst? → Spring forward, fall back
 varb-0228 [Sommartid] Hur mycket skiljer sommartiden från normaltiden? → En timme
+* vard-0071 [Sov gott] Från vilket nordamerikanskt folk kommer drömfångaren ursprungligen? → Ojibwa
 vara-0215 [Spansk jul] Vem kommer enligt sägen med de flesta julklapparna till spanska barn den 6 januari? → De tre vise männen
 vara-0216 [Spansk jul] Vad får olydiga barn i Spanien enligt traditionen i stället för julklappar? → Kol
 vara-0217 [Spansk jul] Vilken spansk dag den 28 december påminner om första april, då man lurar varandra? → Värnlösa barns dag
 vara-0090 [Spanska fester] Vad kastar deltagarna på varandra under festivalen Tomatina i Buñol? → Tomater
 vara-0091 [Spanska fester] I vilken stad springer folk framför tjurar under San Fermín-festivalen? → Pamplona
 vara-0092 [Spanska fester] Vad bränns upp natten mellan 19 och 20 mars under festen Las Fallas i Valencia? → Stora figurer av papier-maché
+* varc-0217 [Speglar] I vilken stad började man 1507 tillverka glasspeglar belagda med tenn och kvicksilver? → Venedig
+* varc-0248 [Speglar] Vad speglade man sig i innan glasspeglarna kom? → En bit svart vulkaniskt glas
 varb-0216 [Statsskick] Vad kallas ett statsskick där statschefen är en monark, till exempel en kung? → Monarki
 varb-0217 [Statsskick] Från vilket latinskt uttryck, ungefär 'allmän sak', kommer ordet republik? → Res publica
 varb-0218 [Statsskick] Vad kallas en regering som saknar egen majoritet i parlamentet? → Minoritetsregering
 varb-0219 [Statsskick] Vad kallas verktyget som en folkvald församling kan använda för att avsätta en regering eller en minister? → Misstroendeförklaring
 varb-0146 [Statsöverhuvuden] Vilket lands regeringschef kallas Taoiseach? → Irlands
-varb-0147 [Statsöverhuvuden] Hur många ledamöter har Schweiz regering, förbundsrådet? → Sju
+varb-0147 [Statsöverhuvuden] Hur många ledamöter har förbundsrådet, regeringen i Bern? → Sju
 varb-0148 [Statsöverhuvuden] Hur många personer delar på ämbetet som statschef i San Marino? → Två
 varb-0149 [Statsöverhuvuden] Vilken spansk biskop fick på 800-talet makten över Andorra, som han senare fick dela med en fransk greve? → Biskopen av Urgell
 varb-0243 [Statsöverhuvuden] I vilket land består förbundsförsamlingen av Nationalrådet och Ständerrådet? → Schweiz
+* varc-0034 [Stickat] Vad påminner de enstaka maskorna i den norska lusekoftans mönster om? → Små löss
+* varc-0168 [Stickat] Vad blandades ullen ursprungligen med i raggsockor, vilket gett dem deras namn? → Gethår
+* varc-0249 [Stickat] Vad blev polotröjan på 1920-talet, för den som ville vara formell utan slips? → En antislipströja
 varb-0067 [Stickkontakter] I vilket land används stickkontakten typ G med tre platta stift? → Storbritannien
 varb-0068 [Stickkontakter] Vad kallas den jordade stickkontakten med två runda stift som används i Sverige och Tyskland? → Schukokontakt
+* varc-0112 [Strumpor] I vilken enhet anges hur tunna nylonstrumpbyxor är? → Denier
+* varc-0150 [Strykjärnet] Vad kallas den äldsta sortens strykjärn, en järnklump med handtag som värmdes i elden? → Pressjärn
+* varc-0036 [Studentmössan] Vilken färg har fodret i den traditionella Lundamodellen av studentmössan? → Vinrött
 vara-0190 [Studenttraditioner] Var i Uppsala tar studenterna på sig mössorna på valborgsmässoafton klockan 15? → Carolinabacken
 sam-0012 [Svart guld] I vilken stad bildades oljeexportörernas organisation Opec 1960? → Bagdad
+* vard-0043 [Svart på vitt] Hur många gånger ska man enligt skrock spotta när en svart katt har korsat ens väg? → Tre
+* vard-0045 [Svart på vitt] Vilken engelsk kung ska ha sagt att hans tur var slut när hans svarta katt hade dött? → Karl I
+* vard-0046 [Svart på vitt] I vilket av dessa länder har svarta katter av tradition ansetts ge tur? → Storbritannien
+* vard-0090 [Svensexa] Vad syftar ”sexa” på i ordet svensexa? → En måltid klockan sex
 vara-0030 [Svensk jul] Vilken svensk stad är känd för sin jättelika julbock av halm, som ofta bränns ned? → Gävle
 vara-0031 [Svensk jul] Vad betyder det finska ordet joulupukki ordagrant? → Julbock
 vara-0228 [Svensk jul] Vad doppar man brödet i när man äter dopp i grytan? → Skinkspad
 vara-0229 [Svensk jul] Vilken dag kulminerar julfirandet i Sverige, till skillnad från i USA? → Julafton
+* varc-0080 [Svensk vardag] Vilken veckodag kallas lillördag? → Onsdag
+* varc-0081 [Svensk vardag] Vilken klämdag återkommer i Sverige varje år? → Fredagen efter Kristi himmelsfärdsdag
+* varc-0230 [Svenska frimärken] Vilken byggnad var motivet på det första svenska frimärket med en vy, 1903? → Posthuset
 vara-0245 [Svenska temadagar] Vilken kungs dödsdag minns man på Gustav Adolfsdagen den 6 november? → Gustav II Adolf
 spr-0061 [Svenska traditioner] På vilken helgdag har man i synnerhet firat gökotta? → Kristi himmelsfärdsdag
 var-0104 [Svenska traditioner] Vilken gammal helgdag har i folkmun blivit våffeldagen? → Vårfrudagen
+* varc-0115 [Sybehör] Vad kallas ett vikt pappersark som synålar förvaras i? → Nålbrev
 varb-0074 [Symbolernas värld] Vilka två bokstäver i semaforalfabetet bildar den kända fredssymbolen? → N och D
 varb-0075 [Symbolernas värld] Vilken brittisk organisation använde i slutet av 1950-talet det märke som sedan blivit en allmän fredssymbol? → Campaign for Nuclear Disarmament
 varb-0076 [Symbolernas värld] Vad kallas piratflaggan med dödskalle? → Jolly Roger
@@ -498,14 +898,35 @@ varb-0077 [Symbolernas värld] Vilket gammalt musikinstrument är symbol för po
 varb-0231 [Symbolernas värld] Vad är hjärtsymbolen ♥ oftast en symbol för? → Kärlek
 varb-0232 [Symbolernas värld] Vad betecknar en olivkvist i heraldiken? → Fred
 vara-0068 [Syskonfest] Vad knyter en syster kring sin brors handled under den hinduiska högtiden raksha bandhan? → En helig tråd
+* varc-0048 [Systembolaget] Under vilka år höll Systembolaget stängt även på lördagar? → 1982–2000
+* varc-0148 [Systembolaget] Vilket år började Systembolaget införa självbetjäningsbutiker? → 1991
+* vard-0216 [Säg det med blommor] Vad uttrycker man av tradition genom att ge någon en röd ros? → Kärlek
+* vard-0217 [Säg det med blommor] Vad kallas det symbolspråk där buketter bär hemliga budskap, omtyckt på 1800-talet? → Blomsterspråk
+* vard-0218 [Säg det med blommor] Vilken blomma hängde romarna över dörren när ett möte var hemligt? → En ros
 varb-0083 [Säkerhetsrådet] Hur många stater ingår sammanlagt i FN:s säkerhetsråd? → 15
 varb-0084 [Säkerhetsrådet] Hur långa mandatperioder har de icke-permanenta medlemmarna i FN:s säkerhetsråd? → Två år
 varb-0177 [Säkerhetsrådet] Vilket av dessa länder är permanent medlem i FN:s säkerhetsråd? → Frankrike
 varb-0238 [Säkerhetsrådet] Vad betyder det latinska ordet veto? → Jag förbjuder
+* varc-0029 [Sängdags] Från vilket språk härstammar ordet pyjamas ytterst? → Persiska
+* varc-0216 [Sängdags] Vad kallas en pyjamas i ett enda stycke? → Onepiece
+* vard-0027 [Ta i trä] Vilka tal räknar danskar traditionellt upp när de knackar under bordet för att inte utmana ödet? → 7, 9, 13
+* vard-0028 [Ta i trä] Vad tar man i, i stället för trä, i Italien för att avvärja otur? → Järn
+* vard-0029 [Ta i trä] Från vilken sorts lek kan det moderna bruket att ta i trä komma, enligt folkloristen Steve Roud? → En kullek
+* vard-0044 [Ta i trä] Vilken krydda nämner svenskar gärna när de tar i trä? → Peppar
+* vard-0174 [Tankeläsaren] Vad kallas tekniken att avlocka en person information och låtsas att man är synsk? → Cold reading
+* vard-0126 [Tappade tänder] Vilket djur hämtar tappade mjölktänder i de länder som inte har någon tandfe? → En mus
 varb-0207 [Tecken och symboler] Vad kallas tecknet §, som används för att märka avsnitt i lagtext? → Paragraftecken
 varb-0208 [Tecken och symboler] Vad betyder symbolen ®, ett inringat R, efter ett namn? → Registrerat varumärke
 varb-0209 [Tecken och symboler] Vad står ett upphöjt TM efter ett namn eller en logotyp för? → Trade Mark, varumärke
 varb-0210 [Tecken och symboler] Vilket tecken kallas på svenska bland annat brädgård? → #
+* vard-0204 [Tecken och symboler] Vad har fredsduvan i näbben? → En olivkvist
+* vard-0205 [Tecken och symboler] Vad varnar en dödskalle för när den sitter på en flaska? → Gift
+* vard-0206 [Tecken och symboler] Vilken form hade det utsågade hålet i dörren på gamla utedass ofta? → Ett hjärta
+* vard-0207 [Tecken och symboler] Vad ska den isländska trollstaven Vegvísir hjälpa sin bärare med? → Att hitta hem
+* vard-0209 [Tecken och symboler] Vilken guds hammare bar vikingatidens människor som hängsmycke? → Tors
+* vard-0210 [Tecken och symboler] Vilket slags djur föreställde de skarabéer som egyptierna bar som amuletter? → En skalbagge
+* varc-0241 [Telegram] Hur betalade man för ett telegram? → Per ord
+* varc-0242 [Telegram] Vad betyder ordet telegram, från grekiskan? → Fjärran skrift
 vara-0174 [Temadagar] Vilket datum arrangeras musikfesten Fête de la Musique? → 21 juni
 vara-0175 [Temadagar] Vilket år firades Jordens dag, Earth Day, för första gången? → 1970
 vara-0256 [Temadagar] Vilket datum firas Jordens dag, Earth Day? → 22 april
@@ -524,8 +945,11 @@ vrl-0083 [Tideräkningar] Vilket år räknas den islamiska tideräkningen från?
 varb-0166 [Tidszoner] Över hur många tidszoner sträcker sig Ryssland? → Elva
 varb-0240 [Tidszoner] Vilket av dessa länder har en tid som avviker en halvtimme från de vanliga hela timmarna mot UTC? → Iran
 varb-0245 [Tidszoner] Vilken tid har Island valt att använda som normaltid sedan 1968? → UTC
+* vard-0048 [Till bords] Vem brukar pekas ut som den trettonde personen vid Jesu sista måltid? → Judas Iskariot
 sam-0108 [Till sjöss] Hur många meter är en internationell sjömil? → 1 852
 varb-0048 [Till sjöss] Vilken hastighet är en knop? → En sjömil i timmen
+* vard-0082 [Till sjöss] Vilken fågel tatuerade sjömän av tradition in som symbol för säker hemkomst? → Svala
+* vard-0083 [Till sjöss] Hur många sjömil skulle en sjöman enligt traditionen segla för att få tatuera in sin första svala? → 5 000
 varb-0159 [Tilltal och hälsning] Vad kallas den traditionella hälsningsgesten där kvinnor och flickor böjer på knäna? → Nigning
 varb-0163 [Tilltal och hälsning] Vem förknippas mest med du-reformen, sedan han 1967 meddelade att han tänkte säga du till alla? → Bror Rexed
 varb-0165 [Tilltal och hälsning] Vilken hälsningsgest, där man böjer överkroppen, är vanlig bland både män och kvinnor i många östasiatiska kulturer? → Bugning
@@ -540,24 +964,53 @@ varb-0205 [Trafikskyltar] Vilken färg har påbudsmärken i nästan hela Europa?
 varb-0236 [Trafikskyltar] För vilket stort djur finns varningsskyltar i bland annat Sverige, Finland, Norge, Estland och Ryssland? → Älg
 vara-0016 [Trettondagen] Vad betyder namnet epifania, som trettondedag jul också kallas? → Uppenbarelse
 vara-0247 [Trettondagen] Vilket datum är trettondedag jul? → 6 januari
+* vard-0212 [Trolsk rot] Vad sades alrunans rot göra när man drog upp den ur marken? → Skrika
+* vard-0213 [Trolsk rot] Vilket djur skulle man enligt folktron låta dra upp den farliga alrunan? → En hund
 varb-0037 [Tum och fot] Hur lång är en engelsk fot enligt dagens internationella definition? → 30,48 cm
 varb-0038 [Tum och fot] Hur många engelska fot går det på en yard? → Tre
 varb-0039 [Tum och fot] Vilken engelsk kung sägs ha bestämt att en yard var avståndet från hans nästipp till tummen? → Henrik I
 varb-0201 [Tum och fot] Hur många tum går det på en engelsk fot? → 12
 varb-0230 [Tum och fot] Ungefär hur lång är en yard? → 91 cm
+* varc-0204 [Tvätt förr] Vad användes ett klappträ till förr? → Att banka tvätten
+* varc-0207 [Tvätt förr] Vilket ålderdomligt ord för tvätt syftar särskilt på tvätt av sängkläder i uppvärmt vatten? → Byk
+* varc-0066 [Tvättbrädan] Inom vilka musikstilar har tvättbrädan använts som slagverk? → Jazz, blues och skiffle
+* varc-0064 [Tvättdags] Vad tvättar man kläderna i vid kemtvätt, i stället för vatten? → Organiskt lösningsmedel
+* varc-0065 [Tvättdags] Vilket ämne används bland annat i kemtvätterier för att tvätta kläder? → Perkloretylen
+* varc-0133 [Tvättdags] Vad kallas en allmän tvättinrättning med självbetjäning, ofta med myntinkast? → Tvättomat
 varb-0080 [Tvättlappen] Vilken högsta temperatur tillåter tvättsymbolen för strykning med hög temperatur? → 200 °C
+* varc-0121 [Tvättmaskinen] Vilken symbol brukar märka facket för sköljmedel i en tvättmaskin? → En blomma
+* varc-0068 [Tvättmedel] Vilket tvättmedel marknadsförde tyska Henkel för första gången 1907? → Persil
 varb-0169 [Typografi] Vilken måttenhet anger man bokstävers storlek i inom typografin? → Punkt
 vara-0220 [Tysk jul] Vad ställer tyska barn fram kvällen innan Sankt Nikolaus kommer? → En sko eller stövel
 vara-0221 [Tysk jul] Vilken stekt fågel är tyskarnas favorit på juldagen? → Gås
+* vard-0233 [Tyst i skogen] Vilken fågels läte ansågs så olycksbådande att barn inte fick härma det? → Berguvens
+* vard-0123 [Tårtan] Vad staplades på hög på romerska bröllop, långt före bröllopstårtan? → Brödkakor
+* vard-0121 [Under slöjan] Vad skulle slöjan skydda bruden mot i antikens Rom? → Onda andar
+* vard-0122 [Under slöjan] Vad hette romarnas stora brudslöja, som är föregångare till dagens? → Flammeum
+* vard-0188 [Ur almanackan] Vilket namn ströks ur den svenska almanackan 1905, efter unionsupplösningen? → Nore
+* vard-0189 [Ur almanackan] Vilket namn fick komma in i almanackan 1907 för att hedra en nyfödd prinsessa? → Astrid
+* vard-0190 [Ur almanackan] Vad såg den tidiga kristna kyrkan som en hednisk sed och ville ersätta med namnsdagar? → Födelsedagsfirande
+* vard-0191 [Ur almanackan] Vilka firades från början på de dagar som blev våra namnsdagar? → Helgon
+* vard-0192 [Ur almanackan] Vilka förutsägelser fick stå kvar när spådomar förbjöds i svenska almanackor 1707? → Väderprognoser
 var-0128 [Ute i naturen] Vad kallas rätten för alla att färdas över privat mark i naturen? → Allemansrätten
+* varc-0219 [Utsmyckning] Vad symboliserar bindin, den färgade pricken i pannan, bland annat? → Det tredje ögat
+* vard-0169 [Vad finns där nere?] Vad letar man oftast efter med en slagruta? → Vatten
+* vard-0170 [Vad finns där nere?] Var letade adelsmannen Christer Horn 1595 efter skatter med slagruta? → I Vadstena kloster
+* vard-0173 [Vad säger handstilen?] Vad tolkar en grafolog för att beskriva din personlighet? → Din handstil
+* vard-0232 [Vad säger stjärnorna?] I vilken forntida kultur har astrologin sina rötter? → Den babyloniska
 var-0129 [Val och demokrati] Hur många procent av rösterna i hela landet måste ett parti normalt få för att komma in i riksdagen? → 4 procent
 vara-0123 [Valborg] Vilket tyskt helgon har gett namn åt valborgsmässoafton? → Walpurgis
 vara-0124 [Valborg] Till vilket berg red häxorna på valborgsnatten enligt tysk folktro? → Brocken
-vara-0125 [Valborg] Vad dricker många finländare traditionellt till valborg, vappen? → Mjöd
+vara-0125 [Valborg] Vad dricker många finländare traditionellt på valborgsmässoafton? → Mjöd
 vara-0233 [Valborg] Vad tänder man traditionellt på valborgsmässoafton i Sverige och Finland? → Bål
 vara-0258 [Valborg] Vilket datum infaller valborgsmässoafton? → 30 april
 vara-0069 [Vallfärder] Vilken vallfärd räknas som världens största och hålls fyra gånger på tolv år i Indien? → Kumbh Mela
+* varc-0114 [Vantar] Vad kallas vantar med fem fingrar men öppna fingertoppar? → Torgvantar
+* varc-0167 [Vantar] Vem stickade den första lovikkavanten 1892? → Erika Aittamaa
 vet-0159 [Varmt och kallt] Vilken temperaturskala utvecklades ur en skala av den danske astronomen Ole Rømer? → Fahrenheit
+* vard-0219 [Vart fjärde år] Vad fick kvinnor enligt en gammal tradition göra just på skottdagen? → Fria till män
+* vard-0220 [Vart fjärde år] Vad skulle en brittisk man ge en kvinna vars frieri han avböjde under ett skottår? → Handskar
+* varc-0046 [Varumärken i vardagen] Vilket varumärke har gett bomullspinnar det svenska vardagsnamnet tops? → Topz
 varb-0005 [Veckans dagar] Vilken veckodag är i Norden uppkallad efter åskguden Tor? → Torsdag
 varb-0006 [Veckans dagar] Vilken romersk gudinna har gett fredagen dess namn på bland annat franska och spanska? → Venus
 varb-0007 [Veckans dagar] Efter vilken romersk gud har engelskans Saturday, lördag, fått sitt namn? → Saturnus
@@ -565,35 +1018,79 @@ varb-0008 [Veckans dagar] Efter vilken himlakropp är måndagen uppkallad? → M
 varb-0196 [Veckans dagar] Vilken veckodag är i Norden uppkallad efter solen? → Söndag
 varb-0152 [Vid bordet] På vilken sida om tallriken placeras gaffeln vid en vanlig västerländsk dukning? → Vänster
 varb-0153 [Vid bordet] I vilket av dessa länder placeras gaffeln till höger om tallriken vid formella dukningar? → Turkiet
+* varc-0069 [Vid bordet] I vilket land görs ätpinnar av tradition av metall? → Korea
+* varc-0247 [Vid bordet] Vad heter ätpinnar på japanska? → Hashi
+* vard-0124 [Vid dopfunten] Vad symboliserar den vita färgen på en dopklänning? → Renhet
+* vard-0125 [Vid dopfunten] Vad trodde man förr kunde föras över från faddern till det döpta barnet? → Fadderns egenskaper
+* vard-0249 [Vid dopfunten] Vad ingick från början i att vara fadder, om barnets föräldrar dog? → Att bli adoptivförälder
+* vard-0035 [Vid middagsbordet] Vad ska man enligt skrock göra om man har spillt salt? → Kasta lite salt över vänster axel
 varb-0043 [Vid pumpen] Ungefär hur många liter rymmer en amerikansk gallon? → 3,8 liter
 varb-0247 [Vid pumpen] Hur många quarts går det på en gallon? → Fyra
 varb-0160 [Vidskepelse] Vilket tal undviks ofta i Kina, Japan och Korea eftersom det låter som ordet för död? → Fyra
+* vard-0026 [Vidskepelse] Vilken svensk förening delar ut den negativa utmärkelsen Årets förvillare? → Vetenskap och Folkbildning
+* varc-0070 [Vila i trädgården] Var har hängmattan sitt ursprung? → I Centralamerika
+* varc-0122 [Vilda västerns post] Vad gjorde ponnyposten Pony Express överflödig efter bara 18 månader, 1861? → Telegrafen
+* varc-0123 [Vilda västerns post] Mellan vilka två delstater red ryttarna i Pony Express? → Missouri och Kalifornien
+* vard-0015 [Vilddjurets tal] Vilket tal kallas vilddjurets tal i Uppenbarelseboken? → 666
+* vard-0075 [Vinkar och ler] Vilket djur är lyckobringaren maneki-neko, som vinkar i många asiatiska butiker? → En katt
+* vard-0076 [Vinkar och ler] Vem ska maneki-neko kalla till sig när hon har vänster tass höjd? → Kunder
+* vard-0077 [Vinkar och ler] Vad brukar den japanska lyckobringaren maneki-neko hålla i? → Ett guldmynt
+* vard-0240 [Vinkar och ler] Vad ska en guldfärgad maneki-neko locka till sig? → Pengar
 vara-0028 [Vinterdrycker] Vad kallas det varma kryddade vinet glögg i tysktalande länder? → Glühwein
 vara-0029 [Vinterdrycker] Från vilket äldre verb kommer ordet glögg? → Glödga
+* varc-0233 [Vuxenstudier] Vad står förkortningen SFI för? → Svenska för invandrare
+* varc-0234 [Vuxenstudier] Vad kallas den kommunala vuxenutbildningen i Sverige i dagligt tal? → Komvux
+* varc-0076 [Väckarklockan] Vilka använde den äldsta bevarade mekaniska väckarklockan, från 1400-talet? → Munkar
 vara-0171 [Väderspådomar] Vilket djur ska förutsäga vårens ankomst på Groundhog Day den 2 februari? → Ett murmeldjur
 vara-0172 [Väderspådomar] Hur länge till varar vintern om djuret ser sin skugga på Groundhog Day? → Sex veckor
+* vard-0248 [Vägen fram] Vilka folktroväsen har man ibland tagit hänsyn till när vägar har byggts på Island? → Alverna
 varb-0069 [Vägmärken] I vilket land har stoppskylten formen av en röd triangel i stället för en åttahörning? → Japan
-varb-0070 [Vägmärken] I vilket europeiskt land är varningsmärkena inte triangelformade med röd ram? → Irland
+varb-0070 [Vägmärken] I vilket europeiskt land skiljer sig varningsmärkena från de flesta andra länders? → Irland
 varb-0171 [Vägmärken] Vilken form har varningsmärken i nästan hela Europa? → Triangel
-sam-0011 [Världens hälsa] I vilken stad har Världshälsoorganisationen WHO sitt huvudkontor? → Genève
+* varc-0055 [Välfärd] Vilket par drev på för barnbidrag i boken Kris i befolkningsfrågan från 1934? → Alva och Gunnar Myrdal
+* varc-0016 [Välgörenhet] Från vilket land kom idén till de välgörenhetsmärken mot tuberkulos som började säljas i Sverige 1904? → Danmark
+* vard-0049 [Välkommen ombord] Vilket nummer hoppas ofta över när flygplanens sätesrader numreras? → 13
+* vard-0050 [Välkommen ombord] Vilket flygbolag ändrade 2007 sin logotyp efter klagomål på att den hade 13 punkter? → Brussels Airlines
+* varc-0235 [Väntar barn] Vad står förkortningen MVC för? → Mödravårdscentral
+sam-0011 [Världens hälsa] I vilken stad har FN:s hälsoorgan sitt huvudkontor? → Genève
 varb-0016 [Världens kalendrar] Från vilken händelse räknar den judiska kalendern sina år? → Världens skapelse
 varb-0017 [Världens kalendrar] Hur många månader har ett år i den etiopiska kalendern? → 13
 varb-0197 [Världens kalendrar] Vilket land har Sakakalendern som ett av sina två officiella kalendersystem? → Indien
 varb-0198 [Världens kalendrar] Vilket år i den thailändska solkalendern motsvarar det gregorianska året 2025? → 2568
+* varc-0014 [Världens post] Vilket är Världspostföreningens officiella språk? → Franska
+* varc-0015 [Världens post] Vilket år grundades Världspostföreningen, UPU? → 1874
 varb-0108 [Världens samarbeten] Vilket land lämnade Samväldet 1949 när det blev republik? → Irland
 varb-0109 [Världens samarbeten] I vilken schweizisk stad har Världspostföreningen sitt säte? → Bern
 varb-0110 [Världens samarbeten] Vilken nuvarande FN-organisation bildades redan 1865 som International Telegraph Union? → Internationella teleunionen
 sam-0130 [Världspolitik] Hur många röster har varje medlemsland i FN:s generalförsamling? → En
 var-0170 [Världspolitik] I vilken stad ligger FN:s högkvarter? → New York
 varb-0032 [Världstid] Vilken bokstav betecknar tidszonen kring Greenwich, ofta bokstaverad Zulu? → Z
+* vard-0214 [Vårens första] Vad skulle man få äta mycket av om årets första fjäril var gul? → Smör
+* vard-0215 [Vårens första] Vad varslade det om i svensk folktro om årets första fjäril var svart? → Sorg
+* vard-0086 [Vårtecken] Från vilket väderstreck hörs göken när den enligt ramsan är ”bästergök”? → Väster
+* vard-0087 [Vårtecken] Vad förebådade det enligt den svenska ramsan att höra göken i söder? → Död
 vet-0129 [Ytor och mått] Hur många kvadratmeter är en hektar? → 10 000
 vet-0130 [Ytor och mått] Hur många millimeter är en engelsk tum, inch? → 25,4
 varb-0202 [Ytor och volymer] Hur många kvadratmeter är en ar? → 100
 varb-0203 [Ytor och volymer] Hur många liter är en hektoliter? → 100
+* varc-0106 [Ytterkläder] I vilket land ligger orten som gett namn åt ytterrocken duffel? → Belgien
+* varc-0177 [Ytterkläder] Vad är de koniska knapparna på en klassisk duffel gjorda av? → Horn
+* varc-0225 [Ytterkläder] Vilket folk bar ursprungligen den kapuschongförsedda manteln burnus? → Berberna
 varb-0170 [Ädelmetaller] Vad garanterar en kontrollstämpel i ett föremål av guld eller silver? → Metallens finhalt
 varb-0064 [Ädelstenar] Hur mycket väger en karat, carat, när man väger diamanter? → 0,2 gram
 vara-0073 [Äggfärgning] Vilken färg får ett ägg som kokas tillsammans med lökskal? → Gulaktig
 vara-0239 [Äggfärgning] Vilket land har det dekorerade påskägget pysanka? → Ukraina
 vara-0240 [Äggfärgning] Vad använder man för att göra mönster på ukrainska påskägg, pysanky? → Smält bivax
+* vard-0224 [Åttaarmad expert] Vilket djur blev berömt för att tippa rätt i Tysklands matcher under fotbolls-VM 2010? → En bläckfisk
+* vard-0038 [Åttabent otur] Vilket väder sägs komma om man råkar döda en spindel? → Regn
 vrl-0023 [Öar i Asien] Vilken religion har majoriteten av invånarna på Bali, till skillnad från Indonesien i övrigt? → Hinduism
+* vard-0211 [Önska dig något] Hur många papperstranor ska man vika för att få sin önskan uppfylld, enligt en japansk legend? → Tusen
+* vard-0025 [Önskebrunnar] Vilken gudinna offrade man mynt till i den berömda brunnen i Carrawburgh i Northumberland? → Coventina
 sam-0017 [Öppna gränser] I vilket land ligger orten Schengen, som gett namn åt Schengenavtalet? → Luxemburg
+* vard-0180 [Österns djurår] I vilket land sjönk födelsetalet med en fjärdedel 1966, eftersom flickor födda i eldhästens år sades ge otur? → Japan
+* vard-0181 [Österns djurår] Vilket av dessa är ett av de fem elementen i kinesisk astrologi? → Trä
+* vard-0156 [Österns visdom] Hur många hexagram finns det i den kinesiska spådomsboken I Ching? → 64
+* vard-0157 [Österns visdom] Vad betyder titeln på den kinesiska spådomsboken I Ching? → Förvandlingarnas bok
+* vard-0158 [Österns visdom] Vad kan man kasta för att få ett svar ur den kinesiska boken I Ching? → Mynt
+* vard-0159 [Österns visdom] Vad användes feng shui från början främst till att placera? → Gravar
+* vard-0246 [Österns visdom] Vad kallas den livskraft som feng shui försöker utnyttja på bästa sätt? → Qi

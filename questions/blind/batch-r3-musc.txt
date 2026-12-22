@@ -1,0 +1,250 @@
+musc-0001 [ABBA] Vad hette ABBA:s debutalbum från 1973? | 0) Ring Ring / 1) Voulez-Vous / 2) Arrival / 3) Waterloo
+musc-0002 [Melodifestivalen] Vem kom tvåa efter ABBA i Melodifestivalen 1974? | 0) Björn Skifs / 1) Lasse Berghagen / 2) Ted Gärdestad / 3) Tommy Körberg
+musc-0003 [Silverplats] Vilket land kom tvåa när ABBA vann Eurovision Song Contest 1974? | 0) Nederländerna / 1) Storbritannien / 2) Italien / 3) Irland
+musc-0004 [Utklädd] Som vem var dirigenten Sven-Olof Walldoff utklädd när ABBA framförde Waterloo 1974? | 0) Karl XII / 1) Napoleon / 2) Wellington / 3) Julius Caesar
+musc-0005 [ABBA på film] Vem regisserade filmen ABBA – The Movie från 1977? | 0) Bo Widerberg / 1) Lasse Hallström / 2) Ingmar Bergman / 3) Jan Troell
+musc-0006 [ABBA] I vilken konsertlokal i London spelade ABBA två utsålda konserter i februari 1977? | 0) Royal Festival Hall / 1) Hammersmith Odeon / 2) Royal Albert Hall / 3) London Palladium
+musc-0007 [ABBA] Vad sitter ABBA i på omslaget till albumet Arrival från 1976? | 0) En luftballong / 1) En limousin / 2) En helikopter / 3) En segelbåt
+musc-0008 [Skivomslag] I vilken konstnärs ateljé på Skansen fotograferades omslaget till ABBA:s The Visitors? | 0) Bruno Liljefors / 1) Julius Kronberg / 2) Carl Larsson / 3) Anders Zorn
+musc-0009 [Popord] Vad är en super trouper, som gav namn åt en ABBA-låt från 1980? | 0) En typ av scenkostym / 1) En typ av förstärkare / 2) En typ av strålkastare / 3) En typ av mikrofon
+musc-0010 [ABBA] På vilken ö ligger ABBA The Museum, som öppnade 2013? | 0) Södermalm / 1) Kungsholmen / 2) Skeppsholmen / 3) Djurgården
+musc-0011 [Hall of Fame] Vilket år valdes ABBA in i Rock and Roll Hall of Fame? | 0) 2002 / 1) 2016 / 2) 2010 / 3) 2006
+musc-0012 [Samlingsskivor] Vilket år gavs ABBA:s samlingsalbum Abba Gold ut? | 0) 1988 / 1) 1992 / 2) 1999 / 3) 1983
+musc-0013 [Studiominnen] Vilket brittiskt rockband spelade in albumet In Through the Out Door i ABBA:s Polar Studios? | 0) The Who / 1) Deep Purple / 2) Led Zeppelin / 3) Black Sabbath
+musc-0014 [ABBA Voyage] Vilket företag skapade de digitala ABBA-avatarerna i Abba Voyage tillsammans med gruppen? | 0) DreamWorks Animation / 1) Pixar / 2) Weta Digital / 3) Industrial Light & Magic
+musc-0015 [Svenska popstjärnor] I vilken stad föddes ABBA-sångerskan Agnetha Fältskog 1950? | 0) Linköping / 1) Västerås / 2) Jönköping / 3) Norrköping
+musc-0016 [ABBA] I vilken stad växte ABBA-medlemmen Björn Ulvaeus upp? | 0) Karlskrona / 1) Kalmar / 2) Oskarshamn / 3) Västervik
+musc-0017 [Frida] På vems soloalbum spelades Fernando först in, då med svensk text? | 0) Lena Andersson / 1) Agnetha Fältskog / 2) Anni-Frid Lyngstad / 3) Lill-Babs
+musc-0018 [Musikalen Chess] Vem sjöng hitlåten One Night in Bangkok från musikalen Chess? | 0) David Essex / 1) Murray Head / 2) Michael Ball / 3) Tommy Körberg
+musc-0019 [Musikalen Chess] Vilken Chess-låt, sjungen av Elaine Paige och Barbara Dickson, toppade Englandslistan? | 0) Anthem / 1) Nobody's Side / 2) Heaven Help My Heart / 3) I Know Him So Well
+musc-0020 [Uppkallat efter] Vilken sorts djur fick 2023 ett släkte uppkallat efter ABBA? | 0) Spindlar / 1) Skalbaggar / 2) Fjärilar / 3) Grodor
+musc-0021 [Schlagerpionjärer] Vem var Sveriges första artist i Eurovision Song Contest, 1958? | 0) Brita Borg / 1) Alice Babs / 2) Lill-Babs / 3) Siw Malmkvist
+musc-0022 [Noll poäng] Vilken sångerska fick noll poäng för Sverige i Eurovision 1963 med En gång i Stockholm? | 0) Siw Malmkvist / 1) Monica Zetterlund / 2) Inger Berggren / 3) Lill-Babs
+musc-0023 [Schlagerhistoria] Vilken popgrupp representerade Sverige i Eurovision både 1971 och 1972? | 0) Sven-Ingvars / 1) Family Four / 2) Hep Stars / 3) Harpo & Co
+musc-0024 [Namnbyte] Vad fick den svenska gruppen Malta kalla sig i Eurovision 1973 för att inte förväxlas med ett land? | 0) Polar / 1) Nordic / 2) Sweden / 3) Nova
+musc-0025 [Utlandssvenskar] Vilket land representerade svenska Siw Malmkvist i Eurovision Song Contest 1969? | 0) Österrike / 1) Västtyskland / 2) Schweiz / 3) Danmark
+musc-0026 [Delad seger] Eurovisionfinalen 1969 slutade oavgjort – hur många länder fick dela på segern? | 0) Fem / 1) Fyra / 2) Två / 3) Tre
+musc-0027 [Språkkupp] Vilket språk hade Björn Skifs tänkt sjunga på i Eurovision 1978, trots risken att bli diskvalificerad? | 0) Engelska / 1) Franska / 2) Tyska / 3) Italienska
+musc-0028 [Nul points] Vilken norsk artist fick noll poäng i Eurovision 1978 med Mil etter mil? | 0) Finn Kalvik / 1) Jahn Teigen / 2) Åge Aleksandersen / 3) Jahn Otto Johansen
+musc-0029 [Nordisk seger] Vilket nordiskt land vann Eurovision Song Contest 1963 med Dansevise? | 0) Danmark / 1) Norge / 2) Sverige / 3) Finland
+musc-0030 [Eurovision i Göteborg] Vilken norsk duo vann Eurovision Song Contest 1985 i Göteborg med La det swinge? | 0) Dollie de Luxe / 1) Bendik Singers / 2) Secret Garden / 3) Bobbysocks
+musc-0031 [Nocturne] Vilken duo vann Eurovision 1995 för Norge med den stillsamma låten Nocturne? | 0) Madcon / 1) Kings of Convenience / 2) Secret Garden / 3) Bobbysocks
+musc-0032 [Malmö 1992] Vilket land vann Eurovision Song Contest i Malmö 1992 med Why Me? | 0) Irland / 1) Storbritannien / 2) Israel / 3) Norge
+musc-0033 [Pausnummer] Vilken dansshow slog igenom som pausnummer i Eurovision Song Contest 1994? | 0) Flashdance / 1) Riverdance / 2) Stomp / 3) Lord of the Dance
+musc-0034 [Barfota] Vilken brittisk sångerska vann Eurovision 1967 barfota med Puppet on a String? | 0) Cilla Black / 1) Lulu / 2) Petula Clark / 3) Sandie Shaw
+musc-0035 [Fransk chanson] Vilket land representerade France Gall när hon vann Eurovision 1965 med Poupée de cire, poupée de son? | 0) Frankrike / 1) Luxemburg / 2) Belgien / 3) Monaco
+musc-0036 [Eurovision] Vilket land vann Eurovision Song Contest 1998 med Dana Internationals Diva? | 0) Israel / 1) Grekland / 2) Cypern / 3) Malta
+musc-0037 [Svensk programledare] Vilken svenskfödd tv-profil ledde Eurovision 1998 i Birmingham tillsammans med Terry Wogan? | 0) Agneta Sjödin / 1) Lydia Capolicchio / 2) Ulrika Jonsson / 3) Petra Mede
+musc-0038 [Eurovision] Vilken svensk-grekisk sångerska från Borås vann Eurovision 2005 för Grekland? | 0) Anna Vissi / 1) Helena Paparizou / 2) Eleni Foureira / 3) Kalomira
+musc-0039 [Eurovisionens början] Vilken italiensk musikfestival var förebild för den första Eurovision Song Contest? | 0) Festivalen i Bayreuth / 1) Festivalen i Sanremo / 2) Festivalen i Montreux / 3) Festivalen i Salzburg
+musc-0040 [Eurovisionens början] I den allra första Eurovisionfinalen 1956 deltog varje land med mer än en låt – hur många? | 0) Fem / 1) Fyra / 2) Två / 3) Tre
+musc-0041 [Långt bort] Vilket land utanför Europa debuterade i Eurovision Song Contest 2015? | 0) Sydafrika / 1) Australien / 2) Japan / 3) Kanada
+musc-0042 [Danska toner] Med vilken låt vann Emmelie de Forest Eurovision 2013 för Danmark? | 0) Hold Me Closer / 1) Fly on the Wings of Love / 2) Only Teardrops / 3) Euphoria
+musc-0043 [Samisk pop] Med vilken låt representerade gruppen Keiino, med jojkaren Fred Buljo, Norge i Eurovision 2019? | 0) Nocturne / 1) Queen of Kings / 2) Spirit in the Sky / 3) Fairytale
+musc-0044 [Låtskrivare] Vilket lands Eurovisionbidrag 2019 skrev John Lundvik, samtidigt som han själv tävlade för Sverige? | 0) Australiens / 1) Irlands / 2) Storbritanniens / 3) Norges
+musc-0045 [Inställt] Vilket lands bidrag Think About Things blev en hit 2020, fast Eurovision ställdes in? | 0) Finlands / 1) Danmarks / 2) Islands / 3) Norges
+musc-0046 [Finsk fest] Med vilken låt representerade Käärijä Finland i Eurovision Song Contest 2023? | 0) Hard Rock Hallelujah / 1) Dark Side / 2) Cha cha cha / 3) Jezebel
+musc-0047 [Grannar i Mello] Trion KAJ sjöng Bara bada bastu i Melodifestivalen 2025 – var är de hemma? | 0) Estland / 1) Danmark / 2) Norge / 3) Finland
+musc-0048 [Melodifestivalen] Vilken låt framförde tvillingarna Marcus & Martinus för Sverige i Eurovision 2024? | 0) Voices / 1) Tattoo / 2) Unforgettable / 3) Hold Me Closer
+musc-0049 [Melodifestivalen] Med vilken låt slog 16-åriga Carola igenom i Melodifestivalen 1983? | 0) Gift / 1) Evighet / 2) Mitt i ett äventyr / 3) Främling
+musc-0050 [Mello-vinnare] Med vilken låt vann Lena Philipsson Melodifestivalen 2004? | 0) Kärleken är evig / 1) Det gör ont / 2) Jag ångrar ingenting / 3) Dansa i neon
+musc-0051 [Opera i Mello] Vilken operasångerska vann Melodifestivalen 2009 med La voix? | 0) Anne Sofie von Otter / 1) Nina Stemme / 2) Elisabeth Söderström / 3) Malena Ernman
+musc-0052 [Glamrock] Vilket band vann Melodifestivalen 2007 med The Worrying Kind? | 0) Kent / 1) Mando Diao / 2) The Ark / 3) The Hives
+musc-0053 [Mello-vinnare] Med vilken låt vann Eric Saade Melodifestivalen 2011? | 0) Popular / 1) Masterpiece / 2) Hearts in the Air / 3) Manboy
+musc-0054 [Ihärdig] Vem vann Melodifestivalen 2014 med Undo, efter flera tidigare försök? | 0) Molly Sandén / 1) Sanna Nielsen / 2) Linda Bengtzing / 3) Shirley Clamp
+musc-0055 [Mello-minnen] Vilken blivande Melodifestivalproducent vann själv Melodifestivalen 1992? | 0) Christer Björkman / 1) Kåge Gimtell / 2) Lasse Holm / 3) Bert Karlsson
+musc-0056 [Mello-minnen] Vilken symbol blev Melodifestivalens standardlogotyp från 2002? | 0) En krona / 1) En stjärna / 2) Ett hjärta / 3) En mikrofon
+musc-0057 [Sist i semi] Vilket år missade Sverige för första gången finalen i Eurovision Song Contest? | 0) 2021 / 1) 2005 / 2) 2008 / 3) 2010
+musc-0058 [Protest] Vad hette musikrörelsens motfestival i Stockholm 1975, när Sverige var värd för Eurovision? | 0) Alternativfestivalen / 1) Gärdesfesten / 2) Tältprojektet / 3) Musikforum
+musc-0059 [Roxette] Efter en låt av vilket brittiskt band tog Roxette sitt namn? | 0) The Clash / 1) The Kinks / 2) Status Quo / 3) Dr. Feelgood
+musc-0060 [Musikvideor] I vilken slottsruin spelades musikvideon till Roxettes Listen to Your Heart in? | 0) Glimmingehus / 1) Visingsborgs slottsruin / 2) Borgholms slottsruin / 3) Kalmar slott
+musc-0061 [Hårdrock] Vad hette hårdrocksbandet Europe innan namnbytet 1982? | 0) Storm / 1) Thunder / 2) Torch / 3) Force
+musc-0062 [Skålvisor] Vilken är den mest kända svenska snapsvisan? | 0) Små grodorna / 1) Vintern rasat / 2) Helan går / 3) Hej tomtegubbar
+musc-0063 [Popexport] Vilken Ace of Base-singel, utgiven 1992, låg etta i sexton länder? | 0) The Sign / 1) Happy Nation / 2) Don't Turn Around / 3) All That She Wants
+musc-0064 [Popexport] Vem är sångerska i The Cardigans? | 0) Lykke Li / 1) Robyn / 2) Lisa Ekdahl / 3) Nina Persson
+musc-0065 [Skivbolag] Vilken svensk sångerska startade skivbolaget Konichiwa Records 2004? | 0) Neneh Cherry / 1) Tove Lo / 2) Lykke Li / 3) Robyn
+musc-0066 [Arenor] Efter vilken svensk artist fick Globen i Stockholm sitt officiella namn 2021? | 0) Zara Larsson / 1) Robyn / 2) Avicii / 3) Roxette
+musc-0067 [Elektroniskt] Vad hette Aviciis debutalbum från 2013? | 0) True / 1) Levels / 2) Stories / 3) Tim
+musc-0068 [Elektroniskt] Vilken Swedish House Mafia-låt från 2012, sjungen av John Martin, nominerades till en Grammy? | 0) Greyhound / 1) Don't You Worry Child / 2) Save the World / 3) One
+musc-0069 [Hitmakare] Vad heter låtskrivaren och producenten Max Martin egentligen? | 0) Martin Svensson / 1) Martin Karlsson / 2) Martin Sandberg / 3) Martin Lindström
+musc-0070 [Hitmakare] I vilket hårdrocksband sjöng Max Martin innan han blev producent? | 0) It's Alive / 1) Treat / 2) Easy Action / 3) Europe
+musc-0071 [Hitmakare] Vilken Oscarsnominerad låt från filmen Trolls skrev Max Martin med Justin Timberlake och Shellback? | 0) Happy / 1) Can't Stop the Feeling! / 2) SexyBack / 3) Mirrors
+musc-0072 [Hitmakare] Vad hette musikproducenten Denniz Pop egentligen? | 0) Dag Nilsson / 1) Dag Volle / 2) Daniel Popović / 3) Dennis Pettersson
+musc-0073 [Filmmusik] För vilken film vann svenske Ludwig Göransson sin andra Oscar för bästa filmmusik, 2024? | 0) Tenet / 1) Oppenheimer / 2) Poor Things / 3) Dune
+musc-0074 [Popexport] Vilken Zara Larsson-låt var den mest spelade låten i Sverige sommaren 2015? | 0) Ain't My Fault / 1) Lush Life / 2) Symphony / 3) Uncover
+musc-0075 [Popexport] Vilken svensk artist nådde tredje plats på Billboardlistan med Habits (Stay High)? | 0) Lykke Li / 1) Tove Lo / 2) Zara Larsson / 3) Robyn
+musc-0076 [Systrar] Vilken folkpopduo bildades 2007 av systrarna Johanna och Klara Söderberg? | 0) First Aid Kit / 1) Lucky Twice / 2) Icona Pop / 3) The Knife
+musc-0077 [Coverlåtar] Vilken svensk duo skrev Heartbeats, som José González gjorde känd i en Sony-reklam med studsbollar? | 0) First Aid Kit / 1) Icona Pop / 2) Roxette / 3) The Knife
+musc-0078 [Indiepop] Vilket svenskt band fick sitt internationella genombrott med Young Folks 2006? | 0) The Hives / 1) Shout Out Louds / 2) Mando Diao / 3) Peter Bjorn and John
+musc-0079 [Tonsatta dikter] Vilken skalds dikter tolkade Mando Diao när bandet 2012 sjöng på svenska för första gången? | 0) Gustaf Fröding / 1) Erik Axel Karlfeldt / 2) Nils Ferlin / 3) Dan Andersson
+musc-0080 [Metal] Vad betyder namnet på Umeåbandet Meshuggah, som kommer från hebreiska och jiddisch? | 0) Järn / 1) Galen / 2) Mörker / 3) Åska
+musc-0081 [Gitarrhjältar] Vilken svensk gitarrist hette ursprungligen Lars Johan Yngve Lannerbäck? | 0) Yngwie Malmsteen / 1) Fredrik Thordendal / 2) John Norum / 3) Kee Marcello
+musc-0082 [Duetter] Med vilken senegalesisk artist spelade Neneh Cherry in 7 Seconds 1994? | 0) Akon / 1) Salif Keita / 2) Baaba Maal / 3) Youssou N'Dour
+musc-0083 [Eurodance] Vilket yrke har artisten Dr. Alban vid sidan av musiken? | 0) Advokat / 1) Tandläkare / 2) Veterinär / 3) Läkare
+musc-0084 [Eurodance] Vilken svensk grupp spelade 1994 in en eurodanceversion av Cotton Eye Joe? | 0) Army of Lovers / 1) E-Type / 2) Ace of Base / 3) Rednex
+musc-0085 [Genombrott] Med vilken låt slog Eagle-Eye Cherry igenom 1997? | 0) Big Big World / 1) Falling in Love Again / 2) 7 Seconds / 3) Save Tonight
+musc-0086 [Playback] Vilken svensk grupp gjorde ingen hemlighet av att de mimade till andras röster, bland annat i Crucified? | 0) Rednex / 1) Alcazar / 2) E-Type / 3) Army of Lovers
+musc-0087 [Ballader] Vilken ballad blev sångerskan Emilias stora hit 1998? | 0) Show Me Love / 1) Sitting Down Here / 2) Big Big World / 3) Torn
+musc-0088 [Svensk hit i USA] Vilket svenskt band fick 1974 en internationell hit med Hooked on a Feeling? | 0) Hep Stars / 1) Blue Swede / 2) Harpo & Co / 3) The Spotnicks
+musc-0089 [Gitarrpop] Vad hade Göteborgsgruppen The Spotnicks på sig i tv 1962, lånat av Povel Ramel? | 0) Frack / 1) Rymddräkter / 2) Dykardräkter / 3) Cowboykläder
+musc-0090 [Punk] Vilket band från Umeå gav ut albumet The Shape of Punk to Come 1998? | 0) Millencolin / 1) Meshuggah / 2) Randy / 3) Refused
+musc-0091 [Maskerad rock] Vilken rollfigur spelar sångaren Tobias Forge i bandet Ghost? | 0) King Diamond / 1) Papa Emeritus / 2) Nameless Ghoul / 3) Mr. Lordi
+musc-0092 [Idolstjärnor] Vilken svensk Idolvinnare fick ett internationellt genombrott 2009 med Release Me? | 0) Agnes / 1) Danny Saucedo / 2) Darin / 3) Molly Sandén
+musc-0093 [Internethit] Vilken svensk artist fick sitt genombrott 2006 med Boten Anna? | 0) Dr. Alban / 1) Basshunter / 2) Avicii / 3) E-Type
+musc-0094 [Norsk pop] Vem är sångare i norska a-ha? | 0) Morten Harket / 1) Magne Furuholmen / 2) Pål Waaktaar / 3) Jahn Teigen
+musc-0095 [Finsk metal] Vilket instrument spelar finska Apocalyptica sin hårdrock på? | 0) Cello / 1) Fiol / 2) Dragspel / 3) Kontrabas
+musc-0096 [Disneytoner] Vilken norsk sångerska medverkar i låten Into the Unknown i Disneyfilmen Frost 2? | 0) Aurora / 1) Sissel Kyrkjebø / 2) Lene Marlin / 3) Sigrid
+musc-0097 [Finsk rock] Vad är bandnamnet HIM en förkortning av? | 0) Hell In Metal / 1) Helsinki Inferno Machine / 2) His Infernal Majesty / 3) Heaven Is Mine
+musc-0098 [Finsk rock] Med vilken hit fick finska The Rasmus sitt internationella genombrott? | 0) Join Me in Death / 1) Sandstorm / 2) Hard Rock Hallelujah / 3) In the Shadows
+musc-0099 [Monsterrock] Vilket amerikanskt rockband är Lordis främsta inspirationskälla? | 0) Kiss / 1) Mötley Crüe / 2) Aerosmith / 3) Twisted Sister
+musc-0100 [Viralt] Vilken låt blev en oplanerad världshit för de norska bröderna Ylvis 2013? | 0) The Fox / 1) Fairytale / 2) Gangnam Style / 3) Harlem Shake
+musc-0101 [Isländsk folkrock] Med vilken låt fick isländska Of Monsters and Men sitt genombrott 2011? | 0) Hoppípolla / 1) Think About Things / 2) Way Down We Go / 3) Little Talks
+musc-0102 [Dansk rock] Vilket danskt rockband var Kim Larsen sångare i? | 0) Shu-bi-dua / 1) Gnags / 2) Gasolin' / 3) TV-2
+musc-0103 [Dansk metal] Vilka två artister är Volbeatgrundaren Michael Poulsens största förebilder? | 0) James Hetfield och Kirk Hammett / 1) Elvis Presley och Johnny Cash / 2) Bruce Springsteen och Bob Dylan / 3) Ozzy Osbourne och Lemmy
+musc-0104 [Sommarlåtar] Vilken av Tomas Ledins låtar kom 1982 och blev en av hans mest kända? | 0) Leende guldbruna ögon / 1) Sommartider / 2) Sommaren är kort / 3) Sol, vind och vatten
+musc-0105 [Före Roxette] Vilket band hade Per Gessle innan han bildade Roxette? | 0) Gyllene Tider / 1) Ratata / 2) Docenterna / 3) Noice
+musc-0106 [Musikpriser] Vad heter Sveriges motsvarighet till amerikanska Grammy? | 0) Guldmasken / 1) Grammis / 2) Polarpriset / 3) Rockbjörnen
+musc-0107 [Radiolistor] Vad heter Sveriges Radios hitlista för svenska artister, som sändes första gången 1962? | 0) Sommartoppen / 1) Kvällstoppen / 2) Trackslistan / 3) Svensktoppen
+musc-0108 [Folkparkernas drottning] Vem fick sitt stora genombrott 1959 med Är du kär i mej ännu Klas-Göran? | 0) Siw Malmkvist / 1) Alice Babs / 2) Lill-Babs / 3) Anna-Lena Löfgren
+musc-0109 [Syskonskap] Vem skrev texterna till Ted Gärdestads låtar? | 0) Kenneth Gärdestad / 1) Stikkan Anderson / 2) Björn Ulvaeus / 3) Lasse Berghagen
+musc-0110 [Julmusik] Vilken poptrio hade julhiten Tänd ett ljus 1987? | 0) Tre Damer / 1) Ainbusk / 2) Triad / 3) Gemini
+musc-0111 [Genombrott] Med vilket album fick Lisa Nilsson sitt stora genombrott 1992? | 0) Himlen runt hörnet / 1) Sol, vind och vatten / 2) Ängeln i rummet / 3) Det gör ont en stund på natten
+musc-0112 [Filmsånger] Från vilken film kommer Gabriellas sång, sjungen av Helen Sjöholm? | 0) Jägarna / 1) Änglagård / 2) Den goda viljan / 3) Så som i himmelen
+musc-0113 [Värdstad] I vilken svensk stad avgjordes Eurovision Song Contest 2024? | 0) Göteborg / 1) Malmö / 2) Stockholm / 3) Uppsala
+musc-0114 [Roxette] Vilken svensk sångerska började 2025 turnera som Roxettes sångerska? | 0) Carola / 1) Sarah Dawn Finer / 2) Lena Philipsson / 3) Helena Josefsson
+musc-0115 [Visdiktare] På vilken ö utanför Göteborg växte Evert Taube upp, där fadern var fyrmästare? | 0) Styrsö / 1) Marstrand / 2) Vrångö / 3) Vinga
+musc-0116 [Visdiktare] Vad är speciellt med texten i Evert Taubes Så skimrande var aldrig havet? | 0) Den saknar helt rim och melodi / 1) Den är en dialog mellan två röster / 2) Den består av en enda mening / 3) Den är skriven på skånska
+musc-0117 [Diggi-loo] Vilka var medlemmarna i Eurovisionvinnarna Herreys? | 0) Tre kusiner / 1) Tre bröder / 2) Två bröder och deras far / 3) Tre barndomsvänner
+musc-0118 [Jojk] I vilket land föddes den svensk-samiske jojkaren Jon Henrik Fjällgren? | 0) Peru / 1) Bolivia / 2) Chile / 3) Colombia
+musc-0119 [Folkmusik] I vilken taktart går den svenska folkdansen polska? | 0) 4/4-takt / 1) 2/4-takt / 2) 3/4-takt / 3) 6/8-takt
+musc-0120 [Folkmusik] Vad kallas en träff där spelmän samlas för att spela med varandra? | 0) Dansbanekväll / 1) Gästabud / 2) Sångarfest / 3) Spelmansstämma
+musc-0121 [Konstnär och spelman] Vilken konstnär anordnade 1906 en spelmansstämma i Gesunda för att stödja folkmusiken? | 0) Bruno Liljefors / 1) Anders Zorn / 2) Carl Larsson / 3) Carl Milles
+musc-0122 [Folkmusik] Vilken titel får en spelman som belönas med Svenska Folkdansringens märke i guld eller silver? | 0) Mästerspelman / 1) Riksspelman / 2) Hovspelman / 3) Stämspelman
+musc-0123 [Fäbodmusik] Vilket långt, koniskt blåsinstrument användes av vallhjonen i fäbodkulturen? | 0) Säckpipa / 1) Spilåpipa / 2) Näverlur / 3) Munharpa
+musc-0124 [Gamla instrument] Vilket gammalt stränginstrument kallas också långspel eller långharpa? | 0) Hummel / 1) Psalmodikon / 2) Moraharpa / 3) Nyckelharpa
+musc-0125 [Etnopop] Vilken duo med Håkan Hemlin och Mats Wester var stilbildande inom svensk etnopop på 1990-talet? | 0) Hedningarna / 1) Garmarna / 2) Väsen / 3) Nordman
+musc-0126 [Samisk musik] Vilken samisk sångerska från Karasjok i Norge har förnyat jojken med jazz och rock? | 0) Ella Marie Hætta Isaksen / 1) Mari Boine / 2) Sofia Jannok / 3) Wimme Saari
+musc-0127 [Norsk folkdans] Vilken akrobatisk västskandinavisk folkdans är en solodans, oftast dansad av män? | 0) Hambo / 1) Springar / 2) Halling / 3) Schottis
+musc-0128 [Nordiska röster] Varifrån kommer sångerskan Eivør Pálsdóttir? | 0) Island / 1) Åland / 2) Grönland / 3) Färöarna
+musc-0129 [Finsk folkvisa] Vad betyder den finska sångtiteln Ievan polkka? | 0) Ivans polka / 1) Vinterpolka / 2) Evas polka / 3) Bröllopspolka
+musc-0130 [Musikpriser] Vad heter Norges årliga musikpris, som delats ut sedan 1973? | 0) Spellemannprisen / 1) Griegprisen / 2) Gullruten / 3) Edvardprisen
+musc-0131 [Folkmusik] Vilken folkmusikgrupp med elektroniska inslag bildades 1987 av bland andra Hållbus Totte Mattson? | 0) Nordman / 1) Garmarna / 2) Hedningarna / 3) Frifot
+musc-0132 [Körsång] Efter vilken skalds visa har Uppsalakören Orphei Drängar fått sitt namn? | 0) Carl Michael Bellman / 1) Gunnar Wennerberg / 2) Evert Taube / 3) Esaias Tegnér
+musc-0133 [Konserthus] Vilken orkester har sitt hem i Berwaldhallen i Stockholm? | 0) Sveriges Radios symfoniorkester / 1) Kungliga Hovkapellet / 2) Göteborgs Symfoniker / 3) Kungliga Filharmonikerna
+musc-0134 [Opera] Vilken röstkategori hade operasångerskan Birgit Nilsson? | 0) Alt / 1) Mezzosopran / 2) Koloratursopran / 3) Dramatisk sopran
+musc-0135 [Symfoniker] Vilken svensk tonsättare, uppvuxen under fattiga förhållanden på Södermalm, räknas som en av Sveriges största symfoniker? | 0) Allan Pettersson / 1) Hugo Alfvén / 2) Wilhelm Stenhammar / 3) Franz Berwald
+musc-0136 [Dansk symfoni] Vad heter Carl Nielsens fjärde symfoni? | 0) De fire temperamenter / 1) Sinfonia semplice / 2) Sinfonia espansiva / 3) Det uudslukkelige
+musc-0137 [Nationalsånger] Från vilket landskap kommer folkmelodin till Sveriges nationalsång? | 0) Hälsingland / 1) Dalarna / 2) Västmanland / 3) Uppland
+musc-0138 [Nationalsånger] Vem skrev musiken till Kungssången, Ur svenska hjärtans djup en gång? | 0) Otto Lindblad / 1) Ivar Hallström / 2) Gunnar Wennerberg / 3) Prins Gustaf
+musc-0139 [Låtskrivarduon] Vilka två ABBA-medlemmar skrev gruppens låtar? | 0) Benny och Björn / 1) Agnetha och Frida / 2) Benny och Frida / 3) Björn och Agnetha
+musc-0140 [Sista framträdandet] Vilket år uppträdde ABBA tillsammans för sista gången innan det långa uppehållet? | 0) 1982 / 1) 1979 / 2) 1985 / 3) 1988
+musc-0141 [Vårsånger] Vid vilken högtid sjungs vårsången Vintern rasat traditionellt av studentkörer? | 0) Midsommarafton / 1) Valborgsmässoafton / 2) Första advent / 3) Nationaldagen
+musc-0142 [Studentsång] Vem skrev musiken till Studentsången, Sjung om studentens lyckliga dag? | 0) Hugo Alfvén / 1) Prins Gustaf / 2) Gunnar Wennerberg / 3) Otto Lindblad
+musc-0143 [Proggklassiker] Vilket proggband spelade först in låten som Ebba Grön gjorde känd som Staten & kapitalet? | 0) Hoola Bandoola Band / 1) Träd, Gräs och Stenar / 2) Blå Tåget / 3) Nationalteatern
+musc-0144 [Svensk rock] Vem var sångare och låtskrivare i rockbandet Kent? | 0) Thåström / 1) Håkan Hellström / 2) Ulf Lundell / 3) Joakim Berg
+musc-0145 [Dansband] Från vilken värmländsk stad kom dansbandet Vikingarna? | 0) Kristinehamn / 1) Säffle / 2) Arvika / 3) Karlstad
+musc-0146 [Dansband] Vad kallas en svensk orkester som spelar populärmusik till pardans, ofta bugg och foxtrot? | 0) Dansband / 1) Blåsorkester / 2) Spelmanslag / 3) Storband
+musc-0147 [Dansband] I vilken ort hålls Svenska dansbandsveckan varje sommar? | 0) Leksand / 1) Rättvik / 2) Hultsfred / 3) Malung
+musc-0148 [Värdstäder] I vilken stad avgjordes Eurovision Song Contest 2012? | 0) Moskva / 1) Baku / 2) Istanbul / 3) Kiev
+musc-0149 [Portugisisk seger] Med vilken låt tog Salvador Sobral Portugals första Eurovisionseger 2017? | 0) Fuego / 1) Toy / 2) Soldi / 3) Amar pelos dois
+musc-0150 [Leksak] Vem vann Eurovision Song Contest 2018 med låten Toy? | 0) Eleni Foureira / 1) Cesár Sampson / 2) Netta / 3) Michael Schulte
+musc-0151 [Eurovision] Vem vann Eurovision Song Contest 2024 med låten The Code? | 0) Nemo / 1) Slimane / 2) Joost Klein / 3) Baby Lasagna
+musc-0152 [Fiolspel] Vilket instrument spelade Alexander Rybak när han framförde Fairytale? | 0) Gitarr / 1) Fiol / 2) Piano / 3) Dragspel
+musc-0153 [Monsterrock] Vad bär medlemmarna i Lordi alltid när de uppträder? | 0) Rymddräkter / 1) Vita kåpor / 2) Monsterkostymer och masker / 3) Kilt och krigsmålning
+musc-0154 [Mello-vinnare] Vem vann Melodifestivalen 2018 med Dance You Off? | 0) Felix Sandman / 1) John Lundvik / 2) Robin Bengtsson / 3) Benjamin Ingrosso
+musc-0155 [Comeback] Vem gjorde comeback och vann Melodifestivalen 2008 med Hero? | 0) Shirley Clamp / 1) Linda Bengtzing / 2) Sanna Nielsen / 3) Charlotte Perrelli
+musc-0156 [Mello] Vad kallas Melodifestivalen informellt? | 0) Schlagis / 1) Eurofest / 2) Festan / 3) Mello
+musc-0157 [Arrangören] Vilken organisation arrangerar Eurovision Song Contest? | 0) EBU / 1) FIFA / 2) Europarådet / 3) Unesco
+musc-0158 [Värdstäder] I vilken stad vann Måns Zelmerlöw Eurovision Song Contest 2015? | 0) Baku / 1) Köpenhamn / 2) Wien / 3) Kiev
+musc-0159 [Tolv poäng] Hur många poäng är den högsta poäng ett land kan ge ett bidrag i Eurovision? | 0) 10 / 1) 12 / 2) 15 / 3) 20
+musc-0160 [Duetter] Med vilken walesisk sångare spelade The Cardigans in Burning Down the House? | 0) Tom Jones / 1) Shakin' Stevens / 2) Cerys Matthews / 3) Bonnie Tyler
+musc-0161 [ABBA-paren] Vem var Björn Ulvaeus gift med 1971–1979? | 0) Lill-Babs / 1) Lena Andersson / 2) Anni-Frid Lyngstad / 3) Agnetha Fältskog
+musc-0162 [Eurovision i Stockholm] Vilken nederländsk grupp vann Eurovision i Stockholm 1975 med Ding-a-dong? | 0) Mouth & MacNeal / 1) Golden Earring / 2) Teach-In / 3) Shocking Blue
+musc-0163 [Tysk seger] Vilken 17-årig sångerska vann Eurovision 1982 för Västtyskland med Ein bißchen Frieden? | 0) Lena / 1) Katja Ebstein / 2) Nena / 3) Nicole
+musc-0164 [Unga vinnare] Vilket land vann Eurovision Song Contest 1986 med 13-åriga Sandra Kim? | 0) Frankrike / 1) Belgien / 2) Luxemburg / 3) Schweiz
+musc-0165 [Tysk seger] Med vilken låt vann Lena Meyer-Landrut Eurovision Song Contest 2010? | 0) Satellite / 1) Euphoria / 2) Ein bißchen Frieden / 3) Taken by a Stranger
+musc-0166 [Vilda danser] Vilken ukrainsk sångerska vann Eurovision Song Contest 2004 med Wild Dances? | 0) Tina Karol / 1) Verka Serdjutjka / 2) Jamala / 3) Ruslana
+musc-0167 [Norsk hiphop] Vilken norsk grupp blev internationellt känd 2008 med en cover av Beggin'? | 0) Turbonegro / 1) Röyksopp / 2) Madcon / 3) Ylvis
+musc-0168 [Dansk pop] Vilken dansk grupp med sångaren Lukas Forchhammer slog igenom med albumet som innehöll 7 Years? | 0) Michael Learns to Rock / 1) Mew / 2) Alphabeat / 3) Lukas Graham
+musc-0169 [Eurodance] Vilken dansk sångerska hade en jättehit med Saturday Night 1994? | 0) Lene Nystrøm / 1) Whigfield / 2) Medina / 3) Agnes Obel
+musc-0170 [Dansk pop] Vilken dansk sångerska sjunger på Major Lazers Lean On? | 0) Oh Land / 1) Medina / 2) MØ / 3) Agnes Obel
+musc-0171 [Dansk dans] Vilken dansk duo fick sitt internationella genombrott 2004 med From Paris to Berlin? | 0) Junior Senior / 1) Safri Duo / 2) Aqua / 3) Infernal
+musc-0172 [Garagerock] Vilket svenskt band fick ett genombrott i USA och Storbritannien med Hate to Say I Told You So? | 0) Mando Diao / 1) The Hives / 2) Backyard Babies / 3) The Soundtrack of Our Lives
+musc-0173 [Eurodance] Med vilken singel slog E-Type igenom stort 1994? | 0) Crucified / 1) Set the World on Fire / 2) It's My Life / 3) Cotton Eye Joe
+musc-0174 [Eurodance] Vilken var popgruppen Alcazars första internationella hit, från 2000? | 0) Big Big World / 1) Crying at the Discoteque / 2) Not a Sinner Nor a Saint / 3) This Is the World We Live In
+musc-0175 [Metal] Vad handlar svenska Amon Amarths låtar ofta om? | 0) Vikingar och nordisk mytologi / 1) Rymden och science fiction / 2) Första världskriget / 3) Medeltida riddare
+musc-0176 [Svensk rock] Vilket 1980-talsband gjorde sig känt för låtar som Du ska va president och Var e vargen? | 0) Docenterna / 1) Ebba Grön / 2) Eldkvarn / 3) Imperiet
+musc-0177 [Svensk pop] Vilken sångerska är känd för låten Vem vet från 1994? | 0) Lisa Nilsson / 1) Lisa Ekdahl / 2) Eva Dahlgren / 3) Marie Fredriksson
+musc-0178 [Svensktoppen] Vilken sångerska spelade 1967 in Lyckliga gatan, en svensk version av en Adriano Celentano-låt? | 0) Kikki Danielsson / 1) Siw Malmkvist / 2) Anna-Lena Löfgren / 3) Lill-Babs
+musc-0179 [Studentvisor] Vem skrev sångcykeln Gluntarne om studentlivet i Uppsala? | 0) Otto Lindblad / 1) Prins Gustaf / 2) Carl Michael Bellman / 3) Gunnar Wennerberg
+musc-0180 [Bandnamn] Varifrån kommer namnet på proggbandet Hoola Bandoola Band? | 0) En afrikansk dans / 1) En tecknad kortfilm med Kalle Anka / 2) En barnvisa från Skåne / 3) En hawaiiansk ramsa
+musc-0181 [Progg] Vilket proggband gav ut albumen Livet är en fest och Barn av vår tid? | 0) Hoola Bandoola Band / 1) Contact / 2) Blå Tåget / 3) Nationalteatern
+musc-0182 [Progg] Vad kallas 1970-talets svenska musikrörelse oftast i dag? | 0) Popvågen / 1) Visvågen / 2) Proggen / 3) Punken
+musc-0183 [Schlagerfest] I vilken grupp var Kikki Danielsson med när hon vann Melodifestivalen 1982? | 0) Family Four / 1) Wizex / 2) Lasse Stefanz / 3) Chips
+musc-0184 [Genombrott] Med vilken låt slog Magnus Uggla igenom 1977? | 0) Öppna landskap / 1) Sommaren är kort / 2) Varning på stan / 3) Vill ha dig
+musc-0185 [Tonsättare] Vad gjorde tonsättaren Hugo Alfvén vid sidan av musiken? | 0) Han var fotograf / 1) Han var arkitekt / 2) Han var målare / 3) Han var skulptör
+musc-0186 [Carola] Hur många gånger representerade Carola Sverige i Eurovision mellan 1983 och 2006? | 0) Två gånger / 1) Fyra gånger / 2) Fem gånger / 3) Tre gånger
+musc-0187 [Nödsignal] Vilken ABBA-hit från 1975 delar namn med en internationell nödsignal? | 0) Mayday / 1) Pan-pan / 2) SOS / 3) Help!
+musc-0188 [Direkt till final] Vad kallas gruppen av länder som Frankrike, Spanien, Storbritannien, Tyskland och Italien i Eurovision? | 0) The Core Five / 1) The Golden Five / 2) The Fab Five / 3) The Big Five
+musc-0189 [Signaturmelodi] Vilken fransk 1600-talstonsättares Te Deum har gett Eurovisionen dess signaturmelodi? | 0) François Couperin / 1) Jean-Philippe Rameau / 2) Jean-Baptiste Lully / 3) Marc-Antoine Charpentier
+musc-0190 [Dansband] Vilket dansband har bland sina mest kända låtar Gråt inga tårar och Och du tände stjärnorna? | 0) Thorleifs / 1) Vikingarna / 2) Sven-Ingvars / 3) Lasse Stefanz
+musc-0191 [Genombrott] Vilken artist fick sitt stora kommersiella genombrott 1990 med albumet Tusen bitar? | 0) Mikael Wiehe / 1) Björn Afzelius / 2) Lars Winnerbäck / 3) Ulf Lundell
+musc-0192 [Musikpriser] Vilken tidning delar ut musikpriset Rockbjörnen? | 0) Expressen / 1) Svenska Dagbladet / 2) Aftonbladet / 3) Dagens Nyheter
+musc-0193 [Festivaler] I vilken stad hålls musikfestivalen Storsjöyran? | 0) Östersund / 1) Umeå / 2) Sundsvall / 3) Falun
+musc-0194 [Festivaler] I vilket landskap hålls hårdrocksfestivalen Sweden Rock Festival? | 0) Småland / 1) Blekinge / 2) Skåne / 3) Halland
+musc-0195 [Bön som vann] Vilket land vann Eurovision Song Contest 2007 i Helsingfors med Molitva? | 0) Bosnien och Hercegovina / 1) Serbien / 2) Ryssland / 3) Ukraina
+musc-0196 [Tropisk house] Med vilken egen singel från 2014 slog norske dj:n Kygo igenom, tillsammans med Conrad Sewell? | 0) Firestone / 1) Wake Me Up / 2) Lean On / 3) Faded
+musc-0197 [Brittisk etta] Vilken Robynlåt, gjord med Kleerup, nådde förstaplatsen på brittiska singellistan 2007? | 0) Be Mine! / 1) Show Me Love / 2) Dancing on My Own / 3) With Every Heartbeat
+musc-0198 [Isländska namn] Vad heter den isländska sångerskan Björk i efternamn? | 0) Sigurðardóttir / 1) Guðmundsdóttir / 2) Pálsdóttir / 3) Jónsdóttir
+musc-0199 [Visdiktare] Vad arbetade Evert Taube en tid som i Argentina? | 0) Guldgrävare / 1) Tangolärare / 2) Gaucho / 3) Sjökapten
+musc-0200 [Ted Gärdestad] Vilken artist sjöng Jag vill ha en egen måne och Sol, vind och vatten? | 0) Ted Gärdestad / 1) Tomas Ledin / 2) Per Gessle / 3) Lasse Berghagen
+musc-0201 [Eurovisionseger] Med vilken låt vann Charlotte Nilsson Eurovision Song Contest 1999? | 0) Euphoria / 1) Hero / 2) Take Me to Your Heaven / 3) Fly on the Wings of Love
+musc-0202 [Turkisk seger] Vilket land vann Eurovision Song Contest 2003 med Everyway That I Can? | 0) Bosnien och Hercegovina / 1) Turkiet / 2) Grekland / 3) Cypern
+musc-0203 [Estnisk seger] Vilket land vann Eurovision 2001 i Köpenhamn med låten Everybody? | 0) Litauen / 1) Estland / 2) Finland / 3) Lettland
+musc-0204 [Hitmakare] Vilken marockansk-svensk producent skrev och producerade Lady Gagas Just Dance och Poker Face? | 0) Max Martin / 1) RedOne / 2) Denniz Pop / 3) Shellback
+musc-0205 [Musikvideor] Vilken svensk regissör blev internationellt uppmärksammad för musikvideon till Madonnas Ray of Light? | 0) Lasse Hallström / 1) Daniel Espinosa / 2) Jonas Åkerlund / 3) Tomas Alfredson
+musc-0206 [Italiensk seger] Vilken italiensk artist vann Eurovision Song Contest 1990 med Insieme: 1992? | 0) Toto Cutugno / 1) Eros Ramazzotti / 2) Al Bano / 3) Umberto Tozzi
+musc-0207 [Irländsk seger] Vem vann Eurovision Song Contest 1970 för Irland med All Kinds of Everything? | 0) Sinéad O'Connor / 1) Dana / 2) Mary Black / 3) Enya
+musc-0208 [Brittisk seger] Vilken grupp vann Eurovision Song Contest 1976 för Storbritannien med Save Your Kisses for Me? | 0) Brotherhood of Man / 1) Black Lace / 2) The New Seekers / 3) Bucks Fizz
+musc-0209 [Österrikisk seger] Vem vann Eurovision Song Contest 1966 för Österrike med Merci Chérie? | 0) Peter Alexander / 1) Freddy Quinn / 2) Falco / 3) Udo Jürgens
+musc-0210 [Stockholm 2016] Vem vann Eurovision Song Contest 2016 i Stockholm med låten 1944? | 0) Jamala / 1) Ruslana / 2) Verka Serdjutjka / 3) Go_A
+musc-0211 [Spanska toner] Med vilken låt vann Spaniens Massiel Eurovision Song Contest 1968? | 0) Vivo cantando / 1) Bailar pegados / 2) Eres tú / 3) La, la, la
+musc-0212 [Baltisk seger] Vilket land vann Eurovision Song Contest 2002 med I Wanna? | 0) Estland / 1) Polen / 2) Litauen / 3) Lettland
+musc-0213 [Inställt] Varför ställdes Eurovision Song Contest 2020 in? | 0) Ett vulkanutbrott / 1) En terrorattack / 2) En strejk bland tv-teknikerna / 3) Coronaviruspandemin
+musc-0214 [Barnens Eurovision] Vad heter Eurovisionens variant för barn, som sänts årligen sedan 2003? | 0) Melodi Grand Prix Junior / 1) Junior Eurovision Song Contest / 2) Lilla Melodifestivalen / 3) Eurovision Kids Cup
+musc-0215 [Norsk elektronika] Från vilken norsk stad kommer elektronduon Röyksopp? | 0) Trondheim / 1) Tromsø / 2) Bergen / 3) Stavanger
+musc-0216 [Bergensduon] Vilken indiefolkduo från Bergen består av Erlend Øye och Eirik Glambek Bøe? | 0) Röyksopp / 1) Madcon / 2) Kings of Convenience / 3) Turbonegro
+musc-0217 [Finsk metal] Vilken sångerska med operaskolad röst var med och gjorde Nightwish världskända? | 0) Tarja Turunen / 1) Anette Olzon / 2) Sharon den Adel / 3) Floor Jansen
+musc-0218 [Sångare och idrottare] I vilken gren vann den finländske sångaren Tapio Rautavaara OS-guld 1948? | 0) Brottning / 1) Kulstötning / 2) Längdskidåkning / 3) Spjutkastning
+musc-0219 [Påhittat språk] Vad heter det påhittade språk som Sigur Rós sjunger på i albumet ( )? | 0) Vonlenska / 1) Kobaïanska / 2) Elvish / 3) Simlish
+musc-0220 [Filmsånger] Vilken isländsk sångerska sjöng Gollum's Song i Sagan om de två tornen? | 0) Björk / 1) Emilíana Torrini / 2) Eivør / 3) Laufey
+musc-0221 [Musikhumor] Vilken dansk-amerikansk pianist blev känd för humoristiska tolkningar av klassisk musik? | 0) Liberace / 1) Dudley Moore / 2) Victor Borge / 3) Danny Kaye
+musc-0222 [Mello-vinnare] Vilken trio vann Melodifestivalen 2002 med Never Let It Go? | 0) Afro-Dite / 1) Friends / 2) Fame / 3) Alcazar
+musc-0223 [Idolvinnare] Vilken Idolvinnare vann Melodifestivalen 2021 med Voices? | 0) Benjamin Ingrosso / 1) Darin / 2) Tusse / 3) Danny Saucedo
+musc-0224 [A cappella] Vilken svensk a cappella-grupp bildades 1984 av bland andra Anders Edenroth och Margareta Bengtson? | 0) The Real Group / 1) Ainbusk / 2) Gemini / 3) Triad
+musc-0225 [OS-musik] Vilken norsk sångerska uppträdde vid både invigningen och avslutningen av vinter-OS i Lillehammer 1994? | 0) Wenche Myhre / 1) Sigrid / 2) Lene Marlin / 3) Sissel Kyrkjebø
+musc-0226 [Norsk pop] Vilken norsk sångerska debuterade 1998 med singeln Unforgivable Sinner? | 0) Aurora / 1) Sissel Kyrkjebø / 2) Sigrid / 3) Lene Marlin
+musc-0227 [Dansk pop i Asien] I vilken världsdel har danska Michael Learns to Rock haft sina största framgångar? | 0) Nordamerika / 1) Afrika / 2) Sydamerika / 3) Asien
+musc-0228 [Dansk pop] Vilken dansk grupp är mest känd för hitsen Sunshine Reggae och White Horse? | 0) Infernal / 1) Gasolin' / 2) Aqua / 3) Laid Back
+musc-0229 [Finsk pop] Med vilken låt slog finska Sunrise Avenue igenom 2006? | 0) Bittersweet / 1) Hollywood Hills / 2) In the Shadows / 3) Fairytale Gone Bad
+musc-0230 [Silverplats] Vilken irländsk sångerska kom tvåa efter Herreys i Eurovision 1984? | 0) Niamh Kavanagh / 1) Dana / 2) Eimear Quinn / 3) Linda Martin
+musc-0231 [Värdstäder] Carola vann Eurovision 1991 – i vilken stad avgjordes tävlingen det året? | 0) Dublin / 1) Zagreb / 2) Rom / 3) Lausanne
+musc-0232 [Benny Andersson] Med vilket orkesterprojekt har Benny Andersson haft stora framgångar sedan 2000? | 0) Hep Stars Revival / 1) Benny & the Jets / 2) Benny Andersson Big Band / 3) Benny Anderssons orkester
+musc-0233 [Lång paus] Hur många år gick det mellan ABBA:s åttonde och nionde studioalbum? | 0) 25 år / 1) 40 år / 2) 20 år / 3) 30 år
+musc-0234 [Segerräkning] Hur många gånger hade Sverige vunnit Eurovision efter segern 2023? | 0) Fem gånger / 1) Åtta gånger / 2) Sju gånger / 3) Sex gånger
+musc-0235 [Grannarnas Mello] Vad heter Norges uttagning till Eurovision Song Contest? | 0) Melodi Grand Prix / 1) Söngvakeppnin / 2) Uuden Musiikin Kilpailu / 3) Norsk Sangfestival
+musc-0236 [Popgrupper] Vilka länder kom medlemmarna i popgruppen Aqua från? | 0) Danmark och Norge / 1) Sverige och Norge / 2) Danmark och Island / 3) Danmark och Sverige
+musc-0237 [Folkmusik] Vilket instrument dominerar vanligtvis i ett svenskt spelmanslag? | 0) Fiol / 1) Dragspel / 2) Klarinett / 3) Gitarr
+musc-0238 [Schlagerhistoria] Med vilken låt representerade Tommy Körberg Sverige i Eurovision 1969? | 0) Drömmen om Elin / 1) Lilla stjärna / 2) Judy min vän / 3) Nygammal vals
+musc-0239 [Dubbel vinnare] Med vilken ballad vann Johnny Logan Eurovision Song Contest 1987? | 0) Why Me? / 1) What's Another Year / 2) Rock 'n' Roll Kids / 3) Hold Me Now
+musc-0240 [Jugoslavisk seger] Vilket land vann Eurovision Song Contest 1989 med gruppen Rivas Rock Me? | 0) Turkiet / 1) Ungern / 2) Jugoslavien / 3) Grekland
+musc-0241 [Senaste vinnare] Vilket land vann Eurovision Song Contest 2025 med Wasted Love? | 0) Schweiz / 1) Israel / 2) Österrike / 3) Sverige
+musc-0242 [Visrock] I vilken stad växte Lars Winnerbäck upp? | 0) Norrköping / 1) Örebro / 2) Västerås / 3) Linköping
+musc-0243 [Svensk pop] På vilket Veronica Maggio-album från 2011 finns singeln Jag kommer? | 0) Den första är alltid gratis / 1) Satan i gatan / 2) Och vinnaren är... / 3) Handen i fickan fast jag bryr mig
+musc-0244 [Svensk hiphop] Vilken svensk rappare slog igenom med Mikrofonkåt och Vinden har vänt? | 0) Petter / 1) Ken Ring / 2) Dogge Doggelito / 3) Timbuktu
+musc-0245 [Genombrott] Vilken singel blev Lalehs stora genombrott 2005? | 0) Some Die Young / 1) Goliat / 2) Live Tomorrow / 3) Invisible (My Song)
+musc-0246 [Göteborgsrock] I vilket Göteborgsband spelade Håkan Hellström innan han blev soloartist? | 0) Bob Hund / 1) Broder Daniel / 2) The Soundtrack of Our Lives / 3) Kent
+musc-0247 [Revyer] Vilket nöjesföretag, känt för sina revyer, grundade Povel Ramel 1952? | 0) Galenskaparna / 1) Knäppupp / 2) Hasseåtage / 3) Wermlandsoperan
+musc-0248 [Mello] Hur ofta har Melodifestivalen arrangerats sedan 1958, med bara några få undantag? | 0) Vart femte år / 1) Vart tredje år / 2) Vartannat år / 3) Varje år
+musc-0249 [Första instrumentet] Vid sex års ålder fick Benny Andersson sitt första musikinstrument – vilket? | 0) Dragspel / 1) Piano / 2) Gitarr / 3) Fiol
+musc-0250 [Hitmakare] Vilken svensk producentduo skrev och producerade Britney Spears hit Toxic? | 0) Teddybears / 1) Galantis / 2) The Knife / 3) Bloodshy & Avant

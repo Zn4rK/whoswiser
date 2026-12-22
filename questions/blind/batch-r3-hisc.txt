@@ -1,0 +1,250 @@
+hisc-0001 [Första världskriget] Vem avlossade skotten som dödade den österrikiske tronföljaren Franz Ferdinand 1914? | 0) Dragutin Dimitrijević / 1) Gavrilo Princip / 2) Luigi Lucheni / 3) Leon Czolgosz
+hisc-0002 [Krigsplaner] Genom vilket land skulle den tyska huvudstyrkan enligt Schlieffenplanen gå in i Frankrike? | 0) Danmark / 1) Schweiz / 2) Belgien / 3) Italien
+hisc-0003 [Första världskriget] Hur fördes delar av Paris garnison ut till fronten under slaget vid Marne 1914? | 0) Med flodbåtar / 1) Med tunnelbanan / 2) Med cyklar / 3) Med taxibilar
+hisc-0004 [Östfronten] Vilket lands armé led ett förkrossande nederlag mot Tyskland i slaget vid Tannenberg 1914? | 0) Serbien / 1) Frankrike / 2) Rumänien / 3) Ryssland
+hisc-0005 [Västfronten] Vid vilken fransk stad utkämpades ett av krigshistoriens längsta slag under första världskriget? | 0) Amiens / 1) Nancy / 2) Reims / 3) Verdun
+hisc-0006 [Nya vapen] I vilket slag 1916 användes stridsvagnen för första gången? | 0) Slaget vid Marne / 1) Slaget vid Tannenberg / 2) Slaget vid Somme / 3) Slaget vid Verdun
+hisc-0007 [Till sjöss] Vilket sjöslag 1916 var den enda fullskaliga drabbningen mellan slagskepp under första världskriget? | 0) Skagerrakslaget / 1) Slaget vid Doggers bank / 2) Slaget vid Coronel / 3) Slaget vid Falklandsöarna
+hisc-0008 [Julen 1914] Vilken sport spelade fiendesoldater mot varandra under julfreden 1914? | 0) Baseboll / 1) Cricket / 2) Fotboll / 3) Rugby
+hisc-0009 [Hemliga telegram] Vilket land föreslog Tyskland i Zimmermanntelegrammet skulle gå i krig mot USA? | 0) Spanien / 1) Mexiko / 2) Kuba / 3) Kanada
+hisc-0010 [Fredsslut] Genom vilken fred lämnade Ryssland första världskriget i mars 1918? | 0) Freden i Riga / 1) Freden i Bukarest / 2) Freden i Brest-Litovsk / 3) Freden i Tartu
+hisc-0011 [Vapenvila] I vad skrevs vapenstilleståndet 1918 under, något Hitler lät upprepa med Frankrike 1940? | 0) Ett fältsjukhus / 1) Ett jaktslott / 2) Ett slagskepp / 3) En järnvägsvagn
+hisc-0012 [Byte av sida] Vilket land lämnade sina allierade Tyskland och Österrike-Ungern och gick med i ententen 1915? | 0) Grekland / 1) Rumänien / 2) Bulgarien / 3) Italien
+hisc-0013 [Efter kriget] Vilken stad blev genom Versaillesfreden en fri stad under Nationernas förbunds beskydd? | 0) Breslau / 1) Stettin / 2) Königsberg / 3) Danzig
+hisc-0014 [Nationernas förbund] Vilket år blev Tyskland medlem i Nationernas förbund? | 0) 1933 / 1) 1920 / 2) 1926 / 3) 1919
+hisc-0015 [Till sjöss] Var sänkte den internerade tyska flottan sina egna fartyg i juni 1919? | 0) Scapa Flow / 1) Skagen / 2) Wilhelmshaven / 3) Kiel
+hisc-0016 [Till minne] Under vilket monument i Paris begravdes en okänd soldat från första världskriget 1920? | 0) Panthéon / 1) Invalidkyrkan / 2) Eiffeltornet / 3) Triumfbågen
+hisc-0017 [Till minne] Vilken blomma bärs i Storbritannien till minne av de stupade i första världskriget? | 0) Nejlika / 1) Vallmo / 2) Ros / 3) Prästkrage
+hisc-0018 [Stridsgaser] Efter vilken belgisk stad har stridsgasen yperit, även kallad senapsgas, fått sitt namn? | 0) Ypern / 1) Antwerpen / 2) Liège / 3) Namur
+hisc-0019 [Krigets kanoner] Vad var Tjocka Bertha under första världskriget? | 0) Ett tyskt luftskepp / 1) En tysk mörsare / 2) En tysk ubåt / 3) Ett tyskt slagskepp
+hisc-0020 [Spioner] Under vilket namn blev den nederländska dansösen Margaretha Zelle känd? | 0) Mata Hari / 1) Cléo de Mérode / 2) Lola Montez / 3) La Belle Otero
+hisc-0021 [Efter kriget] Vilket land förlorade över två tredjedelar av sin yta genom Trianonfördraget 1920? | 0) Bulgarien / 1) Turkiet / 2) Ungern / 3) Österrike
+hisc-0022 [Myter] Vad fick den tyska armén enligt en efterkrigsmyt i ryggen av politikerna och hemmafronten? | 0) Ett pistolskott / 1) Ett yxhugg / 2) Ett spjutkast / 3) En dolkstöt
+hisc-0023 [Ententen] Vilka tre stormakter ingick i trippelententen vid första världskrigets utbrott? | 0) Storbritannien, Frankrike och USA / 1) Storbritannien, Frankrike och Ryssland / 2) Frankrike, Ryssland och Serbien / 3) Storbritannien, Frankrike och Italien
+hisc-0024 [Revolution i Tyskland] Vem utropade på eget bevåg den tyska republiken i november 1918? | 0) Walther Rathenau / 1) Gustav Stresemann / 2) Friedrich Ebert / 3) Philipp Scheidemann
+hisc-0025 [Ryssland 1905] I vilken stad sköts demonstranter ner på blodiga söndagen i januari 1905? | 0) Kiev / 1) Odessa / 2) Sankt Petersburg / 3) Moskva
+hisc-0026 [Ryska revolutionen] Genom vilket krigförande land fick Lenin resa i ett plomberat tåg på väg hem 1917? | 0) Tyskland / 1) Frankrike / 2) Österrike-Ungern / 3) Italien
+hisc-0027 [Ryska revolutionen] Från vilket fartyg signalerades anfallet mot Vinterpalatset under oktoberrevolutionen? | 0) Kryssaren Aurora / 1) Slagskeppet Marat / 2) Slagskeppet Potemkin / 3) Kryssaren Varjag
+hisc-0028 [Hemlig polis] Vad hette den säkerhetspolis som Lenins regering grundade i december 1917? | 0) Ochrana / 1) Tjekan / 2) Stasi / 3) KGB
+hisc-0029 [Inbördeskrig] Vilka två sidor stod huvudsakligen mot varandra i ryska inbördeskriget 1918–1921? | 0) De svarta och de vita / 1) De gröna och de gula / 2) De röda och de vita / 3) De röda och de blå
+hisc-0030 [Sovjetekonomi] Vad kallades den politik som 1921 tillät viss privat handel i Sovjetryssland? | 0) Glasnost / 1) Kollektivisering / 2) NEP / 3) Perestrojka
+hisc-0031 [Ett nytt land] Vilket år utropades Sovjetunionen? | 0) 1918 / 1) 1922 / 2) 1924 / 3) 1917
+hisc-0032 [I exil] I vilket land mördades revolutionären Lev Trotskij 1940? | 0) Mexiko / 1) Frankrike / 2) Norge / 3) Turkiet
+hisc-0033 [Uppror] Var gjorde matroser i mars 1921 uppror mot bolsjevikregimen? | 0) Archangelsk / 1) Kronstadt / 2) Sevastopol / 3) Vladivostok
+hisc-0034 [Nya namn] Vad döptes Sankt Petersburg om till 1914 för att slippa ett tyskklingande namn? | 0) Petrograd / 1) Nyen / 2) Leningrad / 3) Petrozavodsk
+hisc-0035 [Sovjetekonomi] Vilket år beslutades Sovjetunionens första femårsplan? | 0) 1934 / 1) 1917 / 2) 1921 / 3) 1928
+hisc-0036 [Stalintiden] Vad kallas Stalins förföljelse av verkliga och inbillade statsfiender under 1930-talet? | 0) Stora utrensningen / 1) Röda terrorn / 2) Stora språnget / 3) Tövädret
+hisc-0037 [Internationalen] I vilken stad bildades Kommunistiska internationalen, Komintern, 1919? | 0) Petrograd / 1) Moskva / 2) Genève / 3) Berlin
+hisc-0038 [Ryssland 1905] Vad lovade tsar Nikolaj II i oktobermanifestet 1905, efter revolutionen samma år? | 0) Att avskaffa livegenskapen / 1) Att abdikera / 2) Ett parlament med lagstiftande makt / 3) Att dra sig ur kriget mot Japan
+hisc-0039 [Mellankrigstiden] Vilken stat återupprättades genom Lateranfördragen mellan Italien och påven 1929? | 0) Monaco / 1) Vatikanstaten / 2) San Marino / 3) Malta
+hisc-0040 [Fascismen] Vad kallades Mussolinis fascistiska milis efter sin klädsel? | 0) Svartskjortorna / 1) Blåskjortorna / 2) Brunskjortorna / 3) Rödskjortorna
+hisc-0041 [Fascismen] Vad bestod fasces av, den romerska maktsymbol som gett fascismen dess namn? | 0) Ett knippe träspön / 1) Ett par korslagda svärd / 2) En örn av brons / 3) En lagerkrans
+hisc-0042 [Kolonialkrig] Vilket afrikanskt land anfölls av Mussolinis Italien i oktober 1935? | 0) Eritrea / 1) Somalia / 2) Etiopien / 3) Libyen
+hisc-0043 [Nazismens väg] I vilken stad gjorde Hitler och hans parti ett misslyckat kuppförsök i november 1923? | 0) Berlin / 1) Nürnberg / 2) Wien / 3) München
+hisc-0044 [Nazismens väg] Var befann sig Hitler när han dikterade första delen av Mein Kampf? | 0) I exil i Österrike / 1) På sitt hus i Alperna / 2) I fängelset i Landsberg / 3) I ett kloster i Bayern
+hisc-0045 [Berlin 1933] Vilken byggnad i Berlin härjades av en brand i februari 1933, kort efter nazisternas maktövertagande? | 0) Riksdagshuset / 1) Rikskansliet / 2) Stadsslottet / 3) Operan Unter den Linden
+hisc-0046 [Nazismens väg] Vilken nazistisk organisation drabbades av utrensningen under de långa knivarnas natt 1934? | 0) SS / 1) Gestapo / 2) Hitlerjugend / 3) SA
+hisc-0047 [Diktatorns titel] Vilken titel antog Hitler 1934 när han slog ihop ämbetena som rikskansler och rikspresident? | 0) Duce / 1) Führer / 2) Reichsmarschall / 3) Kaiser
+hisc-0048 [Nazityskland] Vad var Gestapo i Nazityskland? | 0) Flygvapnet / 1) Propagandaministeriet / 2) Ungdomsrörelsen / 3) Den hemliga statspolisen
+hisc-0049 [Nazityskland] Vem var Nazitysklands propagandaminister? | 0) Rudolf Hess / 1) Joseph Goebbels / 2) Heinrich Himmler / 3) Hermann Göring
+hisc-0050 [Nazityskland] I vilken stad presenterades de antisemitiska raslagarna 1935 under en partidag? | 0) München / 1) Nürnberg / 2) Leipzig / 3) Berlin
+hisc-0051 [Nazityskland] Vad kallas pogromen mot judar i Tyskland natten mellan den 9 och 10 november 1938? | 0) Långa knivarnas natt / 1) Kristallnatten / 2) Valborgsnatten / 3) Bartolomeinatten
+hisc-0052 [Mot kriget] Vilket område lät Hitler besätta med trupper i mars 1936, i strid med Versaillesfördraget? | 0) Memelland / 1) Sudetlandet / 2) Rhenlandet / 3) Elsass
+hisc-0053 [Mot kriget] Vilket tyskt ord används för Nazitysklands anslutning av sitt södra grannland i mars 1938? | 0) Gleichschaltung / 1) Anschluss / 2) Blitzkrieg / 3) Lebensraum
+hisc-0054 [Mot kriget] Vilket område fick Tjeckoslovakien avstå till Tyskland enligt Münchenöverenskommelsen 1938? | 0) Böhmen och Mähren / 1) Slovakien / 2) Karpatorutenien / 3) Sudetlandet
+hisc-0055 [Folkomröstningar] Vilket område röstade 1935 med över 90 procent för att förenas med Tyskland? | 0) Schlesien / 1) Saarland / 2) Sudetlandet / 3) Memelland
+hisc-0056 [Spanien] Mellan vilka år pågick spanska inbördeskriget? | 0) 1934–1937 / 1) 1931–1934 / 2) 1939–1942 / 3) 1936–1939
+hisc-0057 [Spanien] Vad kallades de utländska frivilliga förband som stred på regeringssidan i spanska inbördeskriget? | 0) Condorlegionen / 1) Främlingslegionen / 2) Internationella brigaderna / 3) Blå divisionen
+hisc-0058 [Irland] I vilken stad hade påskupproret 1916 sitt centrum? | 0) Dublin / 1) Belfast / 2) Cork / 3) Limerick
+hisc-0059 [Irland] Vad kallades den irländska stat som fanns mellan 1922 och 1937? | 0) Irländska kungariket / 1) Förenade Irland / 2) Irländska samväldet / 3) Irländska fristaten
+hisc-0060 [Storbritannien] Vilket år lamslogs Storbritannien av en nio dagar lång generalstrejk? | 0) 1919 / 1) 1911 / 2) 1931 / 3) 1926
+hisc-0061 [Rösträtt] Vem ledde den brittiska suffragettrörelsen som kämpade för kvinnors rösträtt? | 0) Florence Nightingale / 1) Emmeline Pankhurst / 2) Mary Wollstonecraft / 3) Virginia Woolf
+hisc-0062 [Fredsavtal] I vilken schweizisk stad förhandlades 1925 fram avtal som skulle säkra freden i Västeuropa? | 0) Locarno / 1) Genève / 2) Montreux / 3) Lausanne
+hisc-0063 [Fredsavtal] Vad förband sig länderna att inte använda i Briand–Kellogg-pakten från 1928? | 0) Anfallskrig / 1) Ubåtar / 2) Stridsgas / 3) Handelsblockader
+hisc-0064 [Nya stater] Vad hette Jugoslavien när landet bildades 1918? | 0) Sydslaviska förbundsrepubliken / 1) Serbernas, kroaternas och slovenernas kungarike / 2) Illyriska kungariket / 3) Storserbiska kungariket
+hisc-0065 [Kina] Vilken kejsardynasti störtades genom Xinhairevolutionen i Kina 1911? | 0) Yuandynastin / 1) Mingdynastin / 2) Qingdynastin / 3) Handynastin
+hisc-0066 [Kina] Vilken provins, som Japan fick överta i Versaillesfreden, väckte protesterna i Kinas fjärde maj-rörelse 1919? | 0) Guangdong / 1) Shandong / 2) Manchuriet / 3) Fujian
+hisc-0067 [Kina] I vilken stad grundades Kinas kommunistiska parti 1921? | 0) Shanghai / 1) Kanton / 2) Peking / 3) Nanjing
+hisc-0068 [Japan expanderar] Vilken kinesisk region invaderade Japan efter Mukdenincidenten 1931? | 0) Xinjiang / 1) Yunnan / 2) Tibet / 3) Manchuriet
+hisc-0069 [Japan expanderar] Vilken incident nära Peking 1937 brukar ses som inledningen på andra kinesisk-japanska kriget? | 0) Boxarupproret / 1) Mukdenincidenten / 2) Marco Polo-broincidenten / 3) Shanghaiincidenten
+hisc-0070 [Rysk-japanska kriget] I vilket sjöslag 1905 förstörde Japan större delen av den ryska flottan? | 0) Slaget vid Midway / 1) Slaget vid Tsushima / 2) Slaget vid Leyte / 3) Slaget vid Jylland
+hisc-0071 [Rysk-japanska kriget] Om vilken hamnstad på Liaodonghalvön stod striderna främst i rysk-japanska kriget? | 0) Port Arthur / 1) Vladivostok / 2) Qingdao / 3) Hongkong
+hisc-0072 [Japan expanderar] Vilket år slöts det avtal genom vilket Japan annekterade Korea? | 0) 1905 / 1) 1931 / 2) 1910 / 3) 1895
+hisc-0073 [Nationernas förbund] Vilka två länder lämnade Nationernas förbund år 1933? | 0) Tyskland och Italien / 1) Tyskland och Japan / 2) Italien och Japan / 3) Sovjetunionen och Japan
+hisc-0074 [Nya Turkiet] Vilken huvudbonad förbjöds i Turkiet 1925 som ett avståndstagande från det osmanska arvet? | 0) Fez / 1) Halmhatt / 2) Basker / 3) Cylinderhatt
+hisc-0075 [Nya Turkiet] Vilket fredsavtal från 1923 fastställde i stort den moderna turkiska statens gränser? | 0) Freden i Sèvres / 1) Lausannefreden / 2) Versaillesfreden / 3) Trianonfördraget
+hisc-0076 [Mellanöstern] Vilket uttalande från 1917 stödde ett judiskt nationalhem i Palestina? | 0) Sykes-Picot-avtalet / 1) Kairokonferensen / 2) Vita boken / 3) Balfourdeklarationen
+hisc-0077 [Mellanöstern] Vilka två länder slöt det hemliga Sykes-Picot-avtalet om Mellanöstern 1916? | 0) Frankrike och Italien / 1) Frankrike och Storbritannien / 2) Tyskland och Osmanska riket / 3) Storbritannien och Ryssland
+hisc-0078 [Självständighet] Vilket land blev självständigt efter tredje anglo-afghanska kriget 1919? | 0) Tibet / 1) Persien / 2) Afghanistan / 3) Nepal
+hisc-0079 [Självständighet] Vilket år blev Egypten formellt självständigt från Storbritannien? | 0) 1882 / 1) 1952 / 2) 1936 / 3) 1922
+hisc-0080 [Gandhi] Vad kallas filosofin om icke-våldsligt motstånd som utvecklades i Indiens frihetskamp? | 0) Satyagraha / 1) Swadeshi / 2) Hindutva / 3) Swaraj
+hisc-0081 [Kolonialtiden] Vilket land hade suveränitet över Filippinerna från 1898 till självständigheten 1946? | 0) Japan / 1) Spanien / 2) Storbritannien / 3) USA
+hisc-0082 [Självständighet] Vem utropade Demokratiska republiken Vietnams självständighet i september 1945? | 0) Vo Nguyen Giap / 1) Bao Dai / 2) Ngo Dinh Diem / 3) Ho Chi Minh
+hisc-0083 [Asien] Vilket land utropades till folkrepublik 1924, när den buddhistiska härskaren Bogd Khan dog? | 0) Bhutan / 1) Mongoliet / 2) Nepal / 3) Tibet
+hisc-0084 [Förbudstiden] Vad var förbjudet att tillverka och sälja i USA under förbudstiden 1920–1933? | 0) Spelkort / 1) Tobak / 2) Kaffe / 3) Alkoholhaltiga drycker
+hisc-0085 [Gangstrar] För vilket brott dömdes gangsterkungen Al Capone till slut? | 0) Spritsmuggling / 1) Bankrån / 2) Mord / 3) Skattebrott
+hisc-0086 [Rösträtt] Vilket år infördes kvinnlig rösträtt i hela USA genom det 19:e tillägget till konstitutionen? | 0) 1945 / 1) 1920 / 2) 1928 / 3) 1913
+hisc-0087 [Börskraschen] Vad kallas dagen då börskraschen på Wall Street inleddes i oktober? | 0) Svarta torsdagen / 1) Blodiga söndagen / 2) Svarta onsdagen / 3) Svarta fredagen
+hisc-0088 [Nya stater] Från vilket land fick Panama sin slutliga självständighet 1903? | 0) Mexiko / 1) Colombia / 2) Costa Rica / 3) Spanien
+hisc-0089 [Rättegångar] Vad hade läraren John Scopes undervisat om när han åtalades i den så kallade approcessen 1925? | 0) Sexualkunskap / 1) Kommunismen / 2) Kvinnlig rösträtt / 3) Utvecklingsläran
+hisc-0090 [Sydamerika] Vilka två länder utkämpade Chacokriget 1932–1935? | 0) Argentina och Paraguay / 1) Bolivia och Paraguay / 2) Chile och Peru / 3) Bolivia och Chile
+hisc-0091 [Centralamerika] Vilken upprorsledare mot USA i Nicaragua 1927–1933 har gett namn åt sandinisterna? | 0) Farabundo Martí / 1) Emiliano Zapata / 2) Anastasio Somoza / 3) Augusto César Sandino
+hisc-0092 [Samväldet] Vilket år blev Australiens sex kolonier en federation? | 0) 1920 / 1) 1901 / 2) 1851 / 3) 1788
+hisc-0093 [Samväldet] Vilket år bildades Sydafrikanska unionen? | 0) 1899 / 1) 1931 / 2) 1910 / 3) 1948
+hisc-0094 [Katastrofer] I vilken kanadensisk hamnstad kolliderade två fartyg 1917 och orsakade en våldsam explosion? | 0) Halifax / 1) Vancouver / 2) Montréal / 3) Québec
+hisc-0095 [Krigsutbrottet] Vilket land anföll Tyskland den 1 september 1939? | 0) Polen / 1) Tjeckoslovakien / 2) Frankrike / 3) Danmark
+hisc-0096 [Krigsutbrottet] I vilken stad undertecknades Molotov–Ribbentrop-pakten i augusti 1939? | 0) Berlin / 1) Warszawa / 2) Moskva / 3) Brest-Litovsk
+hisc-0097 [Försvarslinjer] Vad hette befästningslinjen som Frankrike byggde mot Tyskland under mellankrigstiden? | 0) Siegfriedlinjen / 1) Maginotlinjen / 2) Atlantvallen / 3) Mannerheimlinjen
+hisc-0098 [Västfronten] Vad kallas perioden 1939–1940 då inga större strider förekom på västfronten? | 0) Ställningskriget / 1) Blixtkriget / 2) Låtsaskriget / 3) Vinterkriget
+hisc-0099 [Frankrike 1940] I vilket radiobolags sändningar manade de Gaulle fransmännen att fortsätta kampen den 18 juni 1940? | 0) Radio Moskva / 1) Radio Paris / 2) Voice of America / 3) BBC
+hisc-0100 [Luftkriget] Vad kallas den tyska bombkampanjen mot London som inleddes i september 1940? | 0) Blitzen / 1) Operation Sjölejon / 2) Baedekerräderna / 3) Slaget om Atlanten
+hisc-0101 [Krigsplaner] Vad hette Tysklands aldrig genomförda plan att invadera Storbritannien? | 0) Operation Overlord / 1) Operation Sjölejon / 2) Operation Weserübung / 3) Operation Barbarossa
+hisc-0102 [Östfronten] Vad var kodnamnet för Tysklands anfall på Sovjetunionen den 22 juni 1941? | 0) Operation Market Garden / 1) Operation Zitadelle / 2) Operation Barbarossa / 3) Operation Sjölejon
+hisc-0103 [Leningrad] Ungefär hur länge varade belägringen av Leningrad under andra världskriget? | 0) Cirka 300 dagar / 1) Cirka 90 dagar / 2) Cirka 900 dagar / 3) Cirka 1 500 dagar
+hisc-0104 [Leningrad] Över vilken sjö gick isvägen livets väg till det belägrade Leningrad? | 0) Ladoga / 1) Ilmen / 2) Onega / 3) Peipus
+hisc-0105 [Ökenkriget] Vilken tysk general kallades populärt för Ökenräven? | 0) Erwin Rommel / 1) Gerd von Rundstedt / 2) Erich von Manstein / 3) Heinz Guderian
+hisc-0106 [Ökenkriget] Vid vilken egyptisk ort utkämpades slaget som blev en vändpunkt i ökenkriget hösten 1942? | 0) el-Alamein / 1) Tripoli / 2) Tobruk / 3) Benghazi
+hisc-0107 [Italien 1943] Vilken ö erövrade de allierade i Operation Husky 1943? | 0) Korsika / 1) Malta / 2) Sicilien / 3) Sardinien
+hisc-0108 [Dagen D] Vad var kodnamnet för den allierade invasion av Frankrike som inleddes på Dagen D? | 0) Operation Husky / 1) Operation Torch / 2) Operation Market Garden / 3) Operation Overlord
+hisc-0109 [Dagen D] Vilket datum ägde de allierades landstigning på Dagen D rum? | 0) 8 maj 1944 / 1) 6 augusti 1944 / 2) 6 juni 1944 / 3) 1 september 1944
+hisc-0110 [Dagen D] Vilket lands trupper hade till uppgift att inta Juno Beach på Dagen D? | 0) Polens / 1) Storbritanniens / 2) USA:s / 3) Kanadas
+hisc-0111 [Västfronten 1944] Vid vilken stad skulle fallskärmstrupper ta bron över Rhen i Operation Market Garden 1944? | 0) Arnhem / 1) Rotterdam / 2) Maastricht / 3) Utrecht
+hisc-0112 [Västfronten 1944] I vilket bergsområde inledde Tyskland en överraskande motoffensiv i december 1944? | 0) Harz / 1) Ardennerna / 2) Schwarzwald / 3) Vogeserna
+hisc-0113 [Uppror] I vilken huvudstad inledde motståndsrörelsen ett stort uppror mot tyskarna den 1 augusti 1944? | 0) Warszawa / 1) Budapest / 2) Wien / 3) Prag
+hisc-0114 [Toppmöten] På vilken halvö ligger Jalta, där de allierade ledarna möttes i februari 1945? | 0) Peloponnesos / 1) Kamtjatka / 2) Kolahalvön / 3) Krim
+hisc-0115 [Toppmöten] I vilken stad möttes Roosevelt, Churchill och Stalin i november 1943? | 0) Kairo / 1) Ankara / 2) Casablanca / 3) Teheran
+hisc-0116 [Toppmöten] På vilket slott hölls segrarmakternas konferens i Potsdam sommaren 1945? | 0) Bellevue / 1) Sanssouci / 2) Cecilienhof / 3) Charlottenburg
+hisc-0117 [Motstånd] Vem placerade bomben i attentatet mot Hitler den 20 juli 1944? | 0) Ludwig Beck / 1) Wilhelm Canaris / 2) Erwin Rommel / 3) Claus von Stauffenberg
+hisc-0118 [Motstånd] Vilken motståndsgrupp bildade studenter i München, bland dem syskonen Hans och Sophie Scholl? | 0) Edelweisspiraterna / 1) Kreisaukretsen / 2) Vita rosen / 3) Röda kapellet
+hisc-0119 [Förintelsen] I vilken förort till Berlin höll ledande nazister en ökänd konferens i januari 1942? | 0) Köpenick / 1) Pankow / 2) Spandau / 3) Wannsee
+hisc-0120 [Förintelsen] Vilket datum 1945 befriades koncentrationslägret Auschwitz av Röda armén? | 0) 6 juni / 1) 15 april / 2) 8 maj / 3) 27 januari
+hisc-0121 [Förintelsen] I vilken stad levde Anne Frank och hennes familj när de gick under jorden? | 0) Amsterdam / 1) Rotterdam / 2) Frankfurt / 3) Haag
+hisc-0122 [Räddare] Vilken japansk diplomat utfärdade 1940 tusentals visum till judiska flyktingar? | 0) Shigeru Yoshida / 1) Isoroku Yamamoto / 2) Mamoru Shigemitsu / 3) Chiune Sugihara
+hisc-0123 [Till sjöss] I vilken flodmynning sänkte besättningen det tyska pansarskeppet Admiral Graf Spee 1939? | 0) Kongofloden / 1) Río de la Plata / 2) Amazonas / 3) Orinoco
+hisc-0124 [Östfronten] Vilken tysk fältmarskalk blev i februari 1943 den förste i kriget att kapitulera? | 0) Friedrich Paulus / 1) Wilhelm Keitel / 2) Walter Model / 3) Erwin Rommel
+hisc-0125 [Luftlandsättning] Vilken grekisk ö erövrade Tyskland 1941 genom en stor luftburen invasion? | 0) Korfu / 1) Lesbos / 2) Rhodos / 3) Kreta
+hisc-0126 [Ockupation] Vilka ögrupper under brittiska kronan ockuperades av Tyskland under andra världskriget? | 0) Orkneyöarna / 1) Kanalöarna / 2) Hebriderna / 3) Shetlandsöarna
+hisc-0127 [Allianser] Vilka två länder slöt Atlantdeklarationen i augusti 1941? | 0) Storbritannien och USA / 1) USA och Sovjetunionen / 2) Storbritannien och Frankrike / 3) USA och Kanada
+hisc-0128 [Allianser] Vad kallades den amerikanska lag från 1941 som lät USA förse de allierade med krigsmateriel? | 0) Lend-Lease Act / 1) Marshallplanen / 2) New Deal / 3) Neutrality Act
+hisc-0129 [Allianser] Vad kallades alliansen mellan Tyskland, Italien och Japan under andra världskriget? | 0) Axelmakterna / 1) Heliga alliansen / 2) Trippelententen / 3) Centralmakterna
+hisc-0130 [Krigsslutet] Vilket datum firas segerdagen 1945 i större delen av Europa? | 0) 11 november / 1) 8 maj / 2) 1 maj / 3) 6 juni
+hisc-0131 [Frankrike 1944] Vilken månad 1944 befriades Paris från den tyska ockupationen? | 0) Oktober / 1) December / 2) Juni / 3) Augusti
+hisc-0132 [Efter kriget] I vilken stad hölls den internationella rättegången mot ledande nazister 1945–1946? | 0) Berlin / 1) Haag / 2) Nürnberg / 3) Genève
+hisc-0133 [Östfronten] Vid vilken rysk stad utkämpades slaget som tyskarna kallade Operation Zitadelle 1943? | 0) Minsk / 1) Kiev / 2) Smolensk / 3) Kursk
+hisc-0134 [Stilla havet] Vilket slag i juni 1942 blev en vändpunkt för kriget i Stilla havet? | 0) Slaget vid Leyte / 1) Slaget om Iwo Jima / 2) Slaget vid Midway / 3) Slaget om Okinawa
+hisc-0135 [Stilla havet] I vilken ögrupp ligger Guadalcanal, där de allierade inledde en stor offensiv i augusti 1942? | 0) Salomonöarna / 1) Filippinerna / 2) Marianerna / 3) Marshallöarna
+hisc-0136 [Stilla havet] Vilken stad bombades vid den amerikanska Doolittleräden? | 0) Tokyo / 1) Hiroshima / 2) Osaka / 3) Kyoto
+hisc-0137 [Stilla havet] Vem var överbefälhavare för den japanska flottan under andra världskrigets första år? | 0) Isoroku Yamamoto / 1) Heihachiro Togo / 2) Tomoyuki Yamashita / 3) Hideki Tojo
+hisc-0138 [Asien 1942] Vilken brittisk stad i Sydostasien erövrades av japanska trupper i februari 1942? | 0) Hongkong / 1) Kuala Lumpur / 2) Singapore / 3) Rangoon
+hisc-0139 [Stilla havet] Vilken japansk ö var skådeplats för ett stort slag mellan april och juni 1945? | 0) Kyushu / 1) Okinawa / 2) Iwo Jima / 3) Hokkaido
+hisc-0140 [Atombomberna] Vad hette B-29-planet som fällde den första atombomben i augusti 1945? | 0) Bockscar / 1) Enola Gay / 2) Memphis Belle / 3) Spirit of St. Louis
+hisc-0141 [Atombomberna] Över vilken stad fälldes den andra atombomben den 9 augusti 1945? | 0) Hiroshima / 1) Yokohama / 2) Nagasaki / 3) Kokura
+hisc-0142 [Atombomberna] I vilken amerikansk delstat provsprängdes den första atombomben i juli 1945? | 0) Utah / 1) Nevada / 2) Arizona / 3) New Mexico
+hisc-0143 [Krigsslutet] Vem meddelade Japans kapitulation i ett inspelat radiotal den 15 augusti 1945? | 0) Hideki Tojo / 1) Kejsar Hirohito / 2) Isoroku Yamamoto / 3) Douglas MacArthur
+hisc-0144 [Rösträtt] Vilket land blev 1906 det första i Europa med rösträtt för kvinnor i nationella val? | 0) Finland / 1) Storbritannien / 2) Danmark / 3) Norge
+hisc-0145 [Finland] Vilket år utkämpades finska inbördeskriget? | 0) 1918 / 1) 1919 / 2) 1917 / 3) 1921
+hisc-0146 [Ålandsfrågan] Vilken internationell organisation beslutade 1921 att Åland skulle tillhöra Finland? | 0) Internationella rödakorskommittén / 1) Internationella domstolen / 2) Nordiska rådet / 3) Nationernas förbund
+hisc-0147 [Vinterkriget] Vilket år inleddes vinterkriget? | 0) 1939 / 1) 1940 / 2) 1938 / 3) 1941
+hisc-0148 [Vinterkriget] Efter vilken sovjetisk politiker döpte finländarna en brandbomb under vinterkriget? | 0) Kliment Vorosjilov / 1) Lavrentij Berija / 2) Andrej Zjdanov / 3) Vjatjeslav Molotov
+hisc-0149 [Vinterkriget] Vilken stad på Karelska näset förlorade Finland genom Moskvafreden 1940? | 0) Uleåborg / 1) Åbo / 2) Tammerfors / 3) Viborg
+hisc-0150 [Finland i kriget] Mot vilket land utkämpade Finland Lapplandskriget 1944–1945? | 0) Tyskland / 1) Sovjetunionen / 2) Storbritannien / 3) Norge
+hisc-0151 [Krigsbarnen] Ungefär hur många finska barn reste till Sverige under vinterkriget och fortsättningskriget? | 0) 200 000 / 1) 70 000 / 2) 7 000 / 3) 20 000
+hisc-0152 [Norden 1940] Vilket datum 1940 anföll Tyskland Danmark och Norge? | 0) 22 juni / 1) 1 september / 2) 10 maj / 3) 9 april
+hisc-0153 [Norge 1940] Vilket tyskt krigsfartyg sänktes i Oslofjorden vid Drøbak när Tyskland anföll Norge 1940? | 0) Scharnhorst / 1) Tirpitz / 2) Bismarck / 3) Blücher
+hisc-0154 [Norge 1940] Vilken nordnorsk hamnstad var skådeplats för hårda strider mellan april och juni 1940? | 0) Narvik / 1) Bodø / 2) Hammerfest / 3) Tromsø
+hisc-0155 [Sabotage] Vad tillverkades vid Vemork i Telemark som de allierade försökte stoppa under kriget? | 0) Tungt vatten / 1) Järnmalm / 2) Aluminium / 3) Krut
+hisc-0156 [Till sjöss] Utanför vilken norsk stad sänktes det tyska slagskeppet Tirpitz i november 1944? | 0) Tromsø / 1) Bergen / 2) Trondheim / 3) Narvik
+hisc-0157 [Rösträtt] Vilket år fick kvinnor rösträtt i Norge? | 0) 1921 / 1) 1906 / 2) 1898 / 3) 1913
+hisc-0158 [Danmark] Vilket område återfick Danmark genom en folkomröstning 1920? | 0) Lauenburg / 1) Norra Schleswig / 2) Fehmarn / 3) Holstein
+hisc-0159 [Island] Vilket land ockuperade först Island i maj 1940? | 0) Tyskland / 1) Danmark / 2) Storbritannien / 3) USA
+hisc-0160 [Grönland] Vilket land byggde militärflygplatser på Grönland 1941? | 0) Kanada / 1) Storbritannien / 2) USA / 3) Tyskland
+hisc-0161 [Sverige 1914] Vad kallas demonstrationen i februari 1914 då över 30 000 bönder tågade till slottet i Stockholm? | 0) Bondeupproret / 1) Bondetåget / 2) Böndernas riksmöte / 3) Bondeståndets marsch
+hisc-0162 [Sverige och spriten] Hur slutade den svenska folkomröstningen om rusdrycksförbud 1922? | 0) Nej-sidan vann knappt / 1) Ja-sidan vann knappt / 2) Ja-sidan vann stort / 3) Nej-sidan vann stort
+hisc-0163 [Sverige i kriget] Vilken tysk division fick resa genom Sverige från Norge till Finland vid midsommar 1941? | 0) Wikingdivisionen / 1) Edelweissdivisionen / 2) Blå divisionen / 3) Engelbrechtdivisionen
+hisc-0164 [Sverige i kriget] Vad kallades transporterna av tyska soldater på svensk järnväg 1940–1943? | 0) Malmtrafiken / 1) Lejdtrafiken / 2) Permittenttrafiken / 3) Pendeltrafiken
+hisc-0165 [Beredskapstiden] Vilket djur blev symbol för den svenska vaksamhetskampanjen som startade 1941? | 0) En björn / 1) En tiger / 2) En varg / 3) Ett lodjur
+hisc-0166 [Sverige i kriget] Mellan vilka hamnar gick passagerarfartyget Hansa när det sänktes av en sovjetisk ubåt 1944? | 0) Nynäshamn och Visby / 1) Stockholm och Åbo / 2) Göteborg och Fredrikshavn / 3) Malmö och Köpenhamn
+hisc-0167 [Sverige i kriget] Vilken råvara var Sverige Nazitysklands största exportör av under andra världskriget? | 0) Olja / 1) Stenkol / 2) Gummi / 3) Järnmalm
+hisc-0168 [Försvaret] Vilket år infördes värnplikt i Sverige? | 0) 1925 / 1) 1914 / 2) 1873 / 3) 1901
+hisc-0169 [Fredspriset] Vilken svensk ärkebiskop fick Nobels fredspris 1930 för sitt ekumeniska arbete? | 0) Einar Billing / 1) Erling Eidem / 2) Nathan Söderblom / 3) Gustaf Aulén
+hisc-0170 [Folkhemmet] Vilket år fattade riksdagen beslut om en allmän folkpension? | 0) 1946 / 1) 1913 / 2) 1889 / 3) 1935
+hisc-0171 [Folkhemmet] Hur lång semester gav den första svenska semesterlagen 1938? | 0) Fyra veckor / 1) Två veckor / 2) Tre veckor / 3) En vecka
+hisc-0172 [Arbetarrörelsen] Vilket år genomfördes storstrejken i Sverige, som pågick i exakt en månad? | 0) 1909 / 1) 1902 / 2) 1931 / 3) 1917
+hisc-0173 [Arbetarrörelsen] I vilken norrländsk dalgång sköt militär mot demonstrerande arbetare i maj 1931? | 0) Klarälvdalen / 1) Indalsälvens dal / 2) Ådalen / 3) Tornedalen
+hisc-0174 [Riksdagen] Vem blev den första kvinnan i riksdagens första kammare? | 0) Elin Wägner / 1) Alva Myrdal / 2) Kerstin Hesselgren / 3) Ellen Key
+hisc-0175 [Nazityskland] Vad hette Nazitysklands ungdomsorganisation, ofta förkortad HJ? | 0) Wandervogel / 1) Hitlerjugend / 2) Komsomol / 3) Balilla
+hisc-0176 [Symboler] Vilken symbol placerade Hitler 1920 i en vit cirkel på nazistpartiets röda fana? | 0) En lagerkrans / 1) Ett järnkors / 2) Ett hakkors / 3) En dödskalle
+hisc-0177 [Krigföring] Vad kallas den rörliga krigföring med stridsvagnar som Heinz Guderian införde i tyska armén? | 0) Ställningskrig / 1) Gerillakrig / 2) Utnötningskrig / 3) Blixtkrig
+hisc-0178 [Luftkriget] Vilket slags luftfarkoster använde tyskarna för att bomba Storbritannien under första världskriget? | 0) Zeppelinare / 1) Helikoptrar / 2) Varmluftsballonger / 3) Jetplan
+hisc-0179 [USA i kriget] Vilket år förklarade USA krig mot centralmakterna i första världskriget? | 0) 1917 / 1) 1915 / 2) 1918 / 3) 1914
+hisc-0180 [Västfronten] Vad grävde de allierade och tyska arméerna ned sig i längs västfronten från hösten 1914? | 0) Betongbunkrar / 1) Fästningsvallar / 2) Skyttegravar / 3) Underjordiska städer
+hisc-0181 [Kolonier] Vilket europeiskt land tog Libyen från Osmanska riket genom kriget 1911–1912? | 0) Frankrike / 1) Italien / 2) Spanien / 3) Storbritannien
+hisc-0182 [Stridsvagnar] Vilket land tillverkade stridsvagnen T-34, som var stommen i dess pansarstyrkor under kriget? | 0) Sovjetunionen / 1) Storbritannien / 2) Tyskland / 3) USA
+hisc-0183 [Mellanöstern] Vilket land förvaltade Palestina på uppdrag av Nationernas förbund 1920–1948? | 0) Italien / 1) Turkiet / 2) Storbritannien / 3) Frankrike
+hisc-0184 [Efter kriget] Vilket land fick tillbaka Elsass-Lothringen efter första världskriget? | 0) Luxemburg / 1) Schweiz / 2) Frankrike / 3) Belgien
+hisc-0185 [Finland i kriget] Mot vilket land utkämpade Finland fortsättningskriget 1941–1944? | 0) Norge / 1) Sverige / 2) Sovjetunionen / 3) Tyskland
+hisc-0186 [Titanic] Vilken stad var slutmålet för Titanics jungfruresa? | 0) Philadelphia / 1) Boston / 2) Halifax / 3) New York
+hisc-0187 [Titanic] Från vilken engelsk hamn avgick Titanic på sin jungfruresa? | 0) Southampton / 1) Dover / 2) Liverpool / 3) Plymouth
+hisc-0188 [Förintelsen] I vilket nuvarande land ligger platsen för koncentrationslägret Auschwitz? | 0) Tyskland / 1) Tjeckien / 2) Polen / 3) Österrike
+hisc-0189 [Ryska revolutionen] Vilket parti tog under Lenins ledning makten i oktoberrevolutionen 1917? | 0) Bolsjevikerna / 1) Mensjevikerna / 2) Kadetterna / 3) Socialistrevolutionärerna
+hisc-0190 [Neutralitet] Vilket nordiskt land förklarade sig neutralt och höll sig utanför andra världskriget? | 0) Danmark / 1) Sverige / 2) Norge / 3) Finland
+hisc-0191 [Västfronten 1918] Vilken fransk marskalk blev de allierades överbefälhavare på västfronten 1918? | 0) Joseph Joffre / 1) Ferdinand Foch / 2) Philippe Pétain / 3) Robert Nivelle
+hisc-0192 [Hemmafronten] Vad hette den fiktiva symbolfiguren för kvinnor i den amerikanska krigsindustrin? | 0) Rosie the Riveter / 1) Lady Liberty / 2) Molly Pitcher / 3) Betty Crocker
+hisc-0193 [Nya gränser] Vilket land fick Sydtyrolen genom freden i Saint-Germain 1919? | 0) Schweiz / 1) Tyskland / 2) Jugoslavien / 3) Italien
+hisc-0194 [Atombomberna] Vilket grundämne användes som sprängmaterial i atombomben Little Boy? | 0) Torium / 1) Plutonium / 2) Uran / 3) Radium
+hisc-0195 [Rösträtt] Vilket år införde Storbritannien kvinnlig rösträtt? | 0) 1906 / 1) 1918 / 2) 1893 / 3) 1945
+hisc-0196 [Luftkriget] Vem ledde det tyska flygvapnet Luftwaffe under andra världskriget? | 0) Hermann Göring / 1) Heinrich Himmler / 2) Erwin Rommel / 3) Karl Dönitz
+hisc-0197 [Tredje riket] Vem var chef för SS från 1929 till 1945? | 0) Martin Bormann / 1) Hermann Göring / 2) Heinrich Himmler / 3) Reinhard Heydrich
+hisc-0198 [Till sjöss] Vad kallades den taktik där tyska ubåtar samlades i grupper för att anfalla konvojer? | 0) Svärmtaktik / 1) Salamitaktik / 2) Vargflockstaktik / 3) Igelkottstaktik
+hisc-0199 [Glada 20-talet] Vad kallades 1920-talets unga kvinnor med kort kjol och bobfrisyr som lyssnade på jazz? | 0) Flapper / 1) Suffragett / 2) Beatnik / 3) Pinuppa
+hisc-0200 [Afrika] Vilken sydafrikansk politisk organisation bildades den 8 januari 1912? | 0) Sydafrikanska kommunistpartiet / 1) ANC / 2) Nationalistpartiet / 3) Inkatha
+hisc-0201 [Berlin 1945] Vilken sovjetisk marskalk ledde tillsammans med Ivan Konev striderna om Berlin 1945? | 0) Semjon Timosjenko / 1) Georgij Zjukov / 2) Michail Tuchatjevskij / 3) Semjon Budjonnyj
+hisc-0202 [Östfronten 1916] Efter vilken rysk general är den stora ryska offensiven sommaren 1916 uppkallad? | 0) Alexander Samsonov / 1) Paul von Rennenkampf / 2) Aleksej Brusilov / 3) Lavr Kornilov
+hisc-0203 [Fredsavtal] I vilken italiensk stad slöt Tyskland och Sovjetunionen ett fördrag 1922? | 0) San Remo / 1) Rapallo / 2) Locarno / 3) Stresa
+hisc-0204 [Krigsskadestånd] Efter vem uppkallades 1924 års plan för Tysklands krigsskadestånd? | 0) Cordell Hull / 1) Owen D. Young / 2) Charles G. Dawes / 3) Herbert Hoover
+hisc-0205 [Kina] Vad kallas Kuomintangs fälttåg 1926–1928 som slutade med att Peking erövrades? | 0) Taipingupproret / 1) Hundradagarsreformen / 2) Långa marschen / 3) Norra expeditionen
+hisc-0206 [New Deal] Vilken amerikansk myndighet grundades 1933 för att bygga ut infrastruktur i en hel floddal? | 0) Colorado River Board / 1) Tennessee Valley Authority / 2) Columbia Basin Authority / 3) Mississippi River Commission
+hisc-0207 [Nordafrika 1942] Var landsteg de allierade i Operation Torch i november 1942? | 0) Sicilien och Sardinien / 1) Libyen och Egypten / 2) Tunisien och Libyen / 3) Algeriet och Marocko
+hisc-0208 [Luftkriget] Vilken engelsk stad drabbades av ett förödande tyskt bombanfall den 14 november 1940? | 0) Sheffield / 1) Birmingham / 2) Coventry / 3) Bristol
+hisc-0209 [Märkliga resor] Vilken högt uppsatt nazist flög på egen hand till Skottland i maj 1941? | 0) Hermann Göring / 1) Rudolf Hess / 2) Albert Speer / 3) Martin Bormann
+hisc-0210 [Italien 1943] Efter vilken ort vid Gardasjön kallas Mussolinis tyskstödda republik 1943–1945? | 0) Bolzano / 1) Salò / 2) Como / 3) Verona
+hisc-0211 [Mot kriget] Vilka tre länder slöt Stresafronten 1935 för att stoppa Nazitysklands ambitioner? | 0) Storbritannien, Italien och Belgien / 1) Frankrike, Storbritannien och Sovjetunionen / 2) Frankrike, Storbritannien och Italien / 3) Frankrike, Italien och Polen
+hisc-0212 [Kina i kriget] Vilken stad blev Republiken Kinas provisoriska huvudstad 1938, under kriget mot Japan? | 0) Wuhan / 1) Chongqing / 2) Shanghai / 3) Kanton
+hisc-0213 [Frankrike 1944] I vilken del av Frankrike landsteg de allierade i Operation Dragoon i augusti 1944? | 0) Elsass / 1) Södra Frankrike / 2) Bretagne / 3) Pas-de-Calais
+hisc-0214 [Vinterkriget] Ungefär hur många man ur Svenska frivilligkåren hann komma till Finland under vinterkriget? | 0) 8 000 / 1) 800 / 2) 25 000 / 3) 80 000
+hisc-0215 [Sverige i kriget] I vilket lands hamnar låg de norska kvarstadsbåtarna vid Tysklands angrepp på Norge 1940? | 0) Storbritanniens / 1) Danmarks / 2) Sveriges / 3) Islands
+hisc-0216 [Försvaret] Vilket år bildades Svenska Lottakåren? | 0) 1909 / 1) 1945 / 2) 1939 / 3) 1924
+hisc-0217 [Krispolitik] Vad kallas skämtsamt krisuppgörelsen 1933 mellan Socialdemokraterna och Bondeförbundet? | 0) Grisköpet / 1) Hästhandeln / 2) Bondeslaget / 3) Kohandeln
+hisc-0218 [Julikrisen] Mot vilket land förklarade Österrike-Ungern krig den 28 juli 1914? | 0) Montenegro / 1) Bosnien / 2) Serbien / 3) Ryssland
+hisc-0219 [Första världskriget] Vad kallades första världskriget ofta i samtiden, innan nästa världskrig bröt ut? | 0) Hundradagarskriget / 1) Det stora kriget / 2) Det kalla kriget / 3) Det långa kriget
+hisc-0220 [Ord ur historien] Vad betyder det ryska ordet sovjet, som gav Sovjetunionen dess namn? | 0) Folk / 1) Enighet / 2) Råd / 3) Arbete
+hisc-0221 [Sovjetekonomi] Vad kallades kollektivjordbruken i Sovjetunionen? | 0) Kibbutzer / 1) Datjor / 2) Haciendor / 3) Kolchoser
+hisc-0222 [Stilla havet] Vilket land använde jaktplanet Mitsubishi A6M Zero under andra världskriget? | 0) Japan / 1) Italien / 2) Tyskland / 3) Sovjetunionen
+hisc-0223 [Versaillesfreden] Vad hände med Tysklands kolonier enligt Versaillesfördraget 1919? | 0) Tyskland fick behålla dem / 1) De blev självständiga / 2) De köptes av USA / 3) Tyskland förlorade alla
+hisc-0224 [Sverige 1917] Vilken svensk statsminister under första världskriget fick öknamnet Hungerskjöld? | 0) Arvid Lindman / 1) Karl Staaff / 2) Hjalmar Branting / 3) Hjalmar Hammarskjöld
+hisc-0225 [Danmark 1945] Vilken dansk ö bombades av Sovjetunionen i krigets slutskede i maj 1945? | 0) Fyn / 1) Själland / 2) Lolland / 3) Bornholm
+hisc-0226 [Frankrike 1940] Till vilken stad flydde den franska regeringen när tyskarna närmade sig Paris i juni 1940? | 0) Lyon / 1) Bordeaux / 2) Toulouse / 3) Marseille
+hisc-0227 [Ökenkriget] Vad kallades den tyska armékår som stred i Nordafrika under andra världskriget? | 0) Blå divisionen / 1) Främlingslegionen / 2) Condorlegionen / 3) Afrikakåren
+hisc-0228 [Rättshistoria] Vilket år avskaffades dödsstraffet i fredstid i Sverige? | 0) 1910 / 1) 1945 / 2) 1921 / 3) 1972
+hisc-0229 [Västfronten 1940] Vilken nederländsk stad bombades av Luftwaffe den 14 maj 1940? | 0) Haag / 1) Utrecht / 2) Amsterdam / 3) Rotterdam
+hisc-0230 [Finland 1918] Vilken stad fungerade som det vita Finlands huvudstad under inbördeskriget 1918? | 0) Vasa / 1) Tammerfors / 2) Uleåborg / 3) Åbo
+hisc-0231 [Centralmakterna] Vilket balkanland ingick i centralmakterna tillsammans med Tyskland, Österrike-Ungern och Osmanska riket? | 0) Rumänien / 1) Grekland / 2) Serbien / 3) Bulgarien
+hisc-0232 [Vedergällningsvapen] Vilken stad var det första målet för de tyska V-1-robotarna i juni 1944? | 0) London / 1) Edinburgh / 2) Moskva / 3) Paris
+hisc-0233 [Luftkriget] Vilket brittiskt jaktplan deltog i större antal än Spitfire i slaget om Storbritannien? | 0) Gloster Gladiator / 1) de Havilland Mosquito / 2) Bristol Beaufighter / 3) Hawker Hurricane
+hisc-0234 [Hitlers Alper] Vad kallas Hitlers bergshus Kehlsteinhaus ovanför Berchtesgaden populärt? | 0) Varglyan / 1) Falkboet / 2) Björnidet / 3) Örnnästet
+hisc-0235 [Krigsindustri] Vad kallades de amerikanska lastfartyg som massproducerades 1941–1945? | 0) Q-skepp / 1) Libertyfartyg / 2) Dreadnoughter / 3) Clipperskepp
+hisc-0236 [Indien] Vilken indisk politiker ledde Indian National Army, som stred på axelmakternas sida? | 0) Jawaharlal Nehru / 1) Subhas Chandra Bose / 2) Muhammad Ali Jinnah / 3) Bhagat Singh
+hisc-0237 [Rösträtt] Vilket år infördes rösträtt för män och proportionella val till andra kammaren i Sverige? | 0) 1909 / 1) 1898 / 2) 1921 / 3) 1866
+hisc-0238 [Ryska revolutionen] Vad kallas de direktiv Lenin utfärdade när han återvände till Ryssland från exilen 1917? | 0) Kommunistiska manifestet / 1) Oktobermanifestet / 2) Aprilteserna / 3) Erfurtprogrammet
+hisc-0239 [Krigsslutet] Vilket datum undertecknades Japans kapitulation formellt? | 0) 6 augusti 1945 / 1) 8 maj 1945 / 2) 15 augusti 1945 / 3) 2 september 1945
+hisc-0240 [Satellitstater] Vilken stat var allierad med Nazityskland från mars 1939 till maj 1945? | 0) Kroatien / 1) Vichyfrankrike / 2) Albanien / 3) Slovakien
+hisc-0241 [Mot kriget] Vilket område återförenades med Tyskland i mars 1939, efter att Litauen förgäves sökt stöd? | 0) Ostpreussen / 1) Memelland / 2) Vilnaområdet / 3) Suwałki
+hisc-0242 [Tredje riket] Vad hette Nazitysklands samlade stridskrafter åren 1935–1945? | 0) Volkssturm / 1) Reichswehr / 2) Freikorps / 3) Wehrmacht
+hisc-0243 [Atombomberna] Över vilken stad fälldes den första atombomben den 6 augusti 1945? | 0) Hiroshima / 1) Tokyo / 2) Kyoto / 3) Nagasaki
+hisc-0244 [Krigsutbrottet] Vilka två stormakter förklarade krig mot Tyskland den 3 september 1939? | 0) Storbritannien och Frankrike / 1) Polen och Sovjetunionen / 2) Frankrike och Sovjetunionen / 3) Storbritannien och USA
+hisc-0245 [Krigets kanoner] Vilken stad kunde tyskarna 1918 beskjuta från västfronten med en kanon som nådde 130 kilometer? | 0) Amiens / 1) Bryssel / 2) London / 3) Paris
+hisc-0246 [Italien 1943] Vem utnämndes till Italiens regeringschef när Mussolini avsattes i juli 1943? | 0) Alcide De Gasperi / 1) Pietro Badoglio / 2) Galeazzo Ciano / 3) Italo Balbo
+hisc-0247 [Frankrike 1942] Vad hette operationen då Tyskland och Italien i november 1942 ockuperade den fria zonen i södra Frankrike? | 0) Operation Felix / 1) Operation Anton / 2) Operation Merkur / 3) Operation Marita
+hisc-0248 [Nya Turkiet] Vilket år avskaffade Kemal Atatürk det osmanska kalifatet? | 0) 1924 / 1) 1938 / 2) 1922 / 3) 1918
+hisc-0249 [Norden 1940] Vad var kodnamnet för Tysklands invasion av Danmark och Norge 1940? | 0) Operation Weserübung / 1) Operation Gelb / 2) Operation Barbarossa / 3) Operation Seelöwe
+hisc-0250 [Till minne] Vid vilket minnesmonument i London hålls två tysta minuter på stilleståndsdagen? | 0) Nelsons kolonn / 1) Marble Arch / 2) Kenotafen / 3) Wellington Arch

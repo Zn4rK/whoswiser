@@ -1,0 +1,250 @@
+tekd-0001 [Vävstolens präst] Vilket yrke hade Edmund Cartwright, som 1785 tog patent på en mekanisk vävstol? | 0) Advokat / 1) Präst / 2) Läkare / 3) Sjökapten
+tekd-0002 [Järn och eld] Vilket bränsle började Abraham Darby elda sin masugn i Coalbrookdale med år 1709? | 0) Ved / 1) Träkol / 2) Koks / 3) Torv
+tekd-0003 [Spinnmaskiner] Vems spinnmaskin kombinerade Samuel Crompton med spinning jenny när han konstruerade sin mule jenny? | 0) James Watt / 1) Edmund Cartwright / 2) Richard Arkwright / 3) John Kay
+tekd-0004 [Brunels bravader] Vad konstruerade ingenjören Isambard Kingdom Brunel under Krimkriget? | 0) En ubåt / 1) Ett pansartåg / 2) Ett prefabricerat fältsjukhus / 3) En telegraflinje
+tekd-0005 [Störst i Storbritannien] Vilken ingenjör kom tvåa efter Winston Churchill när BBC:s tittare 2002 röstade om den störste britten? | 0) George Stephenson / 1) Thomas Telford / 2) Isambard Kingdom Brunel / 3) James Watt
+tekd-0006 [Kanalbygge] Vilken brittisk ingenjör bjöds in till Sverige 1806 för att projektera Göta kanal? | 0) Thomas Telford / 1) Isambard Kingdom Brunel / 2) John Smeaton / 3) James Brindley
+tekd-0007 [Fyrar] Vilken fyr utanför Englands sydkust återuppförde ingenjören John Smeaton 1757–1759? | 0) Longshipsfyren / 1) Eddystonefyren / 2) Bell Rockfyren / 3) Needlesfyren
+tekd-0008 [Stålets historia] Vilket yrke hade Benjamin Huntsman, som omkring 1740 utvecklade degelstålet? | 0) Guldsmed / 1) Urmakare / 2) Smed / 3) Apotekare
+tekd-0009 [Stålets historia] Vilken sorts järnmalm blev användbar för ståltillverkning tack vare Thomasprocessen från 1878? | 0) Kopparrik malm / 1) Fosforrik malm / 2) Titanrik malm / 3) Svavelrik malm
+tekd-0010 [Skruvar och gängor] Vilken engelsk ingenjör lanserade 1841 ett enhetligt system för skruvgängor som blev industristandard? | 0) Joseph Whitworth / 1) James Nasmyth / 2) Joseph Bramah / 3) Henry Maudslay
+tekd-0011 [Tunga maskiner] Vilken maskin uppfann engelsmannen Joseph Bramah år 1796? | 0) Den hydrauliska pressen / 1) Valsverket / 2) Svarven / 3) Ånghammaren
+tekd-0012 [Tunga maskiner] Vilken kraftfull smidesmaskin finns bland skotten James Nasmyths uppfinningar? | 0) Ånghammaren / 1) Den hydrauliska pressen / 2) Spinnmulen / 3) Valsverket
+tekd-0013 [Kraftmaskiner] Inom vilket område gjorde britten Charles Parsons sina mest kända uppfinningar? | 0) Glödlampor / 1) Förbränningsmotorer / 2) Telegrafi / 3) Ångturbiner
+tekd-0014 [Ångans kompanjoner] Vilken fabrikör i Birmingham blev James Watts kompanjon år 1775? | 0) Matthew Boulton / 1) Abraham Darby / 2) John Wilkinson / 3) Josiah Wedgwood
+tekd-0015 [Tyska industrijättar] Med vem grundade Werner von Siemens 1847 det företag som blev Siemens AG? | 0) Robert Bosch / 1) Johann Georg Halske / 2) Carl Zeiss / 3) Emil Rathenau
+tekd-0016 [Fabriksgolvet] Vilken sorts stål utvecklade Frederick Winslow Taylor och Maunsel White vid Bethlehem Steel? | 0) Martinstål / 1) Degelstål / 2) Snabbstål / 3) Rostfritt stål
+tekd-0017 [Fabriksgolvet] Vad kallade Frederick Winslow Taylor sin metod för att effektivisera arbetet i fabriker? | 0) Ständiga förbättringar / 1) Just-in-time / 2) Vetenskaplig arbetsledning / 3) Lean production
+tekd-0018 [Löpande band] Inom vilken bransch användes löpande band redan på 1860-talet, långt före bilindustrin? | 0) Bryggerier / 1) Tryckerier / 2) Slakterier / 3) Bagerier
+tekd-0019 [Fords jättefabrik] I vilken stad i Michigan låg Fords jättefabrik Rouge Plant, där bilarna byggdes från råvara? | 0) Flint / 1) Dearborn / 2) Pontiac / 3) Lansing
+tekd-0020 [På japanska] Vad betyder det japanska ordet kaizen, ett begrepp från Toyotas produktionssystem? | 0) Snabbhet / 1) Kvalitet / 2) Förbättring / 3) Ordning
+tekd-0021 [Toyotas fabrik] Vem brukar kallas fadern till Toyotas produktionssystem? | 0) Soichiro Honda / 1) Kiichiro Toyoda / 2) Akio Morita / 3) Taiichi Ohno
+tekd-0022 [På japanska] Vad betyder det japanska ordet kanban bokstavligen? | 0) Verktygslåda / 1) Löpande band / 2) Lagerhylla / 3) Teckentavla
+tekd-0023 [Svenska uttryck] Vad kallas produktionsfilosofin just-in-time ibland på svenska? | 0) Lager på väg / 1) Rullande lager / 2) Lager i luften / 3) Lager på hjul
+tekd-0024 [Projektplanering] Inom vilket område används Gantt-schemat, uppkallat efter amerikanen Henry Gantt? | 0) Projektledning / 1) Kartografi / 2) Elektronik / 3) Bokföring
+tekd-0025 [Allt som kan gå fel] Vad experimenterade ingenjören Edward A. Murphy med när Murphys lag fick sitt namn? | 0) Raketslädar / 1) Jetmotorer / 2) Fallskärmar / 3) Radarstationer
+tekd-0026 [Eiffels verk] Vad anlitades Gustave Eiffel 1887 för att konstruera i ett misslyckat franskt kanalbygge? | 0) Fyrarna / 1) Järnvägsbroarna / 2) Hamnkranarna / 3) Slussarna
+tekd-0027 [Eiffels verk] Vad byggde Gustave Eiffel vid foten av Eiffeltornet för sin forskning? | 0) En vindtunnel / 1) Ett observatorium / 2) Ett akvarium / 3) Ett laboratorium för stål
+tekd-0028 [Stora bygget] Vilket kanalbygge ledde Ferdinand de Lesseps från 1879, ett projekt som gick i konkurs? | 0) Panamakanalen / 1) Manchester Ship Canal / 2) Kielkanalen / 3) Korinthkanalen
+tekd-0029 [Robotens historia] Vad föreställer den äldsta bevarade robotritningen, gjord av Leonardo da Vinci? | 0) En fågel / 1) En häst / 2) En riddare / 3) En trumslagare
+tekd-0030 [Robotens historia] I vilket företags fabrik togs Unimate, den första industriroboten, i drift 1961? | 0) Westinghouse / 1) Ford / 2) Chrysler / 3) General Motors
+tekd-0031 [Svenska robotar] Vilket svenskt företag presenterade 1973 världens första helt elektriska mikrodatorstyrda industrirobot? | 0) Volvo / 1) ASEA / 2) Saab / 3) Ericsson
+tekd-0032 [Robotar i dikten] Vem anlitas för att bygga mekaniska slåttermän i Selma Lagerlöfs dikt Slåtterkarlarna på Ekolsund? | 0) John Ericsson / 1) Christopher Polhem / 2) Emanuel Swedenborg / 3) Carl von Linné
+tekd-0033 [Tänkande maskiner] Vem myntade begreppet artificiell intelligens år 1956? | 0) Claude Shannon / 1) Alan Turing / 2) Marvin Minsky / 3) John McCarthy
+tekd-0034 [Tänkande maskiner] Vid vilket amerikanskt college bildades forskningsområdet AI under en konferens sommaren 1956? | 0) Dartmouth College / 1) Harvard College / 2) Williams College / 3) Amherst College
+tekd-0035 [Kalla perioder] Vad kallas perioder då pengarna och intresset för AI-forskning har sinat? | 0) AI-vinter / 1) AI-höst / 2) AI-istid / 3) AI-torka
+tekd-0036 [Kända datorer] Efter vem är IBM:s AI-system Watson uppkallat? | 0) DNA-forskaren James Watson / 1) Bells assistent Thomas Watson / 2) IBM:s grundare / 3) Sherlock Holmes vän doktor Watson
+tekd-0037 [Nobel och AI] Vilket Nobelpris gick 2024 till utvecklingen av AI-modellen AlphaFold? | 0) Nobelpriset i kemi / 1) Nobelpriset i fysik / 2) Ekonomipriset / 3) Nobelpriset i medicin
+tekd-0038 [Nobel och AI] Vilket Nobelpris tilldelades AI-pionjären Geoffrey Hinton år 2024? | 0) Medicin / 1) Ekonomi / 2) Kemi / 3) Fysik
+tekd-0039 [AI-företag] Vilket företag köpte det brittiska AI-företaget Deepmind år 2014? | 0) Google / 1) Microsoft / 2) Apple / 3) Facebook
+tekd-0040 [Neuronnät] Vem uppfann perceptronen, en tidig modell för artificiella neuronnät, år 1958? | 0) Marvin Minsky / 1) Norbert Wiener / 2) Frank Rosenblatt / 3) John von Neumann
+tekd-0041 [Pionjärer] Vilket slags mikroskop är AI-pionjären Marvin Minsky upphovsman till? | 0) Sveptunnelmikroskopet / 1) Faskontrastmikroskopet / 2) Konfokalmikroskopet / 3) Elektronmikroskopet
+tekd-0042 [Ordens ursprung] Vad betyder det grekiska ord som gett namn åt cybernetiken? | 0) Hjärna / 1) Ström / 2) Rorsman / 3) Maskin
+tekd-0043 [Kontorshjälp] Vilken digital assistent i Microsoft Office byggde delvis på expertsystemteknik? | 0) Eliza / 1) Alexa / 2) Gemet / 3) Siri
+tekd-0044 [Talande maskiner] Vad försökte Wolfgang von Kempelen, skaparen av schackturken, också efterlikna med en maskin? | 0) Handskrift / 1) Människans tal / 2) Hjärtslag / 3) Fågelsång
+tekd-0045 [Mekaniska djur] Vilka djur föreställde Jacques de Vaucansons berömda automater som kunde äta och flaxa med vingarna? | 0) Påfåglar / 1) Ankor / 2) Duvor / 3) Svanar
+tekd-0046 [Robotdjur] Vilket djur liknar Boston Dynamics fyrbenta robot Spot? | 0) En spindel / 1) En häst / 2) En katt / 3) En hund
+tekd-0047 [Robotar i hemmet] Vilket företag var först med att producera en robotdammsugare för den kommersiella marknaden? | 0) Dyson / 1) Samsung / 2) Electrolux / 3) Philips
+tekd-0048 [Raketteknik] Var används principen i Gustaf de Lavals munstycke från omkring 1890 fortfarande i dag? | 0) I raketmotorer / 1) I bilbromsar / 2) I mikrovågsugnar / 3) I vattenkraftverk
+tekd-0049 [Svenska uppfinnare] Vilken uppfinning av Fredrik Ljungström utsågs 1995 till en världshistorisk milstolpe av ASME? | 0) Luftförvärmaren / 1) Absorptionskylskåpet / 2) Frihjulsnavet / 3) Kullagret
+tekd-0050 [Svenska uppfinnare] Vilken känd uppfinnare stöttade bröderna Ljungströms tidiga projekt Sveacykeln? | 0) Lars Magnus Ericsson / 1) Alfred Nobel / 2) Gustaf de Laval / 3) John Ericsson
+tekd-0051 [Elektricitetens barndom] Vilket smeknamn fick Jonas Wenströms första dynamomaskin? | 0) Myrstacken / 1) Igelkotten / 2) Snigeln / 3) Sköldpaddan
+tekd-0052 [Telefonens historia] Vad kombinerade Lars Magnus Ericssons mikrotelefon från 1885? | 0) Ringklocka och fingerskiva / 1) Mikrofon och hörtelefon / 2) Telefon och telegraf / 3) Högtalare och radio
+tekd-0053 [Ångans pionjärer] Vid vilken gruva byggde Mårten Triewald Sveriges första kommersiellt använda ångmaskin på 1720-talet? | 0) Persbergs gruva / 1) Dannemora / 2) Falu gruva / 3) Sala silvergruva
+tekd-0054 [Ångbåtar] Vad kallades Sveriges första ångbåt från 1816, eftersom den ansågs nästan som trolleri? | 0) Trollkarlen / 1) Stockholmshäxan / 2) Djävulsskutan / 3) Sjöodjuret
+tekd-0055 [Verkstadsindustrin] Vilken engelsman har kallats den svenska verkstadsindustrins fader? | 0) Samuel Owen / 1) Daniel Fraser / 2) William Chalmers / 3) Thomas Telford
+tekd-0056 [Kanalens verkstad] Vilken verkstad grundades 1822 för att ge bygget av Göta kanal lokal teknisk kompetens? | 0) Motala Verkstad / 1) Kockums / 2) Bolinder / 3) Nydqvist & Holm
+tekd-0057 [Kopparberget] Hur stor del av Europas kopparproduktion stod Falu gruva för under medeltiden? | 0) En fjärdedel / 1) En tiondel / 2) Nästan all / 3) Två tredjedelar
+tekd-0058 [Sprängkraft] Vilket ämne suger upp nitroglycerinet i Alfred Nobels ursprungliga dynamit? | 0) Kiselgur / 1) Talk / 2) Lera / 3) Krita
+tekd-0059 [Ingenjörsskolan] Vilken skola för ingenjörer grundade Christopher Polhem i Stockholm år 1697? | 0) Bergskollegium / 1) Teknologiska institutet / 2) Collegium curiosorum / 3) Laboratorium mechanicum
+tekd-0060 [Flygdrömmar] Vad ritade naturforskaren Emanuel Swedenborg år 1716, långt före bröderna Wright? | 0) En luftballong / 1) Ett flygplan / 2) Ett ånglok / 3) En fallskärm
+tekd-0061 [Räknemaskiner] Vilka svenskar byggde 1843 en fungerande räknemaskin med tryckenhet efter Babbages idéer? | 0) Johan och Carl Lundström / 1) Georg och Edvard Scheutz / 2) Birger och Fredrik Ljungström / 3) Ludvig och Alfred Nobel
+tekd-0062 [Räknemaskiner] I vilken stad grundade svensken Willgodt Odhner sin räknemaskinsfabrik 1876? | 0) Göteborg / 1) Helsingfors / 2) Berlin / 3) Sankt Petersburg
+tekd-0063 [Medicinsk teknik] Vilken teknik använde Rune Elmqvists registreringsapparat mingografen från 1948? | 0) Bläckstråleteknik / 1) Nålskrivare / 2) Värmeskrivare / 3) Laserteknik
+tekd-0064 [Förpackningar] Var befann sig Erik Wallenberg när han 1944 kom på lösningen till Tetra Paks tetraederform? | 0) I kyrkbänken / 1) I badkaret / 2) I sjuksängen med feber / 3) På ett nattåg
+tekd-0065 [Måttets mästare] Vilket smeknamn fick uppfinnaren Carl Edvard Johansson, skaparen av passbitarna? | 0) Mikro-Johansson / 1) Precisions-Kalle / 2) Mått-Johansson / 3) Skruv-Johansson
+tekd-0066 [Måttets mästare] Vilken amerikansk bilfabrikant köpte C.E. Johanssons amerikanska bolag? | 0) Henry Leland / 1) Henry Ford / 2) William Durant / 3) Ransom Olds
+tekd-0067 [Industrins bränsle] Vilket bränsle blev den viktigaste energikällan för ångmaskiner och masugnar under industriella revolutionen? | 0) Torv / 1) Naturgas / 2) Kol / 3) Olja
+tekd-0068 [Fabrikernas början] Inom vilken industri kom det tidiga fabriksgenombrottet i Storbritannien? | 0) Textilindustrin / 1) Livsmedelsindustrin / 2) Pappersindustrin / 3) Bilindustrin
+tekd-0069 [Fabrikernas början] I vilket engelskt grevskap växte de första fabrikerna fram under senare delen av 1700-talet? | 0) Cornwall / 1) Kent / 2) Norfolk / 3) Lancashire
+tekd-0070 [Råvaror] Vilken råvara importerade den brittiska textilindustrin från slavplantager i Amerika? | 0) Silke / 1) Bomull / 2) Ull / 3) Lin
+tekd-0071 [Fabrikernas början] Var placerades de tidiga fabrikerna, innan ångmaskinen hade införts? | 0) I hamnstäder / 1) Vid järnvägar / 2) Vid kolgruvor / 3) Vid vattenfall
+tekd-0072 [Industrin sprids] Vilket land blev det tidigaste centrumet för industriell produktion på det europeiska fastlandet? | 0) Nederländerna / 1) Belgien / 2) Frankrike / 3) Tyskland
+tekd-0073 [Industrin sprids] Vilket land blev efter Meijirestaurationen 1868 den första asiatiska ekonomin med modern ekonomisk tillväxt? | 0) Kina / 1) Korea / 2) Japan / 3) Indien
+tekd-0074 [Järn till England] Från vilket land kom det mesta av det järn som England importerade på 1730-talet? | 0) Ryssland / 1) Sverige / 2) Frankrike / 3) Spanien
+tekd-0075 [Industrispionage] Hur fick textilpionjären Samuel Slater med sig de brittiska maskinernas konstruktion till USA 1789? | 0) Han fick dem av brittiska regeringen / 1) Han tog med en färdig maskin / 2) Han köpte en licens av Arkwright / 3) Han lärde sig dem utantill
+tekd-0076 [Till staden] Vad kallas folkförflyttningen från landsbygd till städer som tog fart med industrialiseringen? | 0) Emigration / 1) Kolonisering / 2) Centralisering / 3) Urbanisering
+tekd-0077 [Nästa revolution] Vad präglade, tillsammans med förbränningsmotorn och stålet, den andra industriella revolutionen? | 0) Ångkraften / 1) Kärnkraften / 2) Solkraften / 3) Elektriciteten
+tekd-0078 [Svensk export] Vilka tre produkter dominerade svensk export under den andra industriella revolutionen? | 0) Papper, glas och lin / 1) Spannmål, ull och silver / 2) Havre, trä och järn / 3) Koppar, tjära och sill
+tekd-0079 [Fjärde revolutionen] Vilket lands regering gav namnet Industri 4.0 åt sin strategi för den smarta fabriken? | 0) Tyskland / 1) USA / 2) Sydkorea / 3) Japan
+tekd-0080 [Fjärde revolutionen] Vad förknippas den tredje industriella revolutionen med, enligt den vanliga indelningen? | 0) Järnvägen / 1) Atomkraften / 2) Elektroniken / 3) Ångmaskinen
+tekd-0081 [På latin] Vad betyder latinets manu facere, som gett ordet manufaktur? | 0) Tillverka för hand / 1) Bygga med maskin / 2) Arbeta tillsammans / 3) Sälja i stort
+tekd-0082 [Hemindustri] Vad kallas systemet där en uppköpare lämnade ut material till hemarbetande vävare och sedan sålde varorna? | 0) Skråsystem / 1) Förlagssystem / 2) Fabrikssystem / 3) Gillessystem
+tekd-0083 [Brobyggare] Vilken sjukdom drabbade chefsingenjören för Brooklyn Bridge efter arbete i en kassun under bygget? | 0) Tuberkulos / 1) Dykarsjuka / 2) Stelkramp / 3) Kolera
+tekd-0084 [Under London] Vad byggde ingenjören Joseph Bazalgette i London 1858–1865? | 0) Kristallpalatset / 1) Tower Bridge / 2) Den första tunnelbanan / 3) Ett stort kloaksystem
+tekd-0085 [Översvämningsskydd] Vilken händelse låg bakom bygget av översvämningsbarriären Thames Barrier i London? | 0) Koleraepidemin 1854 / 1) Stora branden 1666 / 2) Stormfloden i Nordsjön 1953 / 3) Blitzen 1940
+tekd-0086 [Broras] Varför rasade Taybron i Skottland 1879, enligt den utredning som följde? | 0) Ett fartyg körde på den / 1) Ett tåg spårade ur / 2) Isen tryckte sönder pelarna / 3) Den klarade inte kraftig vind
+tekd-0087 [Under jorden] Vilka slags lok drog tågen på världens första tunnelbanelinje när den öppnade? | 0) Ånglok / 1) Linbanevagnar / 2) Ellok / 3) Diesellok
+tekd-0088 [Lantbrukets maskiner] Vad började smeden John Deere tillverka av gjutstål år 1837? | 0) Plogar / 1) Liar / 2) Hästskor / 3) Yxor
+tekd-0089 [Kända uppfinnare] Vad patenterade amerikanen Samuel Colt år 1835? | 0) Maskingeväret / 1) Hagelgeväret / 2) Bajonetten / 3) Revolvern
+tekd-0090 [Kända uppfinnare] Vilken medicinsk apparat hör, vid sidan av kulsprutan, till Hiram Maxims mest kända uppfinningar? | 0) Röntgenapparaten / 1) Stetoskopet / 2) Blodtrycksmätaren / 3) Inhalatorn
+tekd-0091 [Ångans pionjärer] Vilket år tillverkade engelsmannen Thomas Savery sin ångdrivna maskin för att pumpa vatten ur gruvor? | 0) 1712 / 1) 1698 / 2) 1765 / 3) 1784
+tekd-0092 [Fords djungelstad] Vilken råvara skulle Henry Fords stad Fordlândia i Amazonas förse bilfabrikerna med? | 0) Gummi / 1) Bomull / 2) Läder / 3) Järnmalm
+tekd-0093 [Patentens historia] Vilken stat fick 1474 den första lagstadgade patentordningen i Europa? | 0) Republiken Venedig / 1) Republiken Florens / 2) Hertigdömet Milano / 3) Kungariket England
+tekd-0094 [Patentens historia] Vilken blivande president satt i USA:s första patentnämnd år 1790? | 0) George Washington / 1) John Adams / 2) James Madison / 3) Thomas Jefferson
+tekd-0095 [Patent] Vilken svensk myndighet vänder man sig till för att söka patent på en uppfinning? | 0) Skatteverket / 1) Bolagsverket / 2) Patent- och registreringsverket / 3) Konsumentverket
+tekd-0096 [Patent] Vad kallas kravet att en uppfinning ska skilja sig väsentligt från känd teknik för att kunna patenteras? | 0) Nyhetsvärde / 1) Uppfinningshöjd / 2) Tillämpbarhet / 3) Verkshöjd
+tekd-0097 [Patent] I vilken stad har FN-organet WIPO, som arbetar med immateriella rättigheter, sitt säte? | 0) Genève / 1) New York / 2) Wien / 3) Haag
+tekd-0098 [Gående robotar] Vilket japanskt företag skapade den gående roboten ASIMO år 2000? | 0) Sony / 1) Honda / 2) Toyota / 3) Panasonic
+tekd-0099 [Förkortningar] Vad står GPT för i namnet ChatGPT? | 0) Graphical Program Translator / 1) Global Processing Tool / 2) General Purpose Technology / 3) Generative Pre-trained Transformer
+tekd-0100 [Prata med datorn] Vad kallas datorprogram som kan föra textbaserade samtal med människor? | 0) Brandväggar / 1) Webbläsare / 2) Kompilatorer / 3) Chattbotar
+tekd-0101 [Den första chattboten] Vems beteende skulle programmet Eliza från 1966 efterlikna? | 0) En försäljares / 1) En lärares / 2) En prästs / 3) En psykologs
+tekd-0102 [Robotar och känslor] Vad kallas fenomenet att nästan, men inte helt, människolika robotar väcker obehag? | 0) Spöklika kurvan / 1) Robotskräcken / 2) Kusliga dalen / 3) Mörka zonen
+tekd-0103 [Tänkande maskiner] Vad heter filosofen John Searles tankeexperiment från 1980 som kritiserar Turingtestet? | 0) Spårvagnsproblemet / 1) Hjärnan i tanken / 2) Marys rum / 3) Det kinesiska rummet
+tekd-0104 [AI-förfalskningar] Vad kallas förfalskade videor där AI ger personer någon annans ansikte och röst? | 0) Deepfakes / 1) Memes / 2) Spam / 3) Clickbait
+tekd-0105 [Robottyper] Vad kallas en robot vars kropp är byggd för att likna människans, med huvud, armar och ben? | 0) Humanoid robot / 1) Drönare / 2) Industrirobot / 3) Exoskelett
+tekd-0106 [Fabriker] Vad kallas industriell tillverkning av varor i stor skala, som utvecklades under industriella revolutionen? | 0) Hantverk / 1) Massproduktion / 2) Manufaktur / 3) Hemslöjd
+tekd-0107 [Bild-AI] Vad skapar OpenAI:s AI-modell DALL-E utifrån en textbeskrivning? | 0) Röster / 1) Bilder / 2) Programkod / 3) Musik
+tekd-0108 [Robotar i fabriken] Vilken industri var den stora användaren av de första industrirobotarna? | 0) Pappersindustrin / 1) Bilindustrin / 2) Livsmedelsindustrin / 3) Textilindustrin
+tekd-0109 [Robotar i fabriken] Vilken arbetsprocess nämns ofta som typexempel på vad industrirobotar utför i tillverkningen? | 0) Bokföring / 1) Personalplanering / 2) Kvalitetsrevision / 3) Svetsning
+tekd-0110 [Ingenjörer] Vilken yrkesgrupp utgjorde de första ingenjörerna i Sverige, vilket förklarar ordet civilingenjör? | 0) Bönder / 1) Läkare / 2) Militärer / 3) Präster
+tekd-0111 [Tekniska högskolor] Vad står förkortningen KTH för? | 0) Kommunala tekniska högskolan / 1) Kungliga Tekniska högskolan / 2) Kungliga Tekniska hovet / 3) Kungliga Trafikhögskolan
+tekd-0112 [Tekniska högskolor] Under vilket namn grundades KTH år 1827? | 0) Mekaniska akademien / 1) Ingenjörsakademien / 2) Polytekniska skolan / 3) Teknologiska institutet
+tekd-0113 [Tekniska högskolor] I vilken stad ligger Chalmers tekniska högskola, grundad 1829? | 0) Lund / 1) Göteborg / 2) Linköping / 3) Luleå
+tekd-0114 [Teknikens museum] Vilket museum i München var förebild för Tekniska museet i Stockholm? | 0) BMW Museum / 1) Deutsches Museum / 2) Pinakothek der Moderne / 3) Glyptothek
+tekd-0115 [Textilstaden] Vilken svensk stad stod år 1830 för 70 procent av landets klädestillverkning? | 0) Norrköping / 1) Borås / 2) Göteborg / 3) Jönköping
+tekd-0116 [Gruvstaden] Varför beslutade man 2004 att flytta Kiruna stad? | 0) Torneälven hotade att översvämma den / 1) En ny flygplats skulle byggas / 2) Gruvans sprickor närmade sig staden / 3) Permafrosten började tina
+tekd-0117 [Nordiska uppfinnare] Vad uppfann den norskfödde Ole Evinrude, som grundade sitt företag i Milwaukee 1910? | 0) Motorsågen / 1) Utombordsmotorn / 2) Snöskotern / 3) Gräsklipparen
+tekd-0118 [Nordiska uppfinnare] Vilken apparat räknas Valdemar Poulsens telegrafon från 1898 som den viktigaste föregångaren till? | 0) Bandspelaren / 1) Grammofonen / 2) Radion / 3) Faxen
+tekd-0119 [Stålstäder] Vilken amerikansk stad kallas ibland Stålstaden? | 0) Pittsburgh / 1) Chicago / 2) Cleveland / 3) Detroit
+tekd-0120 [Stålbaroner] Till vilket nybildat bolag sålde Andrew Carnegie sitt stålimperium år 1901? | 0) Standard Oil / 1) General Electric / 2) U.S. Steel / 3) Bethlehem Steel
+tekd-0121 [Bruken] Vad kallas de svenska samhällen som växte fram kring ett järn-, pappers- eller glasbruk? | 0) Municipalsamhällen / 1) Stationssamhällen / 2) Bruksorter / 3) Köpingar
+tekd-0122 [Gruvbygd] Vilken svensk region har sedan medeltiden varit känd för gruvdrift och metallindustri? | 0) Bergslagen / 1) Småland / 2) Gotland / 3) Skåne
+tekd-0123 [Robotar och lagar] Vilket land gav 2017 roboten Sophia medborgarskap? | 0) Saudiarabien / 1) Sydkorea / 2) Japan / 3) Förenade arabemiraten
+tekd-0124 [Robotdjur] Vilket företag tillverkade robothunden AIBO, som lanserades 1999? | 0) Nintendo / 1) Honda / 2) Sony / 3) Panasonic
+tekd-0125 [Ingenjörens ring] I vilket land bär många ingenjörer en järnring som påminnelse om yrkets ansvar? | 0) Australien / 1) Storbritannien / 2) Kanada / 3) Tyskland
+tekd-0126 [London luktar] Vad kallades sommaren 1858, då lukten från Themsen blev outhärdlig i London? | 0) Den stora stanken / 1) Den gula dimman / 2) Den stora pesten / 3) Den svarta sommaren
+tekd-0127 [Datavetenskapens pris] Vilket pris brukar kallas datavetenskapens Nobelpris? | 0) Abelpriset / 1) Fieldsmedaljen / 2) Wolfpriset / 3) Turingpriset
+tekd-0128 [3D-utskrift] Vad kallas tillverkning där föremål byggs upp lager på lager, som i en 3D-skrivare? | 0) Pressning / 1) Additiv tillverkning / 2) Subtraktiv tillverkning / 3) Gjutning
+tekd-0129 [I skogen] Vad framställer man i en kolmila? | 0) Koks / 1) Tjära / 2) Kalk / 3) Träkol
+tekd-0130 [Svensk export] Vilken vara gick om kopparen som Sveriges viktigaste exportvara under 1600-talets senare hälft? | 0) Tjära / 1) Trävaror / 2) Stångjärn / 3) Sill
+tekd-0131 [Järnets former] Vad kallas råjärn med en kolhalt på över fyra procent, traditionellt gjutet i avlånga block? | 0) Tackjärn / 1) Smidesjärn / 2) Stångjärn / 3) Gjutstål
+tekd-0132 [Magert och effektivt] Vad syftar engelskans lean på i begreppet lean production? | 0) Ett lån utan ränta / 1) Kött utan fett / 2) Ett lutande band / 3) En smal byggnad
+tekd-0133 [Kända torn] Vad fanns ursprungligen på Eiffeltornets tredje plan, 276 meter ovanför marken? | 0) En radiostudio / 1) En lägenhet för Gustave Eiffel / 2) Ett kapell / 3) Ett kafé
+tekd-0134 [Robotar] Vad kallas läran om robotar och mekaniska automatiserade anordningar? | 0) Mekatronik / 1) Robotik / 2) Ergonomi / 3) Kybernetik
+tekd-0135 [Robotar i trädgården] Vad hindrar en robotgräsklippare från att köra utanför gräsmattan? | 0) Ett staket av plast / 1) En begränsningskabel / 2) En kamera på taket / 3) En magnetisk matta
+tekd-0136 [Robotar i hemmet] Vilket företag tillverkar robotdammsugaren Roomba? | 0) Electrolux / 1) Samsung / 2) Dyson / 3) iRobot
+tekd-0137 [Textrobotar] Vad kallas de AI-modeller som tränats på enorma mängder text och ligger bakom textrobotar? | 0) Kalkylprogram / 1) Stora språkmodeller / 2) Expertsystem / 3) Sökmotorer
+tekd-0138 [Patent] Vilket krav måste en uppfinning bland annat uppfylla för att kunna få patent? | 0) Den måste vara elektrisk / 1) Den måste vara tillverkad i landet / 2) Den måste vara ny / 3) Den måste vara billig
+tekd-0139 [Patent] Vad offentliggörs när ett patent beviljas? | 0) Vem som har köpt den / 1) Hur uppfinningen fungerar / 2) Vad uppfinnaren tjänar / 3) Uppfinnarens hemadress
+tekd-0140 [Papperets historia] Vilken var pappersbrukens viktigaste råvara fram till mitten av 1800-talet? | 0) Lump / 1) Papyrus / 2) Ved / 3) Halm
+tekd-0141 [Skogsindustrin] Vilken råvara använder massa- och pappersindustrin för att tillverka pappersmassa? | 0) Ved / 1) Bomull / 2) Torv / 3) Halm
+tekd-0142 [Ångans teknik] Vad skiljer ångmaskinen från förbränningsmotorn, enligt den tekniska indelningen? | 0) Den saknar kolv / 1) Den har yttre förbränning / 2) Den har inre förbränning / 3) Den drivs med el
+tekd-0143 [Järnets organisation] Vilken organisation för de svenska järnbruken fick sitt första reglemente år 1747? | 0) Svenska Teknologföreningen / 1) Kommerskollegium / 2) Bergskollegium / 3) Jernkontoret
+tekd-0144 [Gruvstaden] Vem var LKAB:s förste disponent i Kiruna och formade det nya samhället? | 0) Gustaf de Laval / 1) Hjalmar Branting / 2) Hjalmar Lundbohm / 3) Knut Wallenberg
+tekd-0145 [Krigsindustri] Ungefär hur lång tid tog det att bygga ett av de amerikanska standardlastfartyg som massproducerades under andra världskriget? | 0) Cirka två år / 1) Cirka ett år / 2) Cirka 40 dagar / 3) Cirka sex månader
+tekd-0146 [Industriolyckor] I vilket land inträffade gasutsläppet från en bekämpningsmedelsfabrik i Bhopal 1984? | 0) Pakistan / 1) Indien / 2) Sri Lanka / 3) Bangladesh
+tekd-0147 [AI och framtiden] Vilken bok om artificiell intelligens gav den svensk-amerikanske fysikern Max Tegmark ut 2017? | 0) Superintelligens / 1) Homo Deus / 2) Liv 3.0 / 3) Den andra maskinåldern
+tekd-0148 [Före miniräknaren] Vilket räkneredskap med logaritmiska skalor var vanligt innan miniräknaren kom? | 0) Planimetern / 1) Kulramen / 2) Passaren / 3) Räknestickan
+tekd-0149 [Patentkrig] Vad kallas nedsättande den som driver patent aggressivt utan avsikt att själv tillverka uppfinningen? | 0) Patentpirat / 1) Patenttroll / 2) Patentgam / 3) Patenthaj
+tekd-0150 [Kontorsmaskiner] Vad ledde till att räknemaskinstillverkaren Facit i Åtvidaberg hamnade i kris i början av 1970-talet? | 0) Ett exportförbud / 1) En brand i fabriken / 2) En lång strejk / 3) Övergången till elektroniska maskiner
+tekd-0151 [Bruken] Vad kallades ägaren till ett svenskt järnbruk? | 0) Fältskär / 1) Häradshövding / 2) Brukspatron / 3) Bergsfogde
+tekd-0152 [Verkstaden] Vad kallas tillverkningsmetoden där ett flytande material fyller en form och får stelna? | 0) Pressning / 1) Valsning / 2) Smide / 3) Gjutning
+tekd-0153 [Produktutveckling] Vad kallas en första testmodell som tas fram när man utvecklar en ny produkt? | 0) Replik / 1) Mall / 2) Prototyp / 3) Patentskiss
+tekd-0154 [På grekiska] Vad betyder grekiskans automatos, som gett ordet automation? | 0) Utan ljud / 1) På egen hand / 2) Med maskin / 3) I rätt ordning
+tekd-0155 [Flyga utan pilot] Vad kallas en luftfarkost utan pilot ombord som flyger autonomt eller fjärrstyrs? | 0) Drönare / 1) Zeppelinare / 2) Glidflygplan / 3) Autogiro
+tekd-0156 [Robotbilar] Vilken nivå på SAE:s skala innebär att ett självkörande fordon är helt autonomt? | 0) Nivå 3 / 1) Nivå 1 / 2) Nivå 5 / 3) Nivå 0
+tekd-0157 [Skapande AI] Vad kallas AI som kan skapa nya texter, bilder och videor utifrån instruktioner? | 0) Reaktiv AI / 1) Svag AI / 2) Symbolisk AI / 3) Generativ AI
+tekd-0158 [Verkstaden] Vad står förkortningen CNC för, som i CNC-fräs? | 0) Computer navigated cutting / 1) Central numeric code / 2) Computer numerical control / 3) Controlled nozzle casting
+tekd-0159 [Industriella revolutionen] Vilken period brukar den industriella revolutionens kärnperiod i England avgränsas till? | 0) 1750–1850 / 1) 1850–1950 / 2) 1550–1650 / 3) 1650–1750
+tekd-0160 [Svetsningens historia] Vad uppfann sjömaskinisten Oscar Kjellberg när han sökte sätt att täta ångpannor? | 0) En elektrisk svetsanordning / 1) En nitmaskin / 2) En tryckmätare / 3) En gummipackning
+tekd-0161 [Brobygge] Vad kallas konstruktionen av trianglar som ger broar låg vikt men god bärighet? | 0) Kassett / 1) Konsol / 2) Valv / 3) Fackverk
+tekd-0162 [Världsutställningar] Vilken drottning öppnade världsutställningen i London 1851? | 0) Mary II / 1) Elizabeth I / 2) Victoria / 3) Anne
+tekd-0163 [Världsutställningar] Vilket av dessa museer byggdes med överskottet från världsutställningen i London 1851? | 0) Tate Britain / 1) National Gallery / 2) Science Museum / 3) British Museum
+tekd-0164 [Robotar i Västerås] Vilket företag tillverkar industrirobotar i Västerås? | 0) Saab / 1) Ericsson / 2) Volvo / 3) ABB
+tekd-0165 [På jobbet] Vad kallas uret som används på arbetsplatser för att registrera när de anställda börjar och slutar? | 0) Metronom / 1) Taxameter / 2) Stämpelur / 3) Kronograf
+tekd-0166 [Stort och billigt] Vad kallas de lägre styckkostnader som uppstår när man producerar i stor skala? | 0) Volymrabatter / 1) Stordriftsfördelar / 2) Marginalvinster / 3) Skalförluster
+tekd-0167 [Fabrikernas början] Vilka två fördelar tog de tidiga hantverksfabrikerna vara på, trots att arbetet fortfarande gjordes för hand? | 0) Robotar och datorer / 1) Arbetsdelning och stordrift / 2) Barnarbete och slavarbete / 3) Ångkraft och elektricitet
+tekd-0168 [Kvinnliga pionjärer] Vem blev 1917 Sveriges första kvinnliga ingenjör utexaminerad från Chalmers? | 0) Elsa Andersson / 1) Eva Ekeblad / 2) Vera Sandberg / 3) Aina Wifalk
+tekd-0169 [Mönstersamhällen] Vilken sorts fabrik låg i centrum av det viktorianska mönstersamhället Saltaire i England? | 0) En textilfabrik / 1) Ett stålverk / 2) En chokladfabrik / 3) Ett bryggeri
+tekd-0170 [Industriarv] Vilken uppfinnares bomullsspinneri ligger bakom världsarvet Derwent Valley Mills i Derbyshire? | 0) Edmund Cartwright / 1) James Hargreaves / 2) Richard Arkwright / 3) Samuel Crompton
+tekd-0171 [Industriarv] Vilket svenskt järnbruk i Västmanland utsågs till världsarv år 1993? | 0) Lövstabruk / 1) Österbybruk / 2) Engelsbergs bruk / 3) Forsmarks bruk
+tekd-0172 [Varven] Vad kallas krisperioden 1969–1985 då de stora svenska skeppsvarven slogs ut? | 0) Varvskrisen / 1) Textilkrisen / 2) Kreugerkraschen / 3) Oljekrisen
+tekd-0173 [Nordiska gruvor] Vilken metall bröts och smältes i den norska bergsstaden Røros från 1644? | 0) Koppar / 1) Silver / 2) Järn / 3) Guld
+tekd-0174 [Svenskt kol] Kring vilken ort i nordvästra Skåne finns Sveriges mest kända stenkolsfyndighet? | 0) Höganäs / 1) Landskrona / 2) Bjuv / 3) Ängelholm
+tekd-0175 [Gruvor] Vad kallas gruvbrytning som sker ovan jord i en öppen grop? | 0) Schakt / 1) Ort / 2) Stoll / 3) Dagbrott
+tekd-0176 [Gruvor] Vad kallas mineral som innehåller ett värdefullt ämne i så hög halt att det lönar sig att bryta? | 0) Slagg / 1) Malm / 2) Morän / 3) Gråberg
+tekd-0177 [Mönstersamhällen] Vad var förbjudet att sälja i Cadburyfamiljens mönstersamhälle Bournville utanför Birmingham? | 0) Kaffe / 1) Kött / 2) Alkohol / 3) Tidningar
+tekd-0178 [Kvalitetsarbete] Vilket företag var först med kvalitetsprogrammet Sex sigma, år 1987? | 0) IBM / 1) Motorola / 2) Toyota / 3) Ford
+tekd-0179 [Kvalitetsarbete] I vilket land instiftades 1951 ett pris efter den amerikanske kvalitetsexperten W. Edwards Deming? | 0) Tyskland / 1) Sverige / 2) Sydkorea / 3) Japan
+tekd-0180 [Arbetsmiljö] Vad kallas läran om att anpassa arbete och arbetsmiljö efter människans behov och förutsättningar? | 0) Arbetsrätt / 1) Ekologi / 2) Taylorism / 3) Ergonomi
+tekd-0181 [Människa och maskin] Vad kallas en organism som består av både biologisk vävnad och syntetiska delar? | 0) Cyborg / 1) Android / 2) Hologram / 3) Klon
+tekd-0182 [Neuronnät] Vilket organ försöker artificiella neuronnät efterlikna funktionen hos? | 0) Hjärnan / 1) Ögat / 2) Hjärtat / 3) Levern
+tekd-0183 [Neuronnät] Vad kännetecknar djupinlärning inom artificiell intelligens? | 0) Neurala nätverk med flera lager / 1) Sökning i stora databaser / 2) Slumpvisa gissningar / 3) Regler skrivna av experter
+tekd-0184 [Tänkande maskiner] Vad kallas AI som inte är byggd för en enda uppgift utan ska klara i princip alla situationer? | 0) Smal artificiell intelligens / 1) Generell artificiell intelligens / 2) Reaktiv artificiell intelligens / 3) Symbolisk artificiell intelligens
+tekd-0185 [Programvarans pionjär] Vilken amerikansk datavetare ledde utvecklingen av flygprogramvaran till Apolloprogrammets styrdator? | 0) Margaret Hamilton / 1) Ada Lovelace / 2) Grace Hopper / 3) Katherine Johnson
+tekd-0186 [Småländsk företagsamhet] Vilken småländsk bygd har gett namn åt en särskild anda av flit och småföretagande? | 0) Kalmar / 1) Vimmerby / 2) Älmhult / 3) Gnosjö
+tekd-0187 [Textilstäder] Vilken svensk stad har smeknamnen textilstaden och knallestaden? | 0) Jönköping / 1) Norrköping / 2) Borås / 3) Alingsås
+tekd-0188 [AI som hittar på] Vad kallas det när en AI-modell som ChatGPT presenterar falsk information som om det vore fakta? | 0) Hallucination / 1) Deepfake / 2) Överanpassning / 3) Kodbugg
+tekd-0189 [Holländska kvarnar] Vad var syftet med de 19 väderkvarnarna som uppfördes vid Kinderdijk omkring 1740? | 0) Att mala säd / 1) Att pressa olja / 2) Att såga timmer / 3) Att dränera poldern
+tekd-0190 [Översvämningsskydd] Vilken stad ska översvämningsbarriären MOSE skydda? | 0) Venedig / 1) Amsterdam / 2) Hamburg / 3) Sankt Petersburg
+tekd-0191 [Kemiindustri] Vilket tyskt företag fick monopol på ammoniaktillverkning genom Haber-Boschmetoden? | 0) Siemens / 1) Krupp / 2) BASF / 3) Bayer
+tekd-0192 [Brobyggare] Vilken svensk bro ritades av Joseph Strauss, mannen bakom Golden Gate-bron? | 0) Västerbron / 1) Tranebergsbron / 2) Älvsborgsbron / 3) Järnvägsbron i Vänersborg
+tekd-0193 [Robotsport] I vilken sport ska ett robotlag enligt projektet RoboCup en dag slå de mänskliga världsmästarna? | 0) Basket / 1) Ishockey / 2) Volleyboll / 3) Fotboll
+tekd-0194 [Smedernas stad] I vilken stad anlades på 1650-talet den finsmidesmanufaktur som i dag kallas Rademachersmedjorna? | 0) Norrköping / 1) Huskvarna / 2) Eskilstuna / 3) Falun
+tekd-0195 [Ritbordet] Vad står förkortningen CAD för, när konstruktioner ritas med datorprogram? | 0) Computer-aided design / 1) Coordinated area design / 2) Computer-assembled drawing / 3) Central automatic drafting
+tekd-0196 [Strömkriget] Vid vilka vattenfall låg kraftverket som från 1896 försåg staden Buffalo med växelström? | 0) Yosemitefallen / 1) Victoriafallen / 2) Iguazúfallen / 3) Niagarafallen
+tekd-0197 [Brunels bravader] Vilka djur åt enligt uppgift upp lädertätningen på Brunels atmosfäriska järnväg? | 0) Råttor / 1) Kaniner / 2) Mal / 3) Möss
+tekd-0198 [På bygget] Vilken krantyp, fixerad vid marken, ger oftast bäst kombination av lastförmåga och lyfthöjd? | 0) Mobilkranen / 1) Lastbilskranen / 2) Tornkranen / 3) Traversen
+tekd-0199 [Vägbygge] Vad användes en ångvält till? | 0) Att driva sågverk / 1) Att dra pråmar i kanaler / 2) Att packa och jämna ut underlag vid vägbyggen / 3) Att pumpa vatten ur gruvor
+tekd-0200 [Robotens delar] Vad kallas den rörliga armen i ett robotsystem, det man oftast kallar själva roboten? | 0) Aktuator / 1) Sensor / 2) Manipulator / 3) Kontroller
+tekd-0201 [Robotens rörelser] Hur många frihetsgrader behöver en industrirobot för att kunna utföra alla rörelser? | 0) Tre / 1) Fyra / 2) Åtta / 3) Sex
+tekd-0202 [Stålets historia] Vad blåser man genom det smälta järnet i Bessemermetoden för att bränna bort kolet? | 0) Koldioxid / 1) Luft / 2) Vattenånga / 3) Kväve
+tekd-0203 [Svenska masugnar] Vilket bränsle användes i de flesta svenska masugnar fram till slutet av 1940-talet? | 0) Torv / 1) Träkol / 2) Koks / 3) Stenkol
+tekd-0204 [Bruksord] Vad kallas en smältugn för metall eller glas, ett äldre svenskt ord även för masugn? | 0) Smedja / 1) Ässja / 2) Hytta / 3) Kolmila
+tekd-0205 [Sågverk] Vad drev länge de flesta sågar i Sverige, innan 1800-talets ångsågar kom? | 0) Vattenkraft / 1) Handkraft / 2) Vindkraft / 3) Hästar
+tekd-0206 [Verkstaden] Vad händer med ett metallstycke som körs genom valsarna i ett valsverk? | 0) Det blir magnetiskt / 1) Det smälter / 2) Det blir tunnare / 3) Det blir hårdare av kyla
+tekd-0207 [Robotdjur] Vilket djur är förebilden för den japanska terapiroboten Paro? | 0) Grönlandssäl / 1) Pandaunge / 2) Kattunge / 3) Isbjörnsunge
+tekd-0208 [Nordiska gruvor] Vilken metall bröts i gruvorna kring norska Kongsberg från 1623? | 0) Koppar / 1) Järn / 2) Silver / 3) Guld
+tekd-0209 [Allt som kan gå fel] Vilket av dessa svenska uttryck används för Murphys lag? | 0) Jantelagen / 1) Lagen om alltings inneboende ondska / 2) Parkinsons lag / 3) Peterprincipen
+tekd-0210 [Kraftmaskiner] Vad används ångturbiner framför allt till i dag? | 0) Att pumpa vatten ur gruvor / 1) Att driva ånglok / 2) Att driva elgeneratorer i kraftverk / 3) Att driva vävstolar
+tekd-0211 [Robottävlingar] Vilken gren, uppkallad efter en japansk brottningsform, tävlar autonoma robotar i på Robot-SM? | 0) Sumobrottning / 1) Judo / 2) Kendo / 3) Karate
+tekd-0212 [Fabriksgolvet] Vilken del av arbetet ville Frederick Taylor flytta från verkstadsgolvet till planeringsavdelningar? | 0) Tankearbetet / 1) Lönesättningen / 2) Det tunga lyftandet / 3) Kvalitetskontrollen
+tekd-0213 [Stora bygget] Vilka sjukdomar plågade särskilt arbetarna vid bygget av Panamakanalen? | 0) Malaria och gula febern / 1) Pest och smittkoppor / 2) Kolera och tyfus / 3) Mässling och difteri
+tekd-0214 [Patent i Europa] I vilken stad träffades den europeiska patentkonventionen år 1973? | 0) Haag / 1) Strasbourg / 2) Bryssel / 3) München
+tekd-0215 [Patentens historia] Vilket ämbetsverk beviljade tidigare patenten i Sverige, före dagens patentmyndighet? | 0) Vetenskapsakademien / 1) Kommerskollegium / 2) Bergskollegium / 3) Kammarkollegiet
+tekd-0216 [Ordens ursprung] Vilket latinskt ord, med betydelsen klokhet, är ytterst ursprunget till ordet ingenjör? | 0) Ingenium / 1) Generare / 2) Ignis / 3) Ingens
+tekd-0217 [Ordens ursprung] Vad avsåg ordet patent ursprungligen, långt före det moderna patentväsendet? | 0) Öppna brev och kungörelser / 1) Uppfinnarnas verkstäder / 2) Kungliga sigill / 3) Hemliga ritningar
+tekd-0218 [Ordens ursprung] Vad betyder latinets industria, som gett oss ordet industri? | 0) Flit / 1) Rikedom / 2) Maskin / 3) Styrka
+tekd-0219 [Industriregioner] I vilket land ligger den gamla industriregionen Rostbältet, präglad av stål- och fordonsindustri? | 0) Storbritannien / 1) USA / 2) Tyskland / 3) Kanada
+tekd-0220 [Industriregioner] I vilket land ligger storstads- och industriområdet Ruhr? | 0) Nederländerna / 1) Frankrike / 2) Tyskland / 3) Belgien
+tekd-0221 [Nordisk industri] Tillverkningen av vilken metall har gjort Island till ett europeiskt centrum tack vare billig energi? | 0) Titan / 1) Koppar / 2) Aluminium / 3) Zink
+tekd-0222 [Kända broar] Över vilken flod går The Iron Bridge från 1781, världens första stora bro av gjutjärn? | 0) Mersey / 1) Trent / 2) Themsen / 3) Severn
+tekd-0223 [Gruvans byggnader] Vad kallas överbyggnaden till ett gruvschakt, där gruvspelet finns? | 0) Stoll / 1) Lave / 2) Hytta / 3) Ort
+tekd-0224 [Metallurgi] Vad kallas den ometalliska biprodukten som bildas när metall framställs ur malm? | 0) Glödskal / 1) Slagg / 2) Koks / 3) Sot
+tekd-0225 [Gruvor] Vad kallas anläggningen där brytningens malm renas till koncentrat innan den skickas vidare? | 0) Smältverk / 1) Gjuteri / 2) Valsverk / 3) Anrikningsverk
+tekd-0226 [Färgindustrin] Vilket var det första organiska färgämnet som framställdes syntetiskt, av William Perkin 1856? | 0) Mauvein / 1) Karmin / 2) Purpur / 3) Indigo
+tekd-0227 [Arbetsliv] Vad kallas stridsåtgärden när en arbetsgivare stänger ute de anställda från arbetsplatsen? | 0) Strejk / 1) Lockout / 2) Maskning / 3) Bojkott
+tekd-0228 [Ingenjörspriser] Vad belönas med det svenska Polhemspriset? | 0) Medicinsk forskning / 1) Teknisk innovation / 2) Idrottsprestationer / 3) Litterära verk
+tekd-0229 [Framtidens AI] Vad kallas den hypotetiska tidpunkt då självförbättrande AI ger teknologiska framsteg utan motstycke? | 0) Kusliga dalen / 1) Moores lag / 2) AI-vinter / 3) Teknologisk singularitet
+tekd-0230 [Industrimuseer] Vilket museum ligger i den gamla fabriksbyggnaden Strykjärnet i Norrköping? | 0) Tekniska museet / 1) Arbetets museum / 2) Sjöhistoriska museet / 3) Nordiska museet
+tekd-0231 [Robotens historia] Vilken sökalgoritm, viktig för vägplanering, blev ett av resultaten från robotprojektet Shakey? | 0) RSA / 1) Quicksort / 2) A* / 3) PageRank
+tekd-0232 [Verkstadens fader] Vilken maskin uppfann Henry Maudslay omkring 1800, som gjorde standardiserade skruvgängor möjliga? | 0) En metallsvarv / 1) En hydraulisk press / 2) En spinnmaskin / 3) En ånghammare
+tekd-0233 [Robotar och lagar] Vilken filmstjärna var en av förebilderna för roboten Sophias utseende? | 0) Grace Kelly / 1) Marilyn Monroe / 2) Audrey Hepburn / 3) Greta Garbo
+tekd-0234 [Toyotas fabrik] Vilken sorts amerikanska butiker gav namn åt ett system för materialflödet i Toyotas produktionssystem? | 0) Bensinstationer / 1) Livsmedelsaffärer / 2) Varuhus / 3) Apotek
+tekd-0235 [Före fabrikerna] Vilken ordning stod manufakturerna utanför, till skillnad från vanliga hantverkare? | 0) Bergsordningen / 1) Ståndsriksdagen / 2) Sockenstämman / 3) Skråordningen
+tekd-0236 [Kanalbygge] Vilka utförde största delen av grävarbetet när Göta kanal byggdes? | 0) Irländska rallare / 1) Ryska krigsfångar / 2) Straffångar / 3) Indelta soldater
+tekd-0237 [Robotens historia] Vilket företag byggde roboten Elektro, som visades på världsutställningen i New York 1939? | 0) Westinghouse / 1) IBM / 2) General Electric / 3) RCA
+tekd-0238 [Robotens historia] Vilket begrepp bildade namnet Unimation, företaget bakom den första industriroboten? | 0) Universal animation / 1) Universal automation / 2) United machines nation / 3) Unique motion
+tekd-0239 [Gående robotar] Vad står namnet ASIMO officiellt för, den japanska gående roboten från 2000? | 0) Autonomous System for Interactive Movement / 1) Artificial Steps in Motion / 2) Automatic Servant in Modern Offices / 3) Advanced Step in Innovative Mobility
+tekd-0240 [Tänkande maskiner] Vilket pris, instiftat 1990, delades årligen ut till det program som bäst simulerade mänskligt beteende? | 0) Turingpriset / 1) Shannonpriset / 2) Loebnerpriset / 3) Lovelacemedaljen
+tekd-0241 [Fabriksflickorna] Vilka var de unga kvinnor som textilfabrikerna i Lowell, Massachusetts, först rekryterade? | 0) Kanadensiska sömmerskor / 1) Bönders döttrar från New England / 2) Engelska fabriksarbetare / 3) Före detta slavar från Södern
+tekd-0242 [Före fabrikerna] Vad kallas växlingen mellan hemtillverkning på vintern och jordbruk på sommaren före industrialiseringen? | 0) Merkantilism / 1) Fabrikssystem / 2) Protoindustrialisering / 3) Skråväsende
+tekd-0243 [Svensk industri] Vilket år fick Sverige sin första aktiebolagslag, en viktig förutsättning för industrins genombrott? | 0) 1848 / 1) 1921 / 2) 1809 / 3) 1895
+tekd-0244 [Arbetarhistoria] Vid vilka slags anläggningar strejkade arbetarna i Sundsvallsstrejken 1879, en av Sveriges första stora strejker? | 0) Sågverk / 1) Varv / 2) Gruvor / 3) Järnbruk
+tekd-0245 [Bilstaden] Vilken stad fick under 1900-talet status som världens bilhuvudstad? | 0) Los Angeles / 1) Chicago / 2) Cleveland / 3) Detroit
+tekd-0246 [Fabriksbranden] I vilken stad omkom 146 textilarbetare när klädfabriken Triangle Shirtwaist brann år 1911? | 0) New York / 1) Chicago / 2) Boston / 3) Philadelphia
+tekd-0247 [Akademier] Vilken svensk akademi, grundad 1919, är världens äldsta akademi inom sitt område? | 0) Vitterhetsakademien / 1) Musikaliska akademien / 2) Vetenskapsakademien / 3) Ingenjörsvetenskapsakademien
+tekd-0248 [Sveriges första lok] Vilken verkstad byggde Förstlingen, det första ånglok som byggdes och användes i Sverige? | 0) Motala Verkstad / 1) Kockums / 2) Nydqvist & Holm / 3) Munktells mekaniska verkstad
+tekd-0249 [Engelsk patenträtt] Vilket år antog Englands parlament Statute of Monopolies, den första lagfästa engelska patenträtten? | 0) 1660 / 1) 1588 / 2) 1624 / 3) 1688
+tekd-0250 [Barn i fabriken] Under vilken period nådde barnarbetet sin topp, då barn arbetade långa dagar i smutsiga och osäkra fabriker? | 0) Upplysningstiden / 1) Medeltiden / 2) Industriella revolutionen / 3) Renässansen

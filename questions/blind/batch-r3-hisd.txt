@@ -1,0 +1,250 @@
+hisd-0001 [Kalla kriget] Vilken stad försörjdes via en luftbro när Sovjetunionen spärrade vägarna dit 1948? | 0) Warszawa / 1) Hamburg / 2) Wien / 3) Västberlin
+hisd-0002 [Berömda tal] Vem gjorde begreppet järnridån känt genom ett tal i USA 1946? | 0) Winston Churchill / 1) Charles de Gaulle / 2) Clement Attlee / 3) Harry S. Truman
+hisd-0003 [Muren] Vilket år började Berlinmuren byggas? | 0) 1961 / 1) 1968 / 2) 1953 / 3) 1949
+hisd-0004 [Berömda tal] Vilken amerikansk president sa Ich bin ein Berliner i ett tal i Västberlin 1963? | 0) Dwight D. Eisenhower / 1) Richard Nixon / 2) Lyndon B. Johnson / 3) John F. Kennedy
+hisd-0005 [Berömda tal] Framför vilket landmärke i Berlin uppmanade Ronald Reagan 1987 Gorbatjov att riva muren? | 0) Rotes Rathaus / 1) Brandenburger Tor / 2) Siegessäule / 3) Riksdagshuset
+hisd-0006 [Murens fall] Vilken östtysk partifunktionär meddelade 1989 av misstag att gränserna var öppna? | 0) Egon Krenz / 1) Erich Mielke / 2) Günter Schabowski / 3) Walter Ulbricht
+hisd-0007 [Östblocket] Vad hette den polska fackförening som bildades 1980 med Lech Wałęsa bland ledarna? | 0) Frihet / 1) Arbetarförsvaret / 2) Enighet / 3) Solidaritet
+hisd-0008 [1989] Vad kallas omvälvningen som fick kommunistpartiet i Tjeckoslovakien att lämna ifrån sig makten 1989? | 0) Pragvåren / 1) Sammetsrevolutionen / 2) Rosenrevolutionen / 3) Nejlikerevolutionen
+hisd-0009 [1989] Vad kallades manifestationen för självständighet i Estland, Lettland och Litauen den 23 augusti 1989? | 0) Frihetsmarschen / 1) Bärnstensvägen / 2) Baltiska kedjan / 3) Östersjöringen
+hisd-0010 [Sovjets slut] Vilken sammanslutning skapade Ryssland, Ukraina och Belarus när de upplöste Sovjetunionen 1991? | 0) Eurasiska ekonomiska unionen / 1) Oberoende staters samvälde / 2) Kollektiva säkerhetsfördraget / 3) Shanghaisamarbetets organisation
+hisd-0011 [Kalla kriget] I vilken stad föll Willy Brandt på knä vid ett minnesmonument 1970? | 0) Moskva / 1) Warszawa / 2) Auschwitz / 3) Prag
+hisd-0012 [Avspänning] I vilken stad avslutades Europeiska säkerhetskonferensen (ESK) i augusti 1975? | 0) Genève / 1) Wien / 2) Stockholm / 3) Helsingfors
+hisd-0013 [Östblocket] Vilken ekonomisk samarbetsorganisation startade östblocket 1949 som motsvarighet till Marshallplanen? | 0) Kominform / 1) Warszawapakten / 2) Comecon / 3) Komintern
+hisd-0014 [Kärnvapen] Vad kallas det största kärnvapen som någonsin testats, sprängt av Sovjetunionen 1961? | 0) Fat Man / 1) Castle Bravo / 2) Ivy Mike / 3) Tsarbomben
+hisd-0015 [Spionage] Vilken typ av amerikanskt spaningsplan sköts ned över Sovjetunionen den 1 maj 1960? | 0) P-3 Orion / 1) B-52 / 2) SR-71 / 3) U-2
+hisd-0016 [Supermakterna] Vad kallades den direkta förbindelsen mellan Washington och Moskva som öppnades 1963? | 0) Gröna tråden / 1) Fredskabeln / 2) Heta linjen / 3) Kalla kanalen
+hisd-0017 [1989] I vilken stad började den rumänska revolutionen i december 1989? | 0) Timișoara / 1) Constanța / 2) Cluj-Napoca / 3) Iași
+hisd-0018 [Östblocket] Vilken sovjetisk ledare har gett namn åt doktrinen om rätten att ingripa i hotade kommunistländer? | 0) Nikita Chrusjtjov / 1) Leonid Brezjnev / 2) Jurij Andropov / 3) Aleksej Kosygin
+hisd-0019 [Kalla kriget] Vilken amerikansk president talade om dominoteorin vid en presskonferens 1954? | 0) Dwight D. Eisenhower / 1) Lyndon B. Johnson / 2) John F. Kennedy / 3) Harry S. Truman
+hisd-0020 [USA på 1950-talet] Vilken amerikansk senator har gett namn åt kampanjerna mot misstänkta kommunister kring 1950? | 0) Joseph McCarthy / 1) Barry Goldwater / 2) Richard Nixon / 3) Strom Thurmond
+hisd-0021 [Kärnvapen] Vilket år provsprängde Sovjetunionen sin första atombomb? | 0) 1953 / 1) 1949 / 2) 1945 / 3) 1957
+hisd-0022 [Muren] Vad kallades Berlinmuren officiellt i Östblocket? | 0) Antifascistiska skyddsvallen / 1) Socialismens sköld / 2) Fredens gräns / 3) Folkets försvarslinje
+hisd-0023 [Koreakriget] Vilken amerikansk general ledde FN-styrkorna i Koreakriget tills Truman tog ifrån honom befälet 1951? | 0) Dwight D. Eisenhower / 1) Omar Bradley / 2) Douglas MacArthur / 3) George S. Patton
+hisd-0024 [Koreakriget] Vid vilken hamnstad nära Seoul landsteg amerikanska styrkor i september 1950? | 0) Ulsan / 1) Busan / 2) Inchon / 3) Wonsan
+hisd-0025 [Koreakriget] I vilken by på gränsen mellan Nord- och Sydkorea undertecknades vapenstilleståndet i Koreakriget? | 0) Wonsan / 1) Kaesong / 2) Panmunjom / 3) Pyongyang
+hisd-0026 [Avkolonisering] Vilket slag 1954 blev det avgörande i Indokinakriget mellan Frankrike och Viet Minh? | 0) Slaget om Hue / 1) Slaget vid Ia Drang / 2) Slaget vid Khe Sanh / 3) Slaget vid Dien Bien Phu
+hisd-0027 [Vietnamkriget] Vad kallas den stora offensiv som inleddes under det vietnamesiska nyåret i januari 1968? | 0) Påskoffensiven / 1) Monsunoffensiven / 2) Mekongoffensiven / 3) Têtoffensiven
+hisd-0028 [Nobels fredspris] Vilken vietnamesisk förhandlare avböjde Nobels fredspris 1973, som han skulle ha delat med Henry Kissinger? | 0) Pham Van Dong / 1) Nguyen Van Thieu / 2) Le Duc Tho / 3) Vo Nguyen Giap
+hisd-0029 [Kina] Vilket datum 1989 slogs protesterna på Himmelska fridens torg i Peking ned av armén? | 0) 4 juni / 1) 1 oktober / 2) 9 november / 3) 15 april
+hisd-0030 [Indien] Vilket år mördades Mahatma Gandhi? | 0) 1947 / 1) 1956 / 2) 1948 / 3) 1950
+hisd-0031 [Avkolonisering] I vilket land hölls konferensen i Bandung 1955 mellan stater från Afrika och Asien? | 0) Burma / 1) Indien / 2) Egypten / 3) Indonesien
+hisd-0032 [Alliansfria] I vilken stad hölls det första toppmötet för Alliansfria rörelsen 1961? | 0) Kairo / 1) New Delhi / 2) Jakarta / 3) Belgrad
+hisd-0033 [Kina] Vad kallades Kinas industri- och jordbruksprojekt åren 1958–1962? | 0) Hundra blommor / 1) Fyra moderniseringarna / 2) Långa marschen / 3) Stora språnget
+hisd-0034 [Vietnamkriget] Vad kallades de vietnameser som i stort antal flydde sjövägen i slutet av 1970-talet? | 0) Kustvandrare / 1) Djonkfolket / 2) Havsnomader / 3) Båtflyktingar
+hisd-0035 [Vietnamkriget] Vad kallades transportsystemet från Nordvietnam till Sydvietnam genom Laos och Kambodja? | 0) Burmavägen / 1) Saigonkorridoren / 2) Mekongleden / 3) Ho Chi Minhleden
+hisd-0036 [Kolonier] Vilket år överlämnades Macao från Portugal till Kina? | 0) 1984 / 1) 1997 / 2) 1999 / 3) 2002
+hisd-0037 [Kambodja] Vilket lands styrkor intog Phnom Penh i januari 1979 och störtade Röda khmererna? | 0) Vietnam / 1) Thailand / 2) Kina / 3) Laos
+hisd-0038 [Nya stater] Vilket år bröt sig Östpakistan ur Pakistan och bildade Bangladesh? | 0) 1965 / 1) 1947 / 2) 1975 / 3) 1971
+hisd-0039 [Mellanöstern] Vilket år utkämpades Sexdagarskriget mellan Israel och dess arabiska grannar? | 0) 1967 / 1) 1973 / 2) 1956 / 3) 1948
+hisd-0040 [Mellanöstern] Under vilken judisk helgdag anföll Egypten och Syrien Israel i oktober 1973? | 0) Pesach / 1) Purim / 2) Jom kippur / 3) Chanukka
+hisd-0041 [Fredsavtal] I vilken stad undertecknades det första Osloavtalet officiellt i september 1993? | 0) Genève / 1) Washington / 2) Kairo / 3) Oslo
+hisd-0042 [Iran] Hur många dagar hölls amerikanska diplomater som gisslan i Teheran 1979–1981? | 0) 365 / 1) 555 / 2) 111 / 3) 444
+hisd-0043 [Mellanöstern] Vilket år tog Iran–Irak-kriget slut? | 0) 1982 / 1) 1988 / 2) 1991 / 3) 1985
+hisd-0044 [Gulfkriget] Vilket land invaderades av Irak den 2 augusti 1990? | 0) Jordanien / 1) Iran / 2) Saudiarabien / 3) Kuwait
+hisd-0045 [Gulfkriget] Vad var USA:s kodnamn för anfallet mot Irak under Kuwaitkriget 1991? | 0) Operation Rolling Thunder / 1) Operation Just Cause / 2) Operation Iraqi Freedom / 3) Operation Desert Storm
+hisd-0046 [Sverige i världen] Vad bidrog Sverige med till koalitionen i Kuwaitkriget 1991? | 0) En pansarbataljon / 1) Ett fältsjukhus / 2) En ubåt / 3) Ett jaktflygförband
+hisd-0047 [Mellanöstern] Vilket år bildades Palestinska befrielseorganisationen PLO? | 0) 1956 / 1) 1964 / 2) 1973 / 3) 1948
+hisd-0048 [Mellanöstern] I vilken stad sköts Israels premiärminister Yitzhak Rabin i november 1995? | 0) Haifa / 1) Eilat / 2) Jerusalem / 3) Tel Aviv
+hisd-0049 [Svenskar i FN] I vilken stad mördades den svenske FN-medlaren Folke Bernadotte 1948? | 0) Jerusalem / 1) Kairo / 2) Haifa / 3) Tel Aviv
+hisd-0050 [Avkolonisering] Vad kallades gerillarörelsen som gjorde uppror mot kolonialmakten i Kenya på 1950-talet? | 0) Mau-Mau / 1) Umkhonto we Sizwe / 2) Frelimo / 3) Simba
+hisd-0051 [Avkolonisering] Vem ledde Rhodesia när landet ensidigt förklarade sig självständigt från Storbritannien 1965? | 0) Kenneth Kaunda / 1) Ian Smith / 2) Roy Welensky / 3) Robert Mugabe
+hisd-0052 [Revolutioner] Vad kallas revolutionen i Portugal den 25 april 1974? | 0) Tulpanrevolutionen / 1) Rosenrevolutionen / 2) Nejlikerevolutionen / 3) Liljerevolutionen
+hisd-0053 [Apartheid] Mot vilket undervisningsspråk protesterade skolelever i Soweto 1976? | 0) Nederländska / 1) Afrikaans / 2) Zulu / 3) Engelska
+hisd-0054 [Nobels fredspris] Vilken sydafrikansk ärkebiskop fick Nobels fredspris 1984? | 0) Trevor Huddleston / 1) Albert Luthuli / 2) Steve Biko / 3) Desmond Tutu
+hisd-0055 [Svenskar i FN] Nära vilken stad i dagens Zambia omkom Dag Hammarskjöld 1961? | 0) Lusaka / 1) Ndola / 2) Livingstone / 3) Kitwe
+hisd-0056 [Avkolonisering] Vid vilken fransk kurort slöts freden 1962 som ledde till Algeriets självständighet? | 0) Évian / 1) Vichy / 2) Biarritz / 3) Deauville
+hisd-0057 [Afrika] Vilket år grundades Organisationen för afrikansk enhet (OAU)? | 0) 1960 / 1) 1963 / 2) 1957 / 3) 1975
+hisd-0058 [Nobels fredspris] Vilket år fick Nelson Mandela Nobels fredspris? | 0) 1990 / 1) 1993 / 2) 1994 / 3) 1996
+hisd-0059 [Europa enas] Vilken fransk utrikesminister lade fram den europeiska samarbetsplan från 1950 som bär hans namn? | 0) Pierre Mendès France / 1) Georges Bidault / 2) Robert Schuman / 3) Jean Monnet
+hisd-0060 [Europa enas] Vem blev 1952 den förste ordföranden för Höga myndigheten, föregångaren till EU-kommissionen? | 0) Walter Hallstein / 1) Paul-Henri Spaak / 2) Jean Monnet / 3) Konrad Adenauer
+hisd-0061 [Frihandel] I vilken stad skrev sju länder under konventionen som grundade frihandelsorganisationen Efta? | 0) Genève / 1) Köpenhamn / 2) Wien / 3) Stockholm
+hisd-0062 [Europa enas] Vilket EG-fördrag undertecknades i Luxemburg och Haag i februari 1986? | 0) Amsterdamfördraget / 1) Europeiska enhetsakten / 2) Brysselfördraget / 3) Nicefördraget
+hisd-0063 [Sverige och EU] Hur stor andel röstade ja till EU-medlemskap i Sveriges folkomröstning 1994? | 0) 57,8 procent / 1) 61,2 procent / 2) 52,3 procent / 3) 50,4 procent
+hisd-0064 [Euron] Vilket år blev euron officiell valuta, först utan sedlar och mynt? | 0) 1995 / 1) 2002 / 2) 1999 / 3) 1992
+hisd-0065 [Norden och EU] Vilket område lämnade 1985 som första region Europeiska gemenskapen? | 0) Grönland / 1) Svalbard / 2) Färöarna / 3) Åland
+hisd-0066 [Europa enas] Vilket av dessa länder var ett av de sex som undertecknade Parisfördraget 1951, grunden för EU-samarbetet? | 0) Danmark / 1) Luxemburg / 2) Storbritannien / 3) Österrike
+hisd-0067 [EU-kunskap] Vilken fransman var Europeiska kommissionens ordförande 1985–1995? | 0) François Mitterrand / 1) Michel Barnier / 2) Jacques Delors / 3) Valéry Giscard d'Estaing
+hisd-0068 [EU-kunskap] Vilket år gick Storbritannien, Danmark och Irland med i EG? | 0) 1967 / 1) 1986 / 2) 1979 / 3) 1973
+hisd-0069 [Europa enas] Vilken fransk president stoppade Storbritanniens ansökningar om medlemskap i EEG på 1960-talet? | 0) Georges Pompidou / 1) Charles de Gaulle / 2) François Mitterrand / 3) Vincent Auriol
+hisd-0070 [EU-kunskap] Vilket land blev medlem i EG 1981, fem år före Spanien och Portugal? | 0) Cypern / 1) Grekland / 2) Irland / 3) Österrike
+hisd-0071 [Folkomröstningar] Vilket EG-land röstade nej till fördraget om Europeiska unionen i en folkomröstning 1992? | 0) Nederländerna / 1) Frankrike / 2) Danmark / 3) Irland
+hisd-0072 [Ubåtsjakt] Vilket lands ubåt gick på grund i Karlskronas skärgård i oktober 1981? | 0) Östtyskland / 1) Sovjetunionen / 2) Västtyskland / 3) Polen
+hisd-0073 [Spionage] Vilken svensk överste dömdes 1964 för grovt spioneri till livstids straffarbete? | 0) Stig Bergling / 1) Stig Wennerström / 2) Bertil Ströberg / 3) Fritz Ewert
+hisd-0074 [Kalla kriget] Vad kallas krisen 1952 då ett svenskt räddningsflygplan sköts ned av sovjetiskt jaktflyg? | 0) Östersjöincidenten / 1) Catalinaaffären / 2) Gotlandskrisen / 3) Hugin-affären
+hisd-0075 [Efterkrigstid] Från vilken svensk hamn fördes de utlämnade balterna till Sovjetunionen i januari 1946? | 0) Trelleborg / 1) Ystad / 2) Karlskrona / 3) Nynäshamn
+hisd-0076 [Svenska affärer] Vilken journalist, senare känd författare, var med och avslöjade underrättelseorganisationen IB 1973? | 0) Stieg Larsson / 1) Jan Guillou / 2) Henning Mankell / 3) Leif G.W. Persson
+hisd-0077 [Svenska kyrkan] Vilket år prästvigdes de första kvinnorna i Svenska kyrkan? | 0) 1945 / 1) 1921 / 2) 1960 / 3) 1973
+hisd-0078 [1968] Mot vilket land skulle Sverige spela Davis Cup-tennis i Båstad 1968 när demonstranter stoppade matchen? | 0) Sydafrika / 1) Rhodesia / 2) Portugal / 3) Chile
+hisd-0079 [1968] Vad kallas studenternas ockupation av sitt eget hus vid Holländargatan i Stockholm i maj 1968? | 0) Holländarupproret / 1) Kårhusockupationen / 2) Universitetsstriden / 3) Majrevolten i Stockholm
+hisd-0080 [Politisk strid] Mot vad hölls en stor demonstration i Stockholm den 4 oktober 1983? | 0) Momsen / 1) Löntagarfonderna / 2) Kärnkraften / 3) EG-medlemskapet
+hisd-0081 [Stockholm] I vilken park i Stockholm utspelade sig Almstriden 1971? | 0) Humlegården / 1) Vasaparken / 2) Tegnérlunden / 3) Kungsträdgården
+hisd-0082 [I butiken] Vilken ölsort fick säljas i vanliga svenska livsmedelsbutiker mellan 1965 och 1977? | 0) Folköl / 1) Exportöl / 2) Starköl / 3) Mellanöl
+hisd-0083 [Finland] Med vilket land slöt Finland ett avtal om vänskap, samarbete och ömsesidigt bistånd 1948? | 0) Sovjetunionen / 1) Sverige / 2) USA / 3) Storbritannien
+hisd-0084 [Finland] Vilket område nära Helsingfors arrenderades till Sovjetunionen fram till 1956? | 0) Porkala / 1) Karelska näset / 2) Hangö / 3) Åland
+hisd-0085 [Kalla kriget] Vad kallas det när ett stort land får starkt inflytande över ett mindre grannlands politik, efter Finlands efterkrigstid? | 0) Finlandisering / 1) Kantonisering / 2) Balkanisering / 3) Satellitisering
+hisd-0086 [Svart guld] Vilket land har oljefältet Ekofisk, som upptäcktes 1969? | 0) Danmark / 1) Norge / 2) Nederländerna / 3) Storbritannien
+hisd-0087 [Island] Mot vilket land utkämpade Island de så kallade torskkrigen 1948–1976? | 0) Norge / 1) Sovjetunionen / 2) Danmark / 3) Storbritannien
+hisd-0088 [Palmemordet] I korsningen mellan Sveavägen och vilken gata sköts Olof Palme 1986? | 0) Kungsgatan / 1) Tegnérgatan / 2) Tunnelgatan / 3) Odengatan
+hisd-0089 [Sjöolyckor] Mellan vilka två städer gick färjan M/S Estonia när hon förliste i Östersjön? | 0) Tallinn och Helsingfors / 1) Riga och Stockholm / 2) Tallinn och Stockholm / 3) Helsingfors och Stockholm
+hisd-0090 [Kronkrisen] Till vilken nivå höjde Riksbanken marginalräntan i september 1992 för att försvara kronan? | 0) 500 procent / 1) 75 procent / 2) 1 000 procent / 3) 50 procent
+hisd-0091 [Folkomröstningar] Vad gällde den svenska folkomröstningen 1957, där väljarna fick välja mellan tre linjer? | 0) Pensionssystemet / 1) Rusdrycksförbudet / 2) Vänstertrafiken / 3) Kärnkraften
+hisd-0092 [Medborgarrätt] Vem vägrade 1955 att lämna sin sittplats på en buss i Montgomery till en vit man? | 0) Rosa Parks / 1) Harriet Tubman / 2) Coretta Scott King / 3) Angela Davis
+hisd-0093 [Medborgarrätt] Ungefär hur länge varade bussbojkotten i Montgomery som inleddes 1955? | 0) Drygt ett år / 1) Två veckor / 2) Fyra år / 3) Fem månader
+hisd-0094 [Medborgarrätt] Vilken organisation var Malcolm X en av de mest kända medlemmarna i? | 0) Nation of Islam / 1) Svarta pantrarna / 2) Southern Christian Leadership Conference / 3) NAACP
+hisd-0095 [Mordet i Dallas] Efter vem fick kommissionen som utredde mordet på John F. Kennedy sitt namn? | 0) Robert McNamara / 1) Lyndon B. Johnson / 2) Earl Warren / 3) J. Edgar Hoover
+hisd-0096 [Mordet i Dallas] Vem sköt Lee Harvey Oswald två dagar efter mordet på president Kennedy? | 0) Jack Ryan / 1) James Earl Ray / 2) Jack Ruby / 3) Clay Shaw
+hisd-0097 [USA 1968] I vilken stad mördades Robert F. Kennedy under valkampanjen 1968? | 0) Chicago / 1) Los Angeles / 2) San Francisco / 3) Miami
+hisd-0098 [Watergate] Vilken tidnings journalister avslöjade att Vita huset låg bakom inbrottet i Watergate? | 0) The New York Times / 1) The Washington Post / 2) Los Angeles Times / 3) The Wall Street Journal
+hisd-0099 [Watergate] Vad var täcknamnet på Watergatereportrarnas hemliga källa, som 2005 visade sig vara Mark Felt? | 0) Big Brother / 1) Gray Ghost / 2) Deep Throat / 3) Silent Partner
+hisd-0100 [Medborgarrätt] I vilken stad mördades Martin Luther King 1968? | 0) Montgomery / 1) Atlanta / 2) Memphis / 3) Birmingham
+hisd-0101 [Nobels fredspris] Vilket år fick Martin Luther King Nobels fredspris? | 0) 1971 / 1) 1959 / 2) 1964 / 3) 1968
+hisd-0102 [Vietnamprotester] I vilken amerikansk delstat sköt nationalgardet mot studenter vid ett universitet i maj 1970? | 0) Kalifornien / 1) Ohio / 2) Michigan / 3) Wisconsin
+hisd-0103 [Reaganåren] Vilka rebeller i Nicaragua finansierades i hemlighet med pengar från vapenförsäljning till Iran? | 0) Contras / 1) Tupamaros / 2) Montoneros / 3) Sandinisterna
+hisd-0104 [Reaganåren] Vad kallades Reagans planerade robotförsvar SDI i dagligt tal? | 0) Patriot / 1) Star Wars / 2) Skynet / 3) Iron Dome
+hisd-0105 [Revolutionärer] I vilket land dödades Che Guevara 1967? | 0) Peru / 1) Bolivia / 2) Kuba / 3) Kongo
+hisd-0106 [Latinamerika] Vilket datum 1973 störtades Chiles president Salvador Allende i en militärkupp? | 0) 11 september / 1) 4 juli / 2) 1 maj / 3) 25 april
+hisd-0107 [Kubakrisen] Hur många dagar varade Kubakrisen? | 0) 30 / 1) 13 / 2) 100 / 3) 3
+hisd-0108 [Kubakrisen] Från vilket land drog USA i hemlighet tillbaka kärnvapenrobotar som en del av lösningen på Kubakrisen? | 0) Norge / 1) Västtyskland / 2) Japan / 3) Turkiet
+hisd-0109 [Järnridån faller] Nära vilken ungersk stad hölls Paneuropeiska picknicken vid gränsen mot Österrike i augusti 1989? | 0) Szeged / 1) Pécs / 2) Sopron / 3) Győr
+hisd-0110 [Spionage] Vilken östtysk spion avslöjades som nära medarbetare till Willy Brandt, vilket ledde till hans avgång 1974? | 0) Klaus Fuchs / 1) Günter Guillaume / 2) Markus Wolf / 3) Erich Mielke
+hisd-0111 [Kuppförsök] Vilket lands parlament ockuperades av beväpnade gendarmer under ett kuppförsök den 23 februari 1981? | 0) Portugal / 1) Grekland / 2) Italien / 3) Spanien
+hisd-0112 [Nordirland] I vilken stad i Nordirland ägde Blodiga söndagen rum den 30 januari 1972? | 0) Enniskillen / 1) Armagh / 2) Belfast / 3) Londonderry
+hisd-0113 [Nordirland] Vilket år slöts Långfredagsavtalet om Nordirland? | 0) 2003 / 1) 1985 / 2) 1994 / 3) 1998
+hisd-0114 [Balkan] Vilket krig fick ett slut genom Daytonavtalet 1995? | 0) Kosovokriget / 1) Tiodagarskriget i Slovenien / 2) Makedonienkonflikten / 3) Kriget i Bosnien och Hercegovina
+hisd-0115 [Thatcheråren] Vem ledde de brittiska gruvarbetarnas fackförbund under den stora strejken 1984–1985? | 0) Arthur Scargill / 1) Neil Kinnock / 2) Tony Benn / 3) Michael Foot
+hisd-0116 [Påvar] Från vilket land kom påven Johannes Paulus II? | 0) Kroatien / 1) Italien / 2) Polen / 3) Ungern
+hisd-0117 [Blyåren] Vilken terrorgrupp kidnappade Italiens förre premiärminister Aldo Moro 1978? | 0) Svarta september / 1) Röda brigaderna / 2) ETA / 3) Röda armé-fraktionen
+hisd-0118 [Västtyskland] Vilken västtysk vänsterextrem grupp kallades tidigt Baader-Meinhof-ligan? | 0) Revolutionära celler / 1) Röda armé-fraktionen / 2) Röda brigaderna / 3) Rörelse 2 juni
+hisd-0119 [Nedrustning] Vilken sorts kärnvapen avskaffades genom INF-avtalet mellan USA och Sovjetunionen 1987? | 0) Kärnvapenbomber för flyg / 1) Interkontinentala robotar / 2) Ubåtsbaserade robotar / 3) Medeldistansrobotar
+hisd-0120 [Afghanistan] Vilket år lämnade de sista sovjetiska trupperna Afghanistan? | 0) 1979 / 1) 1991 / 2) 1989 / 3) 1985
+hisd-0121 [Östblocket] Vilket land uteslöts ur Kominform 1948 sedan dess ledare brutit med Stalin? | 0) Albanien / 1) Rumänien / 2) Tjeckoslovakien / 3) Jugoslavien
+hisd-0122 [Balkan] Vilken militärallians bombade Jugoslavien under Kosovokriget 1999? | 0) Warszawapakten / 1) Nato / 2) FN:s fredsstyrkor / 3) Västeuropeiska unionen
+hisd-0123 [Bakom järnridån] Vilket land leddes av János Kádár från 1956 till 1988? | 0) Ungern / 1) Bulgarien / 2) Polen / 3) Rumänien
+hisd-0124 [Bakom järnridån] Vilket land leddes av kommunisten Todor Zjivkov från 1954 till 1989? | 0) Albanien / 1) Bulgarien / 2) Rumänien / 3) Ungern
+hisd-0125 [Diktatorer] Vad lämnade Enver Hoxhas regim efter sig i hundratusental i det albanska landskapet? | 0) Bunkrar / 1) Radiomaster / 2) Vattentorn / 3) Vakttorn
+hisd-0126 [Pragvåren] Pragvårens reformer beskrevs som socialism med ett mänskligt … vad? | 0) Språk / 1) Ansikte / 2) Leende / 3) Hjärta
+hisd-0127 [Oliktänkande] Vad kallades gruppen av tjeckoslovakiska regimkritiker som bildades på 1970-talet? | 0) Grupp 47 / 1) Solidaritet / 2) Glasnost / 3) Charta 77
+hisd-0128 [Delade länder] Vilka två stater bildades när Tjeckoslovakien delades 1993? | 0) Tjeckien och Slovakien / 1) Böhmen och Slovakien / 2) Mähren och Slovenien / 3) Tjeckien och Slovenien
+hisd-0129 [Sovjets fall] Vilken sovjetrepublik var först med att utropa sin självständighet, i mars 1990? | 0) Georgien / 1) Estland / 2) Ukraina / 3) Litauen
+hisd-0130 [Sovjets fall] I vilken månad 1991 försökte en grupp kuppmakare ta makten i Sovjetunionen? | 0) Februari / 1) Augusti / 2) Maj / 3) December
+hisd-0131 [I Kreml] Vilken sovjetisk ledare tog avstånd från personkulten kring Stalin i ett berömt tal 1956? | 0) Georgij Malenkov / 1) Nikita Chrusjtjov / 2) Leonid Brezjnev / 3) Vjatjeslav Molotov
+hisd-0132 [I Kreml] Vem var chef för Stalins säkerhetstjänst NKVD från 1938 och avrättades 1953? | 0) Lavrentij Berija / 1) Vjatjeslav Molotov / 2) Andrej Gromyko / 3) Georgij Malenkov
+hisd-0133 [I Kreml] Vilken post hade Andrej Gromyko i Sovjetunionen från 1957 till 1985? | 0) Chef för KGB / 1) Utrikesminister / 2) Partiets generalsekreterare / 3) Försvarsminister
+hisd-0134 [Dubbelspel] För vilket lands räkning arbetade den brittiske dubbelagenten Kim Philby? | 0) Nazityskland / 1) Sovjetunionen / 2) USA / 3) Östtyskland
+hisd-0135 [Oväntat besök] Nära vilken plats landade den unge tysken Mathias Rust sitt sportflygplan 1987? | 0) Trafalgar Square / 1) Himmelska fridens torg / 2) Alexanderplatz / 3) Röda torget
+hisd-0136 [Nära ögat] Vad lät den sovjetiske officeren Stanislav Petrov bli att göra när varningssystemet visade missiler på väg 1983? | 0) Gå till skyddsrummet / 1) Stänga av radarn / 2) Evakuera basen / 3) Slå larm
+hisd-0137 [Oliktänkande] Till vilket land utvisades författaren Aleksandr Solzjenitsyn från Sovjetunionen 1974? | 0) Frankrike / 1) Sverige / 2) USA / 3) Västtyskland
+hisd-0138 [Oliktänkande] Till vilken stad förvisades fredspristagaren Andrej Sacharov efter kritik mot kriget i Afghanistan? | 0) Leningrad / 1) Irkutsk / 2) Kiev / 3) Gorkij
+hisd-0139 [Kartan ritas om] Till vilken sovjetrepublik överfördes Krim från den ryska sovjetrepubliken 1954? | 0) Ukraina / 1) Georgien / 2) Vitryssland / 3) Moldavien
+hisd-0140 [Kända döttrar] Vilken diktator var far till Svetlana Allilujeva? | 0) Josef Stalin / 1) Josip Broz Tito / 2) Nicolae Ceaușescu / 3) Benito Mussolini
+hisd-0141 [Förbundskanslern] Vem efterträdde Konrad Adenauer som västtysk förbundskansler 1963? | 0) Helmut Schmidt / 1) Kurt Georg Kiesinger / 2) Willy Brandt / 3) Ludwig Erhard
+hisd-0142 [Förbundskanslern] I vilken stad var Willy Brandt borgmästare innan han blev förbundskansler? | 0) Lübeck / 1) Bonn / 2) Hamburg / 3) Västberlin
+hisd-0143 [Tysk ekonomi] Vilken uppgift hade myndigheten Treuhandanstalt, grundad i Östtyskland 1990? | 0) Att privatisera statliga företag / 1) Att riva Berlinmuren / 2) Att byta ut sedlarna / 3) Att öppna Stasis arkiv
+hisd-0144 [Försvarsallianser] Vilket år upplöstes Warszawapakten formellt? | 0) 1999 / 1) 1989 / 2) 1985 / 3) 1991
+hisd-0145 [Efter kriget] Vilken post hade George Marshall när han gav namn åt Marshallplanen? | 0) Justitieminister / 1) Utrikesminister / 2) Vicepresident / 3) Finansminister
+hisd-0146 [Fredspristagare] Vem fick Nobels fredspris 1979 för sitt arbete bland fattiga i Indien? | 0) Indira Gandhi / 1) Alva Myrdal / 2) Mairead Corrigan / 3) Moder Teresa
+hisd-0147 [På flykt] Från vilken stad flydde Dalai lama till fots i mars 1959? | 0) Katmandu / 1) Dharamsala / 2) Peking / 3) Lhasa
+hisd-0148 [Vietnamkriget] Vad var Agent Orange, som USA använde under Vietnamkriget? | 0) Ett avlövningsmedel / 1) Ett stridsflygplan / 2) En spionorganisation / 3) En kodmaskin
+hisd-0149 [Maos Kina] Vad kallades de unga radikaler som stödde Mao under kulturrevolutionen? | 0) Barfotaläkare / 1) Rödskjortor / 2) Boxare / 3) Rödgardister
+hisd-0150 [Maos Kina] Vad kallades maktgruppen kring Maos fru Jiang Qing under kulturrevolutionen? | 0) De femtio blommorna / 1) De tre orden / 2) De sjus råd / 3) De fyras gäng
+hisd-0151 [Utbrytarstater] Från vilket land försökte Biafra bryta sig loss 1967? | 0) Nigeria / 1) Etiopien / 2) Sudan / 3) Kongo
+hisd-0152 [Apartheid] Vad kallades Transkei, Ciskei och de andra områden som apartheidregimen avsatte åt svarta folkgrupper? | 0) Kantoner / 1) Apanage / 2) Protektorat / 3) Bantustan
+hisd-0153 [Apartheid] Vilken ANC-ledare fick Nobels fredspris 1960? | 0) Steve Biko / 1) Walter Sisulu / 2) Oliver Tambo / 3) Albert Luthuli
+hisd-0154 [Gisslandrama] I vilket land fritog israeliska kommandosoldater gisslan på en flygplats i juli 1976? | 0) Etiopien / 1) Uganda / 2) Kenya / 3) Libyen
+hisd-0155 [Jakten på nazister] I vilket land greps Adolf Eichmann av israeliska agenter 1960? | 0) Argentina / 1) Brasilien / 2) Syrien / 3) Paraguay
+hisd-0156 [Jakten på nazister] Vad ägnade Simon Wiesenthal sitt liv åt efter andra världskriget? | 0) Att spåra nazistiska krigsförbrytare / 1) Att bygga upp Warszawa / 2) Att ge ut Anne Franks dagbok / 3) Att hjälpa flyktingar till USA
+hisd-0157 [Medelhavet] Vilken kyrkoman blev det självständiga Cyperns förste president 1960? | 0) Rauf Denktaş / 1) Makarios III / 2) Damaskinos / 3) Georgios Papadopoulos
+hisd-0158 [Medelhavet] Vilket lands militära intervention 1974 ledde till att Cypern delades? | 0) Libanon / 1) Egypten / 2) Storbritannien / 3) Turkiet
+hisd-0159 [Medelhavet] Vilket land styrdes av en militärjunta, den så kallade Översteregimen, 1967–1974? | 0) Turkiet / 1) Portugal / 2) Spanien / 3) Grekland
+hisd-0160 [Arabvärlden] Från vilket europeiskt lands inflytande frigjorde sig Förenade arabemiraten 1971? | 0) Portugal / 1) Italien / 2) Frankrike / 3) Storbritannien
+hisd-0161 [Gulfkriget] Vad satte irakierna i brand när de drevs ut ur Kuwait 1991? | 0) Dadelplantager / 1) Oljekällor / 2) Veteåkrar / 3) Kolgruvor
+hisd-0162 [Enade länder] Vilket land på Arabiska halvön bildades 1990 när en nordlig och en sydlig stat gick samman? | 0) Jemen / 1) Oman / 2) Kuwait / 3) Bahrain
+hisd-0163 [Inbördeskrig] I vilket land utkämpades ett långt inbördeskrig mellan 1975 och 1990? | 0) Libanon / 1) Syrien / 2) Tunisien / 3) Jordanien
+hisd-0164 [Indien] Av vilka mördades Indiens premiärminister Indira Gandhi 1984? | 0) Pakistanska agenter / 1) Upproriska officerare / 2) Tamilska rebeller / 3) Sina egna livvakter
+hisd-0165 [Året 1968] Vilken västtysk studentledare utsattes för ett mordförsök i Västberlin 1968? | 0) Andreas Baader / 1) Rudi Dutschke / 2) Joschka Fischer / 3) Daniel Cohn-Bendit
+hisd-0166 [Himalaya] Vilket Himalayarike blev en indisk delstat efter en folkomröstning 1975? | 0) Mustang / 1) Ladakh / 2) Sikkim / 3) Bhutan
+hisd-0167 [Statskupper] Vilken general tog makten i Burma genom en militärkupp 1962? | 0) Ne Win / 1) Than Shwe / 2) Aung San / 3) U Nu
+hisd-0168 [Ockupation] Vilket land invaderade Östtimor i december 1975? | 0) Indonesien / 1) Filippinerna / 2) Portugal / 3) Australien
+hisd-0169 [Delade länder] Vem var Sydvietnams förste president? | 0) Nguyen Van Thieu / 1) Ngo Dinh Diem / 2) Bao Dai / 3) Le Duan
+hisd-0170 [FN-chefer] Från vilket land kom U Thant, FN:s generalsekreterare 1961–1971? | 0) Indonesien / 1) Burma / 2) Thailand / 3) Ceylon
+hisd-0171 [FN-chefer] Från vilket land kom FN:s generalsekreterare Javier Pérez de Cuéllar? | 0) Peru / 1) Mexiko / 2) Chile / 3) Spanien
+hisd-0172 [FN-chefer] Vilken egyptier var FN:s generalsekreterare 1992–1996? | 0) Mohamed ElBaradei / 1) Amr Moussa / 2) Boutros Boutros-Ghali / 3) Kofi Annan
+hisd-0173 [Förenta nationerna] Vilket europeiskt land, känt för sin neutralitet, gick med i FN först 2002? | 0) Österrike / 1) Irland / 2) Liechtenstein / 3) Schweiz
+hisd-0174 [Kennedyåren] Vilken organisation för amerikanska volontärer i utvecklingsländer grundade president Kennedy 1961? | 0) Läkare utan gränser / 1) Fredskåren / 2) Frälsningsarmén / 3) Gröna korset
+hisd-0175 [Presidenten] Vilken skådespelare ville John Hinckley imponera på när han sköt president Reagan? | 0) Sigourney Weaver / 1) Jodie Foster / 2) Meryl Streep / 3) Brooke Shields
+hisd-0176 [Presidenten] Vilken amerikansk president ställdes inför riksrätt men frikändes 1999? | 0) Bill Clinton / 1) Jimmy Carter / 2) Ronald Reagan / 3) George H.W. Bush
+hisd-0177 [Läckan] Vad kallas de hemliga dokument om Vietnamkriget som Daniel Ellsberg läckte? | 0) Warrenrapporten / 1) Pentagon Papers / 2) Vita boken / 3) Panama Papers
+hisd-0178 [Kalla krigets USA] För vilket brott dömdes makarna Julius och Ethel Rosenberg i USA? | 0) Valfusk / 1) Skattebrott / 2) Spionage / 3) Människorov
+hisd-0179 [Rörelser] I vilken amerikansk stad grundades Svarta pantrarna 1966? | 0) Philadelphia / 1) Memphis / 2) Detroit / 3) Oakland
+hisd-0180 [Gripen] Under vilket namn blev bombmannen Ted Kaczynski känd i USA? | 0) Schakalen / 1) Unabombaren / 2) Zodiakmördaren / 3) Son of Sam
+hisd-0181 [Uppror] Vad var Stonewall Inn i New York, där ett uppror för homosexuellas rättigheter började 1969? | 0) Ett bibliotek / 1) En bar / 2) En teater / 3) Ett hotell
+hisd-0182 [Olösta fall] Vilken amerikansk fackföreningsledare försvann spårlöst 1975? | 0) Cesar Chavez / 1) Jimmy Hoffa / 2) Walter Reuther / 3) George Meany
+hisd-0183 [Olösta fall] Hur flydde den så kallade D.B. Cooper från flygplanet han kapade i USA 1971? | 0) På motorcykel / 1) Med fallskärm / 2) I en gummibåt / 3) Med luftballong
+hisd-0184 [Olösta fall] Vad gjorde Australiens premiärminister Harold Holt när han försvann spårlöst 1967? | 0) Seglade ensam / 1) Simmade i havet / 2) Flög sportplan / 3) Vandrade i öknen
+hisd-0185 [Kidnappad] Vilken tidningsarvtagerska kidnappades 1974 och deltog sedan i ett bankrån? | 0) Gloria Vanderbilt / 1) Barbara Hutton / 2) Patty Hearst / 3) Christina Onassis
+hisd-0186 [Rättegångar] Vilken före detta idrottsstjärna frikändes för mord 1995 efter en rättegång som följdes av hela USA? | 0) Magic Johnson / 1) Mike Tyson / 2) O.J. Simpson / 3) Joe Montana
+hisd-0187 [Statskupper] I vilket centralamerikanskt land störtades presidenten Jacobo Árbenz i en CIA-styrd kupp 1954? | 0) Honduras / 1) Nicaragua / 2) Panama / 3) Guatemala
+hisd-0188 [Presidenten] Vilken amerikansk president benådade sin företrädare Richard Nixon 1974? | 0) Gerald Ford / 1) Lyndon B. Johnson / 2) Jimmy Carter / 3) Ronald Reagan
+hisd-0189 [Diktatorer] Vilket land styrdes av generalen Alfredo Stroessner mellan 1954 och 1989? | 0) Ecuador / 1) Uruguay / 2) Paraguay / 3) Bolivia
+hisd-0190 [Latinamerika] I vilket land var Óscar Romero ärkebiskop när han mördades 1980? | 0) Mexiko / 1) Nicaragua / 2) El Salvador / 3) Colombia
+hisd-0191 [Latinamerika] I vilket land verkade stadsgerillan Tupamaros? | 0) Colombia / 1) Uruguay / 2) Peru / 3) Chile
+hisd-0192 [Latinamerika] Vilken drogkartell leddes av Pablo Escobar? | 0) Sinaloakartellen / 1) Calikartellen / 2) Medellínkartellen / 3) Juárezkartellen
+hisd-0193 [Kanada] Vad gällde den stora folkomröstningen i den kanadensiska provinsen Québec 1980? | 0) Provinsens självständighet / 1) Den nya flaggan / 2) Dödsstraffet / 3) Engelska som skolspråk
+hisd-0194 [Storbritannien] Vilket brott gjorde britten Ronnie Biggs känd 1963? | 0) Det stora tågrånet / 1) En konststöld på Tate / 2) Kuppen mot kronjuvelerna / 3) Ett flygkapardrama
+hisd-0195 [Storbritannien] Vilken post tvingades John Profumo lämna efter en skandal 1963? | 0) Premiärminister / 1) Ärkebiskop / 2) Försvarsminister / 3) Finansminister
+hisd-0196 [Storbritannien] I vilken del av Storbritannien ligger Lockerbie, där ett attentat fällde en jumbojet 1988? | 0) Nordirland / 1) Wales / 2) Cornwall / 3) Skottland
+hisd-0197 [Falklandskriget] Vilket argentinskt krigsfartyg sänktes av en brittisk ubåt under Falklandskriget? | 0) Veinticinco de Mayo / 1) General Belgrano / 2) Santa Fe / 3) Graf Spee
+hisd-0198 [Miljökatastrofer] Vilken sorts fartyg var Torrey Canyon, som gick på grund utanför Cornwall 1967? | 0) En isbrytare / 1) En atomubåt / 2) En bilfärja / 3) En oljetanker
+hisd-0199 [Året 1968] I vilket land utbröt den så kallade majrevolten 1968? | 0) Grekland / 1) Italien / 2) Frankrike / 3) Spanien
+hisd-0200 [Kärnvapen] På vilken atoll i Stilla havet genomförde Frankrike kärnvapenprov ända in på 1990-talet? | 0) Moruroa / 1) Bikini / 2) Midway / 3) Eniwetok
+hisd-0201 [Nedrustning] Vilken amerikansk president undertecknade ABM-avtalet med Leonid Brezjnev 1972? | 0) Richard Nixon / 1) Jimmy Carter / 2) Gerald Ford / 3) Lyndon B. Johnson
+hisd-0202 [Nedrustning] Vilket land föreslog det som blev Icke-spridningsavtalet om kärnvapen från 1968? | 0) Irland / 1) Schweiz / 2) Sverige / 3) Indien
+hisd-0203 [Självständighet] Vilket land fick Samora Machel som sin förste president 1975? | 0) Guinea-Bissau / 1) Moçambique / 2) Kap Verde / 3) Angola
+hisd-0204 [Självständighet] Vilket land styrdes av Hastings Banda i tre decennier från 1964? | 0) Malawi / 1) Uganda / 2) Botswana / 3) Tanzania
+hisd-0205 [Balkan] Vilken huvudstad belägrades av serbiska styrkor från 1992 till 1996? | 0) Zagreb / 1) Pristina / 2) Skopje / 3) Sarajevo
+hisd-0206 [Balkan] Vad heter den Natoledda fredsstyrka som gick in i Kosovo i juni 1999? | 0) UNIFIL / 1) Minurso / 2) ISAF / 3) KFOR
+hisd-0207 [Balkan] I vilken stad avled Slobodan Milošević 2006 medan han stod inför krigsförbrytartribunalen? | 0) Haag / 1) Belgrad / 2) Nürnberg / 3) Genève
+hisd-0208 [Riksdagen] Vad kallades riksdagen 1973–1976, när de båda blocken hade exakt lika många mandat? | 0) Rumpriksdagen / 1) Tärningsriksdagen / 2) Pajasriksdagen / 3) Lotteririksdagen
+hisd-0209 [Riksdagen] Vems ställning och befogenheter gjorde partierna upp om i Torekovskompromissen 1971? | 0) Talmannens / 1) Ärkebiskopens / 2) Statsministerns / 3) Kungens
+hisd-0210 [Riksdagen] Vilket parti kom in i riksdagen i valet 1988, ett år präglat av säldöd och algblomning? | 0) Miljöpartiet / 1) Kristdemokraterna / 2) Vänsterpartiet / 3) Ny demokrati
+hisd-0211 [Riksdagen] Vem grundade partiet Ny demokrati tillsammans med Bert Karlsson 1991? | 0) Gösta Bohman / 1) Alf Svensson / 2) Peter Wallenberg / 3) Ian Wachtmeister
+hisd-0212 [Kvinnor i politiken] Vilken ministerpost fick Karin Söder 1976 som första kvinna i Sverige? | 0) Finansminister / 1) Justitieminister / 2) Utrikesminister / 3) Försvarsminister
+hisd-0213 [Kvinnor i politiken] Vilken svensk politiker fick Nobels fredspris 1982 för sitt arbete för nedrustning? | 0) Inga Thorsson / 1) Karin Söder / 2) Ulla Lindström / 3) Alva Myrdal
+hisd-0214 [Skandaler] Vilken svensk politiker lämnade regeringen 1995 efter Tobleroneaffären? | 0) Gudrun Schyman / 1) Anna Lindh / 2) Mona Sahlin / 3) Margareta Winberg
+hisd-0215 [Skandaler] Vilken justitieminister tvingades avgå 1988 på grund av Ebbe Carlsson-affären? | 0) Laila Freivalds / 1) Sten Wickbom / 2) Anna-Greta Leijon / 3) Lennart Geijer
+hisd-0216 [Palmemordet] Vilken film hade Olof och Lisbeth Palme sett på bio kvällen då han mördades? | 0) Amorosa / 1) Fanny och Alexander / 2) Mitt liv som hund / 3) Bröderna Mozart
+hisd-0217 [Palmemordet] Vilken polischef ledde den första spaningen efter Olof Palmes mördare? | 0) Björn Eriksson / 1) Carl Persson / 2) Tommy Lindström / 3) Hans Holmér
+hisd-0218 [I etern] Vad för slags station var Radio Nord, som sände 1961–1962? | 0) En amatörradio på Nordkalotten / 1) En hemlig militärradio / 2) En piratradio på ett fartyg / 3) Sveriges första finska kanal
+hisd-0219 [Kristider] Vilket var det sista livsmedlet att ransoneras i Sverige, fram till augusti 1951? | 0) Kaffe / 1) Ägg / 2) Ris / 3) Smör
+hisd-0220 [Skatter] Vad kallades systemet där makars inkomster beskattades gemensamt, slopat i Sverige 1971? | 0) Parbeskattning / 1) Hushållsavgift / 2) Bosättningsskatt / 3) Sambeskattning
+hisd-0221 [Barnens rätt] Vilket land blev 1979 det första i världen att förbjuda barnaga? | 0) Österrike / 1) Sverige / 2) Kanada / 3) Nederländerna
+hisd-0222 [Tjernobyl] Vid vilket svenskt kärnkraftverk upptäcktes förhöjd radioaktivitet efter Tjernobylolyckan 1986? | 0) Forsmark / 1) Oskarshamn / 2) Ringhals / 3) Barsebäck
+hisd-0223 [Strejk] Vid vilket statligt bolag bröt en stor vild strejk ut i december 1969? | 0) Televerket / 1) SJ / 2) Systembolaget / 3) LKAB
+hisd-0224 [Stockholm] Vilket lands ambassad i Stockholm ockuperades av Röda armé-fraktionen 1975? | 0) Jugoslaviens / 1) USA:s / 2) Västtysklands / 3) Israels
+hisd-0225 [Spioner] Till vilken stad rymde den svenske spionen Stig Bergling under en permission 1987? | 0) Moskva / 1) Havanna / 2) Beirut / 3) Östberlin
+hisd-0226 [Olof Palme] Vilken stad handlade Olof Palmes omtalade jultal 1972 om? | 0) Prag / 1) Santiago / 2) Saigon / 3) Hanoi
+hisd-0227 [Försvunnen] Vilket lands myndigheter grep Raoul Wallenberg i Budapest i januari 1945? | 0) Ungerns / 1) Rumäniens / 2) Sovjetunionens / 3) Tysklands
+hisd-0228 [Norge] Vad var det demonstranterna i Alta i norra Norge försökte stoppa kring 1980? | 0) En vattenkraftsutbyggnad / 1) En järnväg / 2) En Natobas / 3) En oljeterminal
+hisd-0229 [Norge] För vad greps norrmannen Arne Treholt på Oslos flygplats 1984? | 0) Smuggling / 1) Valutabrott / 2) Spioneri / 3) Skattebrott
+hisd-0230 [Norge] Vilken FN-organisation ledde Gro Harlem Brundtland 1998–2003? | 0) Unicef / 1) Unesco / 2) WHO / 3) FAO
+hisd-0231 [Danmark] Vilket år efterträdde Margrethe II sin far på Danmarks tron? | 0) 1982 / 1) 1953 / 2) 1972 / 3) 1960
+hisd-0232 [Danmark] Vilket område fick hemstyre av Danmark i maj 1979? | 0) Färöarna / 1) Island / 2) Bornholm / 3) Grönland
+hisd-0233 [Danmark] Vad ville Mogens Glistrup och hans Fremskridtsparti avskaffa i Danmark? | 0) Folkskolan / 1) Inkomstskatten / 2) Värnplikten / 3) Kronan
+hisd-0234 [Finland] Till vilket land betalade Finland krigsskadestånd fram till 1952? | 0) Storbritannien / 1) Tyskland / 2) Sovjetunionen / 3) Sverige
+hisd-0235 [Finland] Vem efterträdde Urho Kekkonen som Finlands president? | 0) Paavo Väyrynen / 1) Kalevi Sorsa / 2) Mauno Koivisto / 3) Martti Ahtisaari
+hisd-0236 [Island] I vilken nordisk huvudstad möttes Ronald Reagan och Michail Gorbatjov 1986? | 0) Oslo / 1) Reykjavik / 2) Helsingfors / 3) Köpenhamn
+hisd-0237 [Fel man] Vilken underrättelsetjänst dödade av misstag en oskyldig kypare i Lillehammer 1973? | 0) Mossad / 1) MI6 / 2) KGB / 3) CIA
+hisd-0238 [Norge] Vem efterträdde Haakon VII som Norges kung 1957? | 0) Kristian X / 1) Olav V / 2) Fredrik IX / 3) Harald V
+hisd-0239 [Norge] Vilket år blev Harald V kung av Norge? | 0) 1991 / 1) 1973 / 2) 1999 / 3) 1982
+hisd-0240 [Finland] Vad kallas krisen 1961 då Sovjetunionen krävde nya förhandlingar om VSB-avtalet med Finland? | 0) Porkalakrisen / 1) Vinterkrisen / 2) Notkrisen / 3) Nattfrosten
+hisd-0241 [Till sjöss] Vilket passagerarfartyg eldhärjades i Skagerrak i april 1990? | 0) Estonia / 1) Scandinavian Star / 2) Herald of Free Enterprise / 3) Jan Heweliusz
+hisd-0242 [Grönland] Vilken typ av amerikanskt bombplan havererade nära Thulebasen på Grönland 1968? | 0) B-17 / 1) B-29 / 2) B-52 / 3) B-1
+hisd-0243 [Sápmi] På vilken svensk ort antogs den samiska flaggan vid en konferens 1986? | 0) Åre / 1) Arvidsjaur / 2) Kiruna / 3) Jokkmokk
+hisd-0244 [Danmark] Vem var Danmarks statsminister från 1982 till 1993? | 0) Poul Nyrup Rasmussen / 1) Anker Jørgensen / 2) Jens Otto Krag / 3) Poul Schlüter
+hisd-0245 [Stockholm] Vilka kvarter revs till stor del i Stockholm när city byggdes om efter kriget? | 0) Vitabergen / 1) Klarakvarteren / 2) Rörstrand / 3) Gamla stan
+hisd-0246 [Flygkapning] På vilken flygplats ägde en uppmärksammad flygkapning rum i september 1972? | 0) Bulltofta / 1) Bromma / 2) Arlanda / 3) Torslanda
+hisd-0247 [Statskupper] Vilken generalstabschef grep makten i Pakistan genom en kupp 1977? | 0) Pervez Musharraf / 1) Ayub Khan / 2) Yahya Khan / 3) Zia ul-Haq
+hisd-0248 [Katastrofer] I vilken svensk stad inträffade det stora Tuveraset i november 1977? | 0) Uddevalla / 1) Göteborg / 2) Trollhättan / 3) Sundsvall
+hisd-0249 [Statsbesök] Vilken sovjetisk ledare fick åka i Harpsundsekan med Tage Erlander 1964? | 0) Aleksej Kosygin / 1) Anastas Mikojan / 2) Leonid Brezjnev / 3) Nikita Chrusjtjov
+hisd-0250 [Diplomati] Vem var Sveriges utrikesminister under större delen av 1950-talet? | 0) Östen Undén / 1) Rickard Sandler / 2) Torsten Nilsson / 3) Christian Günther

@@ -1,0 +1,250 @@
+flad-0001 [Nationalfåglar] Vilken fågel har varit Estlands nationalfågel sedan 1960? | 0) Ladusvala / 1) Sädesärla / 2) Sånglärka / 3) Vit stork
+flad-0002 [Landets fågel] Vilken fågel är Lettlands nationalfågel? | 0) Näktergal / 1) Sädesärla / 2) Vit stork / 3) Ladusvala
+flad-0003 [Bevingade symboler] Vilken falk är Belgiens nationalfågel? | 0) Tornfalk / 1) Jaktfalk / 2) Lärkfalk / 3) Pilgrimsfalk
+flad-0004 [Nordiska symboler] Vilken rovfågel är Islands nationalfågel? | 0) Jaktfalk / 1) Kungsörn / 2) Fjällvråk / 3) Havsörn
+flad-0005 [Nationalfåglar] Vilken fågel räknas som Japans nationalfågel? | 0) Kungsfiskare / 1) Japansk näktergal / 2) Mandarinand / 3) Grön fasan
+flad-0006 [Bevingade symboler] Vilken fågel med karaktäristisk fjädertofs räknas som Israels nationalfågel? | 0) Kungsfiskare / 1) Härfågel / 2) Biätare / 3) Turturduva
+flad-0007 [Landets fågel] Vilken fågel är nationalfågel i Belize? | 0) Svaveltukan / 1) Harpyja / 2) Praktquetzal / 3) Hyacintara
+flad-0008 [Rovfåglar] Vilken stor rovfågel är Panamas nationalfågel och finns på statsvapnet? | 0) Andinsk kondor / 1) Harpyja / 2) Kungsgam / 3) Kungsörn
+flad-0009 [Andernas fåglar] Vilken orangeröd fågel är Perus nationalfågel? | 0) Scharlakansara / 1) Andinsk klippfågel / 2) Kubatrogon / 3) Röd ibis
+flad-0010 [Andernas fåglar] Vilken fågel är nationalfågel i Bolivia, Chile, Colombia och Ecuador? | 0) Harpyja / 1) Kungsörn / 2) Andinsk kondor / 3) Kalkongam
+flad-0011 [Fågelsymboler] Vilken fågel, vars sång sägs förebåda regntiden, valdes 1977 till Costa Ricas nationalfågel? | 0) Svaveltukan / 1) Scharlakansara / 2) Praktquetzal / 3) Lerfärgad trast
+flad-0012 [Rovfåglar] Vilken stor rovfågel är Filippinernas nationalfågel? | 0) Apörn / 1) Kungsörn / 2) Havsörn / 3) Harpyja
+flad-0013 [Fåglar för fosterlandet] Vilken akut hotad fågel är Kambodjas nationalfågel? | 0) Saruskran / 1) Jätteibis / 2) Påfågel / 3) Pelikan
+flad-0014 [Nationalfåglar] Vilken fågel är Kubas nationalfågel? | 0) Kubaamazon / 1) Karibflamingo / 2) Kubatrogon / 3) Bikolibri
+flad-0015 [Karibiska symboler] Vilken fågel är Trinidads nationalfågel och finns i Trinidad och Tobagos statsvapen? | 0) Röd ibis / 1) Karibflamingo / 2) Brun pelikan / 3) Praktfregattfågel
+flad-0016 [Rovfåglar] Vilken örn är nationalfågel i både Namibia och Zimbabwe? | 0) Kampörn / 1) Gaukler / 2) Skrikfiskörn / 3) Kungsörn
+flad-0017 [Himalayas symboler] Vilken färgsprakande fasanfågel, kallad danfe, är Nepals nationalfågel? | 0) Påfågel / 1) Guldfasan / 2) Grön fasan / 3) Himalayamonal
+flad-0018 [Rovfåglar] Vilken örn är nationalfågel i både Albanien och Mexiko? | 0) Havsörn / 1) Stäppörn / 2) Vithövdad havsörn / 3) Kungsörn
+flad-0019 [Himalayas symboler] Vilken fågel är Bhutans nationalfågel? | 0) Kungsörn / 1) Påfågel / 2) Himalayamonal / 3) Korp
+flad-0020 [Rovfåglar] Vilken rovfågel är Indonesiens nationalfågel? | 0) Kungsörn / 1) Harpyja / 2) Apörn / 3) Javaörn
+flad-0021 [Medelhavets symboler] Vilken fågel är Maltas nationalfågel? | 0) Härfågel / 1) Klipphöna / 2) Blåtrast / 3) Biätare
+flad-0022 [Fågelsymboler] Vilken fågel är Argentinas nationalfågel? | 0) Haciendahornero / 1) Lerfärgad trast / 2) Sydamerikansk vipa / 3) Rostbukig trast
+flad-0023 [Bevingade symboler] Vilken mytologisk rovfågel räknas som Ungerns nationalfågel? | 0) Simurgh / 1) Fenix / 2) Turul / 3) Garuda
+flad-0024 [Fåglar för fosterlandet] Vilken fågel är Botswanas nationalfågel? | 0) Koritrapp / 1) Skrikfiskörn / 2) Sekreterarfågel / 3) Struts
+flad-0025 [Fågelsymboler] Vilken hönsfågel är nationalfågel i både Irak och Pakistan? | 0) Påfågel / 1) Rapphöna / 2) Fasan / 3) Berghöna
+flad-0026 [Landets fågel] Vilken sångfågel är nationalfågel i Iran? | 0) Rödhake / 1) Härfågel / 2) Koltrast / 3) Sydnäktergal
+flad-0027 [Karibiska symboler] Vilken rosa fågel är Bahamas nationalfågel? | 0) Karibflamingo / 1) Röd ibis / 2) Rosenpelikan / 3) Rosenstork
+flad-0028 [Fåglar för fosterlandet] Vilken fågel är nationalfågel i både Nicaragua och El Salvador? | 0) Turkosbrynad motmot / 1) Scharlakansara / 2) Svaveltukan / 3) Praktquetzal
+flad-0029 [Fågelsymboler] Vilken fågel röstades 2016 fram som Kanadas nationalfågel, dock utan regeringens godkännande? | 0) Snöuggla / 1) Kanadagås / 2) Grå lavskrika / 3) Islom
+flad-0030 [Svenska symboler] Vilken fågel kom på andra plats när Sverige röstade fram nationalfågel 2015? | 0) Skata / 1) Blåmes / 2) Domherre / 3) Korp
+flad-0031 [I våra grannländer] Vilken fågel hade danska Undervisningsministeriet utsett till nationalfågel före tv-omröstningen 1984? | 0) Tofsvipa / 1) Sånglärka / 2) Rödhake / 3) Stork
+flad-0032 [Bevingade symboler] Vilken uggla, som avbildades på Athenas hjälm, räknas som Greklands nationalfågel? | 0) Minervauggla / 1) Tornuggla / 2) Kattuggla / 3) Berguv
+flad-0033 [Nationalfåglar] Vilken fågel räknas som Sydkoreas nationalfågel? | 0) Grön fasan / 1) Rödkronad trana / 2) Mandarinand / 3) Skata
+flad-0034 [Landets fågel] Vilken liten fågel räknas som Luxemburgs nationalfågel? | 0) Rödhake / 1) Blåmes / 2) Gärdsmyg / 3) Kungsfågel
+flad-0035 [Nationaldjur] Vilket getliknande hovdjur är Bhutans nationaldjur? | 0) Jak / 1) Takin / 2) Stenbock / 3) Skruvhornsget
+flad-0036 [Nationaldjur] Vilket vildget är Pakistans nationaldjur? | 0) Tahr / 1) Stenbock / 2) Skruvhornsget / 3) Takin
+flad-0037 [Nationaldjur] Vilken antilop är Sydafrikas nationaldjur och finns på guldmyntet Krugerrand? | 0) Gnu / 1) Springbock / 2) Impala / 3) Kudu
+flad-0038 [Nationaldjur] Vilket kattdjur är Indiens nationaldjur? | 0) Snöleopard / 1) Lejon / 2) Tiger / 3) Leopard
+flad-0039 [I riksvapnet] Vilken antilop står på ena sidan av skölden i Ugandas riksvapen? | 0) Impala / 1) Springbock / 2) Kob / 3) Eland
+flad-0040 [I riksvapnet] Vilka djur är sköldhållare i Malaysias riksvapen? | 0) Tigrar / 1) Orangutanger / 2) Lejon / 3) Elefanter
+flad-0041 [I riksvapnet] Vilka två djur är sköldhållare i Chiles riksvapen? | 0) Puma och kondor / 1) Lama och örn / 2) Huemul och kondor / 3) Vikunja och puma
+flad-0042 [Nationalsymboler] Vilket berg är Armeniens nationalsymbol och finns avbildat i riksvapnet? | 0) Ararat / 1) Aragats / 2) Kazbek / 3) Elbrus
+flad-0043 [Symbol för landet] Vilken typ av kors har Litauen, Slovakien och Ungern som nationalsymbol? | 0) Keltiskt kors / 1) Andreaskors / 2) Malteserkors / 3) Patriarkalkors
+flad-0044 [Nationalsymboler] Vilken gyllene stupa i Vientiane räknas som Laos nationalsymbol? | 0) Borobudur / 1) Pha That Luang / 2) Wat Arun / 3) Shwedagonpagoden
+flad-0045 [Symbol för landet] Vilket slottstorn i Tallinn, där flaggan hissas dagligen, är en av Estlands nationalsymboler? | 0) Långe Hermann / 1) Kiek in de Kök / 2) Jungfrutornet / 3) Tjocka Margareta
+flad-0046 [Nationalsymboler] Vilka vattentorn, ritade av svensken Sune Lindström, har blivit något av en nationalsymbol för Kuwait? | 0) Abraj al-Bait / 1) Liberation Tower / 2) Burj al-Arab / 3) Kuwait Towers
+flad-0047 [Symbol för landet] Vilket långt träblåsinstrument är en nationalsymbol i Schweiz och Österrike? | 0) Säckpipa / 1) Didgeridoo / 2) Näverlur / 3) Alphorn
+flad-0048 [Nationalsymboler] Vilken medeltida hjältes hjälm är en viktig nationalsymbol i Albanien? | 0) János Hunyadi / 1) Skanderbeg / 2) Stefan Dušan / 3) Marko Kraljević
+flad-0049 [Symbol för landet] Vilket djur är en traditionell nationalsymbol för Thailand och fanns på landets flagga från 1855? | 0) Garuda / 1) Vit elefant / 2) Tiger / 3) Kobra
+flad-0050 [Nationalsymboler] Vilken borg i Thüringen blev under 1800-talet en känd tysk nationalsymbol? | 0) Hohenzollern / 1) Neuschwanstein / 2) Wartburg / 3) Heidelbergs slott
+flad-0051 [Nordiska symboler] Vilken havsklippa används ofta som en nationalsymbol för Färöarna? | 0) Beinisvørð / 1) Slættaratindur / 2) Trælanípa / 3) Risin og Kellingin
+flad-0052 [Typiskt svenskt] Vilket föremål blev en internationellt känd svensk symbol när en jättelik variant ställdes vid Sveriges paviljong i New York 1939? | 0) Dalkulla / 1) Julbock / 2) Dalahäst / 3) Vasaskepp
+flad-0053 [Svenska symboler] Vilken sorts hus blev något av en nationalsymbol för Sverige i början av 1900-talet? | 0) Röd stuga med vita knutar / 1) Grått timmerhus med torvtak / 2) Vit villa med blå fönster / 3) Gul herrgård med svart tak
+flad-0054 [Nationalfärger] Vilken färg användes länge som Storbritanniens nationalfärg inom bilsporten? | 0) Grön / 1) Röd / 2) Silver / 3) Blå
+flad-0055 [Nationalblommor] Vilken blomma är Kroatiens nationalblomma? | 0) Pion / 1) Iris / 2) Krokus / 3) Lavendel
+flad-0056 [Landets blomma] Vilket land har orkidén spädcattleya som nationalblomma? | 0) Colombia / 1) Mexiko / 2) Argentina / 3) Chile
+flad-0057 [Blommande symboler] Vilken näckros är nationalblomma i Bangladesh och, i en ljusblå varietet, i Sri Lanka? | 0) Vit näckros / 1) Indisk lotus / 2) Jättenäckros / 3) Stjärnlotus
+flad-0058 [Blommande symboler] Vilken blomma är Sydkoreas nationalblomma och omger symbolen i riksvapnet? | 0) Frilandshibiskus / 1) Krysantemum / 2) Körsbärsblom / 3) Lotus
+flad-0059 [Himalayas symboler] Vilken nationalblomma har inspirerat den röda färgen i Nepals flagga? | 0) Lotus / 1) Ringblomma / 2) Jasmin / 3) Rhododendron
+flad-0060 [I våra grannländer] Vad betyder niviarsiaq, grönländska namnet på Grönlands nationalblomma praktmjölke? | 0) Röd stjärna / 1) Liten flicka / 2) Isens blomma / 3) Sommarljus
+flad-0061 [Nationalblommor] Vilken växt är Skottlands nationalblomma? | 0) Klöver / 1) Tistel / 2) Ros / 3) Påsklilja
+flad-0062 [Blommande symboler] Vilken jättelik näckros är Guyanas nationalblomma och finns i statsvapnet? | 0) Jättenäckros / 1) Stjärnlotus / 2) Vit näckros / 3) Indisk lotus
+flad-0063 [Blommande symboler] Vilken doftande tropisk blomma är nationalblomma i bland annat Nicaragua och Laos? | 0) Orkidé / 1) Hibiskus / 2) Frangipani / 3) Jasmin
+flad-0064 [Landets blomma] Vilken blomma är Vietnams nationalblomma? | 0) Lotus / 1) Orkidé / 2) Hibiskus / 3) Frangipani
+flad-0065 [Nationalblommor] Vilken blomma är Malaysias nationalblomma? | 0) Hibiskus / 1) Orkidé / 2) Lotus / 3) Frangipani
+flad-0066 [Landets blomma] Vilken blomma är Ukrainas nationalblomma? | 0) Blåklint / 1) Kamomill / 2) Solros / 3) Vallmo
+flad-0067 [Himalayas symboler] Vilken blomma är Bhutans nationalblomma? | 0) Lotus / 1) Edelweiss / 2) Blå bergvallmo / 3) Rhododendron
+flad-0068 [Nationalträd] Vilket fikonträd är Indiens nationalträd? | 0) Gummiträd / 1) Sykomor / 2) Banjan / 3) Bodhiträd
+flad-0069 [Valspråk] Vilket land har valspråket L'Union fait la force, på nederländska Eendracht maakt macht? | 0) Schweiz / 1) Nederländerna / 2) Belgien / 3) Luxemburg
+flad-0070 [Ord att leva efter] Vilket lands valspråk är Je maintiendrai, ungefär ”jag skall stå fast”? | 0) Nederländerna / 1) Frankrike / 2) Belgien / 3) Luxemburg
+flad-0071 [Landets devis] Vilket land i Kaukasus har valspråket ”Styrkan ligger i enigheten”? | 0) Moldavien / 1) Azerbajdzjan / 2) Armenien / 3) Georgien
+flad-0072 [Valspråk] Vilket lands valspråk är Bóg, Honor, Ojczyzna – ”Gud, ära, fosterland”? | 0) Litauen / 1) Tjeckien / 2) Polen / 3) Slovakien
+flad-0073 [Ord att leva efter] Vilken önation i Stilla havet har valspråket God's Will First? | 0) Tuvalu / 1) Nauru / 2) Kiribati / 3) Palau
+flad-0074 [Mottot] Vad betyder Indonesiens nationella motto Bhinneka Tunggal Ika? | 0) Gud, folk och fosterland / 1) Frihet och fred / 2) Enighet i mångfald / 3) Arbete ger välstånd
+flad-0075 [På devisbandet] Vad betyder Deo juvante, mottot under Monacos riksvapen? | 0) Med Guds hjälp / 1) Gud vare lov / 2) Gud och fosterland / 3) Guds frid
+flad-0076 [Mottot] Vad betyder Dieu et mon droit, de brittiska monarkernas motto? | 0) Gud och min rätt / 1) Skam den som illa tänker / 2) Gud bevare kungen / 3) Ära och plikt
+flad-0077 [På devisbandet] Vad betyder Andorras latinska valspråk Virtus unita fortior? | 0) Förenade är vi starka / 1) Fred och arbete / 2) Trogen till döden / 3) Frihet framför allt
+flad-0078 [Mottot] Vilket latinskt ord, som betyder frihet, är San Marinos motto? | 0) Concordia / 1) Fides / 2) Pax / 3) Libertas
+flad-0079 [Landets devis] Till vilken språkgrupp hör språket i Sydafrikas valspråk !ke e: ǀxarra ǁke? | 0) Bantu / 1) Kushitiska / 2) Khoisan / 3) Germanska
+flad-0080 [Valspråk] Vilket land har samma valspråk som Senegal: ”Ett folk, ett mål, en tro”? | 0) Guinea / 1) Niger / 2) Mali / 3) Burkina Faso
+flad-0081 [Ord att leva efter] Vilket karibiskt land har valspråket ”Enighet ger styrka” i sitt riksvapen, under ett palmträd? | 0) Kuba / 1) Haiti / 2) Dominikanska republiken / 3) Jamaica
+flad-0082 [På devisbandet] Vilket valspråk står på kanten av de tyska 2-euromynten? | 0) Gemeinsam sind wir stark / 1) Einigkeit und Recht und Freiheit / 2) Ordnung und Fortschritt / 3) Gott mit uns
+flad-0083 [Landets devis] Vilket land har det inofficiella valspråket Unus pro omnibus, omnes pro uno? | 0) Österrike / 1) Schweiz / 2) Liechtenstein / 3) Luxemburg
+flad-0084 [Valspråk] Vilket land har valspråket Sub umbra floreo – ”jag blommar i skuggan”? | 0) Jamaica / 1) Belize / 2) Guatemala / 3) Honduras
+flad-0085 [Ord att leva efter] Vilket östafrikanskt land har valspråket For God and My Country? | 0) Uganda / 1) Kenya / 2) Tanzania / 3) Rwanda
+flad-0086 [Mottot] Vad betyder Seychellernas latinska valspråk Finis coronat opus? | 0) Resultatet kröner verket / 1) Öarna är vårt hem / 2) Frihet genom arbete / 3) Havet ger oss liv
+flad-0087 [Landets devis] Vilket valspråk hade det tyska kejsardömet? | 0) Deutschland zuerst / 1) Gott mit uns / 2) Treue und Ehre / 3) Einigkeit macht stark
+flad-0088 [Namnets ursprung] Vad betyder namnet Puerto Rico? | 0) Kunglig hamn / 1) Ny hamn / 2) Rik hamn / 3) Röd hamn
+flad-0089 [Landsnamn] Vad syftar namnet Honduras på? | 0) Djupa vatten / 1) Varma vindar / 2) Höga berg / 3) Gröna dalar
+flad-0090 [Bakom namnet] Vad betyder namnet Burkina Faso, som antogs 1984? | 0) Landet mellan floderna / 1) Guldkustens land / 2) De oförgängliga människornas land / 3) Savannens folk
+flad-0091 [Namn på kartan] Vad betyder ordet ghana, som landet Ghana fått sitt namn från? | 0) Stor flod / 1) Krigarkonung / 2) Fri man / 3) Guldland
+flad-0092 [Så fick landet namn] Vem myntade namnet Nigeria i slutet av 1800-talet? | 0) David Livingstone / 1) Mary Kingsley / 2) Flora Shaw / 3) Cecil Rhodes
+flad-0093 [Vad namnet säger] Efter vilket folk, som romarna kallade det, har Mauretanien fått sitt namn? | 0) Berber / 1) Fenicier / 2) Tuareger / 3) Maurer
+flad-0094 [Namnets ursprung] Vad var Libu, som gett Libyen dess namn, enligt fornegyptiska texter? | 0) En gud / 1) En flod / 2) En oas / 3) En berbisk stam
+flad-0095 [Landsnamn] Efter vilken flod har Zambia fått sitt namn? | 0) Zambezi / 1) Luangwa / 2) Kongofloden / 3) Limpopo
+flad-0096 [Bakom namnet] Vad betyder namnet Malawi på språket chichewa? | 0) Höga berg / 1) Fria folket / 2) Flammor / 3) Stora sjön
+flad-0097 [Namn på kartan] Vilka djur har Kamerun fått sitt namn efter? | 0) Elefanter / 1) Räkor / 2) Krokodiler / 3) Papegojor
+flad-0098 [Så fick landet namn] Vad betyder vanua, förleden i namnet Vanuatu, i flera austronesiska språk? | 0) Hav / 1) Ö / 2) Land / 3) Folk
+flad-0099 [Vad namnet säger] Vad betyder namnet Tuvalu? | 0) Korallens land / 1) Nio öar / 2) Grupp om åtta / 3) Havets folk
+flad-0100 [Namnets ursprung] Vad betyder grekiskans nesos, som ingår i namnet Indonesien? | 0) Land / 1) Folk / 2) Ö / 3) Hav
+flad-0101 [Landsnamn] Vilken färg betyder det semitiska ord som gett Libanon dess namn? | 0) Grön / 1) Blå / 2) Vit / 3) Röd
+flad-0102 [Bakom namnet] Från vilket forntida rike härleds namnet Syrien? | 0) Persien / 1) Fenicien / 2) Assyrien / 3) Babylonien
+flad-0103 [Nordiska namn] Vad betyder Norges fornnordiska namn Norðrvegr? | 0) Nordens rike / 1) Fjällens land / 2) Landet vid havet / 3) Vägen mot norr
+flad-0104 [Nordiska namn] Vad betecknar efterleden mark i namnet Danmark? | 0) Gränsområde / 1) Slätt / 2) Kungarike / 3) Skog
+flad-0105 [Namn på kartan] Efter vilken romersk provins har Belgien fått sitt namn? | 0) Raetia / 1) Germania Inferior / 2) Gallia Lugdunensis / 3) Gallia Belgica
+flad-0106 [Så fick landet namn] Under vilket äldre namn nämns Österrike i ett dokument från år 996? | 0) Noricum / 1) Austrasien / 2) Ostmark / 3) Ostarrichi
+flad-0107 [Vad namnet säger] Vilket spanskt ord, som betyder vatten, utgör slutet av namnet Nicaragua? | 0) Mar / 1) Agua / 2) Lago / 3) Río
+flad-0108 [Namnets ursprung] Vad betyder Ayiti, ursprungsbefolkningens namn som Haiti fått sitt namn från? | 0) Landet med höga berg / 1) Landet med många floder / 2) Ön i solen / 3) Det gröna landet
+flad-0109 [Landsnamn] Vad betyder Xaymaca, ursprungsbefolkningens namn på Jamaica? | 0) Solens ö / 1) Bergens land / 2) Landet av skog och vatten / 3) Ön med vita stränder
+flad-0110 [Bakom namnet] Vad betyder det spanska ordet trinidad, som ön Trinidad fått sitt namn efter? | 0) Trädgård / 1) Trogenhet / 2) Triumf / 3) Treenighet
+flad-0111 [Namn på kartan] Vad betyder namnet Guyana? | 0) Fåglarnas land / 1) Vattnens land / 2) Regnskogens land / 3) Guldets land
+flad-0112 [Så fick landet namn] Från vilket mäktigt östafrikanskt kungarike kommer namnet Uganda? | 0) Bunyoro / 1) Ankole / 2) Rwanda / 3) Buganda
+flad-0113 [Vad namnet säger] Vilket medeltida rike har landet Mali fått sitt namn från? | 0) Kanem-Bornu / 1) Maliriket / 2) Ghanariket / 3) Songhairiket
+flad-0114 [Namnets ursprung] Vad har Tchad fått sitt namn efter? | 0) Tchadsjön / 1) Nigerfloden / 2) Tibestibergen / 3) Saharaöknen
+flad-0115 [Landsnamn] Vad betyder det arabiska ord som gett Komorerna deras namn? | 0) Stjärna / 1) Sol / 2) Ö / 3) Måne
+flad-0116 [Uppkallade länder] Efter vem fick Mauritius sitt namn av holländarna? | 0) Abel Tasman / 1) Jan van Riebeeck / 2) Vilhelm av Oranien / 3) Moritz av Nassau
+flad-0117 [Uppkallade länder] Efter vem namngav Frankrike Seychellerna på 1700-talet? | 0) Pierre Poivre / 1) Louis Antoine de Bougainville / 2) Jean Moreau de Séchelles / 3) Mahé de La Bourdonnais
+flad-0118 [Bakom namnet] Från vilken kinesisk dynasti tros namnet Kina komma? | 0) Han / 1) Qin / 2) Ming / 3) Tang
+flad-0119 [Namn på kartan] Vad betyder latinets australis, som gett Australien dess namn? | 0) Stor / 1) Sydlig / 2) Torr / 3) Okänd
+flad-0120 [Uppkallade länder] Efter vem är Marshallöarna uppkallade? | 0) George Marshall / 1) William Marshall / 2) Thomas Gilbert / 3) John Marshall
+flad-0121 [Nya namn] Vilken kung meddelade 2018 att Swaziland skulle heta Eswatini? | 0) Letsie III / 1) Mswati III / 2) Goodwill Zwelithini / 3) Sobhuza II
+flad-0122 [Nya namn] Med vilket land löste Nordmakedonien 2019 en lång tvist om landets namn? | 0) Grekland / 1) Bulgarien / 2) Albanien / 3) Serbien
+flad-0123 [Så fick landet namn] Vad betyder namnet Bangladesh bokstavligen? | 0) Bengalens land / 1) Det gröna landet / 2) Tigerns land / 3) De många flodernas land
+flad-0124 [Vad namnet säger] Efter vilken stad har Venezuela fått sitt namn? | 0) Venedig / 1) Valencia / 2) Verona / 3) Vigo
+flad-0125 [Namnets ursprung] Vilket medeltida kungarike har gett namn åt Korea? | 0) Baekje / 1) Joseon / 2) Silla / 3) Koryo
+flad-0126 [Landsnamn] Från vilken stads romerska namn, Portus Cale, kommer landsnamnet Portugal? | 0) Lissabon / 1) Braga / 2) Porto / 3) Coimbra
+flad-0127 [Uppkallade länder] Vilket yrke hade Marinus, som San Marino enligt traditionen är uppkallat efter? | 0) Fiskare / 1) Herde / 2) Stenhuggare / 3) Smed
+flad-0128 [Bakom namnet] Vilken antik folkstam i Illyrien har gett namn åt Albanien? | 0) Daker / 1) Albanoi / 2) Dardaner / 3) Traker
+flad-0129 [Namn på kartan] Vilket folk har Botswana fått sitt namn efter? | 0) Tswanafolket / 1) Hererofolket / 2) Zulufolket / 3) Sanfolket
+flad-0130 [Så fick landet namn] Vad betyder det forngermanska ord som Deutschland, Tysklands eget namn, härstammar från? | 0) Av floden / 1) Av kungen / 2) Av folket / 3) Av skogen
+flad-0131 [På eget språk] Vilket land heter Hrvatska på det egna språket? | 0) Slovenien / 1) Kroatien / 2) Serbien / 3) Slovakien
+flad-0132 [Hemma heter det] Vilket land heter Sakartvelo på det egna språket? | 0) Armenien / 1) Azerbajdzjan / 2) Georgien / 3) Kazakstan
+flad-0133 [Landet inifrån] Vilket land heter Hajastan på det egna språket? | 0) Tadzjikistan / 1) Georgien / 2) Afghanistan / 3) Armenien
+flad-0134 [På eget språk] Vilket land heter Eesti på det egna språket? | 0) Estland / 1) Finland / 2) Litauen / 3) Lettland
+flad-0135 [Hemma heter det] Vilket land heter Lietuva på det egna språket? | 0) Belarus / 1) Litauen / 2) Estland / 3) Lettland
+flad-0136 [Landet inifrån] Vilket land kallas Česko på det egna språket? | 0) Slovenien / 1) Tjeckien / 2) Polen / 3) Slovakien
+flad-0137 [På eget språk] Vilket land heter Slovensko på det egna språket? | 0) Slovakien / 1) Tjeckien / 2) Slovenien / 3) Kroatien
+flad-0138 [Hemma heter det] Vilket land heter Misr på arabiska? | 0) Egypten / 1) Syrien / 2) Irak / 3) Marocko
+flad-0139 [Landet inifrån] Vilket land heter al-Maghrib på arabiska? | 0) Marocko / 1) Libyen / 2) Tunisien / 3) Algeriet
+flad-0140 [På eget språk] Vad heter Grönland på grönländska? | 0) Inuit Nunangat / 1) Nunavut / 2) Kalaallit Nunaat / 3) Kalaallisut
+flad-0141 [Hemma heter det] Vad heter Skottland på skotsk gaeliska? | 0) Éire / 1) Alba / 2) Kernow / 3) Cymru
+flad-0142 [Nordiska namn] Vad heter Åland på finska? | 0) Saaristomeri / 1) Ahvenanmaa / 2) Turunmaa / 3) Ahvenisto
+flad-0143 [Landet inifrån] Vilket land heter Lëtzebuerg på det egna språket? | 0) Luxemburg / 1) Lettland / 2) Liechtenstein / 3) Litauen
+flad-0144 [På eget språk] Vilket land heter Österreich på det egna språket? | 0) Liechtenstein / 1) Tyskland / 2) Schweiz / 3) Österrike
+flad-0145 [Toppdomäner] Vilken toppdomän hade Tjeckoslovakien innan landet delades 1993? | 0) .tc / 1) .ck / 2) .ts / 3) .cs
+flad-0146 [Punkt och land] Vad står den kyrilliska toppdomänen .рф för? | 0) Ryska federationen / 1) Ryska folket / 2) Ryska fältet / 3) Rysk frihet
+flad-0147 [Toppdomäner] Vilket brittiskt ö-territorium i Karibien äger toppdomänen .ai, som blivit populär under 2020-talet? | 0) Anguilla / 1) Caymanöarna / 2) Montserrat / 3) Turks- och Caicosöarna
+flad-0148 [Punkt och land] Vilket land har toppdomänen .me? | 0) Marocko / 1) Mexiko / 2) Malta / 3) Montenegro
+flad-0149 [Nordiska koder] Vilket område har fått toppdomänen .sj, som i praktiken inte används? | 0) Svalbard och Jan Mayen / 1) Sydgeorgien / 2) Sankt Helena / 3) Saint-Pierre och Miquelon
+flad-0150 [Toppdomäner] Vilket land har toppdomänen .ge? | 0) Grekland / 1) Ghana / 2) Georgien / 3) Tyskland
+flad-0151 [Punkt och land] Vilket område har toppdomänen .mo? | 0) Moldavien / 1) Monaco / 2) Mongoliet / 3) Macao
+flad-0152 [Toppdomäner] Vilket land har toppdomänen .am? | 0) Amerikanska Samoa / 1) Andorra / 2) Armenien / 3) Albanien
+flad-0153 [Punkt och land] Vilket lands toppdomän är .nl, en av världens största nationella toppdomäner? | 0) Nepal / 1) Norge / 2) Nya Zeeland / 3) Nederländerna
+flad-0154 [Toppdomäner] Vilket land har toppdomänen .tr? | 0) Turkmenistan / 1) Tunisien / 2) Turkiet / 3) Trinidad och Tobago
+flad-0155 [På bilens skylt] Vilket land har bokstaven D som nationalitetsbeteckning för motorfordon? | 0) Danmark / 1) Dominikanska republiken / 2) Tyskland / 3) Nederländerna
+flad-0156 [Bokstav på bilen] Vilket land har bokstaven H som nationalitetsbeteckning för motorfordon? | 0) Honduras / 1) Ungern / 2) Haiti / 3) Nederländerna
+flad-0157 [På bilens skylt] Vilket land har bokstaven E som nationalitetsbeteckning för motorfordon? | 0) Spanien / 1) Estland / 2) Ecuador / 3) Egypten
+flad-0158 [Bokstav på bilen] Vilken stat har bokstaven V som nationalitetsbeteckning för motorfordon? | 0) Vatikanstaten / 1) Venezuela / 2) Vanuatu / 3) Vietnam
+flad-0159 [På bilens skylt] Vilket land har bokstaven C som nationalitetsbeteckning för motorfordon? | 0) Kanada / 1) Kina / 2) Kuba / 3) Chile
+flad-0160 [Bokstav på bilen] Vilken stat har nationalitetsbeteckningen RSM på motorfordon? | 0) Ryssland / 1) San Marino / 2) Moldavien / 3) Serbien
+flad-0161 [På bilens skylt] Vilket land har bokstaven I som nationalitetsbeteckning för motorfordon? | 0) Italien / 1) Island / 2) Irland / 3) Israel
+flad-0162 [Bokstav på bilen] Vilket land har bokstaven M som nationalitetsbeteckning för motorfordon? | 0) Monaco / 1) Malta / 2) Mexiko / 3) Marocko
+flad-0163 [Landskoder] Vilket land hade tvåbokstavskoden YU, bland annat på motorfordon? | 0) Ukraina / 1) Jemen / 2) Uganda / 3) Jugoslavien
+flad-0164 [Svenska koder] Vilka två bokstäver används som nationalitetsbeteckning på svenskregistrerade flygplan? | 0) SW / 1) SV / 2) SR / 3) SE
+flad-0165 [Landskoder] Vilken internationell standard fastställer de landskoder som bland annat används för toppdomäner? | 0) ISO 3166 / 1) ISO 9001 / 2) ISO 8601 / 3) ISO 4217
+flad-0166 [Valutakoder] Vilken ädelmetall betecknas med koden XAG i valutastandarden ISO 4217? | 0) Guld / 1) Silver / 2) Platina / 3) Palladium
+flad-0167 [Valutakoder] Vilken valutakod är korrekt för norska kronor enligt ISO 4217? | 0) NOK / 1) NKR / 2) NKK / 3) NOR
+flad-0168 [Valutakoder] Med vilken förkortning betecknades den finska marken ofta, i stället för FIM enligt ISO-standard? | 0) FIN / 1) FMK / 2) MKF / 3) FMA
+flad-0169 [Ring utomlands] Vilket land har landsnummer 34? | 0) Spanien / 1) Italien / 2) Frankrike / 3) Portugal
+flad-0170 [Ring utomlands] Vilket land har landsnummer 31? | 0) Belgien / 1) Luxemburg / 2) Danmark / 3) Nederländerna
+flad-0171 [Ring utomlands] Vilket land har landsnummer 20? | 0) Marocko / 1) Egypten / 2) Sydafrika / 3) Kenya
+flad-0172 [Ring utomlands] Vilket land har landsnummer 30? | 0) Bulgarien / 1) Grekland / 2) Cypern / 3) Turkiet
+flad-0173 [Ring utomlands] Vilket land har landsnummer 40? | 0) Österrike / 1) Rumänien / 2) Ungern / 3) Polen
+flad-0174 [Ring utomlands] Vilka två länder fortsatte använda Tjeckoslovakiens landsnummer +42 fram till 1997? | 0) Ungern och Österrike / 1) Estland och Lettland / 2) Serbien och Montenegro / 3) Tjeckien och Slovakien
+flad-0175 [Före euron] Vilken valuta hade Österrike fram till euron 2002? | 0) Gulden / 1) Schilling / 2) Mark / 3) Krona
+flad-0176 [Innan euron kom] Vilken valuta hade Irland före euron? | 0) Irländsk guinea / 1) Irländsk krona / 2) Irländsk shilling / 3) Irländskt pund
+flad-0177 [Före euron] Vilken valuta övergav Slovakien när landet införde euron 2009? | 0) Slovakisk mark / 1) Slovakisk lev / 2) Slovakisk krona / 3) Slovakisk forint
+flad-0178 [Innan euron kom] Vilken valuta hade Malta före euron? | 0) Maltesisk franc / 1) Maltesisk lira / 2) Maltesisk peseta / 3) Maltesisk dinar
+flad-0179 [Före euron] Vilken valuta använde Cypern fram till 2008? | 0) Cypriotisk franc / 1) Cypriotisk drachma / 2) Cypriotisk dinar / 3) Cypriotiskt pund
+flad-0180 [Innan euron kom] Vilken valuta använde Litauen till och med 2014? | 0) Kroon / 1) Lats / 2) Litas / 3) Rubel
+flad-0181 [Före euron] Vilken valuta hade Luxemburg före euron? | 0) Luxemburgsk franc / 1) Luxemburgsk taler / 2) Luxemburgsk mark / 3) Luxemburgsk gulden
+flad-0182 [Innan euron kom] Vilken valuta hade Frankrike före euron? | 0) Franc / 1) Livre / 2) Louis d'or / 3) Écu
+flad-0183 [Före euron] Vilken valuta hade Belgien före euron? | 0) Belgisk franc / 1) Belgisk mark / 2) Belgisk krona / 3) Belgisk gulden
+flad-0184 [Gamla valutor] Vad kallades den räknemyntsenhet som användes i Frankrike ända fram till 1795? | 0) Livre / 1) Sou / 2) Écu / 3) Denier
+flad-0185 [Pengar förr] Vilken valuta användes i Tyskland från 1924 till 1948? | 0) Taler / 1) Papiermark / 2) D-mark / 3) Riksmark
+flad-0186 [Gamla valutor] Vad kallas i efterhand den tyska valuta som drabbades av hyperinflationen 1923? | 0) Goldmark / 1) Rentenmark / 2) Papiermark / 3) Riksmark
+flad-0187 [Pengar förr] Vilken valuta användes i Finland innan finska marken tog över på 1860-talet? | 0) Dansk rigsdaler / 1) Rysk rubel / 2) Svensk riksdaler / 3) Preussisk taler
+flad-0188 [Gamla valutor] Vilken valuta införde Brasilien 1942? | 0) Escudo / 1) Peso / 2) Patacão / 3) Cruzeiro
+flad-0189 [Pengar förr] Vilken valuta använde El Salvador innan landet gick över till amerikansk dollar 2001? | 0) Lempira / 1) Colón / 2) Quetzal / 3) Córdoba
+flad-0190 [Gamla valutor] I hur många anna delades Indiens valutaenhet före övergången till decimalsystemet 1957? | 0) 16 / 1) 12 / 2) 10 / 3) 20
+flad-0191 [Pengar förr] I samband med vilken historisk omvälvning infördes Japans nuvarande valuta officiellt 1871? | 0) Taikareformen / 1) Meijirestaurationen / 2) Kenmurestaurationen / 3) Tokugawashogunatets grundande
+flad-0192 [Gamla mynt] I vilken stad slogs guldmyntet dukat för första gången? | 0) Florens / 1) Genua / 2) Rom / 3) Venedig
+flad-0193 [Gamla valutor] Vilket år ersatte Australien det australiska pundet med sin nuvarande valuta? | 0) 1952 / 1) 1966 / 2) 1971 / 3) 1980
+flad-0194 [Pengar förr] Vilken valuta använde Nigeria fram till 1973? | 0) Nigeriansk shilling / 1) Nigeriansk dollar / 2) Västafrikansk franc / 3) Nigerianskt pund
+flad-0195 [Nordiska valutor] Hur många gamla kronor motsvarade en ny isländsk krona vid valutareformen 1981? | 0) 10 / 1) 1 000 / 2) 100 / 3) 50
+flad-0196 [Nationalsporter] Vilken sport blev 1972 Bangladeshs officiella nationalsport? | 0) Kabaddi / 1) Sepak takraw / 2) Cricket / 3) Landhockey
+flad-0197 [Landets sport] Vilken sport blev 1962 Chiles officiella nationalsport? | 0) Rugby / 1) Rodeo / 2) Polo / 3) Tennis
+flad-0198 [Folkets idrott] Vilket spel, där man kastar metallskivor mot ett mål, är Colombias nationalsport? | 0) Tejo / 1) Boule / 2) Pato / 3) Kubb
+flad-0199 [Nationalsporter] Vilka två sporter blev 1994 Kanadas officiella nationalsporter, för sommar respektive vinter? | 0) Kanadensisk fotboll och ishockey / 1) Lacrosse och ishockey / 2) Lacrosse och curling / 3) Baseboll och curling
+flad-0200 [Landets sport] Vilken rodeoliknande sport är Mexikos nationalsport sedan 1933? | 0) Pelota / 1) Jai alai / 2) Lucha libre / 3) Charrería
+flad-0201 [Folkets idrott] Vilken sport blev 1991 Sri Lankas officiella nationalsport? | 0) Rugby / 1) Volleyboll / 2) Kabaddi / 3) Landhockey
+flad-0202 [Nordiska sporter] Vilken sport brukar räknas som Finlands nationalsport? | 0) Boboll / 1) Skidskytte / 2) Bandy / 3) Innebandy
+flad-0203 [Nationalsporter] Vilken sport är Bhutans nationalsport? | 0) Kabaddi / 1) Polo / 2) Brottning / 3) Bågskytte
+flad-0204 [Landets sport] Vilken sport har varit Turkiets traditionella nationalsport sedan osmansk tid? | 0) Kamelkapplöpning / 1) Polo / 2) Oljebrottning / 3) Bågskytte
+flad-0205 [Folkets idrott] Vilken sport, där man sparkar en fjäderboll, är en nationalsport i Vietnam? | 0) Badminton / 1) Jian zi / 2) Kemari / 3) Sepak takraw
+flad-0206 [Nationalsporter] Vilken sport är Japans nationalsport? | 0) Sumo / 1) Karate / 2) Kyudo / 3) Aikido
+flad-0207 [Landets sport] Vilken kampsport är Sydkoreas nationalsport? | 0) Kendo / 1) Judo / 2) Taekwondo / 3) Karate
+flad-0208 [Folkets idrott] Vilka två idrotter räknas som Naurus nationalsporter? | 0) Australisk fotboll och tyngdlyftning / 1) Volleyboll och boxning / 2) Rugby och simning / 3) Cricket och segling
+flad-0209 [Nationalsporter] Vilket biljardliknande spel räknas som nationalsport i Estland och Lettland? | 0) Pétanque / 1) Novuss / 2) Snooker / 3) Shuffleboard
+flad-0210 [Landets sport] Vilken sport kallade The New York Times 1870 för USA:s ”nationalsport”? | 0) Amerikansk fotboll / 1) Golf / 2) Boxning / 3) Baseboll
+flad-0211 [Folkets idrott] I vilket land anses rugby league vara nationalsport? | 0) Argentina / 1) Kanada / 2) Japan / 3) Papua Nya Guinea
+flad-0212 [Nationalrätter] Vilken risrätt valdes 2014 till Indonesiens officiella nationalrätt? | 0) Nasi lemak / 1) Biryani / 2) Tumpeng / 3) Bibimbap
+flad-0213 [På landets tallrik] Vilken rätt är Sri Lankas nationalrätt? | 0) Ris och curry / 1) Pad thai / 2) Dal bhat / 3) Biryani
+flad-0214 [Nationalrätter] Vilken bönrätt anses vara Nordmakedoniens nationalrätt? | 0) Tavče gravče / 1) Burek / 2) Musaka / 3) Ćevapčići
+flad-0215 [På landets tallrik] Vilken rätt erkändes 2018 som Isle of Mans nationalrätt? | 0) Cullen skink / 1) Kippers / 2) Queenies / 3) Jellied eels
+flad-0216 [Nordiska rätter] Vilken rätt valdes 2014 till Danmarks nationalrätt? | 0) Frikadeller med brunsås / 1) Smørrebrød med leverpastej / 2) Flæskesteg med rödkål / 3) Stekt fläsk med potatis och persiljesås
+flad-0217 [Typiskt svenskt] Vilken rätt korades inofficiellt till Sveriges nationalrätt i radioprogrammet Morgonpasset i P3 2017? | 0) Köttbullar / 1) Smörgåstårta / 2) Sill och potatis / 3) Kebabpizza
+flad-0218 [Nationalrätter] Vilken rätt räknas som nationalrätt i Tunisien, Marocko, Algeriet och Libyen? | 0) Shakshuka / 1) Tajine / 2) Falafel / 3) Couscous
+flad-0219 [På landets tallrik] Vilken soppa är Liberias nationalrätt och serveras vid större högtider? | 0) Jordnötssoppa / 1) Getsoppa / 2) Fisksoppa / 3) Bönsoppa
+flad-0220 [Nationalrätter] Vilken rätt av majsgröt räknas som Rumäniens nationalrätt? | 0) Gulasch / 1) Mamaliga / 2) Musaka / 3) Sarmale
+flad-0221 [På landets tallrik] Vilken buljongbaserad rätt med kyckling eller fisk räknas som en av Belgiens nationalrätter? | 0) Waterzooi / 1) Bouillabaisse / 2) Cassoulet / 3) Hutspot
+flad-0222 [Nationalinstrument] Vilket stränginstrument har blivit ett nationalinstrument i Ryssland? | 0) Bouzouki / 1) Balalajka / 2) Mandolin / 3) Sitar
+flad-0223 [Nationalinstrument] Vilket instrument anses vara Gambias nationalinstrument? | 0) Djembe / 1) Marimba / 2) Mbira / 3) Kora
+flad-0224 [Nationalinstrument] Vilket slagverksinstrument är Guatemalas nationalinstrument? | 0) Steel pan / 1) Marimba / 2) Bongotrummor / 3) Kastanjetter
+flad-0225 [Nationalinstrument] Vilket stränginstrument räknas som nationalinstrument i Afghanistan? | 0) Rabab / 1) Sitar / 2) Balalajka / 3) Kora
+flad-0226 [Nationaldrycker] Vilken druvbaserad spritdryck ses som en nationaldryck i Peru? | 0) Pisco / 1) Cachaça / 2) Tequila / 3) Rom
+flad-0227 [Nationaldrycker] Vilken teliknande dryck är Argentinas nationaldryck? | 0) Rooibos / 1) Matcha / 2) Mate / 3) Chai
+flad-0228 [Nationaldanser] Vilken dans är Chiles nationaldans? | 0) Cumbia / 1) Samba / 2) Cueca / 3) Tango
+flad-0229 [Nationaldanser] Vilken dans betraktas som Spaniens nationaldans? | 0) Rumba / 1) Pasodoble / 2) Tango / 3) Salsa
+flad-0230 [Nationaldräkter] I vilka två länder används den vita, veckade kjolen fustanella som nationaldräkt? | 0) Ungern och Rumänien / 1) Turkiet och Bulgarien / 2) Albanien och Grekland / 3) Skottland och Irland
+flad-0231 [Nationaldräkter] Vilken huvudbonad är en del av Vietnams nationaldräkt? | 0) Rishatt / 1) Fez / 2) Basker / 3) Turban
+flad-0232 [Landet som person] Vilken kvinnogestalt användes som personifikation av USA innan Onkel Sam blev vanligare? | 0) Marianne / 1) Germania / 2) Britannia / 3) Columbia
+flad-0233 [Landet som person] Vilken kvinnogestalt med hjälm, treudd och sköld personifierar Storbritannien? | 0) Britannia / 1) Albion / 2) Boudicca / 3) Minerva
+flad-0234 [Landet som person] Vad kallas den blonda unga kvinna i blåvit klänning som personifierar Finland? | 0) Finlandia / 1) Fjällkvinnan / 2) Moder Svea / 3) Finlands mö
+flad-0235 [Svenska symboler] Vilken fjäril utsågs 2022 till Sveriges nationalfjäril? | 0) Citronfjäril / 1) Påfågelöga / 2) Nässelfjäril / 3) Amiral
+flad-0236 [Typiskt svenskt] Vilken hundras räknas som Sveriges nationalras? | 0) Jämthund / 1) Smålandsstövare / 2) Västgötaspets / 3) Hamiltonstövare
+flad-0237 [Nationalraser] Vilken hundras utnämndes 1979 officiellt till Finlands nationalras? | 0) Finsk spets / 1) Karelsk björnhund / 2) Lapsk vallhund / 3) Finsk stövare
+flad-0238 [Nationalraser] Vilken hundras är Maltas nationalras? | 0) Malteser / 1) Faraohund / 2) Basenji / 3) Dalmatiner
+flad-0239 [Nationalraser] Vilken hundras utnämnde Otto von Bismarck till Tysklands nationalras? | 0) Rottweiler / 1) Grand danois / 2) Dobermann / 3) Schäfer
+flad-0240 [Nordiska symboler] Vilken äppelsort utsågs 2005 till Danmarks officiella nationalfrukt? | 0) Åkerö / 1) Ingrid Marie / 2) Cox Orange / 3) Gravensteiner
+flad-0241 [Blommande symboler] Vilken blomma brukar räknas som Kinas nationalblomma? | 0) Pion / 1) Lotus / 2) Hibiskus / 3) Krysantemum
+flad-0242 [På devisbandet] Vilken ös valspråk betyder ”varthelst du kastar det, kommer det att stå”? | 0) Guernsey / 1) Jersey / 2) Isle of Man / 3) Malta
+flad-0243 [Städers valspråk] Vilken stad har valspråket Fluctuat nec mergitur, ”kränger men sjunker ej”? | 0) Venedig / 1) Paris / 2) Lissabon / 3) Amsterdam
+flad-0244 [Mottot] Vad betyder Québecs franska valspråk Je me souviens? | 0) Jag består / 1) Jag lovar / 2) Jag segrar / 3) Jag minns
+flad-0245 [Nationalsporter] Vilken racketsport räknas som Kinas nationalsport? | 0) Squash / 1) Bordtennis / 2) Tennis / 3) Badminton
+flad-0246 [Nationalfåglar] Vilken trana är Sydafrikas nationalfågel? | 0) Rödkronad trana / 1) Jungfrutrana / 2) Vårtkrontrana / 3) Paradistrana
+flad-0247 [Nationalrätter] Vilken fisk, som främst serveras till jul, är Tjeckiens nationalfisk? | 0) Abborre / 1) Lax / 2) Gädda / 3) Karp
+flad-0248 [I läskbacken] Vilken läsk har kallats Norrlands nationaldryck? | 0) Trocadero / 1) Portello / 2) Pommac / 3) Champis
+flad-0249 [På devisbandet] Vad betyder Kongo-Kinshasas franska valspråk Justice, Paix, Travail? | 0) Rättvisa, tro, enighet / 1) Rättvisa, fred, arbete / 2) Enighet, tro, framsteg / 3) Frihet, fred, arbete
+flad-0250 [Svenska symboler] Vilket djur räknas som Sveriges nationaldjur? | 0) Varg / 1) Brunbjörn / 2) Rådjur / 3) Älg

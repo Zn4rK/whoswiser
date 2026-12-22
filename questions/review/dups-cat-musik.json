@@ -1,92 +1,101 @@
-[
- {
-  "reword": "mus-0035",
-  "because_of": "noj-0040",
-  "note": "states 1969, the answer to the Woodstock year question"
- },
- {
-  "reword": "mus-0036",
-  "because_of": "noj-0040",
-  "note": "states 1969, the answer to the Woodstock year question"
- },
- {
-  "reword": "mus-0111",
-  "because_of": "noj-0024",
-  "note": "names Loreen, the answer to 'who won 2012 with Euphoria'"
- },
- {
-  "reword": "musa-0027",
-  "because_of": "musa-0246",
-  "note": "'nr 41' gives away that Mozart wrote 41 symphonies"
- },
- {
-  "reword": "musa-0032",
-  "because_of": "mus-0006",
-  "note": "names 'Eroica', the answer to the nickname question for the third symphony"
- },
- {
-  "reword": "musb-0037",
-  "because_of": "mus-0122",
-  "note": "'innan Jagger och Richards tog över' gives away Jagger as singer; also muddles frontman vs singer"
- },
- {
-  "reword": "musa-0143",
-  "because_of": "musa-0144",
-  "note": "names Glenn Miller, the answer to 'which bandleader recorded In the Mood'"
- },
- {
-  "reword": "mus-0096",
-  "because_of": "mus-0095",
-  "note": "mentions bebop, the answer to 'which style grew out of swing'"
- },
- {
-  "reword": "musa-0134",
-  "because_of": "musa-0253",
-  "note": "'Original Dixieland Jass Band' gives away Dixieland"
- },
- {
-  "reword": "musa-0162",
-  "because_of": "musa-0238",
-  "note": "'bleckblåsinstrument' gives away the instrument-group answer"
- },
- {
-  "reword": "musa-0159",
-  "because_of": "noj-0034",
-  "note": "'träblåsinstrument' gives away the woodwind answer"
- },
- {
-  "reword": "musa-0160",
-  "because_of": "noj-0034",
-  "note": "'träblåsinstrument' gives away the woodwind answer"
- },
- {
-  "reword": "mus-0142",
-  "because_of": "musa-0249",
-  "note": "'om man bortser från kontratenor' gives away the countertenor answer"
- },
- {
-  "reword": "musa-0250",
-  "because_of": "mus-0018",
-  "note": "'under sopranen' gives away soprano as the answer"
- },
- {
-  "reword": "mus-0086",
-  "because_of": "noj-0013",
-  "note": "names Du gamla, du fria, the answer to the national anthem question"
- },
- {
-  "reword": "mus-0049",
-  "because_of": "noj-0107",
-  "note": "states 1985, the answer to the Live Aid year question"
- },
- {
-  "reword": "musa-0132",
-  "because_of": "musa-0131",
-  "note": "'Jan Johanssons album' gives away Jan Johansson"
- },
- {
-  "reword": "musa-0117",
-  "because_of": "mus-0109",
-  "note": "'villa vid Bergen' gives away Bergen as Grieg's home town"
- }
-]
+{
+ "duplicates": [
+  {
+   "keep": "mus-0027",
+   "drop": "musd-0222",
+   "note": "kapodaster/capo: namn respektive funktion, omvänd"
+  },
+  {
+   "keep": "noj-0057",
+   "drop": "musc-0248",
+   "note": "samma fakta: årligen sedan 1958"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "musd-0153",
+   "because_of": "mus-0063",
+   "note": "säger radioprogram från Nashville om country"
+  },
+  {
+   "reword": "musc-0145",
+   "because_of": "musc-0146",
+   "note": "ordet dansband står i frågan"
+  },
+  {
+   "reword": "musc-0147",
+   "because_of": "musc-0146",
+   "note": "ordet dansband står i frågan"
+  },
+  {
+   "reword": "musc-0190",
+   "because_of": "musc-0146",
+   "note": "ordet dansband står i frågan"
+  },
+  {
+   "reword": "musc-0230",
+   "because_of": "noj-0023",
+   "note": "säger att Herreys vann 1984"
+  },
+  {
+   "reword": "musc-0117",
+   "because_of": "noj-0023",
+   "note": "Diggi-loo och Eurovisionvinnarna Herreys"
+  },
+  {
+   "reword": "musc-0121",
+   "because_of": "musc-0120",
+   "note": "ordet spelmansstämma står i frågan"
+  },
+  {
+   "reword": "musb-0002",
+   "because_of": "musd-0214",
+   "note": "säger att Elvis var på Sun Records"
+  },
+  {
+   "reword": "musc-0198",
+   "because_of": "musb-0268",
+   "note": "säger isländska sångerskan Björk"
+  },
+  {
+   "reword": "musd-0233",
+   "because_of": "mus-0017",
+   "note": "nämner nyårskonserten från Wien"
+  },
+  {
+   "reword": "musd-0095",
+   "because_of": "mus-0033",
+   "note": "säger att crescendo är motsatsen till avtagande styrka"
+  },
+  {
+   "reword": "musd-0027",
+   "because_of": "musa-0255",
+   "note": "säger att Armstrong blev känd som trumpetare"
+  },
+  {
+   "reword": "musc-0094",
+   "because_of": "noj-0039",
+   "note": "säger norska a-ha"
+  },
+  {
+   "reword": "musc-0126",
+   "because_of": "mus-0113",
+   "note": "samisk sångerska och jojken"
+  },
+  {
+   "reword": "musc-0180",
+   "because_of": "musc-0182",
+   "note": "ordet proggbandet"
+  },
+  {
+   "reword": "musc-0181",
+   "because_of": "musc-0182",
+   "note": "ordet proggband"
+  },
+  {
+   "reword": "musc-0143",
+   "because_of": "musc-0182",
+   "note": "ordet proggband"
+  }
+ ]
+}

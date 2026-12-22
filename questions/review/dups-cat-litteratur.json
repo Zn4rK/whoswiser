@@ -1,92 +1,230 @@
-[
- {
-  "reword": "lita-0138",
-  "because_of": "lita-0266",
-  "note": "names Dublin, the answer to the Ulysses-city question"
- },
- {
-  "reword": "lita-0297",
-  "because_of": "lita-0224",
-  "note": "'Pragfödde' gives away Prague, the birthplace answer"
- },
- {
-  "reword": "lita-0117",
-  "because_of": "kul-0082",
-  "note": "names 'kapten Ahab', the answer to the Moby Dick captain question"
- },
- {
-  "reword": "lita-0014",
-  "because_of": "kul-0131",
-  "note": "names Scheherazade, the answer to the narrator question"
- },
- {
-  "reword": "lita-0226",
-  "because_of": "kul-0126",
-  "note": "names Phileas Fogg, the answer to the bet question"
- },
- {
-  "reword": "kul-0093",
-  "because_of": "litb-0279",
-  "note": "'Frodos följeslagare' gives away Frodo"
- },
- {
-  "reword": "lita-0029",
-  "because_of": "lita-0291",
-  "note": "names Othello, the answer to the 'moren från Venedig' question"
- },
- {
-  "reword": "lita-0028",
-  "because_of": "lita-0291",
-  "note": "names Othello, the answer to the 'moren från Venedig' question"
- },
- {
-  "reword": "lita-0269",
-  "because_of": "lita-0291",
-  "note": "names Othello, the answer to the 'moren från Venedig' question"
- },
- {
-  "reword": "litb-0055",
-  "because_of": "kul-0051",
-  "note": "'Fjällbackaserie' gives away Fjällbacka"
- },
- {
-  "reword": "litb-0003",
-  "because_of": "litb-0001",
-  "note": "'kampen mot Moriarty' gives away Moriarty"
- },
- {
-  "reword": "litb-0015",
-  "because_of": "litb-0305",
-  "note": "names Hercule Poirot, the answer to the 'små grå celler' question"
- },
- {
-  "reword": "kul-0117",
-  "because_of": "litb-0305",
-  "note": "names Hercule Poirot, the answer to the 'små grå celler' question"
- },
- {
-  "reword": "lita-0133",
-  "because_of": "lita-0264",
-  "note": "names Gösta Berlings saga, the answer to the debut-novel question"
- },
- {
-  "reword": "lita-0191",
-  "because_of": "kul-0100",
-  "note": "names Macondo, the answer to the fictional-village question"
- },
- {
-  "reword": "litb-0181",
-  "because_of": "litb-0299",
-  "note": "'japansk poet' gives away Japan"
- },
- {
-  "reword": "litb-0218",
-  "because_of": "litb-0306",
-  "note": "'nationalpoeten Robert Burns' gives away the national-poet answer"
- },
- {
-  "reword": "litb-0219",
-  "because_of": "litb-0306",
-  "note": "names Robert Burns, the national-poet answer"
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "lita-0007",
+   "because_of": "litd-0009",
+   "note": "states Orestien is a Greek tragedy trilogy"
+  },
+  {
+   "reword": "litd-0034",
+   "because_of": "kul-0232",
+   "note": "'Shakespeares Globe Theatre' gives the playwright"
+  },
+  {
+   "reword": "litd-0046",
+   "because_of": "litd-0080",
+   "note": "calls Ionesco absurdist"
+  },
+  {
+   "reword": "litd-0047",
+   "because_of": "litd-0080",
+   "note": "calls Ionesco absurdist"
+  },
+  {
+   "reword": "litc-0021",
+   "because_of": "kul-0014",
+   "note": "'Bellmans Fredmans epistlar'"
+  },
+  {
+   "reword": "litd-0053",
+   "because_of": "litc-0142",
+   "note": "Hedda Gabler 'i Ibsens pjäs'"
+  },
+  {
+   "reword": "litd-0054",
+   "because_of": "kul-0015",
+   "note": "'Ibsens Ett dockhem'"
+  },
+  {
+   "reword": "litd-0152",
+   "because_of": "kul-0015",
+   "note": "'Ibsens Ett dockhem'"
+  },
+  {
+   "reword": "litc-0141",
+   "because_of": "kul-0015",
+   "note": "'Henrik Ibsens pjäs Ett dockhem'"
+  },
+  {
+   "reword": "litc-0205",
+   "because_of": "kul-0015",
+   "note": "'Ibsens Ett dockhem'"
+  },
+  {
+   "reword": "litc-0143",
+   "because_of": "lita-0263",
+   "note": "'Peer Gynts mor i Ibsens versdrama'"
+  },
+  {
+   "reword": "litc-0082",
+   "because_of": "kul-0001",
+   "note": "'Vilhelm Mobergs Utvandrarserie'"
+  },
+  {
+   "reword": "litc-0157",
+   "because_of": "kul-0001",
+   "note": "'Vilhelm Mobergs Utvandrarserie'"
+  },
+  {
+   "reword": "litd-0157",
+   "because_of": "kul-0002",
+   "note": "'George Orwells roman 1984'"
+  },
+  {
+   "reword": "litd-0158",
+   "because_of": "lita-0259",
+   "note": "'George Orwells Djurfarmen'"
+  },
+  {
+   "reword": "lita-0156",
+   "because_of": "litd-0158",
+   "note": "'grisen Napoleon i Djurfarmen' gives that pigs rule"
+  },
+  {
+   "reword": "lita-0157",
+   "because_of": "litd-0158",
+   "note": "'grisen ... i Djurfarmen' gives that pigs rule"
+  },
+  {
+   "reword": "litc-0183",
+   "because_of": "kul-0008",
+   "note": "Jonas Jonasson and Hundraåringen"
+  },
+  {
+   "reword": "litd-0016",
+   "because_of": "kul-0005",
+   "note": "'prins Hamlet ... Shakespeares tragedi'"
+  },
+  {
+   "reword": "litd-0017",
+   "because_of": "kul-0005",
+   "note": "'Shakespeares Hamlet'"
+  },
+  {
+   "reword": "litd-0086",
+   "because_of": "lita-0254",
+   "note": "'Shakespeares Romeo och Julia'"
+  },
+  {
+   "reword": "litc-0068",
+   "because_of": "kul-0038",
+   "note": "doktor Glas 'i Söderbergs roman'"
+  },
+  {
+   "reword": "litc-0111",
+   "because_of": "kul-0043",
+   "note": "'Sigrid Undsets Kristin Lavransdotter'"
+  },
+  {
+   "reword": "litc-0182",
+   "because_of": "kul-0042",
+   "note": "'Knut Hamsuns roman Svält'"
+  },
+  {
+   "reword": "litc-0213",
+   "because_of": "kul-0058",
+   "note": "'Jostein Gaarder, författaren till Sofies värld'"
+  },
+  {
+   "reword": "litc-0128",
+   "because_of": "kul-0058",
+   "note": "'Jostein Gaarders Sofies värld'"
+  },
+  {
+   "reword": "litc-0220",
+   "because_of": "lita-0243",
+   "note": "'Aleksis Kivis Sju bröder'"
+  },
+  {
+   "reword": "litd-0153",
+   "because_of": "lita-0090",
+   "note": "'Gogols komedi Revisorn'"
+  },
+  {
+   "reword": "litd-0151",
+   "because_of": "kul-0237",
+   "note": "'Tjechovs pjäs Körsbärsträdgården'"
+  },
+  {
+   "reword": "litc-0144",
+   "because_of": "kul-0078",
+   "note": "'Strindbergs Fröken Julie'"
+  },
+  {
+   "reword": "litc-0190",
+   "because_of": "kul-0078",
+   "note": "'Strindbergs Fröken Julie'"
+  },
+  {
+   "reword": "litc-0056",
+   "because_of": "lita-0265",
+   "note": "says Strindberg wrote Hemsöborna"
+  },
+  {
+   "reword": "litd-0233",
+   "because_of": "kul-0112",
+   "note": "names Ebenezer Scrooge in En julsaga"
+  },
+  {
+   "reword": "litd-0233",
+   "because_of": "lita-0294",
+   "note": "'Dickens En julsaga'"
+  },
+  {
+   "reword": "litd-0232",
+   "because_of": "lita-0271",
+   "note": "'Herman Melvilles roman' Moby Dick"
+  },
+  {
+   "reword": "litc-0149",
+   "because_of": "litb-0286",
+   "note": "'Stieg Larssons Millennium-serie'"
+  },
+  {
+   "reword": "litc-0126",
+   "because_of": "litb-0285",
+   "note": "Henning Mankell named Kurt Wallander"
+  },
+  {
+   "reword": "litc-0147",
+   "because_of": "litb-0066",
+   "note": "'Peter Høeg, författaren till Fröken Smillas'"
+  },
+  {
+   "reword": "litc-0123",
+   "because_of": "litb-0066",
+   "note": "'Peter Høegs Fröken Smillas'"
+  },
+  {
+   "reword": "litc-0169",
+   "because_of": "kul-0054",
+   "note": "'Snorre Sturlassons Heimskringla'"
+  },
+  {
+   "reword": "litc-0004",
+   "because_of": "kul-0054",
+   "note": "'Snorres Heimskringla'"
+  },
+  {
+   "reword": "litc-0006",
+   "because_of": "kul-0130",
+   "note": "'fornengelska kvädet Beowulf'"
+  },
+  {
+   "reword": "litc-0207",
+   "because_of": "kul-0130",
+   "note": "'fornengelska kvädet Beowulf'"
+  },
+  {
+   "reword": "litc-0162",
+   "because_of": "kul-0051",
+   "note": "'Camilla Läckbergs Fjällbackaserie'"
+  },
+  {
+   "reword": "lita-0168",
+   "because_of": "litd-0195",
+   "note": "'Margaret Mitchells Borta med vinden'"
+  }
+ ]
+}

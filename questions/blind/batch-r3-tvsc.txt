@@ -1,0 +1,250 @@
+tvsc-0001 [Gula familjen] Vad hette Marge Simpson i efternamn innan hon gifte sig med Homer? | 0) Flanders / 1) Van Houten / 2) Bouvier / 3) Szyslak
+tvsc-0002 [Röster i Springfield] Vilken skådespelare gör rösten till Homer Simpson? | 0) Dan Castellaneta / 1) Hank Azaria / 2) Harry Shearer / 3) Matt Groening
+tvsc-0003 [Tusen år senare] Vad heter den ombyggda staden där Futurama utspelar sig? | 0) New Gotham / 1) Neo Manhattan / 2) New New York / 3) Mega City
+tvsc-0004 [Tusen år senare] Var har den animerade serien Futurama fått sitt namn ifrån? | 0) En nöjespark i Kalifornien / 1) En låt av David Bowie / 2) En roman av H.G. Wells / 3) En utställning på världsutställningen 1939
+tvsc-0005 [Familjen Griffin] I vilken delstat ligger den fiktiva staden Quahog i Family Guy? | 0) Rhode Island / 1) Maine / 2) Massachusetts / 3) Connecticut
+tvsc-0006 [Avknoppningar] Vilken granne i Family Guy fick en egen spinoffserie? | 0) Glenn Quagmire / 1) Joe Swanson / 2) Mort Goldman / 3) Cleveland Brown
+tvsc-0007 [Snöiga Colorado] Vilket efternamn har Kenny i den animerade serien South Park? | 0) Marsh / 1) Stotch / 2) McCormick / 3) Broflovski
+tvsc-0008 [Spinoff] Från vilken tecknad serie är Daria en spinoff? | 0) Simpsons / 1) King of the Hill / 2) Ren & Stimpy / 3) Beavis och Butt-head
+tvsc-0009 [Stenåldersstaden] Vad heter staden där Fred Flinta bor, på engelska? | 0) Stoneham / 1) Bedrock / 2) Granite City / 3) Rockville
+tvsc-0010 [Stenåldersstaden] Vilken amerikansk komediserie var Familjen Flinta tydligt inspirerad av? | 0) Leave It to Beaver / 1) The Honeymooners / 2) I Love Lucy / 3) Bewitched
+tvsc-0011 [Hamburgarfamiljen] Vad heter familjen som driver restaurangen i den tecknade serien Bob's Burgers? | 0) Butler / 1) Belding / 2) Belcher / 3) Bergman
+tvsc-0012 [Tecknad spion] För vilken organisation arbetar Stan Smith i den tecknade serien American Dad!? | 0) CIA / 1) FBI / 2) Pentagon / 3) NSA
+tvsc-0013 [Sex vänner] Vem spelar Rachel Green i Vänner? | 0) Jennifer Aniston / 1) Lisa Kudrow / 2) Courteney Cox / 3) Sarah Jessica Parker
+tvsc-0014 [Sex vänner] Vem spelar Chandler Bing i Vänner? | 0) Matthew Perry / 1) David Schwimmer / 2) Hank Azaria / 3) Matt LeBlanc
+tvsc-0015 [Sex vänner] Vilket yrke har Monica Geller i Vänner? | 0) Inredare / 1) Kock / 2) Sjuksköterska / 3) Advokat
+tvsc-0016 [Signaturmelodier] Vilket band framför signaturlåten I'll Be There for You till Vänner? | 0) The Cranberries / 1) The Rembrandts / 2) Barenaked Ladies / 3) Hootie & the Blowfish
+tvsc-0017 [Om ingenting] Vem spelar George Costanza i Seinfeld? | 0) Jason Alexander / 1) Larry David / 2) Wayne Knight / 3) Michael Richards
+tvsc-0018 [Nördarna i Pasadena] Var jobbar Penny som servitris i The Big Bang Theory? | 0) Denny's / 1) Hooters / 2) The Cheesecake Factory / 3) Central Perk
+tvsc-0019 [Nördarna i Pasadena] Vem spelar Sheldon Cooper i The Big Bang Theory? | 0) Jim Parsons / 1) Simon Helberg / 2) Johnny Galecki / 3) Kunal Nayyar
+tvsc-0020 [Nördarna i Pasadena] Från vilken stad kommer astrofysikern Rajesh Koothrappali i The Big Bang Theory? | 0) Bangalore / 1) Mumbai / 2) New Delhi / 3) Kolkata
+tvsc-0021 [Ledmotivet] Vilket band gör signaturlåten till The Big Bang Theory? | 0) They Might Be Giants / 1) Weezer / 2) Barenaked Ladies / 3) The Rembrandts
+tvsc-0022 [Utbrytarserier] Vilken spinoff från The Big Bang Theory hade premiär på CBS 2017? | 0) Young Sheldon / 1) Mike & Molly / 2) Mom / 3) Bob Hearts Abishola
+tvsc-0023 [Dubbelroller] Vem spelade både tonårsläkaren Doogie Howser och Barney Stinson i How I Met Your Mother? | 0) Jason Segel / 1) Zach Braff / 2) Neil Patrick Harris / 3) Josh Radnor
+tvsc-0024 [Kontorsliv] Vad odlar Dwight Schrute på sin gård i amerikanska The Office? | 0) Rödbetor / 1) Majs / 2) Pumpor / 3) Potatis
+tvsc-0025 [Kontorsliv] Vem spelar säljaren Jim Halpert i amerikanska The Office? | 0) Ed Helms / 1) B.J. Novak / 2) Rainn Wilson / 3) John Krasinski
+tvsc-0026 [Psykiatern i Seattle] Vad heter Martin Cranes hund i komediserien Frasier? | 0) Murray / 1) Duke / 2) Eddie / 3) Buster
+tvsc-0027 [Psykiatern i Seattle] Vilket yrke hade Frasiers pappa Martin Crane innan han gick i pension? | 0) Brandman / 1) Busschaufför / 2) Hamnarbetare / 3) Polis
+tvsc-0028 [Psykiatern i Seattle] Från vilken engelsk stad kommer hemhjälpen Daphne Moon i Frasier? | 0) Liverpool / 1) Manchester / 2) Leeds / 3) Birmingham
+tvsc-0029 [Fyra damer i Miami] Vem spelar Dorothy Zbornak i Pantertanter (The Golden Girls)? | 0) Bea Arthur / 1) Rue McClanahan / 2) Angela Lansbury / 3) Estelle Getty
+tvsc-0030 [Fyra damer i Miami] Varifrån kommer Dorothys mamma Sophia Petrillo i Pantertanter? | 0) Neapel / 1) Sardinien / 2) Sicilien / 3) Malta
+tvsc-0031 [Egen serie] Vilken av dessa tv-serier är en spinoff från Pantertanter (The Golden Girls)? | 0) Designing Women / 1) Evening Shade / 2) Golden Palace / 3) Murphy Brown
+tvsc-0032 [Fältsjukhuset] Vilket nummer har den mobila sjukhusenheten i M*A*S*H? | 0) 1066 / 1) 4077 / 2) 2501 / 3) 7734
+tvsc-0033 [Fältsjukhuset] Vilken huvudroll i M*A*S*H spelades av samma skådespelare i både filmen och tv-serien? | 0) Hawkeye Pierce / 1) Radar O'Reilly / 2) Trapper John / 3) Hot Lips Houlihan
+tvsc-0034 [Femtiotalsnostalgi] Vilken blivande filmregissör spelade Richie Cunningham i Gänget och jag (Happy Days)? | 0) Rob Reiner / 1) Ron Howard / 2) Penny Marshall / 3) Danny DeVito
+tvsc-0035 [Brittisk förlaga] Vilken brittisk komediserie bygger amerikanska All in the Family på? | 0) Till Death Us Do Part / 1) Man About the House / 2) Steptoe and Son / 3) Rising Damp
+tvsc-0036 [Makabra familjen] Vad heter den vandrande handen i Familjen Addams? | 0) Itt / 1) Pugsley / 2) Fester / 3) Thing
+tvsc-0037 [Strandsatta] Vad heter båten som de skeppsbrutna förliser med i Gilligan's Island? | 0) SS Minerva / 1) SS Pelican / 2) SS Seagull / 3) SS Minnow
+tvsc-0038 [Häxkonster] Vad är Samantha Stephens, som gifter sig med en vanlig man i tv-serien Bewitched? | 0) En ande i en flaska / 1) En ängel / 2) En vampyr / 3) En häxa
+tvsc-0039 [Häxkonster] Vad heter Samanthas mamma, som ogillar sin dödlige svärson i Bewitched? | 0) Hagatha / 1) Tabitha / 2) Endora / 3) Esmeralda
+tvsc-0040 [Klassisk sitcom] Vilken skådespelare i I Love Lucy var gift med Lucille Ball under inspelningarna? | 0) Dean Martin / 1) Desi Arnaz / 2) William Frawley / 3) Gary Morton
+tvsc-0041 [Svensk version] Vad hette TV3:s svenska version av I Love Lucy på 1990-talet? | 0) Lotten och Kjell / 1) Lucy på svenska / 2) Älskade Lotten / 3) Kära Lucy
+tvsc-0042 [Westeros] Vem spelar Jon Snow i Game of Thrones? | 0) Alfie Allen / 1) Kit Harington / 2) Richard Madden / 3) Iwan Rheon
+tvsc-0043 [Westeros] Vem spelar Daenerys i Game of Thrones? | 0) Lena Headey / 1) Emilia Clarke / 2) Sophie Turner / 3) Natalie Dormer
+tvsc-0044 [Inspelningsplatser] I vilket land spelades scenerna från Dorne in i Game of Thrones? | 0) Marocko / 1) Kroatien / 2) Spanien / 3) Malta
+tvsc-0045 [Westeros] Vid vilket skotskt slott spelades delar av Winterfells exteriörer in i Game of Thrones? | 0) Stirling Castle / 1) Eilean Donan / 2) Doune Castle / 3) Edinburgh Castle
+tvsc-0046 [Avknoppningar] Vilket kungahus handlar prequelserien House of the Dragon om? | 0) Lannister / 1) Baratheon / 2) Targaryen / 3) Stark
+tvsc-0047 [Kemiläraren] Vem spelar Walter Whites kompanjon Jesse Pinkman i Breaking Bad? | 0) Dean Norris / 1) Bob Odenkirk / 2) Giancarlo Esposito / 3) Aaron Paul
+tvsc-0048 [Kemiläraren] Vad heter filmen från 2019 som är en direkt fortsättning på Breaking Bad? | 0) El Camino / 1) Heisenberg / 2) Albuquerque / 3) Los Pollos
+tvsc-0049 [Advokaten] Vem spelar Saul Goodman i Breaking Bad och Better Call Saul? | 0) Michael McKean / 1) Bob Odenkirk / 2) Bryan Cranston / 3) Jonathan Banks
+tvsc-0050 [Advokaten] Vilket slags kafé leder Saul Goodman under falskt namn i Omaha i Better Call Saul? | 0) Ett Cinnabon-kafé / 1) Ett Krispy Kreme-kafé / 2) Ett Dunkin'-kafé / 3) Ett Starbucks-kafé
+tvsc-0051 [Maffiadrama] Vem spelar Tony Sopranos fru Carmela i Sopranos? | 0) Drea de Matteo / 1) Lorraine Bracco / 2) Edie Falco / 3) Aida Turturro
+tvsc-0052 [Reklammakarna] Vem spelar reklammannen Don Draper i Mad Men? | 0) John Slattery / 1) Vincent Kartheiser / 2) Jon Bernthal / 3) Jon Hamm
+tvsc-0053 [Reklammakarna] Vad heter Don Draper egentligen i Mad Men? | 0) Dick Whitman / 1) Roger Sterling / 2) Bert Cooper / 3) Pete Campbell
+tvsc-0054 [Ön] Vad heter flighten vars passagerare strandar på en ö i Lost? | 0) Transpacific 42 / 1) Ajira Flight 316 / 2) Pan Am Flight 103 / 3) Oceanic Flight 815
+tvsc-0055 [Ön] Hur ofta måste Desmond slå in en kod i stationen under luckan i Lost? | 0) Var 23:e minut / 1) Var 42:a minut / 2) Var 108:e minut / 3) Var 815:e minut
+tvsc-0056 [Ön] Vem spelar läkaren Jack Shephard i Lost? | 0) Terry O'Quinn / 1) Dominic Monaghan / 2) Matthew Fox / 3) Josh Holloway
+tvsc-0057 [Twin Peaks] I vilken delstat ligger den fiktiva småstaden Twin Peaks? | 0) Idaho / 1) Montana / 2) Oregon / 3) Washington
+tvsc-0058 [Twin Peaks] Vem spelar FBI-agenten Dale Cooper i Twin Peaks? | 0) Kiefer Sutherland / 1) David Duchovny / 2) Kyle MacLachlan / 3) Ray Wise
+tvsc-0059 [Sanningen finns där ute] I vilken kanadensisk stad spelades de första fem säsongerna av Arkiv X in? | 0) Vancouver / 1) Montréal / 2) Calgary / 3) Toronto
+tvsc-0060 [Vampyrdråparen] Vad heter den kaliforniska småstaden där Buffy bekämpar vampyrer? | 0) Crestwood / 1) Sunnydale / 2) Silverlake / 3) Sunnyvale
+tvsc-0061 [Vampyrdråparen] Vilket arbete har Buffys väktare Rupert Giles på skolan i Buffy och vampyrerna? | 0) Vaktmästare / 1) Bibliotekarie / 2) Rektor / 3) Historielärare
+tvsc-0062 [Spinoff] I vilken stad utspelar sig Buffy-spinoffen Angel? | 0) San Francisco / 1) Los Angeles / 2) San Diego / 3) Las Vegas
+tvsc-0063 [Gula familjen] Vilken färg har Marge Simpsons höga hårsvall? | 0) Blått / 1) Rött / 2) Grönt / 3) Lila
+tvsc-0064 [Rymdens utforskare] Vilken skådespelare spelade kapten James T. Kirk i den ursprungliga Star Trek? | 0) DeForest Kelley / 1) George Takei / 2) William Shatner / 3) James Doohan
+tvsc-0065 [Rymdens utforskare] Vilket mellannamn har kapten James T. Kirk i Star Trek? | 0) Thaddeus / 1) Theodore / 2) Tiberius / 3) Titus
+tvsc-0066 [Star Trek] Vilken Star Trek-serie utspelar sig främst på en rymdstation? | 0) Voyager / 1) Deep Space Nine / 2) Enterprise / 3) The Next Generation
+tvsc-0067 [Rymdens utforskare] Vad heter befälhavaren på rymdskeppet i Star Trek: Voyager? | 0) Jean-Luc Picard / 1) Jonathan Archer / 2) Kathryn Janeway / 3) Benjamin Sisko
+tvsc-0068 [Rymdens utforskare] Vilket ursprung har Spock i Star Trek? | 0) Halvt romulan, halvt vulcan / 1) Halvt vulcan, halvt människa / 2) Halvt klingon, halvt människa / 3) Helt vulcan
+tvsc-0069 [Tidsherren] Vilken av dessa tv-serier är en spinoff från Doctor Who? | 0) Primeval / 1) Red Dwarf / 2) Torchwood / 3) Blake's 7
+tvsc-0070 [Tidsherren] Vad kallas det när Doktorn får ny kropp och nytt utseende i Doctor Who? | 0) Transmutation / 1) Teleportering / 2) Metamorfos / 3) Regenerering
+tvsc-0071 [Signaturmelodier] Vem förverkligade Ron Grainers signaturmelodi till Doctor Who på BBC Radiophonic Workshop? | 0) Vangelis / 1) Daphne Oram / 2) Wendy Carlos / 3) Delia Derbyshire
+tvsc-0072 [Tidsherren] Vem spelade den tionde Doktorn i Doctor Who, med start 2005? | 0) David Tennant / 1) Peter Capaldi / 2) Matt Smith / 3) Christopher Eccleston
+tvsc-0073 [Fyra väninnor] I vilken fiktiv dagstidning skriver Carrie Bradshaw sin kolumn i Sex and the City? | 0) The Daily Planet / 1) The New York Observer / 2) The Manhattan Post / 3) The New York Star
+tvsc-0074 [Fyra väninnor] Vilket yrke har Miranda Hobbes i Sex and the City? | 0) Konsthandlare / 1) Pr-konsult / 2) Advokat / 3) Läkare
+tvsc-0075 [Utbrytarserier] Från vilken sjukhusserie är Private Practice en spinoff? | 0) Scrubs / 1) Grey's Anatomy / 2) Chicago Hope / 3) Cityakuten
+tvsc-0076 [Ledmotivet] Vilket band har gjort låten Who Are You, signaturmelodi till CSI? | 0) The Who / 1) Led Zeppelin / 2) The Kinks / 3) The Rolling Stones
+tvsc-0077 [Signaturmelodier] Vilken rocklåt är signaturmelodi till spinoffserien CSI: Miami? | 0) Won't Get Fooled Again / 1) Smoke on the Water / 2) Bad to the Bone / 3) Baba O'Riley
+tvsc-0078 [Brottsplats Miami] Vem spelar Horatio Caine, chef för kriminalteknikerna i CSI: Miami? | 0) Gary Sinise / 1) David Caruso / 2) William Petersen / 3) Ted Danson
+tvsc-0079 [Egen serie] Från vilken militär dramaserie är NCIS en spinoff? | 0) JAG (På heder och samvete) / 1) The Unit / 2) Tour of Duty / 3) Pensacola
+tvsc-0080 [Avknoppningar] Vilken spinoff från NCIS hade premiär 2009 med Chris O'Donnell och LL Cool J? | 0) NCIS: Sydney / 1) NCIS: New Orleans / 2) NCIS: Hawai'i / 3) NCIS: Los Angeles
+tvsc-0081 [Seriemördaren] I vilken stad utspelar sig tv-serien Dexter? | 0) New Orleans / 1) Los Angeles / 2) Miami / 3) Houston
+tvsc-0082 [Seriemördaren] Vad heter Dexter-serien från 2021 som utspelar sig tio år efter originalserien? | 0) Dexter: Miami Nights / 1) Dexter: Original Sin / 2) Dexter: Resurrection / 3) Dexter: New Blood
+tvsc-0083 [Spinoff] I vilken stad utspelar sig The Walking Dead-spinoffen Fear the Walking Dead? | 0) Chicago / 1) Atlanta / 2) Los Angeles / 3) New York
+tvsc-0084 [Vampyrer i Louisiana] Vilken ovanlig förmåga har servitrisen Sookie Stackhouse i True Blood? | 0) Hon kan se in i framtiden / 1) Hon kan höra andras tankar / 2) Hon kan bli osynlig / 3) Hon kan tala med de döda
+tvsc-0085 [Vampyrer i Louisiana] Vad heter den fiktiva småstaden där True Blood utspelar sig? | 0) Bon Temps / 1) Sunnydale / 2) Mystic Falls / 3) Bayou City
+tvsc-0086 [Rymningen] Hur tar sig Michael Scofield in fängelsets ritningar i Prison Break? | 0) Han har sytt in dem i kläderna / 1) Han har tatuerat dem på kroppen / 2) Han har memorerat dem / 3) Han har gömt dem i en bibel
+tvsc-0087 [Legosoldaterna] Vem spelade den starke B.A. Baracus i The A-Team? | 0) Isaac Hayes / 1) Mr. T / 2) Hulk Hogan / 3) Carl Weathers
+tvsc-0088 [Legosoldaterna] Vilken uppgift har den galne Murdock i The A-Team? | 0) Pilot / 1) Sprängexpert / 2) Sjukvårdare / 3) Mekaniker
+tvsc-0089 [Privatdeckaren] Vilken bil lånar Thomas Magnum ofta av författaren Robin Masters i Magnum? | 0) En Porsche / 1) En Corvette / 2) En Ferrari / 3) En Lamborghini
+tvsc-0090 [Den talande bilen] Vad hette Michael Knight innan han fick ny identitet i Knight Rider? | 0) Michael Lane / 1) Michael Long / 2) Michael Hart / 3) Michael Lord
+tvsc-0091 [Fixaren] Vilken skådespelare spelade titelrollen i MacGyver? | 0) Patrick Duffy / 1) Michael Landon / 2) Richard Dean Anderson / 3) Lee Majors
+tvsc-0092 [Fixaren] Vilket verktyg förknippas särskilt med MacGyver, tillsammans med silvertejp? | 0) En skiftnyckel / 1) En schweizisk armékniv / 2) En kofot / 3) En tändsticksask
+tvsc-0093 [Hazzard County] Vilken bilmodell är The General Lee i The Dukes of Hazzard? | 0) Pontiac Firebird / 1) Chevrolet Camaro / 2) Dodge Charger / 3) Ford Mustang
+tvsc-0094 [Hazzard County] Vad heter den korrupte politikern som jagar Bo och Luke i The Dukes of Hazzard? | 0) Boss Hogg / 1) Mayor Quimby / 2) Judge Doom / 3) Big Daddy
+tvsc-0095 [Tre änglar] Vem var en av de tre ursprungliga änglarna i tv-serien Charlies änglar från 1976? | 0) Lynda Carter / 1) Drew Barrymore / 2) Heather Locklear / 3) Farrah Fawcett
+tvsc-0096 [Livräddarna] Vid vilken pir spelades många avsnitt av Baywatch in? | 0) Huntington Beach Pier / 1) Santa Monica Pier / 2) Venice Pier / 3) Malibu Pier
+tvsc-0097 [Ledmotivet] Vilken musiker gjorde den instrumentala syntmusiken till Miami Vice? | 0) Vangelis / 1) Giorgio Moroder / 2) Harold Faltermeyer / 3) Jan Hammer
+tvsc-0098 [Superhjältar i rutan] Vem spelade Wonder Woman i tv-serien från 1970-talet? | 0) Jaclyn Smith / 1) Lindsay Wagner / 2) Lynda Carter / 3) Gal Gadot
+tvsc-0099 [Hjältar i trikå] Vem spelade Batman i tv-serien från 1960-talet? | 0) Adam West / 1) Michael Keaton / 2) Burt Ward / 3) George Reeves
+tvsc-0100 [Superhjältar i rutan] Vad visades i bild under slagsmålen i 1960-talets tv-serie om Batman? | 0) Slow motion-repriser / 1) Tecknade fladdermöss / 2) Poängtavlor / 3) Seriebubblor med ljudord som POW
+tvsc-0101 [Hawaii Fem-0] Vad kallas Steve McGarretts högra hand Danny Williams i Hawaii Five-O? | 0) Willy / 1) Danny Boy / 2) Big Dan / 3) Danno
+tvsc-0102 [Vilda västern] Vad heter familjen Cartwrights ranch i westernserien Bonanza? | 0) High Chaparral / 1) Big Valley / 2) Ponderosa / 3) Southfork
+tvsc-0103 [Vilda västern] Vilken westernserie har sänts under längre sammanhängande tid än Bonanza? | 0) Krutrök (Gunsmoke) / 1) Rawhide / 2) Big Valley / 3) High Chaparral
+tvsc-0104 [Familjen på berget] Under vilken period i USA:s historia utspelar sig Familjen Walton? | 0) Förbudstiden / 1) Inbördeskriget / 2) Guldrushen / 3) Stora depressionen
+tvsc-0105 [Familjen på berget] Vem är berättare i Familjen Walton? | 0) Pappa John / 1) Yngsta dottern Elizabeth / 2) Äldste sonen John-Boy / 3) Mormor Esther
+tvsc-0106 [Gula familjen] Vad heter baren som Homer Simpson brukar gå till? | 0) Duff's / 1) Moe's / 2) Krusty's / 3) Cheers
+tvsc-0107 [Sex vänner] Vilket yrke har Joey Tribbiani i Vänner? | 0) Skådespelare / 1) Kock / 2) Bilförsäljare / 3) Brandman
+tvsc-0108 [Fyra väninnor] I vilken stad utspelar sig Sex and the City? | 0) Los Angeles / 1) Chicago / 2) Boston / 3) New York
+tvsc-0109 [Prinsen från Philadelphia] Vem spelar huvudrollen i Fresh Prince i Bel Air? | 0) Jaleel White / 1) Eddie Murphy / 2) Will Smith / 3) Martin Lawrence
+tvsc-0110 [Såpornas drottning] Vem spelade den intriganta Alexis i Dynastin (Dynasty)? | 0) Stephanie Beacham / 1) Linda Evans / 2) Larry Hagman / 3) Joan Collins
+tvsc-0111 [Utbrytarserier] Vad hette spinoffserien från Dynastin, som aldrig sändes i Sverige? | 0) Falcon Crest / 1) The Colbys / 2) Knots Landing / 3) Models Inc.
+tvsc-0112 [Herrskap på godset] Vad heter den aristokratiska familjen i Downton Abbey? | 0) Marchmain / 1) Bellamy / 2) Crawley / 3) Ashford
+tvsc-0113 [Ramsay Street] Vilken av dessa popstjärnor har medverkat i den australiska såpan Grannar (Neighbours)? | 0) Kylie Minogue / 1) Tina Arena / 2) Sia / 3) Olivia Newton-John
+tvsc-0114 [Kuppen] Vad kallas rånarnas ledare i den spanska serien La casa de papel (Money Heist)? | 0) Arkitekten / 1) Professorn / 2) Generalen / 3) Doktorn
+tvsc-0115 [Kuppen] Vad planerar rånarna en kupp mot i första delen av La casa de papel? | 0) Spanska myntverket / 1) Kasinot i Madrid / 2) Pradomuseet / 3) Spaniens centralbank
+tvsc-0116 [Kuppen] Vilken italiensk sång blev en hit 2018 efter att ha spelats många gånger i La casa de papel? | 0) Bella ciao / 1) O sole mio / 2) Volare / 3) Funiculì funiculà
+tvsc-0117 [Fotbollstränaren] Vilken sport tränar amerikanen Ted Lasso i England i tv-serien Ted Lasso? | 0) Cricket / 1) Fotboll / 2) Rugby / 3) Basket
+tvsc-0118 [Fotbollstränaren] Vem spelar titelrollen i Ted Lasso och har även skrivit serien? | 0) Will Forte / 1) Jason Sudeikis / 2) Paul Rudd / 3) Jason Bateman
+tvsc-0119 [Hjältar i trikå] Vilken superhjälte skildras som tonåring i tv-serien Smallville? | 0) Stålmannen / 1) Flash / 2) Spider-Man / 3) Batman
+tvsc-0120 [Advokatbyrån] Vilken blivande medlem av brittiska kungafamiljen spelade Rachel Zane i Suits? | 0) Meghan Markle / 1) Kate Middleton / 2) Sarah Ferguson / 3) Sophie Rhys-Jones
+tvsc-0121 [Internationella räddare] Vad använde tv-serien Thunderbirds som skådespelare? | 0) Tecknade figurer / 1) Handdockor / 2) Lerfigurer / 3) Marionetter
+tvsc-0122 [Internationella räddare] Vad heter familjen som leder räddningsorganisationen International Rescue i Thunderbirds? | 0) Tracy / 1) Parker / 2) Carter / 3) Anderson
+tvsc-0123 [Utomjordingen] Vad står namnet ALF för i tv-serien om utomjordingen hos familjen Tanner? | 0) Alien Life Form / 1) Alien Lost Forever / 2) Another Little Fellow / 3) Always Late Friend
+tvsc-0124 [Utomjordingen] Vad heter utomjordingen ALF egentligen? | 0) Gordon Shumway / 1) Melvin Melmac / 2) Willie Tanner / 3) Trevor Ochmonek
+tvsc-0125 [Superhjältar i rutan] Vem spelade den gröna Hulken i tv-serien från 1977–1982? | 0) Arnold Schwarzenegger / 1) Dolph Lundgren / 2) Bill Bixby / 3) Lou Ferrigno
+tvsc-0126 [Oljebaronerna] Vem spelade oljemagnaten J.R. Ewing i Dallas? | 0) Ken Kercheval / 1) Patrick Duffy / 2) Larry Hagman / 3) Jim Davis
+tvsc-0127 [Till sjöss] Var utspelar sig den amerikanska tv-serien Kärlek ombord (The Love Boat)? | 0) På ett kryssningsfartyg / 1) På en flodbåt / 2) På ett hangarfartyg / 3) På en ubåt
+tvsc-0128 [Drömmarnas ö] Vad ropar Mr. Roarkes assistent från tornet i Fantasy Island? | 0) De plane! / 1) Here they come! / 2) Land ahoy! / 3) Welcome!
+tvsc-0129 [Egen serie] Från vilken komediserie var Laverne & Shirley en spinoff? | 0) Gänget och jag (Happy Days) / 1) Alla älskar Raymond / 2) Mork & Mindy / 3) Taxi
+tvsc-0130 [Beverly Hills] Vad heter syskonen som flyttar till Beverly Hills i början av Beverly Hills 90210? | 0) Donna och David Martin / 1) Kelly och Steve Sanders / 2) Andrea och Dylan McKay / 3) Brenda och Brandon Walsh
+tvsc-0131 [Beverly Hills] Vilken rollfigur spelade Luke Perry i Beverly Hills 90210? | 0) Brandon Walsh / 1) Steve Sanders / 2) David Silver / 3) Dylan McKay
+tvsc-0132 [Mor och dotter] Vilket universitet väljer Rory Gilmore till slut i Gilmore Girls? | 0) Harvard / 1) Yale / 2) Princeton / 3) Columbia
+tvsc-0133 [Kalifornisk såpa] Från vilket stökigt område kommer Ryan Atwood i The O.C.? | 0) Compton / 1) Inglewood / 2) Chino / 3) Watts
+tvsc-0134 [Wisteria Lane] Vem spelar före detta modellen Gabrielle Solis i Desperate Housewives? | 0) Teri Hatcher / 1) Marcia Cross / 2) Eva Longoria / 3) Felicity Huffman
+tvsc-0135 [Animerade hjältar] Vad är huvudpersonen Naruto Uzumaki i den japanska serien Naruto? | 0) En pirat / 1) En samuraj / 2) En trollkarl / 3) En ninja
+tvsc-0136 [Dubbelliv] Vem spelar popstjärnan Hannah Montana i Disney Channels tv-serie? | 0) Miley Cyrus / 1) Demi Lovato / 2) Selena Gomez / 3) Hilary Duff
+tvsc-0137 [Den maskerade hjälten] Vad heter Zorro i sitt vanliga liv? | 0) Don Juan de Marco / 1) Don Carlos Montero / 2) Don Alejandro Ramírez / 3) Don Diego de la Vega
+tvsc-0138 [Efter katastrofen] Varför är tonårsflickan Ellie så viktig i tv-serien The Last of Us? | 0) Hon är immun mot svampinfektionen / 1) Hon har hittat en radiosändare / 2) Hon kan läsa tankar / 3) Hon är presidentens dotter
+tvsc-0139 [Ranchen] I vilken delstat utspelar sig tv-serien Yellowstone? | 0) Wyoming / 1) Colorado / 2) Idaho / 3) Montana
+tvsc-0140 [Ranchen] Vem spelar ranchägaren John Dutton i Yellowstone? | 0) Kevin Costner / 1) Tommy Lee Jones / 2) Sam Elliott / 3) Harrison Ford
+tvsc-0141 [Lyxhotellet] På vilken ö utspelar sig andra säsongen av The White Lotus? | 0) Sicilien / 1) Mallorca / 2) Sardinien / 3) Capri
+tvsc-0142 [Nordirland] När utspelar sig den brittiska komediserien Derry Girls? | 0) I början av 1980-talet / 1) I slutet av 1960-talet / 2) I början av 2000-talet / 3) I mitten av 1990-talet
+tvsc-0143 [Brittiska poliser] Vem spelar kriminalkommissarie John Luther i den brittiska serien Luther? | 0) Idris Elba / 1) Daniel Kaluuya / 2) David Oyelowo / 3) Chiwetel Ejiofor
+tvsc-0144 [Mördaren och agenten] Vem spelar yrkesmördaren Villanelle i Killing Eve? | 0) Fiona Shaw / 1) Sandra Oh / 2) Jodie Comer / 3) Phoebe Waller-Bridge
+tvsc-0145 [Skolkuratorn] Vilket yrke har Otis mamma Jean i Netflix-serien Sex Education? | 0) Gynekolog / 1) Skolsköterska / 2) Rektor / 3) Sexterapeut
+tvsc-0146 [Essex möter Wales] Vilken blivande talkshowvärd skapade komediserien Gavin & Stacey tillsammans med Ruth Jones? | 0) Jimmy Carr / 1) James Corden / 2) John Oliver / 3) Graham Norton
+tvsc-0147 [Prästerna på ön] Var bor prästerna i den irländska komediserien Fader Ted (Father Ted)? | 0) På Rock Island / 1) På Craggy Island / 2) På Aran Island / 3) På Tory Island
+tvsc-0148 [Datanördarna] Var på företaget har Roy och Moss sitt arbete i komediserien IT-supporten (The IT Crowd)? | 0) På vinden / 1) I källaren / 2) I receptionen / 3) På översta våningen
+tvsc-0149 [Hemvärnet] Vilka skildras i den brittiska komediserien Krutgubbar (Dad's Army)? | 0) Fotbollsdomare på 1970-talet / 1) Hemvärnssoldater under andra världskriget / 2) Brandmän under London Blitz / 3) Poliser i en liten kuststad
+tvsc-0150 [Brittiska såpor] Vilket år sändes första avsnittet av den brittiska såpan Coronation Street? | 0) 1955 / 1) 1968 / 2) 1960 / 3) 1972
+tvsc-0151 [Brittiska såpor] Förort till vilken stad är Coronation Street en fiktiv gata i? | 0) Leeds / 1) Liverpool / 2) Manchester / 3) Birmingham
+tvsc-0152 [Brittiska såpor] Vid vilket fiktivt torg i Londons East End utspelar sig såpan EastEnders? | 0) Victoria Square / 1) Queen's Square / 2) Walford Green / 3) Albert Square
+tvsc-0153 [Sicilianska mord] Vad heter den fiktiva sicilianska staden där kommissarie Montalbano arbetar? | 0) Vigata / 1) Corleone / 2) Valdemone / 3) Sant'Agata
+tvsc-0154 [Mästerdetektiven] Vem spelar Sherlock Holmes i brittiska Granada Televisions tv-serie från 1984–1994? | 0) Peter Cushing / 1) Benedict Cumberbatch / 2) Jeremy Brett / 3) Basil Rathbone
+tvsc-0155 [Deckartanten] Vilken roll är skådespelerskan Joan Hickson mest känd för? | 0) Miss Marple / 1) Hyacinth Bucket / 2) Mrs. Hudson / 3) Jessica Fletcher
+tvsc-0156 [Deckarförfattaren] I vilken fiktiv kuststad i Maine bor Jessica Fletcher i Mord och inga visor? | 0) Cabot Cove / 1) Bar Harbor / 2) Cape Cod / 3) Castle Rock
+tvsc-0157 [Avknoppningar] Vilken skådespelerska spelade Columbos aldrig synliga fru i en egen tv-serie? | 0) Barbara Eden / 1) Angela Lansbury / 2) Jessica Walter / 3) Kate Mulgrew
+tvsc-0158 [Mord i idyllen] Vem spelar kommissarie Tom Barnaby i Morden i Midsomer? | 0) John Thaw / 1) John Nettles / 2) Kevin Whately / 3) David Jason
+tvsc-0159 [Muppshowen] Vilket djur är Miss Piggy i Mupparna? | 0) En ko / 1) En katt / 2) En höna / 3) En gris
+tvsc-0160 [Muppshowen] Vilket instrument spelar den galne Animal i Mupparnas husband? | 0) Saxofon / 1) Gitarr / 2) Piano / 3) Trummor
+tvsc-0161 [Muppshowen] Vilket djur är den misslyckade komikern Fozzie i Mupparna? | 0) En val / 1) En räv / 2) En hund / 3) En björn
+tvsc-0162 [På Sesam] För vilken sorts reklamfilm skapades Kakmonstret ursprungligen 1966? | 0) Tandkräm / 1) Frukostflingor / 2) Mjölk / 3) Potatischips
+tvsc-0163 [Kändisrepliker] Vilket uttryck är skådespelaren Mr. T känd för? | 0) Show me the money / 1) Hasta la vista, baby / 2) I pity the fool / 3) Make my day
+tvsc-0164 [Star Trek] Vem spelar den konstgjorda livsformen Data i Star Trek: The Next Generation? | 0) Brent Spiner / 1) Jonathan Frakes / 2) LeVar Burton / 3) Michael Dorn
+tvsc-0165 [Långkörare] Vilken brittisk sitcom sändes 1973–2010 och har sänts längst tid av alla i brittisk tv? | 0) Dad's Army / 1) Last of the Summer Wine / 2) Only Fools and Horses / 3) Keeping Up Appearances
+tvsc-0166 [Långkörare] Vilken amerikansk såpopera började som radioserie 1937 och sändes i tv fram till 2009? | 0) Days of Our Lives / 1) Guiding Light / 2) As the World Turns / 3) General Hospital
+tvsc-0167 [Tyska deckare] Vilket år började den tyska kriminalserien Tatort sändas? | 0) 1960 / 1) 1985 / 2) 1970 / 3) 1978
+tvsc-0168 [Animerade hjältar] Vilken pokémon får Ash Ketchum som sin allra första i animen Pokémon? | 0) Pikachu / 1) Bulbasaur / 2) Squirtle / 3) Charmander
+tvsc-0169 [Animerade hjältar] Från vilken planet kommer Son-Goku i Dragon Ball? | 0) Namek / 1) Vegeta / 2) Melmac / 3) Krypton
+tvsc-0170 [Signaturmelodier] Vem gjorde Nevermind, signaturmelodin till andra säsongen av True Detective? | 0) Nick Cave / 1) Johnny Cash / 2) Leonard Cohen / 3) Tom Waits
+tvsc-0171 [Sjukhuskomik] Vem spelar den unge läkaren J.D. i komediserien Scrubs? | 0) Donald Faison / 1) Neil Flynn / 2) Matthew Perry / 3) Zach Braff
+tvsc-0172 [Ledmotivet] Vilken sångerska gjorde vinjettlåten Searching My Soul till Ally McBeal? | 0) Vonda Shepard / 1) Alanis Morissette / 2) Paula Cole / 3) Sheryl Crow
+tvsc-0173 [Signaturmelodier] Vilken The Smiths-låt används i en coverversion som signaturmelodi till Förhäxad (Charmed)? | 0) How Soon Is Now? / 1) There Is a Light That Never Goes Out / 2) Bigmouth Strikes Again / 3) This Charming Man
+tvsc-0174 [Tre häxsystrar] Vilken kraft har Piper Halliwell i Förhäxad (Charmed)? | 0) Hon kan flytta föremål med blicken / 1) Hon kan frysa tiden / 2) Hon kan bli osynlig / 3) Hon kan se in i framtiden
+tvsc-0175 [Hemliga uppdrag] Vad händer med de hemliga meddelandena i Mission: Impossible när de har spelats upp? | 0) De raderas på distans av chefen / 1) De förstör sig själva / 2) De måste brännas av agenten / 3) De skickas tillbaka
+tvsc-0176 [Hotellet i Torquay] Vem spelar Basil Fawltys hustru Sybil i Pang i bygget (Fawlty Towers)? | 0) Prunella Scales / 1) Penelope Keith / 2) Judi Dench / 3) Connie Booth
+tvsc-0177 [Antihjälten] Vem spelar Edmund Blackadder i den brittiska komediserien Svarte Orm (Blackadder)? | 0) Hugh Laurie / 1) Rowan Atkinson / 2) Rik Mayall / 3) Stephen Fry
+tvsc-0178 [Gangstrar i Birmingham] Vad heter gangsterfamiljen i tv-serien Peaky Blinders? | 0) Campbell / 1) Kray / 2) Shelby / 3) Sabini
+tvsc-0179 [Schackgeniet] Vem spelar huvudrollen i Netflix-miniserien The Queen's Gambit från 2020? | 0) Florence Pugh / 1) Anya Taylor-Joy / 2) Saoirse Ronan / 3) Emma Stone
+tvsc-0180 [Familjen Rose] Från vilket land kommer komediserien Schitt's Creek? | 0) Kanada / 1) Nya Zeeland / 2) USA / 3) Australien
+tvsc-0181 [Tudorhovet] Vilken engelsk kung skildras i tv-serien The Tudors? | 0) Edvard VI / 1) Henrik VIII / 2) Henrik VII / 3) Rikard III
+tvsc-0182 [Livet efter detta] Vad har hänt Eleanor Shellstrop när komediserien The Good Place börjar? | 0) Hon har strandat på en öde ö / 1) Hon har vunnit på lotto / 2) Hon har dött / 3) Hon har förlorat minnet
+tvsc-0183 [Mord i huset] Vilken popsångerska spelar en av huvudrollerna i Only Murders in the Building, med Steve Martin och Martin Short? | 0) Ariana Grande / 1) Miley Cyrus / 2) Taylor Swift / 3) Selena Gomez
+tvsc-0184 [Prästen i byn] Vem spelar prästen Geraldine Granger i den brittiska komediserien Ett herrans liv (The Vicar of Dibley)? | 0) Victoria Wood / 1) Dawn French / 2) Julie Walters / 3) Jennifer Saunders
+tvsc-0185 [Författaren] Vem spelar författaren Hank Moody i tv-serien Californication? | 0) David Duchovny / 1) Charlie Sheen / 2) Hugh Laurie / 3) Matthew Perry
+tvsc-0186 [Snobben i villan] Vem spelar den snobbiga Hyacinth Bucket i Skenet bedrar (Keeping Up Appearances)? | 0) Prunella Scales / 1) Joanna Lumley / 2) Judi Dench / 3) Patricia Routledge
+tvsc-0187 [Modemänniskorna] Vem spelar den kedjerökande före detta modellen Patsy Stone i Helt hysteriskt (Absolutely Fabulous)? | 0) Jane Horrocks / 1) Julia Sawalha / 2) Joanna Lumley / 3) Jennifer Saunders
+tvsc-0188 [Kemiläraren] Vilken sjukdom får Walter White diagnosen i början av Breaking Bad? | 0) Alzheimers sjukdom / 1) Lungcancer / 2) Leukemi / 3) Diabetes
+tvsc-0189 [Fyra väninnor] Vad kallas Carrie Bradshaws stora kärlek i Sex and the City? | 0) Mr. Darcy / 1) Mr. Big / 2) Mr. Wonderful / 3) Mr. Right
+tvsc-0190 [Om ingenting] Vilket yrke har Jerry i komediserien Seinfeld? | 0) Ståuppkomiker / 1) Advokat / 2) Journalist / 3) Taxichaufför
+tvsc-0191 [Familjen Griffin] Vilket djur är Brian i den tecknade serien Family Guy? | 0) En katt / 1) En hund / 2) En papegoja / 3) En hamster
+tvsc-0192 [Makabra familjen] Vad heter Gomez Addams fru i Familjen Addams? | 0) Lily / 1) Wednesday / 2) Morticia / 3) Elvira
+tvsc-0193 [Nördarna i Pasadena] Vem delar Sheldon Cooper lägenhet med i The Big Bang Theory? | 0) Stuart Bloom / 1) Leonard Hofstadter / 2) Howard Wolowitz / 3) Rajesh Koothrappali
+tvsc-0194 [Sex vänner] Vilket instrument spelar Phoebe Buffay på Central Perk i Vänner? | 0) Ukulele / 1) Gitarr / 2) Piano / 3) Fiol
+tvsc-0195 [Tusen år senare] Vem skapade den tecknade serien Futurama tillsammans med David X. Cohen? | 0) Matt Groening / 1) Mike Judge / 2) Seth MacFarlane / 3) Trey Parker
+tvsc-0196 [Långkörare] Vilken tecknad serie blev 1997 den animerade serie som sänts under flest säsonger i amerikansk primetime-tv? | 0) King of the Hill / 1) Simpsons / 2) South Park / 3) Familjen Flinta
+tvsc-0197 [Sjukhuset i Seattle] Vem spelade neurokirurgen Derek Shepherd i Grey's Anatomy? | 0) Patrick Dempsey / 1) Eric Dane / 2) Jesse Williams / 3) Justin Chambers
+tvsc-0198 [Brittisk buskis] Vilken brittisk komiker hade en egen show som visades i över 140 länder mellan 1955 och 1991? | 0) Tommy Cooper / 1) Benny Hill / 2) Norman Wisdom / 3) Les Dawson
+tvsc-0199 [I maktens korridorer] Vad hette uppföljaren till Javisst, herr minister där Jim Hacker har blivit regeringschef? | 0) Yes, Prime Minister / 1) Yes, Chancellor / 2) The Thick of It / 3) No, Minister
+tvsc-0200 [Komikerparet] Vilka två komiker står bakom och medverkar i den brittiska humorserien Little Britain? | 0) Matt Lucas och David Walliams / 1) Stephen Fry och Hugh Laurie / 2) Vic Reeves och Bob Mortimer / 3) Simon Pegg och Nick Frost
+tvsc-0201 [Gula familjen] Vilken intelligenskvot har Lisa Simpson i Simpsons? | 0) 159 / 1) 120 / 2) 140 / 3) 180
+tvsc-0202 [Brittiska såpor] Vilken skådespelare har medverkat i Coronation Street ända sedan det allra första avsnittet? | 0) Michael Caine / 1) William Roache / 2) Tom Courtenay / 3) Ian McKellen
+tvsc-0203 [Ön] Vad heter organisationen som byggde de mystiska stationerna på ön i Lost? | 0) Hanso / 1) Oceanic / 2) Widmore / 3) DHARMA
+tvsc-0204 [Hawaii Fem-0] Vad heter Steve McGarretts ärkefiende, en kinesisk agent, i Hawaii Five-O? | 0) Kono / 1) Wo Fat / 2) Chin Ho / 3) Fu Manchu
+tvsc-0205 [Twin Peaks] Vem spelar den mördade Laura Palmer i Twin Peaks? | 0) Sherilyn Fenn / 1) Lara Flynn Boyle / 2) Sheryl Lee / 3) Mädchen Amick
+tvsc-0206 [Tidsherren] Vem spelade den allra första Doktorn i Doctor Who 1963? | 0) Jon Pertwee / 1) Peter Cushing / 2) Patrick Troughton / 3) William Hartnell
+tvsc-0207 [Spinoff] Vilken kollega till kommissarie Morse fick en egen spinoffserie från 2006? | 0) Max DeBryn / 1) Fred Thursday / 2) Robert Lewis / 3) Jim Strange
+tvsc-0208 [Agenter i rutan] Vem spelade äventyraren Simon Templar i den brittiska tv-serien Helgonet (The Saint) 1962–1969? | 0) Patrick McGoohan / 1) Sean Connery / 2) Patrick Macnee / 3) Roger Moore
+tvsc-0209 [Författaren och polisen] Vilket yrke har Richard Castle i tv-serien Castle? | 0) Åklagare / 1) Kriminalförfattare / 2) Rättsläkare / 3) Privatdetektiv
+tvsc-0210 [Profilerarna] Vad arbetar teamet i tv-serien Criminal Minds med? | 0) Att skydda presidenten / 1) Att utreda flygolyckor / 2) Att profilera seriemördare för FBI / 3) Att spåra hackare åt NSA
+tvsc-0211 [Polischefen] Vad är speciellt med polischefen Robert T. Ironside i tv-serien Ironside? | 0) Han sitter i rullstol / 1) Han är döv / 2) Han är blind / 3) Han har bara ett ben
+tvsc-0212 [Tidsresande poliser] Vilken artists låt har gett namn åt den brittiska polisserien Ashes to Ashes från 2008? | 0) David Bowie / 1) Queen / 2) Elton John / 3) Roxy Music
+tvsc-0213 [Hopp i tiden] Vad gör forskaren Sam Beckett i tv-serien Quantum Leap? | 0) Krymper till mikroskopisk storlek / 1) Hoppar i tiden in i andra människors kroppar / 2) Reser till parallella universum / 3) Fryses ned och vaknar i framtiden
+tvsc-0214 [Den nervöse detektiven] Vad lider detektiven Adrian Monk av i tv-serien Monk? | 0) Narkolepsi / 1) Minnesförlust / 2) Ansiktsblindhet / 3) Tvångssyndrom
+tvsc-0215 [Krigarprinsessan] Vem spelade titelrollen i Xena – krigarprinsessan? | 0) Gina Torres / 1) Renée O'Connor / 2) Kevin Sorbo / 3) Lucy Lawless
+tvsc-0216 [Utbrytarserier] Från vilken tv-serie är Xena – krigarprinsessan en spinoff? | 0) Spartacus / 1) Hercules / 2) Sinbad / 3) Conan
+tvsc-0217 [Hjältar i trikå] Vilket funktionshinder har advokaten Matt Murdock i tv-serien Daredevil? | 0) Han är förlamad / 1) Han är döv / 2) Han är blind / 3) Han är stum
+tvsc-0218 [Superhjältar i rutan] Vilka är skurkarna i den satiriska tv-serien The Boys? | 0) Robotar / 1) Korrupta superhjältar / 2) Zombier / 3) Utomjordingar
+tvsc-0219 [Amerikanska i Paris] Vem spelar marknadsföraren Emily Cooper i Emily in Paris? | 0) Anne Hathaway / 1) Kristen Stewart / 2) Lily Collins / 3) Emma Watson
+tvsc-0220 [Tonårshäxan] Vem spelar huvudrollen i tv-serien Sabrina tonårshäxan från 1990-talet? | 0) Jennifer Love Hewitt / 1) Sarah Michelle Gellar / 2) Melissa Joan Hart / 3) Alyssa Milano
+tvsc-0221 [Tonårsdrama] Vem spelar titelrollen i tv-serien Lizzie McGuire? | 0) Lindsay Lohan / 1) Selena Gomez / 2) Miley Cyrus / 3) Hilary Duff
+tvsc-0222 [Mammorna i Monterey] Vilken australisk filmstjärna spelar Celeste Wright i Big Little Lies? | 0) Naomi Watts / 1) Nicole Kidman / 2) Margot Robbie / 3) Cate Blanchett
+tvsc-0223 [Småstadspolisen] Vem spelar småstadspolisen i HBO-serien Mare of Easttown från 2021? | 0) Olivia Colman / 1) Laura Linney / 2) Kate Winslet / 3) Frances McDormand
+tvsc-0224 [Familjen Bundy] Vad heter Al Bundys fru i Våra värsta år (Married... with Children)? | 0) Roseanne / 1) Peggy / 2) Kelly / 3) Marcy
+tvsc-0225 [Webbstjärnan] Vad skapar Carly Shay tillsammans med sina vänner i tv-serien iCarly? | 0) Ett datorspel / 1) Ett rockband / 2) En skoltidning / 3) En egen webbshow
+tvsc-0226 [Egen serie] Från vilken ungdomsserie är Melrose Place en spinoff? | 0) Pang i plugget / 1) The O.C. / 2) Dawson's Creek / 3) Beverly Hills 90210
+tvsc-0227 [Avknoppningar] Från vilken såpopera är Knots Landing en spinoff? | 0) Glamour / 1) Dynastin / 2) Falcon Crest / 3) Dallas
+tvsc-0228 [Spinoff] I vilken stad utspelar sig The Vampire Diaries-spinoffen The Originals? | 0) Mystic Falls / 1) Charleston / 2) Savannah / 3) New Orleans
+tvsc-0229 [Mentalisten] Vad heter seriemördaren som Patrick Jane jagar genom The Mentalist? | 0) Red John / 1) The Joker / 2) Black Jack / 3) Mr. Blue
+tvsc-0230 [Agenter i rutan] Vad heter brottssyndikatet som agenterna kämpar mot i Mannen från UNCLE? | 0) SPECTRE / 1) KAOS / 2) HYDRA / 3) THRUSH
+tvsc-0231 [Nummer sex] I vilken by i Wales spelades kultserien The Prisoner (Fången) in? | 0) Portmadoc / 1) Portmeirion / 2) Llandudno / 3) Tenby
+tvsc-0232 [Utbrytarserier] Vilken brittisk polisserie är Ashes to Ashes från 2008 en spinoff till? | 0) A Touch of Frost / 1) The Bill / 2) Cracker / 3) Life on Mars
+tvsc-0233 [Svenska titlar] Vad hette den amerikanska deckarserien Ironside på svenska? | 0) Gatorna i San Francisco / 1) Mordkommissionen / 2) Polischefen / 3) Brottsplats: San Francisco
+tvsc-0234 [Marvels förorter] Vad heter den idylliska förortsstaden där Wanda och Vision bor i WandaVision? | 0) Westbridge / 1) Pleasantville / 2) Westview / 3) Smallville
+tvsc-0235 [Skolan i Kalifornien] Vad heter skolan där Pang i plugget (Saved by the Bell) utspelar sig? | 0) Rydell High / 1) Bayside High School / 2) West Beverly High / 3) Sunnydale High School
+tvsc-0236 [Hjältar i trikå] Vad heter Batmans unge följeslagare i 1960-talets tv-serie om Batman (Läderlappen)? | 0) Commissioner Gordon / 1) Robin / 2) Alfred / 3) Nightwing
+tvsc-0237 [Baren i Boston] Vem spelade bartendern Sam Malone i komediserien Skål (Cheers)? | 0) Ted Danson / 1) Kelsey Grammer / 2) John Ratzenberger / 3) Tom Selleck
+tvsc-0238 [Baren i Boston] Vilken skådespelare slog igenom som den naive bartendern Woody Boyd i Skål (Cheers)? | 0) Kurt Russell / 1) Woody Allen / 2) Woody Harrelson / 3) Kevin Costner
+tvsc-0239 [Scenskolan] Vad slags skola går eleverna på i tv-serien Fame från 1980-talet? | 0) En musik- och dramaskola / 1) En kockskola / 2) Ett idrottsgymnasium / 3) En militärakademi
+tvsc-0240 [Anden i flaskan] Vem spelade anden Jeannie i komediserien I Dream of Jeannie? | 0) Barbara Eden / 1) Lucille Ball / 2) Elizabeth Montgomery / 3) Mary Tyler Moore
+tvsc-0241 [Grannen Urkel] Vad heter familjen Winslows irriterande granne i komediserien Räkna med bråk (Family Matters)? | 0) Steve Urkel / 1) Kimmy Gibbler / 2) Screech Powers / 3) Carl Winslow
+tvsc-0242 [Advokatbyrån] I vilken stad utspelar sig advokatserien Suits? | 0) Boston / 1) Chicago / 2) New York / 3) Washington, D.C.
+tvsc-0243 [Djävulen i LA] Vad har Lucifer Morningstar tröttnat på att vara i tv-serien Lucifer? | 0) En polischef / 1) En ängel i himlen / 2) En vampyrkung / 3) Helvetets härskare
+tvsc-0244 [Bröderna Winchester] Vad kämpar bröderna Sam och Dean Winchester mot i tv-serien Supernatural? | 0) Övernaturliga varelser / 1) Utomjordingar / 2) Maffian / 3) Korrupta poliser
+tvsc-0245 [Om ingenting] I vilken stadsdel i New York bor Jerry och hans vänner i Seinfeld? | 0) Brooklyn / 1) Queens / 2) Manhattan / 3) Bronx
+tvsc-0246 [Dubbelliv] På vilken tv-kanal sändes tv-serien Hannah Montana? | 0) Nickelodeon / 1) MTV / 2) Cartoon Network / 3) Disney Channel
+tvsc-0247 [Scenskolan] Vilken blivande popstjärna spelade Cat Valentine i tv-serien Victorious? | 0) Dua Lipa / 1) Demi Lovato / 2) Ariana Grande / 3) Selena Gomez
+tvsc-0248 [Legosoldaterna] Vem spelade gruppens ledare John ”Hannibal” Smith i The A-Team? | 0) Dirk Benedict / 1) Dwight Schultz / 2) Robert Vaughn / 3) George Peppard
+tvsc-0249 [Gangstrar i Birmingham] Vem spelar major Chester Campbell, som ska stoppa gänget i Peaky Blinders? | 0) Sam Claflin / 1) Tom Hardy / 2) Sam Neill / 3) Adrien Brody
+tvsc-0250 [Familjen Bundy] I vilken stad bor familjen Bundy i Våra värsta år (Married... with Children)? | 0) Cleveland / 1) Chicago / 2) Detroit / 3) Milwaukee

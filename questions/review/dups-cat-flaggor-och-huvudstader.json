@@ -1,104 +1,60 @@
-[
- {
-  "keep": "geo-0240",
-  "drop": [
-   "flab-0235"
-  ],
-  "why": "Same fact: South Africa's currency is the rand (asked via currency code vs directly)."
- },
- {
-  "reword": "flab-0118",
-  "because_of": "flab-0117",
-  "note": "names Khartoum, the answer to Sudan's capital"
- },
- {
-  "reword": "flab-0250",
-  "because_of": "geo-0115",
-  "note": "names Addis Abeba, the answer to Ethiopia's capital"
- },
- {
-  "reword": "flab-0083",
-  "because_of": "flab-0082",
-  "note": "names Kuala Lumpur, the answer to Malaysia's capital"
- },
- {
-  "reword": "flab-0251",
-  "because_of": "vrl-0003",
-  "note": "names Ulan Bator, the answer to Mongolia's capital"
- },
- {
-  "reword": "flab-0257",
-  "because_of": "geo-0110",
-  "note": "names Wellington, the answer to NZ's capital"
- },
- {
-  "reword": "flab-0127",
-  "because_of": "flab-0126",
-  "note": "names Kinshasa, the answer to DR Congo's capital"
- },
- {
-  "reword": "flab-0128",
-  "because_of": "flab-0126",
-  "note": "names Kinshasa, the answer to DR Congo's capital"
- },
- {
-  "reword": "flab-0129",
-  "because_of": "flab-0128",
-  "note": "names Brazzaville, the answer to flab-0128"
- },
- {
-  "reword": "flab-0179",
-  "because_of": "flab-0175",
-  "note": "says UAE uses dirham, the answer to flab-0175"
- },
- {
-  "reword": "flaa-0216",
-  "because_of": "flaa-0131",
-  "note": "names The Star-Spangled Banner, the answer to flaa-0131"
- },
- {
-  "reword": "flaa-0109",
-  "because_of": "flaa-0254",
-  "note": "says Switzerland's flag is square, the answer to flaa-0254"
- },
- {
-  "reword": "flab-0162",
-  "because_of": "flab-0161",
-  "note": "names renminbi, the answer to China's currency"
- },
- {
-  "reword": "flab-0190",
-  "because_of": "geo-0240",
-  "note": "names rand, the answer to South Africa's currency"
- },
- {
-  "reword": "flab-0170",
-  "because_of": "geo-0239",
-  "note": "mentions the Indian rupee, the answer to India's currency"
- },
- {
-  "reword": "flab-0252",
-  "because_of": "flab-0068",
-  "note": "says the star is seven-pointed, the answer to flab-0068"
- },
- {
-  "reword": "flab-0202",
-  "because_of": "flab-0069",
-  "note": "says the stars are red with white edges, the answer to flab-0069"
- },
- {
-  "reword": "flaa-0134",
-  "because_of": "geo-0235",
-  "note": "says the eagle, the answer to the Mexican flag bird"
- },
- {
-  "reword": "flaa-0121",
-  "because_of": "geo-0097",
-  "note": "names Dannebrog, the answer to geo-0097"
- },
- {
-  "reword": "flab-0189",
-  "because_of": "flab-0055",
-  "note": "says the name means rain, the answer to flab-0055"
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "flac-0099",
+   "because_of": "geo-0002",
+   "note": "säger att Ottawa är Kanadas huvudstad"
+  },
+  {
+   "reword": "flac-0100",
+   "because_of": "geo-0002",
+   "note": "säger att Ottawa blev Kanadas huvudstad"
+  },
+  {
+   "reword": "flac-0140",
+   "because_of": "geo-0113",
+   "note": "säger att Islamabad ersatte Rawalpindi som Pakistans huvudstad"
+  },
+  {
+   "reword": "flac-0143",
+   "because_of": "flaa-0251",
+   "note": "'Portugals huvudstad ... innan Lissabon'"
+  },
+  {
+   "reword": "flac-0157",
+   "because_of": "flaa-0048",
+   "note": "säger att Managua blev Nicaraguas huvudstad"
+  },
+  {
+   "reword": "flac-0248",
+   "because_of": "flaa-0253",
+   "note": "'huvudstaden Wien' om Österrike"
+  },
+  {
+   "reword": "flac-0240",
+   "because_of": "geo-0028",
+   "note": "'förbundsstaden Bern'"
+  },
+  {
+   "reword": "flac-0129",
+   "because_of": "flac-0241",
+   "note": "säger att Schweiz har kantoner"
+  },
+  {
+   "reword": "flac-0132",
+   "because_of": "flac-0241",
+   "note": "säger att Schweiz har kantoner"
+  },
+  {
+   "reword": "flad-0187",
+   "because_of": "flaa-0184",
+   "note": "'innan finska marken tog över'"
+  },
+  {
+   "reword": "flad-0168",
+   "because_of": "flaa-0184",
+   "note": "'den finska marken'"
+  }
+ ]
+}

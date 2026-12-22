@@ -1,0 +1,250 @@
+matd-0001 [I stekpannan] Vad betyder det franska ordet sauté, som gett namn åt att sautera, bokstavligen? | 0) Heta / 1) Hoppade / 2) Smälta / 3) Gyllene
+matd-0002 [Rökeriet] Vid ungefär vilken temperatur sker kallrökning? | 0) Omkring 70 °C / 1) Över 150 °C / 2) 30 °C eller kallare / 3) Omkring 100 °C
+matd-0003 [Kinesiska köket] Under vilken dynasti kom tekniken att snabbsteka små bitar i kupad panna till Kina från Centralasien? | 0) Tangdynastin / 1) Mingdynastin / 2) Handynastin / 3) Qingdynastin
+matd-0004 [Köksord] Vad kallas det att steka en råvara på hög värme utan fett, i panna eller på galler? | 0) Pochera / 1) Halstra / 2) Glasera / 3) Bräsera
+matd-0005 [Köksmyter] Vilket påstående om att bryna kött stämmer? | 0) Köttet tappar ingen vätska alls / 1) Porerna försluts och saften stannar kvar / 2) Köttet suger upp stekfettet / 3) Köttet tappar mer vätska än vid kokning
+matd-0006 [Grönsaksbasen] Vad kallas den franska grönsaksbasen mirepoix i det italienska köket? | 0) Gremolata / 1) Caponata / 2) Peperonata / 3) Soffritto
+matd-0007 [Italienska kryddor] Vad ingår i den italienska kryddblandningen gremolata, förutom persilja och vitlök? | 0) Riven parmesan / 1) Pinjenötter / 2) Kapris / 3) Citronskal
+matd-0008 [På köksfranska] Vad betyder beurre noisette, det franska namnet på brynt smör, ordagrant? | 0) Valnötssmör / 1) Mandelsmör / 2) Kastanjesmör / 3) Hasselnötssmör
+matd-0009 [På köksfranska] Vad betyder det franska ordet roux, som används om en sorts redning? | 0) Sammetslen / 1) Rödbrun / 2) Gyllene / 3) Tjock
+matd-0010 [På köksfranska] Vad kallas buljong på köksfranska? | 0) Coulis / 1) Fond / 2) Roux / 3) Jus
+matd-0011 [I köksbrigaden] Vad kallas en kock som har specialiserat sig på såser? | 0) Garde-manger / 1) Pâtissier / 2) Rôtisseur / 3) Saucier
+matd-0012 [Franska såser] Hur många varma grundsåser har det klassiska franska köket? | 0) Sju / 1) Fyra / 2) Fem / 3) Tre
+matd-0013 [Såsens historia] Efter vilken kung hade restaurangen fått sitt namn där bearnaisesåsen skapades år 1836? | 0) Henrik IV / 1) Ludvig XIV / 2) Ludvig XVI / 3) Frans I
+matd-0014 [Franska såser] Vad kallas en bearnaisesås som har smaksatts med tomatpuré? | 0) Choronsås / 1) Foyotsås / 2) Mornaysås / 3) Hollandaisesås
+matd-0015 [Örtagården] Vilken ört ingår vanligtvis i fines herbes tillsammans med persilja, gräslök och dragon? | 0) Koriander / 1) Körvel / 2) Basilika / 3) Rosmarin
+matd-0016 [Kryddhyllan] Vilken blomma ingår i den franska kryddblandningen herbes de Provence? | 0) Fläder / 1) Kamomill / 2) Lavendel / 3) Ringblomma
+matd-0017 [Grillkväll] Vad skiljer barbecue från vanlig grillning? | 0) Indirekt värme under längre tid / 1) Maten tillagas utan rök / 2) Maten kokas först i vatten / 3) Högre värme under kortare tid
+matd-0018 [Grillkväll] Vad kallas kryddblandningen som man gnider in köttet med före barbecue? | 0) Glaze / 1) Brine / 2) Mop / 3) Rub
+matd-0019 [Japanska köket] Vad betyder teppan i den japanska matlagningsformen teppanyaki? | 0) Järnplatta / 1) Stengrill / 2) Grillspett / 3) Träkol
+matd-0020 [Franska såser] Vad betyder namnet på den bruna franska grundsåsen espagnole? | 0) Kunglig / 1) Spansk / 2) Kraftfull / 3) Mörk
+matd-0021 [Kryddsmöret] I vilken stad låg restaurangen Café de Paris, som gav namn åt det kända kryddsmöret? | 0) Genève / 1) Lyon / 2) Bryssel / 3) Paris
+matd-0022 [Indiska köket] Vilken frukt är vanligast i en typisk chutney? | 0) Ananas / 1) Mango / 2) Papaya / 3) Banan
+matd-0023 [Vid spisen] Vad kallas det att koka något på svag värme så att vattnet bara bubblar lite grann? | 0) Blanchering / 1) Reducering / 2) Sjudning / 3) Gratinering
+matd-0024 [Vid spisen] Vid ungefär vilken temperatur håller man vanligen oljan när man friterar? | 0) 100 °C / 1) 250 °C / 2) 130 °C / 3) 180 °C
+matd-0025 [Köksord] Vad betyder det latinska ordet panis, som ordet panering ytterst kommer från? | 0) Skal / 1) Bröd / 2) Ägg / 3) Mjöl
+matd-0026 [Vid spisen] I vilken ordning vänds något som ska dubbelpaneras? | 0) Mjöl, ägg, ströbröd / 1) Ströbröd, ägg, mjöl / 2) Ägg, mjöl, ströbröd / 3) Ägg, ströbröd, mjöl
+matd-0027 [Husmanskost] Vad gör man med kött eller fisk när man rimmar det? | 0) Kokar det i fett / 1) Saltar det / 2) Torkar det / 3) Röker det
+matd-0028 [Vid spisen] Vad används ett vattenbad ofta till i köket? | 0) Att koka pasta / 1) Att steka kött / 2) Att smälta choklad / 3) Att frysa glass
+matd-0029 [I köksbrigaden] Vad kallas på franska den kock som tillagar kalla rätter, på svenska kallskänka? | 0) Pâtissier / 1) Entremetier / 2) Rôtisseur / 3) Garde-manger
+matd-0030 [Efter maten] Vad kallas en dryck som dricks efter måltiden för att underlätta matsmältningen? | 0) Entremets / 1) Digestif / 2) Aperitif / 3) Amuse-bouche
+matd-0031 [Före maten] Vad betyder latinets aperire, som ordet aperitif kan härledas till? | 0) Att smaka / 1) Att dricka / 2) Att öppna / 3) Att hungra
+matd-0032 [Mitt i middagen] Vilken spritdryck är vanligast i ett normandiskt hål, en paus mitt i en lång måltid? | 0) Calvados / 1) Cognac / 2) Armagnac / 3) Pastis
+matd-0033 [Krogkultur] I vilket land började ordet gastropub användas på 1990-talet? | 0) USA / 1) England / 2) Irland / 3) Australien
+matd-0034 [Helgmåltiden] Vilket år användes ordet brunch första gången, i en engelsk tidning? | 0) 1925 / 1) 1955 / 2) 1855 / 3) 1895
+matd-0035 [På köksfranska] Vad betyder det franska verbet concasser, som gett namn åt tomatconcassé? | 0) Skala / 1) Koka / 2) Pressa / 3) Krossa
+matd-0036 [Långsam mat] Vem grundade den internationella rörelsen Slow Food i Italien år 1986? | 0) Massimo Bottura / 1) Gualtiero Marchesi / 2) Carlo Petrini / 3) Pellegrino Artusi
+matd-0037 [Långsam mat] I vilken italiensk stad har matrörelsen Slow Food sitt säte? | 0) Bra / 1) Modena / 2) Parma / 3) Bologna
+matd-0038 [Franska köket] Vilka två skribenter lanserade på 1960-talet på nytt begreppet nouvelle cuisine? | 0) Paul Bocuse och Michel Guérard / 1) Jean och Pierre Troisgros / 2) André och Édouard Michelin / 3) Henri Gault och Christian Millau
+matd-0039 [Matälskare] Vad kallas en matälskare för vilken mängden mat oftast är det centrala, till skillnad från en gourmet? | 0) Gourmand / 1) Konnässör / 2) Restauratör / 3) Sommelier
+matd-0040 [Italiensk middag] Vad kallas den första varmrätten i en klassisk italiensk middag, ofta pasta eller risotto? | 0) Contorno / 1) Antipasto / 2) Secondo piatto / 3) Primo piatto
+matd-0041 [Italiensk middag] Vad betyder ammazzacaffè, ett italienskt smeknamn på en digestivo efter maten? | 0) Kaffemördare / 1) Kaffets vän / 2) Kaffets bror / 3) Kaffets kung
+matd-0042 [Italienska matställen] Vad betyder den italienska restaurangbeteckningen tavola calda bokstavligen? | 0) Kallt bord / 1) Familjebord / 2) Hett bord / 3) Långbord
+matd-0043 [Japanska köket] Ur vilken japansk tradition har de eleganta kaisekimåltiderna sitt ursprung? | 0) Sumobrottningen / 1) Teceremonin / 2) Kabukiteatern / 3) Samurajernas fältkök
+matd-0044 [På japanska] Vilket japanskt ord betyder japansk matlagning? | 0) Wagashi / 1) Wakame / 2) Washoku / 3) Wasabi
+matd-0045 [Kökets ordning] Vilken kock skapade köksorganisationen brigade de cuisine, med en hierarki av avdelningar? | 0) Paul Bocuse / 1) Auguste Escoffier / 2) Fernand Point / 3) Marie-Antoine Carême
+matd-0046 [Vid bordet] Vad innebär servering à la russe, på ryskt vis? | 0) Alla rätter ställs fram samtidigt / 1) Maten serveras på spett / 2) Gästerna hämtar maten själva / 3) Rätterna serveras en i taget
+matd-0047 [Efterrätten] Vad kallas efterrätten med vaniljglass, inkokt päron och chokladsås? | 0) Crêpes Suzette / 1) Pêche Melba / 2) Coupe Danemark / 3) Päron Belle Hélène
+matd-0048 [Köksredskap] Vad betydde latinets mortarium, som ordet mortel ytterst kommer från? | 0) Stenkvarn / 1) Kryddskål / 2) Apotekarkärl / 3) Spann för murbruk
+matd-0049 [Köksredskap] Vad maldes framför allt på den flata mesoamerikanska malstenen metate? | 0) Salt / 1) Kaffe / 2) Majs / 3) Vete
+matd-0050 [I kaffekoppen] Vad kallas det fasta skummet som täcker en nybryggd espresso? | 0) Schiuma / 1) Crema / 2) Spuma / 3) Panna
+matd-0051 [Italienskt kaffe] Vad serveras i en caffè romano tillsammans med espresson? | 0) Citronskal / 1) Kanel / 2) Apelsinskal / 3) Kardemumma
+matd-0052 [På kaféet] Vad blandas med espresso och ångad mjölk i lika delar i en caffè mocha? | 0) Vaniljglass / 1) Varm choklad / 2) Karamellsirap / 3) Kondenserad mjölk
+matd-0053 [På kaféet] Hur stor del av en klassisk caffè latte är espresso? | 0) En tredjedel / 1) En fjärdedel / 2) Hälften / 3) Tre fjärdedelar
+matd-0054 [På kaféet] Vad kallas en espressomugg med enbart ångad mjölk, ofta pudrad med choklad? | 0) Babycino / 1) Cortadito / 2) Lattino / 3) Bambino
+matd-0055 [På franska] Vad betyder café au lait? | 0) Kaffe med socker / 1) Kaffe med mjölk / 2) Kaffe på maten / 3) Kaffe med grädde
+matd-0056 [Svensk kaffehistoria] Vilka låg bakom 1980-talets kampanj som lanserade café au lait över stora delar av Sverige? | 0) Mjölkproducenterna / 1) Sockerbolaget / 2) Kafferosterierna / 3) Konditorierna
+matd-0057 [Kaffehusen] I vilken stad var kaffehuset Café Central en mötesplats för bland andra Trotskij och Theodor Herzl? | 0) Prag / 1) Wien / 2) Budapest / 3) Berlin
+matd-0058 [Turkiskt kaffe] Vad betyder det turkiska ordet för frukost, kahvaltı, ordagrant? | 0) Med kaffe / 1) Kaffetid / 2) Efter kaffet / 3) Före kaffet
+matd-0059 [Grekiskt kaffe] Vilken sorts kaffe görs den grekiska iskaffedrycken frappé på? | 0) Kokkaffe / 1) Espresso / 2) Kallbryggt kaffe / 3) Pulverkaffe
+matd-0060 [Kaffebusken] Vilken kaffeart står för ungefär tre fjärdedelar av världens kaffeproduktion? | 0) Excelsa / 1) Liberica / 2) Robusta / 3) Arabica
+matd-0061 [Kaffebusken] Hur många kaffebönor finns normalt i varje bär på en kaffebuske? | 0) Två / 1) Tolv / 2) En / 3) Fyra
+matd-0062 [Kaffebusken] Vad kallas kaffebönor där bara ett runt frö har utvecklats i bäret? | 0) Pärlkaffe / 1) Javakaffe / 2) Kongokaffe / 3) Bergskaffe
+matd-0063 [Kaffeceremonin] Vad heter kokkärlet av lera som används i den etiopiska kaffeceremonin? | 0) Jebena / 1) Cezve / 2) Tagine / 3) Dallah
+matd-0064 [Pulverkaffe] Vilken japansk forskare i Chicago hör till pionjärerna bakom snabbkaffet omkring 1901? | 0) Momofuku Ando / 1) Satori Kato / 2) Kikunae Ikeda / 3) Jokichi Takamine
+matd-0065 [Kaffehusen] I vilken stad vet man att två kaffehus öppnade år 1554? | 0) Venedig / 1) Konstantinopel / 2) Damaskus / 3) Kairo
+matd-0066 [Kaffehusen] Vilket kafé i Paris från 1686 hör till Europas äldsta som fortfarande är i drift? | 0) Café de la Paix / 1) Café Procope / 2) Café de Flore / 3) Les Deux Magots
+matd-0067 [Svensk kaffehistoria] Hur tillagades kaffe vanligast i Sverige innan bryggning tog över? | 0) Det löstes som pulver / 1) Det filtrerades i tygpåse / 2) Det pressades / 3) Det kokades
+matd-0068 [Kaffeländer] Vilket lands invånare var enligt uppgifter från 2011 mest kaffedrickande i världen? | 0) Italien / 1) Sverige / 2) Nederländerna / 3) Finland
+matd-0069 [Kaffeländer] Vilket asiatiskt land var världens näst största kaffeproducent år 2020? | 0) Laos / 1) Indien / 2) Indonesien / 3) Vietnam
+matd-0070 [Grönt te] Hur hindras tebladen från att oxidera när grönt te görs på traditionellt japanskt vis? | 0) Bladen rostas i panna / 1) Bladen jäses / 2) Bladen soltorkas / 3) Bladen ångas
+matd-0071 [Kinesiskt te] Vilket grönt te från Hangzhou är känt under det engelska namnet Dragon Well? | 0) Longjing / 1) Pu'er / 2) Lapsang souchong / 3) Tieguanyin
+matd-0072 [Vitt te] Vad ger vitt te dess vita utseende? | 0) Bladen bleks i solen / 1) Mjölk tillsätts vid torkningen / 2) Bladen doppas i kalk / 3) Silverfärgat hår på knopparna
+matd-0073 [Kinesiskt te] Vilken färg har oolong på den kinesiska färgskalan för teer? | 0) Blå / 1) Svart / 2) Röd / 3) Gul
+matd-0074 [Kinesiskt te] I vilken kinesisk provins ligger staden Pu'er, som gett namn åt ett berömt te? | 0) Yunnan / 1) Guangdong / 2) Fujian / 3) Zhejiang
+matd-0075 [Japanskt te] Vilket te är det överlägset populäraste i Japan? | 0) Hōjicha / 1) Matcha / 2) Sencha / 3) Gyokuro
+matd-0076 [Japanskt te] Vad är speciellt med odlingen av det fina japanska teet gyokuro? | 0) Buskarna vattnas med risvin / 1) Bladen fryses direkt / 2) Buskarna skuggas före skörden / 3) Bladen plockas på natten
+matd-0077 [Japanskt te] Vad skiljer det japanska teet hōjicha från vanligt grönt te? | 0) Det är rökt / 1) Det är jäst / 2) Det är frystorkat / 3) Det är rostat
+matd-0078 [Teceremonin] Vem gav den japanska teceremonin den form som praktiseras i dag? | 0) Miyamoto Musashi / 1) Matsuo Bashō / 2) Sen no Rikyu / 3) Katsushika Hokusai
+matd-0079 [Teceremonin] Varför är ingången till det japanska tehuset ofta låg? | 0) Gästerna ska böja huvudet i ödmjukhet / 1) Taket ska likna ett berg / 2) Värmen ska stanna inne / 3) Tehusen byggdes för barn
+matd-0080 [Kinesiskt te] Vad kännetecknar kinesiskt gongfu-te jämfört med västerländsk tebryggning? | 0) Mer te och kortare dragtid / 1) Teet kokas i mjölk / 2) Mindre te och längre dragtid / 3) Teet bryggs bara en gång
+matd-0081 [Teländer] Vilket afrikanskt land hör till världens största teproducenter? | 0) Kenya / 1) Nigeria / 2) Marocko / 3) Ghana
+matd-0082 [Teländer] I vilken bergskedja odlas det indiska teet darjeeling? | 0) Himalaya / 1) Västra Ghats / 2) Altai / 3) Hindukush
+matd-0083 [Teländer] Vilken indisk delstat har gett namn åt den tesort som står för den största producerade volymen te? | 0) Goa / 1) Punjab / 2) Assam / 3) Kerala
+matd-0084 [Te i världen] Vad betyder namnet på den skummiga malaysiska tedrycken teh tarik? | 0) Gatans te / 1) Sött te / 2) Draget te / 3) Kallt te
+matd-0085 [Te i världen] Vad heter metallröret med filter som man dricker yerba mate genom? | 0) Bombilla / 1) Calabaza / 2) Cuia / 3) Tereré
+matd-0086 [Tehistoria] Vad heter världens äldsta bok om te, skriven av Lu Yu på 700-talet? | 0) Yijing / 1) Chajing / 2) Shijing / 3) Daodejing
+matd-0087 [Tekannan] Vad är en japansk tetsubin gjord av? | 0) Brons / 1) Lera / 2) Porslin / 3) Gjutjärn
+matd-0088 [Tekannan] Vad är den kinesiska staden Yixing känd för att tillverka? | 0) Wokpannor / 1) Ätpinnar / 2) Pappersdrakar / 3) Tekannor
+matd-0089 [Kinesiskt te] Vad heter det gröna teet gunpowder på kinesiska, i översättning? | 0) Molnte / 1) Pärlte / 2) Krutte / 3) Drakte
+matd-0090 [Te i Sverige] Vilken svensk vetenskapsman försökte utan framgång införa teodling i Sverige? | 0) Jöns Jacob Berzelius / 1) Anders Celsius / 2) Carl von Linné / 3) Olof Rudbeck d.ä.
+matd-0091 [Teets ord] Från vilken kinesisk hamnstad fick holländarna ordet för te, som sedan nådde svenskan? | 0) Macao / 1) Xiamen / 2) Shanghai / 3) Kanton
+matd-0092 [Japanskt te] Vad använder man oftast för att blanda matchapulver med vatten? | 0) En bambuvisp / 1) En träsked / 2) En tesil / 3) En mortel
+matd-0093 [Bubbel] Från vilket land kommer det mousserande vinet prosecco? | 0) Italien / 1) Frankrike / 2) Portugal / 3) Spanien
+matd-0094 [Bubbel] Vad kallas mousserande vin från Tyskland? | 0) Cava / 1) Crémant / 2) Spumante / 3) Sekt
+matd-0095 [Vindruvor] Vad heter sedan 2009 den vindruva som tidigare kallades prosecco? | 0) Glera / 1) Garganega / 2) Trebbiano / 3) Malvasia
+matd-0096 [Ungerskt vin] Vad sägs ha fördröjt skörden 1631 så att tokajvinet blev ädelrötat? | 0) Ett osmanskt infall / 1) Ett vulkanutbrott / 2) En översvämning / 3) En storbrand
+matd-0097 [Vindruvor] Vilken grön druva är Tysklands mest spridda? | 0) Riesling / 1) Grüner veltliner / 2) Chardonnay / 3) Sauvignon blanc
+matd-0098 [Toskanska viner] Vilket djur är kännetecknet på flaskhalsen hos viner från Chianti Classico? | 0) En varg / 1) En svart tupp / 2) Ett vildsvin / 3) Ett lejon
+matd-0099 [Toskanska viner] Vilken druva är den huvudsakliga i chiantiviner? | 0) Nebbiolo / 1) Barbera / 2) Sangiovese / 3) Primitivo
+matd-0100 [Vindruvor] Vilken romersk gud har enligt namnets betydelse lånat sitt blod åt druvan sangiovese? | 0) Jupiter / 1) Bacchus / 2) Neptunus / 3) Mars
+matd-0101 [Italienska viner] I vilken italiensk region görs vinet barolo? | 0) Veneto / 1) Toscana / 2) Sicilien / 3) Piemonte
+matd-0102 [Vindruvor] Vilket väderfenomen tros den italienska druvan nebbiolo vara uppkallad efter? | 0) Dimma / 1) Hagel / 2) Åska / 3) Frost
+matd-0103 [Italienska viner] Vad är speciellt med druvorna som amaronevin görs på? | 0) De har torkats / 1) De har frusit / 2) De plockas omogna / 3) De har rökts
+matd-0104 [Portugisiska viner] Vad betyder namnet på det portugisiska vinet vinho verde? | 0) Lätt vin / 1) Nytt vin / 2) Grönt vin / 3) Sant vin
+matd-0105 [På vingården] Vilket land står för omkring tre fjärdedelar av världens malbecviner? | 0) Frankrike / 1) Chile / 2) Argentina / 3) Australien
+matd-0106 [Druvor i världen] Vilken druva räknas som Sydafrikas nationaldruva? | 0) Malbec / 1) Tempranillo / 2) Pinotage / 3) Zinfandel
+matd-0107 [På vingården] Vad heter den kaliforniska druvan zinfandel i Apulien i Italien? | 0) Primitivo / 1) Sangiovese / 2) Montepulciano / 3) Barbera
+matd-0108 [Druvor i världen] Under vilket namn är druvan syrah känd i Australien? | 0) Grenache / 1) Carignan / 2) Shiraz / 3) Merlot
+matd-0109 [Dessertvin] Vid ungefär vilken temperatur eller kallare skördas druvorna till isvin? | 0) −25 °C / 1) −7 °C / 2) 0 °C / 3) −15 °C
+matd-0110 [Dessertvin] Vad kallas det när gråmögelsvampen gör nytta genom att angripa vindruvor till söta viner? | 0) Ädelmögel / 1) Ädelröta / 2) Mjöldagg / 3) Druvrost
+matd-0111 [Bubbel] Vad var Pierre Pérignon, som gett namn åt champagnen Dom Pérignon? | 0) Hovkock i Versailles / 1) Vinhandlare i Reims / 2) Apotekare / 3) Benediktinmunk
+matd-0112 [Bubbel] Vad betyder veuve i champagnemärket Veuve Clicquot? | 0) Jungfru / 1) Änka / 2) Hertiginna / 3) Syster
+matd-0113 [I vinglaset] Vad innebär det att dekantera ett vin? | 0) Hälla av det från bottensatsen / 1) Tillsätta socker före jäsning / 2) Kyla det snabbt i isbad / 3) Blanda två årgångar
+matd-0114 [På vingården] Vilken druva är den viktigaste i röda bourgogneviner? | 0) Cabernet sauvignon / 1) Merlot / 2) Syrah / 3) Pinot noir
+matd-0115 [Druvor i världen] Vilken fågel tros druvan merlot vara uppkallad efter? | 0) Korpen / 1) Koltrasten / 2) Näktergalen / 3) Duvan
+matd-0116 [På vingården] Vad betyder gewürz i druvnamnet gewürztraminer? | 0) Krydda / 1) Vinter / 2) Ros / 3) Guld
+matd-0117 [Druvor i världen] Vilket lands mest odlade druva är grüner veltliner? | 0) Ungerns / 1) Österrikes / 2) Italiens / 3) Tysklands
+matd-0118 [Spanska viner] Vilken druva är huvuddruvan i det spanska vindistriktet Rioja? | 0) Tempranillo / 1) Nebbiolo / 2) Malbec / 3) Garnacha
+matd-0119 [Rosa i glaset] Hur får ett rosévin oftast sin färg? | 0) Vinet lagras på körsbärsträ / 1) Rött och vitt vin blandas / 2) Rosenblad tillsätts / 3) Blå druvors skal får ligga med en tid
+matd-0120 [Bittert] I vilken stad hade Gaspare Campari det kafé där aperitifen Campari föddes? | 0) Rom / 1) Turin / 2) Milano / 3) Venedig
+matd-0121 [Bittert] Vilken växt har gett vermouth dess namn? | 0) Enbär / 1) Kamomill / 2) Malört / 3) Humle
+matd-0122 [Ölkunskap] Vilket sädesslag ingår i en weissbier utöver korn? | 0) Majs / 1) Vete / 2) Havre / 3) Råg
+matd-0123 [Ölkunskap] I vilken tysk stad bryggs främst den mörka överjästa ölsorten altbier? | 0) München / 1) Düsseldorf / 2) Köln / 3) Dresden
+matd-0124 [Belgiskt öl] Vad får det belgiska ölet kriek jäsa en andra gång med? | 0) Körsbär / 1) Äpple / 2) Hallon / 3) Plommon
+matd-0125 [Belgiskt öl] Vilka måste brygga ett öl för att det ska få kallas trappistöl? | 0) Adelsmän / 1) Munkar / 2) Studenter / 3) Bönder
+matd-0126 [Finländsk dryck] Vad smaksätts det finländska ölet sahti traditionellt med? | 0) Tallkåda / 1) Lingon / 2) Enbär / 3) Honung
+matd-0127 [Ölkunskap] Vilken krydda är vanlig i det tyska veteölet gose, förutom salt? | 0) Saffran / 1) Lakrits / 2) Koriander / 3) Kanel
+matd-0128 [Ölkunskap] Vad blandas Berliner Weisse ofta med, så att ölet blir rött eller grönt? | 0) Likör / 1) Vin / 2) Saft / 3) Te
+matd-0129 [Ölkunskap] För transport till vilket land togs ölsorten IPA fram på 1700-talet? | 0) Irland / 1) Island / 2) Indien / 3) Indonesien
+matd-0130 [I ölhallen] Vad är det som ger ölsorten stout dess nästan svarta färg? | 0) Bränt socker / 1) Rostad malt / 2) Lakritsrot / 3) Mörk humle
+matd-0131 [I bryggeriet] Vad är malt? | 0) Mald humle / 1) Jäst som har rostats / 2) Säd som har fått gro och torkats / 3) Socker kokat på betor
+matd-0132 [I bryggeriet] Till vilken växtfamilj hör humle? | 0) Hampväxter / 1) Nässelväxter / 2) Gräs / 3) Korgblommiga
+matd-0133 [Törstsläckare] Vad betyder radler, den tyska blandningen av öl och läsk, på svenska? | 0) Vandrare / 1) Simmare / 2) Cyklist / 3) Bergsklättrare
+matd-0134 [I bryggeriet] Vad är barley wine? | 0) Ett fruktvin / 1) Ett kornbrännvin / 2) Ett starköl / 3) En alkoholfri maltdryck
+matd-0135 [I ölhallen] I vilken stad ska pilsner ha bryggts för första gången i Sverige, år 1871? | 0) Falkenberg / 1) Borås / 2) Göteborg / 3) Norrköping
+matd-0136 [Bubbel] Vilken av champagnens tre vanliga druvor är grön? | 0) Pinot noir / 1) Chardonnay / 2) Sauvignon blanc / 3) Pinot meunier
+matd-0137 [Mousserande] Var sker den andra jäsningen när champagne görs? | 0) I druvpressen / 1) I ekfat / 2) I flaskan / 3) I ståltank
+matd-0138 [Mousserande] Vad kallas det höga, smala champagneglaset som lanserades på 1950-talet? | 0) Snifter / 1) Coupe / 2) Flûte / 3) Tumbler
+matd-0139 [I vinkällaren] Vad kallas metoden där sherry blandas av viner av olika ålder i staplade tunnor? | 0) Solera / 1) Cuvée / 2) Passito / 3) Riserva
+matd-0140 [I vinkällaren] Hur får portvin sin söta smak? | 0) Honung rörs ner i fatet / 1) Druvsprit avbryter jäsningen / 2) Druvorna fryses / 3) Rörsocker tillsätts
+matd-0141 [Vinets fiender] Vilken skadeinsekt från USA förstörde större delen av Europas vinodlingar på 1800-talet? | 0) Vinlusen / 1) Druvflugan / 2) Vingårdsgräshoppan / 3) Koloradoskalbaggen
+matd-0142 [Dra ur korken] Vilket land producerar mest kork i världen? | 0) Portugal / 1) Turkiet / 2) Italien / 3) Grekland
+matd-0143 [Flaskpost] Vad kallas den korta, tjocka vinflaska klädd i bast som traditionellt använts för chianti? | 0) Magnum / 1) Damejeanne / 2) Fiasco / 3) Karaff
+matd-0144 [Sydamerika i glaset] Vilka två länder gör båda anspråk på att vara spritdrycken piscos ursprungsland? | 0) Bolivia och Paraguay / 1) Colombia och Ecuador / 2) Argentina och Uruguay / 3) Peru och Chile
+matd-0145 [Mexiko i glaset] Vad är mezcal ett samlingsnamn för? | 0) Sprit gjord på kaktus / 1) Öl bryggt på majs / 2) Likör på kakaobönor / 3) Sprit gjord på agave
+matd-0146 [I cocktailglaset] Vilka tre drycker blandas i lika delar i en negroni? | 0) Whiskey, röd vermouth och bitter / 1) Vodka, vit vermouth och Aperol / 2) Gin, röd vermouth och Campari / 3) Rom, sherry och Campari
+matd-0147 [Koreansk dryck] Vilken råvara görs den koreanska spriten soju traditionellt av? | 0) Hirs / 1) Majs / 2) Ris / 3) Plommon
+matd-0148 [Utan promille] Vad kallas en alkoholfri cocktail, med ett engelskt teleskopord? | 0) Mocktail / 1) Softail / 2) Nocktail / 3) Drytail
+matd-0149 [Stjärnkockar] I vilket land blev den franskfödde stjärnkocken Alain Ducasse medborgare 2008? | 0) Schweiz / 1) Belgien / 2) USA / 3) Monaco
+matd-0150 [Kockar på film] Vilken skådespelare spelar tv-kocken Julia Child i filmen Julie & Julia från 2009? | 0) Helen Mirren / 1) Glenn Close / 2) Meryl Streep / 3) Kathy Bates
+matd-0151 [Kockars förflutna] För vilken organisation, en föregångare till CIA, arbetade Julia Child under andra världskriget? | 0) FBI / 1) NSA / 2) OSS / 3) MI6
+matd-0152 [Stjärnkockar] Vad arbetade Ferran Adrià med på Ibiza innan han kom till El Bulli? | 0) Fiskare / 1) Diskare / 2) Badvakt / 3) Hovmästare
+matd-0153 [Kockar i tv] Vilken amerikansk kock reste världen runt i tv-serien No Reservations? | 0) Bobby Flay / 1) Emeril Lagasse / 2) Anthony Bourdain / 3) Guy Fieri
+matd-0154 [Berömda krogar] I vilken stil fick Parisrestaurangen Maxim's sin kända inredning år 1899? | 0) Nyklassicism / 1) Rokoko / 2) Art déco / 3) Art nouveau
+matd-0155 [Berömda krogar] I vilken stad ligger Sobrino de Botín, en restaurang från 1725? | 0) Madrid / 1) Lissabon / 2) Sevilla / 3) Barcelona
+matd-0156 [Berömda krogar] Vilken konstnär ska enligt historien ha arbetat på restaurangen Sobrino de Botín som ung? | 0) Diego Velázquez / 1) Francisco Goya / 2) El Greco / 3) Pablo Picasso
+matd-0157 [Krogens historia] Vilken historisk händelse gjorde många adelskockar arbetslösa och bidrog till den moderna restaurangen? | 0) Franska revolutionen / 1) Första världskriget / 2) Digerdöden / 3) Trettioåriga kriget
+matd-0158 [Krogens historia] Vad hette Antoine de Beauvilliers restaurang i Paris från 1782, som var uppkallad efter en annan huvudstad? | 0) La Table de Madrid / 1) La Grande Taverne de Londres / 2) Le Grand Café de Rome / 3) Le Petit Vienne
+matd-0159 [Krogens historia] Från vilket land kom idén med automatrestauranger, där gästen stoppade mynt i väggen? | 0) USA / 1) Tyskland / 2) Nederländerna / 3) Schweiz
+matd-0160 [Lån från öster] Från vilket språk har ordet bistro möjligen sitt ursprung, innan det kom till franskan? | 0) Turkiska / 1) Arabiska / 2) Ryska / 3) Italienska
+matd-0161 [Italienska matställen] Vad är en agriturismo i Italien? | 0) Ett vinmuseum / 1) Ett självplock av oliver / 2) En matmarknad / 3) En bondgård med mat och husrum
+matd-0162 [Italienska matställen] Vad säljs i en italiensk paninoteca? | 0) Smörgåsar / 1) Vin / 2) Färsk pasta / 3) Glass
+matd-0163 [Sen kväll] Vad kallas en måltid som serveras klockan 20 eller senare? | 0) Supé / 1) Dejeuner / 2) Brunch / 3) Kollation
+matd-0164 [Finkrogen] Vad betyder det franska ordet haute i haute cuisine? | 0) Het / 1) Fin / 2) Gammal / 3) Hög
+matd-0165 [I köksbrigaden] Vad kallas den kock som leder ett restaurangkök? | 0) Köksmästare / 1) Hovmästare / 2) Källarmästare / 3) Sommelier
+matd-0166 [Mat på hjul] Vilket ord rekommenderas på svenska som alternativ till foodtruck? | 0) Matbil / 1) Lunchvagn / 2) Rullkrog / 3) Kökskärra
+matd-0167 [Utflyktsmat] Från vilket språk kommer ordet picknick? | 0) Engelska / 1) Holländska / 2) Tyska / 3) Franska
+matd-0168 [Mellan brödskivorna] Vad sägs den 4:e earlen av Sandwich ha gjort medan han åt sin berömda smörgås? | 0) Fiskat / 1) Ridit / 2) Skrivit brev / 3) Spelat kort
+matd-0169 [Mellan brödskivorna] Hur många rostade brödskivor brukar en club sandwich innehålla? | 0) Två / 1) Tre / 2) Fem / 3) Fyra
+matd-0170 [Mellan brödskivorna] Vilken inlagd grönsak hör till en amerikansk reubensandwich med corned beef? | 0) Rödbeta / 1) Silverlök / 2) Kapris / 3) Surkål
+matd-0171 [Köksredskap] Varför heter skärverktyget mandolin som ett stränginstrument? | 0) Det har samma form / 1) Uppfinnaren var musiker / 2) Knivarna är strängar / 3) Handrörelsen liknar spelarens
+matd-0172 [Vassa saker] Från vilket land kommer kockkniven santoku? | 0) Japan / 1) Korea / 2) Thailand / 3) Kina
+matd-0173 [Vassa saker] Vad används kniven som kallas förskärare till? | 0) Att skära stek i tunna skivor / 1) Att öppna ostron / 2) Att skala lök / 3) Att hacka örter
+matd-0174 [Vassa saker] Varför har en filékniv ett böjligt blad? | 0) Det ska gå att rulla ihop / 1) Det ska tåla diskmaskin / 2) Det ska skära genom ben / 3) Det ska följa fiskens former
+matd-0175 [Schweiziska uppfinningar] Vad arbetade schweizaren Karl Zysset med när han skapade sin vitlökspress omkring 1950? | 0) Cykelmekaniker / 1) Kock / 2) Tandläkare / 3) Urmakare
+matd-0176 [Lerkärl] Vad ska man göra med en lergryta av typen Römertopf innan man använder den? | 0) Smörja in den med salt / 1) Lägga den i blöt / 2) Frysa den / 3) Hetta upp den tom
+matd-0177 [Köksprylar] Vad använder en airfryer i stället för rikligt med olja? | 0) Mikrovågor / 1) Ånga / 2) Infrarött ljus / 3) Het luft
+matd-0178 [Kaffebryggning] Vad utmärker en perkolator jämfört med en vanlig kaffebryggare? | 0) Kaffet bryggs med iskallt vatten / 1) Vattnet pressas med högt tryck / 2) Kaffet mals medan det bryggs / 3) Vattnet passerar kaffet flera gånger
+matd-0179 [Måttligt bra] Vem uppfann den svenska måttsatsen med deciliter-, matsked-, tesked- och kryddmått? | 0) Märta Måås-Fjetterström / 1) Cajsa Warg / 2) Charles Emil Hagdahl / 3) Anna-Britt Agnsäter
+matd-0180 [Vid bakbordet] Vad är en kruskavel gjord för att baka? | 0) Pepparkakor / 1) Wienerbröd / 2) Knäckebröd / 3) Limpor
+matd-0181 [Vid dukningen] Vad betyder italienskans tagliare, som ordet tallrik ytterst kommer från? | 0) Servera / 1) Bära / 2) Skära / 3) Äta
+matd-0182 [Vid dukningen] Vad betyder det franska ordet terrine, som gett namn åt soppskålen terrin? | 0) Lerkärl / 1) Silverskål / 2) Soppslev / 3) Djup tallrik
+matd-0183 [Kökstermometern] Var i köttet ska spetsen på en stektermometer sitta? | 0) Precis under ytan / 1) Intill benet / 2) I den tunnaste kanten / 3) I mitten av den tjockaste delen
+matd-0184 [Blodigt eller genomstekt] Vilken innertemperatur brukar anges för oxfilé som är rare? | 0) 53 °C / 1) 64 °C / 2) 70 °C / 3) 38 °C
+matd-0185 [Glasstillverkning] Vad kylde man de gamla vevade glassmaskinerna med? | 0) Is och socker / 1) Flytande kväve / 2) Is och salt / 3) Torris och vatten
+matd-0186 [Glasstillverkning] Vem patenterade en glassmaskin i USA på 1840-talet? | 0) Fannie Farmer / 1) Ruth Wakefield / 2) Nancy Johnson / 3) Josephine Cochrane
+matd-0187 [Vid spisen] Vad betyder franskans blanchir, som gett namn åt blanchering, ordagrant? | 0) Skölja / 1) Göra mjuk / 2) Göra vit / 3) Doppa
+matd-0188 [I ugnen] Vad betyder det franska verbet gratter, som är besläktat med gratinera? | 0) Täcka / 1) Smälta / 2) Bränna / 3) Skrapa
+matd-0189 [Citrusfrukt] Vad är zest i matlagning? | 0) Fruktköttets hinnor / 1) Pressad citronsaft / 2) Yttersta skalet av citrusfrukt / 3) Kanderade kärnor
+matd-0190 [Mört och gott] Vad gör en marinad med köttet, förutom att ge smak? | 0) Gör det torrare / 1) Gör det mörare / 2) Gör det kaloriärmare / 3) Dödar alla bakterier
+matd-0191 [I degbunken] Vad är syftet med att knåda en bröddeg? | 0) Att smälta sockret / 1) Att få bort stärkelsen / 2) Att utveckla gluten / 3) Att döda jästen
+matd-0192 [I degbunken] Vad innebär det att skålla mjöl vid brödbakning? | 0) Man rostar det i ugn / 1) Man häller hett vatten på det / 2) Man fryser det över natten / 3) Man siktar det två gånger
+matd-0193 [I degbunken] Vad är poolish, levain och biga exempel på? | 0) Fördegar / 1) Glasyrer / 2) Brödkorgar / 3) Mjölsorter
+matd-0194 [Bak och kemi] Vad händer om man bakar en hög sockerkaka med hjorthornssalt? | 0) Den blir hård som sten / 1) Den jäser aldrig / 2) Den kan smaka ammoniak / 3) Den blir blå
+matd-0195 [Bak och kemi] Vad kommer förleden pott- i jäsmedlet pottaska av? | 0) En kemist vid namn Pott / 1) Potatisen det gjordes av / 2) Krukan det bereddes i / 3) Orten Potsdam
+matd-0196 [Kallt och torrt] Vad händer med isen när mat frystorkas? | 0) Den blir kvar som kristaller / 1) Den smälter och rinner av / 2) Den blir ånga utan att smälta / 3) Den skrapas bort
+matd-0197 [Såser] Vilken sås är utgångspunkten för både remouladsås och tartarsås? | 0) Béchamelsås / 1) Majonnäs / 2) Hollandaisesås / 3) Senapssås
+matd-0198 [På charkbrädan] Vad kännetecknar det franska pålägget rillettes? | 0) Blodkorv med äpple / 1) Rå, finhackad oxfilé / 2) Trådigt kött kokat i fett / 3) Rökt fisk i gelé
+matd-0199 [Fransk fågel] Vilket fett är vanligt att använda när man confiterar? | 0) Ankfett / 1) Valnötsolja / 2) Kokosfett / 3) Fårtalg
+matd-0200 [Mejeridisken] Vilken fördel har crème fraiche framför gräddfil i varm mat? | 0) Den tål att kokas / 1) Den är syrligare / 2) Den är fettfri / 3) Den behöver inte kylas
+matd-0201 [Vid fonduegrytan] Vad kallas den kinesiska eldgrytan i Malaysia? | 0) Djonk / 1) Ångbåt / 2) Drakgryta / 3) Tehus
+matd-0202 [Indiskt på köksbordet] Från vilket språk kommer ursprungligen ordet tandoor? | 0) Arabiska / 1) Portugisiska / 2) Tamil / 3) Mongoliska
+matd-0203 [Vid sushidisken] Vad kallas fet tonfisk på en japansk sashimimeny? | 0) Saba / 1) Toro / 2) Ebi / 3) Ika
+matd-0204 [Vid sushidisken] Vad kallas den inlagda ingefäran som serveras till sushi? | 0) Mirin / 1) Gari / 2) Nori / 3) Daikon
+matd-0205 [I Etiopien] Vad använder man traditionellt som bestick när man äter etiopisk mat? | 0) Bananblad / 1) Skedar av horn / 2) Ätpinnar av bambu / 3) Bitar av bröd
+matd-0206 [Mexikos skafferi] Vilka tre råvaror är det mexikanska köket huvudsakligen uppbyggt av? | 0) Ris, linser och lök / 1) Hirs, kikärter och okra / 2) Majs, bönor och squash / 3) Vete, potatis och tomat
+matd-0207 [På hebreiska] Vad kallas mat som inte är kosher och därför inte får ätas av rättrogna judar? | 0) Treif / 1) Parve / 2) Tabu / 3) Haram
+matd-0208 [Vegohistoria] Under vilket århundrade myntades ordet vegetarian? | 0) 1700-talet / 1) 1800-talet / 2) 1600-talet / 3) 1900-talet
+matd-0209 [Konfekt] Vilken nöt används tillsammans med mandel ofta i nougat? | 0) Jordnöt / 1) Hasselnöt / 2) Paranöt / 3) Kokosnöt
+matd-0210 [Kaffets kemi] Vem upptäckte ämnet koffein? | 0) Louis Pasteur / 1) Friedlieb Ferdinand Runge / 2) Justus von Liebig / 3) Robert Bunsen
+matd-0211 [Svensk kaffehistoria] Vilken svensk kung blev förtjust i kaffe under sin tid i Osmanska riket? | 0) Gustav III / 1) Karl XII / 2) Adolf Fredrik / 3) Karl XI
+matd-0212 [Svensk kaffehistoria] Var såldes kaffe först i Sverige i slutet av 1600-talet? | 0) På värdshus / 1) På torg / 2) I kyrkor / 3) På apotek
+matd-0213 [Kristidskaffe] Vad kallades kaffesurrogat i folkmun i Sverige under andra världskriget? | 0) Kronkaffe / 1) Kaffesurr / 2) Kaffeblask / 3) Krutkaffe
+matd-0214 [Kaffebönan] Vad kallas kaffebönor som har torkats och sorterats men inte rostats? | 0) Blåkaffe / 1) Vitt kaffe / 2) Dammkaffe / 3) Grönt kaffe
+matd-0215 [Kaffebönan] Vilken färg brukar ett moget bär på en kaffebuske ha? | 0) Svart / 1) Grönt / 2) Rött / 3) Vitt
+matd-0216 [Kaffebönan] Varför har robustakaffe ibland kallats kongokaffe? | 0) Det liknar trumman conga / 1) Det rostas över kongoleskt trä / 2) Det skeppades på Kongofloden / 3) Det upptäcktes i Belgiska Kongo
+matd-0217 [Kapslat kaffe] Vilket livsmedelsföretag tog fram kapselsystemet Nespresso? | 0) Nestlé / 1) Kraft / 2) Lavazza / 3) Unilever
+matd-0218 [Kafferepet] Vad ska man traditionellt börja med att äta på ett svenskt kafferep? | 0) Tårta / 1) Vetebröd / 2) Mörk småkaka / 3) Bakelse
+matd-0219 [Afrikanskt örtte] Vad betyder rooibos på afrikaans? | 0) Solnedgång / 1) Varmt vatten / 2) Söta blad / 3) Röd buske
+matd-0220 [Afrikanskt örtte] Vilken svensk naturforskare spred på 1700-talet kunskapen om rooibos till Europa? | 0) Carl Peter Thunberg / 1) Daniel Solander / 2) Peter Forsskål / 3) Pehr Kalm
+matd-0221 [Kallt i glaset] Vid vilket evenemang i St. Louis 1904 fick isteet ett uppsving i USA? | 0) Världsutställningen / 1) Presidentvalet / 2) Hästkapplöpningen / 3) Teatersäsongen
+matd-0222 [Namn i tekoppen] Vilket politiskt ämbete hade den earl Grey som teet är uppkallat efter? | 0) Vicekung av Indien / 1) Premiärminister / 2) Talman / 3) Utrikesminister
+matd-0223 [Asiatiskt te] Vad är det koffeinfria japanska teet mugicha gjort av? | 0) Rostat ris / 1) Rostat korn / 2) Körsbärsblommor / 3) Torkade tångblad
+matd-0224 [Italienskt kaffe] Vad betyder lungo i kaffedrycken caffè lungo? | 0) Stark / 1) Mild / 2) Lång / 3) Dubbel
+matd-0225 [Kryddat te] Vilken krydda ingår i kapslar i traditionell masala chai? | 0) Saffran / 1) Kardemumma / 2) Muskot / 3) Vanilj
+matd-0226 [Jäst te] Vad är den geléaktiga mattan på ytan av en kombuchakultur gjord av? | 0) Kasein / 1) Cellulosa / 2) Gelatin / 3) Stärkelse
+matd-0227 [På kaféet] Vad späds espresso ut med när man gör en caffè americano? | 0) Varm mjölk / 1) Bryggkaffe / 2) Hett vatten / 3) Grädde
+matd-0228 [Italienskt kaffe] Hur skiljer sig en caffè ristretto från en vanlig espresso? | 0) Den serveras med is / 1) Den görs på orostade bönor / 2) Den bryggs med mer vatten / 3) Den bryggs med mindre vatten
+matd-0229 [Efterrätten] Vad betyder det franska verbet desservir, som ligger bakom ordet dessert? | 0) Avsluta / 1) Söta / 2) Duka av / 3) Bjuda igen
+matd-0230 [Efterrätten] Vilka bär ingår i den engelska marängdesserten Eton mess? | 0) Blåbär / 1) Körsbär / 2) Björnbär / 3) Jordgubbar
+matd-0231 [Efterrätten] Vilken sås hör till en klassisk marängsviss? | 0) Hallonsås / 1) Kolasås / 2) Chokladsås / 3) Vaniljsås
+matd-0232 [Efterrätten] Vilken frukts saft är basen i såsen till crêpes Suzette? | 0) Äpple / 1) Persika / 2) Apelsin / 3) Ananas
+matd-0233 [Styckningsschemat] Vad kallas ryggbiff som skivas med både ben och filé? | 0) T-benstek / 1) Fransyska / 2) Entrecôte / 3) Tournedos
+matd-0234 [I poppkastrullen] Vilken sorts majs görs popcorn av? | 0) Vaxmajs / 1) Tandmajs / 2) Sockermajs / 3) Puffmajs
+matd-0235 [Thailändska köket] Vad ger ofta sältan i thailändsk mat? | 0) Saltat smör / 1) Oliver / 2) Havssalt i flingor / 3) Fisksås
+matd-0236 [Thailändska köket] Vilka förde på 1500-talet med sig chilin till Thailand? | 0) Araberna / 1) Holländarna / 2) Britterna / 3) Portugiserna
+matd-0237 [Gästfritt] Vad förväntas gästerna göra på ett knytkalas? | 0) Laga maten på plats / 1) Betala entré / 2) Ta med sig mat / 3) Klä ut sig
+matd-0238 [I grytan] Vad blir enklare om man skållar tomater eller mandel? | 0) Att skala dem / 1) Att frysa dem / 2) Att rosta dem / 3) Att hacka dem
+matd-0239 [I grytan] Vad är en fördel med att ångkoka grönsaker i stället för att koka dem i vatten? | 0) De får stekyta / 1) De behöver aldrig sköljas / 2) Fler vitaminer blir kvar / 3) De blir sötare av ångan
+matd-0240 [Köksredskap] Vad kallas en stekpanna med räfflad yta? | 0) Grillpanna / 1) Wokpanna / 2) Pannkakslagg / 3) Traktörpanna
+matd-0241 [Köksredskap] Vad gör man med en champagnevisp? | 0) Tar bort bubblor / 1) Lyfter upp korkbitar / 2) Skapar mer skum / 3) Kyler drycken
+matd-0242 [Köksredskap] Vad gjordes vispar ofta av förr i tiden? | 0) Björkris / 1) Halm / 2) Hästtagel / 3) Fågelfjädrar
+matd-0243 [Medelhavsmat] Vilket matfett används mer i norra Italiens kök än i södra? | 0) Solrosolja / 1) Kokosolja / 2) Smör / 3) Olivolja
+matd-0244 [Vietnamesiska köket] Vad heter den vietnamesiska nudelsoppan som kommer från landets norra del? | 0) Udon / 1) Laksa / 2) Pho / 3) Ramen
+matd-0245 [Vietnamesiska köket] Vilket europeiskt lands kök har påverkat det vietnamesiska mest, på grund av kolonisering? | 0) Spaniens / 1) Frankrikes / 2) Storbritanniens / 3) Nederländernas
+matd-0246 [Koreanska köket] Vad är gochujang i det koreanska köket? | 0) Risvin / 1) Chilipasta / 2) Sesamolja / 3) Inlagd rättika
+matd-0247 [På brittisk pub] Vilken veckodag är i Storbritannien särskilt förknippad med fish and chips? | 0) Onsdag / 1) Fredag / 2) Måndag / 3) Söndag
+matd-0248 [Kylda varor] Vad använde man för att hålla maten kall innan de elektriska kylskåpen kom? | 0) Isskåp / 1) Saltlåda / 2) Källarhiss / 3) Ångskåp
+matd-0249 [Biffigt] Vad hade läkaren enligt historien ordinerat grevinnan som fick den första carpaccion i Venedig? | 0) Rödvin / 1) Fet fisk / 2) Rått kött / 3) Kokt lever
+matd-0250 [På brittisk pub] Vad är mushy peas, ett klassiskt tillbehör till fish and chips? | 0) Friterade ärter / 1) Ärtsoppa / 2) Grönt ärtmos / 3) Picklade ärtskidor

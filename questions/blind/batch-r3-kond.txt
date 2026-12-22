@@ -1,0 +1,250 @@
+kond-0001 [På italienska] Vad betyder namnet på glastekniken millefiori ordagrant? | 0) Tusen stjärnor / 1) Tusen färger / 2) Tusen trådar / 3) Tusen blommor
+kond-0002 [Antikt glas] Vilket brittiskt keramikföretag efterbildade den romerska Portlandvasen i jaspergods på 1780-talet? | 0) Spode / 1) Royal Doulton / 2) Minton / 3) Wedgwood
+kond-0003 [Glasriket] Vid vilket svenskt glasbruk togs graaltekniken fram 1916? | 0) Orrefors / 1) Kosta / 2) Boda / 3) Reijmyre
+kond-0004 [Glas och poesi] Vilken svensk skalds dikt inspirerade namnet på graalglaset, som togs fram 1916? | 0) Gustaf Fröding / 1) Esaias Tegnér / 2) Verner von Heidenstam / 3) Erik Axel Karlfeldt
+kond-0005 [Svensk stil] Vilket begrepp myntades i England för den svenska varianten av art déco? | 0) Gustaviansk stil / 1) Swedish grace / 2) Swedish modern / 3) Funkis
+kond-0006 [Schlagerglas] Vad har glaskonstnären Kjell Engman formgett till Eurovision Song Contest sedan 2008? | 0) Tävlingens logotyp / 1) Scenens golv / 2) Programledarnas mikrofoner / 3) Vinnarens trofé
+kond-0007 [Glaskonstnärer] Vilken teknik har glaskonstnären Bertil Vallien framför allt blivit känd för? | 0) Sandgjutning / 1) Graalteknik / 2) Pâte de verre / 3) Millefiori
+kond-0008 [Finsk design] Vilken finländsk formgivare vann 1947 Finlands Banks tävling om nya sedlar? | 0) Oiva Toikka / 1) Kaj Franck / 2) Tapio Wirkkala / 3) Timo Sarpaneva
+kond-0009 [Fåglar i glas] Vilken finländsk glaskonstnär är särskilt känd för sina glasfåglar? | 0) Alvar Aalto / 1) Oiva Toikka / 2) Tapio Wirkkala / 3) Timo Sarpaneva
+kond-0010 [Fransk jugend] Vad började René Lalique formge omkring 1906, vilket gav honom hans stora genombrott? | 0) Kristallkronor / 1) Kyrkfönster / 2) Bilprydnader / 3) Parfymflaskor
+kond-0011 [Fransk jugend] I vilken fransk stad föddes och dog jugendglaskonstnären Émile Gallé? | 0) Limoges / 1) Lyon / 2) Strasbourg / 3) Nancy
+kond-0012 [Glasets historia] Ungefär när uppfanns tekniken att blåsa glas? | 0) Omkring 3000 f.Kr. / 1) Omkring 800 e.Kr. / 2) Omkring 1300 e.Kr. / 3) Omkring 50 f.Kr.
+kond-0013 [Vitt guld] I vilken sachsisk stad låg den första europeiska fabriken som framställde porslin? | 0) Nürnberg / 1) Dresden / 2) Meissen / 3) Leipzig
+kond-0014 [Alkemi] Vad skulle alkemisten Johann Friedrich Böttger egentligen framställa innan han sattes att lösa porslinets gåta? | 0) Krut / 1) Glas / 2) Guld / 3) Silver
+kond-0015 [Porslin] Vilket smeknamn fick porslinet i Europas kungariken och kejsardömen? | 0) Det vita guldet / 1) Kinas snö / 2) Det vita silvret / 3) Lerans pärla
+kond-0016 [Fransk porslin] Var upptäcktes den kaolinlera som lät Sèvresfabriken börja tillverka hårt porslin 1769? | 0) Nancy / 1) Rouen / 2) Lyon / 3) Limoges
+kond-0017 [Engelsk keramik] Vad hette Josiah Wedgwoods berömda keramikfabrik, grundad 1769? | 0) Albion / 1) Arcadia / 2) Olympia / 3) Etruria
+kond-0018 [Engelsk keramik] Vilken sten har gett namn åt Wedgwoods blå-vita jaspergods? | 0) Jaspis / 1) Alabaster / 2) Onyx / 3) Marmor
+kond-0019 [Dansk porslin] Vilket blått porslinsmönster förknippas framför allt med Royal Copenhagen? | 0) Blå Blom / 1) Musselmalet / 2) Mon Amie / 3) Ostindia
+kond-0020 [Dansk porslin] Vilken servis från Bing & Grøndahl utnämndes på 1950-talet till Danmarks nationalservis? | 0) Ankan / 1) Måsen / 2) Svanen / 3) Flora Danica
+kond-0021 [På italienska] Vilken italiensk stad har gett namn åt den tennglaserade keramiken fajans? | 0) Faenza / 1) Florens / 2) Faro / 3) Ferrara
+kond-0022 [Japansk keramik] I vilket land har den keramiska tillverkningsmetoden raku sitt ursprung? | 0) Kina / 1) Japan / 2) Persien / 3) Indien
+kond-0023 [Kinesisk keramik] Vilken färg har den klassiska kinesiska glasyren celadon? | 0) Svart / 1) Blekgrön / 2) Oxblodsröd / 3) Kungsblå
+kond-0024 [Svenskt porslin] Efter vem är Gustavsberg på Värmdö, känt för sin porslinsfabrik, uppkallat? | 0) Gustav Vasa / 1) Gustav III / 2) Gustav II Adolf / 3) Gustav Gabrielsson Oxenstierna
+kond-0025 [Svenskt porslin] Vad var namnet på Wilhelm Kåges servisdekor Liljeblå från 1917 en kombination av? | 0) Liljekonvalj och blå / 1) Lilja och blå / 2) Liljefors och blå / 3) Liljevalch och blå
+kond-0026 [Svenskt porslin] Vilken svensk formgivare skapade Rörstrands servis Blå eld? | 0) Marianne Westman / 1) Lisa Larson / 2) Signe Persson-Melin / 3) Hertha Bengtson
+kond-0027 [Svenskt porslin] Vilken blåblommig servis formgav Marianne Westman för Rörstrand 1952? | 0) Blå eld / 1) Berså / 2) Mon Amie / 3) Ostindia
+kond-0028 [Svenskt porslin] Vad föreställer egentligen motivet på Gustavsbergs klassiska porslin Blå Blom? | 0) Druvklasar / 1) Violer / 2) Förgätmigej / 3) Blåklockor
+kond-0029 [Porslin] I vilket land uppfanns benporslinet på 1700-talet? | 0) Frankrike / 1) Kina / 2) Tyskland / 3) England
+kond-0030 [Grekiska ord] Vad betyder grekiskans keramos, som har gett oss ordet keramik? | 0) Bränd lera / 1) Hårt glas / 2) Formad jord / 3) Vit sten
+kond-0031 [Keramikstäder] Vilken engelsk stad i Staffordshire är känd för sin keramiska industri? | 0) Birmingham / 1) Stoke-on-Trent / 2) Leicester / 3) Sheffield
+kond-0032 [I verkstaden] Vad kallas keramik som bränns så hårt att skärven sintrar och blir vattentät? | 0) Terrakotta / 1) Lergods / 2) Fajans / 3) Stengods
+kond-0033 [Svenskt porslin] Vad har gett namn åt porslinsmärket Rörstrand? | 0) En adelssläkt / 1) En flodbåt / 2) Vassrör på sjöstränderna / 3) Ett slott i Uppland
+kond-0034 [Dansk design] I vilken dansk formgivares stolar satt kandidaterna under den första tv-sända presidentdebatten i USA 1960? | 0) Arne Jacobsen / 1) Børge Mogensen / 2) Finn Juhl / 3) Hans J. Wegner
+kond-0035 [Dansk design] Vilken sal i FN:s högkvarter i New York inredde dansken Finn Juhl 1951–1952? | 0) Generalförsamlingens sal / 1) Förvaltarskapsrådets sal / 2) Säkerhetsrådets sal / 3) Ekonomiska och sociala rådets sal
+kond-0036 [Dansk design] Vilken dansk arkitekt tog fram Faaborgstolen, som ofta kallats Danmarks första moderna stol? | 0) Hans J. Wegner / 1) Arne Jacobsen / 2) Poul Henningsen / 3) Kaare Klint
+kond-0037 [Finsk design] Vilket finländskt inredningsföretag grundade Alvar och Aino Aalto med flera 1935? | 0) Marimekko / 1) Artek / 2) Arabia / 3) Iittala
+kond-0038 [Finsk design] Vilken böjd möbeldetalj i trä patenterade Alvar Aalto 1933? | 0) Svanhalsen / 1) L-benet / 2) Klotfoten / 3) Lejontassen
+kond-0039 [Svenska möbler] Vilken fåtölj utsågs 1999 av Sköna hems läsare till århundradets svenska möbel? | 0) Gräshoppan / 1) Lilla Åland / 2) Lamino / 3) Pernilla
+kond-0040 [Svenska möbler] Vilket bokhyllesystem skapade Nisse och Kajsa Strinning 1949? | 0) Ivar / 1) Stringhyllan / 2) Billy / 3) Lundia
+kond-0041 [Svenska möbler] Vilken stol ritade Bruno Mathsson 1931 på beställning av Värnamo lasarett? | 0) Gräshoppan / 1) Pernilla / 2) Mina / 3) Eva
+kond-0042 [Svenska möbler] Vilken byggnads inredningstävling vann Carl Malmsten 1916 med både första och andra pris? | 0) Riksdagshuset / 1) Stockholms stadsbibliotek / 2) Stockholms konserthus / 3) Stockholms stadshus
+kond-0043 [Ikea] Vilken idé fick Ikeas formgivare Gillis Lundgren när han granskade sitt bord Lövet? | 0) Att låta kunderna hämta varorna själva / 1) Att skriva monteringsanvisningar utan ord / 2) Att döpa möbler efter orter / 3) Att packa möbler i platta paket
+kond-0044 [Engelska möbler] Vilket träslag banade Thomas Chippendale väg för som modeträslag i Europa? | 0) Mahogny / 1) Ebenholts / 2) Rosenträ / 3) Teak
+kond-0045 [Engelska möbler] Vilken engelsk möbelsnickare gav ut handboken The Gentleman and Cabinet-Maker's Director? | 0) Robert Adam / 1) Thomas Chippendale / 2) Thomas Sheraton / 3) George Hepplewhite
+kond-0046 [Svenska stilar] Vilken fransk stil var den höggustavianska stilen en svensk variant av? | 0) Régence / 1) Louis quatorze / 2) Louis seize / 3) Empire
+kond-0047 [Stolar] I vilken sorts stol satt Thomas Jefferson enligt uppgift när han undertecknade USA:s självständighetsförklaring? | 0) Windsorstol / 1) Chippendalestol / 2) Gungstol / 3) Shakerstol
+kond-0048 [På franska] Vad betyder franskans chaise longue, som har gett oss ordet schäslong? | 0) Låg soffa / 1) Mjuk bänk / 2) Vilande säng / 3) Lång stol
+kond-0049 [Designklassiker] Vilken kung använde Barcelonastolen som tron vid öppningen av världsutställningen 1929? | 0) Alfons XIII / 1) Juan Carlos I / 2) Ferdinand VII / 3) Filip V
+kond-0050 [Designklassiker] Av vilket material är Harry Bertoias berömda stolar från början av 1950-talet gjorda? | 0) Flätad ståltråd / 1) Flätad rotting / 2) Gjuten plast / 3) Formpressad plywood
+kond-0051 [Postmodernism] Vilken artists låt gav namn åt designgruppen Memphis, grundad i Milano 1981? | 0) Bob Dylan / 1) Chuck Berry / 2) Elvis Presley / 3) Johnny Cash
+kond-0052 [Designföretag] I vilket land har möbelföretaget Vitra, känt för sitt designmuseum i Weil am Rhein, sitt ursprung? | 0) Tyskland / 1) Schweiz / 2) Nederländerna / 3) Österrike
+kond-0053 [Antika möbler] Vad kallas den antika grekiska stolstypen med kraftigt svängda ben? | 0) Kline / 1) Sella curulis / 2) Klismos / 3) Trapezoforon
+kond-0054 [Allmogemöbler] Vad är en kubbstol tillverkad av? | 0) Svarvade pinnar / 1) Ett enda stycke trä / 2) Flätat vide / 3) Hopspikade bräder
+kond-0055 [Typsnitt] Vilket populärt typsnitt skapades Arial som ett billigare alternativ till? | 0) Gill Sans / 1) Times New Roman / 2) Helvetica / 3) Futura
+kond-0056 [Typsnitt] Vilket typsnitt ritade Matthew Carter för Microsoft för att vara lättläst på datorskärmar? | 0) Consolas / 1) Arial / 2) Verdana / 3) Calibri
+kond-0057 [Under jorden] Vilket transportsystems typsnitt och rundelsymbol formgav kalligrafen Edward Johnston? | 0) Paris tunnelbana / 1) New Yorks tunnelbana / 2) Londons tunnelbana / 3) Berlins tunnelbana
+kond-0058 [Symboler] Vilka två ord är namnet på symboltypsnittet Wingdings en sammanslagning av? | 0) Wings och things / 1) Dingbats och Windows / 2) Windows och drawings / 3) Wingspan och dings
+kond-0059 [Typsnitt] Vad hette typsnittet Helvetica när det lanserades 1957? | 0) Neue Frutiger / 1) Akzidenz-Grotesk / 2) Univers / 3) Neue Haas Grotesk
+kond-0060 [Typsnitt] Vilken tysk typograf tecknade typsnittet Futura, som marknadsfördes 1928? | 0) Paul Renner / 1) Adrian Frutiger / 2) Jan Tschichold / 3) Hermann Zapf
+kond-0061 [Typografi] Vad kallas justeringen av avståndet mellan enskilda bokstavspar i en text? | 0) Justering / 1) Kerning / 2) Spärrning / 3) Kägel
+kond-0062 [Typografi] Vad kallas de små tvärstreck som avslutar bokstävernas staplar i vissa typsnitt? | 0) Kursiver / 1) Seriffer / 2) Ligaturer / 3) Versaler
+kond-0063 [Boktryckare] I vilken italiensk stad ledde typografen Giambattista Bodoni det hertigliga boktryckeriet? | 0) Turin / 1) Venedig / 2) Florens / 3) Parma
+kond-0064 [Färglära] Vilka tre primärfärger används oftast vid additiv färgblandning, till exempel i tv-apparater? | 0) Röd, grön och blå / 1) Cyan, magenta och gul / 2) Röd, gul och grön / 3) Röd, gul och blå
+kond-0065 [Färglära] Vilken tysk diktare skrev färgläran Zur Farbenlehre, där han bland annat angrep Newtons optik? | 0) Novalis / 1) Heinrich Heine / 2) Friedrich Schiller / 3) Johann Wolfgang von Goethe
+kond-0066 [Pigment] Vilken färg hade pigmentet som förr framställdes av malda egyptiska mumier? | 0) Djupblå / 1) Gulvit / 2) Svart / 3) Rödbrun
+kond-0067 [Pigment] Vilka grundämnen har gett namn åt pigmentet YInMn-blått? | 0) Ytterbium, jod och mangan / 1) Yttrium, iridium och molybden / 2) Yttrium, indium och mangan / 3) Ytterbium, indium och magnesium
+kond-0068 [Växtfärgning] Ur vilken europeisk växt kan det blå färgämnet indigo utvinnas? | 0) Johannesört / 1) Vejde / 2) Krapp / 3) Färgreseda
+kond-0069 [Färgnamn] Vad har gett namn åt färgen magenta? | 0) Ett slag år 1859 / 1) En blomma / 2) En italiensk målare / 3) En fransk drottning
+kond-0070 [Färgnamn] Vilken frukt har gett namn åt den intensivt rosa färgen cerise? | 0) Körsbär / 1) Plommon / 2) Hallon / 3) Granatäpple
+kond-0071 [Webbfärger] Med vilket talsystem anges färgerna i HTML-kod, som i #FF0000? | 0) Decimalt / 1) Hexadecimalt / 2) Binärt / 3) Oktalt
+kond-0072 [Svartast] Vad består det extremt svarta materialet Vantablack av? | 0) Kolsot / 1) Järnoxid / 2) Nanorör / 3) Svart obsidian
+kond-0073 [Vävda bilder] Vad kallas en handvävd bildtapet, efter en fabrik i Paris? | 0) Brokad / 1) Gobeläng / 2) Damast / 3) Batik
+kond-0074 [Tyglära] Vad kallas sidentyg med invävda ornament i flera färger, i praktfulla fall även med guld och silver? | 0) Brokad / 1) Tyll / 2) Muslin / 3) Flanell
+kond-0075 [Tyglära] Vilket tyg känns igen på sin täta, korta lugg och vävdes troligen i Italien redan på 1200-talet? | 0) Sammet / 1) Taft / 2) Chiffong / 3) Linne
+kond-0076 [Färga tyg] Vilket ämne används ofta för att täcka mönstret när man färgar tyg med batik? | 0) Vax / 1) Lera / 2) Harts / 3) Gips
+kond-0077 [Färga tyg] Vad är det som färgas mönstrat vid tekniken ikat, innan vävningen börjar? | 0) Det färdiga tyget / 1) Garnet / 2) Vävramen / 3) Spetskanten
+kond-0078 [Handarbete] Vad kallas hantverket där man flätar spets med trådar lindade på små pinnar? | 0) Virkning / 1) Stickning / 2) Knyppling / 3) Tovning
+kond-0079 [Handarbete] Vad kallas tekniken att knyta snören till mönster, vanlig bland sjömän på 1800-talet? | 0) Origami / 1) Marmorering / 2) Intarsia / 3) Makramé
+kond-0080 [Handarbete] Vilken textil teknik utförs med garn och en enda nål med krok i änden? | 0) Virkning / 1) Vävning / 2) Knyppling / 3) Stickning
+kond-0081 [På japanska] Vad är japanska amigurumi? | 0) Vikta pappersfigurer / 1) Virkade eller stickade mjukisdjur / 2) Målade solfjädrar / 3) Lackade matlådor
+kond-0082 [Handarbete] Vad kallas det när man bearbetar ull med såpa och varmt vatten till ett tätt material? | 0) Kypert / 1) Spinning / 2) Kardning / 3) Tovning
+kond-0083 [Handarbete] Vad var det ursprungliga syftet med att sy lapptäcken? | 0) Att ta till vara tygspill / 1) Att skydda mot mal / 2) Att träna lärlingar / 3) Att visa familjens vapen
+kond-0084 [Handarbete] Vad lägger man mellan tyglagren när man kviltar? | 0) Papper / 1) Vadd / 2) Läder / 3) Hö
+kond-0085 [Tyglära] Av vilket material vävs vadmal? | 0) Bomull / 1) Ull / 2) Lin / 3) Hampa
+kond-0086 [På franska] Vad betyder det franska ordet chiffon, som gett det tunna tyget chiffong dess namn? | 0) Trasa / 1) Dimma / 2) Fjäder / 3) Slöja
+kond-0087 [Tyglära] Vilket tunt nättyg, vanligt i brudslöjor, har fått sitt namn av en fransk stad? | 0) Tyll / 1) Satin / 2) Taft / 3) Denim
+kond-0088 [Mönster] Vad kallas mönstret som är vanligt i parkettgolv och påminner om skelettet av ett havsdjur? | 0) Pepitarutor / 1) Fiskbensmönster / 2) Hundtandsmönster / 3) Paisley
+kond-0089 [Mönster] Vad heter mönstret med droppformade figurer som fått sitt namn av en skotsk stad? | 0) Paisley / 1) Tartan / 2) Argyle / 3) Pepita
+kond-0090 [Mönster] Vilket yrke hade Pepita de Oliva, som gav namn åt de små pepitarutorna? | 0) Operasångare / 1) Drottning / 2) Dansare / 3) Sömmerska
+kond-0091 [Mattor] I vilket nuvarande land ligger det mesta av det område där persiska mattor har sitt ursprung? | 0) Egypten / 1) Iran / 2) Indien / 3) Turkiet
+kond-0092 [Formgivare] Vad är britten William Morris mest känd för att ha formgett? | 0) Glasvaser / 1) Smycken i silver / 2) Möbler i stål / 3) Tapeter och tyger
+kond-0093 [Svenskt Tenn] Från vilket land kom Josef Frank, känd för sina blommiga tyger för Svenskt Tenn? | 0) Ungern / 1) Schweiz / 2) Österrike / 3) Tyskland
+kond-0094 [Tyglära] Vilken engelsk stad har på svenska gett namn åt ett bomullstyg med upphöjda ränder? | 0) Oxford / 1) Bristol / 2) Leeds / 3) Manchester
+kond-0095 [Tyglära] Vilket mjukt, ruggat tyg har gett namn åt en tavla för bildfigurer i undervisning? | 0) Linne / 1) Manchester / 2) Flanell / 3) Sammet
+kond-0096 [Tyglära] Vilka tre bindningar brukar räknas som de grundläggande inom vävning? | 0) Tuskaft, kypert och satin / 1) Damast, brokad och taft / 2) Kypert, frotté och tyll / 3) Tuskaft, rya och flossa
+kond-0097 [I vävstolen] Vad kallas de två trådsystem som korsar varandra i en väv? | 0) Räta och aviga / 1) Söm och fåll / 2) Varp och inslag / 3) Skaft och solv
+kond-0098 [Sybehör] Vad heter den lilla hylsan som skyddar fingertoppen när man syr för hand? | 0) Spole / 1) Nålbrev / 2) Skyttel / 3) Fingerborg
+kond-0099 [Japansk textil] Vad är den japanska tekniken shibori? | 0) Ett sätt att väva mattor / 1) Ett sätt att bränna lera / 2) Ett sätt att färga tyg / 3) Ett sätt att vika papper
+kond-0100 [Japansk textil] Vad betyder sashiko, namnet på en traditionell japansk broderiteknik? | 0) Små stygn / 1) Vit tråd / 2) Långsam nål / 3) Blått tyg
+kond-0101 [Världens tyger] Från vilket afrikanskt land kommer framför allt det färgstarka tyget kente? | 0) Etiopien / 1) Kenya / 2) Ghana / 3) Marocko
+kond-0102 [Världens tyger] Vilken stickad eller virkad tygsort har fått namn av franskans tricot, stickat arbete? | 0) Tyll / 1) Tweed / 2) Trikå / 3) Taft
+kond-0103 [Tyglära] Vilken indisk hamnstad har gett namn åt bomullstyget kalikå? | 0) Kozhikode (Calicut) / 1) Chennai (Madras) / 2) Mumbai (Bombay) / 3) Kolkata (Calcutta)
+kond-0104 [Tyglära] Vad betyder engelskans moleskin, som gett tyget mollskinn dess namn? | 0) Mullvadsskinn / 1) Mjölkskinn / 2) Månsken / 3) Musskinn
+kond-0105 [Handarbete] Vad kallas hantverket att med nål och tråd sy dekorativa mönster på tyg? | 0) Vävning / 1) Filtning / 2) Batik / 3) Broderi
+kond-0106 [I garderoben] Vad skiljer nappaskinn från mocka? | 0) Det är alltid svart / 1) Det är gjort av plast / 2) Det är vävt / 3) Skinnets utsida bärs utåt
+kond-0107 [Finska mönster] Vilken finländsk textilkonstnär skapade Marimekkos blommönster Unikko 1964? | 0) Armi Ratia / 1) Aino Aalto / 2) Maija Isola / 3) Vuokko Nurmesniemi
+kond-0108 [Finska mönster] Vad heter Marimekkos skjorta med Vuokko Nurmesniemis mönster Piccolo? | 0) Savoy / 1) Unikko / 2) Jokapoika / 3) Kastehelmi
+kond-0109 [Smyckeskrinet] Vad kallas ett smycke som fästs på kläderna med en nål på baksidan? | 0) Brosch / 1) Kamé / 2) Berlock / 3) Diadem
+kond-0110 [Smyckeskrinet] Vad kallas ett litet hänge, till exempel ett hjärta, som fästs på ett armband? | 0) Brosch / 1) Spänne / 2) Berlock / 3) Tiara
+kond-0111 [Smyckeskonst] Vad kallas smyckeskonst av tunna guld- eller silvertrådar och små kulor? | 0) Kamé / 1) Emalj / 2) Niello / 3) Filigran
+kond-0112 [Smyckeskonst] Vad heter den glasliknande beläggning som bränns fast på metall, ofta i klara färger? | 0) Schellack / 1) Patina / 2) Emalj / 3) Niello
+kond-0113 [Smyckeskonst] Vad kallas smycken där ett motiv är skuret i relief, ofta mot en annan färg? | 0) Kamé / 1) Filigran / 2) Berlock / 3) Cabochon
+kond-0114 [Smyckeskonst] Vilken färg har massan som fylls i graverade linjer vid silvertekniken niello? | 0) Svart / 1) Röd / 2) Guldgul / 3) Vit
+kond-0115 [Silver] Hur stor andel silver innehåller sterlingsilver minst? | 0) 75 procent / 1) 99,9 procent / 2) 92,5 procent / 3) 83 procent
+kond-0116 [Silver] Hur mycket silver innehåller egentligen legeringen nysilver? | 0) Omkring 90 procent / 1) Omkring 10 procent / 2) Omkring 50 procent / 3) Inget alls
+kond-0117 [Ringar] På vilket finger bärs vigselringen traditionellt i Sverige? | 0) Vänster långfinger / 1) Höger pekfinger / 2) Höger ringfinger / 3) Vänster ringfinger
+kond-0118 [Ringar] Vad användes en signetring till? | 0) Att visa kompassriktning / 1) Att försegla brev / 2) Att mäta tid / 3) Att öppna lås
+kond-0119 [Ädelstenar] Vad betyder det grekiska ord som har gett ädelstenen ametist dess namn? | 0) Månljus / 1) Oberusad / 2) Himmelsblå / 3) Oövervinnlig
+kond-0120 [Ädelstenar] Vad betyder latinets aqua marina, som gett ädelstenen akvamarin dess namn? | 0) Himlens blå / 1) Sjömansblå / 2) Havsvatten / 3) Klart glas
+kond-0121 [Ädelstenar] Vilket land har den blågröna stenen turkos felaktigt fått sitt namn efter? | 0) Tunisien / 1) Turkmenistan / 2) Egypten / 3) Turkiet
+kond-0122 [Ädelstenar] Vad kännetecknar en ädelsten som är cabochonslipad? | 0) Den är välvd utan fasetter / 1) Den har minst hundra fasetter / 2) Den är hjärtformad med hål / 3) Den har åtta spetsiga hörn
+kond-0123 [Glitter] Efter vem är de konstgjorda diamanterna strass uppkallade? | 0) En österrikisk kompositör / 1) En rysk furste / 2) Den franske uppfinnaren / 3) En tysk operasångerska
+kond-0124 [Glitter] Vad kallas smycken av oädla och billigare material? | 0) Regalier / 1) Juveler / 2) Relikvarier / 3) Bijouterier
+kond-0125 [Pärlor] Vad kallas det skimrande ämne på insidan av musselskal som används i smycken och knappar? | 0) Bärnsten / 1) Elfenben / 2) Pärlemor / 3) Sköldpadd
+kond-0126 [Forna smycken] Vilka folk under antiken är särskilt förknippade med halsringar av typen torques? | 0) Etruskerna / 1) Egyptierna / 2) Kelterna / 3) Fenicierna
+kond-0127 [Huvudbonader] Vad är en tiara ursprungligen? | 0) En grekisk halskedja / 1) En egyptisk ring / 2) En romersk mantelnål / 3) En persisk huvudbonad
+kond-0128 [Silversmeder] Vilken svensk silversmed skapade armbandsuret Vivianna och smycken som Billie Holiday bar? | 0) Ingegerd Råman / 1) Torun Bülow-Hübe / 2) Sigurd Persson / 3) Efva Attling
+kond-0129 [Finska smycken] Från vilket verk har det finländska smyckesföretaget Kalevala Koru tagit sitt namn? | 0) En roman av Väinö Linna / 1) En folkvisa från Åland / 2) En opera av Sibelius / 3) Finlands nationalepos
+kond-0130 [Samiskt hantverk] Vilken metall dras till trådar och broderas på samiska armband? | 0) Järn / 1) Tenn / 2) Koppar / 3) Nickel
+kond-0131 [Träslöjd] Vad kallas det när bitar av olika träslag läggs in så att de bildar mönster? | 0) Intarsia / 1) Marmorering / 2) Filigran / 3) Kurbits
+kond-0132 [Träslöjd] Vad kallas en tunn skiva av trä som används för att täcka ytan på möbler? | 0) Spackel / 1) Faner / 2) Bets / 3) Intarsia
+kond-0133 [Asiatiskt hantverk] Vad görs traditionellt japanskt och kinesiskt lackarbete med? | 0) Harts från ett träd / 1) Bränd lera / 2) Smält glas / 3) Vax från bin
+kond-0134 [Ombord] Vilka utvecklade från början konsten att rista bilder i valtänder, scrimshaw? | 0) Fyrvaktare / 1) Benediktinmunkar / 2) Guldgrävare / 3) Valfångare
+kond-0135 [Förbjudet material] Vilket djur kom materialet sköldpadd, i kammar och skrin, särskilt från? | 0) Havslädersköldpaddan / 1) Elefantsköldpaddan / 2) Karettsköldpaddan / 3) Kärrsköldpaddan
+kond-0136 [Flätat] Vilken sorts växt är rotting, som används till flätade möbler? | 0) Ett pilträd / 1) En klättrande palm / 2) Ett bambugräs / 3) En kaktus
+kond-0137 [Trädockor] Varifrån kom inspirationen till den första ryska matrjosjkadockan? | 0) Japanska trädockor / 1) Grekiska vaser / 2) Kinesiska askar / 3) Tyska tennsoldater
+kond-0138 [I bokbinderiet] Vad kallas det vikta blad som täcker insidan av en boks pärmar? | 0) Bokblock / 1) Smutstitel / 2) Skyddsomslag / 3) Försättspapper
+kond-0139 [Skrivmaterial] Vilket djurs skinn användes oftast till det fina pergamentet veläng, vellum? | 0) Kalvens / 1) Hjortens / 2) Harens / 3) Hästens
+kond-0140 [Måleritrick] Vilket material imiterar man med måleritekniken marmorering? | 0) Trä / 1) Sten / 2) Metall / 3) Läder
+kond-0141 [Allmogekonst] Från vilket svenskt landskap kommer kurbitsmåleriet? | 0) Dalarna / 1) Blekinge / 2) Skåne / 3) Halland
+kond-0142 [Korgar] Vilket material från björken används i nordisk slöjd till korgar och askar? | 0) Näver / 1) Sisal / 2) Halm / 3) Rotting
+kond-0143 [Kyrkfönster] Vad behövs för att en glasmålning ska få sin fulla färgverkan? | 0) En svart bakgrund / 1) Dagsljus genom glaset / 2) Fuktig luft / 3) Ett skikt av bladguld
+kond-0144 [Kyrkfönster] Vilken metall används traditionellt i listerna mellan bitarna i ett mosaikliknande kyrkfönster? | 0) Zink / 1) Bly / 2) Silver / 3) Koppar
+kond-0145 [Glasets historia] I vilket land togs det första patentet på pressglas ut? | 0) Sverige / 1) USA / 2) Böhmen / 3) Frankrike
+kond-0146 [Svenskt glas] Vad heter ljuslyktan i glas som Ann Wolff formgav för Kosta Boda 1973? | 0) Snöbollen / 1) Stjärnan / 2) Kotten / 3) Isklockan
+kond-0147 [Svenskt glas] Vilka motiv blev glaskonstnären Ulrica Hydman-Vallien känd för? | 0) Fåglar, fiskar och skepp / 1) Kattor, rosor och månar / 2) Ormar, tulpaner och vargar / 3) Hästar, solar och hjärtan
+kond-0148 [I köket] Vad formgav Signe Persson-Melin med korklock till sitt genombrott på H55-utställningen? | 0) Saltkar / 1) Tekannor / 2) Vinflaskor / 3) Kryddburkar
+kond-0149 [Nobelfest] Vad heter festservisen som keramikern Karin Björquist formgav till ett 90-årsjubileum 1991? | 0) Drottningholmsservisen / 1) Stadshusservisen / 2) Vasaservisen / 3) Nobelservisen
+kond-0150 [Bokillustratörer] Vilken porslinsformgivare illustrerade Lennart Hellsings Nyfiken i en strut? | 0) Sigvard Bernadotte / 1) Wilhelm Kåge / 2) Stig Lindberg / 3) Bertil Vallien
+kond-0151 [På italienska] Vad betyder italienskans terracotta ordagrant? | 0) Varm sten / 1) Röd sand / 2) Bränd jord / 3) Torr lera
+kond-0152 [Ordet bakom] Vilken ö har troligen gett namn åt majolikan, italiensk tennglaserad keramik? | 0) Mallorca / 1) Sicilien / 2) Malta / 3) Korsika
+kond-0153 [Blått och vitt] Vilken keramik inspirerade de blåvita fajanserna från Delft? | 0) Engelskt stengods / 1) Grekiska vaser / 2) Kinesiskt porslin / 3) Turkiskt kakel
+kond-0154 [Keramik] Vad kallas arbetet när man formar lera på en snurrande skiva? | 0) Drejning / 1) Gjutning / 2) Glasering / 3) Kavling
+kond-0155 [Antika krukor] Hur många handtag har en klassisk amfora? | 0) Ett / 1) Fyra / 2) Två / 3) Inget
+kond-0156 [Bokstavsform] Vad kallas en bokstavsform som lutar åt höger? | 0) Kursiv / 1) Antikva / 2) Versal / 3) Fetstil
+kond-0157 [Bokstavsform] Vad kallas en stor, ofta utsmyckad första bokstav i en text? | 0) Anfang / 1) Marginal / 2) Ligatur / 3) Vinjett
+kond-0158 [Sättarens ord] Vad kallas den vanliga löpande texten i en bok eller tidning på typografspråk? | 0) Spökskrift / 1) Brödtext / 2) Smörtext / 3) Ingress
+kond-0159 [Bokstavsform] Vad kallas stora bokstäver som bara är lika höga som de små? | 0) Minuskler / 1) Anfanger / 2) Kapitäler / 3) Gemener
+kond-0160 [Tysk skrift] Vilken ålderdomlig tryckstil dominerade länge i Tyskland men förbjöds i officiella trycksaker 1941? | 0) Bodoni / 1) Grotesk / 2) Fraktur / 3) Antikva
+kond-0161 [Typsnitt] Vilken schweizisk typograf skapade typsnittet Univers på 1950-talet? | 0) Hermann Zapf / 1) Paul Renner / 2) Matthew Carter / 3) Adrian Frutiger
+kond-0162 [Typsnitt] Vilket flygbolag använder det runda typsnittet Cooper Black i sin logotyp? | 0) Lufthansa / 1) Norwegian / 2) Ryanair / 3) Easyjet
+kond-0163 [Typsnitt] Vad har Wingdings och Zapf Dingbats gemensamt? | 0) De består av symboler / 1) De ritades av samma person / 2) De kan bara skrivas ut i färg / 3) De saknar siffror men har bokstäver
+kond-0164 [Boktryckare] I vilken stad var renässansens store boktryckare Aldus Manutius verksam? | 0) Florens / 1) Mainz / 2) Venedig / 3) Rom
+kond-0165 [Boktryck] Vad kallas de allra äldsta tryckta böckerna, från 1400-talet? | 0) Palimpsester / 1) Folianter / 2) Almanackor / 3) Inkunabler
+kond-0166 [Skönskrift] Vilket redskap används traditionellt i kinesisk kalligrafi? | 0) En metallstift / 1) En mjuk pensel / 2) En gåspenna / 3) En vass rörpenna
+kond-0167 [I tryckeriet] Vilket slags tryckteknik är linoleumsnitt? | 0) Screentryck / 1) Plantryck / 2) Djuptryck / 3) Högtryck
+kond-0168 [Färgtermer] Vad betyder ordet monokrom om en bild? | 0) Att den är handmålad / 1) Att den har starka kontraster / 2) Att den har en enda färg / 3) Att den saknar ram
+kond-0169 [Färglära] Vad kallas två färger som ligger mitt emot varandra i färgcirkeln? | 0) Komplementfärger / 1) Grundfärger / 2) Pastellfärger / 3) Primärfärger
+kond-0170 [Färglära] Vilken färg blir ljus med hög färgtemperatur, till exempel 10 000 kelvin? | 0) Blåaktig / 1) Gulaktig / 2) Grönaktig / 3) Rödaktig
+kond-0171 [Färgnamn] Efter vilken italiensk stad är en orangebrun jordfärg uppkallad? | 0) Verona / 1) Modena / 2) Pisa / 3) Siena
+kond-0172 [Färgnamn] Vad betyder det italienska ord som har gett den bruna jordfärgen umbra dess namn? | 0) Natt / 1) Kastanj / 2) Åker / 3) Skugga
+kond-0173 [Färgnamn] Vilken dryck har gett namn åt den gulgröna färgen chartreuse? | 0) Ett italienskt vin / 1) En belgisk öl / 2) En fransk likör / 3) Ett japanskt te
+kond-0174 [Färgnamn] Vad har gett namn åt den rosa-lila färgen fuchsia? | 0) En stad / 1) En växt / 2) En ädelsten / 3) En fjäril
+kond-0175 [Färgnamn] Vilken färg är mauve, det franska ordet för malva? | 0) Mörkt grön / 1) Ljust beige / 2) Blekt lila / 3) Klart orange
+kond-0176 [Kemiskt kulört] Vilken färg var det första syntetiska färgämnet, som William Henry Perkin upptäckte 1856? | 0) Orange / 1) Lila / 2) Röd / 3) Grön
+kond-0177 [Växtfärgning] Vilken färg ger rötterna från växten krapp? | 0) Röd / 1) Gul / 2) Grön / 3) Blå
+kond-0178 [Växtfärgning] Vilken färg får man av färgreseda? | 0) Gul / 1) Röd / 2) Blå / 3) Svart
+kond-0179 [Rött tyg] Vad betecknade ordet scharlakan ursprungligen? | 0) En fågel / 1) En blomma / 2) Ett ylletyg / 3) Ett kryddpulver
+kond-0180 [Kejserligt] Vilken färg var i det gamla Kina reserverad för kejsaren och hans söner? | 0) Purpur / 1) Gul / 2) Blå / 3) Vit
+kond-0181 [Ytbehandling] Vad är speciellt med att betsa trä i stället för att måla det? | 0) Träets struktur syns fortfarande / 1) Färgen kan tvättas bort / 2) Ytan blir alltid svart / 3) Träet blir vattentätt
+kond-0182 [Ytbehandling] Vilka djur ger råvaran till schellack, som använts i möbelpolityr? | 0) Musslor / 1) Bin / 2) Silkesmaskar / 3) Sköldlöss
+kond-0183 [Måleriets kemi] Vilken olja är vanligast som bindemedel i konstnärers oljefärg? | 0) Linolja / 1) Kokosolja / 2) Olivolja / 3) Rapsolja
+kond-0184 [Måleriets kemi] Vilket vitt pigment trängde under 1800-talet undan det giftiga blyvittet? | 0) Benvitt / 1) Titanvitt / 2) Kritvitt / 3) Zinkvitt
+kond-0185 [Sittmöbler] Vad är en taburett? | 0) En hopfällbar solstol / 1) En hög barnstol / 2) En stoppad pall utan ryggstöd / 3) En soffa för två personer
+kond-0186 [Sittmöbler] Vad skiljer en karmstol från en vanlig stol? | 0) Den har hjul / 1) Den har armstöd / 2) Den kan fällas ihop / 3) Den saknar ryggstöd
+kond-0187 [Skrivmöbler] Vad kallas en hög skrivmöbel med byrålådor nedtill och en klaff som fälls ut? | 0) Kommod / 1) Chiffonjé / 2) Divan / 3) Vitrinskåp
+kond-0188 [Förvaringsmöbler] Vilken möbel kallas i folkmun för pottskåp? | 0) Kommod / 1) Skänk / 2) Chiffonjé / 3) Etagär
+kond-0189 [Rum och stil] Vilken härskares kejsartid förknippas empirstilen med? | 0) Napoleon I / 1) Ludvig XIV / 2) Franz Joseph / 3) Nikolaj II
+kond-0190 [Rum och stil] Efter vilken svensk kung har den svenska empiren fått sitt namn? | 0) Karl XII / 1) Oscar II / 2) Karl XIV Johan / 3) Gustav III
+kond-0191 [Rum och stil] Vilket havsmotiv är typiskt för rokokons dekorationer? | 0) Ankare / 1) Sjöstjärnor / 2) Delfiner / 3) Snäckor
+kond-0192 [Rum och stil] Vilken arkeologisk sensation 1922 inföll samtidigt som egyptiska motiv var populära inom art déco? | 0) Fyndet av Tutankhamuns grav / 1) Utgrävningen av Troja / 2) Upptäckten av Machu Picchu / 3) Fyndet av Rosettastenen
+kond-0193 [Enkla möbler] Vilken amerikansk religiös rörelse är känd för sina enkla, välgjorda möbler? | 0) Metodisterna / 1) Shakers / 2) Baptisterna / 3) Mormonerna
+kond-0194 [Gustavianskt] Vad arbetade Georg Haupt som vid Gustav III:s hov? | 0) Hovmålare / 1) Möbelsnickare / 2) Urmakare / 3) Guldsmed
+kond-0195 [Möbeldesign] Vad använde italienaren Achille Castiglioni som sits i pallen Mezzadro? | 0) En stekpanna / 1) En cykelsadel / 2) Ett bildäck / 3) En traktorsits
+kond-0196 [Lampor] Vad ville Poul Henningsen undvika med de många skärmarna i sina lampor? | 0) Brandrisk / 1) Damm / 2) Kortslutning / 3) Bländning
+kond-0197 [Tysk design] I vilken stad grundades designskolan Bauhaus 1919? | 0) Dresden / 1) Weimar / 2) München / 3) Hamburg
+kond-0198 [Holländsk design] Vad betyder namnet på konstnärsgruppen De Stijl? | 0) Stålet / 1) Stilen / 2) Stolen / 3) Styrkan
+kond-0199 [Japansk estetik] Vad hyllar den japanska estetiken wabi-sabi? | 0) Det ofullkomliga och förgängliga / 1) Det nya och tekniska / 2) Det stora och symmetriska / 3) Det dyrbara och glänsande
+kond-0200 [Japansk design] Vad betyder mujirushi, som gett varuhuskedjan Muji dess namn? | 0) Bästa pris / 1) Lugnt hem / 2) Ren linje / 3) Inget märke
+kond-0201 [Kaffekultur] Vilken stad förknippas den blåvita pappersmuggen Anthora med? | 0) Istanbul / 1) Paris / 2) New York / 3) Aten
+kond-0202 [Skön säck] Vad betyder Sacco, namnet på Zanottas italienska sittmöbel? | 0) Säck / 1) Moln / 2) Päron / 3) Kudde
+kond-0203 [Formgivarpar] Vilket material pressade makarna Eames till benspjälor under andra världskriget? | 0) Bakelit / 1) Plywood / 2) Kork / 3) Aluminium
+kond-0204 [Amerikansk design] Vilket möbelföretag ledde Florence från 1955, efter maken Hans död? | 0) Zanotta / 1) Vitra / 2) Knoll / 3) Herman Miller
+kond-0205 [Skulptör och formgivare] Hos vilken skulptör var möbeldesignern Isamu Noguchi assistent 1927–1929? | 0) Alberto Giacometti / 1) Henry Moore / 2) Constantin Brâncuși / 3) Auguste Rodin
+kond-0206 [Industridesign] I vilken stad föddes industridesignern Karim Rashid 1960? | 0) Beirut / 1) Karachi / 2) Kairo / 3) Teheran
+kond-0207 [Designpris] Vilket land delar ut designpriset Compasso d'Oro? | 0) Argentina / 1) Italien / 2) Frankrike / 3) Spanien
+kond-0208 [Designpris] I vilket land delas designpriset Red Dot Design Award ut? | 0) USA / 1) Danmark / 2) Tyskland / 3) Nederländerna
+kond-0209 [Brittisk design] Vilken möbelkedja startade britten Terence Conran 1964? | 0) Habitat / 1) Bodum / 2) Laura Ashley / 3) Muji
+kond-0210 [Museer] I vilken stad ligger Victoria and Albert Museum för design och konsthantverk? | 0) Sydney / 1) Edinburgh / 2) London / 3) Toronto
+kond-0211 [Dansk design] Vilken dansk blandningsskål i plast formgav Jacob Jensen 1954? | 0) Margretheskålen / 1) Dagmarskålen / 2) Benediktskålen / 3) Ingridskålen
+kond-0212 [Dansk design] Vad är Erik Magnussens designklassiker EM77 för Stelton? | 0) En termoskanna / 1) En skrivbordslampa / 2) En brödrost / 3) En radio
+kond-0213 [Dansk design] Vilken arkitekt formgav köksserien Cylinda Line i rostfritt stål? | 0) Arne Jacobsen / 1) Finn Juhl / 2) Jørn Utzon / 3) Verner Panton
+kond-0214 [Dansk design] Vilken ny sorts möbel formgav Verner Panton 1960, enligt vissa världens första? | 0) En hopfällbar soffa / 1) En stol av papp / 2) En gungande säng / 3) En uppblåsbar stol
+kond-0215 [Finsk design] Vad betyder Kastehelmi, namnet på en finländsk glasservis? | 0) Snöflinga / 1) Isblomma / 2) Daggdroppe / 3) Sommarregn
+kond-0216 [Svensk stol] Av vilket oväntat material gjordes Jonas Bohlins stol Concrete från 1981? | 0) Papp / 1) Glas / 2) Is / 3) Betong
+kond-0217 [Svensk stol] Var fick Carl Malmsten idén till pinnstolen Lilla Åland? | 0) I en kyrka / 1) I ett fängelse / 2) På en krog / 3) På en ångbåt
+kond-0218 [Slagord] Vilket slagord för god formgivning lanserade Gregor Paulsson i en skrift 1919? | 0) Ordning och reda / 1) Form följer pris / 2) Skönhet åt folket / 3) Vackrare vardagsvara
+kond-0219 [Slagord] Vilken författare gav 1899 ut skriften Skönhet för alla? | 0) Elin Wägner / 1) Ellen Key / 2) Fredrika Bremer / 3) Selma Lagerlöf
+kond-0220 [Designskolor] På vilken ö grundade Carl Malmsten hantverksskolan Capellagården? | 0) Öland / 1) Orust / 2) Tjörn / 3) Gotland
+kond-0221 [Nationaldräkt] Vilken drottning gjorde Sverigedräkten känd genom att bära den på nationaldagen 1983? | 0) Sofia / 1) Viktoria / 2) Louise / 3) Silvia
+kond-0222 [Damasktyg] Vilken stad i Mellanöstern har gett namn åt den mönstervävda damasten? | 0) Bagdad / 1) Jerusalem / 2) Damaskus / 3) Kairo
+kond-0223 [Tyglära] Vilken irakisk stad har gett namn åt det tunna tyget muslin? | 0) Bagdad / 1) Kirkuk / 2) Mosul / 3) Basra
+kond-0224 [Uniformsfärg] Vad betyder det ord på urdu som har gett khaki dess namn? | 0) Gräsgrön / 1) Dammfärgad / 2) Lejongul / 3) Solbränd
+kond-0225 [Stickat] Vilka två slags maskor växlar man mellan i vanlig stickning? | 0) Raka och sneda / 1) Räta och aviga / 2) Fasta och lösa / 3) Varp och inslag
+kond-0226 [I bokhyllan] Vad berättar ett exlibris på pärmens insida? | 0) Vem som tryckt boken / 1) Vem som äger boken / 2) Vad boken har kostat / 3) När boken gavs ut
+kond-0227 [Tydliga tecken] Vad kallas en förenklad bildsymbol, till exempel på en toalettdörr? | 0) Pangram / 1) Piktogram / 2) Exlibris / 3) Monogram
+kond-0228 [Tyg med stil] Vad kännetecknar en plisserad kjol? | 0) Rutigt mönster / 1) Invävda pärlor / 2) Täta veck / 3) Långa fransar
+kond-0229 [Tyg med stil] Vad kallas de små, tunna och blänkande skivor som sys fast på festkläder? | 0) Paljetter / 1) Knypplar / 2) Volanger / 3) Fasetter
+kond-0230 [Tyg med stil] Vad kallas en rynkad, dekorativ tygkant på en kjol eller gardin? | 0) Volang / 1) Slå / 2) Fåll / 3) Paljett
+kond-0231 [Från får till garn] Vad gör man när man kardar ull? | 0) Virar den till nystan / 1) Kammar fibrerna åt samma håll / 2) Klipper av den från fåret / 3) Färgar den i ett bad
+kond-0232 [Belysning] Vad kallas en stor, ståtlig ljusstake med flera armar? | 0) Lampett / 1) Kandelaber / 2) Plafond / 3) Lykta
+kond-0233 [Belysning] Vad kallas en ljusstake som är gjord för att sitta på väggen? | 0) Lampett / 1) Kandelaber / 2) Lanterna / 3) Ljuskrona
+kond-0234 [Vid fönstret] Vad kallas ett solskydd av vågräta lameller som hänger i fönstret? | 0) Markis / 1) Persienn / 2) Rullgardin / 3) Volang
+kond-0235 [I smedjan] Vad heter det tunga underlag som smeden hamrar metallen mot? | 0) Städ / 1) Bälg / 2) Släde / 3) Ässja
+kond-0236 [Färgnamn] Vilken blomma har gett namn åt färgen violett? | 0) Krokusen / 1) Syrenen / 2) Violen / 3) Lavendeln
+kond-0237 [Typsnitt] Vad betyder det franska uttrycket sans serif ordagrant? | 0) Utan serif / 1) Rak serif / 2) Med serif / 3) Dubbel serif
+kond-0238 [Typsnitt] Vad ska det lediga typsnittet Comic Sans föra tankarna till? | 0) Gamla filmaffischer / 1) Skolans skrivstil / 2) Pratbubblor i serier / 3) Graffiti i tunnelbanan
+kond-0239 [Självlysande] Vilken färg lyser uranglas i när det belyses med UV-ljus? | 0) Grönt / 1) Violett / 2) Orange / 3) Rött
+kond-0240 [Designklassiker] Hur många ben har Eero Saarinens Tulpanstol från 1950-talet? | 0) Fyra / 1) Ett / 2) Tre / 3) Två
+kond-0241 [Porslin] I vilket land har porslinstillverkaren Villeroy & Boch sitt huvudkontor? | 0) Frankrike / 1) Schweiz / 2) Tyskland / 3) Belgien
+kond-0242 [Kakao med blick] Vad pryder kakaoförpackningen som Olle Eksell blev känd för? | 0) Ett par ögon / 1) En leende sol / 2) En papegoja / 3) En kakaoböna
+kond-0243 [Danskt porslin] Vad pryder servisen Flora Danica, som beställdes av kronprins Fredrik 1790? | 0) Danska fåglar / 1) Danska slott / 2) Danska blommor / 3) Danska skepp
+kond-0244 [Glaskonst] Hur formas skålarna i Sven Palmqvists glasserie Fuga? | 0) Glaset gjuts i sand / 1) Glaset viks för hand / 2) Glaset slungas ut i en roterande form / 3) Glaset skärs ur ett block
+kond-0245 [Pigmentets väg] Från vilket nuvarande land hämtades pigmentet ultramarin främst till Europa under medeltiden? | 0) Egypten / 1) Afghanistan / 2) Sri Lanka / 3) Etiopien
+kond-0246 [Ädelstenar] Vilken färg förknippas smyckestenen jade främst med? | 0) Gul / 1) Blå / 2) Grön / 3) Röd
+kond-0247 [Tyglära] Vad kallas det tunna bomullstyget med omväxlande släta och bubbliga ränder? | 0) Bäckebölja / 1) Manchester / 2) Kalikå / 3) Mollskinn
+kond-0248 [Förvaringsmöbler] Vad är en etagär avsedd för? | 0) Ytterkläder / 1) Vinflaskor / 2) Prydnadsföremål / 3) Brevpapper
+kond-0249 [Japansk textil] Vad kännetecknar de gamla japanska textilier som kallas boro? | 0) De är lagade och lappade / 1) De är målade med tusch / 2) De är vävda med guldtråd / 3) De är stickade av silke
+kond-0250 [Träslag] Vilket annat namn används för möbelträslaget rosenträ? | 0) Palisander / 1) Ebenholts / 2) Teak / 3) Mahogny

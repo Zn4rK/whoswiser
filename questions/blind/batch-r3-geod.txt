@@ -1,0 +1,250 @@
+geod-0001 [Landskapsresan] I vilket landskap ligger Gävle? | 0) Hälsingland / 1) Uppland / 2) Dalarna / 3) Gästrikland
+geod-0002 [Länsresidens] Vilken stad är residensstad i Västernorrlands län? | 0) Härnösand / 1) Sundsvall / 2) Örnsköldsvik / 3) Kramfors
+geod-0003 [Där landshövdingen bor] Vilken stad är residensstad i Södermanlands län? | 0) Eskilstuna / 1) Katrineholm / 2) Strängnäs / 3) Nyköping
+geod-0004 [Örlogsstaden] På vilken ö ligger Karlskronas stadskärna? | 0) Tjurkö / 1) Sturkö / 2) Trossö / 3) Hasslö
+geod-0005 [Vid ån] Vilken å mynnar i havet vid Halmstad? | 0) Ätran / 1) Lagan / 2) Nissan / 3) Viskan
+geod-0006 [Residensstäder] Vilken stad är residensstad i Kronobergs län? | 0) Växjö / 1) Ljungby / 2) Älmhult / 3) Kalmar
+geod-0007 [Länsresidens] Vilken stad är residensstad i Östergötlands län? | 0) Norrköping / 1) Motala / 2) Linköping / 3) Mjölby
+geod-0008 [Där landshövdingen bor] Vilken stad är residensstad i Norrbottens län? | 0) Luleå / 1) Kiruna / 2) Piteå / 3) Boden
+geod-0009 [Norrlandskusten] Invid vilken älv ligger Umeå? | 0) Skellefteälven / 1) Ångermanälven / 2) Umeälven / 3) Piteälven
+geod-0010 [Sverigekartan] I vilket landskap ligger Örnsköldsvik? | 0) Medelpad / 1) Västerbotten / 2) Ångermanland / 3) Jämtland
+geod-0011 [Öar i norr] Vilken ö i Örnsköldsviks skärgård räknas som Sveriges högsta ö? | 0) Ulvön / 1) Trysunda / 2) Holmön / 3) Mjältön
+geod-0012 [Rätt landskap] I vilket landskap ligger Hudiksvall? | 0) Gästrikland / 1) Hälsingland / 2) Medelpad / 3) Härjedalen
+geod-0013 [Västkusten] I vilket landskap ligger Uddevalla? | 0) Dalsland / 1) Västergötland / 2) Bohuslän / 3) Halland
+geod-0014 [Kors och tvärs i Sverige] Vilken är den enda orten i Dalsland som har fått stadsprivilegier? | 0) Bengtsfors / 1) Mellerud / 2) Ed / 3) Åmål
+geod-0015 [Under havsytan] I vilken stad finns Sveriges lägsta punkt, 2,41 meter under havsytan? | 0) Kristianstad / 1) Trelleborg / 2) Landskrona / 3) Ystad
+geod-0016 [Kartans kanter] Vilken stad brukar räknas som Sveriges västligaste? | 0) Lysekil / 1) Uddevalla / 2) Kungälv / 3) Strömstad
+geod-0017 [Kartans kanter] Vilken är Sveriges östligaste tätort? | 0) Kalix / 1) Pajala / 2) Haparanda / 3) Övertorneå
+geod-0018 [Vattenfall] Vilken älvs fallområde var det som ursprungligen kallades Trollhättan? | 0) Göta älv / 1) Klarälven / 2) Dalälven / 3) Ätran
+geod-0019 [Sjöarnas land] Vad bildade Siljansringen i Dalarna för omkring 377 miljoner år sedan? | 0) Ett meteoritnedslag / 1) Ett vulkanutbrott / 2) Inlandsisens tryck / 3) En jordbävning
+geod-0020 [Sjöarnas land] Vilken är till ytan Sveriges tredje största sjö? | 0) Hjälmaren / 1) Storsjön / 2) Siljan / 3) Mälaren
+geod-0021 [Sjöarnas land] Vilken sjö är till ytan Sveriges femte största? | 0) Siljan / 1) Torneträsk / 2) Hornavan / 3) Storsjön
+geod-0022 [Sjöarnas land] Vilken är Skånes största sjö? | 0) Ivösjön / 1) Ringsjön / 2) Vombsjön / 3) Immeln
+geod-0023 [Kranvatten] Vilken småländsk sjö förser många skånska kommuner med dricksvatten genom en lång tunnel? | 0) Åsnen / 1) Bolmen / 2) Möckeln / 3) Vidöstern
+geod-0024 [Vilda älvar] Vilken av dessa älvar är en av Sveriges fyra stora outbyggda nationalälvar? | 0) Luleälven / 1) Umeälven / 2) Indalsälven / 3) Kalixälven
+geod-0025 [Vilda älvar] Vilken älv rinner från Jämtlandsfjällen genom Storsjön och vidare mot Bottenhavet? | 0) Ljungan / 1) Indalsälven / 2) Ljusnan / 3) Ångermanälven
+geod-0026 [Vilda älvar] Vilken älv är Vindelälven ett biflöde till? | 0) Umeälven / 1) Skellefteälven / 2) Piteälven / 3) Ångermanälven
+geod-0027 [Fiskevatten] Vilken blekingsk å är världskänd för sitt laxfiske? | 0) Ronnebyån / 1) Mörrumsån / 2) Lyckebyån / 3) Nättrabyån
+geod-0028 [Vid ån] Vilken å rinner genom Borås? | 0) Viskan / 1) Ätran / 2) Nissan / 3) Säveån
+geod-0029 [Vid ån] Vilken å rinner genom Örebro? | 0) Arbogaån / 1) Svartån / 2) Eskilstunaån / 3) Kolbäcksån
+geod-0030 [Vid ån] Vilket vattendrag rinner genom Norrköping ut i Bråviken? | 0) Stångån / 1) Motala ström / 2) Nyköpingsån / 3) Svartån
+geod-0031 [Över gränsen] Genom vilken stor norsk sjö flyter Klarälven i sitt övre lopp? | 0) Femunden / 1) Mjøsa / 2) Tyrifjorden / 3) Randsfjorden
+geod-0032 [Europas sjöar] Vilken sjö är Europas tredje största insjö, efter Ladoga och Onega? | 0) Peipus / 1) Saimen / 2) Vänern / 3) Vättern
+geod-0033 [Fjällvärlden] Varför är Kebnekaises sydtopp sedan 2018 lägre än nordtoppen? | 0) Glaciären på toppen har smält / 1) Ett stort bergras har skett / 2) Landhöjningen har avstannat / 3) Toppen har vittrat av vinden
+geod-0034 [Berg och backar] Vid vilken sjös strand reser sig berget Omberg? | 0) Vänern / 1) Vättern / 2) Roxen / 3) Tåkern
+geod-0035 [Öar i insjöar] Vilken är den största ön i Siljan? | 0) Frösön / 1) Sollerön / 2) Visingsö / 3) Selaön
+geod-0036 [Slott på ö] På vilken ö i Vänern ligger Läckö slott? | 0) Djurö / 1) Kållandsö / 2) Torsö / 3) Hammarö
+geod-0037 [Slott på ö] På vilken ö i Mälaren ligger Drottningholms slott? | 0) Ekerö / 1) Adelsö / 2) Kungsholmen / 3) Lovön
+geod-0038 [Västkusten] På vilken ö ligger Carlstens fästning? | 0) Tjörn / 1) Hönö / 2) Käringön / 3) Marstrandsön
+geod-0039 [Kartans kanter] Vilka öar är Sveriges västligaste bebodda plats? | 0) Orust / 1) Tjörn / 2) Marstrandsön / 3) Kosteröarna
+geod-0040 [Namnet ljuger] I vilket landskap ligger ön Hallands Väderö? | 0) Halland / 1) Blekinge / 2) Bohuslän / 3) Skåne
+geod-0041 [Öar i norr] Vilken ögrupp i Norra Kvarken hör till Umeå kommun? | 0) Holmöarna / 1) Valsörarna / 2) Rönnskär / 3) Haparanda skärgård
+geod-0042 [Skärgårdsliv] På vilken ö ligger fyren Landsort i Stockholms södra skärgård? | 0) Utö / 1) Öja / 2) Ornö / 3) Torö
+geod-0043 [Skärgårdsliv] På vilken ö ligger Sandhamn i Stockholms skärgård? | 0) Värmdö / 1) Sandön / 2) Möja / 3) Ljusterö
+geod-0044 [Fyrar] Vad kallas fyren på Ölands södra udde, Sveriges högsta fyr? | 0) Långe Erik / 1) Långe Jan / 2) Kullens fyr / 3) Falsterbo fyr
+geod-0045 [Havet runt oss] Vilket hav ligger mellan danska Jylland, svenska Bohuslän och södra Norge? | 0) Kattegatt / 1) Nordsjön / 2) Norska havet / 3) Skagerrak
+geod-0046 [Vattenfall] I vilken älv ligger Storforsen, en av Europas största forsar? | 0) Luleälven / 1) Piteälven / 2) Skellefteälven / 3) Kalixälven
+geod-0047 [Vattenfall] I vilket landskap ligger vattenfallet Tännforsen? | 0) Härjedalen / 1) Lappland / 2) Ångermanland / 3) Jämtland
+geod-0048 [Fjordlandet] Vilken fjord är, med sina 180 kilometer, Norges näst längsta? | 0) Hardangerfjorden / 1) Oslofjorden / 2) Trondheimsfjorden / 3) Geirangerfjorden
+geod-0049 [Norska öar] Vilken är Norges största ö, om man bortser från Svalbard? | 0) Hinnøya / 1) Senja / 2) Magerøya / 3) Austvågøy
+geod-0050 [Norska öar] Vilken stad är centralort för ögruppen Lofoten? | 0) Bodø / 1) Harstad / 2) Svolvær / 3) Narvik
+geod-0051 [Norska städer] Vilken norsk stad brukar kallas landets oljehuvudstad? | 0) Bergen / 1) Haugesund / 2) Kristiansand / 3) Stavanger
+geod-0052 [Norska städer] Vilken norsk stad är framför allt känd för sin jugendarkitektur? | 0) Trondheim / 1) Tromsø / 2) Ålesund / 3) Drammen
+geod-0053 [Världsarv i norr] Vilken norsk bergsstad på världsarvslistan levde på koppar fram till 1977? | 0) Røros / 1) Kongsberg / 2) Lillehammer / 3) Kirkenes
+geod-0054 [Ishavsöar] Vad heter vulkanen på Jan Mayen, världens nordligaste aktiva vulkan? | 0) Hekla / 1) Katla / 2) Beerenberg / 3) Askja
+geod-0055 [Isiga anspråk] Vilket land gör anspråk på Drottning Mauds land i Antarktis? | 0) Norge / 1) Danmark / 2) Storbritannien / 3) Sverige
+geod-0056 [Fjällvärlden] Vilket berg i Jotunheimen är Norges näst högsta? | 0) Snøhetta / 1) Store Skagastølstind / 2) Glittertind / 3) Rondeslottet
+geod-0057 [Isens rike] Vilken glaciär i Nordnorge är egentligen två glaciärer, varav den västra är Norges näst största? | 0) Folgefonna / 1) Hardangerjøkulen / 2) Svartisen / 3) Jostedalsbreen
+geod-0058 [Djupt vatten] Vilken norsk sjö är med sina 514 meter Europas djupaste insjö? | 0) Hornindalsvatnet / 1) Mjøsa / 2) Tinnsjå / 3) Femunden
+geod-0059 [Ishavsöar] Vad är Barentsburg på Svalbard? | 0) En rysk gruvort / 1) En norsk forskningsby / 2) Svalbards flygplats / 3) En nedlagd valfångststation
+geod-0060 [Insjö i Norge] Vid vilken sjö ligger Lillehammer? | 0) Femunden / 1) Randsfjorden / 2) Tyrifjorden / 3) Mjøsa
+geod-0061 [Havets krafter] Nära vilken norsk stad finns tidvattenströmmen Saltstraumen? | 0) Tromsø / 1) Bodø / 2) Narvik / 3) Ålesund
+geod-0062 [Ishavsöar] Vilken ö ligger i Norra ishavet, söder om Svalbard? | 0) Jan Mayen / 1) Novaja Zemlja / 2) Björnön / 3) Vajgatj
+geod-0063 [Danska vatten] Vilket är Danmarks längsta vattendrag? | 0) Gudenå / 1) Skjern Å / 2) Suså / 3) Storå
+geod-0064 [Danska vatten] Vilken är Danmarks största insjö? | 0) Furesø / 1) Esrum Sø / 2) Mossø / 3) Arresø
+geod-0065 [Danska sund] Vilket sund skiljer Jylland från Fyn? | 0) Stora Bält / 1) Öresund / 2) Limfjorden / 3) Lilla Bält
+geod-0066 [Danska sund] Vilket 180 kilometer långt sund i Jylland förbinder Nordsjön med Kattegatt? | 0) Lilla Bält / 1) Mariager Fjord / 2) Ringkøbing Fjord / 3) Limfjorden
+geod-0067 [Danska städer] Vilken är Danmarks näst största stad? | 0) Odense / 1) Aalborg / 2) Esbjerg / 3) Århus
+geod-0068 [Danska städer] Vilken dansk hamnstad anlades sedan Danmark förlorat Altona i kriget 1864? | 0) Frederikshavn / 1) Fredericia / 2) Esbjerg / 3) Hirtshals
+geod-0069 [Danska naturen] Vad är Råbjerg Mile mellan Skagen och Frederikshavn? | 0) En kritklippa / 1) En hed med gravhögar / 2) En lång sandrevel ut i havet / 3) En vandrande sanddyn
+geod-0070 [Östersjööar] På vilken ö ligger den medeltida borgruinen Hammershus? | 0) Gotland / 1) Öland / 2) Bornholm / 3) Møn
+geod-0071 [Färöarna] Vilken är Färöarnas största ö? | 0) Streymoy / 1) Eysturoy / 2) Vágar / 3) Suðuroy
+geod-0072 [Grönland] Vad heter Grönlands högsta berg? | 0) Mont Forel / 1) Gunnbjørn Fjeld / 2) Petermann Bjerg / 3) Beerenberg
+geod-0073 [Sagaön] Vad betyder namnet på det isländska vattenfallet Gullfoss? | 0) Måsfallet / 1) Gudarnas fall / 2) Guldfallet / 3) Vita fallet
+geod-0074 [Sagaön] Vilken är Islands största sjö? | 0) Mývatn / 1) Þingvallavatn / 2) Lagarfljót / 3) Hvítárvatn
+geod-0075 [Polcirkeln] Vilken bebodd isländsk ö ligger norr om norra polcirkeln? | 0) Heimaey / 1) Flatey / 2) Grímsey / 3) Viðey
+geod-0076 [Sagaön] Vilken isländsk sjö har fått sitt namn efter alla myggor i området? | 0) Þingvallavatn / 1) Mývatn / 2) Lögurinn / 3) Kleifarvatn
+geod-0077 [Finland runt] Vilken sjö i finska Lappland är Finlands tredje största? | 0) Uleträsk / 1) Pielisjärvi / 2) Kallavesi / 3) Enare träsk
+geod-0078 [Kartans kanter] Vilken är Finlands sydligaste stad? | 0) Ekenäs / 1) Hangö / 2) Borgå / 3) Lovisa
+geod-0079 [Skärgårdsliv] Vilket havsområde ligger mellan fasta Åland och det finländska fastlandet? | 0) Ålands hav / 1) Bottenhavet / 2) Skärgårdshavet / 3) Finska viken
+geod-0080 [Gränsfall] Vilket litet skär delas sedan 1921 av gränsen mellan Sverige och Finland? | 0) Märket / 1) Signilskär / 2) Understen / 3) Söderarm
+geod-0081 [På svenska] Vad heter den finländska staden Oulu på svenska? | 0) Vasa / 1) Karleby / 2) Jakobstad / 3) Uleåborg
+geod-0082 [Gränsfall] Vilken finländsk stad ligger alldeles intill Haparanda, på andra sidan gränsen? | 0) Torneå / 1) Kemi / 2) Uleåborg / 3) Rovaniemi
+geod-0083 [Finland runt] Vilken stad rinner Aura å igenom innan den når havet? | 0) Björneborg / 1) Åbo / 2) Nystad / 3) Raumo
+geod-0084 [Finland runt] I vilket finländskt landskap ligger Helsingfors? | 0) Egentliga Finland / 1) Nyland / 2) Tavastland / 3) Kymmenedalen
+geod-0085 [Finland runt] Vilket finländskt landskaps centralort är Vasa? | 0) Satakunta / 1) Österbotten / 2) Mellersta Finland / 3) Kajanaland
+geod-0086 [Gränsfall] Vilken biflod till Torne älv utgör en del av riksgränsen mellan Sverige och Finland? | 0) Muonioälven / 1) Kalixälven / 2) Lainioälven / 3) Tärendö älv
+geod-0087 [Gränsfall] Vilken älv bildar på en lång sträcka gräns mellan Norge och Ryssland? | 0) Tanaälven / 1) Pasvikälven / 2) Altaälven / 3) Neiden
+geod-0088 [Sápmi] I vilken norsk ort ligger det norska sametinget? | 0) Kautokeino / 1) Karasjok / 2) Tromsø / 3) Alta
+geod-0089 [Sápmi] Vilket land omfattar samernas område Sápmi, förutom Sverige, Norge och Finland? | 0) Island / 1) Ryssland / 2) Estland / 3) Danmark
+geod-0090 [Norra Europa] Vilka tre länder omfattar Skandinavien i traditionell, snäv mening? | 0) Norge, Sverige och Finland / 1) Danmark, Norge och Sverige / 2) Sverige, Finland och Island / 3) Danmark, Sverige och Finland
+geod-0091 [Norra Europa] Vad kallas området som omfattar Skandinaviska halvön, Finland, Kolahalvön och Karelen? | 0) Nordkalotten / 1) Barentsregionen / 2) Sápmi / 3) Fennoskandien
+geod-0092 [Norra Europa] Vilket historiskt landområde ligger i dag inom både Finlands och Rysslands gränser? | 0) Österbotten / 1) Ingermanland / 2) Karelen / 3) Nyland
+geod-0093 [Storstäder] Vilken är Sveriges näst största tätort, efter Stockholm? | 0) Malmö / 1) Uppsala / 2) Göteborg / 3) Västerås
+geod-0094 [Storstäder] Vilken är Sveriges tredje största tätort? | 0) Uppsala / 1) Göteborg / 2) Linköping / 3) Malmö
+geod-0095 [Huvudstäder vid vatten] Mellan vilken sjö och Saltsjön växte Stockholm fram? | 0) Vänern / 1) Hjälmaren / 2) Mälaren / 3) Vättern
+geod-0096 [Huvudstäder vid vatten] Vid vilket sund ligger Köpenhamn? | 0) Stora Bält / 1) Öresund / 2) Lilla Bält / 3) Kattegatt
+geod-0097 [Grönland] Vilken fjord på östra Grönland räknas som världens längsta? | 0) Sognefjorden / 1) Kangerlussuaq / 2) Ilulissat isfjord / 3) Scoresby sund
+geod-0098 [Ishavet] Vilket hav ligger mellan Grönland i väster och Svalbard i öster? | 0) Barents hav / 1) Labradorhavet / 2) Beauforthavet / 3) Grönlandshavet
+geod-0099 [Eldens ö] Vilken isländsk fiskeort fick utrymmas i november 2023 på grund av vulkanisk aktivitet? | 0) Hafnarfjörður / 1) Grindavík / 2) Höfn / 3) Ísafjörður
+geod-0100 [Eldens ö] Mellan vilka två kontinentalplattor ligger Þingvellir på Island? | 0) Afrikanska och Eurasiska plattan / 1) Nordamerikanska och Stillahavsplattan / 2) Eurasiska och Arabiska plattan / 3) Nordamerikanska och Eurasiska plattan
+geod-0101 [Ishavsöar] Vilket land hör ön Jan Mayen i Norra ishavet till? | 0) Danmark / 1) Island / 2) Norge / 3) Storbritannien
+geod-0102 [Havet runt oss] Vilket havsområde ligger mellan Sverige och Danmark, mellan Skagerrak och Bälten? | 0) Kattegatt / 1) Öresund / 2) Nordsjön / 3) Hanöbukten
+geod-0103 [Havet runt oss] Vilken vik av Östersjön ligger mellan Sverige och Finland? | 0) Finska viken / 1) Bottniska viken / 2) Rigabukten / 3) Hanöbukten
+geod-0104 [Kartans kanter] Vilket nordiskt land har Nordens sydligaste punkt? | 0) Sverige / 1) Norge / 2) Danmark / 3) Finland
+geod-0105 [Världsarv i norr] I vilket land ligger kalkstensklinten Stevns klint, världsarv sedan 2014? | 0) Sverige / 1) Danmark / 2) Tyskland / 3) Polen
+geod-0106 [Öar i Europa] Vilken är Europas näst största ö, efter Storbritannien? | 0) Irland / 1) Sicilien / 2) Island / 3) Spetsbergen
+geod-0107 [Västkusten] Vad kallas havet vid Sveriges västkust, som omfattar Skagerrak, Kattegatt och Öresund? | 0) Västerhavet / 1) Nordsjön / 2) Bälthavet / 3) Östersjön
+geod-0108 [Storstäder] Vilken är Sveriges fjärde största tätort? | 0) Uppsala / 1) Västerås / 2) Örebro / 3) Linköping
+geod-0109 [Landskapsresan] I vilket landskap ligger Borlänge, landskapets största tätort? | 0) Västmanland / 1) Gästrikland / 2) Dalarna / 3) Värmland
+geod-0110 [Sverigekartan] I vilket landskap ligger Motala? | 0) Västergötland / 1) Östergötland / 2) Närke / 3) Småland
+geod-0111 [Rätt landskap] I vilket landskap ligger Varberg? | 0) Halland / 1) Bohuslän / 2) Västergötland / 3) Skåne
+geod-0112 [Norrlandskusten] I vilket landskap ligger Piteå? | 0) Västerbotten / 1) Lappland / 2) Ångermanland / 3) Norrbotten
+geod-0113 [Kors och tvärs i Sverige] I vilket landskap ligger Trollhättan? | 0) Bohuslän / 1) Västergötland / 2) Dalsland / 3) Värmland
+geod-0114 [Landskapsresan] I vilket landskap ligger Eskilstuna? | 0) Västmanland / 1) Närke / 2) Uppland / 3) Södermanland
+geod-0115 [Lurigt läge] I vilket landskap ligger Karlskoga? | 0) Närke / 1) Västmanland / 2) Värmland / 3) Dalsland
+geod-0116 [Lurigt läge] I vilket landskap ligger Södertälje? | 0) Uppland / 1) Västmanland / 2) Östergötland / 3) Södermanland
+geod-0117 [Lurigt läge] I vilket landskap ligger Lycksele? | 0) Lappland / 1) Västerbotten / 2) Ångermanland / 3) Norrbotten
+geod-0118 [Lurigt läge] I vilket landskap ligger Sveg? | 0) Jämtland / 1) Hälsingland / 2) Härjedalen / 3) Dalarna
+geod-0119 [Lurigt läge] I vilket landskap ligger Enköping? | 0) Uppland / 1) Västmanland / 2) Södermanland / 3) Närke
+geod-0120 [Fjällvärlden] I vilket landskap ligger Kebnekaise? | 0) Norrbotten / 1) Lappland / 2) Jämtland / 3) Västerbotten
+geod-0121 [Fjällvärlden] I vilket landskap ligger fjällorten Åre? | 0) Härjedalen / 1) Jämtland / 2) Lappland / 3) Dalarna
+geod-0122 [Bygder] I vilket landskap ligger Österlen? | 0) Skåne / 1) Blekinge / 2) Öland / 3) Halland
+geod-0123 [Bygder] I vilket landskap ligger kustområdet Roslagen? | 0) Södermanland / 1) Uppland / 2) Gästrikland / 3) Östergötland
+geod-0124 [Bygder] Tornedalen ligger i nordöstra Sverige och i vilket annat land? | 0) Norge / 1) Finland / 2) Ryssland / 3) Estland
+geod-0125 [Bygder] Vilken skogsbygd utgör gränsområde mellan Västergötland och Närke? | 0) Kolmården / 1) Hallandsåsen / 2) Tiveden / 3) Glaskogen
+geod-0126 [Bygder] Vilken halvö i nordvästra Skåne ligger mellan Laholmsbukten och Skälderviken? | 0) Kullahalvön / 1) Falsterbonäset / 2) Bjärehalvön / 3) Listerlandet
+geod-0127 [Län för län] Vilket är Sveriges till ytan största län? | 0) Norrbottens län / 1) Västerbottens län / 2) Jämtlands län / 3) Dalarnas län
+geod-0128 [Residensstäder] Vilken stad är residensstad i Västra Götalands län? | 0) Vänersborg / 1) Borås / 2) Göteborg / 3) Skövde
+geod-0129 [Länsresidens] Vilken stad är residensstad i Skåne län? | 0) Kristianstad / 1) Malmö / 2) Lund / 3) Helsingborg
+geod-0130 [Där landshövdingen bor] Vilken stad är residensstad i Dalarnas län? | 0) Borlänge / 1) Mora / 2) Falun / 3) Ludvika
+geod-0131 [Residensstäder] Vilken stad är residensstad i Värmlands län? | 0) Arvika / 1) Kristinehamn / 2) Karlskoga / 3) Karlstad
+geod-0132 [Länsresidens] Vilken stad är residensstad i Västmanlands län? | 0) Köping / 1) Sala / 2) Arboga / 3) Västerås
+geod-0133 [Kommunkoll] Vilken är Sveriges till ytan största kommun? | 0) Kiruna kommun / 1) Jokkmokks kommun / 2) Gällivare kommun / 3) Arjeplogs kommun
+geod-0134 [Kommunkoll] Hur många kommuner är Sverige indelat i? | 0) 290 / 1) 210 / 2) 312 / 3) 278
+geod-0135 [Landsdelar] Vilka är Sveriges tre traditionella landsdelar? | 0) Götaland, Svealand och Lappland / 1) Skåne, Svealand och Norrland / 2) Svealand, Götaland och Norrland / 3) Götaland, Mälardalen och Norrland
+geod-0136 [Landsdelar] Vilken är till ytan den största av Sveriges landsdelar? | 0) Svealand / 1) Götaland / 2) Norrland / 3) Lappland
+geod-0137 [Landsdelar] Hur många landskap räknas traditionellt till Norrland? | 0) Sju / 1) Fem / 2) Nio / 3) Elva
+geod-0138 [Landsdelar] Till vilken landsdel räknas Värmland sedan 1815? | 0) Götaland / 1) Norrland / 2) Västsverige / 3) Svealand
+geod-0139 [Sverigekartan] Vilket är Sveriges sydligaste landskap? | 0) Skåne / 1) Blekinge / 2) Halland / 3) Öland
+geod-0140 [Nordligt läge] I vilket land ligger den berömda udden Nordkap? | 0) Norge / 1) Finland / 2) Sverige / 3) Island
+geod-0141 [Fjordlandet] I vilket land ligger Geirangerfjorden? | 0) Island / 1) Danmark / 2) Norge / 3) Skottland
+geod-0142 [Nordiska städer] I vilket land ligger staden Ålborg? | 0) Norge / 1) Danmark / 2) Sverige / 3) Tyskland
+geod-0143 [Nordiska städer] I vilket land ligger staden Kristiansand? | 0) Danmark / 1) Sverige / 2) Norge / 3) Finland
+geod-0144 [Nordiska städer] I vilket land ligger staden Kuopio? | 0) Finland / 1) Estland / 2) Ryssland / 3) Sverige
+geod-0145 [Östersjön] I vilket hav ligger Gotland? | 0) Nordsjön / 1) Bottenhavet / 2) Kattegatt / 3) Östersjön
+geod-0146 [Norra Europa] Vilken halvö omfattar hela Norge och Sverige? | 0) Jylland / 1) Skandinaviska halvön / 2) Kolahalvön / 3) Iberiska halvön
+geod-0147 [Bergväggar] Vilken bergvägg i Romsdalen är Europas högsta lodräta bergvägg? | 0) Preikestolen / 1) Kjeragbolten / 2) Trolltunga / 3) Trollveggen
+geod-0148 [Nordligt läge] I vilket land ligger EU:s nordligaste punkt? | 0) Sverige / 1) Danmark / 2) Estland / 3) Finland
+geod-0149 [Smeknamn] Vilken finländsk stad kallas Finlands Manchester? | 0) Åbo / 1) Lahtis / 2) Uleåborg / 3) Tammerfors
+geod-0150 [Smeknamn] Vilken svensk stad kallas ofta Smålands Jerusalem? | 0) Växjö / 1) Jönköping / 2) Kalmar / 3) Vetlanda
+geod-0151 [Smeknamn] I vilken stad kallas centrum Stenstaden, sedan bara stenhus fick byggas efter branden 1888? | 0) Umeå / 1) Sundsvall / 2) Gävle / 3) Härnösand
+geod-0152 [Vid älven] Vilken stad ligger där Göta älv rinner ut ur Vänern? | 0) Trollhättan / 1) Lidköping / 2) Vänersborg / 3) Åmål
+geod-0153 [Insjöar i Finland] Vid vilken sjös norra ände ligger Jyväskylä? | 0) Päijänne / 1) Saimen / 2) Näsijärvi / 3) Pielisjärvi
+geod-0154 [Insjöar i Finland] Vilken flod rinner från Saimen till Ladoga? | 0) Kymmene älv / 1) Vuoksen / 2) Svir / 3) Neva
+geod-0155 [Sagaön] Vad kallas halvön och regionen i nordvästra Island? | 0) Reykjanes / 1) Västfjordarna / 2) Snæfellsnes / 3) Austurland
+geod-0156 [Eldens ö] Vilken vulkanisk halvö ligger på sydvästra Island, nära Reykjavik? | 0) Snæfellsnes / 1) Reykjanes / 2) Västfjordarna / 3) Tröllaskagi
+geod-0157 [Sagaön] Vilken isländsk stad vid bukten Skjálfandi har blivit ett centrum för valskådning? | 0) Akureyri / 1) Ísafjörður / 2) Húsavík / 3) Höfn
+geod-0158 [Färöarna] Vilken är Färöarnas näst största tätort? | 0) Tórshavn / 1) Klaksvík / 2) Tvøroyri / 3) Runavík
+geod-0159 [Färöarna] Vad heter Färöarnas största sjö? | 0) Fjallavatn / 1) Toftavatn / 2) Sandsvatn / 3) Sørvágsvatn
+geod-0160 [Ishavsöar] Vilken är den näst största ön i ögruppen Svalbard? | 0) Edgeøya / 1) Björnön / 2) Nordostlandet / 3) Prins Karls forland
+geod-0161 [Danska öar] Vilken dansk ö söder om Själland har Nakskov som största ort? | 0) Falster / 1) Møn / 2) Langeland / 3) Lolland
+geod-0162 [Världsarv i norr] I vilket land finns Nordeuropas största hällristningsområde, vid Altafjorden? | 0) Sverige / 1) Finland / 2) Norge / 3) Ryssland
+geod-0163 [Världsarv i norr] I vilket land ligger världsarvet Gamla Raumo, en bevarad nordisk trästad? | 0) Norge / 1) Finland / 2) Estland / 3) Sverige
+geod-0164 [Världsarv i norr] Från vilken norsk stad i norr utgår den världsarvslistade Struves meridianbåge? | 0) Hammerfest / 1) Tromsø / 2) Vardø / 3) Alta
+geod-0165 [Världsarv i norr] Utanför vilken stad ligger Gammelstads kyrkstad, Sveriges största kyrkstad? | 0) Piteå / 1) Luleå / 2) Skellefteå / 3) Umeå
+geod-0166 [Norska städer] Vilken är Norges näst största stad? | 0) Trondheim / 1) Stavanger / 2) Bergen / 3) Tromsø
+geod-0167 [Kartans kanter] Vilken är Norges östligaste tätort? | 0) Vardø / 1) Kirkenes / 2) Vadsø / 3) Hammerfest
+geod-0168 [Eldens ö] Vilken glaciär täcker delvis den isländska vulkanen Katla? | 0) Vatnajökull / 1) Mýrdalsjökull / 2) Langjökull / 3) Snæfellsjökull
+geod-0169 [Huvudstäder vid vatten] Vid vilken bukt ligger Reykjavík? | 0) Faxaflói / 1) Breiðafjörður / 2) Eyjafjörður / 3) Skjálfandi
+geod-0170 [Öliv] På vilken ö ligger Visby? | 0) Öland / 1) Fårö / 2) Bornholm / 3) Gotland
+geod-0171 [Öliv] På vilken ö ligger Borgholm? | 0) Gotland / 1) Orust / 2) Bornholm / 3) Öland
+geod-0172 [Fyrar] På vilken ö står fyren Långe Erik? | 0) Öland / 1) Gotland / 2) Fårö / 3) Ven
+geod-0173 [Rätt landskap] I vilket landskap ligger Skellefteå? | 0) Norrbotten / 1) Ångermanland / 2) Medelpad / 3) Västerbotten
+geod-0174 [Kors och tvärs i Sverige] I vilket landskap ligger Karlskrona? | 0) Skåne / 1) Blekinge / 2) Småland / 3) Halland
+geod-0175 [Landskapsresan] I vilket landskap ligger Västerås? | 0) Södermanland / 1) Närke / 2) Uppland / 3) Västmanland
+geod-0176 [Sverigekartan] I vilket landskap ligger Växjö? | 0) Blekinge / 1) Halland / 2) Småland / 3) Östergötland
+geod-0177 [Skidresan] I vilket landskap ligger skidorten Sälen? | 0) Dalarna / 1) Härjedalen / 2) Jämtland / 3) Värmland
+geod-0178 [Skidresan] I vilket landskap ligger skidorten Tärnaby? | 0) Västerbotten / 1) Jämtland / 2) Härjedalen / 3) Lappland
+geod-0179 [Västkusten] I vilket landskap ligger ön Orust? | 0) Halland / 1) Bohuslän / 2) Västergötland / 3) Dalsland
+geod-0180 [Rätt landskap] I vilket landskap ligger Sandviken? | 0) Dalarna / 1) Hälsingland / 2) Uppland / 3) Gästrikland
+geod-0181 [Kors och tvärs i Sverige] I vilket landskap ligger Lidköping? | 0) Östergötland / 1) Västergötland / 2) Dalsland / 3) Närke
+geod-0182 [Landskapsresan] I vilket landskap ligger Kumla? | 0) Västmanland / 1) Närke / 2) Södermanland / 3) Värmland
+geod-0183 [Vilken hör hemma?] Vilken av dessa städer ligger i Halland? | 0) Landskrona / 1) Lysekil / 2) Sölvesborg / 3) Falkenberg
+geod-0184 [På rätt plats] Vilken av dessa orter ligger i Dalsland? | 0) Arvika / 1) Lidköping / 2) Mellerud / 3) Lysekil
+geod-0185 [Vilken hör hemma?] Vilken av dessa städer ligger i Blekinge? | 0) Oskarshamn / 1) Ronneby / 2) Ängelholm / 3) Laholm
+geod-0186 [På rätt plats] Vilken av dessa städer ligger i Småland? | 0) Karlshamn / 1) Tranås / 2) Kristianstad / 3) Norrköping
+geod-0187 [Landsdelar] Vilket av dessa landskap räknas till Norrland? | 0) Gästrikland / 1) Dalarna / 2) Värmland / 3) Uppland
+geod-0188 [Landsdelar] Vilket av dessa landskap räknas till Svealand? | 0) Närke / 1) Dalsland / 2) Västergötland / 3) Gästrikland
+geod-0189 [Landsdelar] Vad kallas den sydligaste av Sveriges tre landsdelar? | 0) Götaland / 1) Svealand / 2) Sydsverige / 3) Skåneland
+geod-0190 [Granne med Norge] Vilket av dessa landskap gränsar till Norge? | 0) Bohuslän / 1) Halland / 2) Västergötland / 3) Hälsingland
+geod-0191 [Sverigekartan] Vilket landskap ligger direkt väster om Vänern? | 0) Värmland / 1) Dalsland / 2) Närke / 3) Halland
+geod-0192 [Rätt landskap] Vilket landskap ligger mellan Skåne och Småland, vid Östersjön? | 0) Blekinge / 1) Halland / 2) Öland / 3) Östergötland
+geod-0193 [Högsta punkten] I vilket landskap ligger Tomtabacken, Götalands högsta punkt? | 0) Västergötland / 1) Östergötland / 2) Småland / 3) Halland
+geod-0194 [Högsta punkten] Vilket är Sveriges högsta fjäll söder om polcirkeln? | 0) Sonfjället / 1) Åreskutan / 2) Helags / 3) Städjan
+geod-0195 [Där landshövdingen bor] Vilken stad är residensstad i Jämtlands län? | 0) Sundsvall / 1) Åre / 2) Östersund / 3) Härnösand
+geod-0196 [Residensstäder] Vilken stad är residensstad i Hallands län? | 0) Varberg / 1) Halmstad / 2) Falkenberg / 3) Kungsbacka
+geod-0197 [Län för län] I vilket län ligger Sundsvall? | 0) Gävleborgs län / 1) Västernorrlands län / 2) Jämtlands län / 3) Västerbottens län
+geod-0198 [Län för län] Vilket län hör Öland till? | 0) Kalmar län / 1) Gotlands län / 2) Blekinge län / 3) Kronobergs län
+geod-0199 [Län för län] I vilket län ligger Kebnekaise? | 0) Norrbottens län / 1) Västerbottens län / 2) Jämtlands län / 3) Västernorrlands län
+geod-0200 [Län för län] I vilket län ligger Södertälje? | 0) Södermanlands län / 1) Uppsala län / 2) Västmanlands län / 3) Stockholms län
+geod-0201 [Län för län] Vilket är Sveriges till befolkningen minsta län? | 0) Gotlands län / 1) Jämtlands län / 2) Blekinge län / 3) Kalmar län
+geod-0202 [Län för län] Vilka två län slogs ihop till Skåne län 1997? | 0) Malmöhus och Blekinge län / 1) Malmöhus och Kristianstads län / 2) Lunds och Kristianstads län / 3) Helsingborgs och Malmö län
+geod-0203 [Sund och bält] Vilket sund skiljer Öland från fastlandet? | 0) Kalmarsund / 1) Öresund / 2) Fårösund / 3) Svinesund
+geod-0204 [Vid sjön] Vid vilken stor dalasjö ligger Mora? | 0) Runn / 1) Venjanssjön / 2) Siljan / 3) Amungen
+geod-0205 [Vid sjön] Vid vilken sjö ligger Örebro? | 0) Hjälmaren / 1) Mälaren / 2) Vättern / 3) Vänern
+geod-0206 [Vid sjön] Vid vilken sjö ligger Mariestad? | 0) Vättern / 1) Vänern / 2) Hjälmaren / 3) Mälaren
+geod-0207 [Vid sjön] Vid vilken sjö ligger Strängnäs? | 0) Hjälmaren / 1) Mälaren / 2) Vättern / 3) Båven
+geod-0208 [Vid sjön] Vid vilken sjös västra strand ligger trästaden Hjo? | 0) Vänern / 1) Vättern / 2) Skagern / 3) Hornborgasjön
+geod-0209 [Vid ån] Vilken å rinner genom Linköping? | 0) Stångån / 1) Svartån / 2) Fyrisån / 3) Nyköpingsån
+geod-0210 [Vid ån] Vilken å rinner genom både Värnamo och Ljungby? | 0) Nissan / 1) Ätran / 2) Lagan / 3) Helge å
+geod-0211 [Norrlandskusten] Vilken är Norrlands största tätort? | 0) Gävle / 1) Luleå / 2) Sundsvall / 3) Umeå
+geod-0212 [Smeknamn] Vilken svensk stad kallas ibland Guldstaden? | 0) Falun / 1) Kiruna / 2) Skellefteå / 3) Sala
+geod-0213 [Smeknamn] Vilken stad vid Vänern har kallats Lilla Paris? | 0) Karlstad / 1) Vänersborg / 2) Lidköping / 3) Kristinehamn
+geod-0214 [Smeknamn] Vilken småländsk stad marknadsför sig som den unika trästaden? | 0) Vetlanda / 1) Tranås / 2) Eksjö / 3) Västervik
+geod-0215 [Halvöar] Vilken halvö i nordvästra Skåne ligger mellan Öresund och Skälderviken? | 0) Bjärehalvön / 1) Falsterbonäset / 2) Kullahalvön / 3) Listerlandet
+geod-0216 [Halvöar] Vilken halvö är Sveriges sydvästligaste plats? | 0) Bjärehalvön / 1) Kullahalvön / 2) Falsterbonäset / 3) Onsalahalvön
+geod-0217 [Fjällvärlden] Vid vilken norrländsk gruvort ligger lågfjället Dundret? | 0) Kiruna / 1) Boliden / 2) Gällivare / 3) Jokkmokk
+geod-0218 [Storstadsliv] I vilken stad ligger parken Slottsskogen? | 0) Malmö / 1) Göteborg / 2) Stockholm / 3) Uppsala
+geod-0219 [Storstadsliv] På vilken ö ligger Stockholms stadshus? | 0) Södermalm / 1) Kungsholmen / 2) Djurgården / 3) Riddarholmen
+geod-0220 [Storstadsliv] På vilken holme ligger Sveriges riksdagshus? | 0) Helgeandsholmen / 1) Riddarholmen / 2) Skeppsholmen / 3) Blasieholmen
+geod-0221 [Fjällkedjan] Vad heter bergskedjan som sträcker sig genom Norge och Sverige? | 0) Karpaterna / 1) Uralbergen / 2) Skanderna / 3) Penninerna
+geod-0222 [Färöarna] I vilket världshav ligger Färöarna? | 0) Atlanten / 1) Stilla havet / 2) Indiska oceanen / 3) Södra oceanen
+geod-0223 [Norden i siffror] Hur många självständiga stater består Norden av? | 0) Fem / 1) Fyra / 2) Tre / 3) Åtta
+geod-0224 [Huvudstäder på kartan] Vilken är Europas västligaste huvudstad i en självständig stat? | 0) Lissabon / 1) Reykjavík / 2) Dublin / 3) Madrid
+geod-0225 [Eldens ö] Till vilket land hör Västmannaöarna? | 0) Island / 1) Norge / 2) Danmark / 3) Skottland
+geod-0226 [Havets namn] Vilket hav ligger direkt väster om Danmark? | 0) Nordsjön / 1) Östersjön / 2) Kattegatt / 3) Norska havet
+geod-0227 [Vid gränsen] Med vilket land har Finland en 1 340 kilometer lång gräns? | 0) Sverige / 1) Norge / 2) Ryssland / 3) Estland
+geod-0228 [Skidresan] I vilket land ligger skidorten Hemsedal? | 0) Norge / 1) Sverige / 2) Finland / 3) Schweiz
+geod-0229 [Vilken hör hemma?] Vilken av dessa städer ligger i Danmark? | 0) Kolding / 1) Drammen / 2) Karlshamn / 3) Flensburg
+geod-0230 [På rätt plats] Vilken av dessa städer ligger i Norge? | 0) Esbjerg / 1) Fredrikstad / 2) Kuopio / 3) Halmstad
+geod-0231 [Vilken hör hemma?] Vilken av dessa städer ligger i Finland? | 0) Göteborg / 1) Tønsberg / 2) Björneborg / 3) Viborg
+geod-0232 [På rätt plats] Vilken av dessa öar är dansk? | 0) Samsø / 1) Hinnøya / 2) Fårö / 3) Rügen
+geod-0233 [Vilken hör hemma?] Vilken av dessa öar ligger i Norge? | 0) Senja / 1) Fanø / 2) Orust / 3) Heimaey
+geod-0234 [Danska städer] Vilken är Danmarks tredje största stad? | 0) Århus / 1) Aalborg / 2) Esbjerg / 3) Odense
+geod-0235 [Finska städer] Vilken är Finlands näst största stad, granne med Helsingfors? | 0) Tammerfors / 1) Åbo / 2) Vanda / 3) Esbo
+geod-0236 [Isländska städer] Vilken är Islands näst största stad? | 0) Akureyri / 1) Keflavík / 2) Húsavík / 3) Kópavogur
+geod-0237 [Finska borgar] I vilken finländsk stad ligger den medeltida borgen Olofsborg? | 0) Nyslott / 1) Åbo / 2) Villmanstrand / 3) Tavastehus
+geod-0238 [Kartans kanter] Vilket norskt fylke ligger längst i norr och öster? | 0) Troms / 1) Nordland / 2) Finnmark / 3) Trøndelag
+geod-0239 [Danska öar] På vilken dansk ö ligger färjeorten Gedser? | 0) Lolland / 1) Bornholm / 2) Langeland / 3) Falster
+geod-0240 [Högsta punkten] Vad heter det egentliga Danmarks högsta naturliga punkt? | 0) Himmelbjerget / 1) Møllehøj / 2) Yding Skovhøj / 3) Ejer Bavnehøj
+geod-0241 [Ålandsresan] Vilket hav skiljer Åland från det svenska fastlandet? | 0) Skärgårdshavet / 1) Bottenhavet / 2) Finska viken / 3) Ålands hav
+geod-0242 [Högst i norr] Vad kallas området runt polcirkeln i Norge, Sverige och Finland? | 0) Tornedalen / 1) Barentsregionen / 2) Nordkalotten / 3) Finnskogen
+geod-0243 [Vid gränsen] Vilken fjord utgör gräns mellan Norge och Sverige? | 0) Oslofjorden / 1) Gullmarsfjorden / 2) Lysefjorden / 3) Idefjorden
+geod-0244 [Museihalvön] I vilken stad ligger museihalvön Bygdøy, med Kon-Tikimuseet? | 0) Bergen / 1) Stavanger / 2) Oslo / 3) Trondheim
+geod-0245 [Storstadsliv] I vilken stad ligger den holländskinspirerade stadsdelen Christianshavn? | 0) Oslo / 1) Köpenhamn / 2) Kristiansand / 3) Århus
+geod-0246 [Namnet lurar] Vilken av dessa norska fjordar är egentligen en insjö? | 0) Hardangerfjorden / 1) Trondheimsfjorden / 2) Randsfjorden / 3) Lysefjorden
+geod-0247 [Halvöar] I vilket land ligger halvön Snæfellsnes? | 0) Island / 1) Norge / 2) Danmark / 3) Färöarna
+geod-0248 [Öliv] Till vilken kommun hör ön Ven? | 0) Helsingborgs kommun / 1) Malmö kommun / 2) Höganäs kommun / 3) Landskrona kommun
+geod-0249 [Sund och bält] Mellan vilka två länder ligger Öresund? | 0) Sverige och Danmark / 1) Sverige och Norge / 2) Danmark och Norge / 3) Danmark och Tyskland
+geod-0250 [Skåneresan] Vilken av dessa skånska städer ligger på sydkusten? | 0) Landskrona / 1) Ystad / 2) Ängelholm / 3) Hässleholm

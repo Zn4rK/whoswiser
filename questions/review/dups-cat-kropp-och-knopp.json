@@ -1,109 +1,101 @@
-[
- {
-  "keep": "vet-0097",
-  "drop": [
-   "kopa-0182"
-  ],
-  "why": "Same fact (insulin is made in the pancreas), asked in both directions"
- },
- {
-  "reword": "kopb-0173",
-  "because_of": "kop-0058",
-  "note": "Names 'placeboeffekten', which is the answer to the placebo-effect question"
- },
- {
-  "reword": "kopb-0214",
-  "because_of": "kop-0079",
-  "note": "Names Vesalius, the answer to the question about the Brussels physician and founder of modern anatomy"
- },
- {
-  "reword": "kopb-0215",
-  "because_of": "kop-0080",
-  "note": "Names Galenos, the answer to the question about the Greek physician in Rome"
- },
- {
-  "reword": "kopb-0239",
-  "because_of": "vrl-0104",
-  "note": "Names Hippokrates, the answer to 'läkekonstens fader'"
- },
- {
-  "reword": "kopb-0160",
-  "because_of": "vet-0109",
-  "note": "Names Alexander Fleming and penicillin, giving away who discovered penicillin"
- },
- {
-  "reword": "kopb-0210",
-  "because_of": "kop-0033",
-  "note": "Mentions 'bläckplumpar', the answer to what is interpreted in a Rorschach test"
- },
- {
-  "reword": "kopb-0208",
-  "because_of": "kop-0026",
-  "note": "Names Maslow's behovstrappa, giving away the answer 'Abraham Maslow'"
- },
- {
-  "reword": "kop-0117",
-  "because_of": "kopb-0027",
-  "note": "Names 'närsynthet', the answer to the question describing that vision defect"
- },
- {
-  "reword": "kopa-0207",
-  "because_of": "kop-0031",
-  "note": "Names 'struphuvudet', the answer to where the vocal cords sit"
- },
- {
-  "reword": "kopa-0242",
-  "because_of": "vet-0117",
-  "note": "Names 'hälsenan', the answer to which tendon joins calf muscle to heel"
- },
- {
-  "reword": "kopa-0030",
-  "because_of": "kopa-0225",
-  "note": "Names 'biceps', the answer to the question about the front upper-arm muscle"
- },
- {
-  "reword": "kopa-0061",
-  "because_of": "kop-0023",
-  "note": "Names 'sinusknutan', the answer to the pacemaker-cell question"
- },
- {
-  "reword": "kopb-0166",
-  "because_of": "kop-0114",
-  "note": "Names Pehr Henrik Ling, the answer to who founded the Gymnastiska centralinstitutet"
- },
- {
-  "reword": "kop-0028",
-  "because_of": "kopa-0008",
-  "note": "Names 'knäskålen', the answer to which bone is the largest sesamoid bone"
- },
- {
-  "reword": "kopa-0160",
-  "because_of": "kopa-0020",
-  "note": "Names 'skenbenet', the answer to what tibia is in Latin"
- },
- {
-  "reword": "kopa-0164",
-  "because_of": "vet-0121",
-  "note": "Names 'lårbenet', the answer to the longest-bone question"
- },
- {
-  "reword": "kopa-0150",
-  "because_of": "kopa-0149",
-  "note": "Names 'fostervattnet', the answer to what surrounds the fetus"
- },
- {
-  "reword": "kopb-0020",
-  "because_of": "kopb-0019",
-  "note": "Mentions 'tappar', the answer to which retinal cells give colour vision"
- },
- {
-  "reword": "kop-0091",
-  "because_of": "kopb-0147",
-  "note": "Names 'beriberi', the answer to which deficiency disease Eijkman studied"
- },
- {
-  "reword": "kop-0089",
-  "because_of": "kopa-0099",
-  "note": "Names K-vitamin, the answer to what the gut bacteria help form"
- }
-]
+{
+ "duplicates": [
+  {
+   "keep": "kop-0133",
+   "drop": "kopc-0053",
+   "note": "Höghöjdsträning ger fler röda blodkroppar"
+  },
+  {
+   "keep": "kop-0144",
+   "drop": "kopc-0064",
+   "note": "Vilopuls hos vuxen"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "kopd-0144",
+   "because_of": "kop-0081",
+   "note": "Nämner den svarta gallan"
+  },
+  {
+   "reword": "kopb-0157",
+   "because_of": "kopd-0182",
+   "note": "Nämner åderlåtning"
+  },
+  {
+   "reword": "kopd-0102",
+   "because_of": "kopd-0097",
+   "note": "Nämner hårsäckarna"
+  },
+  {
+   "reword": "vet-0112",
+   "because_of": "kopd-0136",
+   "note": "Nämner solens UV-strålning på huden"
+  },
+  {
+   "reword": "kopd-0066",
+   "because_of": "kop-0071",
+   "note": "Nämner stetoskopet"
+  },
+  {
+   "reword": "kopc-0035",
+   "because_of": "kopc-0037",
+   "note": "Nämner kilokalorier i mat"
+  },
+  {
+   "reword": "kopc-0036",
+   "because_of": "kopc-0037",
+   "note": "Nämner kilokalorier i mat"
+  },
+  {
+   "reword": "kopc-0148",
+   "because_of": "kopc-0101",
+   "note": "Nämner vitaminer som behövs i små mängder"
+  },
+  {
+   "reword": "kopc-0249",
+   "because_of": "kopc-0101",
+   "note": "Nämner vitaminer"
+  },
+  {
+   "reword": "kopc-0086",
+   "because_of": "kopc-0085",
+   "note": "Nämner ordet vegan"
+  },
+  {
+   "reword": "kopc-0093",
+   "because_of": "kopc-0193",
+   "note": "Nämner armhävningsläge"
+  },
+  {
+   "reword": "kopc-0175",
+   "because_of": "kop-0102",
+   "note": "Säger att protein är kedjor av aminosyror"
+  },
+  {
+   "reword": "kopd-0024",
+   "because_of": "kopb-0138",
+   "note": "Nämner Yersin och pestbakterien"
+  },
+  {
+   "reword": "kopd-0027",
+   "because_of": "vet-0126",
+   "note": "Säger att Jenner vaccinerade mot smittkoppor"
+  },
+  {
+   "reword": "kop-0074",
+   "because_of": "kopd-0205",
+   "note": "Nämner tysken Robert Koch och bakterieupptäckt"
+  },
+  {
+   "reword": "kopd-0156",
+   "because_of": "vet-0084",
+   "note": "Nämner pacemakern 1958"
+  },
+  {
+   "reword": "kopd-0029",
+   "because_of": "vet-0109",
+   "note": "Nämner Alexander Flemings antibiotiska upptäckt"
+  }
+ ]
+}

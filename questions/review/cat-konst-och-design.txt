@@ -1,16 +1,34 @@
-kona-0131 [Abstrakt expressionism] Inom vilket slags måleri var Jackson Pollock en centralfigur? → Action painting
+kona-0131 [Abstrakt expressionism] Vilket slags måleri sätter konstnärens kroppsrörelser och själva målandet i centrum? → Action painting
 kona-0132 [Abstrakt expressionism] I vilken amerikansk stad ligger det fönsterlösa Rothko-kapellet? → Houston
 kona-0133 [Abstrakt expressionism] I vilket nuvarande land föddes målaren Mark Rothko? → Lettland
 kona-0134 [Abstrakt expressionism] Vilken stad var centrum för den abstrakta expressionismen på 1940-talet? → New York
+* konc-0023 [Abstrakt expressionism] I vilken nederländsk stad föddes den abstrakte expressionisten Willem de Kooning? → Rotterdam
+* konc-0192 [Abstrakt expressionism] Vilken konstriktning var Jackson Pollock en av pionjärerna inom? → Abstrakt expressionism
 kona-0100 [Abstrakt konst] I vilken stad föddes den abstrakta konstens pionjär Vasilij Kandinskij? → Moskva
 kona-0107 [Abstrakt konst] Vilken konstriktning grundade Kazimir Malevitj, känd för målningen Svart kvadrat? → Suprematism
 kona-0196 [Abstrakt konst] Vilka grundfärger använde Piet Mondrian jämte svart och vitt? → Rött, blått och gult
+* konc-0001 [Abstrakt pionjär] Vilken konstnär gav 1911 ut boken Om det andliga i konsten? → Vasilij Kandinskij
+* konc-0088 [Afrikansk konst] I vilket nuvarande land ligger det gamla kungariket som Beninbronserna kommer från? → Nigeria
+* konc-0117 [Afrikansk samtidskonst] Från vilket land kommer skulptören El Anatsui, som fick Venedigbiennalens Gyllene lejon 2015? → Ghana
+* konc-0246 [Afrikansk samtidskonst] Från vilket land kommer konstnären William Kentridge, känd för teckning och animerad film? → Sydafrika
+* kond-0014 [Alkemi] Vad skulle alkemisten Johann Friedrich Böttger egentligen framställa innan han sattes att lösa porslinets gåta? → Guld
+* kond-0141 [Allmogekonst] Från vilket svenskt landskap kommer kurbitsmåleriet? → Dalarna
+* kond-0054 [Allmogemöbler] Vad är en kubbstol tillverkad av? → Ett enda stycke trä
 kona-0024 [Altartavlor] I vilken fransk stad finns i dag Matthias Grünewalds Isenheimaltare? → Colmar
+* kond-0204 [Amerikansk design] Vilket möbelföretag ledde Florence från 1955, efter maken Hans död? → Knoll
+* konc-0152 [Amerikansk illustration] För vilken tidning var Norman Rockwell verksam 1916–1963? → The Saturday Evening Post
 kona-0122 [Amerikansk konst] Vilken amerikansk konstnär målade Nattugglor (Nighthawks) 1942? → Edward Hopper
 kona-0123 [Amerikansk konst] Vad håller mannen i handen i Grant Woods målning American Gothic? → Högaffel
+* konc-0247 [Amerikansk samtidskonst] Vilken konstform är amerikanskan Kara Walker särskilt känd för? → Silhuettkonst
+* konc-0056 [Amerikanska museer] Vilket museum har sedan 1942 ägt målningen Nattugglor (Nighthawks)? → Art Institute of Chicago
+* konc-0190 [Amerikanskt måleri] Vilken amerikansk konstnär målade Christinas värld 1948? → Andrew Wyeth
+* konc-0224 [Amerikanskt måleri] Vilken amerikansk delstat reste Georgia O'Keeffe till 1929 och var hon dog 1986? → New Mexico
 kona-0003 [Antik konst] Vilken gud föreställde den jättelika statyn Kolossen på Rhodos? → Helios
 kona-0006 [Antik konst] Vilken brittisk ambassadör lät skeppa stora delar av Parthenons skulpturer till Storbritannien? → Lord Elgin
 kona-0007 [Antik konst] Vad kämpar Laokoon och hans söner mot i den berömda antika skulpturgruppen? → Ormar
+* konc-0182 [Antik skulptur] På vilket museum står i dag Laokoongruppen, som påträffades i Rom 1506? → Vatikanmuseerna
+* kond-0155 [Antika krukor] Hur många handtag har en klassisk amfora? → Två
+* kond-0053 [Antika möbler] Vad kallas den antika grekiska stolstypen med kraftigt svängda ben? → Klismos
 konb-0120 [Antiken] Vilken romersk arkitekt skrev verket De architectura? → Vitruvius
 konb-0121 [Antiken] Vilken kolonnordning känns igen på kapitäl med akantusblad? → Korintisk
 konb-0122 [Antiken] Vad kallas en kvinnoskulptur som bär upp ett tak i stället för en kolonn? → Karyatid
@@ -20,17 +38,23 @@ kul-0201 [Antiken] Åt vilken gudinna var Parthenon på Akropolis tillägnat? �
 konb-0037 [Antikens Grekland] Vem var arkitekt bakom Parthenon på Akropolis? → Iktinos
 kona-0004 [Antikens skulptörer] Vilken grekisk skulptör gjorde originalet till Diskuskastaren omkring 450 f.Kr.? → Myron
 kona-0005 [Antikens skulptörer] Vilken skulptör skapade Zeusstatyn i Olympia, ett av världens sju underverk? → Fidias
-kul-0194 [Arkitektur] Vilken arkitekt ritade Sagrada Família i Barcelona? → Antoni Gaudí
-kul-0195 [Arkitektur] Vem ritade skyskrapan Turning Torso i Malmö? → Santiago Calatrava
+* kond-0002 [Antikt glas] Vilket brittiskt keramikföretag efterbildade den romerska Portlandvasen i jaspergods på 1780-talet? → Wedgwood
+kul-0194 [Arkitektur] Vilken arkitekt ritade Sagrada Família? → Antoni Gaudí
+kul-0195 [Arkitektur] Vem ritade den vridna skyskrapan Turning Torso? → Santiago Calatrava
 kul-0202 [Arkitektur] Vem ritade Guggenheimmuseet i Bilbao? → Frank Gehry
 kul-0203 [Arkitektur] Vem ritade glaspyramiden framför Louvren i Paris? → I.M. Pei
 konb-0115 [Arkitekturpriser] Vilket pris brukar räknas som arkitekturens motsvarighet till Nobelpriset? → Pritzkerpriset
-konb-0116 [Arkitekturpriser] Vem blev 2004 den första kvinnan att få Pritzkerpriset? → Zaha Hadid
+konb-0116 [Arkitekturpriser] Vem blev 2004 den första kvinnan som fick arkitekturens största pris? → Zaha Hadid
 konb-0108 [Arkitekturstilar] Vad betyder franskans béton brut, som tros ha gett namn åt brutalismen? → Rå betong
 konb-0111 [Arkitekturstilar] Vilken arkitekturstil kallas ibland rundbågestilen? → Romansk stil
 konb-0112 [Arkitekturstilar] Vilken stil har fått sitt namn av franskans rocaille, oregelbunden klippformation? → Rokoko
 konb-0113 [Arkitekturstilar] Vilket år hölls utställningen i Paris som gett stilen art déco dess namn? → 1925
 konb-0114 [Arkitekturstilar] Vilken filosof inspirerade arkitekturriktningen dekonstruktivism? → Jacques Derrida
+* konc-0177 [Asiatiska museer] Vilken grönsak föreställer den berömda jadeitskulpturen i Nationella palatsmuseet i Taipei? → Kål
+* kond-0133 [Asiatiskt hantverk] Vad görs traditionellt japanskt och kinesiskt lackarbete med? → Harts från ett träd
+* konc-0205 [Australisk konst] Vilken legendarisk australisk fredlös målade Sidney Nolan i en berömd serie? → Ned Kelly
+* konc-0240 [Avantgarde] Vilken avantgarderörelse förknippas med George Maciunas, Joseph Beuys och Yoko Ono? → Fluxus
+* konc-0210 [Aztekisk konst] I vilken stad grävdes den aztekiska Solstenen fram 1790? → Mexico City
 konb-0148 [Badmode] Vem presenterade baddräkten bikini i juli 1946? → Louis Réard
 kona-0025 [Barocken] Vilken italiensk barockmålare hette egentligen Michelangelo Merisi? → Caravaggio
 kona-0039 [Barocken] Vilken målare anses vara grundaren av den franska klassicismen? → Nicolas Poussin
@@ -39,64 +63,138 @@ konb-0102 [Bauhaus] Till vilken stad flyttade designskolan Bauhaus år 1925? →
 konb-0103 [Bauhaus] Vilket år stängdes designskolan Bauhaus? → 1933
 konb-0205 [Bauhaus] Vilket material arbetade Bauhausformgivaren Marianne Brandt främst med? → Metall
 konb-0249 [Bauhaus] I vilket land grundades designskolan Bauhaus? → Tyskland
+* konc-0222 [Bauhauslärare] I vilket land föddes målaren Paul Klee? → Schweiz
+* kond-0232 [Belysning] Vad kallas en stor, ståtlig ljusstake med flera armar? → Kandelaber
+* kond-0233 [Belysning] Vad kallas en ljusstake som är gjord för att sitta på väggen? → Lampett
+* konc-0054 [Berlin] I vilken flod ligger Berlins Museumsinsel, ett världsarv sedan 1999? → Spree
+* konc-0158 [Berlins museer] I vilken stad ligger Pergamonmuseet? → Berlin
 konb-0167 [Bildbyråer] Vilken bildbyrå grundades 1947 av bland andra Robert Capa och Henri Cartier-Bresson? → Magnum Photos
+* kond-0153 [Blått och vitt] Vilken keramik inspirerade de blåvita fajanserna från Delft? → Kinesiskt porslin
+* kond-0150 [Bokillustratörer] Vilken porslinsformgivare illustrerade Lennart Hellsings Nyfiken i en strut? → Stig Lindberg
+* kond-0156 [Bokstavsform] Vad kallas en bokstavsform som lutar åt höger? → Kursiv
+* kond-0157 [Bokstavsform] Vad kallas en stor, ofta utsmyckad första bokstav i en text? → Anfang
+* kond-0159 [Bokstavsform] Vad kallas stora bokstäver som bara är lika höga som de små? → Kapitäler
+* kond-0165 [Boktryck] Vad kallas de allra äldsta tryckta böckerna, från 1400-talet? → Inkunabler
+* kond-0063 [Boktryckare] I vilken italiensk stad ledde typografen Giambattista Bodoni det hertigliga boktryckeriet? → Parma
+* kond-0164 [Boktryckare] I vilken stad var renässansens store boktryckare Aldus Manutius verksam? → Venedig
 konb-0041 [Bostäder] I vilken stad ligger bostadskomplexet Habitat 67? → Montréal
 konb-0234 [Bostäder] Vad är en igloo byggd av? → Snö
 konb-0235 [Bostäder] Vad kallas den traditionella samiska bostaden? → Kåta
 konb-0236 [Bostäder] Vad kallas det slags tält som nomadfolk i bland annat Mongoliet använder som bostad? → Jurta
+* konc-0249 [Brittisk avantgarde] Vilken brittisk konstriktning utvecklade Wyndham Lewis på 1910-talet, med tidskriften Blast som språkrör? → Vorticism
+* kond-0209 [Brittisk design] Vilken möbelkedja startade britten Terence Conran 1964? → Habitat
+* konc-0103 [Brittisk modernism] I vilken stad föddes målaren Francis Bacon 1909? → Dublin
+* konc-0218 [Brittisk modernism] Vilken sorts porträtt återkommer gång på gång i Francis Bacons konst? → Påveporträtt
+* konc-0245 [Brittisk modernism] I vilken stad föddes målaren Lucian Freud 1922? → Berlin
+* konc-0017 [Brittisk skulptur] Vilken brittisk skulptör upprepade särskilt ofta motiven mor och barn samt vilande kvinna? → Henry Moore
+* konc-0018 [Brittisk skulptur] I vilken kuststad i Cornwall hade skulptören Barbara Hepworth sin ateljé från 1950? → St Ives
+* konc-0232 [Brittisk skulptur] Vad skildrade Henry Moore i sina berömda teckningar från London under andra världskriget? → Människor i skyddsrum
 konb-0138 [Brittiskt mode] Vem skapade den klassiska trenchcoaten? → Thomas Burberry
 konb-0142 [Brittiskt mode] Vilken modeskapare förknippades på 1970-talet med punken och Sex Pistols? → Vivienne Westwood
 konb-0143 [Brittiskt mode] På vilken berömd skräddargata i London utbildade sig Alexander McQueen? → Savile Row
-konb-0209 [Brittiskt mode] Vilket vattentåligt tyg uppfann Thomas Burberry 1880? → Gabardin
+konb-0209 [Brittiskt mode] Vilket vattentåligt tyg uppfanns 1880 och används ofta i trenchcoats? → Gabardin
 konb-0009 [Broar] Vilket år öppnades Tower Bridge i London? → 1894
 konb-0029 [Broar] Vad kallas den typiska färgen på Golden Gate-bron? → International Orange
 konb-0191 [Broar] Vilken sorts butiker är bron Ponte Vecchio i Florens känd för? → Guldsmeder
 konb-0022 [Bryssel] Inför vilken världsutställning skapades Atomium i Bryssel? → Expo 58
 konb-0196 [Bryssel] Vad föreställer Atomium i Bryssel? → En järnkristall
+* konc-0096 [Buddhistiskt monument] På vilken indonesisk ö ligger det buddhistiska monumentet Borobudur? → Java
+* konc-0193 [Butik i öknen] Vilket modehus butik byggde konstnärsduon Elmgreen & Dragset upp som ett konstverk vid en ökenväg i USA? → Prada
 kul-0196 [Byggnadskonst] I vilken byggnad hålls Nobelfesten i Stockholm? → Stadshuset
-kul-0197 [Byggnadskonst] Vilken arkitekt ritade Stockholms stadshus? → Ragnar Östberg
+kul-0197 [Byggnadskonst] Vilken arkitekt ritade tegelbyggnaden vid Riddarfjärden som har tre kronor överst på tornet? → Ragnar Östberg
 kul-0198 [Byggnadskonst] Vilken världsarvslistad begravningsplats ritades av Gunnar Asplund och Sigurd Lewerentz? → Skogskyrkogården
 kul-0219 [Byggnadskonst] Vilken arkitekturstil slog igenom i Sverige med Stockholmsutställningen 1930? → Funktionalism
 kul-0227 [Byggnadskonst] Vem ritade Guggenheimmuseet i New York med sin spiralramp? → Frank Lloyd Wright
+* konc-0234 [Chagall] Vad hette Marc Chagalls hustru, som han träffade i hemstaden Vitebsk 1909? → Bella
 konb-0199 [Chicago] Vad hette Willis Tower i Chicago fram till 2009? → Sears Tower
 kona-0108 [Dada] I vilken stad föddes dadaismen på Cabaret Voltaire 1916? → Zürich
 kona-0109 [Dada] Vad kallas Marcel Duchamps konstverk av färdiga vardagsföremål, som Cykelhjulet och Flasktorkaren? → Readymades
 kona-0110 [Dada] Vilken berömd målning försåg Marcel Duchamp med mustasch i verket L.H.O.O.Q.? → Mona Lisa
+* konc-0009 [Dada] Vad kallade dadaisten Kurt Schwitters sin egen kollageteknik? → Merz
+* konc-0196 [Dada] Från vilket land kom Marcel Duchamp? → Frankrike
+* konc-0010 [Dada i Berlin] Vilken teknik ägnade sig dadaisten Hannah Höch främst åt? → Fotomontage
+* kond-0222 [Damasktyg] Vilken stad i Mellanöstern har gett namn åt den mönstervävda damasten? → Damaskus
+* konc-0147 [Dansk avantgarde] Vilken rörelse, grundad av Guy Debord, hade Asger Jorn en nyckelroll i? → Situationistiska internationalen
 konb-0069 [Dansk design] Hur många ben hade Arne Jacobsens stol Myran i sitt första utförande? → Tre
 konb-0070 [Dansk design] Vilken dansk formgivare skapade 1960 en stol i plast gjuten i ett enda stycke? → Verner Panton
 konb-0071 [Dansk design] Vilken dansk formgivare gav sina initialer åt de klassiska PH-lamporna? → Poul Henningsen
+* kond-0034 [Dansk design] I vilken dansk formgivares stolar satt kandidaterna under den första tv-sända presidentdebatten i USA 1960? → Hans J. Wegner
+* kond-0035 [Dansk design] Vilken sal i FN:s högkvarter i New York inredde dansken Finn Juhl 1951–1952? → Förvaltarskapsrådets sal
+* kond-0036 [Dansk design] Vilken dansk arkitekt tog fram Faaborgstolen, som ofta kallats Danmarks första moderna stol? → Kaare Klint
+* kond-0211 [Dansk design] Vilken dansk blandningsskål i plast formgav Jacob Jensen 1954? → Margretheskålen
+* kond-0212 [Dansk design] Vad är Erik Magnussens designklassiker EM77 för Stelton? → En termoskanna
+* kond-0213 [Dansk design] Vilken arkitekt formgav köksserien Cylinda Line i rostfritt stål? → Arne Jacobsen
+* kond-0214 [Dansk design] Vilken ny sorts möbel formgav Verner Panton 1960, enligt vissa världens första? → En uppblåsbar stol
+* konc-0143 [Dansk konst] Vilken dansk målare är känd för stilla interiörer med kvinnofigurer sedda bakifrån? → Vilhelm Hammershøi
+* kond-0019 [Dansk porslin] Vilket blått porslinsmönster förknippas framför allt med Royal Copenhagen? → Musselmalet
+* kond-0020 [Dansk porslin] Vilken servis från Bing & Grøndahl utnämndes på 1950-talet till Danmarks nationalservis? → Måsen
+* konc-0073 [Danska museer] Vilken bryggare grundade konstmuseet Ny Carlsberg Glyptotek i Köpenhamn? → Carl Jacobsen
+* konc-0197 [Danska museer] Varför fick konstmuseet Louisiana i Danmark sitt namn? → Förste ägaren hade tre fruar som alla hette Louise
+* konc-0209 [Danska museer] I vilken dansk stad ligger konstmuseet ARoS? → Århus
+* konc-0228 [Danska museer] Vad heter Danmarks nationalgalleri i Köpenhamn? → Statens Museum for Kunst
+* kond-0243 [Danskt porslin] Vad pryder servisen Flora Danica, som beställdes av kronprins Fredrik 1790? → Danska blommor
 kul-0209 [Design] Från vilket land kom arkitekten och formgivaren Alvar Aalto? → Finland
 kul-0210 [Design] Vilken dansk formgivare skapade fåtöljen Ägget? → Arne Jacobsen
 kul-0211 [Design] I vilken by i Dalarna tillverkas de klassiska dalahästarna? → Nusnäs
 kul-0213 [Design] Vilken blomma föreställer Marimekkos klassiska mönster Unikko? → Vallmo
 konb-0087 [Designföremål] Vad är Philippe Starcks berömda Juicy Salif? → En citruspress
 konb-0088 [Designföremål] Från vilket land kommer designföretaget Alessi? → Italien
+* kond-0052 [Designföretag] I vilket land har möbelföretaget Vitra, känt för sitt designmuseum i Weil am Rhein, sitt ursprung? → Schweiz
 konb-0095 [Designhistoria] Vilken rörelse var William Morris en av förgrundsfigurerna i? → Arts and Crafts
 konb-0096 [Designhistoria] I vilken stad föddes arkitekten och formgivaren Charles Rennie Mackintosh? → Glasgow
 konb-0097 [Designhistoria] Vilket material är Louis Comfort Tiffany främst känd för att ha arbetat med? → Glas
 konb-0099 [Designhistoria] Vad angrep arkitekten Adolf Loos i sin polemiska skrift från 1908? → Ornament
 konb-0044 [Designklassiker] Vilken arkitekt ritade den klassiska röda brittiska telefonkiosken? → Giles Gilbert Scott
+* kond-0049 [Designklassiker] Vilken kung använde Barcelonastolen som tron vid öppningen av världsutställningen 1929? → Alfons XIII
+* kond-0050 [Designklassiker] Av vilket material är Harry Bertoias berömda stolar från början av 1950-talet gjorda? → Flätad ståltråd
+* kond-0240 [Designklassiker] Hur många ben har Eero Saarinens Tulpanstol från 1950-talet? → Ett
 konb-0220 [Designmuseer] I vilken stad ligger designmuseet Röhsska museet? → Göteborg
+* kond-0207 [Designpris] Vilket land delar ut designpriset Compasso d'Oro? → Italien
+* kond-0208 [Designpris] I vilket land delas designpriset Red Dot Design Award ut? → Tyskland
+* kond-0220 [Designskolor] På vilken ö grundade Carl Malmsten hantverksskolan Capellagården? → Öland
+* konc-0125 [Digital konst] Vad för slags digitalt verk sålde konstnären Beeple för 69 miljoner dollar 2021? → En NFT
+* konc-0076 [Djurgårdens museer] Vilken filosofs dödsmask finns i en kopia på Thielska galleriet i Stockholm? → Friedrich Nietzsche
+* konc-0176 [Egypten i New York] Vilket museum fick det egyptiska Dendurtemplet i gåva och visar det sedan 1978? → Metropolitan Museum of Art
+* konc-0127 [Egyptisk konst] Hur avbildades överkroppen på människofigurer i forntida egyptisk konst? → Framifrån
+* kond-0017 [Engelsk keramik] Vad hette Josiah Wedgwoods berömda keramikfabrik, grundad 1769? → Etruria
+* kond-0018 [Engelsk keramik] Vilken sten har gett namn åt Wedgwoods blå-vita jaspergods? → Jaspis
 kona-0046 [Engelska mästare] Vilken engelsk målare målade Den blå pojken omkring 1770? → Thomas Gainsborough
 kona-0051 [Engelska mästare] Vilket engelskt grevskap, hans barndomsbygd, avbildade John Constable allra mest? → Suffolk
 kona-0060 [Engelska mästare] Vilken prerafaelit målade Ofelia 1851–1852, i dag på Tate Britain? → John Everett Millais
+* kond-0044 [Engelska möbler] Vilket träslag banade Thomas Chippendale väg för som modeträslag i Europa? → Mahogny
+* kond-0045 [Engelska möbler] Vilken engelsk möbelsnickare gav ut handboken The Gentleman and Cabinet-Maker's Director? → Thomas Chippendale
+* kond-0193 [Enkla möbler] Vilken amerikansk religiös rörelse är känd för sina enkla, välgjorda möbler? → Shakers
 kona-0098 [Expressionisterna] Vilka djur präglade Franz Marcs konstnärskap, ofta målade i blått? → Hästar
+* konc-0035 [Fattig konst] Vad betyder namnet på den italienska konstriktningen arte povera? → Fattig konst
 konb-0064 [Finsk arkitektur] Vilken arkitekt ritade Finlandiahuset i Helsingfors? → Alvar Aalto
 konb-0065 [Finsk arkitektur] Vad är speciellt med Tempelplatsens kyrka i Helsingfors? → Den är insprängd i berget
 konb-0072 [Finsk design] Vilken arkitekt formgav glasvasen Savoy år 1936? → Alvar Aalto
 konb-0073 [Finsk design] Från vilket land kommer formgivaren Eero Aarnio, känd för plastfåtöljer som Bubblan? → Finland
 konb-0231 [Finsk design] Från vilket land kommer textil- och designföretaget Marimekko? → Finland
+* kond-0008 [Finsk design] Vilken finländsk formgivare vann 1947 Finlands Banks tävling om nya sedlar? → Tapio Wirkkala
+* kond-0037 [Finsk design] Vilket finländskt inredningsföretag grundade Alvar och Aino Aalto med flera 1935? → Artek
+* kond-0038 [Finsk design] Vilken böjd möbeldetalj i trä patenterade Alvar Aalto 1933? → L-benet
+* kond-0215 [Finsk design] Vad betyder Kastehelmi, namnet på en finländsk glasservis? → Daggdroppe
+* konc-0144 [Finsk konst] Vilken målning från 1903 röstades 2006 fram till Finlands nationalmålning? → Den sårade ängeln
+* konc-0074 [Finska museer] Vilken amerikansk arkitekt ritade det finländska museet för samtida konst Kiasma? → Steven Holl
+* kond-0107 [Finska mönster] Vilken finländsk textilkonstnär skapade Marimekkos blommönster Unikko 1964? → Maija Isola
+* kond-0108 [Finska mönster] Vad heter Marimekkos skjorta med Vuokko Nurmesniemis mönster Piccolo? → Jokapoika
+* kond-0129 [Finska smycken] Från vilket verk har det finländska smyckesföretaget Kalevala Koru tagit sitt namn? → Finlands nationalepos
 kona-0012 [Flamländska mästare] I vilken belgisk stad finns det altarskåp som bröderna van Eyck färdigställde 1432? → Gent
 kona-0013 [Flamländska mästare] Vem målade Makarna Arnolfinis trolovning? → Jan van Eyck
 kona-0029 [Flamländska mästare] I vilken stad var Peter Paul Rubens huvudsakligen verksam? → Antwerpen
 kona-0250 [Flamländska mästare] I vilket nuvarande land levde och verkade målaren Hieronymus Bosch? → Nederländerna
+* kond-0136 [Flätat] Vilken sorts växt är rotting, som används till flätade möbler? → En klättrande palm
 konb-0156 [Folkdräkter] Vad heter det rutiga ylletyget i den skotska höglandsdräkten? → Tartan
 konb-0211 [Folkdräkter] Vilken traditionell klädsel bärs av kvinnor i Sydtyskland och Österrike? → Dirndl
 konb-0212 [Folkdräkter] Ungefär hur långt är tygstycket i en traditionell sari? → 4–7 meter
 konb-0241 [Folkdräkter] Från vilket land kommer det traditionella plagget kimono? → Japan
 kona-0173 [Folkkonst] Vilken stil inom dalmålning har fått sitt namn efter pumpliknande dekorationer? → Kurbits
+* kond-0092 [Formgivare] Vad är britten William Morris mest känd för att ha formgett? → Tapeter och tyger
+* kond-0203 [Formgivarpar] Vilket material pressade makarna Eames till benspjälor under andra världskriget? → Plywood
 kul-0208 [Formgivning] Vem grundade designskolan Bauhaus 1919? → Walter Gropius
 kul-0214 [Formgivning] Vilken formgivare förknippas främst med inredningsfirman Svenskt Tenn? → Josef Frank
+* kond-0126 [Forna smycken] Vilka folk under antiken är särskilt förknippade med halsringar av typen torques? → Kelterna
 konb-0216 [Fotografer] I vilket land föddes fotografen Edward Steichen? → Luxemburg
 konb-0217 [Fotografer] Vad arbetade fotografen Lee Miller som innan hon själv började fotografera? → Fotomodell
 konb-0227 [Fotografi] Vad kallas ett fotografiskt självporträtt, ofta taget med mobiltelefon? → Selfie
@@ -108,20 +206,67 @@ konb-0172 [Fotokonst] Vilken amerikansk fotograf hade en viktig roll i dadaismen
 konb-0177 [Fotokonst] Vilken amerikansk fotokonstnär använder ofta sig själv som modell i sina bildserier? → Cindy Sherman
 konb-0185 [Fotokonst] Vilken ungersk-fransk fotograf slog igenom 1932 med boken Paris de nuit om Paris nattliv? → Brassaï
 konb-0186 [Fotokonst] Vilken pseudonym använde fotografen Arthur Fellig, känd för sina nattliga brottsplatsbilder i New York? → Weegee
+* konc-0195 [Fransk avantgarde] I vilket land föddes konstnären Yves Klein? → Frankrike
+* kond-0010 [Fransk jugend] Vad började René Lalique formge omkring 1906, vilket gav honom hans stora genombrott? → Parfymflaskor
+* kond-0011 [Fransk jugend] I vilken fransk stad föddes och dog jugendglaskonstnären Émile Gallé? → Nancy
+* kond-0016 [Fransk porslin] Var upptäcktes den kaolinlera som lät Sèvresfabriken börja tillverka hårt porslin 1769? → Limoges
 kona-0063 [Franska mästare] Vilken fransk katedral målade Claude Monet i en serie vid olika tider på dagen? → Rouen
 kona-0065 [Franska mästare] Vilken fransk konstnär är känd för sina bilder av balettdansöser och kapplöpningar? → Edgar Degas
 kona-0175 [Fredskonst] Vad föreställer Carl Fredrik Reuterswärds skulptur Non-Violence utanför FN-huset i New York? → En revolver med knut på pipan
+* konc-0081 [Fredssymbol] Vilket motiv målade Pablo Picasso som symbol för den första världsfredskongressen i Paris 1949? → En fredsduva
 kona-0011 [Fresker] I vilken italiensk stad målade Giotto sina fresker i Arenakapellet 1305–1307? → Padua
+* konc-0100 [Frida Kahlo] Vad råkade Frida Kahlo ut för 1925, något som präglade hennes liv och konst? → En bussolycka
+* konc-0173 [Frida Kahlo] Vad för slags bilder målade Frida Kahlo framför allt? → Självporträtt
+* kond-0231 [Från får till garn] Vad gör man när man kardar ull? → Kammar fibrerna åt samma håll
+* konc-0199 [Futurism] Vilken italiensk futurist försökte fånga rörelse i målningen Damen med hunden från 1912? → Giacomo Balla
+* kond-0076 [Färga tyg] Vilket ämne används ofta för att täcka mönstret när man färgar tyg med batik? → Vax
+* kond-0077 [Färga tyg] Vad är det som färgas mönstrat vid tekniken ikat, innan vävningen börjar? → Garnet
+* kond-0064 [Färglära] Vilka tre primärfärger används oftast vid additiv färgblandning, till exempel i tv-apparater? → Röd, grön och blå
+* kond-0065 [Färglära] Vilken tysk diktare skrev färgläran Zur Farbenlehre, där han bland annat angrep Newtons optik? → Johann Wolfgang von Goethe
+* kond-0169 [Färglära] Vad kallas två färger som ligger mitt emot varandra i färgcirkeln? → Komplementfärger
+* kond-0170 [Färglära] Vilken färg blir ljus med hög färgtemperatur, till exempel 10 000 kelvin? → Blåaktig
+* kond-0069 [Färgnamn] Vad har gett namn åt färgen magenta? → Ett slag år 1859
+* kond-0070 [Färgnamn] Vilken frukt har gett namn åt den intensivt rosa färgen cerise? → Körsbär
+* kond-0171 [Färgnamn] Efter vilken italiensk stad är en orangebrun jordfärg uppkallad? → Siena
+* kond-0172 [Färgnamn] Vad betyder det italienska ord som har gett den bruna jordfärgen umbra dess namn? → Skugga
+* kond-0173 [Färgnamn] Vilken dryck har gett namn åt den gulgröna färgen chartreuse? → En fransk likör
+* kond-0174 [Färgnamn] Vad har gett namn åt den rosa-lila färgen fuchsia? → En växt
+* kond-0175 [Färgnamn] Vilken färg är mauve, det franska ordet för malva? → Blekt lila
+* kond-0236 [Färgnamn] Vilken blomma har gett namn åt färgen violett? → Violen
+* kond-0168 [Färgtermer] Vad betyder ordet monokrom om en bild? → Att den har en enda färg
+* kond-0009 [Fåglar i glas] Vilken finländsk glaskonstnär är särskilt känd för sina glasfåglar? → Oiva Toikka
+* kond-0135 [Förbjudet material] Vilket djur kom materialet sköldpadd, i kammar och skrin, särskilt från? → Karettsköldpaddan
+* konc-0183 [Förfalskningar] Vilken tysk förfalskare låg bakom de falska Hitlerdagböckerna som tidningen Stern köpte 1983? → Konrad Kujau
+* konc-0095 [Förstörd konst] I vilket land sprängde talibanerna de jättelika Buddhastatyerna i Bamiyan 2001? → Afghanistan
+* konc-0064 [Försvunnen skatt] I vilken stad visades Bärnstensrummet tillfälligt efter att tyska soldater hade demonterat det? → Königsberg
+* kond-0188 [Förvaringsmöbler] Vilken möbel kallas i folkmun för pottskåp? → Kommod
+* kond-0248 [Förvaringsmöbler] Vad är en etagär avsedd för? → Prydnadsföremål
 konb-0178 [Gatufoto] Vilket yrke hade gatufotografen Vivian Maier under omkring 40 år i Chicago? → Barnflicka
 kona-0211 [Gatukonst] Var började Keith Haring rita på tomma reklamplatser i New York? → I tunnelbanan
 kona-0212 [Gatukonst] I vilken engelsk stad började Banksy sin bana på gatorna? → Bristol
 kona-0239 [Gatukonst] Vad kallas graffitimålarens mindre, enfärgade och kalligrafiska signatur? → Tagg
+* konc-0086 [Gatukonst] Vad kallas text och bilder som sprayas på murar, väggar och tåg, ofta olagligt? → Graffiti
+* konc-0136 [Gatukonst] Vilken konstnärs Flicka med ballong strimlades av en dold apparat i ramen när den såldes på auktion 2018? → Banksy
+* konc-0137 [Gatukonst] Vilken nöjespark parodierade Banksy med sin tillfälliga utställning Dismaland 2015? → Disneyland
+* konc-0208 [Gatukonst] Vad kallas offentlig, ofta olaglig konst i stadsmiljö, som till exempel Banksys verk? → Gatukonst
 kul-0193 [Gatukonst] Vad heter den anonyme engelske graffitikonstnären som bara är känd under sin pseudonym? → Banksy
+* konc-0219 [Gatukonst på film] Vilken Oscarsnominerad dokumentär från 2010 gjorde Banksy? → Exit Through the Gift Shop
 konb-0026 [Gaudí] Vad heter Gaudís bostadshus i Barcelona som också kallas La Pedrera? → Casa Milà
+* konc-0172 [Geometrisk konst] Från vilket land kom Piet Mondrian? → Nederländerna
+* konc-0235 [Geometrisk konst] I vilken stad dog Piet Mondrian 1944? → New York
 konb-0232 [Glas och järn] Av vilka material var Kristallpalatset i London byggt? → Gjutjärn och glas
+* kond-0004 [Glas och poesi] Vilken svensk skalds dikt inspirerade namnet på graalglaset, som togs fram 1916? → Gustaf Fröding
+* kond-0012 [Glasets historia] Ungefär när uppfanns tekniken att blåsa glas? → Omkring 50 f.Kr.
+* kond-0145 [Glasets historia] I vilket land togs det första patentet på pressglas ut? → USA
+* kond-0244 [Glaskonst] Hur formas skålarna i Sven Palmqvists glasserie Fuga? → Glaset slungas ut i en roterande form
+* kond-0007 [Glaskonstnärer] Vilken teknik har glaskonstnären Bertil Vallien framför allt blivit känd för? → Sandgjutning
 konb-0224 [Glasriket] Vad var Orrefors från början, innan glasbruket grundades 1898? → Ett järnbruk
+* kond-0003 [Glasriket] Vid vilket svenskt glasbruk togs graaltekniken fram 1916? → Orrefors
+* kond-0123 [Glitter] Efter vem är de konstgjorda diamanterna strass uppkallade? → Den franske uppfinnaren
+* kond-0124 [Glitter] Vad kallas smycken av oädla och billigare material? → Bijouterier
 konb-0109 [Gotiken] Vad kallas bågarna som för över valvens tryck till fristående stöd på gotiska kyrkor? → Strävbågar
 konb-0110 [Gotiken] Vad kallas det stora runda fönstret med glasmålningar i gotiska kyrkofasader? → Rosettfönster
+* konc-0113 [Graffiti i New York] Under vilken pseudonym sprayade Jean-Michel Basquiat och Al Diaz texter på väggar i New York? → SAMO
 kona-0243 [Grafik] Vilken grafisk teknik innebär att bilden skärs fram ur ett träblock? → Träsnitt
 konb-0078 [Grafisk design] Vem formgav Londons klassiska tunnelbanekarta 1931? → Harry Beck
 konb-0079 [Grafisk design] Vilken grafisk designer skapade logotypen I ♥ NY? → Milton Glaser
@@ -129,10 +274,29 @@ konb-0080 [Grafisk design] Vilken amerikansk grafiker skapade logotyper för bla
 konb-0081 [Grafisk design] Vilken grafisk designer blev stilbildande med sina titelsekvenser för filmer? → Saul Bass
 konb-0082 [Grafisk design] Vem formgav de berömda piktogrammen för sommar-OS 1972 i München? → Otl Aicher
 konb-0084 [Grafisk design] Vad är Pantone Matching System? → Ett färgsystem
+* konc-0164 [Grafiska tekniker] Vilken tryckteknik bygger på att färg pressas genom en tunn väv som är fastspänd i en ram? → Silkscreentryck
+* konc-0250 [Grekiska museer] I vilken stad ligger Akropolismuseet, vars nya byggnad invigdes 2009? → Aten
+* kond-0030 [Grekiska ord] Vad betyder grekiskans keramos, som har gett oss ordet keramik? → Bränd lera
 kona-0001 [Grottkonst] Vilket år upptäcktes grottmålningarna i Chauvetgrottan i södra Frankrike? → 1994
+* konc-0091 [Grottmålningar] Från vilken religion är motiven i grottmålningarna i Ajanta i Indien hämtade? → Buddhismen
+* konc-0223 [Guernica] Till vilket museum flyttades Guernica efter spanska inbördeskriget? → Museum of Modern Art
+* konc-0022 [Guernica i Sverige] I vilken konsthall i Stockholm visades Guernica i mars 1938? → Liljevalchs konsthall
+* konc-0198 [Guldstöld] Vilken stor guldhalsring stals från Gotlands Fornsal 1986? → Havorringen
+* kond-0194 [Gustavianskt] Vad arbetade Georg Haupt som vid Gustav III:s hov? → Möbelsnickare
+* kond-0078 [Handarbete] Vad kallas hantverket där man flätar spets med trådar lindade på små pinnar? → Knyppling
+* kond-0079 [Handarbete] Vad kallas tekniken att knyta snören till mönster, vanlig bland sjömän på 1800-talet? → Makramé
+* kond-0080 [Handarbete] Vilken textil teknik utförs med garn och en enda nål med krok i änden? → Virkning
+* kond-0082 [Handarbete] Vad kallas det när man bearbetar ull med såpa och varmt vatten till ett tätt material? → Tovning
+* kond-0083 [Handarbete] Vad var det ursprungliga syftet med att sy lapptäcken? → Att ta till vara tygspill
+* kond-0084 [Handarbete] Vad lägger man mellan tyglagren när man kviltar? → Vadd
+* kond-0105 [Handarbete] Vad kallas hantverket att med nål och tråd sy dekorativa mönster på tyg? → Broderi
 konb-0149 [Hattar] I vilket land tillverkades panamahatten ursprungligen? → Ecuador
 konb-0248 [Hattar] Från vilket land kommer den bredbrättade hatten sombrero? → Mexiko
 konb-0130 [Haute couture] Hur gammal var Yves Saint Laurent när han efterträdde Christian Dior som chef för modehuset 1957? → 21 år
+* kond-0198 [Holländsk design] Vad betyder namnet på konstnärsgruppen De Stijl? → Stilen
+* konc-0052 [Holländska museer] Vilken arkitekt ritade Rijksmuseums byggnad, som började byggas 1876? → Pierre Cuypers
+* konc-0053 [Holländska museer] I vilken nationalpark ligger Kröller-Müller Museum med sin stora van Gogh-samling? → Hoge Veluwe
+* konc-0131 [Holländska museer] I vilken stad ligger Rijksmuseum? → Amsterdam
 kona-0030 [Holländska mästare] I vilken stad föddes Rembrandt 1606? → Leiden
 kona-0032 [Holländska mästare] Vad gör kökspigan i Johannes Vermeers berömda målning från omkring 1660? → Häller upp mjölk
 kona-0033 [Holländska mästare] I vilken stad levde och dog Johannes Vermeer? → Delft
@@ -142,14 +306,24 @@ konb-0025 [Hotell] Vad ska hotellet Burj al-Arab i Dubai föreställa? → Ett s
 konb-0040 [Hotell] Vilken arkitekt ritade Marina Bay Sands i Singapore? → Moshe Safdie
 kona-0022 [Hovmålare] Vilken tysk målare, född i Augsburg, dog 1543 i London efter att ha porträtterat Henrik VIII? → Hans Holbein den yngre
 kona-0038 [Hovmålare] Vilken flamländsk målare blev hovmålare hos den engelske kungen Karl I? → Anthonis van Dyck
+* kond-0127 [Huvudbonader] Vad är en tiara ursprungligen? → En persisk huvudbonad
 konb-0015 [Huvudstäder] Vilken arkitekt ritade de flesta offentliga byggnaderna i Brasília? → Oscar Niemeyer
 konb-0023 [Höga torn] I vilken stad byggdes tornet Space Needle till världsutställningen 1962? → Seattle
 konb-0024 [Höga torn] I vilken stad står TV-tornet CN Tower? → Toronto
 kona-0229 [I ateljén] Vad kallas den handhållna skivan som en målare blandar sina färger på? → Palett
 kona-0230 [I ateljén] Vad kallas stödet som en konstnär ställer målningen på medan hen arbetar? → Staffli
 kona-0241 [I ateljén] Vad kallas en konstnärs arbetslokal? → Ateljé
+* kond-0138 [I bokbinderiet] Vad kallas det vikta blad som täcker insidan av en boks pärmar? → Försättspapper
+* kond-0226 [I bokhyllan] Vad berättar ett exlibris på pärmens insida? → Vem som äger boken
+* kond-0106 [I garderoben] Vad skiljer nappaskinn från mocka? → Skinnets utsida bärs utåt
 konb-0053 [I huvudstaden] Vilken arkitekt ritade det nuvarande Stockholms slott efter branden 1697? → Nicodemus Tessin den yngre
-konb-0054 [I huvudstaden] Vilken spansk arkitekt ritade Moderna museets byggnad från 1998 på Skeppsholmen? → Rafael Moneo
+konb-0054 [I huvudstaden] Vilken spansk arkitekt ritade Moderna museets byggnad från 1998 i Stockholm? → Rafael Moneo
+* kond-0148 [I köket] Vad formgav Signe Persson-Melin med korklock till sitt genombrott på H55-utställningen? → Kryddburkar
+* kond-0235 [I smedjan] Vad heter det tunga underlag som smeden hamrar metallen mot? → Städ
+* kond-0167 [I tryckeriet] Vilket slags tryckteknik är linoleumsnitt? → Högtryck
+* kond-0032 [I verkstaden] Vad kallas keramik som bränns så hårt att skärven sintrar och blir vattentät? → Stengods
+* kond-0097 [I vävstolen] Vad kallas de två trådsystem som korsar varandra i en väv? → Varp och inslag
+* kond-0043 [Ikea] Vilken idé fick Ikeas formgivare Gillis Lundgren när han granskade sitt bord Lövet? → Att packa möbler i platta paket
 konb-0169 [Ikoniska bilder] Vilken fotograf tog bilden Migrant Mother 1936? → Dorothea Lange
 konb-0174 [Ikoniska bilder] Vilken fotograf tog bilden V-J Day in Times Square, där en sjöman kysser en främling? → Alfred Eisenstaedt
 konb-0175 [Ikoniska bilder] Framför vilken byggnad kysser paret i Robert Doisneaus berömda fotografi Le baiser de l'hôtel de ville? → Paris stadshus
@@ -160,13 +334,18 @@ kona-0062 [Impressionisterna] I vilken fotografs ateljé hölls den första impr
 kona-0064 [Impressionisterna] Vilken impressionist inledde sin karriär som porslinsmålare i en fabrik? → Auguste Renoir
 kona-0066 [Impressionisterna] På vilken karibisk ö föddes impressionisten Camille Pissarro? → Saint Thomas
 kona-0067 [Impressionisterna] Vilken nationalitet hade impressionisten Alfred Sisley, trots att han föddes i Paris? → Engelsk
+* konc-0087 [Indisk tempelkonst] Vad är Soltemplet i Konark i Indien utformat som? → En häststridsvagn
 konb-0059 [Industridesign] Vilken svensk industridesigner formgav både Saabs bilar och Hasselbladkameran? → Sixten Sason
 konb-0089 [Industridesign] För vilket företag var Dieter Rams chefsdesigner i över 30 år? → Braun
 konb-0090 [Industridesign] Vilken brittisk formgivare är känd för att ha designat Apples iMac och iPod? → Jony Ive
 konb-0091 [Industridesign] Vilken industridesigner formgav Lucky Strike-paketet och Greyhoundbussarna? → Raymond Loewy
 konb-0100 [Industridesign] För vilket tyskt företag skapade Peter Behrens en av de första enhetliga företagsprofilerna? → AEG
+* kond-0206 [Industridesign] I vilken stad föddes industridesignern Karim Rashid 1960? → Kairo
 konb-0202 [Ingenjörskonst] Vem utformade den inre stommen till Frihetsgudinnan i New York? → Gustave Eiffel
+* konc-0030 [Inpaketerat] I vilket land föddes konstnären Christo, känd för att tillsammans med Jeanne-Claude paketera byggnader? → Bulgarien
+* konc-0031 [Inpaketerat] Vilket monument i Paris paketerades in i tyg 2021, efter Christos död, enligt hans plan? → Triumfbågen
 konb-0055 [Inredning] Vem grundade inredningsfirman Svenskt Tenn 1924? → Estrid Ericson
+* konc-0211 [Islamisk konst] Vad dekorerade islamiska konstnärer ofta med i stället för bilder av det gudomliga? → Korancitat i kalligrafi
 konb-0066 [Isländskt] I vilken stad står kyrkan Hallgrímskirkja? → Reykjavik
 konb-0067 [Isländskt] Vilken konstnär samarbetade med arkitekterna kring konserthuset Harpa i Reykjavik? → Olafur Eliasson
 kona-0093 [Ismer] Vad betyder det franska ordet fauves, som gav fauvismen dess namn? → Vilddjur
@@ -175,27 +354,51 @@ kona-0101 [Ismer] Vilken konstkritiker gav både fauvismen och kubismen deras na
 kona-0106 [Ismer] Vem skrev det första futuristiska manifestet 1909? → Filippo Tommaso Marinetti
 kona-0234 [Ismer] Vilken geometrisk form har gett kubismen dess namn? → Kuben
 kona-0235 [Ismer] Vad hyllade futuristerna i sin konst? → Maskinen
+* konc-0020 [Ismer] Vilken konstriktning gav Guillaume Apollinaire namn när han beskrev Robert Delaunays måleri 1912? → Orfism
+* konc-0108 [Ismer] Inom vilken konstriktning är amerikanen Joseph Kosuth en förgrundsgestalt? → Konceptkonst
+* konc-0126 [Ismer] Vad kallas stilen med stora, enfärgade ytor som Mark Rothko och Barnett Newman utvecklade? → Färgfältsmåleri
+* konc-0171 [Ismer] Vilken konstriktning strävar efter att använda så begränsade uttrycksmedel som möjligt? → Minimalism
+* konc-0221 [Italiensk avantgarde] Vad kännetecknar Lucio Fontanas mest kända enfärgade målningar? → Uppskurna dukar
 konb-0092 [Italiensk design] För vilket företag designade Ettore Sottsass reseskrivmaskinen Valentine? → Olivetti
 konb-0203 [Italiensk design] Vilket höghus i Milano är ett av arkitekten Giò Pontis mest kända verk? → Pirellihöghuset
 konb-0250 [Italiensk design] Från vilket land kommer skotern Vespa? → Italien
+* konc-0059 [Italienska museer] I vilken stad ligger konstmuseet Pinacoteca di Brera? → Milano
+* konc-0157 [Italienska museer] Vilket konstmuseum har Venus födelse som sitt mest kända verk? → Uffizierna
+* konc-0242 [Italienska museer] I vilken stad ligger konstmuseet Museo di Capodimonte, i ett före detta kungligt palats? → Neapel
 konb-0133 [Italienskt mode] Vad tänkte Giorgio Armani först utbilda sig till innan han gick in i modebranschen? → Läkare
 konb-0134 [Italienskt mode] I vilken stad öppnade Valentino sin första studio 1959? → Rom
 konb-0135 [Italienskt mode] I vilken stad grundade Guccio Gucci sitt modehus 1921? → Florens
 konb-0136 [Italienskt mode] I vilken stad har modehuset Dolce & Gabbana sitt huvudkontor? → Milano
+* konc-0025 [Jack the Dripper] Hur omkom Jackson Pollock 1956? → I en bilolycka
 konb-0117 [Japansk arkitektur] Vilket material förknippas främst med den japanske arkitekten Tadao Ando? → Obehandlad betong
 konb-0118 [Japansk arkitektur] Vilket ovanligt byggmaterial är den japanske arkitekten Shigeru Ban känd för? → Papp
 konb-0192 [Japansk arkitektur] Vad är Guldpaviljongen Kinkaku-ji i Kyoto klädd med? → Bladguld
 konb-0254 [Japansk arkitektur] Vad är en shoji i japansk arkitektur? → En träram med papper som dörr eller vägg
+* kond-0200 [Japansk design] Vad betyder mujirushi, som gett varuhuskedjan Muji dess namn? → Inget märke
+* kond-0199 [Japansk estetik] Vad hyllar den japanska estetiken wabi-sabi? → Det ofullkomliga och förgängliga
+* kond-0022 [Japansk keramik] I vilket land har den keramiska tillverkningsmetoden raku sitt ursprung? → Japan
 kona-0057 [Japansk konst] Vilken japansk konstnär gjorde träsnittet Under vågen utanför Kanagawa? → Katsushika Hokusai
 kona-0058 [Japansk konst] Från vilket land kommer ukiyo-e, träsnitt med motiv ur vardagslivet? → Japan
+* konc-0212 [Japansk konst] Vad kallas den traditionella japanska konsten att arrangera blommor? → Ikebana
+* konc-0109 [Japansk samtidskonst] Vilket begrepp, inspirerat av manga och anime, myntade Takashi Murakami år 2000? → Superflat
+* kond-0099 [Japansk textil] Vad är den japanska tekniken shibori? → Ett sätt att färga tyg
+* kond-0100 [Japansk textil] Vad betyder sashiko, namnet på en traditionell japansk broderiteknik? → Små stygn
+* kond-0249 [Japansk textil] Vad kännetecknar de gamla japanska textilier som kallas boro? → De är lagade och lappade
+* konc-0089 [Japanska träsnitt] Vilket berg är motivet i den berömda japanska träsnittsserien med 36 vyer från 1820- och 1830-talen? → Fuji
+* konc-0090 [Japanska träsnitt] Mellan vilka två städer gick landsvägen i Hiroshiges bildserie Femtiotre raststationer från Tokaido? → Edo och Kyoto
+* konc-0230 [Japanska träsnitt] Vad betyder ordet ukiyo-e, beteckningen på en sorts träsnitt med vardagsmotiv? → Bilder av den förbiflytande världen
 konb-0213 [Japanskt mode] Till vilken stad flyttade Kenzo Takada 1964 efter sin modeutbildning i Tokyo? → Paris
 konb-0139 [Jeans] Vilket år fick Levi Strauss och Jacob Davis patent på nitförstärkta byxor? → 1873
-konb-0140 [Jeans] Från vilken fransk stad har tyget denim fått sitt namn? → Nîmes
-konb-0240 [Jeans] Av vilket tyg tillverkas jeans traditionellt? → Denim
+konb-0140 [Jeans] Vilken fransk stad har gett namn åt ett slitstarkt blått bomullstyg? → Nîmes
+konb-0240 [Jeans] Av vilket tyg tillverkas de klassiska blå bomullsbyxorna traditionellt? → Denim
 kona-0086 [Jugend] Från vilket land kom jugendkonstnären Alfons Mucha? → Tjeckien
-kona-0238 [Jugend] Vilket namn fick jugendstilen i de flesta länder? → Art nouveau
+kona-0238 [Jugend] Vilket namn används i de flesta länder för den svängda, växtinspirerade stilen från omkring 1900? → Art nouveau
 konb-0119 [Jugend] Vad formgav Hector Guimard i Paris kring sekelskiftet 1900? → Tunnelbanenedgångar
 konb-0098 [Juveler] Åt vem gjorde Peter Carl Fabergé och hans firma de berömda juvelbesatta påskäggen? → Den ryske tsaren
+* konc-0070 [Juvelkupp] I vilken stad ligger skattkammarmuseet Grünes Gewölbe, som utsattes för ett inbrott 2019? → Dresden
+* konc-0134 [Jätteskulptur] Vilket djur föreställer Louise Bourgeois jätteskulptur Maman? → En spindel
+* kond-0201 [Kaffekultur] Vilken stad förknippas den blåvita pappersmuggen Anthora med? → New York
+* kond-0242 [Kakao med blick] Vad pryder kakaoförpackningen som Olle Eksell blev känd för? → Ett par ögon
 konb-0163 [Kameran] Vad kallas anordningen i en kamera som reglerar hur mycket ljus som släpps in? → Bländare
 konb-0164 [Kameran] Vad kallas den estetiska kvaliteten hos det suddiga partiet i en bild som inte är i fokus? → Bokeh
 konb-0165 [Kameran] I hur många delar delar man bilden enligt tredjedelsregeln? → Nio
@@ -203,21 +406,37 @@ konb-0242 [Kameran] Vad kallas ställningen med ben som håller kameran stilla v
 konb-0246 [Kameran] Vad kallas tekniken där en filmruta exponeras två gånger så att bilderna hamnar ovanpå varandra? → Dubbelexponering
 konb-0255 [Kameran] Vad underlättar speglarna i en spegelreflexkamera? → Att se motivet och komponera bilden
 konb-0061 [Kameror] Vilket företag föreslog att Victor Hasselblads kamera skulle få namnet Hasselblad? → Kodak
-konb-0161 [Kameror] Vem grundade Polaroid och utvecklade direktbildskameran? → Edwin Land
+konb-0161 [Kameror] Vem utvecklade direktbildskameran och grundade företaget bakom den? → Edwin Land
 konb-0162 [Kameror] Vem utvecklade den första Leica-kameran, den så kallade Ur-Leican? → Oskar Barnack
 konb-0229 [Kameror] Vilket varumärke har blivit synonymt med direktbildskameror? → Polaroid
+* konc-0032 [Kampsport och konst] Vilken kampsport tog konstnären Yves Klein svart bälte i under en vistelse i Japan? → Judo
+* kond-0180 [Kejserligt] Vilken färg var i det gamla Kina reserverad för kejsaren och hans söner? → Gul
+* kond-0176 [Kemiskt kulört] Vilken färg var det första syntetiska färgämnet, som William Henry Perkin upptäckte 1856? → Lila
 konb-0222 [Keramik] Vilken svensk keramiker är känd för figurserierna Adventsbarn och Lilla zoo? → Lisa Larson
+* kond-0154 [Keramik] Vad kallas arbetet när man formar lera på en snurrande skiva? → Drejning
+* kond-0031 [Keramikstäder] Vilken engelsk stad i Staffordshire är känd för sin keramiska industri? → Stoke-on-Trent
+* konc-0251 [Kinesisk kalligrafi] Vad kallas pensel, tuschstång, papper och rivsten i kinesisk kalligrafi? → Studerkammarens fyra skatter
+* kond-0023 [Kinesisk keramik] Vilken färg har den klassiska kinesiska glasyren celadon? → Blekgrön
+* konc-0101 [Kinesisk samtidskonst] Från vilket land kommer konceptkonstnären Ai Weiwei? → Kina
 kona-0088 [Klimt] Vilken stads bysantinska mosaiker inspirerade Gustav Klimts gyllene period? → Ravenna
 konb-0247 [Klädesplagg] Vad kallas en rak, långärmad stickad kofta med knäppning fram? → Cardigan
 konb-0018 [Konserthus] I vilken stad ligger konserthuset Elbphilharmonie? → Hamburg
-konb-0019 [Konserthus] Vilken schweizisk arkitektfirma ritade Elbphilharmonie i Hamburg? → Herzog & de Meuron
+konb-0019 [Konserthus] Vilken schweizisk arkitektfirma ritade Elbphilharmonie? → Herzog & de Meuron
 konb-0021 [Konserthus] Vem var arkitekt för Walt Disney Concert Hall i Los Angeles? → Frank Gehry
+* konc-0135 [Konst eller frukt?] Vad tejpade Maurizio Cattelan fast på en vägg i konstverket Comedian 2019? → En banan
+* konc-0106 [Konst eller skräp?] Vilken brittisk konstnärs verk av cigarettfimpar slängdes av misstag av en städare? → Damien Hirst
+* konc-0114 [Konst i Bilbao] Vilken amerikansk konstnär skapade den blomsterklädda hundskulpturen Puppy utanför Guggenheimmuseet i Bilbao? → Jeff Koons
 kona-0207 [Konst i dag] Vilket mönster är den japanska konstnären Yayoi Kusamas stora favorit? → Prickar
 kona-0208 [Konst i dag] Vad bestod Ai Weiweis installation Sunflower Seeds på Tate Modern av? → Handmålade solrosfrön i porslin
 kona-0209 [Konst i dag] Vilken konstform är serbiskan Marina Abramović känd för? → Performance
 kona-0215 [Konst i dag] Från vilket land kom Fernando Botero, känd för sina fylliga figurer? → Colombia
 kona-0248 [Konst i dag] Vad kallas på engelska den konstform som omformar landskapet, som Robert Smithsons Spiral Jetty? → Land art
+* konc-0003 [Konst i plånboken] Vilket italienskt euromynt pryds av Umberto Boccionis skulptur Kontinuitetens former i rummet? → 20 cent
+* konc-0075 [Konst i skärgården] Grundaren av vilket företag skapade konsthallen Artipelag i Stockholms skärgård? → Babybjörn
+* konc-0145 [Konst i tunnelbanan] Vid vilken tunnelbanestation i Stockholm finns Siri Derkerts Ristningar i betong? → Östermalmstorg
 spo-0025 [Konst och idrott] Vilken sorts tävlingar ingick i sommar-OS från 1912 till 1948? → Konsttävlingar
+* konc-0084 [Konst på film] För vilken Hitchcockfilm gjorde Salvador Dalí scenografin till en drömsekvens 1945? → Trollbunden
+* konc-0069 [Konstbluff] Vem låg egentligen bakom målningarna av den hyllade franske konstnären Pierre Brassau i Göteborg 1964? → En schimpans
 kona-0247 [Konstbrott] Vad kallas det att skapa och sälja konstverk som falskeligen tillskrivs en känd konstnär? → Konstförfalskning
 kona-0187 [Konstens ord] Vad kallas ett konstverk, till exempel en altartavla, som är indelat i tre delar? → Triptyk
 kona-0188 [Konstens ord] Vad kallas en bild som är sammansatt av små bitar av sten, glas eller porslin? → Mosaik
@@ -228,12 +447,17 @@ kona-0237 [Konstepoker] Vad betyder portugisiskans barroco, som kan ha gett baro
 kona-0130 [Konsthistoria] I vilken stad öppnade nazisternas nedsättande utställning Entartete Kunst 1937? → München
 kona-0156 [Konsthistoria] Vem kallas konsthistoriens fader tack vare sina konstnärsbiografier från 1500-talet? → Giorgio Vasari
 kona-0172 [Konsthistoria] Vilket år grundades den svenska Konstakademien? → 1735
+* konc-0154 [Konstmarknaden] Vilket berömt auktionshus grundades i London 1744? → Sotheby's
+* konc-0194 [Konstmässor] I vilken amerikansk stad arrangerar Art Basel också en konstmässa, förutom i Basel och Hongkong? → Miami Beach
+* konc-0079 [Konstnärens rike] Vilken fiktiv stat utropade konstnären Lars Vilks 1996 kring sina skulpturer i Kullaberg? → Ladonien
+* konc-0008 [Konstnärens tekniker] Vilken teknik, där man gnider fram en yta med blyerts över papper, introducerade Max Ernst i konsten 1925? → Frottage
 kul-0019 [Konstnärer] Vem målade Mona Lisa? → Leonardo da Vinci
 kul-0020 [Konstnärer] Vem målade Skriet? → Edvard Munch
 kul-0168 [Konstnärer] Vilken österrikisk konstnär målade Kyssen med bladguld? → Gustav Klimt
 kul-0170 [Konstnärer] I vilken fransk by anlade Claude Monet sin trädgård med näckrosdamm? → Giverny
 kul-0172 [Konstnärer] Vilken amerikansk konstnär droppade och stänkte färg på dukar som låg på golvet? → Jackson Pollock
 kul-0173 [Konstnärer] Från vilket land kom konstnären Frida Kahlo? → Mexiko
+* konc-0146 [Konstnärligt tilltag] Vad sålde Dan Wolgers på auktion 1992 i stället för att ställa ut något på Liljevalchs? → Bänkar från utställningssalarna
 kona-0059 [Konstnärsgrupper] Vilken brittisk konstnärsgrupp grundades 1848 av Rossetti, Millais och Holman Hunt? → Prerafaeliterna
 kona-0087 [Konstnärsgrupper] Vilken konstnärsförening grundade Gustav Klimt med flera i Wien 1897? → Wiener Sezession
 kona-0096 [Konstnärsgrupper] I vilken stad bildades den expressionistiska konstnärsgruppen Die Brücke 1905? → Dresden
@@ -248,6 +472,9 @@ kona-0074 [Konstnärskolonier] Vilken bretonsk ort har gett namn åt den målars
 kona-0116 [Konstnärsliv] I vilket land föddes den italienske målaren Giorgio de Chirico? → Grekland
 kona-0121 [Konstnärsliv] Nära vilken stad i nuvarande Belarus föddes Marc Chagall? → Vitebsk
 kona-0222 [Konstnärsnamn] Vilken målare hette egentligen Doménikos Theotokópoulos? → El Greco
+* konc-0024 [Konstnärspar] Vilken konstnär var gift med Jackson Pollock? → Lee Krasner
+* konc-0151 [Konstnärspar] Vilken japansk-amerikansk avantgardekonstnär var gift med John Lennon? → Yoko Ono
+* konc-0102 [Konstnärssläkt] Vilken berömd farfar hade den brittiske målaren Lucian Freud? → Sigmund Freud
 kona-0240 [Konstpriser] Efter vilken målare har det brittiska konstpriset Turnerpriset fått sitt namn? → J.M.W. Turner
 kona-0072 [Konstrekord] Vilken av Paul Cézannes målningar såldes 2011 för en rekordsumma? → Kortspelarna
 kona-0146 [Konstrekord] Vilket år såldes Salvator Mundi, tillskriven Leonardo da Vinci, för rekordsumman 450 miljoner dollar? → 2017
@@ -263,17 +490,32 @@ kona-0042 [Konststäder] Vilken stad är Canaletto mest känd för att ha avbild
 kona-0080 [Konststäder] I vilken fransk stad föddes Henri de Toulouse-Lautrec? → Albi
 kona-0091 [Konststölder] Vilket år stals Skriet från Munchmuseet tillsammans med målningen Madonna? → 2004
 kona-0204 [Konststölder] Vilken Vermeermålning stals 1990 från Isabella Stewart Gardner Museum i Boston? → Konserten
-kona-0205 [Konststölder] Vilket år stals Mona Lisa från Louvren? → 1911
+kona-0205 [Konststölder] Vilket år blev Mona Lisa stulen? → 1911
+* konc-0061 [Konststölder] Vad hette Louvrens anställde som stal Mona Lisa och gömde den under sin rock? → Vincenzo Peruggia
+* konc-0062 [Konststölder] Vilken fransk poet fängslades misstänkt för stölden av Mona Lisa från Louvren? → Guillaume Apollinaire
+* konc-0063 [Konststölder] Hur var tjuvarna klädda när de 1990 lurade sig in på Isabella Stewart Gardner Museum i Boston? → I polisuniformer
+* konc-0155 [Konststölder] Vilket föremål i massivt guld, ett verk av Maurizio Cattelan, stals från Blenheim Palace 2019? → En toalett
+* konc-0156 [Konststölder] Under vilket stort evenemangs öppningsdag stals Skriet från Nasjonalgalleriet i Oslo 1994? → Vinter-OS i Lillehammer
+* konc-0162 [Konsttermer] Vad kallas konst som inte imiterar eller direkt skildrar den yttre verkligheten? → Abstrakt konst
+* konc-0163 [Konsttermer] Vad kallas ett konstverk som inkluderar hela rummet eller platsen och betraktaren i verket? → Installation
+* konc-0165 [Konsttermer] Vilket begrepp skapade Jean Dubuffet för konst av mentalsjuka och självlärda utanför konstlivet? → Art brut
+* konc-0237 [Konsttermer] Vad kallas konst som skapas med en dator som hjälpmedel? → Digital konst
+* konc-0238 [Konsttermer] Vad kallas konstverk som är skapade för en bestämd plats? → Platsspecifik konst
+* kond-0142 [Korgar] Vilket material från björken används i nordisk slöjd till korgar och askar? → Näver
 konb-0125 [Korsvirke] Vad kallas byggtekniken med en stomme av korsande träbjälkar och utfyllda fack? → Korsvirke
 konb-0168 [Krigsfotografer] Vilket land föddes krigsfotografen Robert Capa i, ursprungligen under namnet Endre Friedmann? → Ungern
 konb-0181 [Krigsfotografer] Vilket krig dokumenterade fotografen Mathew Brady med sin grupp av fotografer? → Amerikanska inbördeskriget
 konb-0182 [Krigsfotografer] Vilket krig fotograferade britten Roger Fenton 1855? → Krimkriget
 konb-0258 [Krigsfotografer] Vid vilken händelse 1944 tog Robert Capa några av sina mest kända bilder? → Dagen D i Normandie
+* konc-0124 [Kroppskonst] Vilket växtfärgämne används för att måla mönster på händer och fötter, bland annat i Indien och Mellanöstern? → Henna
+* konc-0080 [Kullaberg] Vilket material är Lars Vilks skulptur Nimis i Kullaberg byggd av? → Drivved
 konb-0221 [Kunglig design] Vilken svensk prins blev internationellt erkänd som industridesigner? → Sigvard Bernadotte
 kona-0037 [Kvinnor i konsten] Vilken barockmålare blev 1616 den första kvinnan i konstakademin i Florens? → Artemisia Gentileschi
 kona-0068 [Kvinnor i konsten] Från vilket land kom impressionisten Mary Cassatt? → USA
 kona-0085 [Kvinnor i konsten] Vilken fransk skulptör samarbetade med Auguste Rodin och var tidvis hans älskarinna? → Camille Claudel
 kona-0125 [Kvinnor i konsten] Vilken amerikansk målare är mest känd för sina målningar av blommor och växter? → Georgia O'Keeffe
+* kond-0143 [Kyrkfönster] Vad behövs för att en glasmålning ska få sin fulla färgverkan? → Dagsljus genom glaset
+* kond-0144 [Kyrkfönster] Vilken metall används traditionellt i listerna mellan bitarna i ett mosaikliknande kyrkfönster? → Bly
 konb-0006 [Kyrkor och katedraler] Ungefär hur lång tid tog det att bygga klart Kölnerdomen? → Över 600 år
 konb-0007 [Kyrkor och katedraler] Vem utnämndes 1546 till chefsarkitekt för Peterskyrkan i Rom? → Michelangelo
 konb-0008 [Kyrkor och katedraler] Vilken arkitekt ritade Sankt Paulskatedralen i London? → Christopher Wren
@@ -295,28 +537,44 @@ konb-0014 [Kända hus] Över vilket naturfenomen byggde Frank Lloyd Wright huset
 konb-0027 [Kända hus] Vad växer ut genom fönstren på Hundertwasserhaus i Wien? → Träd
 konb-0259 [Kända hus] Vilken amerikansk arkitekt ritade de så kallade präriehusen åren 1900–1917? → Frank Lloyd Wright
 kul-0191 [Kända monument] Vilket land gav Frihetsgudinnan i gåva till USA? → Frankrike
-kul-0192 [Kända monument] Vilken fransk skulptör ritade Frihetsgudinnan? → Auguste Bartholdi
+kul-0192 [Kända monument] Vilken skulptör ritade Frihetsgudinnan? → Auguste Bartholdi
 kul-0160 [Kända målningar] På vilket museum hänger Mona Lisa? → Louvren
 kul-0161 [Kända målningar] Vem målade Guernica? → Pablo Picasso
 kul-0162 [Kända målningar] Vem målade Stjärnenatt? → Vincent van Gogh
 kul-0163 [Kända målningar] Vem målade Flicka med pärlörhänge? → Johannes Vermeer
 kona-0223 [Kända statyer] Vad håller Frihetsgudinnan i sin högra hand? → En fackla
 kona-0224 [Kända statyer] I vilken stad står den lilla bronsfontänen Manneken Pis? → Bryssel
+* kond-0196 [Lampor] Vad ville Poul Henningsen undvika med de många skärmarna i sina lampor? → Bländning
+* konc-0236 [Land art] I vilken sjö byggde Robert Smithson jordkonstverket Spiral Jetty 1970? → Stora saltsjön
 geo-0072 [Landmärken] I vilken stad står skyskrapan Turning Torso? → Malmö
 geo-0103 [Landmärken] I vilken stad sitter statyn Den lilla sjöjungfrun? → Köpenhamn
+* konc-0098 [Latinamerikansk konst] Från vilket land kom den surrealistiske målaren Wifredo Lam? → Kuba
+* konc-0229 [Latinamerikanska museer] Vilken arkitekt ritade konstmuseet MASP i São Paulo, invigt 1968? → Lina Bo Bardi
 kona-0145 [Leonardo] Vilka två geometriska figurer är mannen inskriven i på Leonardos teckning Vitruvianske mannen? → En cirkel och en kvadrat
 kona-0147 [Leonardo] I vilken stad hänger Leonardo da Vincis Damen med hermelinen? → Kraków
 kona-0148 [Leonardo] I vilket land dog Leonardo da Vinci 1519? → Frankrike
 kona-0149 [Leonardo] Hur skrev Leonardo da Vinci i sina anteckningsböcker? → Spegelvänt
 kona-0221 [Leonardo] Vad betyder namnet da Vinci? → Från Vinci
+* konc-0057 [Leonardo i USA] I vilken stad finns Leonardo da Vincis porträtt Ginevra de' Benci? → Washington D.C.
+* konc-0204 [Ljus och rymd] Vilken amerikansk konstnär, som arbetar med ljus och rymd, skapar verket Rodenkratern i Arizona? → James Turrell
 konb-0043 [London] Efter vem är konserthuset Royal Albert Hall i London uppkallat? → Prins Albert, drottning Victorias gemål
 konb-0028 [London 1851] Vem utformade Kristallpalatset i London till världsutställningen 1851? → Joseph Paxton
+* konc-0047 [Londons museer] Vems samlingar låg till grund för British Museum när det grundades 1753? → Hans Sloane
+* konc-0048 [Londons museer] Med vad tjänade Henry Tate de pengar som han grundade Tate Gallery för? → Socker
+* konc-0049 [Londons museer] Vilket år öppnade konstmuseet Tate Modern i London? → 2000
+* konc-0120 [Londons museer] I vilken stad ligger British Museum? → London
 konb-0010 [Londons silhuett] Vilken italiensk arkitekt ritade skyskrapan The Shard i London? → Renzo Piano
 konb-0011 [Londons silhuett] Vilken brittisk arkitekt ritade skyskrapan 30 St Mary Axe, kallad The Gherkin, i London? → Norman Foster
 konb-0201 [Londons silhuett] Vilken arkitekt ritade Lloyd's building i London, känd för sin high tech-design? → Richard Rogers
+* konc-0041 [Louvren] Vilket år öppnades Louvren som museum för allmänheten, under franska revolutionen? → 1793
+* konc-0042 [Louvren] Vad var Louvren ursprungligen när Filip II August lät bygga den kring år 1190? → En fästning
+* konc-0016 [Långa halsar] I vilken italiensk hamnstad föddes målaren Amedeo Modigliani 1884? → Livorno
 var-0154 [Makten i Stockholm] Vad heter Sveriges statsministers officiella bostad i Stockholm? → Sagerska huset
 kona-0158 [Manierism] Vilken konstnär är mest känd för porträtt av årstiderna som gestalter sammansatta av föremål? → Giuseppe Arcimboldo
 kona-0095 [Matisse] Vilken teknik blev Henri Matisses signum under hans sista sjuka år? → Klippta gouacher
+* konc-0019 [Matisse] I vilken fransk stad utsmyckade Henri Matisse ett kapell åren 1949–1951? → Vence
+* konc-0161 [Matisse] I vilken stad dog Henri Matisse 1954? → Nice
+* kond-0091 [Mattor] I vilket nuvarande land ligger det mesta av det område där persiska mattor har sitt ursprung? → Iran
 konb-0035 [Mausoleer] Över vem lät Shah Jahan uppföra Taj Mahal? → Sin hustru Mumtaz Mahal
 kona-0010 [Medeltida konst] I vilken stad visas den illuminerade evangelieboken Book of Kells? → Dublin
 kona-0126 [Mexikansk konst] Vilken mexikansk konstriktning med stora väggmålningar var Diego Rivera en av de främsta inom? → Muralismen
@@ -326,6 +584,10 @@ kona-0142 [Michelangelo] Vilka kroppsdelar nästan nuddar varandra mitt i Michel
 kona-0143 [Michelangelo] Vilken fresk målade Michelangelo på altarväggen i Sixtinska kapellet 1536–1541? → Yttersta domen
 kona-0144 [Michelangelo] Vilket är det enda verk som Michelangelo signerade? → Pietà
 kona-0249 [Michelangelo] I vilken stad dog Michelangelo 1564? → Rom
+* konc-0036 [Minimalism] I vilken liten stad i Texas grundade minimalisten Donald Judd konstmuseet Chinati Foundation? → Marfa
+* konc-0220 [Minimalism] Vad var minimalisten Dan Flavins särskilda uttrycksmedel? → Neonljus
+* konc-0111 [Minnesmärke] I vilken stad står Rachel Whitereads minnesmärke över Förintelsen från 2000? → Wien
+* konc-0241 [Misslyckad restaurering] I vilket land ligger kyrkan där en amatörs restaurering av fresken Ecce Homo blev en världsnyhet 2012? → Spanien
 konb-0225 [Mode] Vilket plagg räknas Levi Strauss som skapare av? → Jeans
 konb-0131 [Mode och film] Vilken skådespelerska var Hubert de Givenchys musa och klädde sig i hans modeller i flera filmer? → Audrey Hepburn
 konb-0171 [Modefoto] Vilken modefotograf arbetade för Harper's Bazaar från 1945 och för Vogue från 1966? → Richard Avedon
@@ -334,7 +596,7 @@ konb-0153 [Modehistoria] Vilken konstriktning påverkade Elsa Schiaparellis mode
 konb-0126 [Modehus] Vilken modeskapare lanserade den lilla svarta klänningen 1926? → Coco Chanel
 konb-0128 [Modehus] Vad kallades Christian Diors banbrytande kollektion från 1947? → The New Look
 konb-0132 [Modehus] Vilket modehus tog Karl Lagerfeld över som chefsdesigner 1983? → Chanel
-konb-0207 [Modehus] Vilket italienskt modehus var Karl Lagerfeld chefsdesigner för fram till sin död 2019, vid sidan av Chanel? → Fendi
+konb-0207 [Modehus] Vilket italienskt modehus var Karl Lagerfeld chefsdesigner för fram till sin död 2019? → Fendi
 konb-0208 [Modehus] Vad sålde Louis Vuitton främst i mitten av 1800-talet? → Kofferter och väskor
 konb-0230 [Modehus] Från vilket land kom modeskaparen Coco Chanel? → Frankrike
 konb-0155 [Modeikoner] Vilken brittisk fotomodell var en av 1960-talets mest kända och gjorde den mycket smala kroppen till ett ideal? → Twiggy
@@ -342,6 +604,10 @@ kona-0118 [Modern skulptur] Från vilket land kom skulptören Constantin Brâncu
 kona-0119 [Modern skulptur] Från vilket land kom Alberto Giacometti, känd för sina långsmala människofigurer? → Schweiz
 kona-0129 [Modern skulptur] Vilken amerikansk konstnär är mest känd för sina mobiler? → Alexander Calder
 kona-0244 [Modern skulptur] Vad kallas konst där själva konstverket rör sig fysiskt? → Kinetisk konst
+* konc-0029 [Moderna Museet] Vilket djur, med ett bildäck runt kroppen, ingår i Robert Rauschenbergs Monogram på Moderna Museet? → En get
+* konc-0118 [Moderna Museet] Vilken konstnär ägnades Moderna Museets allra första utställning 1956? → Pablo Picasso
+* konc-0185 [Moderna Museet] Vilken popkonstnär fick 1968 en stor och uppmärksammad utställning på Moderna Museet? → Andy Warhol
+* konc-0186 [Moderna Museet] Vilken amerikansk konstnär har gjort skulpturen De fyra elementen utanför Moderna Museet? → Alexander Calder
 konb-0012 [Moderna museer] Vilka två arkitekter vann tävlingen om Centre Pompidou i Paris tillsammans med Gianfranco Franchini? → Renzo Piano och Richard Rogers
 konb-0190 [Moderna museer] Vad är speciellt med Centre Pompidous fasader i Paris? → Rören sitter på byggnadens utsida
 konb-0016 [Modernism] Vilken arkitekt ritade Tysklands paviljong vid världsutställningen i Barcelona 1929? → Ludwig Mies van der Rohe
@@ -357,6 +623,9 @@ konb-0151 [Modetermer] Vad betyder det franska modeuttrycket prêt-à-porter? �
 konb-0239 [Modetermer] Vad kallas det smala podium som modellerna går på vid modevisningar? → Catwalk
 konb-0152 [Modetidningar] Vilket år grundades modetidningen Vogue i New York? → 1892
 kona-0233 [Mona Lisa] Vad är Mona Lisa framför allt omtalad för? → Sitt hemlighetsfulla leende
+* konc-0207 [Mona Lisa] Bakom vad är Mona Lisa skyddad i dag, efter angrepp på målningen på 1950-talet? → Pansarglas
+* konc-0215 [Mona Lisa] Till vilket land lånades Mona Lisa ut 1962–1963? → USA
+* konc-0060 [Monet i Paris] Vilket museum i Paris har världens största samling av Claude Monets verk? → Musée Marmottan Monet
 konb-0030 [Monument] Till minne av vilket slag lät Napoleon bygga Triumfbågen i Paris? → Slaget vid Austerlitz
 konb-0039 [Monument] Vilken finsk-amerikansk arkitekt formgav Gateway Arch i St. Louis? → Eero Saarinen
 konb-0036 [Moriskt] Vilken dynasti uppförde i huvudsak Alhambra i Granada? → Nasriddynastin
@@ -369,12 +638,14 @@ konb-0194 [Moské och tempel] I vilken stad står den muslimska helgedomen Klipp
 kona-0185 [Motiv i konsten] Vad kallas en målning som bara avbildar arrangerade föremål, till exempel frukt och kärl? → Stilleben
 kona-0195 [Motiv i konsten] Vilket föremål symboliserar ofta livets förgänglighet i konstens vanitasmotiv? → En dödskalle
 kona-0242 [Motiv i konsten] Vad kallas målningar som avbildar motiv från vardagslivet? → Genremåleri
-kona-0246 [Motiv i konsten] Vad kallas måleri med detaljrika stadsvyer, som Canalettos bilder från Venedig? → Vedutamåleri
+kona-0246 [Motiv i konsten] Vad kallas måleri med detaljrika stadsvyer, som Canalettos bilder? → Vedutamåleri
 kona-0081 [Moulin Rouge] Vem porträtterade dansösen La Goulue från Moulin Rouge? → Henri de Toulouse-Lautrec
-kona-0090 [Munch] Hur många versioner av målningen Skriet gjorde Edvard Munch, förutom en litografi? → Fyra
+kona-0090 [Munch] Hur många versioner av målningen Skriet finns det, förutom en litografi? → Fyra
 kona-0092 [Munch] Vad heter Edvard Munchs stora bildserie som fullbordades 1902? → Livsfrisen
+* konc-0085 [Murkonst] I vilken stad finns East Side Gallery, en lång bemålad mursträcka? → Berlin
+* kond-0210 [Museer] I vilken stad ligger Victoria and Albert Museum för design och konsthantverk? → London
 kul-0025 [Museer] I vilken stad ligger konstmuseet Prado? → Madrid
-kul-0164 [Museer] På vilket museum hänger Rembrandts Nattvakten? → Rijksmuseum
+kul-0164 [Museer] På vilket museum hänger målningen Nattvakten? → Rijksmuseum
 kul-0222 [Museer] I vilken stad ligger konstmuseet Uffizierna? → Florens
 kul-0223 [Museer] I vilken stad ligger konstmuseet Eremitaget? → Sankt Petersburg
 kul-0231 [Museer] På vilket museum finns Rosettestenen? → British Museum
@@ -385,17 +656,30 @@ kona-0197 [Museijakten] I vilken stad ligger Van Gogh-museet? → Amsterdam
 kona-0198 [Museijakten] Vid vilket torg i London ligger konstmuseet National Gallery? → Trafalgar Square
 kona-0199 [Museijakten] Vid vilken park på Manhattan ligger Metropolitan Museum of Art? → Central Park
 kona-0200 [Museijakten] Vilket museum i Paris är framför allt känt för Claude Monets stora näckrosmålningar? → Musée de l'Orangerie
+* konc-0043 [Museinamn] Vad betyder namnet på det berömda konstmuseet Uffizierna? → Kontor
+* konc-0045 [Museinamn] Vad betyder spanskans prado, som har gett namn åt ett av världens främsta konstmuseer? → Äng
+* konc-0077 [Museum i Malmö] Vad var byggnaden som rymmer Moderna museet Malmö från början? → Ett elektricitetsverk
+* konc-0174 [Museum i öknen] Vilken fransk arkitekt ritade Louvre Abu Dhabi med dess stora genombrutna kupol? → Jean Nouvel
+* konc-0175 [Museum i öknen] I vilket land ligger konstmuseet Louvre Abu Dhabi? → Förenade Arabemiraten
 kona-0017 [Mästare i brons] Vem skapade de förgyllda bronsportarna som kallas Paradisporten i Florens? → Lorenzo Ghiberti
 kona-0018 [Mästare i brons] Vilken florentinsk skulptör gjorde en David i brons, den första fristående skulpturen sedan antiken? → Donatello
 kona-0027 [Mästare i marmor] Vilken barockskulptör skapade Den heliga Teresas extas i Rom? → Gian Lorenzo Bernini
 kona-0028 [Mästare i marmor] Vad förvandlas nymfen Dafne till i Berninis skulptur Apollo och Dafne? → Ett lagerträd
 kona-0218 [Mästare i marmor] Av vilket slags marmor är Michelangelos över fem meter höga David huggen? → Carraramarmor
+* konc-0065 [Mästerförfalskare] Vilken nazistledare köpte en förfalskning av Han van Meegeren för 1,65 miljoner floriner? → Hermann Göring
+* konc-0066 [Mästerförfalskare] Vilken 1600-talsmästare inriktade sig förfalskaren Han van Meegeren på? → Johannes Vermeer
+* konc-0067 [Mästerförfalskare] Vilken regissör gjorde den dokumentärliknande filmen B som i bluff om förfalskaren Elmyr de Hory? → Orson Welles
+* konc-0068 [Mästerförfalskare] Vilken tysk konstförfalskare har medgett att han förfalskat och sålt hundratals målningar? → Wolfgang Beltracchi
+* kond-0183 [Måleriets kemi] Vilken olja är vanligast som bindemedel i konstnärers oljefärg? → Linolja
+* kond-0184 [Måleriets kemi] Vilket vitt pigment trängde under 1800-talet undan det giftiga blyvittet? → Zinkvitt
 kona-0026 [Måleritekniker] Vad kallas måleriets starka kontraster mellan ljus och mörker som präglar Caravaggios verk? → Chiaroscuro
 kona-0186 [Måleritekniker] Vad kallas en väggmålning som utförs på färsk, fortfarande fuktig kalkputs? → Fresk
 kona-0190 [Måleritekniker] Vad kallas renässansens teknik med mjuka, rökliknande övergångar som Leonardo da Vinci fulländade? → Sfumato
 kona-0194 [Måleritekniker] Vilket livsmedel innehåller de vanligaste temperafärgerna som bindemedel? → Ägg
 kona-0227 [Måleritekniker] Vad kallas måleri som utförs ute i naturen i stället för i ateljén? → Plein air
 kona-0228 [Måleritekniker] Vad kallas en målning med vattenfärg som läggs i genomskinliga skikt på papper? → Akvarell
+* kond-0140 [Måleritrick] Vilket material imiterar man med måleritekniken marmorering? → Sten
+* kond-0195 [Möbeldesign] Vad använde italienaren Achille Castiglioni som sits i pallen Mezzadro? → En traktorsits
 konb-0085 [Möbelklassiker] Vilken teknik använde Michael Thonet för sina berömda caféstolar? → Böjträ
 konb-0086 [Möbelklassiker] Vilken nederländsk formgivare skapade Röd och blå stol 1918? → Gerrit Rietveld
 konb-0093 [Möbelklassiker] Vilket amerikanskt formgivarpar hette Charles och Ray i förnamn? → Eames
@@ -403,11 +687,21 @@ konb-0094 [Möbelklassiker] Vilket material använde Marcel Breuer i sina banbry
 konb-0204 [Möbelklassiker] Från vilket land kom arkitekten och formgivaren Eileen Gray? → Irland
 konb-0056 [Möbler] Vem formgav Ikeas bokhylla Billy från 1979? → Gillis Lundgren
 konb-0223 [Möbler] Vilken möbelarkitekt grundade en verkstadsskola som år 2000 blev en del av Linköpings universitet? → Carl Malmsten
+* kond-0088 [Mönster] Vad kallas mönstret som är vanligt i parkettgolv och påminner om skelettet av ett havsdjur? → Fiskbensmönster
+* kond-0089 [Mönster] Vad heter mönstret med droppformade figurer som fått sitt namn av en skotsk stad? → Paisley
+* kond-0090 [Mönster] Vilket yrke hade Pepita de Oliva, som gav namn åt de små pepitarutorna? → Dansare
 kona-0082 [Naivister] Vilket yrke gav målaren Henri Rousseau hans smeknamn Le douanier? → Tulltjänsteman
+* kond-0221 [Nationaldräkt] Vilken drottning gjorde Sverigedräkten känd genom att bära den på nationaldagen 1983? → Silvia
 konb-0195 [New York] Vad hette Flatiron Building i New York tidigare? → Fuller Building
 konb-0197 [New York] Hur många våningar har Empire State Building? → 102
 konb-0200 [New York] Vilket namn hade One World Trade Center under planeringen? → Freedom Tower
-konb-0062 [Nordisk arkitektur] Vilket norskt arkitektkontor ritade Operahuset i Oslo? → Snøhetta
+* konc-0050 [New Yorks museer] Vilket år invigdes konstmuseet MoMA i New York? → 1929
+* konc-0051 [New Yorks museer] Vilket år invigdes Metropolitan Museum of Art i New York? → 1872
+* konc-0119 [New Yorks museer] Vilket konstmuseum i New York kallas ofta The Met? → Metropolitan Museum of Art
+* konc-0179 [New Yorks museer] Under vilket namn öppnade det som i dag är Guggenheimmuseet i New York 1939? → Museum of Non-Objective Painting
+* kond-0149 [Nobelfest] Vad heter festservisen som keramikern Karin Björquist formgav till ett 90-årsjubileum 1991? → Nobelservisen
+* konc-0093 [Nordamerikansk konst] Vad kallas de höga, snidade träpålarna med mytologiska figurer hos urfolken vid Nordamerikas nordvästkust? → Totempålar
+konb-0062 [Nordisk arkitektur] Vilket arkitektkontor ritade Operahuset i Oslo? → Snøhetta
 konb-0063 [Nordisk arkitektur] Från vilket land kom arkitektkontoret som ritade det nya biblioteket i Alexandria? → Norge
 konb-0068 [Nordisk arkitektur] Vad kallas medeltida norska träkyrkor som Urnes och Borgund? → Stavkyrkor
 kul-0184 [Nordisk konst] Vid vilken dansk ort samlades en känd konstnärskoloni kring bland andra P.S. Krøyer? → Skagen
@@ -415,38 +709,76 @@ kul-0185 [Nordisk konst] Vilken finländsk konstnär är känd för sina målnin
 kona-0181 [Nordiska museer] I vilken stad ligger konstmuseet Ateneum? → Helsingfors
 kona-0182 [Nordiska museer] I vilken stad ligger Munchmuseet? → Oslo
 kona-0176 [Nordiska mästare] Av vilket material är Gustav Vigelands pelare Monolitten i Frognerparken? → Granit
-kona-0177 [Nordiska mästare] Vilken dansk målare var den enda av Skagenmålarna som föddes i Skagen? → Anna Ancher
+kona-0177 [Nordiska mästare] Vilken målare var den enda av konstnärskolonins medlemmar som föddes på själva orten? → Anna Ancher
 kona-0178 [Nordiska mästare] Vilken dansk skulptör skapade det döende lejonet som huggits ut i en klippvägg i Luzern? → Bertel Thorvaldsen
 kona-0179 [Nordiska mästare] I vilken stad var Bertel Thorvaldsen verksam under större delen av sitt liv? → Rom
 kona-0180 [Nordiska mästare] Vilken finländsk konstnär är mest omtalad för sina avskalade självporträtt från ålderdomen? → Helene Schjerfbeck
 konb-0206 [Norsk design] Vilken norsk formgivare skapade barnstolen Tripp Trapp 1972? → Peter Opsvik
+* konc-0078 [Norska museer] Vilket år invigdes Nasjonalmuseets nya gemensamma byggnad i Oslo? → 2022
+* konc-0248 [Norska museer] Vilket år öppnade Munchmuseet, hundra år efter Edvard Munchs födelse? → 1963
 kona-0219 [Nyklassicismen] Vilken fransk målare blev Napoleons hovmålare och målade Napoleon korsar Alperna? → Jacques-Louis David
 kona-0220 [Nyklassicismen] Vilken italiensk skulptör från Possagno var en av nyklassicismens stora namn? → Antonio Canova
 konb-0243 [Objektiv] Vad kallas ett objektiv med längre brännvidd än normalobjektivet, för motiv på långt håll? → Teleobjektiv
 konb-0244 [Objektiv] Vad kallas fotografering av små motiv på mycket nära håll? → Makrofotografi
 konb-0245 [Objektiv] Vad kallas vidvinkelobjektivet som ger en cirkulär, kraftigt förvrängd bild? → Fiskögeobjektiv
+* konc-0226 [Oceaniens museer] I vilken stad ligger Te Papa Tongarewa, Nya Zeelands nationalmuseum? → Wellington
 konb-0020 [Olympiska byggen] Vilket smeknamn har Pekings nationalstadion från OS 2008? → Fågelboet
-konb-0188 [Operahus] Vilket år invigdes operahuset i Sydney? → 1973
+* kond-0134 [Ombord] Vilka utvecklade från början konsten att rista bilder i valtänder, scrimshaw? → Valfångare
+konb-0188 [Operahus] Vilket år invigdes det världsberömda operahuset som ritades av Jørn Utzon? → 1973
+* konc-0037 [Optiska illusioner] Vilken konstriktning hör ungerskfödde Victor Vasarelys geometriska verk till? → Opkonst
+* konc-0203 [Optiska illusioner] Vilken brittisk målare räknas som en av de främsta företrädarna för opkonsten? → Bridget Riley
+* kond-0152 [Ordet bakom] Vilken ö har troligen gett namn åt majolikan, italiensk tennglaserad keramik? → Mallorca
+* konc-0094 [Ornament] Vad kallas det stiliserade växtornamentet i slingor och bukter, typiskt för islamisk konst? → Arabesk
 konb-0127 [Parfym] Vilket år lanserade Coco Chanel parfymen Chanel No 5? → 1921
 konb-0226 [Paris] Vilket material är Eiffeltornet byggt av? → Järn
+* konc-0121 [Paris museer] Vilken konstriktning är Musée d'Orsay i Paris särskilt känt för? → Impressionismen
+* konc-0130 [Paris museer] I vilken stad ligger Louvren? → Paris
+* konc-0225 [Paris museer] Vid vilken flod ligger Musée d'Orsay? → Seine
+* konc-0040 [Performance] Vilket dött djur förklarade Joseph Beuys bilderna för i en berömd performance 1965? → En hare
+* konc-0110 [Performance] Längs vilket byggnadsverk vandrade Marina Abramović i en uppmärksammad performance 1988? → Kinesiska muren
+* konc-0170 [Performance] Vad kallas en till synes oförberedd konstnärlig händelse där åskådarna ibland får delta? → Happening
 kona-0102 [Picasso] I vilken spansk stad föddes Pablo Picasso? → Málaga
 kona-0103 [Picasso] Vilken färg har gett namn åt Picassos period 1901–1904? → Blå
 kona-0104 [Picasso] Vilken målning av Picasso från 1907 anses ha inlett kubismen? → Flickorna i Avignon
+* konc-0021 [Picasso] För vilket evenemang målades Guernica 1937? → Världsutställningen i Paris
+* konc-0082 [Picasso] Vilket år dog Pablo Picasso, i Mougins i Provence? → 1973
+* konc-0160 [Picasso] I vilket land levde spanjoren Pablo Picasso större delen av sitt liv? → Frankrike
+* konc-0217 [Picasso] Ungefär hur många konstverk beräknas Pablo Picasso ha skapat under sitt liv? → 50 000
+* kond-0066 [Pigment] Vilken färg hade pigmentet som förr framställdes av malda egyptiska mumier? → Rödbrun
+* kond-0067 [Pigment] Vilka grundämnen har gett namn åt pigmentet YInMn-blått? → Yttrium, indium och mangan
+* kond-0245 [Pigmentets väg] Från vilket nuvarande land hämtades pigmentet ultramarin främst till Europa under medeltiden? → Afghanistan
+* konc-0092 [Poet och målare] Vilken indisk poet började måla först när han var över sextio år gammal? → Rabindranath Tagore
 kona-0135 [Popkonst] I vilket land uppstod popkonsten först, vid mitten av 1950-talet? → Storbritannien
 kona-0136 [Popkonst] I vilken stad föddes Andy Warhol? → Pittsburgh
 kona-0137 [Popkonst] Vad hette Andy Warhols berömda ateljé i New York? → The Factory
 kona-0138 [Popkonst] I vilken stad föddes Claes Oldenburg, känd för jätteskulpturer av vardagsföremål? → Stockholm
 kona-0231 [Popkonst] Vilken konstriktning räknas Andy Warhol som en av de främsta företrädarna för? → Popkonst
+* konc-0026 [Popkonst] Vilken amerikansk popkonstnär målade förstorade serierutor som Whaam! från 1963? → Roy Lichtenstein
+* konc-0028 [Popkonst] Vilket motiv målade Jasper Johns i vaxfärg i en berömd serie från 1950-talet? → Amerikanska flaggan
+* konc-0138 [Popkonst] Hur många minuters berömmelse sa Andy Warhol att alla en dag skulle få? → 15
+* konc-0139 [Popkonst] Vilken filmstjärna återvände Andy Warhol gång på gång till som motiv under 1960-talet? → Marilyn Monroe
+* konc-0153 [Popkonst] Vilket ord har Robert Indiana gjort känt med sitt kvadratiska motiv med ett lutande O? → LOVE
 kul-0171 [Popkonst] Vilken konstnär är känd för sina bilder av Campbells soppburkar? → Andy Warhol
 konb-0057 [Porslin] Vilken formgivare skapade serviserna Berså och Spisa Ribb för Gustavsberg? → Stig Lindberg
+* kond-0015 [Porslin] Vilket smeknamn fick porslinet i Europas kungariken och kejsardömen? → Det vita guldet
+* kond-0029 [Porslin] I vilket land uppfanns benporslinet på 1700-talet? → England
+* kond-0241 [Porslin] I vilket land har porslinstillverkaren Villeroy & Boch sitt huvudkontor? → Tyskland
 kona-0120 [Porträttkonst] Vilken italiensk konstnär är känd för porträtt med förlängda huvuden och långa halsar? → Amedeo Modigliani
 kona-0069 [Postimpressionisterna] Vad kallas Georges Seurats teknik att måla med små, nästan runda färgprickar? → Pointillism
 kona-0071 [Postimpressionisterna] I vilken stad i södra Frankrike föddes och dog Paul Cézanne? → Aix-en-Provence
 kona-0073 [Postimpressionisterna] På vilken ö i Stilla havet målade Paul Gauguin polynesiska motiv på 1890-talet? → Tahiti
+* kond-0051 [Postmodernism] Vilken artists låt gav namn åt designgruppen Memphis, grundad i Milano 1981? → Bob Dylan
 konb-0183 [Pressfoto] I vilken stad har organisationen World Press Photo sitt säte? → Amsterdam
 konb-0184 [Pressfoto] Vilken svensk fotograf vann World Press Photo of the Year 2013? → Paul Hansen
 konb-0106 [Pseudonymer] Vad hette arkitekten Le Corbusier egentligen? → Charles-Édouard Jeanneret
 konb-0038 [Pyramider] Vilken byggnad var världens högsta i över 3 800 år? → Cheopspyramiden
+* kond-0125 [Pärlor] Vad kallas det skimrande ämne på insidan av musselskal som används i smycken och knappar? → Pärlemor
+* kond-0048 [På franska] Vad betyder franskans chaise longue, som har gett oss ordet schäslong? → Lång stol
+* kond-0086 [På franska] Vad betyder det franska ordet chiffon, som gett det tunna tyget chiffong dess namn? → Trasa
+* kond-0001 [På italienska] Vad betyder namnet på glastekniken millefiori ordagrant? → Tusen blommor
+* kond-0021 [På italienska] Vilken italiensk stad har gett namn åt den tennglaserade keramiken fajans? → Faenza
+* kond-0151 [På italienska] Vad betyder italienskans terracotta ordagrant? → Bränd jord
+* kond-0081 [På japanska] Vad är japanska amigurumi? → Virkade eller stickade mjukisdjur
 kona-0008 [På museum] På vilket museum står marmorskulpturen Nike från Samothrake? → Louvren
 kona-0009 [På museum] I vilket museum kan man se Ishtarporten från Babylon? → Pergamonmuseet
 kul-0221 [På museum] Vem grundade friluftsmuseet Skansen i Stockholm? → Artur Hazelius
@@ -455,8 +787,10 @@ kul-0226 [På museum] Vad var Musée d'Orsay i Paris från början? → En järn
 kul-0228 [På museum] På vilken ö i Stockholm ligger Moderna museet? → Skeppsholmen
 kul-0233 [På teatern] Vilken teater är känd för sitt bevarade scenmaskineri från 1700-talet? → Drottningholms slottsteater
 kona-0150 [Rafael] Vem målade fresken Skolan i Aten i Vatikanen? → Rafael
-kona-0151 [Rafael] Vilka slags personer syns främst på Rafaels fresk Skolan i Aten? → Grekiska filosofer
+kona-0151 [Rafael] Vilka slags personer syns främst på freskon Skolan i Aten? → Grekiska filosofer
 kona-0152 [Rafael] I vilken stad föddes Rafael 1483? → Urbino
+* konc-0004 [Readymade] Vilken signatur står på det berömda readymadeverket Fontän från 1917? → R. Mutt
+* konc-0148 [Readymade] Vilket vardagsföremål utgör det berömda readymadeverket Fontän från 1917? → En urinoar
 kona-0052 [Realismen] Vem målade Axplockerskorna 1857? → Jean-François Millet
 kona-0053 [Realismen] I vilken by utanför Paris samlades Millet och andra landskapsmålare kring 1850? → Barbizon
 kona-0056 [Realismen] Vilken fransk målare från Ornans var ledande inom realismen? → Gustave Courbet
@@ -467,9 +801,13 @@ konb-0033 [Renässansen] Vilken arkitekt ritade Villa Rotonda utanför Vicenza? 
 kul-0165 [Renässansen] Vem målade Venus födelse? → Sandro Botticelli
 kul-0166 [Renässansen] Vem målade taket i Sixtinska kapellet? → Michelangelo
 kul-0167 [Renässansen] I vilken stad finns Leonardo da Vincis väggmålning Nattvarden? → Milano
+* konc-0071 [Rififi i Stockholm] Hur tog sig tjuvarna in vid kuppen mot Moderna Museet i november 1993? → Genom taket
+* kond-0117 [Ringar] På vilket finger bärs vigselringen traditionellt i Sverige? → Vänster ringfinger
+* kond-0118 [Ringar] Vad användes en signetring till? → Att försegla brev
+* konc-0191 [Ringdans] Vilken konstnär målade Dansen, med nakna figurer i ringdans, kring 1909–1910? → Henri Matisse
 kona-0083 [Rodin] För vilken fransk stad gjorde Auguste Rodin monumentet över sex borgare? → Calais
 kona-0084 [Rodin] Vilket litterärt verk skildrar Rodins jättelika portal Helvetets portar? → Dantes Inferno
-kona-0225 [Rodin] Av vilket material är Auguste Rodins skulptur Tänkaren gjord? → Brons
+kona-0225 [Rodin] Av vilket material är skulpturen Tänkaren gjord? → Brons
 kona-0040 [Rokoko] Till vilken ö går pilgrimsfärden i titeln på Antoine Watteaus mest berömda målning? → Kythera
 kona-0041 [Rokoko] Vilken fransk rokokomålare målade Gungan 1767? → Jean-Honoré Fragonard
 kona-0047 [Romantiken] Vem målade Vandraren över dimhavet? → Caspar David Friedrich
@@ -478,46 +816,103 @@ kona-0049 [Romantiken] Vem målade Medusas flotte, om ett skeppsbrott med 140 d�
 kona-0050 [Romantiken] Vem målade Friheten på barrikaderna 1830? → Eugène Delacroix
 konb-0005 [Romarriket] Av vilket material är Pantheons väldiga kupol i Rom gjuten? → Betong
 konb-0187 [Romarriket] Vad kallas den runda öppningen mitt i Pantheons kupol i Rom? → Oculus
+* kond-0189 [Rum och stil] Vilken härskares kejsartid förknippas empirstilen med? → Napoleon I
+* kond-0190 [Rum och stil] Efter vilken svensk kung har den svenska empiren fått sitt namn? → Karl XIV Johan
+* kond-0191 [Rum och stil] Vilket havsmotiv är typiskt för rokokons dekorationer? → Snäckor
+* kond-0192 [Rum och stil] Vilken arkeologisk sensation 1922 inföll samtidigt som egyptiska motiv var populära inom art déco? → Fyndet av Tutankhamuns grav
+* konc-0002 [Rysk avantgarde] I vilken stad visades Malevitjs Svart kvadrat för första gången, vid årsskiftet 1915–1916? → Petrograd
+* konc-0200 [Rysk avantgarde] Vilken organisation skulle Tatlins aldrig byggda torn vara monument och huvudkontor för? → Komintern
 kona-0054 [Rysk konst] Vilken rysk målare skildrade pråmdragare på Volga i en berömd målning från 1870-talet? → Ilja Repin
+* konc-0046 [Ryska museer] I vilken byggnad, tsarernas forna residens, är huvuddelen av Eremitaget inrymd? → Vinterpalatset
+* konc-0227 [Ryska museer] I vilken stad ligger Pusjkinmuseet för bildande konst? → Moskva
+* kond-0179 [Rött tyg] Vad betecknade ordet scharlakan ursprungligen? → Ett ylletyg
 fil-0039 [Sagoslott] Vilket tyskt slott ses som förebild för Disneys Törnrosaslott? → Neuschwanstein
+* kond-0130 [Samiskt hantverk] Vilken metall dras till trådar och broderas på samiska armband? → Tenn
+* konc-0055 [Samlarnas museer] I vilken stad ligger konstmuseet Peggy Guggenheim Collection? → Venedig
+* konc-0058 [Samlarnas museer] Vilken impressionist är företrädd med hela 181 målningar i Barnes Foundations samling? → Pierre-Auguste Renoir
 kona-0139 [Samtidskonst] Vilken byggnad i Berlin packade Christo och Jeanne-Claude in i tyg 1995? → Riksdagshuset
 kona-0140 [Samtidskonst] Vilken färg utvecklade Yves Klein och gav sitt eget namn? → Blå
 kona-0141 [Samtidskonst] Vad är kraniet i Damien Hirsts verk For the Love of God från 2007 täckt med? → Diamanter
 kona-0184 [Samtidskonst] Vad skapade Olafur Eliasson i Tate Moderns turbinhall i verket The Weather Project 2003? → En konstgjord solnedgång
-kona-0213 [Samtidskonst] Vad föreställer många av David Hockneys mest kända målningar från Los Angeles? → Swimmingpooler
+kona-0213 [Samtidskonst] Vad föreställer målningen A Bigger Splash och flera andra kända målningar från Los Angeles? → Swimmingpooler
+* konc-0099 [Samtidskonst] Från vilket land kommer bild- och filmkonstnären Shirin Neshat? → Iran
+* kond-0006 [Schlagerglas] Vad har glaskonstnären Kjell Engman formgett till Eurovision Song Contest sedan 2008? → Vinnarens trofé
+* kond-0115 [Silver] Hur stor andel silver innehåller sterlingsilver minst? → 92,5 procent
+* kond-0116 [Silver] Hur mycket silver innehåller egentligen legeringen nysilver? → Inget alls
+* kond-0128 [Silversmeder] Vilken svensk silversmed skapade armbandsuret Vivianna och smycken som Billie Holiday bar? → Torun Bülow-Hübe
+* kond-0185 [Sittmöbler] Vad är en taburett? → En stoppad pall utan ryggstöd
+* kond-0186 [Sittmöbler] Vad skiljer en karmstol från en vanlig stol? → Den har armstöd
+* konc-0033 [Självförstörande] Vilken schweizisk konstnär lät 1960 sina maskiner förstöra sig själva inför publik i New York? → Jean Tinguely
+* kond-0239 [Självlysande] Vilken färg lyser uranglas i när det belyses med UV-ljus? → Grönt
+* konc-0005 [Skandal 1913] På vilken utställning 1913 väckte Duchamps Naken kvinna som går nerför en trappa stort uppseende? → Armory Show
 kona-0055 [Skandaltavlor] På vilken utställning väckte Manets Frukost i det gröna skandal 1863? → De refuserades salong
+* konc-0027 [Skivomslag] Vilket Beatlesalbum fick sitt berömda omslag av popkonstnären Peter Blake? → Sgt. Pepper's Lonely Hearts Club Band
 konb-0146 [Skor] Vilken italiensk skodesigner introducerade kilklacken? → Salvatore Ferragamo
 konb-0147 [Skor] Vad känns skor från Christian Louboutin igen på? → Röda sulor
 konb-0238 [Skor] Vad kallas en lång, smal skoklack på damskor? → Stilettklack
+* kond-0139 [Skrivmaterial] Vilket djurs skinn användes oftast till det fina pergamentet veläng, vellum? → Kalvens
+* kond-0187 [Skrivmöbler] Vad kallas en hög skrivmöbel med byrålådor nedtill och en klaff som fälls ut? → Chiffonjé
+* konc-0107 [Skulptur] Vilken stil kännetecknar den australiske skulptören Ron Muecks naturtrogna människofigurer? → Hyperrealism
+* konc-0115 [Skulptur] I vilket land föddes skulptören Anish Kapoor? → Indien
 kona-0191 [Skulpturens ord] Vad kallas en skulptur som avbildar en person till häst? → Ryttarstaty
 kona-0192 [Skulpturens ord] Vad kallas en skulptur som visar en person från hjässan ner till skuldrorna eller bröstet? → Byst
 kul-0026 [Skulpturer] Vem skapade skulpturen Tänkaren? → Auguste Rodin
 kul-0186 [Skulpturer] I vilken stad ligger Vigelandsparken med hundratals skulpturer? → Oslo
 kul-0189 [Skulpturer] I vilken stad står Michelangelos marmorstaty David? → Florens
 kul-0190 [Skulpturer] På vilket museum står skulpturen Venus från Milo? → Louvren
+* konc-0034 [Skulpturpark] Vad föreställer de 22 figurerna i Niki de Saint Phalles skulpturpark i Toscana? → Tarotkortlekens stora arkana
+* konc-0166 [Skulpturtekniker] Vad kallas konstverk som byggs upp tredimensionellt av upphittat material, likt ett kollage? → Assemblage
+* kond-0205 [Skulptör och formgivare] Hos vilken skulptör var möbeldesignern Isamu Noguchi assistent 1927–1929? → Constantin Brâncuși
 konb-0001 [Skyskrapor] Vilket år invigdes Empire State Building i New York? → 1931
 konb-0002 [Skyskrapor] Vilken stil är Chrysler Building i New York ett känt exempel på? → Art déco
 konb-0003 [Skyskrapor] Ungefär hur hög är Burj Khalifa? → 828 meter
 konb-0004 [Skyskrapor] Vilken byggnad var världens högsta skyskrapa innan Burj Khalifa invigdes 2010? → Taipei 101
+* kond-0202 [Skön säck] Vad betyder Sacco, namnet på Zanottas italienska sittmöbel? → Säck
+* kond-0166 [Skönskrift] Vilket redskap används traditionellt i kinesisk kalligrafi? → En mjuk pensel
+* kond-0218 [Slagord] Vilket slagord för god formgivning lanserade Gregor Paulsson i en skrift 1919? → Vackrare vardagsvara
+* kond-0219 [Slagord] Vilken författare gav 1899 ut skriften Skönhet för alla? → Ellen Key
 konb-0034 [Slott i Frankrike] Vilken renässansgeni tros ha varit inblandad i utformningen av slottet Chambord? → Leonardo da Vinci
+* kond-0111 [Smyckeskonst] Vad kallas smyckeskonst av tunna guld- eller silvertrådar och små kulor? → Filigran
+* kond-0112 [Smyckeskonst] Vad heter den glasliknande beläggning som bränns fast på metall, ofta i klara färger? → Emalj
+* kond-0113 [Smyckeskonst] Vad kallas smycken där ett motiv är skuret i relief, ofta mot en annan färg? → Kamé
+* kond-0114 [Smyckeskonst] Vilken färg har massan som fylls i graverade linjer vid silvertekniken niello? → Svart
+* kond-0109 [Smyckeskrinet] Vad kallas ett smycke som fästs på kläderna med en nål på baksidan? → Brosch
+* kond-0110 [Smyckeskrinet] Vad kallas ett litet hänge, till exempel ett hjärta, som fästs på ett armband? → Berlock
+* konc-0150 [Smältande klockor] Vilket museum äger sedan 1934 målningen Minnets envishet med de smältande klockorna? → Museum of Modern Art
+* konc-0039 [Social skulptur] Hur många ekar planterades i Joseph Beuys stora konstprojekt som avslutades 1987? → 7 000
+* konc-0201 [Sovjetisk konst] Vilken konstdoktrin förklarades 1934 som den enda tillåtna normen för sovjetiska konstnärer? → Socialistisk realism
+* konc-0202 [Sovjetisk konst] Vilken filmstudios symbol blev Vera Muchinas staty Arbetare och kolchoskvinna? → Mosfilm
+* konc-0149 [Spanska museer] På vilket museum finns triptyken Lustarnas trädgård sedan 1939? → Pradomuseet
+* konc-0180 [Spanska museer] Vilket år invigdes Guggenheimmuseet i Bilbao? → 1997
 kona-0035 [Spanska mästare] Vem målade Las Meninas, även kallad Hovdamerna? → Diego Velázquez
 kona-0036 [Spanska mästare] Hos vilken spansk kung var Diego Velázquez hovmålare? → Filip IV
 kona-0043 [Spanska mästare] Vilken spansk konstnär målade Den 3 maj 1808? → Francisco de Goya
 kona-0044 [Spanska mästare] I vilken fransk stad dog Francisco de Goya 1828? → Bordeaux
 kona-0045 [Spanska mästare] På vad målade Goya sina så kallade svarta målningar? → På husväggarna
 kona-0157 [Spanska mästare] På vilken ö föddes målaren El Greco? → Kreta
+* konc-0239 [Spraykonst] Vad kallas de utskurna mallar som man sprayar färg genom för att återge ett motiv på en vägg? → Schabloner
 konb-0260 [Stadsplanering] Vilken arkitekt planerade den indiska staden Chandigarh på 1950-talet? → Le Corbusier
 kona-0002 [Stenålderskonst] I vilken stad visas den lilla stenåldersfiguren Venus från Willendorf? → Wien
+* kond-0225 [Stickat] Vilka två slags maskor växlar man mellan i vanlig stickning? → Räta och aviga
 konb-0218 [Stockholms city] Vilket smeknamn fick de fem Hötorgsskraporna i Stockholm? → De fem trumpetstötarna
 konb-0219 [Stockholms city] Vilken arkitekt ritade Kulturhuset vid Sergels torg i Stockholm? → Peter Celsing
+* kond-0047 [Stolar] I vilken sorts stol satt Thomas Jefferson enligt uppgift när han undertecknade USA:s självständighetsförklaring? → Windsorstol
 kona-0206 [Stora skulpturer] I vilken stad står Anish Kapoors blanka stålskulptur Cloud Gate? → Chicago
 kona-0210 [Stora skulpturer] I vilken engelsk stad står Antony Gormleys stålskulptur Angel of the North? → Gateshead
+* konc-0006 [Surrealism] Vilket föremål avbildar René Magritte i Bildernas bedrägeri, med en text som förnekar att det är just det? → En pipa
+* konc-0132 [Surrealism] Vad svävar framför mannens ansikte i René Magrittes målning Människans son? → Ett grönt äpple
 kona-0111 [Surrealismen] Vem skrev surrealismens manifest och definierade riktningen 1924? → André Breton
 kona-0112 [Surrealismen] Från vilket land kom surrealisten René Magritte? → Belgien
 kona-0113 [Surrealismen] Vem målade Minnets envishet med sina smältande klockor? → Salvador Dalí
 kona-0114 [Surrealismen] I vilken katalansk stad, hans födelsestad, har Salvador Dalí ett teatermuseum? → Figueres
 kona-0115 [Surrealismen] I vilken stad föddes den katalanske konstnären Joan Miró? → Barcelona
 kona-0236 [Surrealismen] Vad ville surrealisterna låta komma fram genom att ta sig förbi logiken? → Det undermedvetna
+* konc-0083 [Surrealistens musa] Vad hette Salvador Dalís hustru och musa, som tidigare var gift med poeten Paul Éluard? → Gala
+* konc-0233 [Surrealistiska titlar] Vilken fågel hotar två barn i titeln på Max Ernsts målning från 1924? → En näktergal
+* konc-0007 [Surrealistiskt objekt] Vad klädde Meret Oppenheim en kopp, ett fat och en sked med i sitt verk från 1936? → Päls
+* konc-0133 [Surrealistiskt objekt] Vilken surrealist skapade 1936 en telefon med en hummer som lur? → Salvador Dalí
+* kond-0072 [Svartast] Vad består det extremt svarta materialet Vantablack av? → Nanorör
+* konc-0140 [Svensk akvarell] Vilken målningsteknik är den värmländske konstnären Lars Lerin främst känd för? → Akvarell
 konb-0045 [Svensk arkitektur] Vilken arkitekt ritade Stockholms stadsbibliotek vid Sveavägen? → Gunnar Asplund
 konb-0046 [Svensk arkitektur] Vilken arena i Stockholm var världens största sfäriska byggnad fram till 2023? → Globen
 konb-0049 [Svensk arkitektur] Vilken arkitekt ritade Konserthuset vid Hötorget i Stockholm? → Ivar Tengbom
@@ -528,8 +923,16 @@ kul-0178 [Svensk konst] Vilken svensk konstnär skildrade de vilda djurens varda
 kul-0179 [Svensk konst] Vilken svensk konstnär är känd för sina illustrationer till Bland tomtar och troll? → John Bauer
 kul-0180 [Svensk konst] Vilken svensk konstnär räknas som en pionjär inom det abstrakta måleriet? → Hilma af Klint
 kul-0181 [Svensk konst] Vem målade Strömkarlen? → Ernst Josephson
+* konc-0142 [Svensk modernism] Vilken svensk modernist var gift med Isaac Grünewald åren 1911–1937? → Sigrid Hjertén
+* konc-0187 [Svensk modernism] Hur omkom konstnären Isaac Grünewald 1946? → I en flygolycka
+* konc-0072 [Svensk museiman] Vilket kulturhus i Paris var svenske Pontus Hultén chef för fram till 1981? → Centre Georges-Pompidou
+* kond-0005 [Svensk stil] Vilket begrepp myntades i England för den svenska varianten av art déco? → Swedish grace
+* kond-0216 [Svensk stol] Av vilket oväntat material gjordes Jonas Bohlins stol Concrete från 1981? → Betong
+* kond-0217 [Svensk stol] Var fick Carl Malmsten idén till pinnstolen Lilla Åland? → I en kyrka
+* konc-0141 [Svensk surrealism] Vilken svensk konstnärsgrupp introducerade surrealismen i Sverige på 1930-talet? → Halmstadgruppen
 konb-0101 [Svensk-amerikanskt] Vilken svensk glasingenjör står på patentet för Coca-Colas klassiska flaska från 1915? → Alexander Samuelson
 konb-0060 [Svenska fotografer] Vilken svensk fotograf är känd för boken Ett barn blir till? → Lennart Nilsson
+* konc-0188 [Svenska konsthallar] Vad heter Liljevalchs årliga jurybedömda utställning där även okända konstnärer kan ställa ut? → Vårsalongen
 konb-0047 [Svenska kyrkor] I vilken stil är Lunds domkyrka byggd? → Romansk stil
 konb-0048 [Svenska kyrkor] Vilken är Nordens största domkyrka? → Uppsala domkyrka
 konb-0050 [Svenska kyrkor] Vilken kyrka i Norrland flyttades i sin helhet till en ny stadskärna i augusti 2025? → Kiruna kyrka
@@ -540,45 +943,142 @@ kona-0168 [Svenska museer] Vilket år invigdes Moderna Museet i Stockholm? → 1
 kona-0169 [Svenska museer] På vilken holme i Stockholm ligger Nationalmuseum? → Blasieholmen
 kona-0170 [Svenska museer] På vilken ö i Stockholm ligger Liljevalchs konsthall? → Djurgården
 kona-0171 [Svenska museer] I vilken stad ligger Skissernas museum, med världens största samling skisser till offentlig konst? → Lund
+* konc-0159 [Svenska museer] Vilket år återinvigdes Nationalmuseum i Stockholm efter en flerårig renovering? → 2018
+* konc-0189 [Svenska museer] Vilket galleri med nordisk sekelskifteskonst är en del av Göteborgs konstmuseum? → Fürstenbergska galleriet
 kona-0160 [Svenska mästare] Vilken svensk 1700-talsmålare målade Damen med slöjan? → Alexander Roslin
-kona-0162 [Svenska mästare] Vad hette Carl Larssons hustru, som formgav textilierna i hemmet i Sundborn? → Karin
+kona-0162 [Svenska mästare] Vad hette Carl Larssons hustru, som formgav textilierna i parets hem? → Karin
+* kond-0039 [Svenska möbler] Vilken fåtölj utsågs 1999 av Sköna hems läsare till århundradets svenska möbel? → Lamino
+* kond-0040 [Svenska möbler] Vilket bokhyllesystem skapade Nisse och Kajsa Strinning 1949? → Stringhyllan
+* kond-0041 [Svenska möbler] Vilken stol ritade Bruno Mathsson 1931 på beställning av Värnamo lasarett? → Gräshoppan
+* kond-0042 [Svenska möbler] Vilken byggnads inredningstävling vann Carl Malmsten 1916 med både första och andra pris? → Stockholms stadshus
 kona-0174 [Svenska pionjärer] Vilket år målade Hilma af Klint sin första abstrakta serie? → 1906
 kona-0161 [Svenska skulptörer] Vilken svensk skulptör gjorde statyn av Gustav III på Skeppsbron i Stockholm? → Johan Tobias Sergel
 kona-0163 [Svenska skulptörer] I vilken stad står Carl Milles staty Poseidon? → Göteborg
 kona-0164 [Svenska skulptörer] Framför vilken byggnad i Stockholm står Carl Milles Orfeusgruppen? → Konserthuset
+* kond-0046 [Svenska stilar] Vilken fransk stil var den höggustavianska stilen en svensk variant av? → Louis seize
+* kond-0093 [Svenskt Tenn] Från vilket land kom Josef Frank, känd för sina blommiga tyger för Svenskt Tenn? → Österrike
 konb-0051 [Svenskt byggande] Vad kallas det svenska bostadsbyggnadsprogrammet åren 1965–1975? → Miljonprogrammet
+* kond-0146 [Svenskt glas] Vad heter ljuslyktan i glas som Ann Wolff formgav för Kosta Boda 1973? → Snöbollen
+* kond-0147 [Svenskt glas] Vilka motiv blev glaskonstnären Ulrica Hydman-Vallien känd för? → Ormar, tulpaner och vargar
 konb-0157 [Svenskt mode] Vad står ACNE för i klädmärket Acne Studios enligt dess chefsdesigner? → Ambition to Create Novel Expressions
 konb-0158 [Svenskt mode] I vilken stad grundades jeansföretaget Nudie Jeans 2001? → Göteborg
+* kond-0024 [Svenskt porslin] Efter vem är Gustavsberg på Värmdö, känt för sin porslinsfabrik, uppkallat? → Gustav Gabrielsson Oxenstierna
+* kond-0025 [Svenskt porslin] Vad var namnet på Wilhelm Kåges servisdekor Liljeblå från 1917 en kombination av? → Liljevalch och blå
+* kond-0026 [Svenskt porslin] Vilken svensk formgivare skapade Rörstrands servis Blå eld? → Hertha Bengtson
+* kond-0027 [Svenskt porslin] Vilken blåblommig servis formgav Marianne Westman för Rörstrand 1952? → Mon Amie
+* kond-0028 [Svenskt porslin] Vad föreställer egentligen motivet på Gustavsbergs klassiska porslin Blå Blom? → Druvklasar
+* kond-0033 [Svenskt porslin] Vad har gett namn åt porslinsmärket Rörstrand? → Vassrör på sjöstränderna
 konb-0141 [Swinging sixties] Vilken brittisk modeskapare förknippas med minikjolen på 1960-talet? → Mary Quant
+* kond-0098 [Sybehör] Vad heter den lilla hylsan som skyddar fingertoppen när man syr för hand? → Fingerborg
 konb-0083 [Symboler] Vem skapade den gula smileyn 1963? → Harvey Ball
+* kond-0058 [Symboler] Vilka två ord är namnet på symboltypsnittet Wingdings en sammanslagning av? → Dingbats och Windows
+* kond-0158 [Sättarens ord] Vad kallas den vanliga löpande texten i en bok eller tidning på typografspråk? → Brödtext
 konb-0233 [Tempel] Vilken religion förknippas pagoder främst med? → Buddhism
+* konc-0123 [Tibetansk konst] Vad händer med en tibetansk sandmandala strax efter att den har blivit färdig? → Den förstörs
 konb-0257 [Tidskrifter] Vilken tidskrift känns lätt igen på sin gula ram på omslaget? → National Geographic
 konb-0261 [Tidskrifter] För vilken amerikansk tidskrift är fotografen Alfred Eisenstaedt mest känd för att ha arbetat? → Life
+* konc-0015 [Tomma torg] Vad kallas Giorgio de Chiricos målningar från 1910-talet med tomma torg och överdrivet perspektiv? → Metafysiskt måleri
+* konc-0178 [Trafalgar Square] Vilken kungs ryttarstaty var den fjärde sockeln på Trafalgar Square ursprungligen avsedd för? → Vilhelm IV
+* kond-0137 [Trädockor] Varifrån kom inspirationen till den första ryska matrjosjkadockan? → Japanska trädockor
+* kond-0250 [Träslag] Vilket annat namn används för möbelträslaget rosenträ? → Palisander
+* kond-0131 [Träslöjd] Vad kallas det när bitar av olika träslag läggs in så att de bildar mönster? → Intarsia
+* kond-0132 [Träslöjd] Vad kallas en tunn skiva av trä som används för att täcka ytan på möbler? → Faner
+* konc-0112 [Turnerpriset] Vilket material är Turnerpristagaren Grayson Perry främst känd för att arbeta i? → Keramik
+* kond-0227 [Tydliga tecken] Vad kallas en förenklad bildsymbol, till exempel på en toalettdörr? → Piktogram
+* kond-0228 [Tyg med stil] Vad kännetecknar en plisserad kjol? → Täta veck
+* kond-0229 [Tyg med stil] Vad kallas de små, tunna och blänkande skivor som sys fast på festkläder? → Paljetter
+* kond-0230 [Tyg med stil] Vad kallas en rynkad, dekorativ tygkant på en kjol eller gardin? → Volang
 konb-0253 [Tyger] Från vilket djur kommer ullfibern mohair? → Angorageten
+* kond-0074 [Tyglära] Vad kallas sidentyg med invävda ornament i flera färger, i praktfulla fall även med guld och silver? → Brokad
+* kond-0075 [Tyglära] Vilket tyg känns igen på sin täta, korta lugg och vävdes troligen i Italien redan på 1200-talet? → Sammet
+* kond-0085 [Tyglära] Av vilket material vävs vadmal? → Ull
+* kond-0087 [Tyglära] Vilket tunt nättyg, vanligt i brudslöjor, har fått sitt namn av en fransk stad? → Tyll
+* kond-0094 [Tyglära] Vilken engelsk stad har på svenska gett namn åt ett bomullstyg med upphöjda ränder? → Manchester
+* kond-0095 [Tyglära] Vilket mjukt, ruggat tyg har gett namn åt en tavla för bildfigurer i undervisning? → Flanell
+* kond-0096 [Tyglära] Vilka tre bindningar brukar räknas som de grundläggande inom vävning? → Tuskaft, kypert och satin
+* kond-0103 [Tyglära] Vilken indisk hamnstad har gett namn åt bomullstyget kalikå? → Kozhikode (Calicut)
+* kond-0104 [Tyglära] Vad betyder engelskans moleskin, som gett tyget mollskinn dess namn? → Mullvadsskinn
+* kond-0223 [Tyglära] Vilken irakisk stad har gett namn åt det tunna tyget muslin? → Mosul
+* kond-0247 [Tyglära] Vad kallas det tunna bomullstyget med omväxlande släta och bubbliga ränder? → Bäckebölja
+* kond-0061 [Typografi] Vad kallas justeringen av avståndet mellan enskilda bokstavspar i en text? → Kerning
+* kond-0062 [Typografi] Vad kallas de små tvärstreck som avslutar bokstävernas staplar i vissa typsnitt? → Seriffer
 konb-0074 [Typsnitt] Vilket land har gett namn åt typsnittet Helvetica? → Schweiz
 konb-0075 [Typsnitt] Efter vilken tidning har typsnittet Times New Roman fått sitt namn? → The Times
 konb-0076 [Typsnitt] För vilket företag skapades typsnittet Comic Sans 1994? → Microsoft
 konb-0077 [Typsnitt] Från vilket land kom typografen som gett namn åt typsnittet Garamond? → Frankrike
+* kond-0055 [Typsnitt] Vilket populärt typsnitt skapades Arial som ett billigare alternativ till? → Helvetica
+* kond-0056 [Typsnitt] Vilket typsnitt ritade Matthew Carter för Microsoft för att vara lättläst på datorskärmar? → Verdana
+* kond-0059 [Typsnitt] Vad hette typsnittet Helvetica när det lanserades 1957? → Neue Haas Grotesk
+* kond-0060 [Typsnitt] Vilken tysk typograf tecknade typsnittet Futura, som marknadsfördes 1928? → Paul Renner
+* kond-0161 [Typsnitt] Vilken schweizisk typograf skapade typsnittet Univers på 1950-talet? → Adrian Frutiger
+* kond-0162 [Typsnitt] Vilket flygbolag använder det runda typsnittet Cooper Black i sin logotyp? → Easyjet
+* kond-0163 [Typsnitt] Vad har Wingdings och Zapf Dingbats gemensamt? → De består av symboler
+* kond-0237 [Typsnitt] Vad betyder det franska uttrycket sans serif ordagrant? → Utan serif
+* kond-0238 [Typsnitt] Vad ska det lediga typsnittet Comic Sans föra tankarna till? → Pratbubblor i serier
+* kond-0197 [Tysk design] I vilken stad grundades designskolan Bauhaus 1919? → Weimar
+* konc-0013 [Tysk expressionism] Vilken målare bildade 1905 konstnärsgruppen Die Brücke tillsammans med bland andra Erich Heckel? → Ernst Ludwig Kirchner
+* konc-0243 [Tysk samtidskonst] I vilken stad föddes målaren Gerhard Richter 1932? → Dresden
+* kond-0160 [Tysk skrift] Vilken ålderdomlig tryckstil dominerade länge i Tyskland men förbjöds i officiella trycksaker 1941? → Fraktur
+* konc-0213 [Tyska museer] I vilken stad ligger konstmuseet Pinakothek der Moderne? → München
+* konc-0214 [Tyska museer] I vilken stad ligger Museum Ludwig, med Tysklands största Picassosamling? → Köln
+* konc-0231 [Tyska museer] I vilken stad ligger konstmuseet Städel, grundat 1815 av en bankman? → Frankfurt am Main
 kona-0020 [Tyska mästare] I vilken stad föddes och dog Albrecht Dürer? → Nürnberg
 kona-0021 [Tyska mästare] Vilket djur avbildade Albrecht Dürer i en berömd akvarell från 1502? → Hare
 kona-0023 [Tyska mästare] Vilken målare var hovmålare i Wittenberg och nära vän till Martin Luther? → Lucas Cranach den äldre
 sam-0075 [Under jord] Vad kallas Stockholms tunnelbana ofta på grund av all konst på stationerna? → Världens längsta konstutställning
+* kond-0057 [Under jorden] Vilket transportsystems typsnitt och rundelsymbol formgav kalligrafen Edward Johnston? → Londons tunnelbana
+* kond-0224 [Uniformsfärg] Vad betyder det ord på urdu som har gett khaki dess namn? → Dammfärgad
+* konc-0116 [Upp och ner] Hur började den tyske målaren Georg Baselitz 1969 att måla sina motiv? → Upp och ned
 kona-0216 [Utställningar] Vilken stad har arrangerat en internationell konstbiennal sedan 1895? → Venedig
 kona-0217 [Utställningar] I vilken tysk stad hålls den stora konstutställningen Documenta vart femte år? → Kassel
+* konc-0167 [Utställningar] Vad kallas en utställning som återkommer vartannat år? → Biennal
+* konc-0168 [Utställningar] Vad kallas en utställning som ger en tillbakablick över en konstnärs verk genom åren? → Retrospektiv
+* konc-0169 [Utställningar] Vad kallas öppningsceremonin för en utställning på ett museum eller galleri? → Vernissage
 kona-0075 [Van Gogh] Vilken konstnärsvän bröt med Vincent van Gogh efter händelsen då van Gogh skar sig i örat? → Paul Gauguin
 kona-0076 [Van Gogh] I vilken stad i södra Frankrike hade van Gogh sin mest fruktbara period 1888? → Arles
 kona-0077 [Van Gogh] Vad hette Vincent van Goghs yngre bror som stöttade honom ekonomiskt? → Theo
 kona-0078 [Van Gogh] Vem målade Potatisätarna 1885? → Vincent van Gogh
 kona-0031 [Var hänger den?] I vilken stad hänger Rembrandts Doktor Nicolaes Tulps anatomilektion? → Haag
-kona-0079 [Var hänger den?] På vilket museum hänger Vincent van Goghs Stjärnenatt? → Museum of Modern Art
+kona-0079 [Var hänger den?] På vilket museum hänger målningen Stjärnenatt? → Museum of Modern Art
 kona-0089 [Var hänger den?] I vilken stad hänger Gustav Klimts Porträtt av Adele Bloch-Bauer I? → New York
-kona-0105 [Var hänger den?] På vilket museum i Madrid hänger Picassos Guernica? → Museo Reina Sofía
+kona-0105 [Var hänger den?] På vilket museum i Madrid hänger målningen Guernica? → Museo Reina Sofía
 kona-0124 [Var hänger den?] I vilken stad hänger Grant Woods American Gothic? → Chicago
 kona-0153 [Var hänger den?] I vilken stad hänger Rafaels Sixtinska madonnan? → Dresden
+* konc-0129 [Vatikanen] Vilket berömt kapell ingår i Vatikanmuseernas museikomplex? → Sixtinska kapellet
 kona-0014 [Vem målade?] Vem målade triptyken Lustarnas trädgård? → Hieronymus Bosch
 kona-0015 [Vem målade?] Vem målade Jägarna i snön från 1565? → Pieter Bruegel den äldre
 kona-0070 [Vem målade?] Vem målade En söndagseftermiddag på ön La Grande Jatte? → Georges Seurat
 kona-0154 [Vem målade?] Vem målade Primavera, även kallad Våren? → Sandro Botticelli
+* kond-0234 [Vid fönstret] Vad kallas ett solskydd av vågräta lameller som hänger i fönstret? → Persienn
+* konc-0038 [Videokonst] Vilken konstform räknas den koreansk-amerikanske konstnären Nam June Paik som pionjär inom? → Videokonst
+* kond-0013 [Vitt guld] I vilken sachsisk stad låg den första europeiska fabriken som framställde porslin? → Meissen
+* konc-0097 [Väggmålningar] Vilken mexikansk konstnär målade Detroit Industry efter att ha studerat Fords bilfabrik? → Diego Rivera
+* konc-0044 [Världens museer] Vilken arkitekt började 1560 bygga Uffizierna på uppdrag av Cosimo I de' Medici? → Giorgio Vasari
+* kond-0101 [Världens tyger] Från vilket afrikanskt land kommer framför allt det färgstarka tyget kente? → Ghana
+* kond-0102 [Världens tyger] Vilken stickad eller virkad tygsort har fått namn av franskans tricot, stickat arbete? → Trikå
 konb-0137 [Väskor] Vilket modehus tillverkar handväskorna Birkin och Kelly? → Hermès
+* kond-0073 [Vävda bilder] Vad kallas en handvävd bildtapet, efter en fabrik i Paris? → Gobeläng
+* kond-0068 [Växtfärgning] Ur vilken europeisk växt kan det blå färgämnet indigo utvinnas? → Vejde
+* kond-0177 [Växtfärgning] Vilken färg ger rötterna från växten krapp? → Röd
+* kond-0178 [Växtfärgning] Vilken färg får man av färgreseda? → Gul
+* konc-0184 [Warholaffären] Vilka Warholverk visade sig 2007 ha sålts i falska exemplar av förre Modernachefen Pontus Hultén? → Brillo-boxar
 konb-0042 [Washington] Vilken antik byggnadstyp liknar Lincolnmonumentet i Washington? → Ett grekiskt doriskt tempel
+* konc-0181 [Washingtons museer] Vilken brittisk vetenskapsman testamenterade de pengar som Smithsonian Institution grundades med? → James Smithson
+* kond-0071 [Webbfärger] Med vilket talsystem anges färgerna i HTML-kod, som i #FF0000? → Hexadecimalt
+* konc-0014 [Weimartyskland] Vilken konstriktning räknas Otto Dix som en av de främsta företrädarna för? → Nya sakligheten
+* konc-0122 [Wienkonst] I vilken stad ligger Kunsthistorisches Museum, ett palats vid Ringstrasse? → Wien
+* konc-0128 [Wienkonst] På vilket museum i Wien hänger målningen Kyssen från 1908? → Belvedere
+* konc-0216 [Wienkonst] Vilken tonsättare har gett namn åt den fris som Gustav Klimt skapade 1902 och som visas i Secessionsbyggnaden? → Beethoven
+* konc-0011 [Wienmodernism] Vilken sjukdom dog den österrikiske målaren Egon Schiele av 1918, bara 28 år gammal? → Spanska sjukan
+* konc-0012 [Wienmodernism] Vilken kvinna hade målaren Oskar Kokoschka ett stormigt förhållande med från 1912? → Alma Mahler
+* konc-0104 [Young British Artists] Vilken brittisk konstnär ställde ut sin obäddade säng som verket My Bed 1999? → Tracey Emin
+* konc-0105 [Young British Artists] I vilken vätska har Damien Hirst lagt döda djur i flera av sina mest kända verk? → Formaldehyd
+* konc-0206 [Young British Artists] På vilket londongalleri ställdes de unga konstnärer ut 1992 som gav gruppen Young British Artists dess namn? → Saatchi Gallery
+* kond-0181 [Ytbehandling] Vad är speciellt med att betsa trä i stället för att måla det? → Träets struktur syns fortfarande
+* kond-0182 [Ytbehandling] Vilka djur ger råvaran till schellack, som använts i möbelpolityr? → Sköldlöss
 konb-0210 [Ytterplagg] Vad har fått sitt namn efter den skotske kemisten Charles Macintosh? → En typ av regnrock
+* kond-0119 [Ädelstenar] Vad betyder det grekiska ord som har gett ädelstenen ametist dess namn? → Oberusad
+* kond-0120 [Ädelstenar] Vad betyder latinets aqua marina, som gett ädelstenen akvamarin dess namn? → Havsvatten
+* kond-0121 [Ädelstenar] Vilket land har den blågröna stenen turkos felaktigt fått sitt namn efter? → Turkiet
+* kond-0122 [Ädelstenar] Vad kännetecknar en ädelsten som är cabochonslipad? → Den är välvd utan fasetter
+* kond-0246 [Ädelstenar] Vilken färg förknippas smyckestenen jade främst med? → Grön

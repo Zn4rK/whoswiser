@@ -1,24 +1,41 @@
 mytb-0186 [Afrikanska myter] Vilket djur är Anansi i västafrikansk mytologi? → En spindel
-myta-0141 [Akilles] I vilken flod doppade Thetis Akilles för att göra honom osårbar? → Styx
+* mytd-0240 [Agavens gudinna] Vilken växt personifierade den aztekiska gudinnan Mayahuel? → Maguey
+myta-0141 [Akilles] I vilken flod doppades Akilles som barn för att bli osårbar? → Styx
 myta-0142 [Akilles] Vad hette hjälten Akilles mor? → Thetis
 myta-0143 [Akilles] Vilket folk var Akilles far Peleus kung över? → Myrmidonerna
 myta-0144 [Akilles] Vem dödade enligt myten den store hjälten Akilles? → Paris
 myta-0145 [Akilles] Vilken trojansk prins dödade Akilles vän Patroklos? → Hektor
 myta-0146 [Akilles] På vilken ö gömde Thetis den unge Akilles för att han inte skulle gå i kriget? → Skyros
+* mytc-0196 [Alkemins väsen] Vilken alkemist påstod sig ha tillverkat en homunculus, en konstgjord liten människa? → Paracelsus
+* mytc-0216 [Alpernas folktro] Vilken tid på året förknippas Perchta med i österrikisk och sydtysk folktradition? → Mellan jul och trettondagen
 myta-0227 [Antika legender] Hur löste Alexander den store den gordiska knuten enligt legenden? → Han högg av den med sitt svärd
 myta-0228 [Antika legender] Vilken hovman fick sitta under ett svärd som hängde i ett tagelstrå? → Damokles
 kul-0279 [Antiken] Vilken grekisk hjälte ledde krigarna som gömde sig i den trojanska hästen? → Odysseus
 spo-0144 [Antikens OS] Till vilken guds ära hölls antikens olympiska spel? → Zeus
+* mytd-0061 [Apkungens vänner] Vilket slags djur är Zhu Bajie, en av Apkungens följeslagare? → En gris
+* mytd-0062 [Apornas kungar] Vilken indisk apgud tror vissa att den kinesiske Apkungen Sun Wukong bygger på? → Hanuman
+* mytd-0171 [Arenanamn] Vilken fornnordisk gud, spelens och lekens gud, har gett namn åt en stor idrottsarena i Göteborg? → Ull
 myta-0114 [Argonauterna] Vad hette skeppet som Jason och argonauterna seglade med? → Argo
-myta-0115 [Argonauterna] Från vilket land skulle Jason hämta det gyllene skinnet? → Kolchis
-myta-0116 [Argonauterna] Vilken trolldomskunnig kungadotter hjälpte Jason att vinna det gyllene skinnet? → Medea
+myta-0115 [Argonauterna] Till vilket land seglade Jason på sitt stora äventyr? → Kolchis
+myta-0116 [Argonauterna] Vilken trolldomskunnig kungadotter hjälpte Jason på hans stora uppdrag? → Medea
+* mytd-0135 [Arken] I vilket land ska förbundsarken förvaras i dag, enligt en levande legend? → Etiopien
 mytb-0229 [Arktis] Vems gudinna är Sedna hos inuiterna? → Havets och havsdjurens
+* mytd-0237 [Arktiska makter] Vad är Sila, eller Silap Inua, en personifiering av i inuitisk tro? → Luften
+* mytc-0146 [Armborstskytten] Vad vägrade Wilhelm Tell att buga för enligt sägnen? → Fogdens hatt på en påle
+* mytc-0147 [Armborstskytten] Vad var Wilhelm Tells andra pil till för, enligt hans svar till fogden Gessler? → Den var avsedd för fogden
+* mytc-0220 [Armborstskytten] Vilket vapen var Wilhelm Tell känd för att hantera? → Armborst
 mytb-0080 [Arturlegenden] Vem gav i en version av legenden kung Artur svärdet Excalibur? → Damen i sjön
 mytb-0085 [Arturlegenden] Vart fördes kung Artur enligt legenden för att hans sår skulle läkas? → Avalon
-mytb-0090 [Arturlegenden] Vem fick i uppdrag att ge tillbaka Excalibur till Damen i sjön när Artur dog? → Sir Bedivere
+mytb-0090 [Arturlegenden] Vem fick i uppdrag att lämna tillbaka Excalibur till sjön när Artur dog? → Sir Bedivere
 mytb-0091 [Arturlegenden] Vilken författare gjorde Merlin känd i sin sagohistoria om Britannien från 1135? → Geoffrey av Monmouth
 mytb-0217 [Arturlegenden] Vad är den heliga graal enligt medeltida kristen tro? → Bägaren från den sista måltiden
 mytb-0243 [Arturlegenden] Vem kunde dra svärdet ur stenen och därmed bli kung? → Artur
+* mytc-0006 [Arturs värld] Vilken borg i Cornwall förknippas i legenden med kung Arturs mor Igraine? → Tintagel
+* mytc-0007 [Arturs värld] Vems gestalt antog Uther Pendragon med Merlins hjälp för att komma in till Igraine? → Hertig Gorlois
+* mytc-0008 [Arturs värld] Vem stängde enligt legenden in trollkarlen Merlin för evigt med en besvärjelse? → Viviane
+* mytc-0038 [Arturs värld] Vad krävde Merlin som pris för att hjälpa Uther Pendragon in till Igraine? → Barnet som skulle födas
+* mytc-0170 [Arturs värld] Från vilket land lät Merlin enligt en medeltida krönika flytta stenarna i Stonehenge? → Irland
+* mytd-0126 [Arvet från Afrika] Vilken kubansk religion är ett arv från yorubafolket i Västafrika? → Santería
 kul-0027 [Asagudar] Vem är åskans gud i nordisk mytologi? → Tor
 kul-0028 [Asagudar] Vad heter Odens åttafotade häst? → Sleipner
 kul-0250 [Asagudar] Vad heter Tors hammare? → Mjölner
@@ -31,6 +48,7 @@ mytb-0053 [Asagudar] Vilken gud hade så skarp hörsel att han kunde höra gräs
 mytb-0209 [Asagudar] Vem är åskguden Tors far i nordisk mytologi? → Oden
 kul-0253 [Asatro] Vilka djur drar gudinnan Frejas vagn? → Katter
 kul-0257 [Asatro] Vilken växt används för att döda guden Balder? → Mistel
+* mytd-0026 [Assyrien] Vilken assyrisk huvudgud delade namn med rikets första huvudstad? → Assur
 mytb-0005 [Asynjor] Vilken gudinna är Odens hustru och Balders mor? → Frigg
 mytb-0007 [Asynjor] Vem är ungdomens gudinna i nordisk mytologi, känd för sina föryngrande äpplen? → Idun
 mytb-0039 [Asynjor] Vem är den främsta kärleksgudinnan i nordisk mytologi? → Freja
@@ -39,13 +57,21 @@ mytb-0150 [Avatarer] Hur många avatarer räknar man vanligen med för guden Vis
 mytb-0254 [Avbildningar] Vilken hudfärg har Krishna alltid i nordindiska avbildningar? → Mörkblå
 mytb-0170 [Aztekernas gudar] Vad var Tlaloc gud för hos aztekerna? → Regnet
 mytb-0171 [Aztekernas gudar] Vilken aztekisk krigsgud blev med tiden solgud och imperiets beskyddare? → Huitzilopochtli
+* mytd-0104 [Aztekernas gudar] Vad betyder namnet på den aztekiske guden Tezcatlipoca? → Spegel med rök
 mytb-0125 [Babylon] Vilken gud var stadsgud i Babylon? → Marduk
 mytb-0126 [Babylon] Vilken urgudinna och drakgestalt besegrades av Marduk i babylonisk mytologi? → Tiamat
 mytb-0127 [Babylon] Vad betyder namnet på det babyloniska skapelseeposet Enuma elish? → När ovan
+* mytd-0018 [Babyloniska gudar] Vilken mesopotamisk gud var solgud och allvetande domare? → Shamash
+* mytd-0188 [Babylons port] Vilka djur var symboler för gudinnan Ishtar i Babylon? → Lejonen
+* mytd-0027 [Babylons skapelse] Av vad skapas människan i det babyloniska skapelseeposet Enuma elish? → Blodet från ett monster
 mytb-0015 [Balders död] Vilken blind gud dödade, lurad av Loke, sin bror Balder? → Höder
 mytb-0016 [Balders död] Vem red till dödsriket för att försöka hämta tillbaka Balder? → Hermod
 mytb-0054 [Balders död] Vad hette Balders skepp, på vilket han lades på bål? → Ringhorne
 mytb-0043 [Balders släkt] Vad heter Balders och Nannas son, som tolkats som rättvisans gud? → Forsete
+* mytd-0222 [Barnens beskyddare] Vilka är bodhisattvan Jizō en viktig beskyddare av i Japan? → Barn, gravida och resande
+* mytd-0041 [Bergens dotter] Vem eller vad är gudinnan Parvati dotter till i indisk mytologi? → Himalayabergen
+* mytc-0102 [Bergtagna] I vilket svenskt berg sover enligt sägnen riddare som en dag ska rädda landet? → Ålleberg
+* mytd-0035 [Bhagavadgita] Vilken prins samtalar guden Krishna med i Bhagavadgita? → Arjuna
 mytb-0253 [Bibelns kungar] Vilken biblisk kung är känd för sin vishet och sitt tempelbygge i Jerusalem? → Salomo
 mytb-0188 [Bibliska berättelser] På vilket berg strandade Noas ark enligt Bibeln? → Ararat
 mytb-0189 [Bibliska berättelser] Med vilket vapen fällde David jätten Goljat? → Slunga
@@ -53,41 +79,101 @@ mytb-0190 [Bibliska berättelser] Hur många dagar var Jona inuti den stora fisk
 mytb-0191 [Bibliska berättelser] Vad straffades bygget av Babels torn med enligt Bibeln? → Språkförbistring
 mytb-0192 [Bibliska berättelser] Var satt Simsons styrka enligt Bibeln? → I det långa håret
 mytb-0195 [Bibliska berättelser] Vad förvandlades Lots hustru till när hon vände sig om mot Sodom? → En saltstod
+* mytc-0099 [Bland troll] Vilket ljud ansågs skrämma bort trollen i nordisk folktro? → Kyrkklockor
+* mytc-0100 [Bland troll] Vilken metall fruktade trollen enligt folktron, så att en kniv var bra att ha i skogen? → Stål
+* mytc-0101 [Bland troll] Vad kallas i folktron ett trollbarn som i hemlighet bytts ut mot ett människobarn? → Bortbyting
+* mytc-0120 [Bland troll] Vad kokade en mor gröt i för att få ett misstänkt trollbarn att avslöja sig, enligt sagan? → Ett äggskal
+* mytc-0179 [Bland troll] Var bodde trollen enligt mellansvensk folktro? → I berg och under flyttblock
 myta-0208 [Blommor i myterna] Vilken blomma skapade Apollon ur den döde Hyakinthos blod? → Hyacinten
+* mytd-0121 [Brasiliens folktro] Hur många ben har Saci i brasiliansk folktro? → Ett ben
 vrl-0088 [Buddhismen] Vad hette den man som blev känd som Buddha? → Siddharta Gautama
 vrl-0090 [Buddhismen] Under vilket slags träd mediterade Buddha när han nådde upplysning enligt traditionen? → Bodhiträd
 vrl-0091 [Buddhismen] I vad brukar buddhismens grundläggande lära sammanfattas? → De fyra ädla sanningarna
 mytb-0156 [Bågskytten] Hur många av de tio solarna sköt bågskytten Houyi ner? → Nio
+* mytc-0125 [Danska hjältar] Vilken kejsare kämpade Holger Danske först mot och sedan vid sidan av, enligt legenden? → Karl den store
 mytb-0207 [Danska sägner] Under vilket slott sover Holger Danske enligt sägnen? → Kronborg
+* mytd-0199 [De dödas gud] Vilken hudfärg har Osiris ofta i egyptiska avbildningar? → Grön hy
+* mytd-0044 [De dödas härskare] Vem var enligt indisk mytologi den förste att dö och blev sedan de dödas härskare? → Yama
+* mytd-0233 [De fem solarna] Vilka djur skickade Tezcatlipoca för att förinta människorna under den första solen i aztekisk myt? → Jaguarer
+* mytd-0234 [De fem solarna] Vad förvandlades de överlevande till när en väldig vind blåste bort människorna under den andra solen? → Apor
+* mytd-0248 [De fem solarna] Vad blev människorna under den fjärde solen i aztekisk myt, då vattengudinnan var sol? → Fiskar
+* mytd-0130 [De första människorna] Vem var den första människan på jorden enligt bugandafolkets folktro i Uganda? → Kintu
 mytb-0050 [De nio världarna] Vad heter dödsriket dit de som dör av ålder eller sjukdom kommer? → Helheim
 mytb-0051 [De nio världarna] Vad heter jättarnas värld i nordisk mytologi? → Jotunheim
 mytb-0052 [De nio världarna] Vad heter salen med guldtak där de rättfärdiga ska leva efter Ragnarök? → Gimle
 mytb-0210 [De nio världarna] Vad heter asarnas hemvist i nordisk mytologi? → Asgård
 mytb-0211 [De nio världarna] Vad kallas människornas värld i nordisk mytologi? → Midgård
+* mytd-0224 [De sju vise] Vilket djur liknade de sju sumeriska halvgudarna abgal, som gav människorna civilisation? → Fiskar
+* mytd-0085 [Demoner] Vilket vapen bär den japanska demonen oni ofta? → En klubba av järn
+* mytd-0022 [Demoner på film] I vilken skräckfilmsserie förekommer den babyloniska vinddemonen Pazuzu? → Exorcisten
+* mytd-0239 [Den femte världen] Genom vad leds människorna upp till den femte världen i en version av navajoernas skapelseberättelse? → Ett stort vassrör
+* mytd-0152 [Den förste] Vem är Tiki i maorisk mytologi? → Den första mannen
+* mytd-0217 [Den skrattande] Vad betyder namnet Budai, efter det föremål den skrattande buddhan brukar bära? → Tygsäck
+* mytd-0008 [Den stora floden] Vilken fågel släpps först ut ur arken i Gilgamesheposets berättelse om floden? → En duva
+* mytd-0157 [Den store anden] Hos vilka nordamerikanska folk är den store Manitou den högste anden? → Algonkinerna
+* mytd-0242 [Den store bävern] Till vilket djur förvandlade sig Glooscap när han skapade fem öar i Fundybukten? → En jättebäver
 mytb-0008 [Diktkonst] Vilken gud är skaldekonstens gud i nordisk mytologi? → Brage
 myta-0010 [Djur i myterna] Vilket djur skapade havsguden Poseidon enligt myten? → Hästen
 myta-0026 [Djur i myterna] Vilken fågel var helig för den romerske krigsguden Mars? → Hackspetten
 myta-0176 [Djur i myterna] Vilken fågels stjärt prydde Hera med den dödade jätten Argos ögon? → Påfågelns
 mytb-0157 [Djurcykeln] Vilket djur kom först i kapplöpningen om platserna i den kinesiska djurcykeln? → Råttan
 mytb-0219 [Djurcykeln] Vilket djur kommer sist i den kinesiska djurcykeln? → Grisen
+* mytd-0067 [Djurcykeln] Vilket djur kommer direkt efter draken i den kinesiska djurcykeln? → Ormen
+* mytd-0068 [Djurcykeln] Vem gav enligt buddhistisk tradition åren i den kinesiska djurcykeln deras djurnamn? → Buddha
+* mytd-0173 [Djurcykeln] Hur många djur ingår i den kinesiska djurcykeln? → Tolv djur
+* mytd-0174 [Djurcykeln] Vilket av dessa djur ingår i den kinesiska djurcykeln? → Tuppen
 mytb-0064 [Djurhuvuden] Vilken fågels huvud har den egyptiske guden Thot i konsten? → Ibis
 mytb-0065 [Djurhuvuden] Vilken egyptisk gudinna dyrkades som kattgudinna? → Bastet
 mytb-0067 [Djurhuvuden] Vilket djur gestaltades den egyptiske guden Sobek som? → Krokodil
 mytb-0068 [Djurhuvuden] Vilken egyptisk gudinna kunde gestaltas som en ko eller med kohuvud? → Hathor
 mytb-0073 [Djurhuvuden] Vilket djurs ansikte hade den egyptiska gudinnan Taueret? → Flodhäst
-myta-0089 [Drakar] Vad hette draken som vaktade hesperidernas gyllene äpplen? → Ladon
+* mytc-0245 [Djävulens spel] Vem spelade enligt sägnen upp till dans på Hårgaberget så att ungdomarna inte kunde sluta? → Hin Håle
+* mytd-0142 [Dogonfolket] Vad heter den viktigaste guden hos dogonfolket i Mali? → Amma
+* mytd-0115 [Domedagsmyter] Vilket år skulle mayakalendern enligt en vanlig myt ta slut? → 2012
+myta-0089 [Drakar] Vad hette draken som vaktade hesperidernas äpplen? → Ladon
 mytb-0158 [Drakar] Vad saknar den traditionella kinesiska draken, till skillnad från västerländska drakar? → Vingar
 mytb-0218 [Drakar] Vilket sagodjur förknippades med kejsaren i det kejsartida Kina? → Draken
+* mytc-0131 [Drakar] Vad ruvar drakar på i många sägner och berättelser? → Skatter
+* mytc-0132 [Drakar] Vad får den som äter ett drakhjärta enligt europeisk tradition? → Stor visdom
+* mytc-0176 [Drakar] Vad kan den västerländska draken ofta spruta enligt sägnerna? → Eld
+* mytc-0234 [Drakar] Vad lurades Wawelsdraken i Kraków att äta enligt den äldsta versionen av legenden? → En oxhud fylld med svavel
+* mytd-0069 [Drakar] Med vilket element förknippas den österländska draken vanligen? → Vattnet
+* mytc-0039 [Drakar och ormar] Vilket ord användes förr på svenska om en drake, något som lever kvar i ordet sjöorm? → Orm
+* mytc-0121 [Drakar och ormar] Hur förflyttade sig den onda lindormen enligt sydsvensk och dansk folktro? → Rullade som ett hjul
+* mytc-0226 [Drakar och ormar] Vad är lindormen egentligen i folksagor som den om kung Lindorm? → En förtrollad prins
+* mytd-0088 [Drakdråp] Hur lyckades Susanoo besegra draken Yamata no Orochi? → Han gjorde den berusad med sake
 mytb-0042 [Drakdödare] Vilken hjälte dödar draken Fafner och vinner hans guldskatt? → Sigurd
+* mytc-0191 [Drakdödare] Vad hände enligt legenden när djävulen i drakskepnad svalde Sankta Margareta? → Han kastade upp henne
+* mytd-0160 [Drömfångaren] Vad ska en drömfångare fånga upp enligt traditionen? → Onda drömmar
+* mytc-0193 [Drömländer] Vad heter sagolandet där man får allt utan ansträngning och lättja är en dygd? → Schlaraffenland
+* mytd-0090 [Drömätaren] Vad äter den japanska mytiska varelsen baku? → Mardrömmar
+* mytd-0204 [Dvärgplaneter] Vilken dvärgplanet i Kuiperbältet är uppkallad efter den mytologiska gestalten Kwawar? → Quaoar
+* mytd-0012 [Dödsriket] Vad hette dödsrikets drottning i sumerisk mytologi, syster till Inanna? → Ereshkigal
+* mytd-0111 [Dödsriket] Vad hette dödsriket i toltekernas och aztekernas mytologi? → Mictlan
 mytb-0045 [Eddan] Till vilket land har handskriften Codex Regius med Poetiska Eddan återförts? → Island
 mytb-0046 [Eddan] Vem är det som talar i eddadikten Völuspá? → En spåkvinna
-mytb-0247 [Edens trädgård] Vilket djur förledde Eva att äta av kunskapens träd? → Ormen
+mytb-0247 [Edens trädgård] Vilket djur förledde Eva att äta av den förbjudna frukten? → Ormen
 mytb-0057 [Egyptens gudar] Vilken solgud från Heliopolis blev en av det gamla Egyptens huvudgudar? → Ra
 mytb-0058 [Egyptens gudar] Vilken orm försökte varje natt hindra solguden Ra från att gå upp? → Apep
 mytb-0060 [Egyptens gudar] Vilken gudinna var Osiris hustru och Horus mor? → Isis
 mytb-0061 [Egyptens gudar] Vilken egyptisk gud var den främste av gudarna i falkgestalt? → Horus
 mytb-0062 [Egyptens gudar] Vad förklarar myten om hur Horus vänstra öga skadades i striden? → Månens faser
+* mytd-0177 [Egyptens gudar] Vilket slags huvud har den egyptiska gudinnan Sekhmet? → Ett lejonhuvud
+* mytd-0176 [Egyptiska tecken] Vad betydde den egyptiska hieroglyfen ankh? → Livet
+* mytd-0078 [Eldens födelse] Hur dog den första gudinnan i japansk mytologi? → När hon födde eldguden
+* mytd-0146 [Eldens moder] Vilken modersgudinna var enligt myten upphov till eldgudinnan Pele? → Haumea
+* mytd-0208 [Eldens tjuv] Vad stjäl prärievargen Coyote från övernaturliga väsen för människornas skull i många nordamerikanska myter? → Elden
 mytb-0231 [Elementarandar] Vilket av de fyra elementen är gnomen kopplad till enligt Paracelsus? → Jorden
+* mytc-0195 [Elementarandar] Vilket element förknippades salamandern med som elementarande i medeltidens folktro? → Elden
+* mytd-0017 [Elementens gudar] Över vilket element härskade den sumeriske guden Enki? → Vatten
+* mytc-0048 [Engelska legender] Vad gjorde unge John Lambton en söndag i stället för att gå i kyrkan, när han fick upp den så kallade Lambtonormen? → Fiskade
+* mytc-0148 [Engelska legender] Vad ville Lady Godiva enligt legenden att hennes make skulle göra? → Sänka skatterna
+* mytc-0149 [Engelska legender] Hur straffades enligt sägnen ”Peeping Tom”, den ende som kikade på Lady Godivas ritt? → Med blindhet
+* mytc-0150 [Engelska legender] Vilket djur följde med Dick Whittington till London enligt legenden? → En katt
+* mytc-0151 [Engelska legender] Vad fick Dick Whittington att vända tillbaka till London enligt legenden? → Klockorna från St Mary-le-Bow
+* mytc-0046 [Engelska spöken] Vad växer ur huvudet på spöket Herne the Hunter i Windsorskogen enligt engelsk folktro? → Hjorthorn
+* mytc-0049 [Engelska spöken] Vilket slags spökdjur är Black Shuck i folktron i East Anglia? → En svart hund
+* mytd-0134 [Etiopiens epos] Vad heter det etiopiska nationaleposet om hur landets kungar härstammar från drottningen av Saba? → Kebra Nagast
 myta-0099 [Fabeldjur] Vilken bevingad häst föddes ur Medusas blod? → Pegasos
 myta-0104 [Fabeldjur] Vilka tre djur var monstret Chimaira sammansatt av? → Lejon, get och orm
 myta-0171 [Fabeldjur] Vilka två varelser är en kentaur en blandning av? → Människa och häst
@@ -99,22 +185,50 @@ mytb-0104 [Fabeldjur] Vilken mytisk fågel sägs uppstå på nytt ur askan efter
 mytb-0110 [Fabeldjur] Vilken fågels huvud och vingar har fabeldjuret grip? → Örn
 mytb-0111 [Fabeldjur] Vilket fabeldjur dödar enligt Plinius den äldre genom sin blick? → Basilisk
 mytb-0214 [Fabeldjur] Vilket djur liknar enhörningen oftast i avbildningar? → En häst
+* mytc-0035 [Fabeldjur] Vad betyder namnet basilisk, efter grekiskans basiliskos? → Liten kung
+* mytc-0134 [Fabeldjur] Ur vad kläcks basilisken enligt de medeltida bestiarierna? → Ett tuppägg
+* mytc-0194 [Fabeldjur] Vilka två djur är fabeldjuret hippogriffen en avkomma av? → En grip och ett häststo
 mytb-0071 [Faraonernas gudar] Vilken egyptisk gud var jordens gud och gift med sin syster Nut? → Geb
 mytb-0072 [Faraonernas gudar] Vilken egyptisk gud från Memfis var hantverkarnas och skulptörernas beskyddare? → Ptah
+* mytd-0065 [Floden tämjs] Vem tämjde enligt kinesisk myt de stora översvämningarna genom att bygga dammar och diken? → Yu den store
+* mytd-0197 [Flodens gud] Vilken flod förknippades den egyptiske fruktbarhetsguden Hapi med? → Nilen
+* mytd-0166 [Flygande myter] Vad anspelar namnet på Saabs flygplan 37 Viggen på? → En åskvigg
 myta-0113 [Flykten från Kreta] Till vilken ö flög Daidalos med sina hemmagjorda vingar? → Sicilien
+* mytd-0155 [Flöjtspelaren] Vilket instrument spelar den puckelryggiga figuren Kokopelli i sydvästra USA:s mytologi? → Flöjt
 mytb-0233 [Folktro] Vad är irrbloss enligt den vetenskapliga förklaringen? → Bubblor av sumpgas
+* mytc-0079 [Folktro och almanacka] Vad händer enligt folktron med den som sover länge på sjusovardagen? → Blir trött ett helt år
+* mytc-0108 [Folktrons ord] Vad kallas i nordisk folktro samlingsnamnet för små övernaturliga väsen som vättar och pysslingar? → Oknytt
+* mytc-0237 [Folktrons ord] Vad kallas i folktron ett väsen som råder och vakar över en viss plats, som ett berg eller en sjö? → Ett rå
+* mytc-0122 [Fornminnen och folktro] Vad kallas bronsålderns skålgropar i folktron? → Älvkvarnar
+* mytc-0020 [Franska legender] Under vilket årtionde härjade Odjuret från Gévaudan i södra Frankrike? → 1760-talet
+* mytc-0155 [Franska legender] Vilken veckodag förvandlades Melusinas nedre kroppshalva enligt legenden? → Lördag
+* mytc-0192 [Franska legender] Hur övertygade ärkeängeln Mikael enligt legenden Aubert om att bygga klostret på Mont-Saint-Michel? → Gjorde ett hål i hans panna med tummen
+* mytd-0221 [Fredens gud] Vilken gröda representerar maoriernas fredsgud Rongo? → Sötpotatisen
+* mytc-0018 [Fredlösa hjältar] Vilken adelstitel fick Robin Hood i Anthony Mundays dramer från 1590-talet? → Earl av Huntingdon
+* mytc-0019 [Fredlösa hjältar] I vilket 1300-talsverk av William Langland förekommer Robin Hood? → Piers Plowman
+* mytc-0043 [Fredlösa hjältar] Vilket lands folkhjälte är 1700-talets stråtrövare Juraj Jánošík, ofta kallad dess Robin Hood? → Slovakien
 mytb-0031 [Frejas skatter] Vad är Brisingamen i nordisk mytologi? → Frejas halssmycke
 myta-0154 [Från Troja till Rom] Vilken trojansk hjälte blev enligt sagan stamfader för det romerska folket? → Aeneas
 myta-0155 [Från Troja till Rom] Vilken stad grundade Aeneas son Ascanius enligt sagan? → Alba Longa
+* mytc-0242 [Fåglar i folktron] Hur fick rödhaken sitt röda bröst enligt en legend om korsfästelsen? → En bloddroppe föll på det
+* mytc-0243 [Fåglar i folktron] Vad vägrade torparhustrun Gertrud ge Herren i den norska sägnen, innan hon förvandlades till en hackspett? → Bröd
 myta-0059 [Förvandlingar] Vad förvandlade sig nymfen Syrinx till för att undkomma guden Pan? → Vass
 myta-0197 [Förvandlingar] Vad förälskade sig den vackre ynglingen Narkissos i? → Sin egen spegelbild
 myta-0198 [Förvandlingar] Vilken blomma förvandlades Narkissos till enligt myten? → Narciss
 myta-0200 [Förvandlingar] Vilken kung på Cypern förälskade sig i en kvinnostaty som han själv skulpterat? → Pygmalion
 myta-0203 [Förvandlingar] Vad förvandlades vävaren Arachne till enligt grekisk mytologi? → En spindel
 myta-0213 [Förvandlingar] Vad förvandlades jägaren Aktaion till efter att ha sett jaktgudinnan bada? → En hjort
+* mytd-0137 [Ghanas gudar] Vilket folk i Ghana har Nyame som högste gud? → Akan
 mytb-0123 [Gilgamesh] Över vilken stad var Gilgamesh kung enligt eposet? → Uruk
 mytb-0124 [Gilgamesh] Vem berättar för Gilgamesh om den stora översvämningen i Gilgamesheposet? → Utnapishtim
+* mytd-0001 [Gilgamesheposet] Vad heter den vilde man som gudarna skapar för att tukta kung Gilgamesh och som blir hans bäste vän? → Enkidu
+* mytd-0003 [Gilgamesheposet] Vilket monster dödar kung Gilgamesh tillsammans med sin vän i eposet? → Humbaba
+* mytd-0004 [Gilgamesheposet] Vilket djur skickar kärleksgudinnan mot Gilgamesh sedan han har avvisat hennes frieri? → En tjur
 mytb-0075 [Giza] Vad föreställer Sfinxen i Giza? → En farao med lejonkropp
+* mytc-0140 [Godnattsagor] Vad stänker John Blund i barnens ögon för att de ska somna? → Sand
+* mytc-0223 [Godnattsagor] Vad heter John Blund i H.C. Andersens saga på danska? → Ole Lukøie
+* mytc-0011 [Graalsägnen] Vem förde enligt legenden den heliga graal till Britannien? → Josef av Arimathea
+* mytc-0012 [Graalsägnen] Vilken fransk 1100-talsförfattare lämnade efter sig en ofullbordad graalroman om Perceval? → Chrétien de Troyes
 kul-0029 [Grekisk mytologi] Vem var havets gud i grekisk mytologi? → Poseidon
 kul-0274 [Grekisk mytologi] Vilken hjälte högg huvudet av Medusa? → Perseus
 kul-0277 [Grekisk mytologi] Vilken titan stal elden från gudarna och gav den till människorna? → Prometheus
@@ -126,18 +240,25 @@ myta-0242 [Grekiska gudinnor] Vilken grekisk gudinna var kärlekens och fruktbar
 myta-0019 [Grekiska myter] Vilken gåva gav Athena staden Aten när hon tävlade med Poseidon om den? → Ett olivträd
 myta-0040 [Grekiska myter] Av vad tillverkade den unge Hermes den lyra som han gav till Apollon? → Ett sköldpaddsskal
 myta-0078 [Grekiska myter] Vem var enligt grekisk mytologi den första kvinnan? → Pandora
-myta-0079 [Grekiska myter] Vad var det enda som fanns kvar i Pandoras ask när hon stängde den? → Hoppet
+myta-0079 [Grekiska myter] Vad var det enda som fanns kvar i den berömda asken i den grekiska myten när den stängdes? → Hoppet
 myta-0210 [Grekiska myter] Vem är den grekiska mytologins motsvarighet till Noa och överlevde en syndaflod? → Deukalion
 myta-0211 [Grekiska myter] Vilket gammalt par var de enda som tog emot de förklädda gudarna Zeus och Hermes? → Filemon och Baukis
-myta-0121 [Grekiska tragedier] Vad gjorde Oidipus när han förstod att han dödat sin far och gift sig med sin mor? → Stack ut sina ögon
+myta-0121 [Grekiska tragedier] Vad gjorde kungen i Thebe när han fick veta sanningen om sitt förflutna? → Stack ut sina ögon
 myta-0123 [Grekiska tragedier] Vilken mytisk kung dödade ovetande sin far och gifte sig med sin mor? → Oidipus
+* mytc-0208 [Gruvans väsen] Vad kunde gruvrået göra om hon var på riktigt gott humör? → Visa var malmen fanns
+* mytd-0163 [Grönlands magi] Vad användes en tupilaq till enligt inuitisk tro? → Att skada en fiende
+* mytd-0164 [Grönlands magi] Av vad började grönländska inuiter tillverka tupilaqer när européerna kom? → Ben från kaskeloter
 mytb-0009 [Gudafamiljer] Vem är far till syskonen Frej och Freja? → Njord
-mytb-0010 [Gudafamiljer] Vilken gudasläkt tillhör Njord, Frej och Freja? → Vanerna
+mytb-0010 [Gudafamiljer] Vilken gudasläkt tillhör Frej och Freja? → Vanerna
 mytb-0245 [Gudafamiljer] Vilken gudasläkt är Oden den högste och äldste av? → Asarna
-myta-0024 [Gudar i Rom] Vad hette jaktgudinnan Artemis hos romarna? → Diana
+* mytd-0014 [Gudapar] Vilken växtlighetsgud var Ishtars make, som hon sökte i underjorden? → Tammuz
+* mytd-0185 [Gudapar] Vem är gudinnan Saraswati hustru till inom hinduismen? → Brahma
+* mytd-0209 [Gudapar] Vilken gudinna är Shivas hustru inom hinduismen? → Parvati
+myta-0024 [Gudar i Rom] Vad hette Artemis hos romarna? → Diana
 myta-0044 [Gudar i Rom] Vilken romersk gud identifierades med titanen Kronos? → Saturnus
 myta-0058 [Gudar i Rom] Vilken blomma var den romerska blomstergudinnan Floras främsta? → Rosen
 myta-0226 [Gudar i Rom] Vad var penaterna i romersk religion? → Skyddsgudar för hus och härd
+* mytd-0125 [Gudar i förklädnad] Vilket katolskt helgon tillbad slavar på Kuba i stället för Shango? → Sankta Barbara
 vrl-0093 [Gudar och gudinnor] Vilken hinduisk gud framställs som Skaparen, vid sidan av Vishnu och Shiva? → Brahma
 vrl-0094 [Gudar och gudinnor] Vilka är guden Vishnus två viktigaste avatarer? → Rama och Krishna
 myta-0009 [Gudarnas attribut] Vilket föremål är havsguden Poseidons främsta attribut? → Treudden
@@ -155,20 +276,32 @@ myta-0016 [Gudarnas barndom] Ur vilken del av Zeus kropp föddes gudinnan Athena
 myta-0020 [Gudarnas barndom] På vilken ö föddes tvillingarna Apollon och Artemis? → Delos
 myta-0196 [Gudarnas barndom] Vilken get födde upp Zeus och ägde enligt en version ymnighetshornet? → Amalthea
 myta-0249 [Gudarnas barndom] Vilken gudinna kastade ned den nyfödde Hefaistos från Olympen? → Hera
+* mytd-0082 [Gudarnas budbärare] Vilken fågel är den japanske krigsguden Hachimans budbärare? → Duvan
 myta-0004 [Gudarnas djur] Vilken fågel var guden Zeus heliga djur? → Örnen
 myta-0017 [Gudarnas djur] Vilken fågel var vishetsgudinnan Athenas ständiga följeslagare? → Ugglan
+* mytd-0051 [Gudarnas dryck] Vad heter den dryck som ger gudarna odödlighet, utvunnen när Mjölkhavet kärnades? → Amrita
+* mytd-0186 [Gudarnas fiender] Vad hette den förstörande drake som var guden Indras ärkefiende? → Vritra
+* mytd-0105 [Gudarnas moder] Vilken aztekisk modergudinna blev havande genom att svälja en boll av kolibrifjädrar? → Coatlicue
 mytb-0140 [Gudarnas riddjur] Vilken örnliknande fågel rider guden Vishnu på? → Garuda
 mytb-0149 [Gudarnas riddjur] Vilket djur rider gudinnan Durga oftast på? → En tiger eller ett lejon
 mytb-0037 [Gudarnas skatter] Vilken gud äger skeppet Skidbladner, som kan vikas ihop som en duk? → Frej
 mytb-0038 [Gudarnas skatter] Vad för slags djur är Frejs Gyllenborste? → En galt
 myta-0030 [Gudarnas smedja] Vilken gud smidde den nya rustning som Akilles bar mot Hektor? → Hefaistos
+* mytd-0189 [Gudarnas stad] Vad betyder namnet Teotihuacán på nahuatl? → Gudarnas stad
 myta-0063 [Gudarnas tjänare] Vilken trojansk prins fördes till Olympen för att bli gudarnas munskänk? → Ganymedes
 mytb-0003 [Gudarnas vapen] Vad heter Odens spjut, som aldrig missar sitt mål? → Gungner
+* mytd-0007 [Gudars barn] Vad hette Gilgameshs mor, en odödlig gudinna? → Ninsun
+* mytd-0045 [Gudars riddjur] Vilket djur rider guden Shiva på? → En tjur
+* mytd-0046 [Gudars riddjur] Vilken fågel rider krigsguden Karttikeya på? → En påfågel
+* mytd-0024 [Gudars sömn] Varför vill guden Enlil utrota människorna i Atrahasiseposet? → De störde hans sömn
 mytb-0029 [Gudaskymning] Vilken gud dödas av varghunden Garm vid Ragnarök? → Tyr
 myta-0029 [Gudavärlden] Vilken grekisk gud var smideskonstens gud och avbildades som halt? → Hefaistos
 myta-0193 [Gudavärlden] Vad var Ares gud för i grekisk mytologi? → Kriget
 myta-0245 [Gudavärlden] Vilken grekisk gud var sömnens gud? → Hypnos
 myta-0248 [Gudavärlden] Vilken grekisk gud var rusets och vinets gud? → Dionysos
+* mytd-0184 [Gudinnans blomma] Vilken blomma kännetecknar den hinduiska gudinnan Lakshmi? → Lotusblomman
+* mytd-0148 [Gudinnans hår] Vad kallas de tunna trådar av vulkaniskt glas som fått namn efter en eldgudinna? → Peles hår
+* mytd-0050 [Gudinnans seger] Vilken buffeldemon besegras av gudinnan Durga? → Mahishasura
 myta-0014 [Gudinnor] Vilken gudinna var äktenskapets gudinna och Olympens drottning? → Hera
 myta-0035 [Gudinnor] I vilken ort dyrkades skördegudinnan Demeter framför allt? → Eleusis
 myta-0050 [Gudinnor] Vad var gudinnan Iris en personifiering av? → Regnbågen
@@ -183,25 +316,79 @@ myta-0042 [Gudomlig kärlek] Vilken kungadotter förälskade sig Amor i enligt A
 myta-0112 [Gudomlig kärlek] Vilken gud gifte sig med Ariadne sedan Theseus övergett henne på Naxos? → Dionysos
 myta-0199 [Gudomlig kärlek] Vilken nymf kunde bara upprepa de sista ord hon hört? → Echo
 myta-0216 [Gudomlig kärlek] Hur kommunicerade de älskande Pyramus och Thisbe i Ovidius berättelse? → Genom en spricka i väggen
+* mytd-0074 [Gudomliga generaler] Vilken historisk general som dyrkas av kineser avbildas traditionellt med rött ansikte och långt skägg? → Guan Yu
+* mytd-0179 [Gudomliga hantverk] Vilket hantverk utövade den egyptiske skapelseguden Khnum, som formade människor av Nilens lera? → Krukmakare
 mytb-0176 [Guldlegender] Vad betyder det spanska namnet på den mytiska guldplatsen El Dorado? → Den förgyllde
+* mytd-0006 [Halvgud] Hur stor del av kung Gilgamesh var gud enligt eposet? → Två tredjedelar
+* mytd-0220 [Hamnskiftare] Vad kallas det aztekiska skyddsväsen i djurgestalt som en person kan hamnskifta till? → Nagual
+* mytd-0094 [Haren från Inaba] Vilket djur blir botat från flintskallighet av guden Ōkuninushi i en japansk myt? → En hare
+* mytd-0145 [Havets gud] Vad är Tangaroa gud för i Oceaniens mytologi? → Havet
 myta-0011 [Havets gudar] Vilken havsnymf var gift med Poseidon? → Amfitrite
 myta-0167 [Havets gudar] Vilken gud var Odysseus fiende eftersom Odysseus bländat hans son? → Poseidon
+* mytd-0216 [Havets gudinna] På vilken ö är den kinesiska havsgudinnan Mazu särskilt populär? → Taiwan
+* mytd-0070 [Havets härskare] Hur många drakkungar härskar över haven i kinesisk mytologi? → Fyra drakkungar
+* mytd-0206 [Havets jätte] Vilket väldigt havsdjur jagade sjöfararen Kupe enligt maoriska legender? → En jättebläckfisk
+* mytd-0128 [Havets moder] Hur avbildas yorubafolkets vattengudinna Yemoja ofta? → Som en sjöjungfru
 myta-0110 [Havets namn] Vilket hav fick enligt myten sitt namn efter Theseus far, som kastade sig i det? → Egeiska havet
+* mytc-0103 [Havets väsen] Vad har den norska sjödraugen enligt vissa skildringar i stället för huvud? → En tångruska
+* mytc-0104 [Havets väsen] Vad förebådade det om man såg sjörået hänga tvätt på stranden? → Oväder
+* mytc-0178 [Havets väsen] Vad lockade sjöjungfrun enligt folktron ofta sjömän i fördärvet med? → Sin vackra sång
+* mytc-0249 [Havets väsen] Hur kan man enligt skotska sägner tvinga en selkie, en sälkvinna, att stanna på land? → Stjäla och gömma hennes sälskinn
 mytb-0105 [Havsmonster] I vilket lands sjömanstradition har havsmonstret Kraken främst sitt ursprung? → Norge
+* mytc-0123 [Havsmonster] Vilket slags djur framträder sjöodjuret Kraken främst som? → En jättebläckfisk
+* mytc-0124 [Havsmonster] Vilken dansk teolog beskrev havsmonstret Kraken utförligt i ett naturhistoriskt verk 1752–53? → Erik Pontoppidan
+* mytc-0207 [Havsmonster] På vilken karta från 1539 avbildade Olaus Magnus den stora havsormen? → Carta marina
+* mytd-0191 [Hawaiis gudar] Hur steg guden Lono ner till jorden för att gifta sig med Laka, enligt en hawaiiansk berättelse? → På en regnbåge
+* mytc-0067 [Helgon i Sverige] Vilken socken söder om Stockholm har fått sitt namn efter helgonet Botvid? → Botkyrka
+* mytc-0069 [Helgon i Sverige] Vilket västgötskt lokalhelgon avbildas med en bok på vilken hennes avhuggna finger ligger? → Elin av Skövde
+* mytc-0239 [Helgon i Sverige] Vad heter heliga Birgittas centrala verk, som fick stor spridning i Europa? → Himmelska uppenbarelser
+* mytd-0212 [Helgon i gudars ställe] Vilket helgon har ersatt guden Chaac i vissa mayabönders traditionella böner? → Sankt Thomas
+* mytc-0054 [Helgon i konsten] Vilket helgon avbildas ofta bundet vid ett träd och genomborrat av pilar? → Sebastian
+* mytc-0203 [Helgon i konsten] Vilket djur brukar Sankta Agnes avbildas med, som en anspelning på hennes namn? → Ett lamm
+* mytc-0204 [Helgon i konsten] Vilket djur avbildas ofta tillsammans med pesthelgonet Rochus? → En hund
+* mytc-0232 [Helgon i konsten] Vilket djur är evangelisten Markus symbol? → Ett lejon
+* mytc-0041 [Helgon och länder] Vilket av dessa länder har Sankt Nikolaus som skyddshelgon? → Ryssland
+* mytc-0247 [Helgon och martyrer] Vilket område är Johannes Nepomuk, som kastades i Moldau 1393, nationalhelgon för? → Böhmen
+* mytc-0219 [Helgon och orter] Vilken amerikansk storstad är uppkallad till Franciskus av Assisis ära? → San Francisco
+* mytc-0052 [Helgon och reliker] Till vilken italiensk stad fördes Sankt Nikolaus reliker från Lykien? → Bari
+* mytc-0056 [Helgon och reliker] Vid vilket berg fann man på 700-talet kvarlevor som ansågs vara Katarina av Alexandrias? → Sinai
+* mytc-0061 [Helgon och reliker] I vilken stads katedral förvaras flaskor med helgonet Januarius blod, som sägs bli flytande? → Neapel
+* mytc-0051 [Helgon och under] Vad delade Sankt Martin av Tours enligt legenden med en frusen tiggare? → Sin mantel
+* mytc-0057 [Helgon och under] Hur många jungfrur ska enligt legenden ha följt Sankta Ursula i döden? → 11 000
+* mytc-0072 [Helgon och under] Vad avbildades enligt legenden på Veronikas svetteduk? → Jesu ansikte
+* mytc-0171 [Helgon och under] Vad betyder troligen namnet Longinus, som legenden gav soldaten vid Jesu kors? → Lans
+* mytc-0073 [Helgondagar] Vilken yrkesgrupp firar sedan 2009 sin dag i Ryssland på Sankta Veronikas helgondag? → Fotografer
+* mytc-0031 [Helgonens beskydd] Vilka är Sankt Hubertus skyddshelgon för? → Jägarna
+* mytc-0189 [Helgonens beskydd] Mot vilken åkomma anropas Sankt Blasius traditionellt? → Halsont
+* mytc-0202 [Helgonens beskydd] Mot vilken sjukdom åberopades Sankt Vitus från 1400-talet? → Danssjukan
+* mytc-0218 [Helgonens beskydd] Vilka är Sankt Kristoffer skyddshelgon för? → De vägfarande
 mytb-0204 [Helgonlegender] Vad räddar Sankt Göran en stad eller prinsessa från i legenden? → En drake
 mytb-0205 [Helgonlegender] Vem representerar Sankt Göran i den berömda skulpturen i Storkyrkan i Stockholm? → Sten Sture den äldre
 mytb-0234 [Helgonlegender] Vilka djur drev Sankt Patrik ut ur Irland enligt legenden? → Ormarna
 mytb-0235 [Helgonlegender] Vem bar Sankt Kristoffer över floden enligt helgonlegenden? → Jesusbarnet
+* mytc-0036 [Helgonlegender] Vad förvandlades brödet till när Elisabet av Ungern öppnade sin påse inför sin man, enligt legenden? → Rosor
+* mytc-0055 [Helgonlegender] Med vilket redskap skulle Katarina av Alexandria avrättas innan ett underverk räddade henne? → Ett hjul
+* mytc-0070 [Helgonlegender] Var lät helgonet Barbaras far enligt Legenda aurea spärra in henne? → I ett torn
+* mytc-0075 [Helgonlegender] För vilka djur predikade Franciskus av Assisi enligt en berömd legend? → Fåglar
+* mytc-0240 [Helgonlegender] Var föddes Sankt Patrik enligt traditionen? → I Britannien
+* mytd-0132 [Heliga berg] På vilket berg bor guden Ngai enligt kikuyufolkets tro? → Kirinyaga
 mytb-0077 [Heliga djur] Vilket djur gestaltades den egyptiske guden Apis som? → Tjur
 mytb-0225 [Heliga djur] Vilket djur betraktas som heligt inom hinduismen, med slaktförbud i Indien? → Ko
 mytb-0224 [Heliga floder] Vilken flod är hinduismens heligaste? → Ganges
+* mytc-0231 [Heliga källor] Åt vilket väderstreck skulle vattnet helst rinna i en läkande trefaldighetskälla? → Norr
+* mytd-0178 [Heliga skalbaggar] Vilken skalbagge förknippades med den egyptiske morgonsolens gud Khepri? → Dyngbaggen
+* mytd-0107 [Heliga skrifter] Vad heter mayafolkets heliga skrift, skriven på quiché? → Popol Vuh
 vrl-0095 [Heliga skrifter] Vad kallas hinduismens viktigaste och äldsta heliga texter? → Vedaskrifterna
 vrl-0096 [Heliga skrifter] Vad kallas de fem Moseböckerna inom judendomen? → Tora
 vrl-0102 [Heliga skrifter] Vad heter sikhernas heliga skrift? → Adi Granth
+* mytd-0020 [Heliga städer] I vilken stad låg den sumeriske guden Enlils tempel? → Nippur
+* mytd-0033 [Heliga symboler] Vad kallas den pelarliknande symbol som ofta representerar Shiva? → Lingam
+* mytd-0038 [Heliga sånger] Vad betyder namnet Bhagavadgita? → Den höges sång
 myta-0003 [Heliga träd] Vilket träd var helgat åt guden Zeus? → Eken
 myta-0162 [Hemkomsten] Vem var först med att känna igen Odysseus när han kom hem förklädd till tiggare? → Hunden Argos
 myta-0163 [Hemkomsten] Hur länge var Odysseus borta från sitt hem på Ithaka? → 20 år
 myta-0164 [Hemkomsten] Vilken tävling avslöjade Odysseus identitet för Penelopes friare? → Bågskytte
+* mytd-0181 [Hemmets gud] Vad var den egyptiske dvärgguden Bes beskyddare av? → Barnafödandet
 myta-0083 [Herakles] Vem var hjälten Herakles far? → Zeus
 myta-0091 [Herakles] Vilket sund skapade Herakles enligt myten när han bröt upp en väg ut till oceanen? → Gibraltar sund
 myta-0092 [Herakles] Vilket vapen bär Herakles oftast i konsten? → En klubba
@@ -211,13 +398,20 @@ myta-0085 [Herakles stordåd] Hur många nya huvuden växte ut på hydran för v
 myta-0087 [Herakles stordåd] Hur dödade Herakles det nemeiska lejonet? → Han kramade ihjäl det
 myta-0090 [Herakles stordåd] Vad skulle Herakles hämta från amasonernas drottning Hippolyte? → Ett gyllene bälte
 myta-0252 [Herakles stordåd] Vad var stymfaliderna som Herakles skulle döda? → Jättelika rovfåglar
+* mytd-0015 [Himlakroppar] Vilken planet bar samma namn som gudinnan Ishtar? → Planeten Venus
 mytb-0041 [Himlavalvet] Vad förföljer vargen Sköll över himlen? → Solen
+* mytd-0056 [Himlen lagas] Med vad lagade gudinnan Nüwa himlen när en av dess pelare hade förstörts? → Fem färgade stenar
+* mytd-0180 [Himlens gudinna] Vad gjorde himmelsgudinnan Nut varje kväll enligt egyptisk myt? → Hon svalde solen
 myta-0051 [Himlens myter] Vad hette gryningens gudinna Eos hos romarna? → Aurora
 myta-0194 [Himlens myter] Vilken grekisk gud var en personifiering av solen? → Helios
 myta-0212 [Himlens myter] Vilken mångudinna förälskade sig i den sovande ynglingen Endymion? → Selene
 myta-0215 [Himlens myter] Vad dödade jägaren Orion i myten om jaktgudinnan Artemis? → Skorpioner
+* mytd-0143 [Himmel och jord] Vad blev himmelsguden Rangis tårar när han skildes från jordgudinnan Papa? → Regnet
+* mytd-0029 [Hinduiska gudar] Vilken gud högg enligt legenden av Ganeshas huvud? → Shiva
+* mytd-0031 [Hinduiska gudar] Hur många armar har Vishnu vanligen när han avbildas? → Fyra armar
+* mytd-0042 [Hinduiska gudar] Hur många huvuden fick Brahma enligt myten, för att se åt alla väderstreck samtidigt? → Fyra
 myta-0101 [Hjältar och hjältinnor] Vilken prinsessa räddade Perseus från ett havsmonster? → Andromeda
-myta-0103 [Hjältar och hjältinnor] Vilken hjälte red på Pegasos och besegrade monstret Chimaira? → Bellerofon
+myta-0103 [Hjältar och hjältinnor] Vilken hjälte red på den bevingade hästen och besegrade monstret Chimaira? → Bellerofon
 myta-0128 [Hjältar och hjältinnor] Vad sådde Kadmos i jorden på Athenas inrådan? → Tänder från en drake
 myta-0129 [Hjältar och hjältinnor] Vad användes för att få löparen Atalante att förlora en kapplöpning? → Tre gyllene äpplen
 myta-0179 [Hjältar och hjältinnor] Vad var amasonerna i grekisk mytologi? → Ett folk av kvinnokrigare
@@ -229,18 +423,24 @@ kul-0280 [Hjältar och monster] Vad heter cyklopen som Odysseus bländar? → Po
 mytb-0202 [Hjältesagor] Vad heter riddaren Rolands svärd i Rolandssången? → Durendal
 mytb-0203 [Hjältesagor] Vad föll på Siegfrieds skuldra så att drakblodet inte skyddade honom helt? → Ett lindlöv
 mytb-0078 [Horus öga] Vad använde de gamla egyptierna också symbolen Horus öga till att skriva? → Bråktal
+* mytd-0109 [Hundguden] I vilket djurs skepnad uppträdde den aztekiske guden Xolotl? → En hund
+* mytc-0097 [Husandar] Vad kallas husanden i skotsk folktro som motsvarar den nordiska gårdstomten? → Brownie
+* mytc-0098 [Husandar] Vad kallas husanden i rysk folktro som motsvarar den nordiska gårdstomten? → Domovoj
+* mytc-0209 [Häxor och trolldom] Vad använde häxan bjäran till enligt svensk folktro? → Att stjäla mjölk från grannarnas kor
 mytb-0193 [I Gamla testamentet] Hur många år sägs Metusalem ha levat enligt Gamla testamentet? → 969
 mytb-0196 [I Gamla testamentet] Vilket hav ledde Mose israeliterna tvärs över enligt Andra Moseboken? → Röda havet
 mytb-0220 [I Gamla testamentet] Hur många plågor drabbade Egypten enligt Andra Moseboken? → Tio
 mytb-0222 [I Gamla testamentet] Vilket träd hade Gud förbjudit Adam och Eva att äta av i Edens trädgård? → Kunskapens träd
 mytb-0246 [I Gamla testamentet] På vilken dag vilade Gud enligt skapelseberättelsen i Första Moseboken? → Den sjunde
 mytb-0252 [I Gamla testamentet] Vem dödade Abel enligt Första Moseboken? → Kain
+* mytd-0009 [I bokhyllan] Vilket epos har kallats världens äldsta litterära verk? → Gilgamesheposet
+* mytd-0158 [I bokhyllan] Vilken poet skrev diktverket Hiawathas sång från 1855? → Henry Wadsworth Longfellow
 myta-0124 [I dödsriket] Vad fick Orfeus inte göra när han ledde Eurydike upp ur dödsriket? → Vända sig om och se på henne
 myta-0180 [I dödsriket] Vilka själar släppte hunden Kerberos förbi in i dödsriket? → De som begravts ordentligt
 myta-0181 [I dödsriket] Vad hette färjkarlen som förde de dödas själar över floden till dödsriket? → Charon
-myta-0182 [I dödsriket] Vad lade man i den dödes mun som betalning till färjkarlen Charon? → Ett mynt
+myta-0182 [I dödsriket] Vad lade man i den dödes mun som betalning till färjkarlen över dödsrikets flod? → Ett mynt
 mytb-0136 [Indiens gudar] Vilken hinduisk gud brukar avbildas med elefanthuvud? → Ganesha
-mytb-0137 [Indiens gudar] Vilket djur är elefantguden Ganeshas ständige följeslagare? → En råtta
+mytb-0137 [Indiens gudar] Vilket djur är guden Ganeshas ständige följeslagare? → En råtta
 mytb-0138 [Indiens gudar] Vilken hinduisk gud avbildas ofta med ett tredje öga? → Shiva
 mytb-0139 [Indiens gudar] Vad kallas Shiva i sin berömda avbildning i dansande pose? → Nataraja
 mytb-0146 [Indiens gudar] Vilken vedisk gud förknippades med åskan och rider på en vit elefant? → Indra
@@ -248,29 +448,72 @@ mytb-0147 [Indiens gudar] Vad är Agni gud för i tidig indisk mytologi? → Eld
 mytb-0143 [Indiska epos] Vilken demonkung dödas av Rama i eposet Ramayana? → Ravana
 mytb-0144 [Indiska epos] Vem är general åt apkungen Sugriva och hjälper Rama i Ramayana? → Hanuman
 mytb-0145 [Indiska epos] Ungefär hur många verser omfattar det indiska eposet Mahabharata? → 100 000
+* mytd-0028 [Indiska epos] Vilken gud omnämns som den förste som skrev ned eposet Mahabharata? → Ganesha
+* mytd-0036 [Indiska epos] Vid vilket slag kulminerar fejden mellan brödrasläktena i Mahabharata? → Kurukshetra
+* mytd-0037 [Indiska epos] I hur många delar är det indiska eposet Mahabharata indelat? → 18 delar
+* mytd-0182 [Indiska epos] Hur många bröder var prinsessan Draupadi gift med i Mahabharata? → Fem bröder
 mytb-0173 [Inkariket] Vem var solens gud i inkafolkets mytologi? → Inti
 mytb-0174 [Inkariket] Vilken inkagud gav namn åt Thor Heyerdahls flotte Kon-Tiki? → Viracocha
 mytb-0175 [Inkariket] Vad betyder namnet Pachamama på quechua? → Moder Jord
+* mytd-0116 [Inkarikets gudar] Vad skapade inkafolkets store skapargud genom att beordra solen att röra sig över himlen? → Tiden
+* mytd-0195 [Inkornas soltempel] Vad betyder quechuaordet quri i namnet på inkornas tempelområde Coricancha? → Guld
+* mytd-0161 [Inuiternas myter] Vad representerar Aningan i inuiternas mytologi? → Månen
+* mytc-0077 [Irlands helgon] Hur kom Sankt Patrik första gången till Irland enligt traditionen? → Som bortrövad slav
 mytb-0112 [Irländsk folktro] Var gömmer leprechauner sin guldskatt enligt vissa legender? → Vid regnbågens slut
 mytb-0113 [Irländsk folktro] Vad förebådar en banshee i irländsk och skotsk folktro? → Ett dödsfall
+* mytc-0135 [Irländsk folktro] Vilket hantverk utövar leprechaunen ofta i irländsk folktro? → Skomakare
+* mytc-0136 [Irländsk folktro] Vilken färg har leprechaunens kläder oftast i avbildningar? → Gröna
+* mytc-0152 [Irländsk folktro] Vad belönas den med som kysser Blarneystenen på Irland? → Talets gåva
+* mytc-0153 [Irländsk folktro] Vad kallas den irländske sagogestalten Oisín i Skottland? → Ossian
+* mytc-0233 [Irländska sagor] Till vilka djur förvandlades Lirs barn i 900 år enligt den irländska legenden? → Svanar
+* mytd-0203 [Irokesernas förbund] Vilka var den historiske hövdingen Hiawatha med och enade i ett förbund? → De fem irokesstammarna
+* mytc-0105 [Isländsk folktro] Vilka skyddsväsen från isländsk folktro håller skölden i Islands statsvapen? → Landvättar
+* mytc-0106 [Isländsk folktro] Vad måste enligt äldre isländsk lag tas ned innan ett långskepp närmade sig land? → Drakhuvudet i stäven
+* mytc-0022 [Isländska sagor] Vad kastade Islands förste nordiske nybyggare överbord för att låta gudarna välja plats för hans gård? → Sina högsätesstolpar
+* mytd-0005 [Jakten på evigt liv] Vilket djur stjäl livets växt från Gilgamesh medan han badar? → En orm
+* mytd-0072 [Jakten på solen] Vad försökte jätten Kuafu utan framgång göra i kinesisk mytologi? → Fånga solen
+* mytd-0080 [Japans krönikor] Vad heter den äldsta bevarade boken om Japans historia, färdig år 712? → Kojiki
+* mytd-0079 [Japans skapelse] Vilket gudapar skapade enligt japansk mytologi de japanska öarna? → Izanagi och Izanami
 mytb-0164 [Japansk folktro] Vilket djur är en kitsune i japansk folktro? → Räv
 mytb-0165 [Japansk folktro] Vilket djur är tanuki, en okynnig hamnskiftare i japansk folktro? → Mårdhund
 mytb-0166 [Japansk folktro] Vad kännetecknar tengun i den i dag spridda japanska föreställningen? → En lång näsa
 mytb-0167 [Japansk folktro] Vad skräms en oni, en japansk demon, iväg med enligt traditionen? → Bönor
 vrl-0154 [Japansk tro] Vad kallas de gudomligheter som vördas vid shintoismens helgedomar? → Kami
 mytb-0160 [Japanska gudar] Vem är solens gudinna och den viktigaste kami i shinto? → Amaterasu
-mytb-0161 [Japanska gudar] Vart drog sig solgudinnan Amaterasu tillbaka så att hela världen förmörkades? → In i en grotta
+mytb-0161 [Japanska gudar] Vart drog sig den japanska solgudinnan tillbaka så att hela världen förmörkades? → In i en grotta
 mytb-0162 [Japanska gudar] Hur många huvuden har draken Yamata no Orochi, som besegras av Susanoo? → Åtta
 mytb-0163 [Japanska gudar] Vem är månens gud i japansk mytologi? → Tsukuyomi
+* mytd-0225 [Japanska hjältar] Vad förvandlades hjälten Yamato Takerus själ till när han dog? → En vit fågel
+* mytd-0075 [Japanska myter] Ur vilken del av sin fars kropp föddes Amaterasu enligt japansk mytologi? → Hans vänstra öga
 mytb-0168 [Japanska sagor] Ur vilken frukt föddes den japanske sagohjälten Momotarō? → En persika
+* mytd-0083 [Japanska sagor] Var hittas prinsessan Kaguya som bebis i den japanska sagan om bambuhuggaren? → Inuti en bambuplanta
+* mytd-0084 [Japanska sagor] Varifrån kommer prinsessan Kaguya i den japanska sagan? → Månen
+* mytd-0096 [Japanska sagor] Vad händer med fiskaren Urashima Tarō när han öppnar den förbjudna asken? → Han blir en gammal man
+* mytd-0097 [Japanska sagor] Vilket djur räddar Urashima Tarō, som sedan tar honom till havets botten? → En sköldpadda
+* mytc-0141 [Judisk folktro] Vilket hebreiskt ord, som betyder sanning, skrevs enligt en version i golemens panna? → Emet
 mytb-0199 [Judiska högtider] Hur många dagar varar den judiska högtiden chanukka? → Åtta
+* mytc-0026 [Julens folktro] Vad sades djuren kunna göra på julnatten enligt gammal nordisk folktro? → Tala
+* mytc-0032 [Julens folktro] I vilket land delar häxan Befana ut gåvor till barnen på trettondagsafton? → Italien
+* mytc-0033 [Julens folktro] Vad får stygga barn av Befana, häxan som rider på kvast på trettondagsafton? → Kol
+* mytc-0042 [Julens folktro] Vad försöker kallikantzaroi i grekisk folktro såga ner under jorden större delen av året? → Trädet som bär upp jorden
+* mytc-0027 [Julens legender] Vilken jultradition räknas Franciskus av Assisi som upphovsman till? → Julkrubban
+* mytc-0081 [Julens legender] Vad gjorde den stekta tuppen på kung Herodes bord i legenden om Sankt Staffan? → Reste sig och gol
+* mytc-0166 [Julens legender] I vilken katedral förvaras de påstådda relikerna efter de tre vise männen? → Kölnerdomen
+* mytc-0167 [Julens legender] Vilket av dessa namn bär en av de tre vise männen i västlig tradition? → Melchior
 myta-0080 [Jättar] Vad hette de jättar i grekisk mytologi som hade hundra händer? → Hekatoncheirerna
 myta-0081 [Jättar] Vilka smidde enligt Hesiodos Zeus åskvigg och Poseidons treudd? → Cykloperna
 myta-0175 [Jättar] Hur många ögon hade jätten Argos, som Hera satte att vakta Io? → Hundra
 mytb-0056 [Jättar] Vilken jätte hade huvud, hjärta och sköld av sten? → Rungner
+* mytc-0025 [Jättar] Vad kallades i svensk folktro de stora stenblock som man trodde att jättar hade slungat? → Jättekast
+* mytc-0112 [Jättar] Vilken domkyrka byggde jätten Finn enligt sägnen? → Lunds domkyrka
+* mytc-0115 [Jättar] Vad hette jätten som enligt legenden skapade Visingsö? → Vist
+* mytc-0222 [Jättar] Vad skulle munken förlora om han inte fick reda på jätten Finns namn i tid? → Sina ögon
+* mytc-0250 [Jättar] Vad heter jätten som enligt sägnen härskar på Åreskutan om nätterna? → Rut i Skut
 mytb-0182 [Kalevala] Vem är den viktigaste hjälten i det finska nationaleposet Kalevala? → Väinämöinen
 mytb-0183 [Kalevala] Vad för slags gestalt är Ilmarinen i Kalevala? → En mästersmed
 mytb-0184 [Kalevala] Vad tolkade Elias Lönnrot det magiska föremålet Sampo som? → En kvarn
+* mytc-0117 [Kalevala] Vilket rike härskar Louhi över i det finska eposet Kalevala? → Pohjola
+* mytc-0215 [Kalevala] Vem väckte den finske hjälten Lemminkäinen till liv igen med sin magi? → Hans mor
 mytb-0232 [Karibien] I vilket lands voodootradition har föreställningen om zombier sina rötter? → Haiti
 mytb-0131 [Keltiska gudar] Vilken fransk stad har fått sitt namn efter den keltiske guden Lugus? → Lyon
 mytb-0135 [Keltiska gudar] I vilken fågels skepnad visade sig stridsgudinnan Morrigan på slagfälten? → Kråka
@@ -282,53 +525,99 @@ mytb-0134 [Keltiska sagor] Från vilket land kommer berättelsesamlingen Mabinog
 mytb-0132 [Keltiska sagovärldar] Vad betyder namnet på den keltiska sagovärlden Tír na nÓg? → Den eviga ungdomens land
 myta-0117 [Kentaurer] Vilken vis kentaur var lärare åt hjältar som Akilles och Jason? → Chiron
 mytb-0249 [Kinesisk filosofi] Vilken färg har yin, den feminina urkraften i yin och yang? → Svart
+* mytd-0064 [Kinesiska legender] Vilken flicka i en kinesisk folkdikt förklär sig till man för att ta sin fars plats i armén? → Hua Mulan
 mytb-0151 [Kinesiska myter] Ur vad föddes Sun Wukong i den kinesiska mytologin? → En magisk sten
 mytb-0152 [Kinesiska myter] Vem är himlens härskare i kinesisk folkreligion och daoism? → Jadekejsaren
 mytb-0248 [Kinesiska myter] Vilket djur är Sun Wukong i kinesisk mytologi? → En apa
+* mytd-0055 [Kinesiska myter] Vad blev urjätten Pangus ögon när han dog, enligt kinesisk myt? → Solen och månen
+* mytd-0057 [Kinesiska myter] Vilken slags kropp hade modergudinnan Nüwa enligt kinesisk mytologi? → En ormkropp
+* mytd-0229 [Korpen] Var hittade Korpen de första människorna enligt haidafolkets myt? → I ett musselskal
+* mytd-0230 [Korpen] Hur blev den vita korpen svart enligt en berättelse hos siouxerna? → En jägare kastade den i elden
+* mytd-0202 [Kratrar med namn] På vilken av Saturnus månar finns en krater uppkallad efter siouxernas trickster Iktomi? → Rhea
 myta-0135 [Kriget om Troja] Vilken kung var Helena gift med när Paris förde henne till Troja? → Menelaos
 myta-0137 [Kriget om Troja] Vem ledde de grekiska härarna i kriget mot Troja? → Agamemnon
 myta-0147 [Kriget om Troja] Vad hette den trojanske hjälten Hektors hustru? → Andromache
 mytb-0114 [Kryptozoologi] I vilka berg sägs yetin, den förfärlige snömannen, leva? → Himalaya
 mytb-0115 [Kryptozoologi] Vilket annat namn har den nordamerikanska varelsen Bigfoot? → Sasquatch
 mytb-0116 [Kryptozoologi] Vad betyder namnet på den mytomspunna varelsen chupacabra ungefär? → Getsugare
-mytb-0079 [Kung Artur] Vilket svärd kunde bara dras ur stenen av den rättmätige kungen? → Excalibur
+* mytd-0133 [Kryptozoologi] Vilket legendariskt jättedjur med lång hals sägs leva kring Kongofloden? → Mokele-mbembe
 mytb-0081 [Kung Artur] Vad heter kung Arturs slott, där runda bordet fanns? → Camelot
 mytb-0082 [Kung Artur] Vem var trollkarl och rådgivare åt kung Artur? → Merlin
 mytb-0086 [Kung Artur] Vem var kung Arturs far enligt legenden? → Uther Pendragon
 mytb-0088 [Kung Artur] Vilken trollkunnig drottning av Avalon var kung Arturs halvsyster? → Morgan le Fay
 mytb-0242 [Kung Artur] Vad hette kung Arturs drottning? → Guinevere
+* mytc-0015 [Kung Arturs saga] Vilket slag mot saxarna daterar Wales annaler till år 516? → Slaget vid Badon
+* mytc-0047 [Kung Arturs saga] Vems grav påstod sig munkarna i ett engelskt kloster ha funnit år 1191? → Kung Artur och hans drottning
+* mytc-0183 [Kung Arturs saga] Mot vilka inkräktare ledde kung Artur enligt legenden kelternas försvar? → Anglosaxarna
 myta-0140 [Kungar i myterna] Hur många söner hade Trojas kung Priamos enligt myten? → 50
 myta-0201 [Kungar i myterna] Vad hände med allt som kung Midas rörde vid efter hans önskan? → Det blev till guld
 myta-0202 [Kungar i myterna] Vad gav Apollon kung Midas som straff för att han föredrog Pans musik? → Åsneöron
 myta-0250 [Kungar i myterna] Vilken kung i Troja var far till Hektor, Paris och Kassandra? → Priamos
+* mytd-0136 [Kungligt besök] Vilken kung besökte drottningen av Saba för att pröva hans visdom? → Salomo
+* mytc-0094 [Kyrkans väktare] Var begravdes enligt sägnen kyrkogrimen, djuret som skulle vakta kyrkan? → Under en hörnsten
+* mytc-0071 [Kyrkofäder] Vilket helgon översatte Bibeln till latin i den översättning som kallas Vulgata? → Hieronymus
 myta-0028 [Kärlek och myter] Vilken gud var kärleksgudinnan Afrodite gift med? → Hefaistos
 myta-0043 [Kärlek och myter] Vilken grekisk gud motsvaras av romarnas kärleksgud Amor? → Eros
 myta-0125 [Kärlek och myter] Vad hette Orfeus hustru, som han försökte hämta tillbaka från dödsriket? → Eurydike
 myta-0207 [Kärlek och myter] Vilket djur dödade den vackre Adonis när han var ute på jakt? → Ett vildsvin
 myta-0236 [Kärlek och myter] Vilken gud fick Apollon att förälska sig i Dafne genom att skjuta honom med en pil? → Eros
+* mytd-0187 [Kärlekens pilar] Vilken romersk gud liknar den indiske kärleksguden Kama, som skjuter kärlekspilar omkring sig? → Cupido
+* mytc-0002 [Kärlekssagor] Isolde i den medeltida sagan om Tristan och Isolde var dotter till kungen av vilket land? → Irland
 myta-0105 [Labyrinten] Vad gav Ariadne Theseus så att han hittade ut ur labyrinten? → Ett trådnystan
 myta-0106 [Labyrinten] Vilket djur var Minotauros till hälften? → Tjur
 myta-0107 [Labyrinten] Vem byggde labyrinten åt Minotauros på Kreta? → Daidalos
 myta-0109 [Labyrinten] Hur stor var den tribut av unga atenare som skickades till Minotauros? → Sju unga män och sju jungfrur
 myta-0111 [Labyrinten] Vilken färg hade seglet som fick kung Aigeus att tro att Theseus var död? → Svart
 myta-0244 [Labyrinten] Vilken hjälte dödade Minotauros? → Theseus
+* mytd-0183 [Lankas härskare] Hur många huvuden hade Ravana, härskaren på Sri Lanka i indisk mytologi? → Tio huvuden
+* mytd-0002 [Lertavlor] På hur många lertavlor är den mest fullständiga versionen av Gilgamesheposet skriven? → Tolv lertavlor
+* mytd-0175 [Lertavlor] Med vilket slags skrift skrevs Gilgamesheposet ursprungligen ned? → Kilskrift
 mytb-0069 [Livet efter döden] Vad vägde gudinnan Maat mot de dödas själar? → En fjäder
 mytb-0070 [Livet efter döden] Vilken demon slukade de syndiga själarna i egyptisk mytologi? → Ammit
 mytb-0074 [Livet efter döden] Vad användes den egyptiska De dödas bok till? → Som vägledning inför efterlivet
 mytb-0034 [Lokes barn] Vem är mor till Fenrisulven, Midgårdsormen och Hel? → Angerboda
 mytb-0212 [Lokes barn] Vad ingick enligt myten i repet Gleipner, som band Fenrisulven? → Fiskens andedräkt
 mytb-0006 [Lokes hyss] Vems guldgula hår klippte Loke av på skämt? → Siv
-mytb-0033 [Lokes hyss] Vilken av gudarna födde den åttafotade hästen Sleipner? → Loke
+mytb-0033 [Lokes hyss] Vilken av gudarna födde Odens häst? → Loke
 mytb-0213 [Lokes hyss] Vilken av asagudarna var egentligen son till en jätte? → Loke
 mytb-0035 [Lokes straff] Vilken gudinna håller ett fat över den fängslade Loke för att fånga ormgiftet? → Sigyn
+* mytc-0168 [London och legender] Vad ska enligt legenden hända om korparna lämnar Towern i London? → Riket faller
+* mytc-0169 [London och legender] Enligt gammal tradition ska det alltid finnas minst hur många korpar på Towern i London? → Sex
+* mytd-0091 [Lurendrejare] Vad trummar den japanska tanukin på för att vilseleda vandrare? → Sin stora mage
+* mytd-0030 [Lyckans gud] Vad är Ganesha känd som undanröjare av? → Hinder
+* mytd-0073 [Lyckans gudar] Vad är guden Caishen gud för i kinesisk folkreligion? → Rikedom
+* mytd-0100 [Lyckogudar] Vilken av Japans sju lyckogudar är den enda med rent japanskt ursprung? → Ebisu
+* mytd-0101 [Lyckogudar] Från vilken hinduisk gudinna härstammar den japanska lyckogudinnan Benzaiten? → Saraswati
+* mytd-0218 [Lyckogudar] Vad brukar lyckoguden Daikoku vara omgiven av i japanska avbildningar? → Risbalar och dyrbarheter
+* mytd-0219 [Lyckogudar] Vad bär lyckoguden Jurojin, det långa livets gud, på? → Visdomens skriftrulle
 myta-0062 [Läkekonst] Varför dödade Zeus läkekonstens gud Asklepios? → Han väckte döda till liv
+* mytd-0139 [Malis hjälte] Vilka sångare och berättare har fört vidare eposet om Sundiata i generationer? → Griots
+* mytd-0140 [Malis hjälte] I vilket afrikanskt rike utspelar sig eposet om Sundiata? → Mali
+* mytd-0247 [Malis hjälte] Vad kunde Sundiata enligt eposet till en början inte göra, förrän han övervann sitt handikapp? → Gå
+* mytd-0144 [Maoriernas gudar] Vilken skogsgud skilde enligt maorisk myt himlen och jorden åt? → Tāne
+* mytd-0192 [Maoriernas sjöodjur] Vilket djur betecknade det urgamla oceaniska ord som maoriernas vattenväsen taniwha kommer från? → En haj
+* mytc-0053 [Martyrlegender] Vad kastade Sankt Nikolaus enligt legenden in till en fattig mans tre döttrar, tre nätter i rad? → En väska med guld
+* mytc-0058 [Martyrlegender] I vilken stad dödades Sankta Ursula och hennes följe av hunnerna enligt legenden? → Köln
+* mytc-0074 [Martyrlegender] Vad heter den samling helgonlegender som Jacobus de Voragine sammanställde omkring 1260? → Legenda aurea
+* mytc-0188 [Martyrlegender] I vilken stad föddes helgonet Antonius av Padua? → Lissabon
 mytb-0172 [Mayafolket] Vad kallas underjorden i mayansk mytologi? → Xibalbá
+* mytd-0108 [Mayafolket] Vad var Chaac gud för hos mayafolket? → Regn
+* mytd-0110 [Mayafolket] Vilket djur var mayaguden Camazotz? → En fladdermus
+* mytd-0241 [Mayafolket] Vilka områden var den åldrade mayagudinnan Ixchel gudinna för? → Förlossning och läkekonst
 vrl-0061 [Mayafolket] Vad kallade aztekerna den befjädrade ormguden, som mayafolket kallade Kukulkan? → Quetzalcóatl
+* mytd-0112 [Mayas skapelse] Av vad lyckades gudarna till slut skapa människor enligt mayafolkets skapelsemyt? → Majs
+* mytc-0164 [Medeltida myter] Vilket land blev till slut allmänt ansett som den mytiske kungen Johannes Prästens rike? → Abessinien
+* mytc-0165 [Medeltida myter] Vilken mytisk gestalt sägs i medeltida krönikor ha suttit på påvestolen på 800-talet? → Påvinnan Johanna
+* mytc-0080 [Missionärer] Vilken anglosaxisk missionär från Wessex kallas Tysklands apostel? → Bonifatius
+* mytd-0120 [Moder Jord] Vad anses Andernas gudinna Pachamama orsaka? → Jordbävningar
+* mytc-0023 [Moderna sägner] Vilken svensk folklivsforskare skrev boken Råttan i pizzan om moderna vandringssägner? → Bengt af Klintberg
+* mytc-0024 [Moderna sägner] Vem brukar huvudpersonen i en vandringssägen sägas vara? → En vän till en vän
 myta-0023 [Monster och vidunder] Vilken gud dödade den jättelika ormen Python vid Delfi? → Apollon
 myta-0097 [Monster och vidunder] Vad hade gorgonen Medusa i stället för hår? → Levande ormar
 myta-0161 [Monster och vidunder] I vilket sund placeras sjöodjuren Skylla och Karybdis traditionellt? → Messinasundet
 myta-0177 [Monster och vidunder] Vilka mytiska väsen sades ha rövat bort människor som spårlöst försvunnit? → Harpyorna
 myta-0237 [Monster och vidunder] Vad hände med den som såg gorgonen Medusa i ögonen? → Den förvandlades till sten
+* mytd-0194 [Morgonstjärnan] Med vilken planet identifierades mayaguden Kukulcán? → Venus
 mytb-0063 [Mumier] Vilken egyptisk gud var balsameringskonstens särskilda gud? → Anubis
 myta-0064 [Muserna] Hur många muser fanns det enligt Hesiodos? → Nio
 myta-0065 [Muserna] Vilken gudinna var mor till muserna? → Mnemosyne
@@ -337,17 +626,33 @@ myta-0127 [Muserna] Vilken musa var mor till sångaren Orfeus? → Kalliope
 myta-0126 [Musik i myterna] Vilket instrument spelade sångaren Orfeus? → Lyra
 mytb-0019 [Muspelheim] Vilken eldjätte dödar guden Frej vid Ragnarök? → Surt
 myta-0052 [Myter på himlen] Vad bildar enligt myten gryningsgudinnan Eos tårar när de faller på jorden? → Daggen
-myta-0206 [Myter på himlen] Vem fick köra sin far Helios solvagn men förlorade kontrollen över den? → Faethon
+myta-0206 [Myter på himlen] Vem fick köra sin fars solvagn men förlorade kontrollen över den? → Faethon
 myta-0214 [Myter på himlen] Vilken stjärnbild blev Kallisto enligt myten? → Stora björnen
+* mytd-0059 [Mytiska kejsare] Vilken mytisk kinesisk härskare kallas den gudomlige jordbrukaren? → Shennong
+* mytd-0060 [Mytiska kejsare] Vilken uppfinning tillskrivs Gula kejsaren i kinesisk mytologi? → Kompassvagnen
 myta-0054 [Mytiska ord] Vilket läkemedel har fått sitt namn efter drömmarnas gud Morfeus? → Morfin
 myta-0209 [Mytiska ord] Vilket sund har enligt myten om Io fått sitt namn, som betyder kons vadställe? → Bosporen
 myta-0233 [Mytiska ord] Vilket av dessa ord har sitt ursprung i muserna i grekisk mytologi? → Museum
+* mytd-0058 [Mytiska uppfinnare] Vilken av dessa uppfinningar tillskrivs den mytiske kinesiske härskaren Fuxi? → Fisknätet
+* mytd-0231 [Mytiska urföräldrar] Vilka redskap håller Fuxi och Nüwa ofta i när de avbildas tillsammans? → Kompass och linjal
+* mytd-0249 [Mytiska urföräldrar] Vilken mänsklig institution sägs Nüwa och hennes make Fuxi ha skapat? → Äktenskapet
 mytb-0155 [Månen] Vart drog sig Chang'e efter att ha stulit sin makes odödlighetsdryck? → Till månen
+* mytd-0200 [Månens gudinna] Vad är Hina gudinna för på Tahiti? → Månen och fiskarna
+* mytd-0025 [Namn med betydelse] Vad betyder namnet Atrahasis, hjälten i ett akkadiskt epos om floden? → Den övermåttan vise
+* mytd-0167 [Namn med historia] Vilket kameraföretag har fått sitt namn efter den buddhistiska barmhärtighetsgudinnan Kannon? → Canon
 myta-0077 [Namn och betydelser] Vad betyder namnet Prometheus? → Den som tänker före
 myta-0084 [Namn och betydelser] Vad betyder namnet Herakles på grekiska? → Heras ära
 myta-0108 [Namn och betydelser] Efter vilken kung har Minotauros fått sitt namn? → Minos
 myta-0120 [Namn och betydelser] Vad betyder namnet Oidipus? → Med svullna fötter
 myta-0168 [Namn och betydelser] Vad kallades Odysseus på latin? → Ulysses
+* mytc-0160 [Nationalepos] Vilket lands nationalepos är Kalevipoeg? → Estland
+* mytd-0141 [Nattens plågoande] Hur skyddar man sig enligt sydafrikansk folktro mot den elake vattenanden tokoloshe om natten? → Man ställer sängen på tegelstenar
+* mytc-0126 [Nattens väsen] Var ska en påle av trä drivas in för att döda en vampyr enligt populärkulturen? → Genom hjärtat
+* mytc-0127 [Nattens väsen] Vad tål vampyrer enligt många berättelser inte, vilket gör dem nattaktiva? → Solljus
+* mytc-0128 [Nattens väsen] Vilken valakisk furste delar namn med romanvampyren greve Dracula? → Vlad III
+* mytc-0175 [Nattens väsen] Vilket djur tros vampyrer ofta kunna förvandla sig till? → En fladdermus
+* mytd-0023 [Nattens väsen] Vilken nattdemon med mesopotamiska rötter beskrivs i medeltida judisk tradition som Adams första hustru? → Lilit
+* mytd-0013 [Nedstigningen] Hur många portar måste Inanna passera på väg ner till dödsriket? → Sju portar
 mytb-0230 [Nordamerika] Hur framkallar åskfågeln åska i nordamerikansk mytologi? → Genom att slå med vingarna
 mytb-0118 [Nordisk folktro] Vilket instrument spelar näcken oftast i svensk och norsk folktro? → Fiol
 mytb-0119 [Nordisk folktro] Hur ser skogsrået ofta ut bakifrån i sydsvensk folktro? → Ihålig rygg som ett gammalt träd
@@ -360,6 +665,15 @@ kul-0254 [Nordisk mytologi] Vilket slags träd är världsträdet Yggdrasil? →
 kul-0255 [Nordisk mytologi] Vad heter Odens hall dit stupade krigare kommer? → Valhall
 kul-0256 [Nordisk mytologi] Vad kallas världens undergång i nordisk mytologi? → Ragnarök
 kul-0259 [Nordisk mytologi] Vad heter regnbågsbron mellan Midgård och Asgård? → Bifrost
+* mytc-0063 [Nordiska helgon] Över vilka öar var helgonet Magnus Erlendsson jarl i början av 1100-talet? → Orkneyöarna
+* mytc-0064 [Nordiska helgon] Biskop Henrik, som enligt legenden dräptes på 1150-talet, räknas som apostel och skyddshelgon för vilket land? → Finland
+* mytc-0065 [Nordiska helgon] Hur tog sig bonden Lalli i kapp biskop Henrik enligt den finländska legenden? → På skidor
+* mytc-0082 [Nordiska helgon] Hur helgonförklarades den isländske biskopen Torlak år 1198, på ett sätt som är unikt i kyrkans historia? → Genom ett parlamentsbeslut
+* mytc-0084 [Nordiska helgon] Vilket vapen håller Sankt Olof i som helgonattribut? → En stridsyxa
+* mytc-0238 [Nordiska helgon] Vilken stads skyddshelgon är Sankt Hallvard? → Oslo
+* mytc-0114 [Nordiska sägner] Vilken ö plöjde Gefjon enligt Snorres Edda loss från kung Gylfes rike? → Själland
+* mytc-0228 [Nordiska sägner] Vem dödade enligt sägnen den danske kungen Harald Hildetand i Bråvallaslaget? → Oden
+* mytd-0205 [Nya världar] Vilket land var sjöfararen Kupe enligt maoriernas historia den förste att upptäcka? → Nya Zeeland
 myta-0071 [Nymfer] Vad kallas havsnymferna som var döttrar till havsguden Nereus? → Nereider
 myta-0072 [Nymfer] Vad kallas trädnymferna i grekisk mytologi? → Dryader
 mytb-0004 [Odens följe] Vad heter Odens två vargar? → Gere och Freke
@@ -368,19 +682,21 @@ myta-0082 [Odjur] Hur många ögon hade en cyklop i grekisk mytologi? → Ett
 myta-0098 [Odjur] Vilken av de tre gorgonerna var den enda dödliga? → Medusa
 myta-0174 [Odjur] Vilken varelse kallades i grekisk mytologi för moder till alla monster? → Echidna
 myta-0178 [Odjur] Hur många gånger om dagen sög Karybdis upp havets vatten? → Tre
-myta-0156 [Odysseus irrfärder] Vilket namn uppgav Odysseus för cyklopen Polyfemos? → Ingen
+myta-0156 [Odysseus irrfärder] Vilket namn uppgav Odysseus för cyklopen? → Ingen
 myta-0158 [Odysseus irrfärder] Hur skyddade sig Odysseus roddare mot sirenernas sång? → De täppte till öronen med vax
 myta-0160 [Odysseus irrfärder] Vilka två sjöodjur hotade Odysseus i ett smalt sund? → Skylla och Charybdis
 myta-0166 [Odysseus irrfärder] Vilken kungadotter fann Odysseus naken på stranden i faiakernas land? → Nausikaa
 myta-0157 [Odysseus resa] Vad förvandlade trollkvinnan Kirke Odysseus färdkamrater till? → Svin
 myta-0159 [Odysseus resa] Vilken vindgud gav Odysseus en säck med alla vindar inspärrade? → Aiolos
 myta-0165 [Odysseus resa] Vad åt lotofagerna, som Odysseus mötte på sina irrfärder? → Lotus
+* mytd-0066 [Odödlighet] Vilken frukt ägde gudinnan Xi Wangmu som kunde ge gudarna odödlighet? → Persikor
 myta-0138 [Offer till gudarna] Vilken av sina döttrar offrade Agamemnon för att få vind till färden mot Troja? → Ifigenia
 myta-0021 [Olympens gudar] Vem var guden Apollons tvillingsyster? → Artemis
 myta-0038 [Olympens gudar] Vilken gud var gudarnas budbärare i grekisk mytologi? → Hermes
 myta-0240 [Olympens gudar] Vilken grekisk gud betraktades som ljusets och konsternas gud? → Apollon
 myta-0246 [Olympens gudar] Vilken grekisk gud avbildas med lurviga ben och bockfötter? → Pan
 mytb-0244 [Ord från Eddan] Vad betyder ordet ragnarök ungefär? → Gudamakternas öde
+* mytd-0153 [Ord från Söderhavet] Vad betyder det melanesiska ordet mana ungefär? → Övernaturlig kraft
 myta-0046 [Ord från myterna] Efter vilken romersk gudinna har månaden juni fått sitt namn? → Juno
 myta-0053 [Ord från myterna] Vilket grundämne har fått sitt namn efter solguden Helios? → Helium
 myta-0060 [Ord från myterna] Vilket ord kommer från herdeguden Pan, som kunde skrämma hela boskapshjordar? → Panik
@@ -388,10 +704,17 @@ myta-0170 [Ord från myterna] Vad har ordet odyssé kommit att betyda i bildlig 
 myta-0230 [Ord från myterna] Vad kallas ett arbete som kräver väldiga ansträngningar, med anspelning på en grekisk hjälte? → Herkulesarbete
 myta-0232 [Ord från myterna] Vad kallas det i psykologin när någon varnar för något som ingen tar på allvar? → Kassandrakomplex
 myta-0234 [Ord från myterna] Vilket ord kommer från titanen Okeanos namn? → Ocean
-myta-0047 [Ordets ursprung] Vilken månad har fått sitt namn efter den tvåansiktade guden Janus? → Januari
+* mytd-0052 [Ord med historia] Vilket engelskt ord för en väldig, obeveklig kraft kommer från den hinduiska gudomen Jagannath? → Juggernaut
+* mytd-0169 [Ord med historia] Vilket grekiskt ord för urtidens tomrum tros ha gett upphov till ordet gas? → Kaos
+* mytd-0172 [Ord med historia] Ordet cerealier, för sädeskorn, kommer från namnet på vilken gudinna? → Ceres
+* mytd-0162 [Ordens ursprung] På vilket nordamerikanskt ursprungsspråk heter totem doodem? → Ojibwa
+myta-0047 [Ordets ursprung] Vilken månad har fått sitt namn efter den romerske guden för början och slut? → Januari
 myta-0169 [Ordets ursprung] Vem var Mentor, vars namn blivit ett ord för en erfaren rådgivare? → Odysseus vän och rådgivare
 myta-0231 [Ordets ursprung] Vilka två gudar var föräldrar till Hermafroditos, som gett namn åt ordet hermafrodit? → Hermes och Afrodite
 myta-0235 [Ordets ursprung] Vilken kartograf gav upphov till ordet atlas genom att avbilda titanen Atlas i sin kartsamling? → Gerhard Mercator
+* mytd-0170 [Ortnamn] Efter vilken gud har Frösön i Storsjön fått sitt namn? → Frej
+* mytd-0193 [Ortnamn] Vilken gud har gett namn åt orten Onsala i Halland? → Oden
+* mytd-0223 [Paradiset] Vilken bibelns trädgård har stora likheter med sumerernas paradis Dilmun? → Edens trädgård
 myta-0131 [Paris dom] Vilken gudinna kastade in tvistens gyllene äpple på ett gudabröllop? → Eris
 myta-0132 [Paris dom] Vad stod det på det gyllene äpple som gudinnorna började tvista om? → Till den skönaste
 myta-0133 [Paris dom] Vilken gudinna fick det gyllene äpplet när Paris skulle döma vem som var vackrast? → Afrodite
@@ -399,42 +722,61 @@ myta-0188 [Persefone] Vem rövade bort Demeters dotter Persefone till underjorde
 myta-0189 [Persefone] Vilken frukt åt Persefone, vilket tvingade henne att återvända till underjorden? → Granatäpple
 myta-0190 [Persefone] Vad förklarar myten om Demeter och hennes dotter Persefone? → Årstidernas växlingar
 myta-0095 [Perseus] I vilken skepnad besökte Zeus Danaë, mor till Perseus? → Som ett guldregn
-myta-0096 [Perseus] Hur kunde Perseus se Medusa utan att förvandlas till sten? → Han såg hennes spegelbild i sin sköld
+myta-0096 [Perseus] Hur kunde Perseus se Medusa utan att skadas av hennes blick? → Han såg hennes spegelbild i sin sköld
 myta-0100 [Perseus] Vad hade de tre graierna bara ett av att dela på? → Ett öga och en tand
+* mytd-0095 [Persikopojken] Vilka tre djur följer med Momotarō på färden mot demonernas ö? → En hund, en apa och en fasan
 mytb-0185 [Persisk mytologi] Från vilket lands mytologi kommer den mytiska fågeln Simurgh? → Iran
 mytb-0187 [Persisk mytologi] Vilken är den högste guden inom zoroastrismen? → Ahura Mazda
+* mytc-0213 [Pestens gestalter] Vilka två redskap bar pestgumman Pesta i norsk folktro? → En kvast och en kratta
 mytb-0197 [Profeter] Ner i vad kastades profeten Daniel enligt Bibeln? → En lejongrop
+* mytd-0214 [Prärien] Vilket heligt föremål gav White Buffalo Calf Woman till lakotafolket enligt traditionen? → En ceremoniell pipa
+* mytd-0215 [Prärien] Hur många heliga riter förde White Buffalo Calf Woman enligt muntlig tradition till lakotafolket? → Sju riter
+* mytd-0156 [Pueblofolken] Vad är kachinor hos puebloindianerna? → Förfäders- och regnandar
 myta-0007 [På Olympen] Hur avgjorde Zeus, Poseidon och Hades vem som skulle härska över himlen, havet och underjorden? → De drog lott
 myta-0191 [På Olympen] Hur många var de olympiska gudarna? → Tolv
 myta-0192 [På Olympen] På vilket berg ansågs de grekiska huvudgudarna bo? → Olympos
 myta-0195 [På Olympen] Vad var tillsammans med nektar gudarnas mat i grekisk mytologi? → Ambrosia
+* mytd-0165 [På japanska] Vad betyder det japanska ordet kamikaze ordagrant? → Gudavind
 myta-0008 [På latin] Vilket namn hade havsguden Poseidon hos romarna? → Neptunus
 myta-0015 [På latin] Vad hette gudinnan Hera hos romarna? → Juno
 myta-0037 [På latin] Vad hette härdens gudinna Hestia hos romarna? → Vesta
 myta-0061 [På latin] Vad hette herdeguden Pan hos romarna? → Faunus
 myta-0247 [På latin] Vad kallades hjälten Herakles i romersk mytologi? → Hercules
+* mytd-0034 [På sanskrit] Vad betyder namnet Krishna på sanskrit? → Svart
+* mytd-0151 [Påsköns gud] Vilken skapelsegud stod i centrum för fågelmannakulten på Påskön? → Makemake
 mytb-0017 [Ragnarök] Vilken gud slukas av Fenrisulven vid Ragnarök? → Oden
 mytb-0018 [Ragnarök] Vilken av Odens söner hämnas sin far vid Ragnarök? → Vidar
 mytb-0026 [Ragnarök] Vilket väsen dräper Tor vid Ragnarök innan han själv dör av dess gift? → Midgårdsormen
 mytb-0028 [Ragnarök] Vad kallas den treåriga vinter utan sommar som förebådar Ragnarök? → Fimbulvintern
+* mytd-0039 [Ramayana] Vad heter Ramas hustru i Ramayana? → Sita
+* mytd-0040 [Ramayana] Hur bevisade Ramas hustru sin oskuld sedan hon varit bortrövad? → Genom ett eldtest
+* mytd-0119 [Regnets krus] Vad ansåg inkafolket att vattenguden Illapa förvarade i ett krus, som gav regn när han skakade det? → Vintergatan
 mytb-0206 [Rhen] Vid vilken flod ligger klippan Lorelei, där en älva enligt legenden förtrollade sjöfarare? → Rhen
+* mytc-0003 [Riddare kring bordet] Vilken släktrelation hade riddaren Gawain till kung Artur? → Systerson
+* mytc-0005 [Riddare kring bordet] Vem var enligt Arturlegenden far till riddaren Galahad? → Lancelot
+* mytc-0004 [Riddarromaner] Vilken av kung Arturs riddare möter den gröne riddaren i en berömd engelsk riddarroman? → Gawain
 mytb-0083 [Riddarsagor] Vilken riddare vid kung Arturs hov förälskade sig i drottningen? → Lancelot
 mytb-0084 [Riddarsagor] Mot vem stupar kung Artur i slaget vid Camlann? → Mordred
 mytb-0089 [Riddarsagor] Vad drack Tristan och Isolde av misstag? → En kärleksdryck
 mytb-0241 [Riddarsagor] Vilken riddare var tillräckligt själsren för att träda i den heliga graals närhet? → Galahad
+* mytc-0028 [Riddarsånger] Vem förråder Roland och den frankiska eftertruppen i Rolandssången? → Ganelon
+* mytc-0029 [Riddarsånger] I vilken flod sänks nibelungaskatten i det medeltida hjälteeposet Nibelungenlied? → Rhen
+* mytc-0186 [Riddarsånger] I vilket bergspass stupade riddaren Roland år 778 enligt Rolandssången? → Roncesvalles
+* mytc-0187 [Riddarsånger] Vilken historisk hunnerkung motsvarar kung Etzel i Nibelungenlied? → Attila
+* mytc-0076 [Riksvapen och helgon] Vilket lands riksvapen innehåller en bild av Sankt Göran? → Georgien
 mytb-0092 [Robin Hood] I vilken skog håller Robin Hood och hans stråtrövarband till? → Sherwoodskogen
 mytb-0093 [Robin Hood] Vem utför förtrycket av folket som Robin Hood kämpar mot? → Sheriffen av Nottingham
 mytb-0094 [Robin Hood] Varför kallades Robin Hoods kamrat Lille John så? → För att han var så storvuxen
 mytb-0095 [Robin Hood] Vilken kung är ute på korståg medan prins John regerar i Robin Hood-legenden? → Rikard Lejonhjärta
 mytb-0096 [Robin Hood] Vad heter Robin Hoods käresta? → Lady Marion
 mytb-0216 [Robin Hood] Vilket motto levde Robin Hood efter enligt legenden? → Ta från de rika och ge åt de fattiga
+* mytc-0236 [Roliga historier] Vem är huvudperson i de klassiska roliga historierna där han tävlar mot en tysk och en dansk? → Bellman
 myta-0033 [Romarnas fester] Vad kallades romarnas vilda fester till vinguden Bacchus ära? → Backanaler
 myta-0045 [Romarnas fester] I vilken månad firade romarna festen Saturnalia? → December
 myta-0018 [Romarnas gudar] Vad hette vishetsgudinnan Athena i den romerska mytologin? → Minerva
 myta-0034 [Romarnas gudar] Vilken romersk gudinna motsvarade grekernas skördegudinna Demeter? → Ceres
 myta-0057 [Romarnas gudar] Vad var Fortuna gudinna för i romersk mytologi? → Slumpen och lyckan
 myta-0225 [Romarnas gudar] Vad var vestalernas främsta uppgift i antikens Rom? → Att vakta den heliga elden
-myta-0243 [Romarnas gudar] Vilken gud var kärleksguden i romersk mytologi? → Amor
 kul-0270 [Romersk mytologi] Vad hette kärleksgudinnan Afrodite hos romarna? → Venus
 kul-0271 [Romersk mytologi] Vilken romersk gud avbildas med två ansikten? → Janus
 kul-0282 [Romersk mytologi] Vilket djur ammade enligt sagan Roms grundare Romulus och Remus? → En varginna
@@ -454,18 +796,44 @@ myta-0222 [Roms legender] Vilket grannfolks kvinnor förde romarna bort enligt l
 myta-0223 [Roms legender] Vilken stad grundade drottning Dido enligt sagan? → Karthago
 myta-0224 [Roms legender] Hur mycket land lovade kung Jarbas den flyende drottning Dido? → Så mycket en oxhud kunde omsluta
 mytb-0087 [Runda bordet] Varför var kung Arturs bord runt enligt legenden? → För att undvika avundsjuka
+* mytc-0001 [Runda bordet] Vilken kung skulle Isolde gifta sig med i sagan om Tristan och Isolde? → Kung Mark
+* mytc-0009 [Runda bordet] I vilken engelsk stad hänger ett stort runt ekbord som länge setts som kung Arturs runda bord? → Winchester
+* mytc-0010 [Runda bordet] Hur fick kung Artur det runda bordet enligt sägnen? → Som gåva när han gifte sig
+* mytd-0168 [Rymdnamn] Vilken plats i japansk mytologi har gett namn åt asteroiden Ryugu? → Ett palats under havet
+* mytc-0159 [Ryska sagor] Vad får prins Ivan i utbyte mot att släppa eldfågeln fri i den ryska sagan? → En gyllene fjäder
+* mytd-0081 [Rävarnas gud] Vilken gröda förknippas shintoguden Inari främst med? → Ris
 myta-0229 [Rövare och skurkar] Vad gjorde rövaren Prokrustes med gäster som var för korta för hans säng? → Sträckte ut dem
 mytb-0159 [Sagodjur] Vilket verkligt djur identifierades det kinesiska sagodjuret qilin med under Mingdynastin? → Giraff
+* mytc-0133 [Sagodjur] Den grekiske läkaren Ktesias trodde på 400-talet f.Kr. att enhörningen levde i vilket land? → Indien
+* mytc-0177 [Sagodjur] Vilken färg har enhörningen oftast i avbildningar? → Vit
+* mytc-0221 [Sagodjur] Vilken förmåga tillskrevs enhörningens horn under medeltiden? → Att neutralisera gifter
+* mytc-0200 [Sagohjältar] Hur flydde smeden Völund från kung Niduds fångenskap enligt kvädet? → Han flög med egentillverkade vingar
+* mytc-0201 [Sagohjältar] Vilken italiensk stad avses med Bern i namnet på sagohjälten Didrik av Bern? → Verona
+* mytc-0246 [Sagokungar] Vad kunde sagokungen Erik Väderhatt göra genom att vrida på sin hatt? → Styra vindarna
 mytb-0076 [Sagolika fåglar] Vilken fågel avbildades den egyptiska Benufågeln, fenixens förebild, som? → En gråhäger
+* mytc-0013 [Sagornas öar] Vilken frukt tros namnet på den mytiska ön Avalon vara besläktat med? → Äpple
+* mytc-0014 [Sagornas öar] Vid vilken engelsk ort menar många att den mytiska ön Avalon låg? → Glastonbury
+* mytc-0116 [Sagosvärd] Vad skulle enligt dvärgarnas förbannelse hända varje gång svärdet Tirfing drogs? → Det skulle bli en mans död
+* mytc-0109 [Samisk folktro] Vad för slags gestalt är Stalo i samisk folktro? → En jätte
+* mytc-0211 [Samisk folktro] Vilket redskap använde den samiske nåjden särskilt vid spådom? → En trumma
+* mytc-0229 [Samisk folktro] Vad är en sejte i samisk tradition? → En helig sten med ovanlig form
 mytb-0240 [Samisk tro] Vad är Beaivi i samisk religion? → Solens gudom
 mytb-0097 [Schweiz] Vad tvingades Wilhelm Tell skjuta ner från sin sons huvud? → Ett äpple
 mytb-0098 [Schweiz] Vilket lands legendariska nationalhjälte är Wilhelm Tell? → Schweiz
 myta-0118 [Sfinxens gåta] Vad är svaret på sfinxens gåta om vad som går på fyra, två och tre ben? → Människan
 myta-0119 [Sfinxens gåta] Vilken stad räddade Oidipus från sfinxen? → Thebe
 mytb-0169 [Shinto] Vad är en torii? → Ingång till en shintohelgedom
+* mytd-0092 [Shinto] Hur många gudar sägs shintoismen ha, ett tal som ska förstås som oändligt många? → Åtta miljoner
+* mytd-0093 [Shinto] Vad betyder namnet på Japans inhemska religion shinto? → Gudarnas väg
+* mytd-0077 [Shintos gudar] Vilken kami är havets och stormens gud i japansk mytologi? → Susanoo
 mytb-0227 [Sjunkna riken] Vilken antik filosof omtalar ön Atlantis? → Platon
+* mytc-0235 [Sjunkna städer] Vilken sagostad vid Östersjöns södra strand sägs ha översvämmats som straff för invånarnas hädelse? → Vineta
+* mytc-0059 [Sjöfarande munkar] Vilket slags båt färdades den irländske munken Brendan i enligt berättelsen om hans sjöfärd? → En läderbåt
+* mytc-0060 [Sjöfarande munkar] På vilken skotsk ö gick den irländske munken Columba i land år 563 och grundade sitt kloster? → Iona
+* mytc-0230 [Sjöfolkstro] När överger klabautermannen, skeppstomten i lågtysk sjöfolkstro, sitt skepp? → Strax innan det går under
 mytb-0117 [Sjöodjur] I vilket land ligger sjön där Nessie sägs leva? → Skottland
 mytb-0226 [Sjöodjur] Vad för slags varelse är Leviatan i Gamla testamentet? → Ett sjöodjur
+* mytc-0185 [Sjöodjur] Vilket förhistoriskt djur har en teori föreslagit att Loch Ness-odjuret skulle kunna vara? → En svanödla
 mytb-0215 [Sjöväsen] Vad har en sjöjungfru i stället för ben? → En fiskstjärt
 mytb-0153 [Skapelsemyter] Ur vad föddes Pangu i den kinesiska skapelsemyten? → Ett ägg
 mytb-0154 [Skapelsemyter] Av vad skapade gudinnan Nüwa mänskligheten enligt kinesisk mytologi? → Lera
@@ -473,27 +841,93 @@ mytb-0012 [Skapelsen] Av vilken urjättes kropp skapade gudarna världen? → Ym
 mytb-0013 [Skapelsen] Vad för slags djur var Audhumbla i nordisk mytologi? → En ko
 mytb-0014 [Skapelsen] Vad kallas den tomma avgrund som världen uppstod ur i nordisk mytologi? → Ginnungagap
 mytb-0030 [Skapelsen] Vad hette den första kvinnan i nordisk mytologi? → Embla
+* mytc-0089 [Skogens väsen] Vad har skogsrået eller huldran oftast, som avslöjar henne, i Dalarnas fäbodtrakter? → En kosvans
+* mytc-0090 [Skogens väsen] Vad skulle man enligt småländsk folktro göra med tröjan om skogsrået lockat en vilse? → Vända den ut och in
+* mytc-0113 [Skogens väsen] På vilken ö hör skogsväsendet Bysen hemma i folktron? → Gotland
+* mytc-0225 [Skogens väsen] Vad kunde skogsrået göra med en jägares bössa genom att blåsa ner i pipan? → Få den att aldrig missa
+* mytd-0245 [Skriftens gud] Vilken konst sägs mayaguden Itzamná ha uppfunnit? → Skrivkonsten
+* mytd-0019 [Skrivarnas gud] Vad var Nabu gud för i Mesopotamien? → Skrivkonsten
+* mytd-0063 [Skrivtecken] Hur många ögon hade Cangjie, som enligt legenden uppfann de kinesiska skrivtecknen? → Fyra ögon
+* mytc-0210 [Skyddsandar] Vad betyder ordet fylgja, namnet på en skyddsande i nordisk folktro? → Följeslagerska
+* mytc-0030 [Skyddshelgon] Vilket helgon utsåg påven Paulus VI till Europas skyddshelgon? → Benedikt av Nursia
+* mytc-0062 [Skyddshelgon] Vilket lands skyddshelgon är hertig Wenzel, som mördades år 935? → Tjeckien
+* mytc-0190 [Skyddshelgon] Vilken konstform är Sankta Cecilia skyddshelgon för? → Kyrkomusik
+* mytc-0205 [Skyddshelgon] Vilket land har Sankta Brigid av Kildare som ett av sina tre skyddshelgon? → Irland
+* mytc-0163 [Skälmar] Vad för slags figur är Till Eulenspiegel i tyska folkberättelser? → En upptågsmakare
+* mytd-0235 [Sköldpaddsön] Vilket djur bär jorden på sin rygg enligt irokesernas skapelsemyt? → Sköldpaddan
+* mytd-0236 [Sköldpaddsön] Vilket djur lyckades hämta upp jord från havsbotten i irokesernas skapelsemyt? → Bisamråttan
 mytb-0179 [Slavisk folktro] Vad står häxan Baba-Jagas hus på i slavisk tradition? → Hönsfötter
 mytb-0180 [Slavisk folktro] I vad flyger Baba-Jaga omkring i vissa sägner? → En mortel
 mytb-0181 [Slavisk mytologi] Vem är åskguden i slavisk mytologi? → Perun
+* mytc-0037 [Slaviska sägner] Var har Kosjtjej den odödlige gömt sin död enligt de ryska sagorna? → I en nål inuti ett ägg
+* mytc-0156 [Slaviska sägner] Vilken stad grundade den legendariska tjeckiska drottningen Libuše enligt sägnen? → Prag
+* mytc-0157 [Slaviska sägner] Vad kallades rövaren som Ilja Muromets fångade på vägen till Kiev, känd för sina djurläten? → Näktergalen
+* mytc-0158 [Slaviska sägner] Vad är en rusalka i slavisk mytologi? → En vattennymf
+* mytc-0227 [Slaviska sägner] Vilket yrke hade Přemysl, som den legendariska drottningen Libuše gifte sig med? → Bonde
+* mytd-0127 [Smedernas gud] Vilken metall förknippas yorubaguden Ogun med? → Järnet
+* mytd-0149 [Små byggmästare] Vad kallas det mytiska dvärgfolk som enligt legenden bygger fiskdammar och tempel på Hawaii under en enda natt? → Menehune
+* mytc-0040 [Småkryp i folktron] Vad trodde man i svensk folktro att nyckelpigan, gullhönan, kunde spå? → Vädret
+* mytc-0244 [Småkryp i folktron] Vems hjälpreda var nyckelpigan enligt den tradition som gett den dess namn? → Jungfru Marias
+* mytd-0150 [Solen fångas] Varför tog Hinas son kontroll över solens gång enligt en hawaiiansk legend? → Så att hans mors tvätt skulle torka
+* mytd-0076 [Solen gömmer sig] Vilket föremål lockade enligt myten fram Amaterasu när hon gömt sig och världen blivit mörk? → En spegel
+* mytd-0198 [Solens bana] Vilken del av solens bana markerade guden Atum i egyptisk solteologi? → Nedgången i väster
+* mytd-0118 [Solens vrede] Vad sågs en solförmörkelse som ett tecken på i inkafolkets tro? → Solgudens vrede
+* mytc-0078 [Sovande helgon] I vilken stad levde de sju sovarna enligt legenden? → Efesos
+* mytc-0161 [Spanska hjältar] Vad gjorde El Cids hustru enligt legenden efter hans död? → Band fast hans kropp på hästen inför strid
+* mytc-0162 [Spanska hjältar] Vad betyder El Cid, tillnamnet på den spanske härföraren Rodrigo Díaz? → Herren
+* mytd-0238 [Spindelkvinnan] Vad lärde Spindelkvinnan människorna enligt navajoernas myter? → Att väva
+* mytd-0244 [Spindelmormor] Vad hjälper Spindelmormor människorna att skapa i hopifolkets berättelser? → Solen och månen
 myta-0102 [Spådomar] Hur dödade Perseus av misstag sin morfar Akrisios? → Med en kastad diskus
 myta-0122 [Spådomar] Vilken blind siare avslöjade för Oidipus att han själv var mördaren han sökte? → Teiresias
 myta-0151 [Spådomar] Vilken trojansk prinsessa kunde se framtiden men blev aldrig trodd? → Kassandra
-myta-0152 [Spådomar] Vilken gud gav Kassandra förmågan att se framtiden? → Apollon
+myta-0152 [Spådomar] Vilken gud gav Priamos dotter förmågan att se framtiden? → Apollon
 myta-0254 [Spådomar] Vad kallades orakelprästinnan i Apollons tempel i Delfi? → Pythia
+* mytc-0092 [Spöken och gastar] Vilket yrke hade lyktgubben haft i livet enligt vissa folktraditioner? → Lantmätare
+* mytc-0093 [Spöken och gastar] I vilken djurgestalt uppträder spökväsendet gloson i sydsvensk folktro? → En gris
+* mytc-0217 [Spöken och gastar] Vilken by i Jämtland är känd för sin spökprästgård och sin ”spökpräst”? → Borgvattnet
+* mytc-0241 [Spöken och gastar] Vad kallades i folktron en drunknad person som gick igen vid stranden? → Strandvaskare
 mytb-0201 [Spökskepp] Vilken udde misslyckades kaptenen på Den flygande holländaren med att runda? → Godahoppsudden
+* mytc-0172 [Spökskepp] Vad heter kaptenen på Den flygande holländaren i den holländska versionen av legenden? → Willem van der Decken
+* mytc-0173 [Spökskepp] Hur länge är kaptenen på Den flygande holländaren dömd att segla på världshaven? → Till domens dag
+* mytd-0117 [Staden grundas] Vad skulle inkarikets grundare sätta ned i marken för att hitta platsen för sin stad? → En guldstav
+* mytc-0021 [Stadslegender] Vad var Sawa, som enligt folklegenden gav Warszawa dess namn tillsammans med fiskaren Wars? → En flodsiren
 mytb-0177 [Stilla havet] Vilken ögrupps mytologi har vulkangudinnan Pele? → Hawaii
 mytb-0178 [Stilla havet] Vilken trickster-hjälte fick enligt myterna öarna i Stilla havet att resa sig ur havet? → Maui
+* mytd-0102 [Stjärnfesten] Hur ofta får de älskande Orihime och Hikoboshi träffas enligt legenden bakom Tanabata? → En gång om året
+* mytd-0103 [Stjärnfesten] Vilka två stjärnor representerar de förälskade gudarna i den japanska Tanabatafesten? → Vega och Altair
+* mytd-0246 [Stjärnfesten] Vilket datum börjar de första Tanabatafestligheterna i Japan enligt den gregorianska kalendern? → 7 juli
+* mytd-0228 [Stjärnhimlen] Var på himlen kan man enligt en arktisk myt se björnen Nanook, som jagades dit av ett hundkoppel? → I Plejaderna
 myta-0076 [Straff från gudarna] Vilket organ hackade en örn ut ur den fastkedjade Prometheus? → Levern
 myta-0186 [Straff från gudarna] Hur straffades kung Tantalos i underjorden? → Mat och vatten drog sig alltid undan honom
 myta-0187 [Straff från gudarna] Vad dömdes danaiderna att göra i all evighet? → Fylla kärl med hål i
 myta-0217 [Straff från gudarna] Vilken mytisk drottning hånade Leto för att hon bara hade två barn? → Niobe
+* mytc-0016 [Stråtrövarlegender] Vad hade Robin Hoods kamrat Broder Tuck för bakgrund enligt legenden? → Förrymd munk
+* mytc-0017 [Stråtrövarlegender] Varifrån kom Robin Hood enligt legenden? → Locksley
+* mytc-0044 [Stråtrövarlegender] Hur bestämdes enligt legenden platsen för Robin Hoods grav? → Där hans sista pil landade
+* mytc-0045 [Stråtrövarlegender] Vilken färg har Robin Hoods kläder traditionellt i avbildningar? → Grön
+* mytc-0174 [Stråtrövarlegender] Vilket vapen var Robin Hood en mästare på enligt legenden? → Pilbåge
+* mytc-0182 [Stråtrövarlegender] Legenden om stråtrövaren Robin Hood utspelar sig i vilket land? → England
+* mytd-0011 [Sumeriska gudar] Vad hette den sumeriska kärleksgudinnan Inanna på akkadiska? → Ishtar
+* mytd-0016 [Sumeriska gudar] Vilken mesopotamisk himmelsgud kallades ofta för gudarnas fader? → Anu
+* mytc-0034 [Svanriddaren] Vad fick Elsa av Brabant inte fråga riddaren Lohengrin om? → Hans namn och härkomst
 mytb-0236 [Svensk folktro] Vart flög häxorna på kvastar under skärtorsdagen enligt svensk folktro? → Blåkulla
 mytb-0237 [Svensk folktro] I vilket landskap ligger sjön där Storsjöodjuret sägs leva? → Jämtland
 mytb-0238 [Svensk folktro] Vad trodde man i gammal folktro att dimman över ängarna, älvdansen, var? → Dansande älvor
+* mytc-0066 [Svenska helgon] Vilken hednisk kung lät enligt legenden stena missionären Sankt Eskil till döds? → Blot-Sven
+* mytc-0068 [Svenska helgon] Vilket stift räknas missionären Sigfrid traditionellt som förste biskop i? → Växjö stift
+* mytc-0083 [Svenska helgon] Vad rann enligt legenden upp på platsen där Erik den heliges blod först flöt? → En källa
+* mytc-0248 [Svenska helgon] Vilket landskap har de tre kvinnliga helgonen Magnhild, Sissela och Tora? → Skåne
+* mytc-0110 [Svenska sägner] Vem kände igen gruvdrängen Fet-Mats när hans välbevarade kropp hittades i Falu gruva 1719? → Hans trolovade
+* mytc-0111 [Svenska sägner] Vad gjorde Gotland enligt Gutasagan innan Tjelvar kom dit med elden? → Sjönk i havet om dagen
+* mytc-0212 [Svenska sägner] Vilken fiende besegrade Blenda och Värends kvinnor enligt Blendasägnen? → En dansk här
+* mytd-0089 [Svärdet i svansen] Var hittade Susanoo det berömda svärdet Kusanagi? → I den dödade drakens svans
+* mytd-0201 [Systrar i strid] Vem jagade enligt hawaiiansk myt eldgudinnan Pele från Tahiti till Hawaii? → Hennes storasyster
 mytb-0099 [Sägner] Vilket instrument lockar Råttfångaren från Hameln med sig stadens barn med? → Flöjt
 mytb-0100 [Sägner] Vilket år utspelar sig sagan om Råttfångaren från Hameln? → 1284
 mytb-0101 [Sägner] I vilken stad skapade rabbinen Loew enligt legenden en golem av lera? → Prag
+* mytd-0131 [Södra Afrika] Hos vilket folk i södra Afrika är Unkulunkulu skapelsegud? → Zulu
+* mytc-0197 [Tandfén] Var brukar barnet lägga sin tappade mjölktand för tandfén? → Under huvudkudden
+* mytc-0198 [Tandfén] Vad var en ”tandfe” i Skandinavien innan engelskans tooth fairy blev känd? → En gåva för barnets första tand
 vrl-0027 [Tempelstäder] Åt vilken hinduisk gud helgades templet Angkor Wat? → Vishnu
 myta-0005 [Titaner] Vad gjorde titanen Kronos med sina barn för att inte bli störtad av dem? → Åt upp dem
 myta-0070 [Titaner] Vem var far till de sju plejaderna i grekisk mytologi? → Atlas
@@ -502,11 +936,21 @@ myta-0086 [Tolv stordåd] Hur lyckades Herakles rengöra kung Augias stall på e
 myta-0088 [Tolv stordåd] Vad skulle Herakles hämta från hesperidernas trädgård? → Gyllene äpplen
 myta-0251 [Tolv stordåd] Vilken hjälte förde upp hunden Kerberos från underjorden? → Herakles
 myta-0253 [Tolv stordåd] Vad var speciellt med den thrakiske kungen Diomedes hästar? → De åt människor
+* mytc-0095 [Tomtar och nissar] Vem ansågs gårdstomten ofta vara enligt folktron? → Gårdens förste odlare
+* mytc-0096 [Tomtar och nissar] Vad heter gårdstomten på finska, i ett ord som är lånat från svenskan? → Tonttu
+* mytc-0180 [Tomtar och nissar] Vad vakade gårdstomten framför allt över enligt folktron? → Djuren i stall och ladugård
+* mytc-0181 [Tomtar och nissar] Vilken färg hade gårdstomtens kläder ofta enligt den äldre folktron? → Grå
+* mytc-0214 [Tomtar och nissar] Vilka arbetares klädsel bär den klassiska trädgårdstomten, enligt tysk tradition? → Gruvarbetares
+* mytd-0211 [Tornet i Babylon] Vilket babyloniskt tempeltorn anses ha varit förebild för Babels torn? → Etemenanki
 mytb-0055 [Tors bockar] Vem knäckte benet på en av Tors bockar så att den blev halt? → Tjalve
-mytb-0044 [Tors hammare] Vilka slags väsen smidde Tors hammare Mjölner? → Dvärgar
+mytb-0044 [Tors hammare] Vilka slags väsen smidde Tors hammare? → Dvärgar
 mytb-0048 [Tors utrustning] Vad är Megingjord i nordisk mytologi? → Tors styrkebälte
 mytb-0032 [Tors äventyr] Som vilken gudinna klär Tor ut sig för att få tillbaka sin hammare från jätten Trym? → Freja
 mytb-0047 [Tors äventyr] Vem är egentligen den gamla kvinnan Elle som besegrar Tor i brottning hos Utgårdaloke? → Ålderdomen
+* mytd-0049 [Tre former] Vad kallas den hinduiska treenigheten av skaparen, uppehållaren och förstöraren? → Trimurti
+* mytd-0159 [Tricksters] Vilket djurs skaparkraft hade siouxernas trickster Iktomi? → Spindelns
+* mytd-0196 [Tricksters] Vilken nordisk gud motsvarar delvis den västafrikanska sagofiguren Anansi? → Loke
+* mytd-0243 [Tricksters] Vilket djur är tricksterfiguren vanligen i berättelser från sydöstra Nordamerika? → En kanin eller hare
 myta-0148 [Trojanska hästen] Hur länge hade grekerna belägrat Troja när de kom på idén med trähästen? → Tio år
 myta-0149 [Trojanska hästen] Vad hette den grekiske spion som lurade trojanerna att ta in trähästen? → Sinon
 myta-0150 [Trojanska hästen] Vilken trojansk präst ville kasta sitt spjut mot trähästen för att avslöja grekerna? → Laokoon
@@ -516,15 +960,28 @@ myta-0136 [Trojanska kriget] Vilket djur ammade enligt myten den utsatte spädba
 myta-0139 [Trojanska kriget] Vem mördade kung Agamemnon när han kom hem från Troja? → Hans hustru Klytaimnestra
 myta-0153 [Trojanska kriget] Vad var Stentor, vars namn gett upphov till ordet stentorsröst? → Härold i trojanska kriget
 myta-0130 [Tvillingar] Vad kallas tvillingbröderna Kastor och Polydeukes med ett samlingsnamn? → Dioskurerna
+* mytd-0113 [Tvillinghjältar] Vad heter de två tvillinghjältarna i mayansk mytologi som besegrar underjordens herrar? → Hunahpu och Xbalanque
+* mytd-0114 [Tvillinghjältar] I vilket slags tävling möter mayafolkets tvillinghjältar underjordens herrar? → Bollspel
 mytb-0200 [Tyska sagor] Vem sluter Faust en pakt med i den tyska folksagan? → Djävulen
+* mytc-0142 [Tyska sägner] Varför hämnades råttfångaren på staden Hameln enligt sägnen? → Han vägrades betalning
+* mytc-0143 [Tyska sägner] Vilka barn kom tillbaka till Hameln enligt bröderna Grimms version av sägnen? → Ett blint och ett stumt barn
+* mytc-0144 [Tyska sägner] Vad gjorde älvan Lorelei uppe på klippan medan hon förtrollade sjöfararna? → Kammade sitt hår
+* mytc-0145 [Tyska sägner] I vilka berg håller bergsanden Rübezahl till i tysk folktro? → Riesengebirge
+* mytc-0154 [Tyska sägner] Vad hände med påvens stav tre dagar efter att han vägrat riddaren Tannhäuser förlåtelse? → Den slog ut i gröna knoppar
+* mytc-0184 [Tyska sägner] Råttfångaren från Hameln är en medeltida sägen och folksaga från vilket land? → Tyskland
+* mytd-0071 [Under havet] Vilka vaktar drakkungarnas kristallpalats i kinesisk mytologi? → Räksoldater och krabbgeneraler
 myta-0183 [Under jorden] Vilken flod i dödsriket var glömskans flod? → Lethe
 myta-0184 [Under jorden] Vad kallas platsen dit goda människor kom när de dog, enligt grekisk-romersk mytologi? → Elyseiska fälten
 myta-0185 [Under jorden] I vilken del av underjorden spärrades titanerna in? → Tartaros
+* mytc-0091 [Underjordiska] Vad hände enligt norrländsk folktro om man byggde sitt hus rakt på ett vitterstråk? → Vittra gick med boskapen genom huset
+* mytc-0107 [Underjordiska] Vad skulle man enligt folktron undvika att hälla på marken för att inte reta vättarna? → Hett vatten
 mytb-0194 [Ur Nya testamentet] För hur många silverpenningar förrådde Judas Jesus enligt Bibeln? → Trettio
 mytb-0221 [Ur Nya testamentet] Hur många apostlar, huvudlärjungar, kallade Jesus enligt evangelierna? → Tolv
 mytb-0223 [Ur Nya testamentet] I vilken stad föddes Jesus enligt Nya testamentet? → Betlehem
+* mytd-0207 [Ursprungslandet] Vad kallas maoriernas mytiska ursprungliga hemland? → Hawaiki
 myta-0073 [Urtidens gudar] Vilken gudinna var Moder jord i grekisk mytologi? → Gaia
 myta-0074 [Urtidens gudar] Vilken urtida gud var himlavalvets personifikation och far till titanerna? → Uranos
+* mytd-0010 [Vaka och sova] Hur länge måste Gilgamesh hålla sig vaken för att vinna evigt liv? → Sex dagar och sju nätter
 mytb-0021 [Valhall] Vilka kvinnliga väsen i Odens tjänst väljer ut vilka krigare som ska hämtas från slagfältet? → Valkyrior
 mytb-0022 [Valhall] Vad kallas de stupade hjältar som Oden tar emot i Valhall? → Enhärjar
 mytb-0023 [Valhall] Vad heter galten som slaktas varje dag och äts av krigarna i Valhall? → Särimner
@@ -533,19 +990,60 @@ mytb-0108 [Vampyrer] Vem hittade på att vampyrer inte syns i en spegel? → Bra
 mytb-0109 [Vampyrer] Vilken växt ska enligt populärkulturen stöta bort vampyrer? → Vitlök
 mytb-0106 [Varulvar] Vad är enligt en utbredd uppfattning varulvens förvandling knuten till? → Fullmånen
 mytb-0107 [Varulvar] Med vad kan en varulv enligt modern skönlitteratur bara dödas? → En silverkula
+* mytc-0129 [Varulvar] Vad kallas förvandlingen från människa till varg, med ett ord bildat av grekiska ord för varg och människa? → Lykantropi
+* mytc-0130 [Varulvar] Hur kunde man i en del trakter känna igen en varulv i vargskepnad? → Den linkade på tre ben
+* mytd-0138 [Vattenandar] Vilka två engelska ord har gett namn åt den afrikanska vattenanden Mami Wata? → Mother och water
+* mytd-0086 [Vattenvarelser] Vad har den japanska vattenvarelsen kappa på huvudet, som gör den svag om det töms? → En skål med vatten
+* mytd-0087 [Vattenvarelser] Vilken grönsak är kappan förtjust i enligt japansk folktro? → Gurka
+* mytc-0085 [Vattenväsen] Vilket djur översattes med ordet för näcken i fornnordisk litteratur? → Flodhäst
+* mytc-0086 [Vattenväsen] Vad gjorde man när man enligt ett gammalt talesätt ”slog näcken”? → Kastade en sten i vattnet utan stänk
+* mytc-0087 [Vattenväsen] Vad hände med bäckahästens rygg ju fler barn som klev upp på den? → Den blev längre
+* mytc-0088 [Vattenväsen] Vad kallas vattenhästen i skotsk folktro, som motsvarar den nordiska bäckahästen? → Kelpie
+* mytc-0224 [Vattenväsen] Vad krävde en fångad bäckahäst när den användes som arbetshäst, enligt folktron? → Varken mat eller vila
+* mytd-0106 [Vattnets gudinna] Vilken aztekisk gudinna härskade över allt vatten på jorden, som hav, sjöar och floder? → Chalchiuhtlicue
+* mytd-0032 [Vediska gudar] Vilken vedisk stormgud utgör förebilden för Shiva? → Rudra
 mytb-0059 [Vid Nilen] Vem dödade Osiris enligt egyptisk mytologi? → Set
 mytb-0066 [Vid Nilen] Vilken egyptisk gud härskar över de döda i myten om Osiris och Isis? → Osiris
 mytb-0208 [Vikingasagor] Vad kastades Ragnar Lodbrok i av kung Ella enligt sagan? → En ormgrop
+* mytc-0199 [Vikingasagor] Vad betyder tillnamnet Lodbrok, som Ragnar fick enligt sagorna? → Ludna byxor
+* mytc-0118 [Vilda jakten] Vilket väsen jagade den vilda jakten genom skogarna enligt svensk folktro? → Skogsrået
+* mytc-0119 [Vilda jakten] Vilken känd sång bygger på en amerikansk variant av sägnen om den vilda jakten? → Ghost Riders in the Sky
+* mytd-0099 [Vindens gud] Vad bär den japanske vindguden Fūjin på sina axlar? → En säck med vindar
+* mytd-0043 [Vindens son] Vilken indisk vindgud räknas som andlig far till Ramas apgud och hjälpare? → Vayu
+* mytd-0154 [Vinterns ande] Vilken årstid förknippas den ondskefulla anden wendigo ofta med i nordamerikansk folktro? → Vinter
+* mytd-0250 [Vinterns ande] Vad betyder namnet på den nordamerikanska ondskefulla anden wendigo? → Ondskan som förtär
 mytb-0036 [Visdomens källa] Vems avhuggna huvud rådfrågade Oden om fördolda ting? → Mimers
+* mytd-0047 [Vishnus avatarer] I vilken skepnad uppträder Vishnu som avataren Matsya? → En fisk
+* mytd-0048 [Vishnus avatarer] I vilken skepnad lurade Vishnu en kung att ge honom så mycket land som han kunde täcka med tre steg? → En dvärg
+* mytd-0053 [Vishnus avatarer] Vilken av Vishnus avatarer är den gestalt guden kommer att anta vid jordens undergång? → Kalki
+* mytd-0054 [Vishnus avatarer] Vilken av Vishnus avatarer är till hälften människa och till hälften lejon? → Narasimha
+* mytd-0147 [Vulkanernas gudinna] I vilken vulkan bodde eldgudinnan Pele enligt traditionen? → Kilauea
+* mytd-0021 [Väktare vid porten] Vad för slags huvud har det assyriska skyddsväsendet lamassu? → Ett människohuvud
+* mytd-0232 [Väktare vid porten] Var placerades de assyriska skyddsväsendena lamassu ofta under den assyriska perioden? → Vid palatsens ingångar
 mytb-0027 [Världens undergång] Av vad är dödsskeppet Nagelfar byggt enligt Snorre Sturlasson? → Döda mäns naglar
+* mytd-0190 [Världens åldrar] Hur många tidigare världar trodde aztekerna hade existerat före den nuvarande? → Fyra världar
 mytb-0198 [Världsreligioner] På vilket språk är Koranen uppenbarad enligt islam? → Arabiska
 mytb-0250 [Världsreligioner] Hur många uddar har davidsstjärnan? → Sex
 mytb-0251 [Världsreligioner] Vad kallas den judiska vilodagen? → Sabbat
+* mytd-0123 [Västafrika] I vilket land finns yorubareligionen främst, förutom i Benin? → Nigeria
+* mytd-0213 [Västafrikas tricksters] Vad kallas yorubafolkets gäckande ande Eshu hos andra folk i västra Afrika? → Legba
+* mytc-0050 [Walesiska seder] Vad är Mari Lwyd, som bärs runt i södra Wales vid jultid? → En hästskalle på en stång
 mytb-0024 [Yggdrasil] Vilket djur är Ratatosk, som kilar upp och ner längs Yggdrasils stam? → En ekorre
 mytb-0025 [Yggdrasil] Vad heter draken som gnager på världsträdets rötter? → Nidhögg
+* mytd-0129 [Yorubas gudar] Vem är den högste guden hos yorubafolket i Västafrika? → Olorun
+* mytd-0122 [Yorubas skapelse] Vilket djur sprätter enligt yorubafolkets skapelsemyt ut mylla så att nya landområden bildas? → En höna
 myta-0204 [Zeus förvandlingar] I vilken skepnad rövade Zeus bort den feniciska prinsessan Europa? → Som en tjur
 myta-0205 [Zeus förvandlingar] Ur vad kläcktes Helena och Polydeukes enligt myten om Leda och svanen? → Ett ägg
+* mytc-0137 [Älvor och feer] Vad orsakar i själva verket de ringar i gräset som i folktron kallas älvringar? → En svampart som växer i ring
+* mytc-0138 [Älvor och feer] Hur slutar det för Herr Olof i den medeltida balladen sedan han vägrat dansa med älvorna? → Han dör kort därefter
+* mytc-0139 [Älvor och feer] Vilket redskap kunde enligt folktron bota den som ”fått älvorna”? → En blåsbälg
+* mytd-0098 [Åskans gud] Vad spelar den japanske åskguden Raijin på för att skapa åskans dån? → Trummor
+* mytd-0124 [Åskans yxa] Vad bär yorubafolkets stormgud Shango i konsten? → En dubbelyxa
+* mytd-0226 [Åskfågeln] Hur skapar åskfågeln blixtar enligt algonkinska och irokesiska berättelser? → Genom att blinka med ögonen
+* mytd-0227 [Åskfågeln] Vilket havsdjur kämpar åskfågeln mot i berättelser från Nordamerikas stillahavskust? → En val
 myta-0067 [Ödets gudinnor] Vilken av de tre ödesgudinnorna klipper av människans livstråd? → Atropos
 mytb-0020 [Ödets makter] Vad kallas ödesgudinnorna Urd, Verdandi och Skuld? → Nornor
+* mytc-0206 [Ökenfäder] Vilket land kom eremiten och ökenfadern Antonius den store från? → Egypten
+* mytd-0210 [Ökenväsen] Ur vilken mytologi kommer ghoul, en varelse som håller till på gravplatser? → Arabisk
 vrl-0152 [Österländsk visdom] Vem betraktas enligt kinesisk tradition som taoismens grundare? → Lao Zi
 vrl-0153 [Österländsk visdom] Vilken text räknas tillsammans med Zhuang Zi som taoismens viktigaste tidiga skrift? → Daodejing

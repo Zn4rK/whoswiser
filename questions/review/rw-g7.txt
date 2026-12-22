@@ -1,219 +1,180 @@
-REWORD vrl-0110: Vilken poet var far till matematikern Ada Lovelace? | options: William Wordsworth / Percy Bysshe Shelley / Lord Byron / John Keats | correct: Lord Byron
-   GIVES AWAY vet-0132: Vilken brittisk matematiker på 1800-talet är känd för sitt arbete med Charles Babbages analytiska maskin? → Ada Lovelace
-   note: names Ada Lovelace, the answer of vet-0132
-REWORD vrl-0110: Vilken poet var far till matematikern Ada Lovelace? | options: William Wordsworth / Percy Bysshe Shelley / Lord Byron / John Keats | correct: Lord Byron
-   GIVES AWAY tekb-0046: Efter vilken person är programspråket Ada uppkallat? → Ada Lovelace
-   note: names Ada Lovelace, the answer of tekb-0046
-REWORD tekb-0142: Vilka två personer grundade Wikipedia 2001? | options: Jimmy Wales och Larry Sanger / Larry Sanger och Tim Berners-Lee / Jimmy Wales och Ward Cunningham / Larry Page och Sergey Brin | correct: Jimmy Wales och Larry Sanger
-   GIVES AWAY sam-0037: Vilket år lanserades uppslagsverket Wikipedia? → 2001
-   note: says 'grundade Wikipedia 2001', giving away the year
-REWORD tekb-0130: Vilket djur är operativsystemet Linux maskot Tux? | options: En pingvin / En sköldpadda / En räv / En uggla | correct: En pingvin
-   GIVES AWAY vet-0054: Vilket operativsystems kärna skapade finländaren Linus Torvalds 1991? → Linux
-   note: names Linux, the answer of vet-0054
-REWORD tekb-0053: Vad hette operativsystemet som Microsoft köpte och gjorde om till MS-DOS? | options: CP/M / Xenix / OS/2 / QDOS | correct: QDOS
-   GIVES AWAY sam-0124: Ovanpå vilket operativsystem kördes den första Windowsversionen från 1985? → MS-DOS
-   note: says Microsoft turned it into MS-DOS, the answer of sam-0124
-REWORD teka-0223: Var sitter ögat på en symaskinsnål, enligt den princip som Elias Howe använde? | options: Mitt på nålen / Vid spetsen / Längst upp som på en synål / Nålen har inget öga | correct: Vid spetsen
-   GIVES AWAY teka-0035: Vilken uppfinnare tillägnades Beatles-filmen Help! som den som 1846 uppfann symaskinen? → Elias Howe
-   note: names Elias Howe, the answer of teka-0035
-REWORD teka-0068: Vem fick patent på den kopieringsteknik som företaget Xerox byggde sina kopiatorer på? | options: Chester Carlson / Edwin Land / George Eastman / Thomas Edison | correct: Chester Carlson
-   GIVES AWAY teka-0183: Vilket företagsnamn används på engelska som ett vardagsord för en fotokopia? → Xerox
-   note: mentions Xerox, the answer of teka-0183
-REWORD tekb-0216: Vilken mobilstandard gjorde sms möjligt och införde SIM-kortet? | options: Bluetooth / NMT / DECT / GSM | correct: GSM
-   GIVES AWAY tekb-0175: Vad kallas det lilla kort som sätts i en mobiltelefon för att koppla upp den mot mobilnätet? → SIM-kort
-   note: says GSM introduced the SIM card, the answer of tekb-0175
-REWORD teka-0180: Vad fick Alfred Nobel svenskt patent på 1864, tre år före dynamiten? | options: Säkerhetständstickan / Spränggelatinet / Ballistiten / Tändhatten | correct: Tändhatten
+REWORD spoc-0183: Vid vilka olympiska spel vann norskan Sonja Henie guld i konståkning? | options: 1928, 1932 och 1936 / 1932, 1936 och 1948 / 1924, 1928 och 1932 / 1920, 1924 och 1928 | correct: 1928, 1932 och 1936
+   GIVES AWAY spo-0106: Vilken norsk konståkerska tävlade i vinter-OS 1924 som elvaåring? → Sonja Henie
+   note: Kallar Sonja Henie norsk konståkerska.
+REWORD spod-0226: Vad symboliserar de fem olympiska ringarna? | options: Världsdelarna / Fingrarna på en hand / Grundarländerna / De fem första grenarna | correct: Världsdelarna
+   GIVES AWAY var-0003: Hur många ringar finns det i den olympiska symbolen? → Fem
+   note: Säger att de olympiska ringarna är fem.
+REWORD spoc-0213: Vilken svensk målvakt vann Vezina Trophy säsongen 2011–12? | options: Tommy Salo / Robin Lehner / Jonas Gustavsson / Henrik Lundqvist | correct: Henrik Lundqvist
+   GIVES AWAY spoa-0096: Vilken spelare i NHL belönas med Vézina Trophy? → Ligans bästa målvakt
+   note: Säger att en målvakt vann Vezina Trophy.
+REWORD spob-0229: Vem får enligt reglerna plocka upp en tappad stafettpinne i friidrott? | options: Löparen som tappade den / Nästa löpare i laget / Vilken lagmedlem som helst / En funktionär | correct: Löparen som tappade den
+   GIVES AWAY spod-0172: Vad måste löparna föra med sig runt banan i en stafett? → En pinne
+   note: Nämner stafettpinnen.
+REWORD spoc-0016: Vilket land besegrades av Sverige med 4–0 i bronsmatchen vid fotbolls-VM 1994? | options: Rumänien / Bulgarien / Italien / Nederländerna | correct: Bulgarien
+   GIVES AWAY var-0041: Hur långt nådde Sverige i fotbolls-VM i USA 1994? → Tredjeplats
+   note: Säger att Sverige vann bronsmatchen i VM 1994.
+REWORD spoc-0128: Hur många världsrekord slog Gunder Hägg under de så kallade 80 dagarna sommaren 1942? | options: Fem / Sju / Tio / Tolv | correct: Tio
+   GIVES AWAY spo-0193: Vilken svensk hade världsrekordet på en engelsk mil före Bannisters drömmil 1954? → Gunder Hägg
+   note: Visar att Gunder Hägg slog många världsrekord.
+REWORD spod-0104: Vad är Karsten Solheim, som gett namn åt damgolfens Solheim Cup, känd för att ha designat? | options: Golfbollar / Golfbanor / Golfklubbor / Golfskor | correct: Golfklubbor
+   GIVES AWAY spob-0430: Vad heter damernas motsvarighet till golfens Ryder Cup? → Solheim Cup
+   note: Säger att Solheim Cup är damgolfens tävling.
+REWORD sprc-0129: Vilka språk använder fortfarande stavningar med hv- och -dt, som svenskan slopade 1906? | options: Isländska och färöiska / Norska och danska / Finska och estniska / Tyska och nederländska | correct: Norska och danska
+   GIVES AWAY sprc-0126: Vilken bokstavskombination ersattes av t eller tt i stavningsreformen 1906, som när godt blev gott? → dt
+   note: nämner stavningen -dt som slopades 1906
+REWORD sprc-0046: Vilken stilfigur, där ord utelämnas för att de förstås ändå, beskrivs som pleonasmens motsats? | options: Anafor / Zeugma / Hyperbol / Ellips | correct: Ellips
+   GIVES AWAY sprc-0045: Vad kallas ord som kan strykas utan att innebörden ändras, som i ”känd sedan tidigare”? → Pleonasm
+   note: nämner pleonasm som motsats till att utelämna ord
+REWORD sprc-0056: Efter vilken grekisk bokstav har stilfiguren kiasm fått sitt namn? | options: Kappa / Psi / Chi / Sigma | correct: Chi
+   GIVES AWAY sprc-0055: Vilken stilfigur har spegelformen A B B A, som i ”fråga inte vad ditt land kan göra för dig”? → Kiasm
+   note: nämner kiasm
+REWORD sprc-0108: Vad kallas teleskopord vanligen på engelska? | options: Spoonerism / Portmanteau / Malapropism / Backronym | correct: Portmanteau
+   GIVES AWAY sprc-0107: Vad kallas ett ord som bildats av början av ett ord och slutet av ett annat, som flextid? → Teleskopord
+   note: nämner teleskopord
+REWORD sprc-0093: Vad kallas ett pangram där ingen bokstav förekommer mer än en gång? | options: Äkta pangram / Rent pangram / Dubbelt pangram / Perfekt pangram | correct: Perfekt pangram
+   GIVES AWAY sprc-0092: Vad kallas en mening som innehåller alfabetets alla bokstäver? → Pangram
+   note: nämner pangram med förklaring
+REWORD sprc-0086: I vilken kromosom finns åtta långa palindromer som är nästan likadana framlänges och baklänges? | options: Y-kromosomen / X-kromosomen / Kromosom 1 / Kromosom 21 | correct: Y-kromosomen
+   GIVES AWAY spr-0101: Vad kallas ett ord som är likadant när man läser det baklänges, som kajak? → Palindrom
+   note: förklarar palindrom som lika framlänges och baklänges
+REWORD sprc-0177: Vilket urnordiskt ljuddrag, som i stain för sten, är karakteristiskt för gutamålet? | options: Tjockt l / Skorrande r / Långa konsonanter / Diftonger | correct: Diftonger
+   GIVES AWAY sprc-0176: Vilken nordisk varietet talas i olika varianter på Gotland och Fårö? → Gutamål
+   note: nämner gutamål
+REWORD tekc-0056: Vad brukar falla ner i änden av en propp när säkringen har löst ut? | options: En liten färgad bricka / En liten fjäder / En glaskula / Ett metallstift | correct: En liten färgad bricka
+   GIVES AWAY tekc-0171: Vad kallas en smältsäkring av porslin i bostadens elcentral i dagligt tal? → Propp
+   note: says propp is what sits in the fuse when it trips
+REWORD tekc-0067: Från vilket land kom företaget Tungsram, som först marknadsförde lampor med volframtråd 1905? | options: Sverige / Nederländerna / Österrike / Ungern | correct: Ungern
+   GIVES AWAY teka-0043: Vilken metall är vanligast i glödtråden i en glödlampa? → Volfram
+   note: states lamps use tungsten filament
+REWORD tekc-0124: Vilka bakterier vill man förhindra genom att hålla varmvattenberedaren på omkring 60 grader? | options: Salmonellabakterier / Legionellabakterier / Kolibakterier / Stafylokocker | correct: Legionellabakterier
+   GIVES AWAY tekc-0245: Vad kallas apparaten som värmer vattnet till dusch och bad i ett hus, ibland förkortad VVB? → Varmvattenberedare
+   note: names varmvattenberedaren
+REWORD tekc-0015: Hur många seriekopplade celler finns i ett vanligt 12-voltsbilbatteri av blytyp? | options: Tre / Sex / Fyra / Åtta | correct: Sex
+   GIVES AWAY tekc-0227: Vilken sorts batteri är vanligast som startbatteri i bilar med förbränningsmotor? → Blybatteri
+   note: states car battery is of lead type
+REWORD tekc-0010: Vad kom Gideon Sundbäck på som gjorde blixtlåsen mycket enklare att tillverka? | options: Att gjuta häktorna i plast / Att ge löparen två dragflikar / Att ersätta häktorna med spiralfjädrar / Att stansa ut häktorna och klämma fast dem på tygband | correct: Att stansa ut häktorna och klämma fast dem på tygband
+   GIVES AWAY var-0127: Vilken vardagsuppfinning utvecklade svenskamerikanen Gideon Sundbäck? → Blixtlåset
+   note: names Sundback and blixtlås together
+REWORD tekc-0221: Vad kan regnvattnet från en hängränna ledas ned längs, i stället för ett stuprör? | options: En lodrätt upphängd kätting / Ett rep av hampa / En trälist / En plastfolie | correct: En lodrätt upphängd kätting
+   GIVES AWAY tekc-0220: Vad kallas rännan vid takfoten som samlar upp regnvattnet? → Hängränna
+   note: names hängränna
+REWORD tekd-0213: Vilka sjukdomar plågade särskilt arbetarna vid bygget av Panamakanalen? | options: Malaria och gula febern / Pest och smittkoppor / Kolera och tyfus / Mässling och difteri | correct: Malaria och gula febern
+   GIVES AWAY tekd-0028: Vilket kanalbygge ledde Ferdinand de Lesseps från 1879, ett projekt som gick i konkurs? → Panamakanalen
+   note: names Panamakanalen
+REWORD tekd-0058: Vilket ämne suger upp nitroglycerinet i Alfred Nobels ursprungliga dynamit? | options: Kiselgur / Talk / Lera / Krita | correct: Kiselgur
    GIVES AWAY var-0051: Vilket sprängämne uppfann Alfred Nobel på 1860-talet? → Dynamit
-   note: mentions dynamite, the answer of var-0051
-REWORD teka-0139: Vilket verktyg uppfann Johan Petter Johansson år 1888? | options: Blåslampan / Rörtången / Bågfilen / Polygriptången | correct: Rörtången
-   GIVES AWAY var-0126: Vilken svensk fick 1892 patent på den skiftnyckel som används än i dag? → Johan Petter Johansson
-   note: names Johan Petter Johansson, the answer of var-0126
-REWORD var-0028: Vilken av dessa uppfinningar gjorde nobelpristagaren Gustaf Dalén? | options: Kylskåpet / Solventilen / Kullagret / Skiftnyckeln | correct: Solventilen
-   GIVES AWAY teka-0112: Vilken nobelpristagare uppfann den värmelagrande AGA-spisen, som kom ut på marknaden 1929? → Gustaf Dalén
-   note: names Gustaf Dalén, the answer of teka-0112
-REWORD tekb-0152: Vilket yrke hade Alexander Graham Bell vid sidan av sina uppfinningar? | options: Urmakare / Läkare / Präst / Dövlärare | correct: Dövlärare
-   GIVES AWAY var-0076: Vem fick 1876 patent på den första praktiskt användbara telefonen? → Alexander Graham Bell
-   note: names Alexander Graham Bell, the answer of var-0076
-REWORD teka-0169: Hur många patent tog Thomas Edison i USA under sin livstid? | options: 93 / 309 / 1 093 / 10 093 | correct: 1 093
-   GIVES AWAY vrl-0113: Vilken uppfinnare kallades Trollkarlen från Menlo Park? → Thomas Edison
-   note: names Thomas Edison, the answer of vrl-0113
-REWORD vet-0131: Vilken apparat, en föregångare till grammofonen, uppfann Thomas Edison? | options: Telefonen / Fonografen / Radion / Kinematografen | correct: Fonografen
-   GIVES AWAY vrl-0113: Vilken uppfinnare kallades Trollkarlen från Menlo Park? → Thomas Edison
-   note: names Thomas Edison, the answer of vrl-0113
-REWORD teka-0116: Vilken amerikansk statsman lät göra de första bifokala glasögonen, så kallade Franklinglas? | options: Benjamin Franklin / Thomas Jefferson / George Washington / John Adams | correct: Benjamin Franklin
-   GIVES AWAY vet-0133: Vem konstruerade den första åskledaren år 1752? → Benjamin Franklin
-   note: 'Franklinglas' gives away Benjamin Franklin, the answer of vet-0133
-REWORD tekb-0145: Vad kallas den teoretiska beräkningsmodell som Alan Turing beskrev 1936? | options: Differensmaskin / Enigmamaskin / Turingmaskin / Analytisk maskin | correct: Turingmaskin
+   note: names Nobel's dynamit
+REWORD tekd-0103: Vad heter filosofen John Searles tankeexperiment från 1980 som kritiserar Turingtestet? | options: Spårvagnsproblemet / Hjärnan i tanken / Marys rum / Det kinesiska rummet | correct: Det kinesiska rummet
    GIVES AWAY tekb-0003: Vem utformade 1950 ett berömt test för att avgöra om en maskin kan anses tänka? → Alan Turing
-   note: 'Turingmaskin' gives away Alan Turing, the answer of tekb-0003
-REWORD tekb-0176: Vilket år tog man på Newfoundland emot Marconis första radiosignaler över Atlanten? | options: 1920 / 1912 / 1901 / 1895 | correct: 1901
-   GIVES AWAY sam-0045: Vilken italiensk radiopionjär fick Nobelpriset i fysik 1909? → Guglielmo Marconi
-   note: names Marconi, the answer of sam-0045
-REWORD teka-0062: Hur många rader per blad har den version av Gutenbergs bibel som man vanligen menar? | options: 42 / 24 / 52 / 64 | correct: 42
-   GIVES AWAY var-0175: Vem fulländade på 1450-talet konsten att trycka böcker med lösa typer? → Johannes Gutenberg
-   note: names Gutenberg, the answer of var-0175
-REWORD teka-0247: I vilken stad grundade Victor Hasselblad sitt kameraföretag år 1948? | options: Göteborg / Stockholm / Malmö / Jönköping | correct: Göteborg
-   GIVES AWAY teka-0054: Vilket kameramärke valde Nasa 1962 som officiell rymdkamera, och blev det första på månen? → Hasselblad
-   note: names Hasselblad, the answer of teka-0054
-REWORD teka-0088: Vem upptäckte teflon av misstag år 1938? | options: Wallace Carothers / Leo Baekeland / Stephanie Kwolek / Roy Plunkett | correct: Roy Plunkett
-   GIVES AWAY teka-0089: Vilket ämne har tillsammans med aluminium gett namn åt köksvarumärket Tefal? → Teflon
-   note: names Teflon, the answer of teka-0089
-REWORD teka-0133: Ungefär vilken temperatur når innehållet i en modern tryckkokare för hemmabruk? | options: 100 grader / 150 grader / 200 grader / 120 grader | correct: 120 grader
-   GIVES AWAY teka-0016: Vilket köksredskap uppfann den franske fysikern Denis Papin på 1600-talet? → Tryckkokaren
-   note: says tryckkokare, the answer of teka-0016
-REWORD teka-0009: Från vilket århundrade finns de första säkra beläggen för att timglas användes? | options: 1000-talet / 1500-talet / 1700-talet / 1300-talet | correct: 1300-talet
-   GIVES AWAY teka-0197: Vad är sandur ett annat ord för? → Timglas
-   note: says timglas, the answer of teka-0197
-REWORD teka-0214: Vad har de flesta hissar för att motorn inte ska behöva lyfta så tungt? | options: En fjäder / En motvikt / Ett svänghjul / En propeller | correct: En motvikt
-   GIVES AWAY teka-0096: Vilken maskin gjorde Elisha Otis säker med en uppfinning som visades på världsutställningen 1853? → Hissen
-   note: says hissar, the answer of teka-0096
-REWORD tvsa-0065: Vem spelar kemiläraren Walter White i Breaking Bad? | options: Jon Hamm / Aaron Paul / Bryan Cranston / Bob Odenkirk | correct: Bryan Cranston
-   GIVES AWAY fil-0095: Vilket ämne undervisar Walter White i, i tv-serien Breaking Bad? → Kemi
-   note: Says 'kemiläraren' (chemistry teacher), giving away the answer Kemi.
-REWORD tvsa-0250: Vilken drog börjar kemiläraren Walter White tillverka i Breaking Bad? | options: Ecstasy / Metamfetamin / Kokain / Heroin | correct: Metamfetamin
-   GIVES AWAY fil-0095: Vilket ämne undervisar Walter White i, i tv-serien Breaking Bad? → Kemi
-   note: Says 'kemiläraren Walter White', giving away the answer Kemi.
-REWORD tvsa-0011: Vad heter mannen som arbetar på kaféet Central Perk i Vänner? | options: Tag / Eddie / Barry / Gunther | correct: Gunther
+   note: names Turingtestet
+REWORD tvsd-0242: Vad heter Ture Knyckertz lillasyster, som redan är en mästertjuv, i SVT:s julkalender 2021? | options: Kriminellen / Tjuvan / Snattran / Lilla Fingerlång | correct: Kriminellen
+   GIVES AWAY tvsd-0211: Vad är familjen Knyckertz i SVT:s julkalender från 2021? → Tjuvar
+   note: Mästertjuv avslöjar att familjen Knyckertz är tjuvar
+REWORD tvsc-0136: Vem spelar popstjärnan Hannah Montana i Disney Channels tv-serie? | options: Miley Cyrus / Demi Lovato / Selena Gomez / Hilary Duff | correct: Miley Cyrus
+   GIVES AWAY tvsc-0246: På vilken tv-kanal sändes tv-serien Hannah Montana? → Disney Channel
+   note: Texten säger Disney Channels tv-serie
+REWORD tvsd-0113: Vad heter skurken som ställer till det för invånarna i isländska LazyTown? | options: Ziggy / Sportacus / Stingy / Robbie Rutten | correct: Robbie Rutten
+   GIVES AWAY tvsb-0138: Från vilket land kommer barnprogrammet LazyTown med hjälten Sportacus? → Island
+   note: Texten säger isländska LazyTown
+REWORD tvsd-0219: Vilken isländsk entreprenör och idrottsman skapade barnprogrammet LazyTown? | options: Jón Gnarr / Ólafur Darri Ólafsson / Magnús Scheving / Baltasar Kormákur | correct: Magnús Scheving
+   GIVES AWAY tvsb-0138: Från vilket land kommer barnprogrammet LazyTown med hjälten Sportacus? → Island
+   note: Texten säger isländsk skapare av LazyTown
+REWORD tvsb-0030: Under vilket namn sänds BBC:s dansformat Strictly Come Dancing i USA? | options: Dancing on Ice / Dancing with the Stars / Dance Moms / So You Think You Can Dance | correct: Dancing with the Stars
+   GIVES AWAY tvsd-0090: Vilket brittiskt format är TV4:s Let's Dance en svensk anpassning av? → Strictly Come Dancing
+   note: Texten säger BBC:s dansformat Strictly Come Dancing
+REWORD tvsd-0245: Vad betyder namnet på nyhetsprogrammet Ođđasat? | options: Norrsken / Nyheter / Fjället / Vinter | correct: Nyheter
+   GIVES AWAY tvsd-0169: På vilket språk sänds nyhetsprogrammet Ođđasat? → Samiska
+   note: Båda texterna säger nyhetsprogrammet; tvsd-0245 avslöjar även sitt eget svar
+REWORD tvsd-0224: Vilket år började SVT:s barnkanal, i dag SVT Barn, att sända? | options: 2002 / 2008 / 2012 / 1995 | correct: 2002
+   GIVES AWAY tvsd-0159: Vad hette SVT Barn före namnbytet 2019? → Barnkanalen
+   note: Texten säger SVT:s barnkanal
+REWORD tvsd-0234: Vad hette inslaget i Myror i brallan där tittarna fick gissa vilket djur som lämnat sin avföring? | options: Vems är bajset? / Bajsdetektiven / Gissa bajset / Spårjakten | correct: Gissa bajset
+   GIVES AWAY tvsd-0124: Vad handlade SVT:s barnprogram Myror i brallan om? → Djur och natur
+   note: Texten visar att Myror i brallan handlade om djur
+REWORD tvsc-0110: Vem spelade den intriganta Alexis i Dynastin (Dynasty)? | options: Stephanie Beacham / Linda Evans / Larry Hagman / Joan Collins | correct: Joan Collins
+   GIVES AWAY tvsa-0083: Vad heter Blake Carringtons intriganta ex-fru i Dynastin (Dynasty)? → Alexis
+   note: Texten säger intriganta Alexis i Dynastin
+REWORD tvsc-0206: Vem spelade den allra första Doktorn i Doctor Who 1963? | options: Jon Pertwee / Peter Cushing / Patrick Troughton / William Hartnell | correct: William Hartnell
+   GIVES AWAY tvsa-0154: Vilket år startade den brittiska science fiction-serien Doctor Who? → 1963
+   note: Texten ger startåret 1963
+REWORD tvsc-0194: Vilket instrument spelar Phoebe Buffay på Central Perk i Vänner? | options: Ukulele / Gitarr / Piano / Fiol | correct: Gitarr
    GIVES AWAY fil-0022: Vad heter kaféet där vännerna ofta träffas i tv-serien Vänner? → Central Perk
-   note: Names the café Central Perk, which is the answer to fil-0022.
-REWORD tvsa-0157: Vilken ras av cyborg-mutanter utkämpade Tidskriget mot tidsherrarna i Doctor Who? | options: Cylons / Borg / Daleks / Klingons | correct: Daleks
-   GIVES AWAY fil-0100: Vad för slags varelse är Doktorn i Doctor Who? → En tidsherre
-   note: Mentions 'tidsherrarna', giving away that the Doctor is a Time Lord.
-REWORD fil-0143: Vem är svensk berättarröst i Kalle Anka och hans vänner önskar god jul sedan starten 1960? | options: Bengt Feldreich / Arne Weise / Bengt Grafström / Lennart Hyland | correct: Bengt Feldreich
-   GIVES AWAY noj-0017: Sedan vilket år visar SVT Kalle Anka och hans vänner önskar God Jul varje julafton? → 1960
-   note: Says 'sedan starten 1960', giving away the answer 1960.
-REWORD tvsb-0060: Vilken affärsman grundade 1980 nyhetskanalen CNN tillsammans med Reese Schonfeld? | options: Rupert Murdoch / Roger Ailes / Michael Bloomberg / Ted Turner | correct: Ted Turner
-   GIVES AWAY tvsb-0061: Vilken kanal introducerade konceptet med nyhetssändningar dygnet runt, med start 1980? → CNN
-   note: Names CNN and the 1980 start, giving away the answer CNN.
-REWORD tvsb-0199: Vem av dessa var domare i första säsongen av Sveriges mästerkock 2011? | options: Tina Nordström / Ernst Kirchsteiger / Carl Jan Granqvist / Leif Mannerström | correct: Leif Mannerström
-   GIVES AWAY tvsb-0032: Vad heter den svenska versionen av matlagningstävlingen Masterchef? → Sveriges mästerkock
-   note: Names 'Sveriges mästerkock', the answer to tvsb-0032.
-REWORD tvsa-0049: Vad heter familjen Addams butler? | options: Jeeves / Alfred / Igor / Lurch | correct: Lurch
-   GIVES AWAY tvsa-0249: Vilken familj tillhör titelfiguren i Netflix-serien Wednesday? → Familjen Addams
-   note: Says 'familjen Addams', the answer to tvsa-0249.
-REWORD tvsa-0201: Vem spelar mediemogulen Logan Roy i HBO-serien Succession? | options: Brian Cox / Charles Dance / Ian McShane / Anthony Hopkins | correct: Brian Cox
-   GIVES AWAY tvsa-0230: Vilket slags imperium leder familjen Roy i HBO-serien Succession? → Ett medieimperium
-   note: Calls Logan Roy 'mediemogulen', giving away the media empire answer.
-REWORD tvsb-0176: Vad hette fartyget i SVT:s såpopera Rederiet? | options: M/S Viking / M/S Saga / M/S Birka / M/S Freja | correct: M/S Freja
-   GIVES AWAY tvsb-0177: Vilken svensk såpopera utspelade sig delvis ombord på en Östersjöfärja 1992–2002? → Rederiet
-   note: Names Rederiet, the answer to tvsb-0177.
-REWORD tvsb-0084: Vilken sång sjunger Benjamin Syrsa i slutscenen av Kalle Anka och hans vänner önskar God Jul? | options: Nu tändas tusen juleljus / Hej tomtegubbar / Ser du stjärnan i det blå? / Bjällerklang | correct: Ser du stjärnan i det blå?
-   GIVES AWAY tvsb-0082: Vilken Disneyfigur leder programmet Kalle Anka och hans vänner önskar God Jul? → Benjamin Syrsa
-   note: Names Benjamin Syrsa, the answer to tvsb-0082.
-REWORD tvsb-0074: Vilken statsminister berättade värmlandshistorier i Hylands hörna? | options: Olof Palme / Thorbjörn Fälldin / Tage Erlander / Per Albin Hansson | correct: Tage Erlander
-   GIVES AWAY tvsb-0073: I vilket tv-program gjorde Per Oscarsson en striptease som utlöste en kraftig tittarstorm? → Hylands hörna
-   note: Names Hylands hörna, the answer to tvsb-0073.
-REWORD varb-0250: Vilket år grundades FN:s barnfond Unicef? | options: 1959 / 1965 / 1945 / 1946 | correct: 1946
-   GIVES AWAY sam-0019: Vad heter FN-organet Unicef på svenska? → FN:s barnfond
-   note: Wording says 'FN:s barnfond Unicef', giving away that Unicef's Swedish name is FN:s barnfond.
-REWORD varb-0091: I vilken stad har Unesco sitt säte? | options: Wien / Rom / Genève / Paris | correct: Paris
-   GIVES AWAY sam-0129: Vilken FN-organisation för listan över världsarv? → Unesco
-   note: Names Unesco, giving away the answer to which UN body keeps the World Heritage list.
-REWORD sam-0011: I vilken stad har Världshälsoorganisationen WHO sitt huvudkontor? | options: New York / Wien / Genève / Haag | correct: Genève
-   GIVES AWAY varb-0214: Vilken FN-organisation har som syfte att alla människor ska uppnå så god hälsa som möjligt? → WHO
-   note: Names WHO, giving away the answer to the UN health organisation question.
-REWORD varb-0246: I vilken stad har FN:s flyktingkommissariat UNHCR sitt säte? | options: Wien / Bryssel / New York / Genève | correct: Genève
-   GIVES AWAY varb-0095: Vilken FN-organisation har fått Nobels fredspris två gånger, 1954 och 1981? → FN:s flyktingkommissariat
-   note: Names UNHCR / FN:s flyktingkommissariat, giving away the answer to the Nobel question.
-REWORD sam-0024: Vilket emblem antogs 2006 som ett neutralt alternativ till röda korset och röda halvmånen? | options: Röda stjärnan / Röda kristallen / Röda lejonet och solen / Röda cirkeln | correct: Röda kristallen
-   GIVES AWAY sam-0125: Vilket emblem används av många hjälporganisationer i länder där de flesta är muslimer? → Röda halvmånen
-   note: Mentions 'röda halvmånen', giving away that answer.
-REWORD vara-0078: Vilket djur red Jesus på vid intåget i Jerusalem, som minns på palmsöndagen? | options: En häst / En kamel / En åsna / En mula | correct: En åsna
-   GIVES AWAY vara-0252: Vilken söndag inleder stilla veckan före påsk? → Palmsöndagen
-   note: Mentions palmsöndagen, giving away the answer.
-REWORD vara-0081: Vad tecknar prästen på deltagarnas pannor under askonsdagens mässa? | options: Ett hjärta av olja / En fisk av salt / Ett kors av aska / En cirkel av vatten | correct: Ett kors av aska
-   GIVES AWAY vara-0250: Vilken dag är den första dagen i fastetiden före påsk? → Askonsdagen
-   note: Mentions askonsdagen, giving away the answer.
-REWORD vara-0003: Vilket varuhus lät 1939 skapa sagan om renen Rudolf med röda mulen? | options: Macy's / Montgomery Ward / Sears / Woolworth | correct: Montgomery Ward
-   GIVES AWAY vara-0205: Vad heter jultomtens ren med röd mule? → Rudolf
-   note: Mentions 'renen Rudolf', giving away the answer.
-REWORD vara-0008: Från vilket land anländer Sinterklaas med ångbåt till Nederländerna varje november? | options: Turkiet / Italien / Spanien / Belgien | correct: Spanien
-   GIVES AWAY vara-0032: Vilket nederländskt namn är det amerikanska Santa Claus baserat på? → Sinterklaas
-   note: Mentions Sinterklaas, giving away the answer.
-REWORD vara-0211: Vilken kappsegling startar i Australien på boxing day? | options: Sydney–Hobart / America's Cup / Volvo Ocean Race / Fastnet Race | correct: Sydney–Hobart
-   GIVES AWAY vara-0014: Vad kallas annandag jul i Storbritannien? → Boxing Day
-   note: Mentions Boxing Day, giving away the answer.
-REWORD vara-0055: Vilken siffra bör helst ingå i nyårspengen som kinesiska barn får i ett rött kuvert? | options: 4 / 7 / 8 / 9 | correct: 8
-   GIVES AWAY vara-0056: Vilken färg har kuvertet som kinesiska barn får sina nyårspengar i? → Rött
-   note: Mentions the red envelope, giving away the answer 'Rött'.
-REWORD vara-0051: Vilken sång förknippas starkt med det skotska nyårsfirandet Hogmanay? | options: Auld Lang Syne / Scotland the Brave / Loch Lomond / Flower of Scotland | correct: Auld Lang Syne
-   GIVES AWAY vara-0050: Vad heter Skottlands firande av nyårsafton? → Hogmanay
-   note: Mentions Hogmanay, giving away the answer.
-REWORD vara-0154: Vilken leksak hör traditionellt till chanukka? | options: En jojo / En snurra / En drake / En skallra | correct: En snurra
-   GIVES AWAY vrl-0098: Vilken judisk högtid varar i åtta dagar, med ett nytt ljus tänt varje kväll? → Chanukka
-   note: Mentions chanukka, giving away the answer.
-REWORD vara-0152: Vad doppar man äpple i under judiska nyåret, rosh ha-shana? | options: Salt / Vin / Honung / Olivolja | correct: Honung
-   GIVES AWAY vrl-0099: Vad heter den högtid då judar firar nyår? → Rosh ha-Shanah
-   note: Mentions rosh ha-shana, giving away the answer.
-REWORD vara-0138: Vilken högtid avslutar den muslimska fastemånaden ramadan? | options: Id al-adha / Mawlid / Id al-fitr / Ashura | correct: Id al-fitr
-   GIVES AWAY vrl-0085: Under vilken månad i det islamiska året fastar muslimer? → Ramadan
-   note: Mentions ramadan, giving away the answer.
-REWORD vrl-0084: Vad kallas pilgrimsfärden till Mecka, som varje frisk vuxen muslim som har råd bör göra? | options: Zakat / Hajj / Salat / Sawm | correct: Hajj
-   GIVES AWAY vrl-0081: Mot vilken stad vänder sig muslimer när de ber? → Mecka
-   note: Mentions Mecka, giving away the answer.
-REWORD vara-0173: I vilken stad sägs namnet Black Friday ha uppstått, om trafiken dagen efter thanksgiving? | options: New York / Philadelphia / Chicago / Boston | correct: Philadelphia
-   GIVES AWAY vara-0253: Vad kallas dagen efter thanksgiving i USA, känd för sina reor? → Black Friday
-   note: Mentions Black Friday, giving away the answer.
-REWORD vara-0085: Vilket år återuppstod karnevalen i Venedig efter nästan två sekler? | options: 1979 / 1848 / 1922 / 1956 | correct: 1979
-   GIVES AWAY vara-0196: Vilken italiensk stads karneval är berömd för sina masker? → Venedig
-   note: Mentions Venedig's carnival, giving away the answer.
-REWORD vara-0125: Vad dricker många finländare traditionellt till valborg, vappen? | options: Glögg / Punsch / Kvass / Mjöd | correct: Mjöd
-   GIVES AWAY var-0141: Vad kallas valborgsmässoafton på finlandssvenska? → Vappen
-   note: Mentions 'vappen', giving away the answer.
-REWORD vara-0045: Vilket år flyttades alla helgons dag i Sverige till en lördag? | options: 1772 / 1901 / 1953 / 1972 | correct: 1953
-   GIVES AWAY var-0168: Vilken veckodag infaller alla helgons dag i Sverige? → Lördag
-   note: Says it was moved to a Saturday, giving away the answer 'Lördag'.
-REWORD varb-0070: I vilket europeiskt land är varningsmärkena inte triangelformade med röd ram? | options: Irland / Portugal / Island / Malta | correct: Irland
-   GIVES AWAY varb-0171: Vilken form har varningsmärken i nästan hela Europa? → Triangel
-   note: Says warning signs are not triangular, giving away 'Triangel'.
-REWORD varb-0129: Vilket nödnummer hade Sverige innan 112 infördes 1996? | options: 110 / 90 000 / 99 999 / 000 | correct: 90 000
-   GIVES AWAY var-0157: Vilket nödnummer används i hela EU? → 112
-   note: Mentions 112, giving away the answer.
-REWORD varb-0147: Hur många ledamöter har Schweiz regering, förbundsrådet? | options: Fem / Tolv / Sju / Nio | correct: Sju
-   GIVES AWAY varb-0243: I vilket land består förbundsförsamlingen av Nationalrådet och Ständerrådet? → Schweiz
-   note: Mentions Schweiz, giving away the answer.
-REWORD varb-0178: Vilken byggnad i Genève, tidigare Nationernas förbunds högkvarter, tog FN över 1946? | options: Palais de l'Europe / Fredspalatset / Wilsonpalatset / Nationernas palats | correct: Nationernas palats
-   GIVES AWAY varb-0086: Vilken organisation var FN:s föregångare mellan 1920 och 1946? → Nationernas förbund
-   note: Mentions Nationernas förbund, giving away the answer.
-REWORD veta-0075: Vilken fysiker förutsade positronens existens år 1928? | options: Paul Dirac / Ernest Rutherford / James Chadwick / Carl Anderson | correct: Paul Dirac
-   GIVES AWAY veta-0074: Vilken partikel är elektronens antipartikel? → Positronen
-   note: Names the positron, which is the answer to the antiparticle question
-REWORD veta-0108: I vilket naturfenomen förekommer plasma naturligt på jorden? | options: Regnbågar / Dimma / Blixtar / Hagel | correct: Blixtar
-   GIVES AWAY veta-0107: Vilket aggregationstillstånd är det vanligaste hos den synliga materien i universum? → Plasma
-   note: Names plasma, which is the answer to the most-common-state question
-REWORD veta-0008: Hävstången räknas som en av hur många klassiska enkla maskiner? | options: Sju / Fem / Tio / Tre | correct: Fem
-   GIVES AWAY veta-0007: Vilken enkel maskin syftade Arkimedes på med orden ”Ge mig en fast punkt och jag skall rubba jorden”? → Hävstången
-   note: Names the lever (Hävstången), the answer to the Archimedes quote question
-REWORD veta-0250: Minst hur långt bort måste en reflekterande yta vara för att man ska uppfatta ett eko? | options: 2–3 meter / 100–110 meter / 340–350 meter / 17–18 meter | correct: 17–18 meter
-   GIVES AWAY veta-0189: Vad kallas det när ett ljud reflekteras och hörs som ett separat ljud efter en stund? → Eko
-   note: Uses the word eko, the answer to the echo-definition question
-REWORD vetb-0154: Vad kallas olika former av samma grundämne, som diamant och grafit av kol? | options: Polymerer / Isotoper / Allotroper / Isomerer | correct: Allotroper
-   GIVES AWAY vet-0095: Av vilket grundämne består en diamant? → Kol
-   note: Says diamond and graphite are of carbon, giving away that diamond is Kol
-REWORD vetb-0119: Vem räknas tillsammans med Oskar Morgenstern som en ledande teoretiker bakom spelteorin? | options: Kurt Gödel / John von Neumann / Alan Turing / John Nash | correct: John von Neumann
-   GIVES AWAY vetb-0208: Inom vilken gren av matematiken är fångarnas dilemma ett känt exempel? → Spelteori
-   note: Mentions spelteorin, the answer to the prisoner's dilemma question
-REWORD vetb-0252: Vad kallas en vätska som löser upp andra ämnen så att en lösning bildas? | options: Lösningsmedel / Indikator / Katalysator / Emulgeringsmedel | correct: Lösningsmedel
-   GIVES AWAY vetb-0261: Vad kallas en homogen blandning av två eller flera ämnen, som saltvatten? → Lösning
-   note: Says 'en lösning bildas', giving away the answer Lösning
-REWORD veta-0154: Vem introducerade begreppet entropi år 1865? | options: Ludwig Boltzmann / Sadi Carnot / Rudolf Clausius / Lord Kelvin | correct: Rudolf Clausius
-   GIVES AWAY veta-0033: Vilken storhet, betecknad S, mäter hur mycket värmeenergi som inte kan omvandlas till arbete? → Entropi
-   note: Names entropi, the answer to the quantity-S question
-REWORD vetb-0183: Vad betyder ordet geometri ursprungligen på grekiska? | options: Formlära / Lantmätarkonst / Vinkelräkning / Stjärnkunskap | correct: Lantmätarkonst
-   GIVES AWAY vetb-0255: Vilken gren av matematiken studerar figurers egenskaper och rumsliga samband? → Geometri
-   note: Contains the word geometri, the answer to the branch-of-mathematics question
-REWORD veta-0022: Vilken grekisk bokstav används ofta som beteckning för densitet? | options: Omega (Ω) / My (μ) / Rå (ρ) / Lambda (λ) | correct: Rå (ρ)
-   GIVES AWAY veta-0237: Vad kallas storheten massa delad med volym? → Densitet
-   note: Asks for the density symbol, naming densitet which is the answer to mass/volume
-REWORD veta-0216: Vilken grekisk bokstav används som symbol för enheten ohm? | options: Sigma (Σ) / Omega (Ω) / Delta (Δ) / My (μ) | correct: Omega (Ω)
-   GIVES AWAY vet-0033: Vilken enhet används för elektrisk resistans? → Ohm
-   note: Names the unit ohm, the answer to the resistance-unit question
-REWORD vetb-0199: Vilken svensk kemist upptäckte grundämnena holmium och tulium? | options: Carl Gustaf Mosander / Per Teodor Cleve / Lars Fredrik Nilson / Jöns Jacob Berzelius | correct: Per Teodor Cleve
-   GIVES AWAY vet-0046: Vilket grundämne har fått sitt namn efter Stockholm? → Holmium
-   note: Names holmium, the answer to the element-named-after-Stockholm question
-REWORD vetb-0141: Vem fick det allra första Nobelpriset i kemi år 1901? | options: Jacobus van ’t Hoff / Svante Arrhenius / Marie Curie / Emil Fischer | correct: Jacobus van ’t Hoff
+   note: Texten säger Central Perk
+REWORD tvsc-0052: Vem spelar reklammannen Don Draper i Mad Men? | options: John Slattery / Vincent Kartheiser / Jon Bernthal / Jon Hamm | correct: Jon Hamm
+   GIVES AWAY tvsa-0067: Inom vilken bransch utspelar sig Mad Men? → Reklambranschen
+   note: Texten säger reklammannen Don Draper i Mad Men
+REWORD tvsc-0205: Vem spelar den mördade Laura Palmer i Twin Peaks? | options: Sherilyn Fenn / Lara Flynn Boyle / Sheryl Lee / Mädchen Amick | correct: Sheryl Lee
+   GIVES AWAY fil-0097: Vems mord utreder FBI-agenten Dale Cooper i Twin Peaks? → Laura Palmer
+   note: Texten säger den mördade Laura Palmer
+REWORD tvsc-0054: Vad heter flighten vars passagerare strandar på en ö i Lost? | options: Transpacific 42 / Ajira Flight 316 / Pan Am Flight 103 / Oceanic Flight 815 | correct: Oceanic Flight 815
+   GIVES AWAY tvsa-0069: Vad har hänt de överlevande i tv-serien Lost? → De har varit med om en flygolycka
+   note: Flight och passagerare avslöjar flygolyckan
+REWORD tvsc-0126: Vem spelade oljemagnaten J.R. Ewing i Dallas? | options: Ken Kercheval / Patrick Duffy / Larry Hagman / Jim Davis | correct: Larry Hagman
+   GIVES AWAY tvsa-0196: I vilken bransch har familjen Ewing i Dallas gjort sig en förmögenhet? → Oljebranschen
+   note: Texten säger oljemagnaten J.R. Ewing
+REWORD vard-0114: Vad var morgongåvan från början tänkt att trygga? | options: Gårdens skatt / Kyrkans inkomster / Barnens skolgång / Hustruns försörjning som änka | correct: Hustruns försörjning som änka
+   GIVES AWAY vard-0113: Vad kallas presenten som bruden får av sin man dagen efter bröllopet? → Morgongåva
+   note: nämner morgongåva
+REWORD varc-0219: Vad symboliserar bindin, den färgade pricken i pannan, bland annat? | options: Solen / Det tredje ögat / Månen / Lotusblomman | correct: Det tredje ögat
+   GIVES AWAY varc-0157: Vad kallas den färgade pricken i pannan som traditionellt bärs av hinduiska kvinnor? → Bindi
+   note: nämner bindi och beskriver den
+REWORD varc-0178: Vilken sorts ull är en traditionell poncho vanligen vävd av? | options: Kaninull / Kashmir / Lamaull / Mohair | correct: Lamaull
+   GIVES AWAY varc-0100: Vilket plagg liknar en fyrkantig filt med ett hål i mitten för huvudet? → Poncho
+   note: nämner poncho
+REWORD vard-0085: Vad ska man ta på hos en sotare för att få tur, enligt sed i bland annat Tyskland och Polen? | options: En knapp / Borsten / Näsan / Stegen | correct: En knapp
+   GIVES AWAY vard-0084: Vilken yrkesman ger tur åt bruden om hon möter honom på bröllopsdagen, enligt brittisk tradition? → Sotaren
+   note: nämner sotare som tursymbol
+REWORD vard-0007: Vilken stad föll både tisdagen den 13 april 1204 och en tisdag 1453, något som stärkt grekernas tisdagsskrock? | options: Jerusalem / Thessaloniki / Aten / Konstantinopel | correct: Konstantinopel
+   GIVES AWAY vard-0006: Vilken veckodag är otursdag i spansktalande länder när den infaller den trettonde, i stället för fredagen? → Tisdagen
+   note: nämner tisdagsskrock den 13
+REWORD vard-0083: Hur många sjömil skulle en sjöman enligt traditionen segla för att få tatuera in sin första svala? | options: 100 / 5 000 / 500 / 50 000 | correct: 5 000
+   GIVES AWAY vard-0082: Vilken fågel tatuerade sjömän av tradition in som symbol för säker hemkomst? → Svala
+   note: nämner svala som sjömanstatuering
+REWORD vard-0042: Vilken svensk film gav nytt liv åt skrocket om A-brunnar? | options: Änglagård / Så som i himmelen / Sällskapsresan / Fucking Åmål | correct: Fucking Åmål
+   GIVES AWAY vard-0040: Vilken bokstav på brunnslock undviker många skrockfulla svenskar att kliva på? → A
+   note: nämner A-brunnar
+REWORD vard-0050: Vilket flygbolag ändrade 2007 sin logotyp efter klagomål på att den hade 13 punkter? | options: Brussels Airlines / Air France / Swiss / Finnair | correct: Brussels Airlines
+   GIVES AWAY vard-0049: Vilket nummer hoppas ofta över när flygplanens sätesrader numreras? → 13
+   note: nämner klagomål på 13 hos flygbolag
+REWORD vard-0061: Vad användes hartassar till i skolorna förr? | options: Att torka upp bläck med / Att måla akvarell med / Att sudda tavlan med / Att putsa skor med | correct: Att sudda tavlan med
+   GIVES AWAY vard-0060: Vilket djurs tass har burits som lyckobringande amulett? → Harens
+   note: nämner hartassar
+REWORD vard-0081: Vad ska man enligt engelsk tradition göra när man möter en ensam skata? | options: Vända om hem / Hälsa på den / Räkna till tretton / Blunda | correct: Hälsa på den
+   GIVES AWAY vard-0080: Vilka fåglar räknar man i den engelska barnramsan One for Sorrow? → Skator
+   note: nämner ensam skata
+REWORD vard-0220: Vad skulle en brittisk man ge en kvinna vars frieri han avböjde under ett skottår? | options: En psalmbok / Handskar / En höna / En ring | correct: Handskar
+   GIVES AWAY vard-0219: Vad fick kvinnor enligt en gammal tradition göra just på skottdagen? → Fria till män
+   note: nämner frieri från kvinna under skottår
+REWORD vard-0239: Vad kallas svensexor och möhippor i Finland, efter ett tyskt ord? | options: Polttare / Pikkujoulu / Vappen / Talko | correct: Polttare
+   GIVES AWAY vard-0238: Vad kallas festen som väninnorna ordnar för en blivande brud? → Möhippa
+   note: nämner möhippa
+REWORD vetc-0102: Vem fick det allra första Nobelpriset i fysiologi eller medicin år 1901? | options: Ivan Pavlov / Robert Koch / Emil von Behring / Ronald Ross | correct: Emil von Behring
    GIVES AWAY vet-0057: Vilket år delades Nobelpriset ut för första gången? → 1901
-   note: States year 1901, the answer to the first-Nobel-year question
-REWORD vet-0102: Vem fick det allra första Nobelpriset i fysik, år 1901? | options: Albert Einstein / Max Planck / Wilhelm Röntgen / Marie Curie | correct: Wilhelm Röntgen
+   note: states first Nobel prize 1901
+REWORD vetc-0206: I vilken byggnad delades de allra första Nobelprisen ut år 1901? | options: Kungliga Musikaliska Akademien / Stockholms stadshus / Kungliga Operan / Konserthuset | correct: Kungliga Musikaliska Akademien
    GIVES AWAY vet-0057: Vilket år delades Nobelpriset ut för första gången? → 1901
-   note: States year 1901, the answer to the first-Nobel-year question
+   note: states first Nobel prizes 1901
+REWORD vetb-0140: Vad trodde alkemisterna att de vises sten kunde förvandla oädla metaller till? | options: Kvicksilver / Ädla metaller / Ädelstenar / Salt | correct: Ädla metaller
+   GIVES AWAY vetc-0147: Vad kallas den äldre protovetenskap som den moderna kemin växte fram ur? → Alkemi
+   note: names alchemists
+REWORD vetd-0058: Vad kallas processen där mikroorganismer bryter ned matavfall utan syre så att biogas bildas? | options: Kompostering / Förbränning / Rötning / Pyrolys | correct: Rötning
+   GIVES AWAY vetd-0130: Vad behöver en fungerande kompost god tillgång på, till skillnad från en biogasanläggning? → Syre
+   note: states biogas forms without oxygen
+REWORD vetd-0191: Vad kallas den jordiga doft som känns när det regnar på torr mark? | options: Petrichor / Miasma / Ambrosia / Sillage | correct: Petrichor
+   GIVES AWAY vetd-0190: Vad får sin typiska lukt av ämnet geosmin? → Jord
+   note: calls the rain smell earthy (geosmin)
+REWORD vetd-0192: Vad betyder ichor, senare delen av ordet petrichor, i grekisk mytologi? | options: Himlens tårar / Jordens andedräkt / Nymfernas källa / Gudarnas blod | correct: Gudarnas blod
+   GIVES AWAY vetd-0191: Vad kallas den jordiga doft som känns när det regnar på torr mark? → Petrichor
+   note: names petrichor
+REWORD vetd-0052: Vad kallas den temperatur där luftens vattenånga börjar kondensera på kalla ytor? | options: Daggpunkt / Kokpunkt / Mättnadspunkt / Fryspunkt | correct: Daggpunkt
+   GIVES AWAY veta-0228: Vad kallas det när vattenånga kyls ner och övergår till vätska, som imma på en spegel? → Kondensation
+   note: states water vapour condenses
+REWORD vetd-0010: Ungefär vilken fryspunkt får en blandning av hälften vatten och hälften glykol? | options: −10 °C / −20 °C / −40 °C / −70 °C | correct: −40 °C
+   GIVES AWAY vetd-0009: Vilket ämne används främst som frostskydd i bilars kylarvätska? → Etylenglykol
+   note: names glycol as antifreeze
+REWORD vetd-0004: Varför känns natronlut hal som tvålvatten när man får den på händerna? | options: Den löser upp hudens salter / Den bildar en hinna av kalk / Den gör om hudens fett till tvål / Den drar ut vatten ur huden | correct: Den gör om hudens fett till tvål
+   GIVES AWAY vetb-0058: Vad kallas en vattenlösning av natriumhydroxid? → Natronlut
+   note: names natronlut
+REWORD vetd-0108: Vad händer med åtkomsten av lykopen när man kokar tomater till sås? | options: Den minskar kraftigt / Den påverkas inte / Allt lykopen förstörs / Den ökar | correct: Den ökar
+   GIVES AWAY vetd-0107: Vilket livsmedel är den främsta källan till det röda färgämnet lykopen? → Tomater
+   note: names tomatoes as lycopene source

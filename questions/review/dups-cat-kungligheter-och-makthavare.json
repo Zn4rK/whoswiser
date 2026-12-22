@@ -1,169 +1,60 @@
-[
- {
-  "keep": "his-0004",
-  "drop": [
-   "var-0115"
-  ],
-  "why": "Gustav Vasa elected king 1523: same fact asked both ways"
- },
- {
-  "reword": "kunb-0006",
-  "because_of": "kunb-0005",
-  "note": "names Akhenaton, the answer to the Aton-worship question"
- },
- {
-  "reword": "kunb-0071",
-  "because_of": "kunb-0070",
-  "note": "names Puyi, the answer to 'Kinas siste kejsare'"
- },
- {
-  "reword": "kunb-0073",
-  "because_of": "kunb-0072",
-  "note": "names Sun Yat-sen, the answer to the Kuomintang founder question"
- },
- {
-  "reword": "kuna-0018",
-  "because_of": "kuna-0215",
-  "note": "names Georg VI, the answer to Elizabeth II's father"
- },
- {
-  "reword": "kuna-0199",
-  "because_of": "kuna-0231",
-  "note": "names Kristian IV, the answer to the Rundetårn question"
- },
- {
-  "reword": "kuna-0095",
-  "because_of": "kuna-0228",
-  "note": "names Ludvig II, the answer to the Neuschwanstein question"
- },
- {
-  "reword": "kuna-0233",
-  "because_of": "kuna-0007",
-  "note": "names Tudor, the answer to the Henrik VII house question"
- },
- {
-  "reword": "kuna-0122",
-  "because_of": "his-0130",
-  "note": "names Romanov, the answer to the 1613-1917 dynasty question"
- },
- {
-  "reword": "kuna-0135",
-  "because_of": "kuna-0052",
-  "note": "names Bourbon, the answer to Henrik IV's house question"
- },
- {
-  "reword": "kuna-0196",
-  "because_of": "kuna-0097",
-  "note": "names Hohenzollern, the answer to the Brandenburg house question"
- },
- {
-  "reword": "kuna-0083",
-  "because_of": "kuna-0058",
-  "note": "names Maria Teresia, the answer to Marie-Antoinette's mother"
- },
- {
-  "reword": "kunb-0040",
-  "because_of": "kunb-0039",
-  "note": "names Süleyman I, the answer to 'den magnifike'"
- },
- {
-  "reword": "kunb-0080",
-  "because_of": "kunb-0081",
-  "note": "names Toyotomi Hideyoshi, the answer to the kampaku question"
- },
- {
-  "reword": "kunb-0260",
-  "because_of": "kunb-0049",
-  "note": "names Babur, the answer to who founded the Mughal empire"
- },
- {
-  "reword": "kunb-0032",
-  "because_of": "kunb-0024",
-  "note": "names Kyros II, the answer to first Achaemenid king"
- },
- {
-  "reword": "kunb-0223",
-  "because_of": "his-0098",
-  "note": "names Mustafa Kemal, the answer to Turkey's first president"
- },
- {
-  "reword": "kuna-0172",
-  "because_of": "kuna-0171",
-  "note": "names Erik XIV, the answer to the Karin Månsdotter question"
- },
- {
-  "reword": "kuna-0194",
-  "because_of": "kuna-0193",
-  "note": "names Gustaf VI Adolf, the answer to the Sofiero question"
- },
- {
-  "reword": "kuna-0184",
-  "because_of": "his-0049",
-  "note": "names Gustav III, the answer to the masquerade ball question"
- },
- {
-  "reword": "kuna-0245",
-  "because_of": "his-0052",
-  "note": "names Nero, the answer to the Rome fire 64 question"
- },
- {
-  "reword": "kuna-0080",
-  "because_of": "kuna-0079",
-  "note": "names Barbarossa/Fredrik I, the answer to the drowned emperor question"
- },
- {
-  "reword": "kuna-0197",
-  "because_of": "his-0093",
-  "note": "names Harald Blåtand, the answer to the Jelling stone question"
- },
- {
-  "reword": "kunb-0097",
-  "because_of": "kunb-0096",
-  "note": "names Sukarno, the answer to Indonesia's first president"
- },
- {
-  "reword": "kuna-0069",
-  "because_of": "kuna-0070",
-  "note": "names Reims, the answer to the French coronation city question"
- },
- {
-  "reword": "kuna-0049",
-  "because_of": "kuna-0070",
-  "note": "names Reims, the answer to the French coronation city question"
- },
- {
-  "reword": "kunb-0199",
-  "because_of": "kunb-0200",
-  "note": "names Gladstone, the answer to the four-time PM question"
- },
- {
-  "reword": "kuna-0131",
-  "because_of": "kuna-0229",
-  "note": "names El Escorial, the answer to the Spanish royal burial place question"
- },
- {
-  "reword": "kuna-0249",
-  "because_of": "kuna-0037",
-  "note": "names Jakob VI, the answer to Jakob I's Scottish name"
- },
- {
-  "reword": "kunb-0155",
-  "because_of": "kunb-0258",
-  "note": "names Abraham Lincoln, the answer to the Civil War president question"
- },
- {
-  "reword": "kuna-0067",
-  "because_of": "kuna-0226",
-  "note": "names 'fransmännens kejsare', the answer to Napoleon's 1804 title question"
- },
- {
-  "reword": "kuna-0001",
-  "because_of": "kuna-0002",
-  "note": "names Westminster Abbey, the answer to the coronation church question"
- },
- {
-  "reword": "kuna-0019",
-  "because_of": "kuna-0002",
-  "note": "names Westminster Abbey, the answer to the coronation church question"
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "kunc-0027",
+   "because_of": "kunc-0028",
+   "note": "States Erik XIV was crowned 1561"
+  },
+  {
+   "reword": "kunc-0221",
+   "because_of": "kunc-0245",
+   "note": "Calls Lilian hertiginna av Halland"
+  },
+  {
+   "reword": "kunc-0102",
+   "because_of": "kunc-0061",
+   "note": "Names Kristian IX gathering descendants from Europe's royal houses"
+  },
+  {
+   "reword": "kunc-0236",
+   "because_of": "kunc-0124",
+   "note": "Calls the young Gustav Vasa Gustav Eriksson"
+  },
+  {
+   "reword": "kund-0016",
+   "because_of": "kunb-0030",
+   "note": "Says Zenobia was queen of Palmyra"
+  },
+  {
+   "reword": "kund-0040",
+   "because_of": "kunb-0069",
+   "note": "Names änkekejsarinnan Cixi"
+  },
+  {
+   "reword": "kund-0031",
+   "because_of": "kunb-0196",
+   "note": "Names the Hawaiian queen Liliʻuokalani"
+  },
+  {
+   "reword": "kund-0216",
+   "because_of": "kuna-0144",
+   "note": "Names the young Dutch queen Vilhelmina before 1898"
+  },
+  {
+   "reword": "kuna-0145",
+   "because_of": "kund-0249",
+   "note": "Uses the title belgarnas kung"
+  },
+  {
+   "reword": "kund-0058",
+   "because_of": "kund-0056",
+   "note": "Lists spira among the regalia"
+  },
+  {
+   "reword": "kund-0057",
+   "because_of": "kuna-0219",
+   "note": "Says riksäpplet derives from globes"
+  }
+ ]
+}

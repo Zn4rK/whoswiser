@@ -1,0 +1,250 @@
+vard-0001 [Otursdagen] Hur många gånger om året kan fredagen den trettonde som mest inträffa? | 0) Fem gånger / 1) Fyra gånger / 2) Tre gånger / 3) Två gånger
+vard-0002 [Otursdagen] Vad kallas rädslan för just fredagen den trettonde? | 0) Paraskavedekatriafobi / 1) Akrofobi / 2) Tetrafobi / 3) Hexakosioihexekontahexafobi
+vard-0003 [Otursdagen] Vilka handlar Thomas W. Lawsons roman Friday, the Thirteenth från 1907 om, som spred idén om otursdagen? | 0) Börsmäklare på Wall Street / 1) Fångar på Alcatraz / 2) Sjömän på en valfångare / 3) Guldgrävare i Klondike
+vard-0004 [Otursdagen] Under vilket århundrade kan föreställningen om fredagen den trettonde som olycksdag tidigast beläggas? | 0) 1500-talet / 1) 1600-talet / 2) 1800-talet / 3) 1300-talet
+vard-0005 [Räkna dagarna] På vilken veckodag måste en månad börja för att den ska innehålla en fredag den trettonde? | 0) Torsdag / 1) Söndag / 2) Lördag / 3) Måndag
+vard-0006 [Otur i söder] Vilken veckodag är otursdag i spansktalande länder när den infaller den trettonde, i stället för fredagen? | 0) Måndagen / 1) Söndagen / 2) Tisdagen / 3) Onsdagen
+vard-0007 [Otur i söder] Vilken stad föll både tisdagen den 13 april 1204 och en tisdag 1453, något som stärkt grekernas tisdagsskrock? | 0) Jerusalem / 1) Thessaloniki / 2) Aten / 3) Konstantinopel
+vard-0008 [Se upp!] Vilket nordiskt land har sedan 1995 en nationell olycksfallsdag som alltid infaller på en fredag den trettonde? | 0) Danmark / 1) Finland / 2) Island / 3) Norge
+vard-0009 [Mästare i moll] Vilken italiensk tonsättare, som sades hålla både fredagar och talet 13 för otursamma, dog fredagen den 13 november 1868? | 0) Gaetano Donizetti / 1) Giuseppe Verdi / 2) Gioachino Rossini / 3) Giacomo Puccini
+vard-0010 [Olyckstal] I vilket land anses talet 17 vara ett otursnummer, med koppling till latinets VIXI, ”jag har levt”? | 0) Italien / 1) Frankrike / 2) Grekland / 3) Spanien
+vard-0011 [Lyckotal] Vilket tal anses lyckosamt både i Italien och i Kina, där det låter som ”säkert liv”? | 0) 4 / 1) 13 / 2) 17 / 3) 9
+vard-0012 [Olyckstal] Vilket tal anses otursamt i Japan eftersom det låter som ordet för smärta? | 0) 4 / 1) 9 / 2) 6 / 3) 13
+vard-0013 [Olyckstal] Vilket fyrsiffrigt tal anses otursamt i Kina eftersom det låter som talesättet ”nio dör, en överlever”? | 0) 8888 / 1) 9413 / 2) 4444 / 3) 1314
+vard-0014 [Lyckotal] Vilket klockslag startade invigningen av OS i Peking den 8 augusti 2008, med tanke på ett kinesiskt lyckotal? | 0) 18.18 / 1) 20.08 / 2) 21.21 / 3) 20.00
+vard-0015 [Vilddjurets tal] Vilket tal kallas vilddjurets tal i Uppenbarelseboken? | 0) 777 / 1) 666 / 2) 999 / 3) 333
+vard-0016 [Sjömansskrock] Vad var strängt förbjudet till sjöss enligt gammalt skrock, eftersom det sades frammana djävulen eller stormar? | 0) Att räkna fåglar / 1) Att sjunga / 2) Att skratta / 3) Att vissla
+vard-0017 [Sjömansskrock] Vilken veckodag gav det otur att avsegla på, enligt gammalt sjömansskrock? | 0) Onsdag / 1) Söndag / 2) Måndag / 3) Fredag
+vard-0018 [Sjömansskrock] Vilken sjöfågel ansågs bära döda sjömäns själar och var därför skyddad från jakt? | 0) Pelikanen / 1) Silvertärnan / 2) Havstruten / 3) Albatrossen
+vard-0019 [Prosit!] Vad betyder det latinska prosit, som man säger när någon nyser? | 0) Må det gagna / 1) Var frisk / 2) Lev länge / 3) Gud välsigne dig
+vard-0020 [Prosit!] Vad ansågs förr ligga bakom en nysning, vilket fick folk att önska den som nös något gott? | 0) Dåligt samvete / 1) Kall luft / 2) Hunger / 3) Högre makter
+vard-0021 [Hälsningar] Vad betyder den franska frasen à tes souhaits, som man säger till den som nyser? | 0) Gud bevare dig / 1) Må dina önskningar förverkligas / 2) Lev i hundra år / 3) Var frisk
+vard-0022 [Födelsedagen] Vad måste födelsedagsbarnet enligt sägnen göra med sin önskan när ljusen på tårtan blåses ut? | 0) Upprepa den tre gånger / 1) Säga den högt / 2) Skriva ned den / 3) Hålla tyst om önskningen
+vard-0023 [Födelsedagen] Vad anses det innebära om en tårtbit står upp på tallriken utan att välta? | 0) Att det blir regn / 1) Att personen får tvillingar / 2) Att personen blir rik / 3) Att personen blir gift
+vard-0024 [Födelsedagen] Vad skulle födelsedagsfirandet med levande ljus i forna tider skydda födelsedagsbarnet mot? | 0) Vargarna / 1) Åskan / 2) Tjuvarna / 3) Demonerna
+vard-0025 [Önskebrunnar] Vilken gudinna offrade man mynt till i den berömda brunnen i Carrawburgh i Northumberland? | 0) Brigid / 1) Coventina / 2) Epona / 3) Sulis
+vard-0026 [Vidskepelse] Vilken svensk förening delar ut den negativa utmärkelsen Årets förvillare? | 0) Humanisterna / 1) Kungliga Vetenskapsakademien / 2) Vetenskap & Allmänhet / 3) Vetenskap och Folkbildning
+vard-0027 [Ta i trä] Vilka tal räknar danskar traditionellt upp när de knackar under bordet för att inte utmana ödet? | 0) 4, 8, 12 / 1) 1, 2, 3 / 2) 3, 6, 9 / 3) 7, 9, 13
+vard-0028 [Ta i trä] Vad tar man i, i stället för trä, i Italien för att avvärja otur? | 0) Guld / 1) Sten / 2) Järn / 3) Glas
+vard-0029 [Ta i trä] Från vilken sorts lek kan det moderna bruket att ta i trä komma, enligt folkloristen Steve Roud? | 0) Ett kortspel / 1) En tärningslek / 2) En dansvisa / 3) En kullek
+vard-0030 [På scenen] Vilken engelsk fras önskar man en skådespelare före föreställningen, eftersom ”lycka till” anses bringa otur? | 0) Over the moon / 1) Fingers crossed / 2) Knock on wood / 3) Break a leg
+vard-0031 [Lycka till] Vilka i det tyska flygvapnet ska ha önskat varandra ”Hals- und Beinbruch” som lyckönskning? | 0) Piloterna / 1) Meteorologerna / 2) Läkarna / 3) Kockarna
+vard-0032 [På scenen] Vid vilken sorts tävlingar var det enligt en artikel från 1921 otur att önska någon lycka till på väg dit? | 0) Hästkapplöpningar / 1) Roddtävlingar / 2) Boxningsmatcher / 3) Schackturneringar
+vard-0033 [Se upp!] Vad bör man enligt svenskt skrock aldrig lägga på bordet? | 0) Nycklar / 1) Böcker / 2) Mynt / 3) Skedar
+vard-0034 [Krossat glas] Hur många års olycka sägs det ge att krossa en spegel? | 0) Sju / 1) Fem / 2) Tretton / 3) Tre
+vard-0035 [Vid middagsbordet] Vad ska man enligt skrock göra om man har spillt salt? | 0) Kasta lite salt över vänster axel / 1) Strö salt på tröskeln / 2) Lägga salt under kudden / 3) Lösa upp saltet i vatten
+vard-0036 [Gå runt i stället] Vad sägs det ge otur att gå under? | 0) En lyktstolpe / 1) En ek / 2) En stege / 3) En bro
+vard-0037 [Regnigt värre] Var sägs det betyda otur att fälla upp ett paraply? | 0) På en bro / 1) Inomhus / 2) Ombord på en båt / 3) På en kyrkogård
+vard-0038 [Åttabent otur] Vilket väder sägs komma om man råkar döda en spindel? | 0) Frost / 1) Dimma / 2) Åska / 3) Regn
+vard-0039 [Höj glaset] Vad sägs det ge otur att skåla i? | 0) Saft / 1) Vatten / 2) Mjölk / 3) Öl
+vard-0040 [På trottoaren] Vilken bokstav på brunnslock undviker många skrockfulla svenskar att kliva på? | 0) S / 1) V / 2) D / 3) A
+vard-0041 [På trottoaren] Vad står K för på gatans brunnslock enligt skolbarnens skrock? | 0) Kalabalik / 1) Kärlek / 2) Katastrof / 3) Kramp
+vard-0042 [På trottoaren] Vilken svensk film gav nytt liv åt skrocket om A-brunnar? | 0) Änglagård / 1) Så som i himmelen / 2) Sällskapsresan / 3) Fucking Åmål
+vard-0043 [Svart på vitt] Hur många gånger ska man enligt skrock spotta när en svart katt har korsat ens väg? | 0) En / 1) Sju / 2) Tre / 3) Tretton
+vard-0044 [Ta i trä] Vilken krydda nämner svenskar gärna när de tar i trä? | 0) Kummin / 1) Kanel / 2) Peppar / 3) Ingefära
+vard-0045 [Svart på vitt] Vilken engelsk kung ska ha sagt att hans tur var slut när hans svarta katt hade dött? | 0) Henrik VIII / 1) Vilhelm III / 2) Karl I / 3) Georg III
+vard-0046 [Svart på vitt] I vilket av dessa länder har svarta katter av tradition ansetts ge tur? | 0) Spanien / 1) Grekland / 2) USA / 3) Storbritannien
+vard-0047 [Räkna med otur] Vilken nordisk gud sägs som trettonde gäst ha gjort 13 till ett olyckstal? | 0) Heimdall / 1) Tor / 2) Balder / 3) Loke
+vard-0048 [Till bords] Vem brukar pekas ut som den trettonde personen vid Jesu sista måltid? | 0) Judas Iskariot / 1) Petrus / 2) Johannes / 3) Pontius Pilatus
+vard-0049 [Välkommen ombord] Vilket nummer hoppas ofta över när flygplanens sätesrader numreras? | 0) 7 / 1) 4 / 2) 21 / 3) 13
+vard-0050 [Välkommen ombord] Vilket flygbolag ändrade 2007 sin logotyp efter klagomål på att den hade 13 punkter? | 0) Brussels Airlines / 1) Air France / 2) Swiss / 3) Finnair
+vard-0051 [Räkna med otur] Vilket tal är den som lider av tetrafobi rädd för? | 0) 4 / 1) 10 / 2) 3 / 3) 13
+vard-0052 [Hiss upp] Vilka våningar saknas i en del bostadshus i Hongkong på grund av ett oturstal? | 0) 10 till 19 / 1) 60 till 69 / 2) 80 till 89 / 3) 40 till 49
+vard-0053 [I gräsmattan] Vad ska fyrklöverns fjärde blad stå för, när de andra tre är tro, hopp och kärlek? | 0) Lycka / 1) Hälsa / 2) Fred / 3) Visdom
+vard-0054 [I gräsmattan] Vad ska Eva enligt en legend ha tagit med sig som minne från paradiset? | 0) En äppelkärna / 1) En vit lilja / 2) En fyrklöver / 3) En olivkvist
+vard-0055 [På tävlingsbanan] Vilken lyckosymbol har synts på Alfa Romeos tävlingsbilar sedan 1923? | 0) Nyckelpigan / 1) Fyrklövern / 2) Hästskon / 3) Den svarta katten
+vard-0056 [I stallet] Var ska en hästsko sitta för att ge gården lycka enligt traditionen? | 0) Över ytterdörren / 1) Under sängen / 2) Bakom spisen / 3) I brunnen
+vard-0057 [I stallet] Varför vill många hänga upp en hästsko med öppningen uppåt? | 0) För att regnvatten ska samlas / 1) För att hästen ska bli snabbare / 2) För att blixten ska slå förbi / 3) För att lyckan inte ska rinna ut
+vard-0058 [Efter kycklingen] Vem får sin önskan uppfylld när två personer drar isär ett önskeben? | 0) Den som är äldst / 1) Den som får största biten / 2) Den som får minsta biten / 3) Den som börjar dra
+vard-0059 [Efter kycklingen] Vilka ben hos människan motsvarar det Y-formade önskebenet hos fåglar? | 0) Höftbenen / 1) Revbenen / 2) Skulderbladen / 3) Nyckelbenen
+vard-0060 [På lyckosam fot] Vilket djurs tass har burits som lyckobringande amulett? | 0) Bäverns / 1) Rävens / 2) Harens / 3) Ekorrens
+vard-0061 [På lyckosam fot] Vad användes hartassar till i skolorna förr? | 0) Att torka upp bläck med / 1) Att måla akvarell med / 2) Att sudda tavlan med / 3) Att putsa skor med
+vard-0062 [Blått öga] Vad ska den turkiska glasamuletten nazar skydda mot? | 0) Ormbett / 1) Åsknedslag / 2) Mardrömmar / 3) Onda ögat
+vard-0063 [Farlig blick] I vilken italiensk stad kallas det onda ögat jettatura? | 0) Milano / 1) Neapel / 2) Bologna / 3) Venedig
+vard-0064 [Farlig blick] Vad sades den som hade ”onda ögat” kunna göra? | 0) Se in i framtiden / 1) Hitta gömda skatter / 2) Skada andra med blicken / 3) Se i mörkret
+vard-0065 [Horn i handen] Vilken hårdrockssångare spred handtecknet med horn efter att ha sett det hos sin farmor? | 0) Bruce Dickinson / 1) Ronnie James Dio / 2) Alice Cooper / 3) Ozzy Osbourne
+vard-0066 [Horn i handen] Vilka fingrar sträcker man upp i handtecknet som ska likna ett par horn? | 0) Pekfingret och lillfingret / 1) Ringfingret och lillfingret / 2) Pekfingret och långfingret / 3) Tummen och långfingret
+vard-0067 [Skyddande hand] Vad betyder khamsa, det arabiska namnet på amuletten Fatimas hand? | 0) Öga / 1) Skydd / 2) Fem / 3) Kvinna
+vard-0068 [Skyddande hand] Vad kallas amuletten Fatimas hand bland judar? | 0) Davids hand / 1) Mirjams hand / 2) Rebeckas hand / 3) Esters hand
+vard-0069 [Skyddande hand] Vad är ofta avbildat mitt i handflatan på amuletten Fatimas hand? | 0) En stjärna / 1) En nyckel / 2) Ett öga / 3) En fisk
+vard-0070 [Skyddande hand] Vem var pappa till den Fatima som gett namn åt amuletten Fatimas hand? | 0) Muhammed / 1) Abraham / 2) Saladin / 3) Ali
+vard-0071 [Sov gott] Från vilket nordamerikanskt folk kommer drömfångaren ursprungligen? | 0) Ojibwa / 1) Navajo / 2) Apache / 3) Hopi
+vard-0072 [Japansk lycka] Vad målar man på en japansk darumadocka när man har bestämt sig för ett mål? | 0) Ett öga / 1) Ett hjärta / 2) Ett skägg / 3) En mun
+vard-0073 [Japansk lycka] Vilken buddhistisk munk föreställer den runda japanska darumadockan? | 0) Bodhidharma / 1) Dalai lama / 2) Xuanzang / 3) Nagarjuna
+vard-0074 [Japansk lycka] Vad gör en japansk darumadocka när man välter den? | 0) Ringer som en klocka / 1) Reser sig upp igen / 2) Vänder sig ut och in / 3) Går sönder
+vard-0075 [Vinkar och ler] Vilket djur är lyckobringaren maneki-neko, som vinkar i många asiatiska butiker? | 0) En panda / 1) En räv / 2) En katt / 3) En hund
+vard-0076 [Vinkar och ler] Vem ska maneki-neko kalla till sig när hon har vänster tass höjd? | 0) Brudgummar / 1) Kunder / 2) Släktingar / 3) Möss
+vard-0077 [Vinkar och ler] Vad brukar den japanska lyckobringaren maneki-neko hålla i? | 0) En körsbärskvist / 1) Ett garnnystan / 2) Ett guldmynt / 3) En solfjäder
+vard-0078 [Italiensk tur] Vilken form har den ofta röda italienska lyckoamuletten cornicello? | 0) Ett horn / 1) En fisk / 2) Ett hjärta / 3) En nyckel
+vard-0079 [Italiensk tur] Vilken grönsak, som liknar amuletten cornicello, hängs upp mot onda ögat i Syditalien? | 0) Aubergine / 1) Chilipeppar / 2) Zucchini / 3) Morot
+vard-0080 [Fågelramsa] Vilka fåglar räknar man i den engelska barnramsan One for Sorrow? | 0) Skator / 1) Duvor / 2) Ugglor / 3) Svanar
+vard-0081 [Fågelramsa] Vad ska man enligt engelsk tradition göra när man möter en ensam skata? | 0) Vända om hem / 1) Hälsa på den / 2) Räkna till tretton / 3) Blunda
+vard-0082 [Till sjöss] Vilken fågel tatuerade sjömän av tradition in som symbol för säker hemkomst? | 0) Pelikan / 1) Svala / 2) Örn / 3) Mås
+vard-0083 [Till sjöss] Hur många sjömil skulle en sjöman enligt traditionen segla för att få tatuera in sin första svala? | 0) 100 / 1) 5 000 / 2) 500 / 3) 50 000
+vard-0084 [I skorstenen] Vilken yrkesman ger tur åt bruden om hon möter honom på bröllopsdagen, enligt brittisk tradition? | 0) Bagaren / 1) Sotaren / 2) Slaktaren / 3) Brevbäraren
+vard-0085 [I skorstenen] Vad ska man ta på hos en sotare för att få tur, enligt sed i bland annat Tyskland och Polen? | 0) En knapp / 1) Borsten / 2) Näsan / 3) Stegen
+vard-0086 [Vårtecken] Från vilket väderstreck hörs göken när den enligt ramsan är ”bästergök”? | 0) Öster / 1) Norr / 2) Söder / 3) Väster
+vard-0087 [Vårtecken] Vad förebådade det enligt den svenska ramsan att höra göken i söder? | 0) Giftermål / 1) Tröst / 2) Död / 3) Rikedom
+vard-0088 [I skogen] Vad är en flogrönn, som förr ansågs ha extra stark trollkraft? | 0) En rönn som träffats av blixten / 1) En rönn på en kyrkogård / 2) En rönn som växer i ett annat träd / 3) En rönn med vita bär
+vard-0089 [Nattlig vandring] Vad ville den som gick årsgång på julnatten få veta? | 0) Hur gammal kyrkan var / 1) Vem som stulit på gården / 2) Var en skatt låg gömd / 3) Vad som skulle hända under året
+vard-0090 [Svensexa] Vad syftar ”sexa” på i ordet svensexa? | 0) Sex deltagare / 1) En måltid klockan sex / 2) Sex glas punsch / 3) Den sjätte veckodagen
+vard-0091 [Gratulerar!] Hur många år har paret varit gift när det firar silverbröllop? | 0) 40 / 1) 25 / 2) 10 / 3) 15
+vard-0092 [Gratulerar!] Hur många år har paret varit gift när det firar guldbröllop? | 0) 40 / 1) 75 / 2) 50 / 3) 30
+vard-0093 [Gratulerar!] Vilken ädelsten förknippas med den 40:e bröllopsdagen? | 0) Smaragd / 1) Rubin / 2) Safir / 3) Topas
+vard-0094 [Gratulerar!] Vilken bröllopsdag är diamantbröllop? | 0) Den 80:e / 1) Den 60:e / 2) Den 30:e / 3) Den 45:e
+vard-0095 [Gratulerar!] Vilken ädelmetall hör ihop med den 70:e bröllopsdagen i engelskspråkiga länder? | 0) Guld / 1) Platina / 2) Palladium / 3) Silver
+vard-0096 [I presentpåsen] Vad ger man enligt engelsk tradition varandra på den första bröllopsdagen? | 0) Något av glas / 1) Något av läder / 2) Något av silver / 3) Något av papper
+vard-0097 [I presentpåsen] Vilket material hör till den femte bröllopsdagen enligt engelsk tradition? | 0) Trä / 1) Koppar / 2) Ull / 3) Porslin
+vard-0098 [Kunglig hälsning] Vem kan ett brittiskt par få en hälsning från när det har varit gift i 60 år? | 0) Ärkebiskopen / 1) Monarken / 2) Borgmästaren i London / 3) Premiärministern
+vard-0099 [Brudens lista] Bruden ska enligt en engelsk ramsa bära något gammalt, något nytt, något lånat och något …? | 0) Blått / 1) Guldigt / 2) Rött / 3) Vitt
+vard-0100 [Brudens lista] Vad ska bruden ha i skon enligt slutet på den engelska ramsan om något gammalt och något nytt? | 0) Ett riskorn / 1) En fyrklöver / 2) En hårlock / 3) Ett silvermynt
+vard-0101 [Brudens lista] Vem ska bruden låna något av för att få tur, enligt den engelska ramsan? | 0) Ett lyckligt gift par / 1) Sin blivande svärmor / 2) Prästen / 3) En ogift syster
+vard-0102 [Bröllopsfest] Vad sägs hända den ogifta kvinna som fångar brudens bukett? | 0) Hon får en önskan uppfylld / 1) Hon står näst i tur att gifta sig / 2) Hon får tvillingar / 3) Hon blir rik inom ett år
+vard-0103 [Bröllopsfest] Vad kallas barnen som går före brudparet in i kyrkan? | 0) Marskalkar / 1) Faddrar / 2) Brudnäbb / 3) Brudtärnor
+vard-0104 [Bröllopsfest] Vad ska barnen som går före brudparet in i kyrkan symbolisera? | 0) Livets väg / 1) Himlens änglar / 2) De tolv apostlarna / 3) Den heliga familjen
+vard-0105 [Ja, jag vill!] Vad kallas baldakinen som brudparet står under vid en judisk vigsel? | 0) Menora / 1) Mezuza / 2) Chuppa / 3) Kippa
+vard-0106 [Bröllopsfest] Vad kastade man över brudpar innan konfettin blev av papper? | 0) Ris och sockrade mandlar / 1) Salt och peppar / 2) Blöta löv och kottar / 3) Små snöbollar
+vard-0107 [Bröllopsfest] Vad betyder det italienska ordet confetto, som har gett oss konfetti? | 0) Snöflinga / 1) Skratt / 2) Liten godisbit / 3) Pappersbit
+vard-0108 [Ringar på fingrar] Varför sattes ringen på vänstra ringfingret, enligt en gammal tro från Egypten? | 0) Fingret pekar mot öster / 1) Fingret är svårast att böja / 2) En ven därifrån gick till hjärtat / 3) Det var gudarnas finger
+vard-0109 [I koppens botten] Vilken form av tebladen sägs varsla om en säker resa när man spår i en tekopp? | 0) En cirkel / 1) En borg / 2) Ett ankare / 3) En blomma
+vard-0110 [Ringar på fingrar] Vilket företag övertygade på 1900-talet amerikanerna om att förlovningsringen måste ha en diamant? | 0) De Beers / 1) Swarovski / 2) Tiffany / 3) Cartier
+vard-0111 [Ringar på fingrar] Vilken österrikisk ärkehertig förlovade sig 1477 med Maria av Burgund med en diamantring? | 0) Leopold / 1) Ferdinand / 2) Maximilian / 3) Rudolf
+vard-0112 [Ringar på fingrar] Vad kallas en fingerring av guld eller platina som täcks av en rad lika stora diamanter? | 0) Poesiring / 1) Alliansring / 2) Signetring / 3) Klackring
+vard-0113 [Dagen efter] Vad kallas presenten som bruden får av sin man dagen efter bröllopet? | 0) Hemgift / 1) Lysningspresent / 2) Morgongåva / 3) Brudskatt
+vard-0114 [Dagen efter] Vad var morgongåvan från början tänkt att trygga? | 0) Gårdens skatt / 1) Kyrkans inkomster / 2) Barnens skolgång / 3) Hustruns försörjning som änka
+vard-0115 [Från predikstolen] Vad var syftet med att ta ut lysning i kyrkan före ett bröllop? | 0) Att samla in presenter / 1) Att upptäcka hinder för äktenskapet / 2) Att bestämma brudens hemgift / 3) Att välja faddrar
+vard-0116 [Från predikstolen] Hur många söndagar i rad skulle prästen läsa upp lysningen för ett blivande brudpar? | 0) En / 1) Tre / 2) Sju / 3) Fem
+vard-0117 [Smekmånad] Vilket bröd åt nygifta danskar i stället för rågbröd under sina ”hvedebrødsdage”? | 0) Majsbröd / 1) Kornbröd / 2) Vetebröd / 3) Havrebröd
+vard-0118 [Brudens krona] Vem liknades bruden symboliskt vid när hon fick bära krona vid medeltida bröllop? | 0) Drottningen av Saba / 1) Heliga Birgitta / 2) Maria Magdalena / 3) Jungfru Maria
+vard-0119 [Brudens krona] Vad gjordes brudkronorna av som tidningen Husmodern skickade till läsare under andra världskriget? | 0) Halm / 1) Fiskben / 2) Björknäver / 3) Papper
+vard-0120 [Brudens krona] Av vilken växt gör man av tradition brudens gröna krona eller krans? | 0) Lagerblad / 1) Murgröna / 2) Rosmarin / 3) Myrten
+vard-0121 [Under slöjan] Vad skulle slöjan skydda bruden mot i antikens Rom? | 0) Onda andar / 1) Andra friare / 2) Solens strålar / 3) Sin svärmor
+vard-0122 [Under slöjan] Vad hette romarnas stora brudslöja, som är föregångare till dagens? | 0) Toga / 1) Flammeum / 2) Stola / 3) Palla
+vard-0123 [Tårtan] Vad staplades på hög på romerska bröllop, långt före bröllopstårtan? | 0) Äpplen / 1) Ostar / 2) Vinkrus / 3) Brödkakor
+vard-0124 [Vid dopfunten] Vad symboliserar den vita färgen på en dopklänning? | 0) Renhet / 1) Vintern / 2) Rikedom / 3) Mod
+vard-0125 [Vid dopfunten] Vad trodde man förr kunde föras över från faddern till det döpta barnet? | 0) Fadderns egenskaper / 1) Fadderns skulder / 2) Fadderns drömmar / 3) Fadderns ålder
+vard-0126 [Tappade tänder] Vilket djur hämtar tappade mjölktänder i de länder som inte har någon tandfe? | 0) En skata / 1) En mus / 2) En hare / 3) En ekorre
+vard-0127 [Lycka till!] På vilket språk betyder mazel tov ”god lycka”? | 0) Hebreiska / 1) Ungerska / 2) Turkiska / 3) Hindi
+vard-0128 [Färglära] Vilken färg bär man av tradition vid sorg i flera asiatiska kulturer? | 0) Brunt / 1) Vitt / 2) Grönt / 3) Orange
+vard-0129 [Färglära] Vilken färg var förbehållen den kinesiska kejsarens familj? | 0) Grönt / 1) Blått / 2) Gult / 3) Vitt
+vard-0130 [Färglära] Vilken färg är hoppets, när tro är blått och kärlek är rött? | 0) Lila / 1) Grönt / 2) Gult / 3) Vitt
+vard-0131 [I färgburken] Vilken färg förknippas särskilt med religionen islam? | 0) Lila / 1) Orange / 2) Rosa / 3) Grönt
+vard-0132 [Färglära] Vilken färg fick en dålig klang under medeltiden genom att kopplas till Judas Iskariot? | 0) Grönt / 1) Rött / 2) Blått / 3) Gult
+vard-0133 [Färglära] Vilken färg har haft samma dystra roll som svart i sorgkläder för franska änkedrottningar? | 0) Vitt / 1) Gult / 2) Rött / 3) Grönt
+vard-0134 [I färgburken] Efter vilken släkt har orange blivit Nederländernas färg? | 0) Huset Habsburg / 1) Huset Hannover / 2) Huset Oranien / 3) Huset Bourbon
+vard-0135 [I färgburken] Vilket väderstreck stod färgen svart för i Osmanska riket? | 0) Norr / 1) Öster / 2) Väster / 3) Söder
+vard-0136 [Partifärger] Vilken politisk rörelse är svart ensamt ofta en symbol för, medan rött och svart ihop är syndikalism? | 0) Anarkism / 1) Pacifism / 2) Liberalism / 3) Feminism
+vard-0137 [Partifärger] Vilken färg har de internationella piratpartierna valt? | 0) Turkos / 1) Rosa / 2) Lila / 3) Orange
+vard-0138 [Kyrkans färger] Vilken färg har kyrkans textilier under fastan? | 0) Grönt / 1) Violett / 2) Rött / 3) Gult
+vard-0139 [Kyrkans färger] Vilken färg har kyrkans textilier på pingstdagen? | 0) Rött / 1) Svart / 2) Blått / 3) Violett
+vard-0140 [Kyrkans färger] På vilken helgdag är altaret i Svenska kyrkan klätt i svart? | 0) Midsommardagen / 1) Långfredagen / 2) Kristi himmelsfärdsdag / 3) Annandag jul
+vard-0141 [Kyrkans färger] Vad kallas franciskanmunkar efter färgen på sina dräkter? | 0) Vitbröder / 1) Brunkåpor / 2) Svartbröder / 3) Gråbröder
+vard-0142 [Konsten att spå] Vad läser den som ägnar sig åt kiromanti? | 0) Tärningar / 1) Stjärnfall / 2) Runor / 3) Handflator
+vard-0143 [Konsten att spå] Vad använder den som spår med kartomanti? | 0) Tändstickor / 1) Kartor / 2) Spelkort / 3) Kaffebönor
+vard-0144 [Konsten att spå] Vad slår man upp på måfå när man spår med bibliomanti? | 0) En dörr / 1) Ett paraply / 2) En bok / 3) Ett solur
+vard-0145 [Konsten att spå] Vad kastar man upp i luften när man spår med alomanti? | 0) Salt / 1) Fjädrar / 2) Mynt / 3) Ris
+vard-0146 [Konsten att spå] Vilka försöker en nekromantiker få kontakt med? | 0) De döda / 1) Änglarna / 2) Djuren / 3) De ofödda
+vard-0147 [Konsten att spå] Vad tolkar den som sysslar med oneiromanti? | 0) Drömmar / 1) Moln / 2) Skuggor / 3) Vaxdroppar
+vard-0148 [I koppens botten] Vilka dryckers bottensats spår man i med tasseografi? | 0) Tets och kaffets / 1) Mjödets och ciderns / 2) Vinets och ölets / 3) Mjölkens och kakaons
+vard-0149 [I koppens botten] Från vilket land spred sig bruket att spå i kaffesump? | 0) Turkiet / 1) Österrike / 2) Brasilien / 3) Italien
+vard-0150 [Romerska tecken] Vilka djurs flykt tolkade augurerna i antikens Rom för att få veta gudarnas vilja? | 0) Hästarnas / 1) Fåglars / 2) Fladdermössens / 3) Binas
+vard-0151 [Romerska tecken] Vilket organ hos offerdjuren studerade etruskiska teckentydare särskilt noga? | 0) Levern / 1) Hjärtat / 2) Hjärnan / 3) Njurarna
+vard-0152 [Romerska tecken] Vilka fåglar ska tolv stycken ha flugit över platsen när Rom grundades, enligt sägnen? | 0) Svanar / 1) Korpar / 2) Hackspettar / 3) Duvor
+vard-0153 [Romerska tecken] Vilken romersk kung sägs ha köpt de sibyllinska böckerna av en spåkvinna? | 0) Romulus / 1) Servius Tullius / 2) Tarquinius Superbus / 3) Numa Pompilius
+vard-0154 [Skydda huset] Vilket tecken ristades över dörrar i Uppland för att hålla trollen ute? | 0) Ett kors / 1) En stjärna / 2) En cirkel / 3) En fisk
+vard-0155 [Hos oraklet] Hur många dagar om året gav oraklet i Delfi sina svar? | 0) En / 1) 365 / 2) Nio / 3) Hundra
+vard-0156 [Österns visdom] Hur många hexagram finns det i den kinesiska spådomsboken I Ching? | 0) 108 / 1) 64 / 2) 36 / 3) 12
+vard-0157 [Österns visdom] Vad betyder titeln på den kinesiska spådomsboken I Ching? | 0) Visdomens källa / 1) De dödas bok / 2) Förvandlingarnas bok / 3) Tusen och en natt
+vard-0158 [Österns visdom] Vad kan man kasta för att få ett svar ur den kinesiska boken I Ching? | 0) Bönor / 1) Mynt / 2) Snäckor / 3) Pilar
+vard-0159 [Österns visdom] Vad användes feng shui från början främst till att placera? | 0) Vapen / 1) Broar / 2) Gravar / 3) Risfält
+vard-0160 [Kortleken på bordet] Vilket nummer har kortet Döden i tarotlekens stora arkana? | 0) 7 / 1) 1 / 2) 21 / 3) 13
+vard-0161 [Kortleken på bordet] Vad var tarotkorten från början avsedda för? | 0) Att betala med / 1) Att lära ut läsning / 2) Att spela kort med / 3) Att spå i
+vard-0162 [Kortleken på bordet] Vilket av dessa är ett kort i tarotlekens stora arkana? | 0) Den hängde mannen / 1) Den gamle fiskaren / 2) Den flygande hunden / 3) Den blinde kungen
+vard-0163 [Kortleken på bordet] Vilken svit i tarotleken motsvaras i vissa lekar av pentagram? | 0) Mynt / 1) Bägare / 2) Stavar / 3) Svärd
+vard-0164 [Mannen som såg framåt] Från vilket land kom 1500-talets berömde siare Nostradamus? | 0) Italien / 1) Spanien / 2) Frankrike / 3) England
+vard-0165 [Mannen som såg framåt] Vilken sjukdom blev siaren Nostradamus känd för att behandla som läkare? | 0) Gikt / 1) Pest / 2) Skörbjugg / 3) Malaria
+vard-0166 [Mannen som såg framåt] Vad släppte tyska flygplan 1940 för att skrämma fransmännen med spådomar om nederlag? | 0) Flygblad med Nostradamus profetior / 1) Almanackor utan datum / 2) Svarta kattfigurer / 3) Tarotkort med Döden
+vard-0167 [Finns det någon här?] Vad finns tryckt på ett ouijabräde? | 0) Djur / 1) Noter / 2) Stjärnbilder / 3) Bokstäver
+vard-0168 [Finns det någon här?] Vilket spelföretag bakom Monopol och Cluedo har ägt varumärket Ouija? | 0) Mattel / 1) Milton Bradley / 2) Ravensburger / 3) Parker Brothers
+vard-0169 [Vad finns där nere?] Vad letar man oftast efter med en slagruta? | 0) Rävlyor / 1) Dinosaurieben / 2) Svamp / 3) Vatten
+vard-0170 [Vad finns där nere?] Var letade adelsmannen Christer Horn 1595 efter skatter med slagruta? | 0) I Vadstena kloster / 1) I Visby ringmur / 2) I Kalmar slott / 3) I Falu gruva
+vard-0171 [Efter maten] Vad ligger inuti en lyckokaka? | 0) En rostad jordnöt / 1) En papperslapp med en spådom / 2) En torkad körsbärskärna / 3) Ett kinesiskt mynt
+vard-0172 [Japansk lycka] Vad gör man av tradition med en dålig spådomslapp, omikuji, vid ett japanskt tempel? | 0) Äter upp den / 1) Bränner den på altaret / 2) Knyter fast den vid ett träd / 3) Kastar den i floden
+vard-0173 [Vad säger handstilen?] Vad tolkar en grafolog för att beskriva din personlighet? | 0) Din handstil / 1) Din skostorlek / 2) Dina fingeravtryck / 3) Din röst
+vard-0174 [Tankeläsaren] Vad kallas tekniken att avlocka en person information och låtsas att man är synsk? | 0) Brainstorming / 1) Small talk / 2) Cold reading / 3) Speed reading
+vard-0175 [Född i rätt tecken] Vilket stjärntecken heter Cancer på latin? | 0) Fiskarna / 1) Kräftan / 2) Stenbocken / 3) Skorpionen
+vard-0176 [Född i rätt tecken] Vilket stjärntecken heter Libra på latin och engelska? | 0) Lejonet / 1) Vågen / 2) Jungfrun / 3) Oxen
+vard-0177 [Latinska himlar] Vilket stjärntecken heter Sagittarius på latin och engelska? | 0) Skytten / 1) Väduren / 2) Vattumannen / 3) Stenbocken
+vard-0178 [Född i rätt tecken] Vad kallas den punkt i födelsehoroskopet som ligger vid horisonten i öster? | 0) Zenit / 1) Meridianen / 2) Ekvatorn / 3) Ascendenten
+vard-0179 [Född i rätt tecken] Vilket av dessa är inte ett element i den västerländska astrologin? | 0) Eld / 1) Luft / 2) Jord / 3) Metall
+vard-0180 [Österns djurår] I vilket land sjönk födelsetalet med en fjärdedel 1966, eftersom flickor födda i eldhästens år sades ge otur? | 0) Japan / 1) Vietnam / 2) Kina / 3) Thailand
+vard-0181 [Österns djurår] Vilket av dessa är ett av de fem elementen i kinesisk astrologi? | 0) Luft / 1) Ljus / 2) Trä / 3) Glas
+vard-0182 [Dagens namn] Vem har namnsdag på julafton i den svenska almanackan? | 0) Kristina / 1) Maria / 2) Adam / 3) Eva
+vard-0183 [Dagens namn] Vem har namnsdag på nyårsafton i den svenska almanackan? | 0) Natanael / 1) Sebastian / 2) Benjamin / 3) Sylvester
+vard-0184 [Dagens namn] Vem har namnsdag på Sveriges nationaldag? | 0) Karl / 1) Gustav / 2) Oskar / 3) Erik
+vard-0185 [Dagens namn] Vem delar namnsdag på trettondagen med Melker och Baltsar? | 0) Natan / 1) Herodes / 2) Josef / 3) Kasper
+vard-0186 [Damernas vecka] I vilken månad infaller fruntimmersveckan? | 0) Augusti / 1) Maj / 2) Juli / 3) Juni
+vard-0187 [Damernas vecka] Vilket namn inleder fruntimmersveckan i den svenska almanackan? | 0) Sara / 1) Magdalena / 2) Kristina / 3) Emma
+vard-0188 [Ur almanackan] Vilket namn ströks ur den svenska almanackan 1905, efter unionsupplösningen? | 0) Olav / 1) Håkon / 2) Nore / 3) Sigurd
+vard-0189 [Ur almanackan] Vilket namn fick komma in i almanackan 1907 för att hedra en nyfödd prinsessa? | 0) Ingrid / 1) Margareta / 2) Märtha / 3) Astrid
+vard-0190 [Ur almanackan] Vad såg den tidiga kristna kyrkan som en hednisk sed och ville ersätta med namnsdagar? | 0) Gravöl / 1) Midsommardans / 2) Födelsedagsfirande / 3) Bröllopsfester
+vard-0191 [Ur almanackan] Vilka firades från början på de dagar som blev våra namnsdagar? | 0) Romerska gudar / 1) Kungar / 2) Helgon / 3) Krigshjältar
+vard-0192 [Ur almanackan] Vilka förutsägelser fick stå kvar när spådomar förbjöds i svenska almanackor 1707? | 0) Lotterivinster / 1) Krigsutbrott / 2) Väderprognoser / 3) Kungliga bröllop
+vard-0193 [Bondens dagar] Vem ”ger kaka” om ”Erik ger ax”, enligt det gamla talesättet? | 0) Karl / 1) Lars / 2) Olof / 3) Anders
+vard-0194 [Bondens dagar] Vad borde vara i jorden på Potentias dag den 19 maj, enligt gammal bondevisdom? | 0) Morötterna / 1) Potatisen / 2) Rågen / 3) Äppelträden
+vard-0195 [Bondens dagar] Vad gör julen om ”Anders braskar”? | 0) Knarrar / 1) Gnistrar / 2) Slaskar / 3) Dröjer
+vard-0196 [Bondens dagar] I vilket land gavs den gamla folkboken Bondepraktikan ut för första gången, år 1508? | 0) Nederländerna / 1) Sverige / 2) Danmark / 3) Tyskland
+vard-0197 [Bondens dagar] Vad är Bondepraktikan mest känd för att ge råd om? | 0) Hur man skriver testamente / 1) Hur man friar / 2) Hur man bygger hus / 3) Hur vädret blir
+vard-0198 [Månadens sten] Vad kallas ädelstenen som hör ihop med den månad då man är född? | 0) Vigselsten / 1) Månadssten / 2) Nyårssten / 3) Månsten
+vard-0199 [Månadens sten] Vilken röd ädelsten är månadssten för januari? | 0) Spinell / 1) Rubin / 2) Karneol / 3) Granat
+vard-0200 [Månadens sten] Vilken violett ädelsten är månadssten för februari? | 0) Opal / 1) Turkos / 2) Ametist / 3) Safir
+vard-0201 [Månadens sten] För vilken sommarmånad är den röda rubinen månadssten? | 0) Augusti / 1) Maj / 2) Juli / 3) Juni
+vard-0202 [Månadens sten] Vilken ädelsten är månadssten för september? | 0) Smaragd / 1) Diamant / 2) Granat / 3) Safir
+vard-0203 [Månadens sten] Vilken yrkesgrupp gjorde 1912 den lista över månadsstenar som i dag är mest använd? | 0) Präster / 1) Juvelerare / 2) Geologer / 3) Astrologer
+vard-0204 [Tecken och symboler] Vad har fredsduvan i näbben? | 0) Ett brev / 1) Ett sädesax / 2) En ros / 3) En olivkvist
+vard-0205 [Tecken och symboler] Vad varnar en dödskalle för när den sitter på en flaska? | 0) Gift / 1) Kolsyra / 2) Koffein / 3) Alkohol
+vard-0206 [Tecken och symboler] Vilken form hade det utsågade hålet i dörren på gamla utedass ofta? | 0) En stjärna / 1) Ett kors / 2) Ett hjärta / 3) En halvmåne
+vard-0207 [Tecken och symboler] Vad ska den isländska trollstaven Vegvísir hjälpa sin bärare med? | 0) Att vinna i spel / 1) Att tala med djur / 2) Att bli osynlig / 3) Att hitta hem
+vard-0208 [På segerpallen] Vad är lagerkransen en symbol för sedan antiken? | 0) Skörd / 1) Seger / 2) Sorg / 3) Ungdom
+vard-0209 [Tecken och symboler] Vilken guds hammare bar vikingatidens människor som hängsmycke? | 0) Lokes / 1) Tors / 2) Frejs / 3) Odens
+vard-0210 [Tecken och symboler] Vilket slags djur föreställde de skarabéer som egyptierna bar som amuletter? | 0) En krokodil / 1) En fjäril / 2) En skalbagge / 3) En orm
+vard-0211 [Önska dig något] Hur många papperstranor ska man vika för att få sin önskan uppfylld, enligt en japansk legend? | 0) Tusen / 1) Hundra / 2) Sju / 3) Tolv
+vard-0212 [Trolsk rot] Vad sades alrunans rot göra när man drog upp den ur marken? | 0) Blöda / 1) Skratta / 2) Skrika / 3) Brinna
+vard-0213 [Trolsk rot] Vilket djur skulle man enligt folktron låta dra upp den farliga alrunan? | 0) En tupp / 1) En get / 2) En häst / 3) En hund
+vard-0214 [Vårens första] Vad skulle man få äta mycket av om årets första fjäril var gul? | 0) Ägg / 1) Smör / 2) Ost / 3) Honung
+vard-0215 [Vårens första] Vad varslade det om i svensk folktro om årets första fjäril var svart? | 0) Rikedom / 1) Regn / 2) Sorg / 3) Bröllop
+vard-0216 [Säg det med blommor] Vad uttrycker man av tradition genom att ge någon en röd ros? | 0) Saknad / 1) Avund / 2) Kärlek / 3) Tacksamhet
+vard-0217 [Säg det med blommor] Vad kallas det symbolspråk där buketter bär hemliga budskap, omtyckt på 1800-talet? | 0) Blomsterspråk / 1) Rosenkrans / 2) Teckenspråk / 3) Trädgårdslatin
+vard-0218 [Säg det med blommor] Vilken blomma hängde romarna över dörren när ett möte var hemligt? | 0) En lilja / 1) En tulpan / 2) En vallmo / 3) En ros
+vard-0219 [Vart fjärde år] Vad fick kvinnor enligt en gammal tradition göra just på skottdagen? | 0) Dricka öl på krogen / 1) Bära byxor / 2) Fria till män / 3) Byta namn
+vard-0220 [Vart fjärde år] Vad skulle en brittisk man ge en kvinna vars frieri han avböjde under ett skottår? | 0) En psalmbok / 1) Handskar / 2) En höna / 3) En ring
+vard-0221 [Bröllop på gång] Vad kallades ett förlovat par förr? | 0) Fästfolk / 1) Ringfolk / 2) Löftesfolk / 3) Trofolk
+vard-0222 [Otursåldern] Vilken av dessa artister räknas till 27 Club, de som dog vid 27 års ålder? | 0) John Lennon / 1) Janis Joplin / 2) Freddie Mercury / 3) Elvis Presley
+vard-0223 [Gravens hemlighet] Vilken lord dog 1923 efter ett myggbett, vilket fick folk att tala om Tutankhamons förbannelse? | 0) Lord Kitchener / 1) Lord Kelvin / 2) Lord Byron / 3) Lord Carnarvon
+vard-0224 [Åttaarmad expert] Vilket djur blev berömt för att tippa rätt i Tysklands matcher under fotbolls-VM 2010? | 0) En papegoja / 1) En sköldpadda / 2) En elefant / 3) En bläckfisk
+vard-0225 [Från och med i morgon] I vilket land uppstod traditionen att avge nyårslöften? | 0) Ryssland / 1) Italien / 2) Frankrike / 3) USA
+vard-0226 [Född i rätt tecken] Vad behöver en astrolog veta om dig för att räkna ut ditt födelsehoroskop? | 0) Längd och vikt / 1) Blodgrupp och ögonfärg / 2) Föräldrarnas yrken / 3) Födelsetid och födelseort
+vard-0227 [Magiskt glas] Vad påstås man kunna se i en kristallkula? | 0) Framtiden / 1) Andras tankar / 2) Sin egen barndom / 3) Avlägsna planeter
+vard-0228 [Magiska sjuan] Varför sägs Newton ha lagt till färgen indigo i regnbågen? | 0) För att himlen är blå / 1) För att färgerna skulle bli sju / 2) För att han var färgblind / 3) För att hedra Indien
+vard-0229 [Evig kalender] Vad var de gamla nordiska runstavarna? | 0) Måttstockar / 1) Kalendrar / 2) Vandringskäppar / 3) Vapen
+vard-0230 [Med katten på kvasten] Vilka har svarta katter i folktron ofta kopplats ihop med? | 0) Riddare / 1) Änglar / 2) Häxor / 3) Sjöjungfrur
+vard-0231 [Med katten på kvasten] Vad innebar en svart katt i hemmet, enligt forntida egyptisk tro? | 0) Svält / 1) Krig / 2) Oväder / 3) Tur
+vard-0232 [Vad säger stjärnorna?] I vilken forntida kultur har astrologin sina rötter? | 0) Den minoiska / 1) Den babyloniska / 2) Den keltiska / 3) Den etruskiska
+vard-0233 [Tyst i skogen] Vilken fågels läte ansågs så olycksbådande att barn inte fick härma det? | 0) Berguvens / 1) Gökens / 2) Svanens / 3) Orrens
+vard-0234 [Akta grodan!] Varför skulle man inte skada en groda enligt svensk folktro? | 0) Den höll vargen borta / 1) Den vaktade gårdens brunn / 2) Den gav vårtor / 3) Den kunde vara en förtrollad människa
+vard-0235 [Kalla nätter] Vad är det för sorts nätter som kallas järnnätter? | 0) Åsknätter på hösten / 1) Stjärnklara nätter i januari / 2) Ljusa nätter vid midsommar / 3) Frostnätter på försommaren
+vard-0236 [Kall kung] Vad är kung Bore en personifikation av? | 0) Åskan / 1) Skogen / 2) Havet / 3) Vintern
+vard-0237 [Håll koll på kylen] Vad kallas den period i juli och augusti då mat sägs bli dålig extra fort? | 0) Hundveckan / 1) Fruntimmersveckan / 2) Rötmånaden / 3) Skördemånaden
+vard-0238 [Sista natten som ogift] Vad kallas festen som väninnorna ordnar för en blivande brud? | 0) Möhippa / 1) Kafferep / 2) Junta / 3) Brudvaka
+vard-0239 [Sista natten som ogift] Vad kallas svensexor och möhippor i Finland, efter ett tyskt ord? | 0) Polttare / 1) Pikkujoulu / 2) Vappen / 3) Talko
+vard-0240 [Vinkar och ler] Vad ska en guldfärgad maneki-neko locka till sig? | 0) Pengar / 1) Sömn / 2) Kärlek / 3) Regn
+vard-0241 [På scenen] Vad är enligt svenskt teaterskrock bättre att ge en skådespelare än ett ”lycka till”? | 0) En spark i baken / 1) Ett glas champagne / 2) En bukett rosor / 3) En kyss på handen
+vard-0242 [Bröllopsklänningen] Vilken brittisk prinsessas brudklänning satte fart på sagobröllopen 1981? | 0) Margarets / 1) Dianas / 2) Alexandras / 3) Annes
+vard-0243 [Bröllopsklänningen] Vilken färg blev vanligast på brudklänningar under andra hälften av 1800-talet? | 0) Vit / 1) Röd / 2) Svart / 3) Blå
+vard-0244 [Ja, jag vill!] Varifrån kommer seden att prästen uppmanar brudgummen att kyssa bruden? | 0) Svensk folkdans / 1) Romersk lag / 2) Bibeln / 3) Amerikansk film
+vard-0245 [Ja, jag vill!] Vem håller ofta brudens bukett under själva vigseln? | 0) Marskalken / 1) Svärmodern / 2) Prästen / 3) Brudtärnan
+vard-0246 [Österns visdom] Vad kallas den livskraft som feng shui försöker utnyttja på bästa sätt? | 0) Yoga / 1) Zen / 2) Qi / 3) Karma
+vard-0247 [Dagens namn] Vem har namnsdag den 1 maj, dagen efter att de stora vårbålen har brunnit? | 0) Sofia / 1) Majken / 2) Valborg / 3) Flora
+vard-0248 [Vägen fram] Vilka folktroväsen har man ibland tagit hänsyn till när vägar har byggts på Island? | 0) Sjöjungfrurna / 1) Tomtarna / 2) Alverna / 3) Trollen
+vard-0249 [Vid dopfunten] Vad ingick från början i att vara fadder, om barnets föräldrar dog? | 0) Att bli adoptivförälder / 1) Att ärva gården / 2) Att betala begravningen / 3) Att döpa om barnet
+vard-0250 [Djur på himlen] Vilket stjärntecken heter Taurus på latin och engelska? | 0) Stenbocken / 1) Oxen / 2) Lejonet / 3) Väduren

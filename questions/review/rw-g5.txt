@@ -1,171 +1,190 @@
-REWORD mus-0035: Var hölls Woodstockfestivalen 1969? | options: På en travbana / På en flygplats / På en golfbana / På en mjölkgård | correct: På en mjölkgård
-   GIVES AWAY noj-0040: Vilket år hölls Woodstockfestivalen? → 1969
-   note: states 1969, the answer to the Woodstock year question
-REWORD mus-0036: Vad spelade Jimi Hendrix i en berömd tolkning på Woodstockfestivalen 1969? | options: God Save the Queen / Yankee Doodle / USA:s nationalsång / Amazing Grace | correct: USA:s nationalsång
-   GIVES AWAY noj-0040: Vilket år hölls Woodstockfestivalen? → 1969
-   note: states 1969, the answer to the Woodstock year question
-REWORD mus-0111: Med vilken låt vann Loreen Eurovision Song Contest 2023? | options: Undo / Euphoria / Tattoo / Heroes | correct: Tattoo
-   GIVES AWAY noj-0024: Vem vann Eurovision Song Contest 2012 med låten Euphoria? → Loreen
-   note: names Loreen, the answer to 'who won 2012 with Euphoria'
-REWORD musa-0027: Vilket smeknamn har Mozarts sista symfoni, nr 41? | options: Pragsymfonin / Jupitersymfonin / Linzsymfonin / Hjältesymfonin | correct: Jupitersymfonin
-   GIVES AWAY musa-0246: Hur många symfonier skrev Wolfgang Amadeus Mozart enligt den vanliga numreringen? → 41
-   note: 'nr 41' gives away that Mozart wrote 41 symphonies
-REWORD musa-0032: Vem var ursprungligen tillägnad Beethovens tredje symfoni, Eroica? | options: Napoleon Bonaparte / Kejsar Frans II / George Washington / Ärkehertig Rudolf | correct: Napoleon Bonaparte
-   GIVES AWAY mus-0006: Vilket smeknamn har Beethovens tredje symfoni? → Eroica
-   note: names 'Eroica', the answer to the nickname question for the third symphony
-REWORD musb-0037: Vem var The Rolling Stones frontfigur i början, innan Jagger och Richards tog över? | options: Ian Stewart / Ronnie Wood / Bill Wyman / Brian Jones | correct: Brian Jones
-   GIVES AWAY mus-0122: Vem var sångare i The Rolling Stones när gruppen bildades? → Mick Jagger
-   note: 'innan Jagger och Richards tog över' gives away Jagger as singer; also muddles frontman vs singer
-REWORD musa-0143: Över vilket vatten försvann orkesterledaren Glenn Miller 1944? | options: Nordsjön / Atlanten / Medelhavet / Engelska kanalen | correct: Engelska kanalen
-   GIVES AWAY musa-0144: Vilken storbandsledare spelade in In the Mood och Moonlight Serenade? → Glenn Miller
-   note: names Glenn Miller, the answer to 'which bandleader recorded In the Mood'
-REWORD mus-0096: Vad kom Miles Davis utveckling av bebopen att kallas? | options: Swing / Free jazz / Hard bop / Cool jazz | correct: Cool jazz
-   GIVES AWAY mus-0095: Vilken jazzstil uppstod ur swingen på 1940-talet? → Bebop
-   note: mentions bebop, the answer to 'which style grew out of swing'
-REWORD musa-0134: Vilket år gjordes de första kända jazzinspelningarna, av Original Dixieland Jass Band? | options: 1917 / 1899 / 1929 / 1936 | correct: 1917
-   GIVES AWAY musa-0253: Vilken tidig jazzstil uppstod ur ragtime på 1910-talet och förknippas med New Orleans? → Dixieland
-   note: 'Original Dixieland Jass Band' gives away Dixieland
-REWORD musa-0162: Vilket bleckblåsinstrument spelas med en dragbygel? | options: Trombon / Trumpet / Tuba / Valthorn | correct: Trombon
-   GIVES AWAY musa-0238: Vilken instrumentgrupp hör trumpet, trombon och tuba till? → Bleckblås
-   note: 'bleckblåsinstrument' gives away the instrument-group answer
-REWORD musa-0159: Vilket av dessa träblåsinstrument har enkelt rörblad? | options: Oboe / Klarinett / Fagott / Engelskt horn | correct: Klarinett
-   GIVES AWAY noj-0034: Till vilken instrumentgrupp räknas saxofonen, trots att den är gjord av metall? → Träblåsinstrument
-   note: 'träblåsinstrument' gives away the woodwind answer
-REWORD musa-0160: Vilket stort träblåsinstrument har ett resonansrör som är vikt dubbelt? | options: Klarinett / Fagott / Oboe / Tvärflöjt | correct: Fagott
-   GIVES AWAY noj-0034: Till vilken instrumentgrupp räknas saxofonen, trots att den är gjord av metall? → Träblåsinstrument
-   note: 'träblåsinstrument' gives away the woodwind answer
-REWORD mus-0142: Vad kallas den högsta herrstämman, om man bortser från kontratenor? | options: Baryton / Bas / Tenor / Alt | correct: Tenor
-   GIVES AWAY musa-0249: Vad kallas det högsta manliga röstläget, vanligt i barockmusik? → Kontratenor
-   note: 'om man bortser från kontratenor' gives away the countertenor answer
-REWORD musa-0250: Vad kallas det mörkare kvinnliga röstläget, under sopranen i en kör? | options: Tenor / Diskant / Bas / Alt | correct: Alt
-   GIVES AWAY mus-0018: Vad kallas den högsta damstämman i en blandad kör? → Sopran
-   note: 'under sopranen' gives away soprano as the answer
-REWORD mus-0086: Vem skrev texten till Du gamla, du fria 1844? | options: Carl Jonas Love Almqvist / Esaias Tegnér / Johan Ludvig Runeberg / Richard Dybeck | correct: Richard Dybeck
-   GIVES AWAY noj-0013: Vilken sång används som Sveriges nationalsång? → Du gamla, du fria
-   note: names Du gamla, du fria, the answer to the national anthem question
-REWORD mus-0049: Vem organiserade Live Aid 1985 tillsammans med Midge Ure? | options: Phil Collins / Bono / Bob Geldof / Sting | correct: Bob Geldof
-   GIVES AWAY noj-0107: Vilket år hölls välgörenhetskonserten Live Aid på Wembley Stadium? → 1985
-   note: states 1985, the answer to the Live Aid year question
-REWORD musa-0132: Vilket stycke inleder Jan Johanssons album Jazz på svenska? | options: Visa från Utanmyra / Emigrantvisa / Polska från Bingsjö / Gånglåt från Mockfjärd | correct: Visa från Utanmyra
-   GIVES AWAY musa-0131: Vilken svensk jazzpianist gav 1964 ut albumet Jazz på svenska? → Jan Johansson
-   note: 'Jan Johanssons album' gives away Jan Johansson
-REWORD musa-0117: Vad heter Edvard Griegs villa vid Bergen, där han bosatte sig 1885? | options: Ainola / Lysøen / Troldhaugen / Gamlehaugen | correct: Troldhaugen
-   GIVES AWAY mus-0109: Vilken stad var Edvard Griegs hemstad? → Bergen
-   note: 'villa vid Bergen' gives away Bergen as Grieg's home town
-REWORD myta-0115: Från vilket land skulle Jason hämta det gyllene skinnet? | options: Troja / Kolchis / Frygien / Lydien | correct: Kolchis
-   GIVES AWAY kul-0283: Vad sökte Jason och argonauterna? → Det gyllene skinnet
-   note: names the golden fleece, the answer of kul-0283
-REWORD myta-0116: Vilken trolldomskunnig kungadotter hjälpte Jason att vinna det gyllene skinnet? | options: Medea / Kassandra / Kirke / Ariadne | correct: Medea
-   GIVES AWAY kul-0283: Vad sökte Jason och argonauterna? → Det gyllene skinnet
-   note: names the golden fleece, the answer of kul-0283
-REWORD myta-0141: I vilken flod doppade Thetis Akilles för att göra honom osårbar? | options: Styx / Nilen / Acheron / Lethe | correct: Styx
-   GIVES AWAY myta-0142: Vad hette hjälten Akilles mor? → Thetis
-   note: names Thetis, the answer of myta-0142
-REWORD myta-0156: Vilket namn uppgav Odysseus för cyklopen Polyfemos? | options: Ingen / Någon / Vandraren / Främling | correct: Ingen
-   GIVES AWAY kul-0280: Vad heter cyklopen som Odysseus bländar? → Polyfemos
-   note: names Polyfemos, the answer of kul-0280
-REWORD myta-0096: Hur kunde Perseus se Medusa utan att förvandlas till sten? | options: Han blundade och lyssnade / Han såg hennes spegelbild i sin sköld / Han bar en förtrollad ögonbindel / Han anföll henne i totalt mörker | correct: Han såg hennes spegelbild i sin sköld
-   GIVES AWAY myta-0237: Vad hände med den som såg gorgonen Medusa i ögonen? → Den förvandlades till sten
-   note: states turning to stone, the answer of myta-0237
-REWORD mytb-0033: Vilken av gudarna födde den åttafotade hästen Sleipner? | options: Loke / Frigg / Freja / Heimdall | correct: Loke
-   GIVES AWAY kul-0028: Vad heter Odens åttafotade häst? → Sleipner
-   note: names Sleipner, the answer of kul-0028
-REWORD mytb-0044: Vilka slags väsen smidde Tors hammare Mjölner? | options: Jättar / Alver / Dvärgar / Vaner | correct: Dvärgar
-   GIVES AWAY kul-0250: Vad heter Tors hammare? → Mjölner
-   note: names Mjolner, the answer of kul-0250
-REWORD mytb-0010: Vilken gudasläkt tillhör Njord, Frej och Freja? | options: Vanerna / Alverna / Jättarna / Asarna | correct: Vanerna
-   GIVES AWAY mytb-0009: Vem är far till syskonen Frej och Freja? → Njord
-   note: names Njord, the answer of mytb-0009
-REWORD mytb-0090: Vem fick i uppdrag att ge tillbaka Excalibur till Damen i sjön när Artur dog? | options: Sir Lancelot / Sir Gawain / Sir Bedivere / Sir Percival | correct: Sir Bedivere
-   GIVES AWAY mytb-0080: Vem gav i en version av legenden kung Artur svärdet Excalibur? → Damen i sjön
-   note: names Damen i sjon, the answer of mytb-0080
-REWORD mytb-0137: Vilket djur är elefantguden Ganeshas ständige följeslagare? | options: En kobra / En påfågel / En tiger / En råtta | correct: En råtta
-   GIVES AWAY mytb-0136: Vilken hinduisk gud brukar avbildas med elefanthuvud? → Ganesha
-   note: calls Ganesha the elephant god, giving away mytb-0136
-REWORD mytb-0161: Vart drog sig solgudinnan Amaterasu tillbaka så att hela världen förmörkades? | options: In i en grotta / Ner i havet / Till månen / Upp på Fuji | correct: In i en grotta
-   GIVES AWAY mytb-0160: Vem är solens gudinna och den viktigaste kami i shinto? → Amaterasu
-   note: names Amaterasu, the answer of mytb-0160
-REWORD myta-0121: Vad gjorde Oidipus när han förstod att han dödat sin far och gift sig med sin mor? | options: Stack ut sina ögon / Kastade sig i havet / Flydde till Kreta / Blev präst hos Apollon | correct: Stack ut sina ögon
-   GIVES AWAY myta-0123: Vilken mytisk kung dödade ovetande sin far och gifte sig med sin mor? → Oidipus
-   note: names Oidipus, the answer of myta-0123
-REWORD myta-0152: Vilken gud gav Kassandra förmågan att se framtiden? | options: Zeus / Poseidon / Apollon / Hermes | correct: Apollon
-   GIVES AWAY myta-0151: Vilken trojansk prinsessa kunde se framtiden men blev aldrig trodd? → Kassandra
-   note: names Kassandra, the answer of myta-0151
-REWORD myta-0103: Vilken hjälte red på Pegasos och besegrade monstret Chimaira? | options: Theseus / Jason / Perseus / Bellerofon | correct: Bellerofon
-   GIVES AWAY myta-0099: Vilken bevingad häst föddes ur Medusas blod? → Pegasos
-   note: names Pegasos, the answer of myta-0099
-REWORD myta-0079: Vad var det enda som fanns kvar i Pandoras ask när hon stängde den? | options: Visheten / Hoppet / Kärleken / Döden | correct: Hoppet
-   GIVES AWAY myta-0078: Vem var enligt grekisk mytologi den första kvinnan? → Pandora
-   note: names Pandora, the answer of myta-0078
-REWORD myta-0182: Vad lade man i den dödes mun som betalning till färjkarlen Charon? | options: En nyckel / Ett mynt / En pärla / Ett frö | correct: Ett mynt
-   GIVES AWAY myta-0181: Vad hette färjkarlen som förde de dödas själar över floden till dödsriket? → Charon
-   note: names Charon, the answer of myta-0181
-REWORD myta-0206: Vem fick köra sin far Helios solvagn men förlorade kontrollen över den? | options: Faethon / Hyperion / Ikaros / Bellerofon | correct: Faethon
-   GIVES AWAY myta-0194: Vilken grekisk gud var en personifiering av solen? → Helios
-   note: names Helios, the answer of myta-0194
-REWORD myta-0047: Vilken månad har fått sitt namn efter den tvåansiktade guden Janus? | options: Mars / Juli / Juni / Januari | correct: Januari
-   GIVES AWAY kul-0271: Vilken romersk gud avbildas med två ansikten? → Janus
-   note: names Janus as two-faced, the answer of kul-0271
-REWORD myta-0024: Vad hette jaktgudinnan Artemis hos romarna? | options: Diana / Ceres / Minerva / Vesta | correct: Diana
-   GIVES AWAY myta-0241: Vilken grekisk gudinna var jaktens gudinna? → Artemis
-   note: names Artemis as hunting goddess, the answer of myta-0241
-REWORD mytb-0247: Vilket djur förledde Eva att äta av kunskapens träd? | options: Apan / Ormen / Räven / Korpen | correct: Ormen
-   GIVES AWAY mytb-0222: Vilket träd hade Gud förbjudit Adam och Eva att äta av i Edens trädgård? → Kunskapens träd
-   note: names the tree of knowledge, the answer of mytb-0222
-REWORD myta-0089: Vad hette draken som vaktade hesperidernas gyllene äpplen? | options: Python / Fafner / Ladon / Tyfon | correct: Ladon
-   GIVES AWAY myta-0088: Vad skulle Herakles hämta från hesperidernas trädgård? → Gyllene äpplen
-   note: mentions the golden apples, the answer of myta-0088
-REWORD natb-0173: Vid vilken synvinkel runt solen eller månen syns den vanligaste halon? | options: 90 grader / 22 grader / 41 grader / 46 grader | correct: 22 grader
-   GIVES AWAY natb-0247: Vad kallas ringar och bågar som ibland syns runt solen eller månen? → Halo
-   note: says 'halon' (answer of natb-0247)
-REWORD natb-0102: Vad kallas en kulle av jordtäckt is som växer fram i permafrostområden? | options: Drumlin / Tombolo / Nunatak / Pingo | correct: Pingo
-   GIVES AWAY natb-0101: Vad kallas mark som inte tinar upp över noll grader under minst två år i rad? → Permafrost
-   note: says 'permafrostområden' (answer of natb-0101)
-REWORD natb-0030: Vilken förkastning i Kalifornien utgör gränsen mellan Stillahavsplattan och Nordamerikanska plattan? | options: Wasatchförkastningen / San Andreasförkastningen / Nordanatoliska förkastningen / Alpinförkastningen | correct: San Andreasförkastningen
-   GIVES AWAY natb-0256: Vad kallas en brottzon i berggrunden där bergmassorna har förskjutits mot varandra? → Förkastning
-   note: 'Vilken förkastning' gives away answer Förkastning
-REWORD natb-0068: Vilket mineral är smaragden en grön variant av? | options: Kvarts / Beryll / Turmalin / Korund | correct: Beryll
-   GIVES AWAY natb-0069: Vilken färg har ädelstenen smaragd? → Grön
-   note: 'en grön variant' gives away answer Grön
-REWORD natb-0070: Vilken färg har korund som kallas safir? | options: Grön / Svart / Blå / Röd | correct: Blå
-   GIVES AWAY natb-0067: Rubin är en röd variant av vilket mineral? → Korund
-   note: 'korund' in question is the answer of natb-0067
-REWORD nata-0029: Efter vem har rafflesian, släktet med världens största blomma, fått sitt namn? | options: James Cook / Joseph Banks / Alfred Russel Wallace / Stamford Raffles | correct: Stamford Raffles
-   GIVES AWAY dju-0058: Vilken växt på Sumatra och Borneo har världens största blomma? → Rafflesia
-   note: 'rafflesian ... världens största blomma' gives away Rafflesia
-REWORD nata-0097: Vilken växtgrupp saknar xylem, kärlväxternas vattenledande vävnad? | options: Gräs / Ormbunkar / Mossor / Barrträd | correct: Mossor
-   GIVES AWAY nata-0096: Vilken vävnad transporterar vatten och mineraler från rötterna och ut i växten? → Xylem
-   note: 'saknar xylem' is the answer of nata-0096
-REWORD natb-0019: Vad betyder namnet Anak Krakatau, på ön som steg upp ur havet 1930? | options: Krakataus öga / Krakataus hjärta / Krakataus eld / Krakataus barn | correct: Krakataus barn
-   GIVES AWAY dju-0090: Vilken indonesisk vulkanö slets sönder vid ett jätteutbrott i augusti 1883? → Krakatau
-   note: 'Anak Krakatau' contains the answer Krakatau
-REWORD natb-0049: Vad hette världshavet som omgav superkontinenten Pangea? | options: Rheiska havet / Tethys / Iapetus / Panthalassa | correct: Panthalassa
-   GIVES AWAY dju-0096: Vad hette superkontinenten som fanns innan kontinentaldriften delade upp den i dagens kontinenter? → Pangea
-   note: 'superkontinenten Pangea' is the answer of dju-0096
-REWORD dju-0096: Vad hette superkontinenten som fanns innan kontinentaldriften delade upp den i dagens kontinenter? | options: Rodinia / Pannotia / Kenorland / Pangea | correct: Pangea
-   GIVES AWAY vet-0137: Vilken teori lade Alfred Wegener fram 1912? → Kontinentaldriften
-   note: 'kontinentaldriften' is the answer of vet-0137
-REWORD natb-0130: Vad kallas den väderfront som uppstår när en kallfront möter en varmfront? | options: Stationär front / Polarfront / Torrfront / Ocklusionsfront | correct: Ocklusionsfront
-   GIVES AWAY natb-0129: Vad kallas gränsen där kall luft rör sig mot varm luft och tränger in under den? → Kallfront
-   note: 'kallfront' is the answer of natb-0129
-REWORD natb-0134: Vad kallas frusen dagg? | options: Hagel / Snöblandat regn / Frost / Isbark | correct: Frost
-   GIVES AWAY natb-0229: Vad kallas de små vattendroppar som bildas på gräs och föremål på morgonen och kvällen? → Dagg
-   note: 'frusen dagg' gives away answer Dagg
-REWORD natb-0177: Efter vilken sagogestalt har hägringen fata morgana fått sitt namn? | options: Fen Morgana / Nymfen Echo / Sirenen Lorelei / Häxan Circe | correct: Fen Morgana
-   GIVES AWAY natb-0175: Vad kallas det när en torr väg ser blank och regnvåt ut en varm sommardag? → Hägring
-   note: 'hägringen' is the answer of natb-0175
-REWORD nata-0153: Vad är Gunung Mulu nationalpark på Borneo mest berömd för? | options: Vulkaner / Grottor / Gejsrar / Korallrev | correct: Grottor
-   GIVES AWAY nata-0152: På vilken ö ligger Kinabalu nationalpark? → Borneo
-   note: 'på Borneo' is the answer of nata-0152
-REWORD natb-0120: Vilken siffra på Beaufortskalan motsvarar orkan? | options: 12 / 10 / 20 / 15 | correct: 12
-   GIVES AWAY natb-0234: Vad kallas vind med en medelhastighet på minst 32,7 meter per sekund? → Orkan
-   note: 'orkan' is the answer of natb-0234
-REWORD nata-0239: Vad kallas överföringen av pollen från ståndarna till pistillens märke? | options: Transpiration / Pollinering / Fotosyntes / Groning | correct: Pollinering
-   GIVES AWAY nata-0213: Vad kallas blommans kvinnliga könsorgan? → Pistill
-   note: 'pistillens märke' gives away Pistill (and ståndare)
-REWORD natb-0246: Från vilket språk kommer ordet glaciär? | options: Italienska / Franska / Isländska / Tyska | correct: Franska
-   GIVES AWAY natb-0222: Vad kallas en stor massa av snö och is som långsamt rör sig av sin egen tyngd? → Glaciär
-   note: 'ordet glaciär' is the answer of natb-0222
-REWORD nata-0044: Vilken svensk sägs ofta vara den moderna mykologins fader? | options: Pehr Kalm / Carl von Linné / Elias Fries / Carl Peter Thunberg | correct: Elias Fries
-   GIVES AWAY nata-0043: Vad kallas läran om svampar? → Mykologi
-   note: 'mykologins fader' is the answer of nata-0043
+REWORD musd-0095: Vilket musikaliskt uttryck för avtagande styrka är motsatsen till crescendo? | options: Accelerando / Diminuendo / Ritardando / Sforzando | correct: Diminuendo
+   GIVES AWAY mus-0033: Vad betyder crescendo i noter? → Tilltagande styrka
+   note: säger att crescendo är motsatsen till avtagande styrka
+REWORD musd-0027: Vilket instrument spelade Louis Armstrong i början av sin bana, innan han blev känd som trumpetare? | options: Klarinett / Trombon / Saxofon / Kornett | correct: Kornett
+   GIVES AWAY musa-0255: Vilket instrument spelade Louis Armstrong? → Trumpet
+   note: säger att Armstrong blev känd som trumpetare
+REWORD musc-0094: Vem är sångare i norska a-ha? | options: Morten Harket / Magne Furuholmen / Pål Waaktaar / Jahn Teigen | correct: Morten Harket
+   GIVES AWAY noj-0039: Från vilket land kommer popgruppen a-ha, känd för Take on Me? → Norge
+   note: säger norska a-ha
+REWORD musc-0126: Vilken samisk sångerska från Karasjok i Norge har förnyat jojken med jazz och rock? | options: Ella Marie Hætta Isaksen / Mari Boine / Sofia Jannok / Wimme Saari | correct: Mari Boine
+   GIVES AWAY mus-0113: Vad kallas det urgamla samiska sångsättet? → Jojk
+   note: samisk sångerska och jojken
+REWORD musc-0180: Varifrån kommer namnet på proggbandet Hoola Bandoola Band? | options: En afrikansk dans / En tecknad kortfilm med Kalle Anka / En barnvisa från Skåne / En hawaiiansk ramsa | correct: En tecknad kortfilm med Kalle Anka
+   GIVES AWAY musc-0182: Vad kallas 1970-talets svenska musikrörelse oftast i dag? → Proggen
+   note: ordet proggbandet
+REWORD musc-0181: Vilket proggband gav ut albumen Livet är en fest och Barn av vår tid? | options: Hoola Bandoola Band / Contact / Blå Tåget / Nationalteatern | correct: Nationalteatern
+   GIVES AWAY musc-0182: Vad kallas 1970-talets svenska musikrörelse oftast i dag? → Proggen
+   note: ordet proggband
+REWORD musc-0143: Vilket proggband spelade först in låten som Ebba Grön gjorde känd som Staten & kapitalet? | options: Hoola Bandoola Band / Träd, Gräs och Stenar / Blå Tåget / Nationalteatern | correct: Blå Tåget
+   GIVES AWAY musc-0182: Vad kallas 1970-talets svenska musikrörelse oftast i dag? → Proggen
+   note: ordet proggband
+REWORD mytd-0062: Vilken indisk apgud tror vissa att den kinesiske Apkungen Sun Wukong bygger på? | options: Indra / Hanuman / Garuda / Ganesha | correct: Hanuman
+   GIVES AWAY mytb-0248: Vilket djur är Sun Wukong i kinesisk mytologi? → En apa
+   note: calls Sun Wukong the Monkey King
+REWORD mytd-0201: Vem jagade enligt hawaiiansk myt eldgudinnan Pele från Tahiti till Hawaii? | options: Hennes storasyster / Havets gud / Hennes mor / En jättehaj | correct: Hennes storasyster
+   GIVES AWAY mytb-0177: Vilken ögrupps mytologi har vulkangudinnan Pele? → Hawaii
+   note: 'hawaiiansk myt eldgudinnan Pele'
+REWORD mytc-0065: Hur tog sig bonden Lalli i kapp biskop Henrik enligt den finländska legenden? | options: På skidor / Till häst / Med båt / Med släde | correct: På skidor
+   GIVES AWAY mytc-0064: Biskop Henrik, som enligt legenden dräptes på 1150-talet, räknas som apostel och skyddshelgon för vilket land? → Finland
+   note: biskop Henrik in 'den finländska legenden'
+REWORD natc-0059: Hur stort är solens bidrag till tidvattnet jämfört med månens? | options: Dubbelt så stort / Tio gånger större / Ungefär lika stort / Knappt hälften så stort | correct: Knappt hälften så stort
+   GIVES AWAY dju-0094: Vad orsakar framför allt tidvattnet? → Månens gravitation
+   note: Texten säger att månen påverkar tidvattnet mest
+REWORD natc-0089: Vad kallas fält av rundslipade stenar som vågorna format på stränder som landhöjningen sedan lyft upp? | options: Moränfält / Rullstensåsar / Blockhav / Klapperstensfält | correct: Klapperstensfält
+   GIVES AWAY dju-0113: Vad kallas det när jordskorpan, som i Skandinavien efter inlandsisen, höjer sig i förhållande till havet? → Landhöjning
+   note: Texten säger att landhöjningen lyft stränderna
+REWORD natc-0132: Vad kallas havsvikar i olika stadier av att snöras av från Östersjön genom landhöjningen? | options: Kärr och mossar / Flador och glosjöar / Fjordar och sund / Laguner och atoller | correct: Flador och glosjöar
+   GIVES AWAY dju-0113: Vad kallas det när jordskorpan, som i Skandinavien efter inlandsisen, höjer sig i förhållande till havet? → Landhöjning
+   note: Texten säger landhöjningen
+REWORD natc-0231: Vilket fartyg gjorde 1872–1876 en expedition som lade grunden för oceanografin? | options: HMS Endeavour / HMS Challenger / HMS Beagle / HMS Bounty | correct: HMS Challenger
+   GIVES AWAY natc-0134: Vad kallas läran om haven? → Oceanografi
+   note: Texten säger oceanografin
+REWORD natc-0232: Vad kallas en vak i havsisen som hålls öppen hela vintern av starka strömmar? | options: Nunatak / Polynia / Growler / Firn | correct: Polynia
+   GIVES AWAY natc-0238: Vad kallas en öppning i istäcket på en frusen sjö? → Vak
+   note: Texten säger vak i havsisen
+REWORD natc-0038: Vad kallas havsdjur som aktivt simmar, som valar, bläckfiskar och fiskar, till skillnad från plankton? | options: Bentos / Nekton / Pleuston / Neuston | correct: Nekton
+   GIVES AWAY natc-0037: Vad kallas de organismer som mest driver passivt med havets strömmar? → Plankton
+   note: Texten ställer simmande djur mot plankton
+REWORD natc-0178: Vad kallas gränsen mellan grundvattnet och markvattnet ovanför? | options: Strandlinjen / Språngskiktet / Vattendelaren / Grundvattenytan | correct: Grundvattenytan
+   GIVES AWAY natc-0094: Vad kallas vattnet som bildas när nederbörd sakta tränger ned genom marken och samlas under jord? → Grundvatten
+   note: Texten säger grundvattnet
+REWORD natc-0218: Vad kallas en geologisk bildning som lagrar grundvatten och släpper igenom det så väl att det kan utvinnas? | options: Akvifer / Kapillärzon / Artesisk brunn / Akvedukt | correct: Akvifer
+   GIVES AWAY natc-0094: Vad kallas vattnet som bildas när nederbörd sakta tränger ned genom marken och samlas under jord? → Grundvatten
+   note: Texten säger grundvatten
+REWORD natc-0225: Vad kallas en mindre halvö eller landspets som sticker ut i vattnet? | options: Fjärd / Holme / Udde / Sund | correct: Udde
+   GIVES AWAY natc-0239: Vad kallas ett landområde som omges av vatten på tre av fyra sidor? → Halvö
+   note: Texten säger halvö
+REWORD dju-0098: Vad kallas en ringformig ö av korall som omger en lagun? | options: Barriärrev / Atoll / Holme / Skär | correct: Atoll
+   GIVES AWAY natc-0085: Vad kallas ett grunt vatten som skilts från havet av smala landremsor eller korallrev? → Lagun
+   note: Texten säger att korallön omger en lagun
+REWORD natc-0086: Vad kallas korallrev som löper längs en kust men en bit ut i havet, med en lagun innanför? | options: Barriärrev / Atoll / Kantrev / Fläckrev | correct: Barriärrev
+   GIVES AWAY natc-0085: Vad kallas ett grunt vatten som skilts från havet av smala landremsor eller korallrev? → Lagun
+   note: Texten säger lagun innanför revet
+REWORD natb-0073: Vad kallas mineralformen av natriumklorid, alltså vanligt salt? | options: Fluorit / Gips / Kalcit / Halit | correct: Halit
+   GIVES AWAY natc-0110: Vilket salt utgör den allra största delen av saltet i havsvatten? → Natriumklorid
+   note: Texten säger natriumklorid, alltså vanligt salt
+REWORD natd-0010: Vilka färgämnen ger kantarellen dess gula färg? | options: Klorofyller / Karotenoider / Antocyaner / Melaniner | correct: Karotenoider
+   GIVES AWAY nat-0012: Vilken matsvamp kallas ibland skogens guld? → Kantarell
+   note: Texten säger att kantarellen är gul (ämnet Skogens guld)
+REWORD natd-0087: Vilket helgon har gett namn åt brittsommaren? | options: Heliga Birgitta / Heliga Lucia / Sankt Olof / Sankt Göran | correct: Heliga Birgitta
+   GIVES AWAY natd-0086: Vad kallas en period med varma, soliga dagar kring den 7 oktober? → Brittsommar
+   note: Texten säger brittsommaren
+REWORD natd-0084: Varför kan man se midnattssol en bit söder om norra polcirkeln kring midsommar? | options: Månen reflekterar solljuset / Jordens rotation saktar in / Ljusbrytningen i atmosfären / Jordbanan är elliptisk | correct: Ljusbrytningen i atmosfären
+   GIVES AWAY nat-0056: Vad kallas det när solen i norra Sverige inte går ner under horisonten på hela dygnet? → Midnattssol
+   note: Texten säger midnattssol
+REWORD natd-0106: Vilken fågel är känd för att sprida ekar genom att gömma ekollon i marken? | options: Korsnäbb / Sidensvans / Gök / Nötskrika | correct: Nötskrika
+   GIVES AWAY nat-0011: Vilket träd får ekollon? → Ek
+   note: Texten kopplar ek till ekollon
+REWORD natd-0207: Vid ungefär vilken ålder börjar en ek få ekollon? | options: 40–50 år / 10–15 år / 150–200 år / 3–5 år | correct: 40–50 år
+   GIVES AWAY nat-0011: Vilket träd får ekollon? → Ek
+   note: Texten säger att eken får ekollon
+REWORD natd-0182: Vad bidrar algen med i en lav? | options: Vatten från luften / Energi genom fotosyntes / Skydd mot kyla / Fäste mot underlaget | correct: Energi genom fotosyntes
+   GIVES AWAY nat-0090: Vilka två slags organismer bildar tillsammans en lav? → Svamp och alg
+   note: Texten säger att en lav har en alg
+REWORD natd-0248: Vilket besvär har avkok på islandslav använts mot? | options: Håravfall / Åksjuka / Hosta / Tandvärk | correct: Hosta
+   GIVES AWAY natd-0016: Vad är den så kallade islandsmossan egentligen för slags organism? → En lav
+   note: Texten säger islandslav
+REWORD natd-0229: Vad kallas en lavin där ett helt stycke av snötäcket lossnar på en gång? | options: Lössnölavin / Flaklavin / Slasklavin / Dammlavin | correct: Flaklavin
+   GIVES AWAY natb-0223: Vad kallas en stor mängd snö som rasar i snabb rörelse nedför en sluttning? → Lavin
+   note: Texten säger lavin där snötäcke lossnar
+REWORD natb-0144: I vilket land ligger Tornado Alley, där tromber är som vanligast? | options: Argentina / Kanada / USA / Australien | correct: USA
+   GIVES AWAY natd-0227: Vad kallas en tromb med ett annat ord? → Tornado
+   note: Texten säger Tornado Alley och tromber
+REWORD natd-0228: Vilka två årstider talar man främst om i monsunområden? | options: Vår och höst / Ljusperiod och mörkerperiod / Frostperiod och töperiod / Regnperiod och torrperiod | correct: Regnperiod och torrperiod
+   GIVES AWAY dju-0086: Vad kallas en vind som återkommer periodiskt på grund av temperaturskillnader mellan hav och land och ofta ger regnrika somrar? → Monsun
+   note: Texten säger monsunområden
+REWORD natd-0181: Vilka av dessa växter sprider sig med sporer i stället för frön? | options: Gräs / Rosor / Granar / Mossor | correct: Mossor
+   GIVES AWAY nata-0093: Hur sprider sig ormbunkar? → Med sporer
+   note: Texten säger sprider sig med sporer
+REWORD natb-0198: Vilken bergart går ofta i dagen på Stora alvaret på Öland? | options: Granit / Gnejs / Sandsten / Kalksten | correct: Kalksten
+   GIVES AWAY natd-0161: Vilket svenskt ord för karg mark på kalkberg används även av forskare utomlands? → Alvar
+   note: Texten säger Stora alvaret; svaret är kalksten
+REWORD nata-0096: Vilken vävnad transporterar vatten och mineraler från rötterna och ut i växten? | options: Kambium / Epidermis / Floem / Xylem | correct: Xylem
+   GIVES AWAY natd-0158: Vilken del av växten tar normalt upp vatten och näringsämnen ur jorden? → Roten
+   note: Texten säger vatten från rötterna
+REWORD dju-0124: Vad kallas björkens vita, yttre barklager? | options: Bast / Näver / Kork / Kambium | correct: Näver
+   GIVES AWAY natd-0103: Vilket lövträd känns lättast igen på sin vita stam med svarta fläckar? → Björk
+   note: Texten säger björkens vita bark
+   GIVES AWAY natd-0159: Vad kallas det skyddande yttre skiktet på ett träds stam och grenar? → Bark
+   note: Texten säger barklager, yttre skikt
+REWORD natd-0205: Vilken egenskap hos näver gjorde att den passade så bra under gamla torvtak? | options: Den är självlysande / Den är brandsäker / Den är magnetisk / Den är vattentät | correct: Den är vattentät
+   GIVES AWAY dju-0124: Vad kallas björkens vita, yttre barklager? → Näver
+   note: Texten säger näver (ämnet Björkens gåva)
+REWORD dju-0066: Vad kallas metoden att datera trä med hjälp av årsringar? | options: Varvkronologi / Palynologi / Kol-14-metoden / Dendrokronologi | correct: Dendrokronologi
+   GIVES AWAY natd-0101: Vad kan man räkna på en stubbe för att se hur många år trädet levde? → Årsringarna
+   note: Texten säger datera med årsringar
+REWORD natd-0102: Var i trädstammen finns den yngsta årsringen? | options: Ytterst, närmast barken / Innerst, i märgen / Närmast roten / Halvvägs in i stammen | correct: Ytterst, närmast barken
+   GIVES AWAY natd-0101: Vad kan man räkna på en stubbe för att se hur många år trädet levde? → Årsringarna
+   note: Texten säger årsringen
+REWORD rymc-0054: Vilken NASA-flygledare är mest känd för att ha lett räddningen av Apollo 13:s besättning? | options: Chris Kraft / James Webb / Gene Kranz / Wernher von Braun | correct: Gene Kranz
+   GIVES AWAY rymb-0201: Hur gick det för besättningen på Apollo 13 år 1970? → Alla tre kom hem levande
+   note: Texten säger räddningen av besättningen
+REWORD rymc-0144: Vilken högtid inföll när Apollo 8 kretsade runt månen i december 1968? | options: Nyårsafton / Thanksgiving / Lucia / Julafton | correct: Julafton
+   GIVES AWAY rymb-0196: Vilket Apollouppdrag var det första där människor rundade månen, i december 1968? → Apollo 8
+   note: Texten säger Apollo 8 runt månen december 1968
+REWORD rymc-0147: Vad heter rymdkapseln som ska föra astronauterna i NASA:s Artemisprogram? | options: Starliner / Apollo / Orion / Dragon | correct: Orion
+   GIVES AWAY rymc-0146: Vad heter NASA:s nya månprogram, vars första obemannade färd sköts upp 2022? → Artemis
+   note: Texten säger Artemisprogram
+REWORD rymc-0148: Vilket land utöver USA har en astronaut i Artemis II-besättningen, som presenterades 2023? | options: Tyskland / Storbritannien / Kanada / Japan | correct: Kanada
+   GIVES AWAY rymc-0146: Vad heter NASA:s nya månprogram, vars första obemannade färd sköts upp 2022? → Artemis
+   note: Texten säger Artemis II
+REWORD rymc-0216: Vilken raket är Artemisprogrammets huvudsakliga bärraket? | options: Saturn V / Space Launch System / Falcon Heavy / Starship | correct: Space Launch System
+   GIVES AWAY rymc-0146: Vad heter NASA:s nya månprogram, vars första obemannade färd sköts upp 2022? → Artemis
+   note: Texten säger Artemisprogrammet
+REWORD rymd-0144: Vad kallas astrologiska förutsägelser som bygger på de tolv stjärntecknen? | options: Almanackor / Efemerider / Kalendarier / Horoskop | correct: Horoskop
+   GIVES AWAY rymd-0145: Vad kallas den förmenta konsten att ur himlakropparnas lägen dra slutsatser om människors öden? → Astrologi
+   note: Texten säger astrologiska förutsägelser
+   GIVES AWAY rymb-0235: I hur många stjärntecken delas zodiaken traditionellt in? → Tolv
+   note: Texten säger tolv stjärntecken
+REWORD rymd-0142: Hur många grader av himlen omfattar vart och ett av de tolv stjärntecknen? | options: 24 grader / 30 grader / 12 grader / 36 grader | correct: 30 grader
+   GIVES AWAY rymb-0235: I hur många stjärntecken delas zodiaken traditionellt in? → Tolv
+   note: Texten säger tolv stjärntecken
+REWORD rymc-0231: Vad var den sovjetiska rymdstationen Mirs huvudsakliga uppgift? | options: Att övervaka USA militärt / Att vara ett vetenskapligt laboratorium / Att tanka månraketer / Att vara ett rymdhotell | correct: Att vara ett vetenskapligt laboratorium
+   GIVES AWAY rymb-0210: Vilket land byggde rymdstationen Mir, som började sättas ihop 1986? → Sovjetunionen
+   note: Texten säger sovjetiska rymdstationen Mir
+REWORD rymc-0201: Med vilket rymdföretags farkost flög dansken Andreas Mogensen till ISS 2023? | options: SpaceX / Boeing / Blue Origin / Roskosmos | correct: SpaceX
+   GIVES AWAY rymb-0232: Vem blev 2015 Danmarks förste astronaut i rymden? → Andreas Mogensen
+   note: Texten säger dansken Andreas Mogensen
+REWORD rymb-0250: Vad kallades Apollo-Sojuz-testprojektet 1975, den första dockningen mellan USA och Sovjetunionen, i pressen? | options: Handslaget i rymden / Fredsringen / Rymdbron / Brödraskapet i rymden | correct: Handslaget i rymden
+   GIVES AWAY rymc-0115: Vad kallas det när två rymdfarkoster låses ihop med varandra ute i rymden? → Dockning
+   note: Texten säger dockningen
+REWORD rymd-0197: Vad kallas punkten rakt under betraktaren, motsatsen till zenit? | options: Meridian / Nadir / Azimut / Apex | correct: Nadir
+   GIVES AWAY rymd-0071: Vad kallas den punkt på himlavalvet som ligger rakt ovanför betraktaren? → Zenit
+   note: Texten säger zenit
+REWORD rymd-0233: Vad kallas den himmelskoordinat som anger hur många grader norr eller söder om himmelsekvatorn ett objekt står? | options: Azimut / Deklination / Elongation / Rektascension | correct: Deklination
+   GIVES AWAY rymd-0225: Vad kallas jordens ekvator projicerad ut på himlen? → Himmelsekvatorn
+   note: Texten säger himmelsekvatorn
+REWORD rymd-0103: Vilken persisk astronom beskrev Stora magellanska molnet redan på 900-talet? | options: As-Sufi / Al-Battani / Ulug Beg / Al-Biruni | correct: As-Sufi
+   GIVES AWAY rymb-0061: Vilka två dvärggalaxer kretsar kring Vintergatan och syns tydligt på södra stjärnhimlen? → Magellanska molnen
+   note: Texten säger Stora magellanska molnet
+REWORD rymc-0033: Vad betyder namnet Tiangong, som Kina har gett sina rymdstationer? | options: Den röda draken / Den stora muren / Morgonstjärnan / Det himmelska palatset | correct: Det himmelska palatset
+   GIVES AWAY rymb-0217: Vilket land driver rymdstationen Tiangong? → Kina
+   note: Texten säger att Tiangong är Kinas
+REWORD rymc-0237: Vad skilde ESA:s sond Rosetta från tidigare kometsonder som Giotto och Stardust? | options: Den var bemannad / Den sköts upp från månen / Den följde med kometen i stället för att flyga förbi / Den drevs med segel | correct: Den följde med kometen i stället för att flyga förbi
+   GIVES AWAY rymb-0172: Vad landade ESA:s landare Philae på i november 2014? → En komet
+   note: Texten säger Rosetta följde med kometen
+   GIVES AWAY vrl-0139: Vilken europeisk rymdsond flög nära Halleys komet i mars 1986? → Giotto
+   note: Texten säger kometsonden Giotto
+REWORD rymc-0232: Vad var Aleksej Leonov, mannen bakom den första rymdpromenaden, också verksam som? | options: Kompositör / Författare / Konstnär / Skådespelare | correct: Konstnär
+   GIVES AWAY rymb-0190: Vem genomförde den första rymdpromenaden år 1965? → Aleksej Leonov
+   note: Texten säger Leonov bakom första rymdpromenaden
+REWORD rymc-0010: Varför hade Aleksej Leonov svårt att ta sig in i luftslussen efter den första rymdpromenaden 1965? | options: Rymddräkten hade expanderat / Syrgasen hade tagit slut / Luckan hade frusit fast / Livlinan hade trasslat in sig | correct: Rymddräkten hade expanderat
+   GIVES AWAY rymb-0190: Vem genomförde den första rymdpromenaden år 1965? → Aleksej Leonov
+   note: Texten säger Leonovs första rymdpromenad
+   GIVES AWAY rymc-0112: Vad kallas det när en rymdfarare vistas utanför sin farkost ute i rymden? → Rymdpromenad
+   note: Texten säger rymdpromenaden
+REWORD rymc-0230: Vilket datum 1961 gjorde Jurij Gagarin sin rymdfärd med Vostok 1? | options: 20 juli / 12 april / 1 maj / 4 oktober | correct: 12 april
+   GIVES AWAY rymb-0184: Vad hette farkosten som den första människan i rymden flög runt jorden i? → Vostok 1
+   note: Texten säger Gagarin med Vostok 1
+REWORD rymc-0041: Vad betyder Tjajka, Valentina Teresjkovas anropsnamn under rymdfärden 1963? | options: Duvan / Svalan / Måsen / Örnen | correct: Måsen
+   GIVES AWAY vet-0144: Vem blev 1963 den första kvinnan i rymden? → Valentina Teresjkova
+   note: Texten säger Teresjkovas rymdfärd 1963
+REWORD rymd-0129: Vad trodde man att solen huvudsakligen bestod av innan Cecilia Payne 1925 visade att den mest är väte? | options: Järn / Syre / Kol / Kisel | correct: Järn
+   GIVES AWAY ryma-0003: Vilket grundämne är bränslet i solens kärnfusion? → Väte
+   note: Texten säger att solen mest är väte
+REWORD rymc-0015: Ungefär hur länge varade Alan Shepards rymdfärd 1961, en kastbanefärd? | options: 5 timmar / 108 minuter / 15 minuter / Ett dygn | correct: 15 minuter
+   GIVES AWAY rymc-0119: Vad kallas en rymdfärd där farkosten inte får fart nog för en omloppsbana utan faller tillbaka? → Kastbanefärd
+   note: Texten säger kastbanefärd
+   GIVES AWAY rymb-0187: Vem blev 1961 den förste amerikanen i rymden? → Alan Shepard
+   note: Texten säger Alan Shepards rymdfärd 1961

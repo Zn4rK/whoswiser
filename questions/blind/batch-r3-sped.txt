@@ -1,0 +1,250 @@
+sped-0001 [Vid biljardbordet] Vilken brittisk officer brukar räknas som snookerns uppfinnare? | 0) Joe Davis / 1) Neville Chamberlain / 2) Arthur Conan Doyle / 3) Robert Baden-Powell
+sped-0002 [Ord från snookern] Vad betydde det engelska slangordet snooker ursprungligen? | 0) En liten fisk / 1) En smal biljardkö / 2) En gammal sjöman / 3) En oerfaren kadett
+sped-0003 [Snookerregler] Hur många poäng får motståndaren minst vid en foul i snooker? | 0) 4 / 1) 1 / 2) 2 / 3) 7
+sped-0004 [Snookerregler] Vilken av de färgade bollarna i snooker är värd minst, två poäng? | 0) Grön / 1) Brun / 2) Gul / 3) Blå
+sped-0005 [Snookerregler] Vad kallas ett break på minst 100 poäng i snooker? | 0) Strike / 1) Grand slam / 2) Century / 3) Full house
+sped-0006 [Snookerns historia] Vem vann den berömda VM-finalen i snooker 1985 på sista svarta bollen? | 0) Dennis Taylor / 1) Steve Davis / 2) Alex Higgins / 3) Jimmy White
+sped-0007 [Snookerns historia] Vilken spelare dominerade snookern på 1990-talet med sju VM-titlar? | 0) John Higgins / 1) Steve Davis / 2) Stephen Hendry / 3) Ray Reardon
+sped-0008 [Snookerns historia] Vilken snookerspelare gick till sex VM-finaler utan att vinna någon av dem? | 0) Jimmy White / 1) Dennis Taylor / 2) John Parrott / 3) Alex Higgins
+sped-0009 [Snookerns historia] Vilken snookerspelare dominerade 1980-talet och sades synas oftare i tv än premiärministern? | 0) Joe Davis / 1) Stephen Hendry / 2) Ray Reardon / 3) Steve Davis
+sped-0010 [Snookerns historia] Vad kallas det i snooker att vinna VM, UK Championship och Masters? | 0) Grand Slam / 1) Hat trick / 2) Triple Crown / 3) Treklövern
+sped-0011 [Snookerns hem] I vilken engelsk stad ligger The Crucible, där VM i snooker spelats sedan 1977? | 0) Manchester / 1) Birmingham / 2) Sheffield / 3) Nottingham
+sped-0012 [Smeknamn vid bordet] Vilket smeknamn har Ronnie O'Sullivan fått för sin snabba spelstil? | 0) The Whirlwind / 1) The Nugget / 2) The Rocket / 3) The Hurricane
+sped-0013 [Vid poolbordet] Vilka bollar är vita med en färgad rand i poolbiljard? | 0) Nummer 1–7 / 1) Nummer 9–15 / 2) Nummer 8–15 / 3) Nummer 2–8
+sped-0014 [Vid poolbordet] Vilken boll måste alltid träffas först i 9-ball? | 0) Den med högst nummer / 1) Den med lägst nummer / 2) Nian / 3) Valfri boll
+sped-0015 [Vid biljardbordet] Vad saknar ett carambolebord till skillnad från pool- och snookerbord? | 0) Hål / 1) Vallar / 2) Duk / 3) Markeringsprickar
+sped-0016 [Vid biljardbordet] Hur många bollar spelar man med i carambole? | 0) Fyra / 1) Sex / 2) Tre / 3) Tio
+sped-0017 [Svensk biljard] I vilken biljardgren har svensken Torbjörn Blomdahl blivit världsmästare flera gånger? | 0) Snooker / 1) Trevallars carambole / 2) 9-ball / 3) Straight pool
+sped-0018 [Biljardbollar] Vilket material, som ibland fick bollarna att explodera, ersatte elfenben i biljardbollar på 1800-talet? | 0) Bakelit / 1) Gummi / 2) Porslin / 3) Celluloid
+sped-0019 [På Shakespeares scen] I vilken av Shakespeares pjäser föreslår en drottning att man ska spela biljard? | 0) Antonius och Cleopatra / 1) Hamlet / 2) Macbeth / 3) En midsommarnattsdröm
+sped-0020 [Poolns stjärnor] Från vilket land kommer poolspelaren Efren Reyes, kallad Magikern? | 0) Mexiko / 1) Filippinerna / 2) Taiwan / 3) Spanien
+sped-0021 [Vid darttavlan] På vilken höjd över golvet ska mitten av en darttavla sitta? | 0) 152 cm / 1) 160 cm / 2) 173 cm / 3) 190 cm
+sped-0022 [Vid darttavlan] Hur långt från darttavlan ska fotmärket, kastlinjen, vara? | 0) 237 cm / 1) 173 cm / 2) 200 cm / 3) 305 cm
+sped-0023 [Pilkastning] Hur många poäng ger den yttre gröna ringen runt mitten av en darttavla? | 0) 10 / 1) 25 / 2) 20 / 3) 30
+sped-0024 [Pilkastning] I hur många sektioner med poäng är en vanlig darttavla indelad? | 0) 12 / 1) 20 / 2) 16 / 3) 24
+sped-0025 [Pilkastning] Vad ger en pil som träffar den inre smala ringen halvvägs in på en darttavla? | 0) Tredubbla poängen / 1) Dubbla poängen / 2) Noll poäng / 3) Femtio poäng
+sped-0026 [Dartens ord] Vad kallas det i dart när en pil fastnar i en annan pil som redan sitter i tavlan? | 0) En Robin Hood / 1) En Wilhelm Tell / 2) En Cupido / 3) En dubbelpil
+sped-0027 [Dartens ord] Vad kallas kastlinjen i dart på engelska? | 0) Oche / 1) Tee / 2) Crease / 3) Baseline
+sped-0028 [Dartens historia] Vad ska krogägaren Anakin ha bevisat inför domstolen i Leeds 1908? | 0) Att pilar är ofarliga vapen / 1) Att dart är ett skicklighetsspel / 2) Att dart är äldre än schack / 3) Att alla pubar behöver tavla
+sped-0029 [Svensk dart] Vilken svensk vann den prestigefyllda darttävlingen News of the World 1978 och 1980? | 0) Stefan Lord / 1) Magnus Caris / 2) Dennis Nilsson / 3) Jeffery De Graaf
+sped-0030 [Dartens hem] I vilken byggnad i London avgörs PDC:s världsmästerskap i dart sedan 2008? | 0) Royal Albert Hall / 1) Alexandra Palace / 2) Wembley Arena / 3) Crystal Palace
+sped-0031 [Dartens hem] På vilken klubb i Frimley Green spelades BDO:s VM i dart från mitten av 1980-talet? | 0) Circus Tavern / 1) Jollees Cabaret Club / 2) Winter Gardens / 3) Lakeside Country Club
+sped-0032 [Dartens historia] Vilket år hölls det första världsmästerskapet i dart? | 0) 1978 / 1) 1958 / 2) 1968 / 3) 1988
+sped-0033 [Smeknamn vid tavlan] Vilket smeknamn hade den femfaldige världsmästaren i dart Eric Bristow? | 0) The Power / 1) Mighty Mike / 2) The Crafty Cockney / 3) The Nuke
+sped-0034 [Dartens stjärnor] Vilken engelsman, kallad The Nuke, blev 2025 den yngste världsmästaren i dart genom tiderna? | 0) Luke Humphries / 1) Rob Cross / 2) Michael Smith / 3) Luke Littler
+sped-0035 [Dartens stjärnor] Från vilket land kommer Michael van Gerwen, världsmästare i dart 2014, 2017 och 2019? | 0) Belgien / 1) Tyskland / 2) Sydafrika / 3) Nederländerna
+sped-0036 [I bowlinghallen] Vad kallas det i bowling när två käglor med mellanrum står kvar efter första klotet? | 0) Turkey / 1) Split / 2) Gutter / 3) Spärr
+sped-0037 [I bowlinghallen] Av vilket träslag är kärnan i en vanlig bowlingkägla? | 0) Lönn / 1) Björk / 2) Ek / 3) Bok
+sped-0038 [I bowlinghallen] Vilken färg har de två ränderna på en vanlig bowlingkägla? | 0) Svarta / 1) Röda / 2) Blå / 3) Gröna
+sped-0039 [I bowlinghallen] Ungefär hur långt är det från övertrampslinjen till den första käglan i bowling? | 0) 18,2 meter / 1) 12,4 meter / 2) 24,6 meter / 3) 30,0 meter
+sped-0040 [Bowlingens historia] Hur stod käglorna i den äldre amerikanska bowlingen med nio käglor? | 0) I en triangel / 1) I en fyrkant / 2) I en cirkel / 3) På en rak rad
+sped-0041 [Kägelbanan] Vad saknar ett kägelklot som ett bowlingklot har? | 0) En tyngdkärna / 1) Hål för fingrarna / 2) Rund form / 3) Ett plastskal
+sped-0042 [Kägelbanan] Hur många käglor ställs upp i det klassiska europeiska spelet kägel? | 0) Sex / 1) Nio / 2) Åtta / 3) Tolv
+sped-0043 [På gräsmattan] Vilken engelsk sjöhjälte spelade enligt legenden bowls när den spanska armadan närmade sig? | 0) Horatio Nelson / 1) Walter Raleigh / 2) Francis Drake / 3) James Cook
+sped-0044 [På gräsmattan] Vad är speciellt med kloten i bowls? | 0) De rullar inte rakt / 1) De är fyrkantiga / 2) De är ihåliga / 3) De har handtag
+sped-0045 [På gräsmattan] Vad kallas det lilla målklotet man siktar mot i bowls? | 0) Lillen / 1) Pallino / 2) Jack / 3) Cochonnet
+sped-0046 [På gräsmattan] I vilken stad skrev en advokat de moderna reglerna för bowls 1848–1849? | 0) London / 1) Dublin / 2) Glasgow / 3) Melbourne
+sped-0047 [På grusplanen] Var måste en spelare stå när klotet kastas i pétanque? | 0) Bakom en rak linje / 1) Med båda fötterna i en ring / 2) På ett ben / 3) Valfritt på planen
+sped-0048 [På grusplanen] Till hur många poäng spelas ett parti boule i regel? | 0) 11 / 1) 15 / 2) 13 / 3) 21
+sped-0049 [På grusplanen] Vad kallas det i boule när ens klot slår bort motståndarens och stannar på dess plats? | 0) Plomb / 1) Casquette / 2) Carreau / 3) Paket
+sped-0050 [På grusplanen] Ur vilket äldre kulspel från Provence utvecklades pétanque? | 0) Bocce / 1) Jeu provençal / 2) Jeu de paume / 3) Palla
+sped-0051 [På grusplanen] Hur många klot har varje spelare när man spelar trippel i boule? | 0) Ett / 1) Tre / 2) Två / 3) Fyra
+sped-0052 [Klot på italienska] Vad heter den vita målbollen i boccia? | 0) Lillen / 1) Pallino / 2) Jack / 3) Bocino
+sped-0053 [Klot på italienska] Vid vilka Paralympics tävlade man i boccia för första gången? | 0) 1960 / 1) 1972 / 2) 1984 / 3) 1996
+sped-0054 [Kubbkastning] På vilken ö arrangeras VM i kubb sedan 1995? | 0) Öland / 1) Åland / 2) Gotland / 3) Bornholm
+sped-0055 [Kubbkastning] Vad kallas det förbjudna kastet i kubb där pinnen roterar horisontellt i luften? | 0) Propellerkast / 1) Snurrkast / 2) Helikopterkast / 3) Vingkast
+sped-0056 [Kubbkastning] Vad händer om man råkar fälla kungen i kubb innan motståndarens alla kubbar är fällda? | 0) Kungen ställs upp igen / 1) Man får ett extra kast / 2) Spelet börjar om / 3) Man förlorar spelet
+sped-0057 [Kubbkastning] Vad kallas spelet som liknar kubb i Norge? | 0) Kilkasting / 1) Kongespill / 2) Pinnekast / 3) Klossball
+sped-0058 [Kubbkastning] Vilket påstående om kubb har inte gått att styrka? | 0) Att det spelas med kastpinnar / 1) Att det har en kung i mitten / 2) Att det spelas utomhus / 3) Att det är ett gotländskt vikingaspel
+sped-0059 [Kubbkastning] Hur många vanliga kubbar finns det i ett kubbspel, utöver kungen? | 0) 6 / 1) 10 / 2) 8 / 3) 12
+sped-0060 [Kungen i mitten] Vad kallas de fällda kubbar som kastas över och reses upp på motståndarens planhalva? | 0) Baskubbar / 1) Kungskubbar / 2) Hörnkubbar / 3) Fältkubbar
+sped-0061 [Finsk sommarlek] Från vilket land kommer kastspelet mölkky? | 0) Estland / 1) Norge / 2) Finland / 3) Island
+sped-0062 [Finsk sommarlek] Hur många poäng ska man nå exakt för att vinna i mölkky? | 0) 50 / 1) 21 / 2) 40 / 3) 100
+sped-0063 [Finsk sommarlek] Vad händer i mölkky om en spelare får fler poäng än 50? | 0) Spelaren vinner ändå / 1) Poängen nollställs / 2) Spelaren åker ut / 3) Poängen sjunker till 25
+sped-0064 [Gotländska kast] Vad kastar man mot en pinne i det gotländska spelet varpa? | 0) Flata stenar / 1) Hästskor / 2) Träkubbar / 3) Järnklot
+sped-0065 [Spel på däck] Var är shuffleboard ett särskilt populärt tidsfördriv? | 0) På tåg / 1) I fängelser / 2) På kryssningsfartyg / 3) På flygplatser
+sped-0066 [Klubba och båge] Vad kallas det i krocket att träffa pinnen när man passerat alla bågar? | 0) Att pega ut / 1) Att krockera / 2) Att bågna / 3) Att sluta
+sped-0067 [Klubba och båge] Vad får man i krocket när man träffar ett annat klot med sitt eget? | 0) En minuspoäng / 1) Ta bort klotet / 2) Ett extra slag / 3) Byta klot
+sped-0068 [Dagens ord] Hur många försök har man på sig att gissa dagens ord i Wordle? | 0) Sex / 1) Fyra / 2) Fem / 3) Tio
+sped-0069 [Dagens ord] Vilken färg får en bokstav i Wordle som finns i ordet men står på fel plats? | 0) Gul / 1) Grön / 2) Grå / 3) Röd
+sped-0070 [Dagens ord] Vem skapade det webbläsarbaserade ordspelet Wordle? | 0) Will Shortz / 1) Josh Wardle / 2) Markus Persson / 3) Dong Nguyen
+sped-0071 [Dagens ord] Vilket brädspel från 1970 liknar Wordle i sin uppbyggnad? | 0) Scrabble / 1) Boggle / 2) Othello / 3) Mastermind
+sped-0072 [Bokstavsbrickor] Hur många blanka brickor finns det i ett vanligt Scrabblespel? | 0) Ingen / 1) Två / 2) Fyra / 3) Sex
+sped-0073 [Bokstavsbrickor] Hur stor är spelplanen i det nya Alfapet som Alga tog fram? | 0) 13 gånger 13 rutor / 1) 15 gånger 15 rutor / 2) 17 gånger 17 rutor / 3) 19 gånger 19 rutor
+sped-0074 [Bokstavsbrickor] Vilket svenskt spelföretag tillverkar korsordsspelet Alfapet? | 0) Alga / 1) Kärnan / 2) Brio / 3) Peliko
+sped-0075 [I mobilen] Hur många brickor har varje spelare på sitt ställ i Wordfeud? | 0) Fem / 1) Åtta / 2) Sju / 3) Tio
+sped-0076 [I mobilen] Hur många extrapoäng får man i Wordfeud om man lägger alla sju brickor i samma drag? | 0) 40 / 1) 25 / 2) 50 / 3) 100
+sped-0077 [I mobilen] Vilken ordlista använder Wordfeud när man spelar på svenska? | 0) SAOB / 1) Svensk ordbok / 2) SAOL / 3) Nationalencyklopedin
+sped-0078 [Kors och tvärs] I vilken amerikansk tidning publicerades det första moderna korsordet 1913? | 0) New York World / 1) The New York Times / 2) Chicago Tribune / 3) The Washington Post
+sped-0079 [Kors och tvärs] Under vilket namn publicerades det första svenska korsordet i Göteborgs-Tidningen 1924? | 0) Krysset / 1) Ordknut / 2) Ordfläta / 3) Bokstavsväv
+sped-0080 [Kors och tvärs] Vad kallas bildkrysset, med ledorden inne i rutnätet, på många andra språk? | 0) Danskt korsord / 1) Japanskt korsord / 2) Svenskt korsord / 3) Amerikanskt korsord
+sped-0081 [Kors och tvärs] I vilket land lanserades bildkrysset för första gången, 1948? | 0) Sverige / 1) Norge / 2) Finland / 3) Danmark
+sped-0082 [Kors och tvärs] Vad kallas korsordet utan nycklar, där varje nummer motsvarar en bokstav? | 0) Rebus / 1) Ordfläta / 2) Akrostikon / 3) Krypto
+sped-0083 [Kors och tvärs] Vad kallas pusslet där man ska leta upp och ringa in ord i en färdig bokstavshärva? | 0) Ordfläta / 1) Ordsök / 2) Krypto / 3) Bildkryss
+sped-0084 [I radion] Vilken veckodag sänds Melodikrysset i Sveriges Radio? | 0) Fredag / 1) Lördag / 2) Söndag / 3) Onsdag
+sped-0085 [I radion] Vem var programledare och korsordskonstruktör för Melodikrysset 1996–2022? | 0) Anders Eldeman / 1) Peter Granberg / 2) Bo Schedin / 3) Bengt Haslum
+sped-0086 [Gamla gåtor] Vad är svaret på folkgåtan om trädet med tolv grenar, fyra reden per gren och sju ungar i varje rede? | 0) Veckan / 1) Året / 2) Månen / 3) Stjärnhimlen
+sped-0087 [Gamla gåtor] Vilket djur är svaret på gåtan om mannen vid väggen med lädersporrar och läderskägg? | 0) Bocken / 1) Tuppen / 2) Katten / 3) Hästen
+sped-0088 [Gamla gåtor] Vad kan man kasta över gården och ner i brunnen men ändå behålla, enligt den gamla gåtan? | 0) Rösten / 1) Skuggan / 2) Namnet / 3) Blicken
+sped-0089 [Gamla gåtor] Vad är det som alla vill bli men ingen vill vara, enligt den gamla gåtan? | 0) Rik / 1) Lång / 2) Kändis / 3) Gammal
+sped-0090 [Gamla gåtor] Vart flyger alla fåglar enligt den gamla skämtgåtan? | 0) Söderut / 1) Dit näbben pekar / 2) Mot solen / 3) Hem till boet
+sped-0091 [Gamla gåtor] Vilket är det tyngsta trädet i världen enligt den gamla svenska gåtan? | 0) Tiggarstaven / 1) Järnek / 2) Galgen / 3) Ekkistan
+sped-0092 [Gissa gåtan] Vad syftar gåtan på, om en far med oräkneliga pengar, en duk ingen kan vika och ett äpple ingen kan äta? | 0) Havet / 1) Skogen / 2) Kungen / 3) Stjärnhimlen
+sped-0093 [Fornnordiska gåtor] Vilken gud framför gåtorna i stället för Gestumblinde inför kung Heidrek i Hervarar saga? | 0) Oden / 1) Tor / 2) Loke / 3) Balder
+sped-0094 [Gåtornas historia] Vilken fornengelsk handskrift innehåller över 90 gåtor? | 0) Beowulfhandskriften / 1) Book of Kells / 2) Domesday Book / 3) Exeterboken
+sped-0095 [Logiska nötter] Vilken känd person påstås, utan belägg, ha hittat på logikgåtan Vem äger zebran? | 0) Lewis Carroll / 1) Isaac Newton / 2) Bertrand Russell / 3) Albert Einstein
+sped-0096 [Logiska nötter] I vilken tidskrift publicerades logikgåtan Vem äger zebran? 1962? | 0) Scientific American / 1) Reader's Digest / 2) Life International / 3) The New Yorker
+sped-0097 [Logiska nötter] Vad döljer sig bakom de två förlorande dörrarna i Monty Hall-problemet? | 0) Getter / 1) Åsnor / 2) Tomma rum / 3) Kycklingar
+sped-0098 [Logiska nötter] Vilken logiker skrev de berömda pusslen om riddare och skurkar, Knights and Knaves? | 0) Raymond Smullyan / 1) Martin Gardner / 2) Lewis Carroll / 3) Kurt Gödel
+sped-0099 [Logiska nötter] Vem myntade begreppet lateralt tänkande i en bok från 1967? | 0) Martin Gardner / 1) Tony Buzan / 2) Daniel Kahneman / 3) Edward de Bono
+sped-0100 [Pusselbitar] Hur många pinnar har spelet Tornen i Hanoi? | 0) Två / 1) Fyra / 2) Fem / 3) Tre
+sped-0101 [Pusselbitar] Hur många rutor rymmer ramen i ett femtonspel? | 0) 15 / 1) 20 / 2) 25 / 3) 16
+sped-0102 [Pusselbitar] Vilken dansk uppfinnare skapade somakuben år 1936? | 0) Ole Kirk Christiansen / 1) Piet Hein / 2) Niels Bohr / 3) Arne Jacobsen
+sped-0103 [Pusselbitar] Av hur många bitar består en somakub? | 0) Fem / 1) Sju / 2) Nio / 3) Tolv
+sped-0104 [Ensam vid brädet] Var satt enligt sägnen adelsmannen som uppfann brädspelet solitär? | 0) I Bastiljen / 1) I Towern / 2) På Château d'If / 3) I Kalmar slott
+sped-0105 [Ensam vid brädet] Var ska den sista pjäsen helst hamna när man klarar brädspelet solitär? | 0) I ett hörn / 1) Utanför brädet / 2) I mitten av brädet / 3) På startrutan
+sped-0106 [Japanska pussel] Vad växer fram när man löser ett nonogram, även kallat japanskt bildkryss? | 0) Ett ord / 1) En summa / 2) Ett citat / 3) En bild
+sped-0107 [Japanska pussel] Vad ska man rita mellan öarna i logikpusslet hashiwokakero? | 0) Vägar / 1) Murar / 2) Broar / 3) Pilar
+sped-0108 [Japanska pussel] Vad står i de diagonalt delade svarta rutorna i ett kakuro? | 0) Bokstäver / 1) Pilar / 2) Summor / 3) Bilder
+sped-0109 [Kortlekens historia] Vilka symboler är färgerna i traditionella italienska och spanska kortlekar? | 0) Hjärter, ruter, klöver och spader / 1) Solar, månar, stjärnor och kors / 2) Mynt, bägare, svärd och stavar / 3) Kronor, liljor, rosor och sköldar
+sped-0110 [Kortlekens historia] Vilket kort ersattes av damen i kortleken på 1400-talet? | 0) Riddaren / 1) Biskopen / 2) Narren / 3) Prinsen
+sped-0111 [Vid kortbordet] Vad kallas det när man saknar kort i den färg som spelas? | 0) Renons / 1) Maska / 2) Sang / 3) Talong
+sped-0112 [Vid kortbordet] Vad kallas högen som spelarna drar nya kort från under ett kortspel? | 0) Pott / 1) Stick / 2) Talong / 3) Renons
+sped-0113 [Vid kortbordet] Vad kallas spelaren som börjar spelet, oftast den som sitter till vänster om given? | 0) Bakhand / 1) Spelförare / 2) Förhand / 3) Träkarl
+sped-0114 [Poker] I vilket land uppstod poker på 1800-talet? | 0) Frankrike / 1) England / 2) Mexiko / 3) USA
+sped-0115 [Svenska kortspel] Vilket kortspel har kallats Sveriges nationalkortspel? | 0) Kille / 1) Femkort / 2) Vira / 3) Kasino
+sped-0116 [Svenska kortspel] Vad isolerade enligt traditionen deltagarna vid tinget på Vira bruk, där kortspelet vira ska ha uppfunnits? | 0) Ett snöoväder / 1) En översvämning / 2) En pestepidemi / 3) Ett krig
+sped-0117 [Bridge] Vad kallas det i bridge att spela utan trumf? | 0) Pass / 1) Renons / 2) Slam / 3) Sang
+sped-0118 [Bridge] Vad kallas de fyra spelarna vid ett bridgebord? | 0) A, B, C och D / 1) Nord, öst, syd och väst / 2) Kung, dam, knekt och ess / 3) Röd, blå, gul och grön
+sped-0119 [Bridge] Hur många stick ska spelföraren ta om slutbudet i bridge är fyra spader? | 0) 10 / 1) 4 / 2) 8 / 3) 13
+sped-0120 [Whist] Hur bestäms trumffärgen i klassisk engelsk whist? | 0) Given väljer fritt / 1) Genom budgivning / 2) Spader är alltid trumf / 3) Sista kortet i given visas upp
+sped-0121 [Poker] Vem vinner om den ena pokerspelaren har tretal och den andra två par? | 0) Den med två par / 1) Den med tretal / 2) Det blir delad pott / 3) Den med högst kort
+sped-0122 [Poker] Vad kallas en pokerhand med fem kort i följd som inte alla har samma färg? | 0) Färg / 1) Stege / 2) Kåk / 3) Fyrtal
+sped-0123 [Poker] Vilken färg är mest värd när två spelare har varsin royal flush i poker? | 0) Ingen, alla färger är lika / 1) Spader / 2) Hjärter / 3) Ruter
+sped-0124 [Poker] Vad kallas föremålet som visar vem som är giv vid ett pokerbord? | 0) Big blind / 1) Kicker / 2) Ante / 3) Dealer button
+sped-0125 [Poker] Vilket pokerspel spelas i huvudtävlingen i World Series of Poker? | 0) No limit Texas hold'em / 1) Pot limit Omaha / 2) Sjustöt / 3) Femkortsdrag
+sped-0126 [Runt pokerbordet] Hur gammal måste man minst vara för att delta i pokertävlingen World Series of Poker i Las Vegas? | 0) 16 år / 1) 18 år / 2) 21 år / 3) 25 år
+sped-0127 [Runt pokerbordet] Hur många egna kort får varje spelare i Omaha hold'em? | 0) Två / 1) Tre / 2) Fyra / 3) Fem
+sped-0128 [Runt pokerbordet] Vilken stad har Texas lagstiftande församling utsett till Texas hold'ems födelseplats? | 0) Robstown / 1) Austin / 2) Amarillo / 3) El Paso
+sped-0129 [Pokerlegender] Vilken amatör, som bara spelat på internet, vann World Series of Poker 2003? | 0) Chris Moneymaker / 1) Doyle Brunson / 2) Phil Hellmuth / 3) Johnny Chan
+sped-0130 [Pokerlegender] Vilken starthand i poker har fått namnet Doyle Brunson? | 0) Tia och tvåa / 1) Ess och kung / 2) Två ess / 3) Sjua och tvåa
+sped-0131 [Kasinospel] Vad kallas det i Black Jack när man får över 21? | 0) Mätt / 1) Sur / 2) Bränd / 3) Tjock
+sped-0132 [Kasinospel] Hur mycket är kung, dam och knekt värda i Black Jack? | 0) 10 / 1) 1 / 2) 11 / 3) 13
+sped-0133 [Kasinospel] Vad heter den svenska varianten av Black Jack? | 0) Sjutton / 1) Trettioett / 2) Tjugotvå / 3) Tjugoett
+sped-0134 [Kasinospel] Vad får man göra i Black Jack om man får två kort av samma valör? | 0) Byta dem mot nya / 1) Splitta dem till två händer / 2) Kräva ny giv / 3) Visa dealerns kort
+sped-0135 [Kasinospel] Hur många kort till får man när man dubblar insatsen i Black Jack? | 0) Två / 1) Exakt ett / 2) Tre / 3) Valfritt antal
+sped-0136 [Kasinospel] Vad är gynnsamt för spelaren enligt korträkningens princip i Black Jack? | 0) Många höga kort kvar i leken / 1) Många låga kort kvar i leken / 2) Att dealern har ess / 3) Att få kort finns kvar
+sped-0137 [Tjugoett eller inte] Vilken poäng ska handen komma så nära som möjligt i baccarat? | 0) 7 / 1) 15 / 2) 21 / 3) 9
+sped-0138 [Tjugoett eller inte] Hur många poäng är en kung värd i baccarat? | 0) 1 / 1) 10 / 2) 0 / 3) 13
+sped-0139 [Tjugoett eller inte] Vilket annat namn på baccarat används bland annat på svenska kasinon? | 0) Trente et quarante / 1) Punto banco / 2) Pai gow / 3) Sic bo
+sped-0140 [Tjugoett eller inte] Vad betyder chemin de fer, namnet på en variant av baccarat? | 0) Järnhand / 1) Järnväg / 2) Vägskäl / 3) Järnkors
+sped-0141 [Bond vid spelbordet] Vilket kortspel har en central roll i Ian Flemings roman Casino Royale? | 0) Baccarat / 1) Poker / 2) Black Jack / 3) Bridge
+sped-0142 [Runt hjulet] Vilken fransk matematiker sägs ha uppfunnit rouletten? | 0) René Descartes / 1) Blaise Pascal / 2) Pierre de Fermat / 3) Joseph Fourier
+sped-0143 [Runt hjulet] I vilken tysk kurort lanserade bröderna Blanc rouletten med en enda nolla 1843? | 0) Baden-Baden / 1) Wiesbaden / 2) Bad Ems / 3) Bad Homburg
+sped-0144 [Runt hjulet] Åt vilket håll snurrar kulan i roulette i förhållande till hjulet? | 0) I samma riktning / 1) I motsatt riktning / 2) Den ligger still / 3) Det varierar fritt
+sped-0145 [Runt hjulet] Vilken summa får man om man adderar alla nummer på ett europeiskt roulettehjul? | 0) 333 / 1) 666 / 2) 555 / 3) 777
+sped-0146 [Runt hjulet] Vad gör man efter varje förlust enligt spelsystemet martingal? | 0) Halverar insatsen / 1) Byter färg / 2) Står över en omgång / 3) Dubblar insatsen
+sped-0147 [Tjugoett eller inte] Vad kallas den som kastar tärningarna i craps? | 0) Pitcher / 1) Caller / 2) Banker / 3) Shooter
+sped-0148 [Lottdragning] Från vilket land härstammar spelet keno? | 0) Kina / 1) Frankrike / 2) Italien / 3) USA
+sped-0149 [Lottdragning] Vad kallas det extra nummer som dras bland de vinnande i Svenska Spels Keno? | 0) Super Keno / 1) Keno Extra / 2) Kung Keno / 3) Drottning Keno
+sped-0150 [På kasinot] Vad betyder det italienska ordet casino ursprungligen? | 0) Spelbord / 1) Stor sal / 2) Litet hus / 3) Lyckohjul
+sped-0151 [På kasinot] I vilken stad öppnade det första kända kasinot, Ridotto, år 1638? | 0) Venedig / 1) Monte Carlo / 2) Baden-Baden / 3) Paris
+sped-0152 [På kasinot] Vad betyder det franska ordet hasard, som gett hasardspel dess namn? | 0) Fara / 1) Pengar / 2) Lek / 3) Slump
+sped-0153 [På kasinot] Vad syftar armen på i namnet enarmad bandit? | 0) Krupiärens arm / 1) En robotarm som delar ut vinster / 2) Visaren på hjulet / 3) Spakens hävarm på sidan
+sped-0154 [På kasinot] Under vilket varumärke återinfördes spelautomater i Sverige 1996? | 0) Lucky Lisa / 1) Jack Vegas / 2) Vegas Lotto / 3) Joker
+sped-0155 [På kasinot] Vad kallas den kasinoanställda som snurrar roulettehjulet och ropar ut vinnande nummer? | 0) Croupier / 1) Concierge / 2) Sommelier / 3) Bookmaker
+sped-0156 [Där lyckan avgör] Vilket kasinohotell på Las Vegas Strip har en kopia av Eiffeltornet? | 0) Caesars Palace / 1) The Venetian / 2) Bellagio / 3) Paris Las Vegas
+sped-0157 [Där lyckan avgör] Vilken norrländsk stad fick ett av Sveriges två första statliga kasinon 2001? | 0) Umeå / 1) Luleå / 2) Östersund / 3) Sundsvall
+sped-0158 [Svenska kortspel] Vilket kort kallas stora kasino i kortspelet kasino? | 0) Spader två / 1) Hjärter ess / 2) Klöver kung / 3) Ruter tio
+sped-0159 [Svenska kortspel] Vilket kortspel, troligen uppfunnet i Sverige omkring 1980, blandar pokerhänder med spel om sista sticket? | 0) Kille / 1) Vira / 2) Skitgubbe / 3) Chicago
+sped-0160 [Svenska kortspel] Vem tar hem potten i det gamla svenska kortspelet femkort? | 0) Den som tar flest stick / 1) Den som vinner sista sticket / 2) Den med bäst pokerhand / 3) Den som först blir av med korten
+sped-0161 [Barnens kortspel] Vad avbildar det udda kortet i en Svarte Petter-kortlek ofta? | 0) En pirat / 1) En sotare / 2) En häxa / 3) En tjuv
+sped-0162 [Barnens kortspel] Vad får den som lägger ut en åtta bestämma i vändåtta? | 0) Vem som ska stå över / 1) Att alla ska byta kort / 2) Vilken färg som ska gälla / 3) Åt vilket håll spelet går
+sped-0163 [Kortspel i världen] Av hur många kort måste en kombination i rummy minst bestå? | 0) Två / 1) Fyra / 2) Tre / 3) Fem
+sped-0164 [Kortspel i världen] För hur många spelare är kortspelet gin rummy avsett? | 0) Tre / 1) Två / 2) Fyra / 3) Sex
+sped-0165 [Kortspel i världen] Vilken engelsk poet och hovman anses ha skapat kortspelet cribbage? | 0) John Suckling / 1) John Donne / 2) John Milton / 3) Ben Jonson
+sped-0166 [Kortspel i världen] I vilket land är kortspelet jass särskilt populärt? | 0) Österrike / 1) Belgien / 2) Schweiz / 3) Nederländerna
+sped-0167 [Kortspel i världen] Vad betyder ordet durak, som förloraren kallas i det ryska kortspelet? | 0) Kung / 1) Hjälte / 2) Tjuv / 3) Dumbom
+sped-0168 [Kortspel i världen] Från vilket land kommer kortspelet scopa? | 0) Spanien / 1) Grekland / 2) Portugal / 3) Italien
+sped-0169 [Kortlekens historia] Från namnet på vilket kortspel tros ordet joker komma? | 0) Poker / 1) Whist / 2) Euchre / 3) Piquet
+sped-0170 [Svenska kortspel] Vad går kortspelet plump, även kallat beredskap, ut på? | 0) Att ta precis så många stick som man bjudit / 1) Att ta så många stick som möjligt / 2) Att undvika alla stick / 3) Att först bli av med korten
+sped-0171 [Patienser] Vad säger man på svenska om en patiens som lyckas? | 0) Att den går hem / 1) Att den går ut / 2) Att den går upp / 3) Att den går jämnt
+sped-0172 [Patienser] I vilken ordning bygger man sviter i patiensen Spindelharpan? | 0) Stigande från ess till kung / 1) Varannan röd och svart / 2) Från sjuorna och utåt / 3) Fallande från kung till ess
+sped-0173 [Drakar och tärningar] Vilket år gavs rollspelet Dungeons & Dragons ut för första gången? | 0) 1954 / 1) 1964 / 2) 1974 / 3) 1994
+sped-0174 [Drakar och tärningar] Hur många sidor har tärningen som avgör om man lyckas i Dungeons & Dragons? | 0) 4 / 1) 10 / 2) 20 / 3) 100
+sped-0175 [Drakar och tärningar] Vad visar en rollfigurs hit points i Dungeons & Dragons? | 0) Hur mycket skada den tål / 1) Hur hårt den slår / 2) Hur snabbt den springer / 3) Hur rik den är
+sped-0176 [Drakar och tärningar] Vilken fantasyförfattares bok Den döende jorden inspirerade magin i Dungeons & Dragons? | 0) Fritz Leiber / 1) Robert E. Howard / 2) Jack Vance / 3) Michael Moorcock
+sped-0177 [Rollspel på nätet] I vilken webbserie spelar en grupp amerikanska röstskådespelare Dungeons & Dragons? | 0) The Guild / 1) Critical Role / 2) Red vs. Blue / 3) Video Game High School
+sped-0178 [Skräck runt bordet] Vad förlorar rollfigurerna när de lär sig mer om fasorna i skräckrollspelet Call of Cthulhu? | 0) Sin syn / 1) Sina minnen / 2) Sin mentala hälsa / 3) Sin röst
+sped-0179 [Skräck runt bordet] Vilket skräckrollspel gavs ut av svenska Äventyrsspel 1991 och översattes senare till engelska? | 0) Eon / 1) Kult / 2) Mutant / 3) Svavelvinter
+sped-0180 [Skräck runt bordet] Vilken biblisk gestalt är den första vampyren i rollspelet Vampire: The Masquerade? | 0) Judas / 1) Lazarus / 2) Goliat / 3) Kain
+sped-0181 [Svenska rollspel] Under vilket namn gavs rollspelet Drakar och Demoner ut på engelska av Fria Ligan? | 0) Dungeons & Demons / 1) Dragonborn / 2) Dragonbane / 3) Demonslayer
+sped-0182 [Svenska rollspel] Vad har hänt med civilisationen i det svenska rollspelet Mutant från 1984? | 0) Den har flyttat till Mars / 1) Den styrs av vikingar / 2) Den har kollapsat efter en epidemi / 3) Den har aldrig uppstått
+sped-0183 [Runt rollspelsbordet] Vad styr invånarna i det humoristiska framtidsrollspelet Paranoia? | 0) En dator / 1) En drottning / 2) En drake / 3) En robothund
+sped-0184 [Runt rollspelsbordet] Vilken genre blandas med cyberpunk i rollspelet Shadowrun från 1989? | 0) Fantasy / 1) Västern / 2) Deckare / 3) Romantik
+sped-0185 [Runt rollspelsbordet] Vilken amerikansk stad har spelmässan Gen Con fått sitt namn efter? | 0) Lake Geneva / 1) Indianapolis / 2) Chicago / 3) Milwaukee
+sped-0186 [Lek på riktigt] Från vilket engelskt ord kommer ordet lajv, som i levande rollspel? | 0) Life / 1) Live / 2) Alive / 3) Like
+sped-0187 [Lek på riktigt] Vad skiljer lajv från vanligt bordsrollspel? | 0) Man agerar fysiskt med rekvisita / 1) Man spelar helt ensam / 2) Man måste ha publik / 3) Man använder fler tärningar
+sped-0188 [Svenska rollspel] Vilket svenskt förbund samlar föreningar för bland annat rollspel, brädspel och lajv? | 0) Svebi / 1) Scouterna / 2) Unga Örnar / 3) Sverok
+sped-0189 [Tärningskast] Vilken geometrisk kropp har formen av en fyrsidig tärning? | 0) Oktaeder / 1) Tetraeder / 2) Dodekaeder / 3) Kub
+sped-0190 [Figurer i krig] Vilket brittiskt företag ger ut figurspelen Warhammer? | 0) Hornby / 1) Games Workshop / 2) Waddingtons / 3) Airfix
+sped-0191 [Figurer i krig] Vad får spelarna i Warhammer ofta göra själva med sina figurer? | 0) Tälja dem i trä / 1) Sy kläder till dem / 2) Gjuta dem i betong / 3) Limma ihop och måla dem
+sped-0192 [Figurer i krig] Vad syftar talet på i figurspelet Warhammer 40,000? | 0) Antalet figurer / 1) Vinstsumman / 2) Året då spelet utspelar sig / 3) Avståndet till jorden
+sped-0193 [Monster och skatter] Vilket kortspel från 2001 driver med rollspelare som bara vill samla skatter och nå nivå 10? | 0) Dominion / 1) Citadels / 2) Fluxx / 3) Munchkin
+sped-0194 [Katter och koder] Vad händer om man drar en exploderande kattunge utan skydd i Exploding Kittens? | 0) Man åker ut / 1) Man vinner / 2) Man får ett extra drag / 3) Man byter hand
+sped-0195 [Katter och koder] Vad kallas spelaren som ger ledtrådar i ordspelet Codenames? | 0) Spionchef / 1) Kodmästare / 2) Dubbelagent / 3) Spelledare
+sped-0196 [Samlarkort] Hur många färger har korten i Magic: The Gathering? | 0) Tre / 1) Fem / 2) Fyra / 3) Sju
+sped-0197 [Samlarkort] Vilken landskapstyp ger främst röd mana i Magic: The Gathering? | 0) Skog / 1) Träsk / 2) Öar / 3) Berg
+sped-0198 [Samlarkort] Vilket år släpptes samlarkortspelet Magic: The Gathering? | 0) 1983 / 1) 1993 / 2) 1988 / 3) 2003
+sped-0199 [Samlarkort] Vad hette prototypen till Magic: The Gathering? | 0) Card Wars / 1) Wizard Duel / 2) Mana Clash / 3) Spell Storm
+sped-0200 [Samlarkort] Vad betyder den japanska titeln Yu-Gi-Oh!, på manga- och samlarkortserien? | 0) Magikerns bok / 1) Den onda leken / 2) Spelkungen / 3) Kortkrigarna
+sped-0201 [Samlarkort] Vilken korttyp behövs för att figurerna ska kunna anfalla i Pokémons samlarkortspel? | 0) Tränarkort / 1) Stadionkort / 2) Energikort / 3) Bollkort
+sped-0202 [Bit för bit] Från vilket land kommer det gamla pusslet tangram? | 0) Japan / 1) Kina / 2) Indien / 3) Egypten
+sped-0203 [Bit för bit] Vilken form har de flesta bitarna i ett tangram? | 0) Kvadrat / 1) Cirkel / 2) Triangel / 3) Parallellogram
+sped-0204 [Bit för bit] Vad föreställde det första kända pusslet, som en brittisk kartritare tillverkade 1766? | 0) Ett slott / 1) En kung / 2) En karta / 3) En häst
+sped-0205 [Bit för bit] Vad betyder det engelska verbet puzzle, som gett svenskan ordet pussel? | 0) Foga samman / 1) Såga itu / 2) Fördriva tiden / 3) Förbrylla
+sped-0206 [Bit för bit] Av hur många kvadrater består en pentomino? | 0) Fyra / 1) Fem / 2) Sex / 3) Tio
+sped-0207 [Gissa rätt] Hur visar man ledtrådarna i sällskapsleken charader? | 0) Med teckningar / 1) Med rim / 2) Med hårda ljud / 3) Med gester, helt tyst
+sped-0208 [Gissa rätt] Vad visar de tomma strecken som ritas först i ordleken hänga gubbe? | 0) Antalet spelare / 1) Antalet gissningar kvar / 2) Antalet ord i meningen / 3) Antalet bokstäver i ordet
+sped-0209 [Gissa rätt] Vilka svar kan man få i sällskapsleken Tjugo frågor? | 0) Ja eller nej / 1) Varmt eller kallt / 2) Sant eller falskt / 3) Vilket ord som helst
+sped-0210 [Kluriga tankar] Vad kallas paradoxen i meningen ”Denna sats är falsk”? | 0) Barberaren / 1) Domaren / 2) Tjuven / 3) Lögnaren
+sped-0211 [Kluriga tankar] Vad ska de två fångarna välja mellan i tankeexperimentet Fångarnas dilemma? | 0) Att fly eller att stanna / 1) Att betala eller att arbeta / 2) Att slåss eller att ge upp / 3) Att vittna eller att tiga
+sped-0212 [Tärningskast] Hur många små grisar används som tärningar i sällskapsspelet Kasta gris? | 0) En / 1) Tre / 2) Två / 3) Fem
+sped-0213 [Kort som faller] Vad får ett korthus symbolisera i bildligt tal? | 0) Något dyrbart / 1) Något instabilt / 2) Något hemligt / 3) Något gammalt
+sped-0214 [Patienser] Vilka fyra kort ska ligga kvar när man lyckas med patiensen Idioten? | 0) Kungarna / 1) Essen / 2) Damerna / 3) Tvåorna
+sped-0215 [Bluff på gång] Vad är straffet för den som avslöjas med en bluff i kortspelet bluffstopp? | 0) Att ta upp fler kort / 1) Att lämna spelet / 2) Att visa hela handen / 3) Att byta plats
+sped-0216 [Vilda västern] Vilka kort ingår i pokerhanden som kallas Död mans hand? | 0) Röda ess och röda åttor / 1) Svarta ess och svarta åttor / 2) Svarta kungar och svarta nior / 3) Röda damer och röda sjuor
+sped-0217 [Vilda västern] Vilken revolverman sköts ihjäl under ett pokerparti i Deadwood 1876? | 0) Wild Bill Hickok / 1) Billy the Kid / 2) Wyatt Earp / 3) Doc Holliday
+sped-0218 [Spel på film] Vid vilket universitet studerar korträknarna i filmen 21 från 2008? | 0) Harvard / 1) Yale / 2) MIT / 3) Stanford
+sped-0219 [Spel på film] Vilket spel ägnar sig Paul Newmans rollfigur åt i filmen Fifflaren från 1961? | 0) Poker / 1) Biljard / 2) Bowling / 3) Dart
+sped-0220 [Spel på film] Vem spelar Paul Newmans unga biljardlärling i filmen The Color of Money från 1986? | 0) Tom Cruise / 1) Matt Dillon / 2) Sean Penn / 3) Rob Lowe
+sped-0221 [Spel på film] Vem spelar pokerspelaren Mike McDermott i filmen Rounders från 1998? | 0) Matt Damon / 1) Ben Affleck / 2) Leonardo DiCaprio / 3) Brad Pitt
+sped-0222 [Spel på film] Vilken sport ägnar sig The Dude och hans vänner åt i The Big Lebowski? | 0) Biljard / 1) Dart / 2) Bowling / 3) Minigolf
+sped-0223 [I bokhyllan] Vad handlar statsvetaren Robert Putnams bok Den ensamme bowlaren om? | 0) Idrottens kommersialisering / 1) Förlorat socialt kapital / 2) Bowlingens historia / 3) Ungdomars spelberoende
+sped-0224 [Stjärnor vid bordet] I vilket kortspel tillhörde filmstjärnan Omar Sharif världseliten? | 0) Poker / 1) Canasta / 2) Black Jack / 3) Bridge
+sped-0225 [Stjärnor vid bordet] I vilket kortspel tävlar landslag om Bermuda Bowl? | 0) Whist / 1) Bridge / 2) Poker / 3) Cribbage
+sped-0226 [Stjärnor vid bordet] Vilket kortspel undervisade britten Edmond Hoyle i och skrev en populär handledning om på 1740-talet? | 0) Bridge / 1) Whist / 2) Poker / 3) Rummy
+sped-0227 [Poängen med korten] Vad innebär det att lägga sig i poker? | 0) Man satsar allt / 1) Man byter alla kort / 2) Man visar sina kort / 3) Man ger upp potten
+sped-0228 [Poängen med korten] Vad kallas samlingen av alla insatser under en pokergiv? | 0) Stick / 1) Pott / 2) Bank / 3) Talong
+sped-0229 [Poängen med korten] Vilket kort betecknas med bokstaven T i pokerlitteratur? | 0) Trean / 1) Tvåan / 2) Knekten / 3) Tian
+sped-0230 [Poängen med korten] Hur många spelare deltar i det tyska kortspelet skat? | 0) Två / 1) Fyra / 2) Tre / 3) Fem
+sped-0231 [Kortlekens historia] Efter vad antas det gamla hasardspelet farao ha fått sitt namn? | 0) En kung i en fransk kortlek / 1) En grav i Egypten / 2) En fransk spelhusägare / 3) En italiensk vinsort
+sped-0232 [Lyckans hjul] Vilken stad i södra Kina har velat bli Asiens Las Vegas med sina många kasinon? | 0) Hongkong / 1) Shanghai / 2) Shenzhen / 3) Macao
+sped-0233 [Lyckans hjul] Vilket år legaliserades hasardspel i Las Vegas? | 0) 1905 / 1) 1946 / 2) 1968 / 3) 1931
+sped-0234 [Lyckans hjul] Vad blandas i den roterande trumman i en tombola? | 0) Spelkort / 1) Tärningar / 2) Mynt / 3) Lotter
+sped-0235 [Lyckans hjul] Vad händer med jackpotten i lotto om ingen vinner den? | 0) Den växer till nästa omgång / 1) Den skänks bort / 2) Den delas lika av alla / 3) Den går tillbaka till noll
+sped-0236 [Lottdragning] Hur många siffror i rad behövs för bingo på en vanlig bricka? | 0) Tre / 1) Fyra / 2) Fem / 3) Sju
+sped-0237 [Där lyckan avgör] Hur många tärningar används i det kinesiska kasinospelet sic bo? | 0) Två / 1) Tre / 2) Fyra / 3) Fem
+sped-0238 [Kulan rullar] Vad kallas det när ett flipperspel avbryter bollen för att spelaren skakat för hårt? | 0) Tilt / 1) Bump / 2) Strike / 3) Jam
+sped-0239 [Kulan rullar] Vilken del saknades på de allra första flipperspelen? | 0) Bollarna / 1) Pinnarna / 2) Flipprarna / 3) Hålen
+sped-0240 [Kulan rullar] I vilken amerikansk stad var flipperspel förbjudna från 1940-talet till 1976? | 0) Las Vegas / 1) San Francisco / 2) Miami / 3) New York
+sped-0241 [Små banor] Hur många hål har en vanlig runda på en minigolfbana? | 0) 8 / 1) 14 / 2) 18 / 3) 24
+sped-0242 [Små banor] Vad kallas det på svenska att sänka bollen på ett enda slag i minigolf? | 0) En nit / 1) En kork / 2) En plugg / 3) En spik
+sped-0243 [Små banor] Vilket är det högsta antal slag man kan få på ett hål i minigolf? | 0) Fem / 1) Tio / 2) Sju / 3) Tolv
+sped-0244 [Puckar på brädet] Från vilket land tros det biljardliknande brädspelet carrom komma? | 0) Indien / 1) Kanada / 2) Kina / 3) Egypten
+sped-0245 [Puckar på brädet] Vad ska man stöta ner i hålen i brädspelet couronne? | 0) Glaskulor / 1) Träringar / 2) Träpinnar / 3) Mynt
+sped-0246 [Puckar på brädet] Hur skjuter man iväg pucken i spelet carrom? | 0) Man stöter med en kö / 1) Man blåser / 2) Man slår med en klubba / 3) Man knäpper med fingrarna
+sped-0247 [Kast med liten sko] Vad siktar man på när man tävlar i hästskokastning? | 0) En järnpinne / 1) En trätunna / 2) En korg / 3) En kritad cirkel
+sped-0248 [Snookerns stjärnor] Från vilket land kommer snookerspelaren Ding Junhui? | 0) Thailand / 1) Kina / 2) Sydkorea / 3) Vietnam
+sped-0249 [Snookerns stjärnor] Från vilket land kommer Neil Robertson, som vann VM i snooker 2010? | 0) Australien / 1) Skottland / 2) Kanada / 3) Sydafrika
+sped-0250 [Snookerns stjärnor] Vilket smeknamn fick den nordirländske snookermästaren Alex Higgins för sin rappa spelstil? | 0) Thunder / 1) Rocket / 2) Whirlwind / 3) Hurricane

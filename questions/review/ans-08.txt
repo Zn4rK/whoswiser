@@ -1,0 +1,865 @@
+## uppland
+* geod-0119 | Geografi | I vilket landskap ligger Enköping? → Uppland
+* geod-0123 | Geografi | I vilket landskap ligger kustområdet Roslagen? → Uppland
+tekb-0080 | Teknik och uppfinningar | I vilket landskap ligger Forsmarks kärnkraftverk? → Uppland
+## uppsala
+* vetc-0179 | Vetenskap | I vilken stad dog Carl von Linné år 1778? → Uppsala
+* geod-0108 | Geografi | Vilken är Sveriges fjärde största tätort? → Uppsala
+noj-0038 | Film | I vilken stad utspelar sig Ingmar Bergmans Fanny och Alexander? → Uppsala
+noj-0066 | Film | I vilken stad hamnar katten i den animerade filmen Pelle Svanslös från 1981? → Uppsala
+* forc-0054 | Företag och varumärken | I vilken svensk stad låg företaget MySQL AB, som utvecklade databashanteraren MySQL? → Uppsala
+* kunc-0013 | Kungligheter och makthavare | I vilken nuvarande stad dödades Erik den helige 1160 enligt legenden? → Uppsala
+teka-0123 | Teknik och uppfinningar | I vilken svensk stad kom Sveriges första uttagsautomat av modern typ i juli 1967? → Uppsala
+## uppsala domkyrka
+konb-0048 | Konst och design | Vilken är Nordens största domkyrka? → Uppsala domkyrka
+* kunc-0024 | Kungligheter och makthavare | I vilken kyrka ligger Gustav Vasa begravd? → Uppsala domkyrka
+## uppsala universitet
+hisa-0165 | Historia | Vilket är Nordens äldsta universitet, grundat 1477? → Uppsala universitet
+* kunc-0243 | Kungligheter och makthavare | Vilket universitet fick 1624 en stor donation av gårdar från Gustav II Adolf? → Uppsala universitet
+## uran
+* hisc-0194 | Historia | Vilket grundämne användes som sprängmaterial i atombomben Little Boy? → Uran
+tekb-0140 | Teknik och uppfinningar | Vilket grundämne används framför allt som bränsle i kärnkraftverk? → Uran
+## uranus
+ryma-0094 | Rymden | Vilken planet är den sjunde i ordningen från solen? → Uranus
+ryma-0204 | Rymden | Vilken planet var den första som upptäcktes i modern tid? → Uranus
+ryma-0219 | Rymden | Vilken planet har månarna Titania, Oberon och Miranda? → Uranus
+vrl-0119 | Rymden | Vilken planet roterar med en axellutning på nästan 98 grader? → Uranus
+## urdu
+sprb-0019 | Språk och ord | Vilket språk är det officiella språket i Pakistan, vid sidan av engelska? → Urdu
+sprb-0020 | Språk och ord | Vilket språk kan hinditalande vanligen förstå i tal, eftersom det är så likt hindi? → Urdu
+## urea
+vetb-0129 | Vetenskap | Vilket ämne är Friedrich Wöhler mest känd för att ha framställt på konstgjord väg år 1828? → Urea
+kopa-0198 | Kropp och knopp | Till vilket ämne omvandlar kroppen giftig ammoniak, innan den lämnar oss med urinen? → Urea
+## urho kekkonen
+* natd-0058 | Natur och väder | Efter vilken finländsk president är en stor nationalpark i Lappland uppkallad? → Urho Kekkonen
+kunb-0237 | Kungligheter och makthavare | Vilken finsk president satt vid makten 1956–1981? → Urho Kekkonen
+## urmakare
+* litc-0021 | Litteratur | Vilket yrke har titelpersonen i Bellmans Fredmans epistlar? → Urmakare
+* litd-0049 | Litteratur | Vilket yrke hade Pierre de Beaumarchais, författaren till Barberaren i Sevilla, först? → Urmakare
+teka-0024 | Teknik och uppfinningar | Vilket yrke hade mannen i London som 1775 kom på att sätta toalettens vattenbehållare på väggen ovanför stolen? → Urmakare
+* tekd-0008 | Teknik och uppfinningar | Vilket yrke hade Benjamin Huntsman, som omkring 1740 utvecklade degelstålet? → Urmakare
+## ursula
+barb-0628 | Barn och unga | Vad heter havshäxan i Disneys Den lilla sjöjungfrun? → Ursula
+* sprd-0083 | Språk och ord | Vilket kvinnonamn är bildat av det latinska ordet för björnhona? → Ursula
+## uruguay
+* hisd-0191 | Historia | I vilket land verkade stadsgerillan Tupamaros? → Uruguay
+* geoc-0217 | Geografi | I vilket land ligger badorten Punta del Este? → Uruguay
+mata-0157 | Mat och dryck | Vilket lands nationalrätt är smörgåsen chivito, med grillat nötkött, skinka och ägg? → Uruguay
+spea-0173 | Spel | Från vilket land kommer kortspelet canasta? → Uruguay
+spo-0062 | Sport | Vilket land bojkottade VM-slutspelet 1934 trots att det var regerande världsmästare? → Uruguay
+spoa-0003 | Sport | Vilket land vann fotbolls-VM 1950 efter att ha slagit värdlandet Brasilien i sista matchen? → Uruguay
+* spoc-0162 | Sport | Vilket land besegrades av Danmark med 6–1 i gruppspelet vid fotbolls-VM 1986? → Uruguay
+var-0045 | Sport | Vilket land blev den första världsmästaren i fotboll 1930? → Uruguay
+## usa
+bara-0178 | Barn och unga | Vilket land delar ut Newberymedaljen, världens äldsta barnlitteraturpris? → USA
+* djuc-0011 | Djur | I vilket land avlades hundrasen siberian husky fram? → USA
+* vetc-0013 | Vetenskap | Till vilket land emigrerade Enrico Fermi med familjen efter att ha hämtat sitt Nobelpris i Stockholm 1938? → USA
+nata-0024 | Natur och väder | I vilket land har solrosen sitt ursprung? → USA
+nata-0030 | Natur och väder | Från vilket land hämtades idén till de svenska landskapsblommorna år 1908? → USA
+natb-0144 | Natur och väder | I vilket land ligger Tornado Alley, där tromber är som vanligast? → USA
+his-0146 | Historia | Till vilket land sålde Danmark sina öar i Västindien? → USA
+* hisc-0081 | Historia | Vilket land hade suveränitet över Filippinerna från 1898 till självständigheten 1946? → USA
+* hisc-0160 | Historia | Vilket land byggde militärflygplatser på Grönland 1941? → USA
+geob-0164 | Geografi | Vilket land erövrade ön Guam från Spanien år 1898? → USA
+* geoc-0087 | Geografi | Vilket land är Puerto Rico ett självstyrande territorium under? → USA
+fdna-0159 | Fordon och resor | Var kom cykelmärket Crescent ursprungligen ifrån? → USA
+tvsb-0041 | Tv-serier | I vilket land hade dokusåpan Paradise Hotel premiär 2003? → USA
+kona-0068 | Konst och design | Från vilket land kom impressionisten Mary Cassatt? → USA
+* konc-0215 | Konst och design | Till vilket land lånades Mona Lisa ut 1962–1963? → USA
+* kond-0145 | Konst och design | I vilket land togs det första patentet på pressglas ut? → USA
+flab-0253 | Flaggor och huvudstäder | Vilket lands flagga har Liberias flagga som förebild, som påminnelse om dess roll i Liberias tillkomst? → USA
+fora-0160 | Företag och varumärken | I vilket land grundades glassmärket Häagen-Dazs 1960? → USA
+* ford-0021 | Företag och varumärken | I vilket land grundades klädmärket Gant 1949? → USA
+* ford-0109 | Företag och varumärken | I vilket land lanserades den moderna Absolut Vodka år 1979? → USA
+* kund-0148 | Kungligheter och makthavare | I vilket land föddes Thailands kung Bhumibol Adulyadej 1927? → USA
+* litc-0048 | Litteratur | Till vilket land flydde författaren Carl Jonas Love Almqvist 1851? → USA
+* litc-0204 | Litteratur | I vilket land tillbringade Knut Hamsun flera år i ungdomen, något han skildrade kritiskt i en bok 1889? → USA
+vara-0102 | Vardag och traditioner | I vilket land har fars dag sitt ursprung på 1910-talet? → USA
+varb-0168 | Vardag och traditioner | I vilket land har metersystemet fått särskilt litet genomslag i vardagen? → USA
+* varc-0136 | Vardag och traditioner | Vilket stort industriland har ingen mervärdesskatt, moms, på nationell nivå? → USA
+* vard-0225 | Vardag och traditioner | I vilket land uppstod traditionen att avge nyårslöften? → USA
+mat-0136 | Mat och dryck | I vilket land uppfanns lyckokakan, fortune cookie? → USA
+matb-0196 | Mat och dryck | I vilket land hittades äppelsorten Golden Delicious på 1890-talet? → USA
+tekb-0060 | Teknik och uppfinningar | Vilket lands försvarsdepartement utvecklade satellitnavigeringssystemet GPS? → USA
+* tekc-0170 | Teknik och uppfinningar | I vilket land utvecklades högtryckstvättarna under 1930-talet? → USA
+* tekd-0219 | Teknik och uppfinningar | I vilket land ligger den gamla industriregionen Rostbältet, präglad av stål- och fordonsindustri? → USA
+musa-0216 | Musik | Till vilket land flyttade Sergej Rachmaninov och levde till sin död 1943? → USA
+rymb-0128 | Rymden | Vilket land står bakom rymdmyndigheten NASA? → USA
+* rymd-0234 | Rymden | I vilket land kunde man den 21 augusti 2017 se en total solförmörkelse från Stillahavskusten till Atlantkusten? → USA
+* sped-0114 | Spel | I vilket land uppstod poker på 1800-talet? → USA
+spo-0067 | Spel | I vilket land uppfanns sudoku i sin moderna form? → USA
+spo-0175 | Sport | I vilket land uppfanns volleyboll? → USA
+spoa-0089 | Sport | Vilket land vann den första olympiska damturneringen i ishockey 1998? → USA
+spob-0108 | Sport | Vilket land ledde bojkotten av sommar-OS i Moskva 1980? → USA
+* spoc-0012 | Sport | Vilket lands damlandslag ledde Pia Sundhage till OS-guld 2008 och 2012? → USA
+* spoc-0033 | Sport | Vilket land besegrades av Sveriges damlandslag i ishockey i den historiska OS-semifinalen 2006? → USA
+* spoc-0222 | Sport | Vilket land besegrades av Sverige med 4–1 i Davis Cup-finalen 1984 i Göteborg? → USA
+## usa och kanada
+geo-0029 | Geografi | Vid gränsen mellan vilka länder ligger Niagarafallen? → USA och Kanada
+spoa-0202 | Sport | Vilka två länder spelade den första fotbollslandskampen utanför Brittiska öarna, 1885? → USA och Kanada
+## utah
+hisb-0086 | Historia | I vilken delstat slogs den sista spiken av guld i den första transamerikanska järnvägen 1869? → Utah
+* geoc-0013 | Geografi | I vilken delstat ligger Stora Saltsjön? → Utah
+## utomjordingar
+filb-0261 | Film | Vad bekämpar agenterna i science fiction-komedin Men in Black från 1997? → Utomjordingar
+* spec-0235 | Spel | Vad ska spelaren skjuta ner i arkadspelet Space Invaders från 1978? → Utomjordingar
+## utrikesminister
+* hisd-0133 | Historia | Vilken post hade Andrej Gromyko i Sovjetunionen från 1957 till 1985? → Utrikesminister
+* hisd-0145 | Historia | Vilken post hade George Marshall när han gav namn åt Marshallplanen? → Utrikesminister
+* hisd-0212 | Historia | Vilken ministerpost fick Karin Söder 1976 som första kvinna i Sverige? → Utrikesminister
+## uzbekistan
+geob-0058 | Geografi | Vilket land i Centralasien är, liksom Liechtenstein, dubbelt kustlöst? → Uzbekistan
+vrl-0014 | Geografi | I vilket land ligger den gamla sidenvägsstaden Samarkand? → Uzbekistan
+## vakuum
+veta-0051 | Vetenskap | Genom vilket av följande kan ljud inte färdas? → Vakuum
+teka-0029 | Teknik och uppfinningar | Vad finns mellan termosflaskans dubbla väggar och hindrar värmen från att ledas bort? → Vakuum
+## valborgsmässoafton
+* barc-0056 | Barn och unga | Vilken dag har studenter i Sverige tradition att samlas till gemensam mösspåtagning? → Valborgsmässoafton
+* musc-0141 | Musik | Vid vilken högtid sjungs vårsången Vintern rasat traditionellt av studentkörer? → Valborgsmässoafton
+## valdemar atterdag
+his-0135 | Kungligheter och makthavare | Vilken dansk kung brandskattade Visby 1361? → Valdemar Atterdag
+* kunc-0204 | Kungligheter och makthavare | Vem var far till unionsdrottningen Margareta? → Valdemar Atterdag
+## vallmo
+* hisc-0017 | Historia | Vilken blomma bärs i Storbritannien till minne av de stupade i första världskriget? → Vallmo
+kul-0213 | Konst och design | Vilken blomma föreställer Marimekkos klassiska mönster Unikko? → Vallmo
+## vancouver
+* geoc-0237 | Geografi | Vilken kanadensisk stad har landets tredje största storstadsområde? → Vancouver
+* tvsc-0059 | Tv-serier | I vilken kanadensisk stad spelades de första fem säsongerna av Arkiv X in? → Vancouver
+spob-1003 | Sport | I vilken kanadensisk stad hölls olympiska vinterspelen 2010? → Vancouver
+## vangelis
+filb-0086 | Film | Vilken grekisk musiker fick Oscar för musiken till Triumfens ögonblick från 1981? → Vangelis
+* fild-0101 | Film | Vem komponerade och framförde musiken i Ridley Scotts Blade Runner från 1982? → Vangelis
+## vanuatu
+geob-0160 | Geografi | Vilken östat i Stilla havet hette Nya Hebriderna före 1980? → Vanuatu
+* spod-0033 | Sport | I vilket land har bungyjump sina rötter i en gammal tradition? → Vanuatu
+## varberg
+fdna-0158 | Fordon och resor | I vilken stad grundades cykelmärket Monark 1908? → Varberg
+tekb-0079 | Teknik och uppfinningar | Nära vilken stad ligger kärnkraftverket Ringhals? → Varberg
+## varg
+dju-0142 | Djur | Vilket djur har i Sverige kallats för gråben? → Varg
+djua-0024 | Djur | Vilket djur är tamhunden en domesticerad underart av? → Varg
+* djud-0045 | Djur | Vilket rovdjur ylar för att samla flocken före och efter jakten? → Varg
+* sprd-0088 | Språk och ord | Vilket djur betyder det fornnordiska mansnamnet Ulf? → Varg
+* ford-0041 | Företag och varumärken | Vilket djur är snacksmärket OLW:s maskot Olwen, skapad på 1980-talet? → En varg
+* spod-0224 | Sport | Vilket djur var Zabivaka, maskoten vid fotbolls-VM i Ryssland 2018? → Varg
+## vargar
+bara-0062 | Barn och unga | Vilka djur adopterar människovalpen Mowgli i Djungelboken? → Vargar
+* filc-0197 | Film | Vilka djur har uppfostrat flickan San i Prinsessan Mononoke? → Vargar
+## vargen
+* bard-0215 | Barn och unga | Vilken av Bamses gamla fiender blev snäll enbart genom snällhet? → Vargen
+spra-0167 | Språk och ord | Vilket djur kallades ulv innan noaordet tog över och blev det vanliga namnet? → Vargen
+## varje år
+djua-0151 | Djur | Hur ofta fäller älgtjuren sina horn? → Varje år
+* musc-0248 | Musik | Hur ofta har Melodifestivalen arrangerats sedan 1958, med bara några få undantag? → Varje år
+## vart fjärde år
+* barc-0094 | Barn och unga | Hur ofta anordnas världsscoutjamboreen normalt? → Vart fjärde år
+var-0048 | Vardag och traditioner | Hur ofta hålls ordinarie val till Sveriges riksdag? → Vart fjärde år
+vet-0026 | Vardag och traditioner | Hur ofta inträffar normalt ett skottår? → Vart fjärde år
+spo-0142 | Sport | Hur ofta hålls olympiska sommarspel? → Vart fjärde år
+spoa-0231 | Sport | Hur ofta spelas världsmästerskapet i fotboll för damer? → Vart fjärde år
+## vasa
+his-0007 | Historia | Vilket regalskepp sjönk på sin jungfrufärd i Stockholm 1628? → Vasa
+* hisc-0230 | Historia | Vilken stad fungerade som det vita Finlands huvudstad under inbördeskriget 1918? → Vasa
+geo-0100 | Geografi | Vilken finsk stad ligger mitt emot Umeå på andra sidan Kvarken? → Vasa
+## vatikanstaten
+* hisc-0039 | Historia | Vilken stat återupprättades genom Lateranfördragen mellan Italien och påven 1929? → Vatikanstaten
+geo-0187 | Geografi | Vilket är världens till ytan minsta självständiga stat? → Vatikanstaten
+flaa-0109 | Flaggor och huvudstäder | Vilken av dessa små stater har en kvadratisk nationsflagga? → Vatikanstaten
+* flad-0158 | Flaggor och huvudstäder | Vilken stat har bokstaven V som nationalitetsbeteckning för motorfordon? → Vatikanstaten
+## vatnajökull
+geo-0083 | Geografi | Vilken glaciär på Island är Europas största? → Vatnajökull
+* fdnc-0142 | Fordon och resor | Söder om vilken glaciär ligger issjön Jökulsárlón på Island? → Vatnajökull
+## vatten
+* vetd-0044 | Vetenskap | Vilket ämne kallas ofta ”det universella lösningsmedlet”? → Vatten
+* natc-0230 | Natur och väder | Vad uppmärksammar FN med en internationell temadag den 22 mars varje år? → Vatten
+* sprd-0241 | Språk och ord | Vilket ord ingår i Ålands namn, enligt den vanliga tolkningen av den gamla formen Ahvaland? → Vatten
+* mytd-0017 | Mytologi och legender | Över vilket element härskade den sumeriske guden Enki? → Vatten
+vara-0058 | Vardag och traditioner | Vad kastar man på varandra när Thailand firar nyåret Songkran? → Vatten
+* vard-0039 | Vardag och traditioner | Vad sägs det ge otur att skåla i? → Vatten
+* vard-0169 | Vardag och traditioner | Vad letar man oftast efter med en slagruta? → Vatten
+## vax
+* fdnc-0076 | Fordon och resor | Av vilket material är figurerna hos Madame Tussauds i London? → Vax
+* kond-0076 | Konst och design | Vilket ämne används ofta för att täcka mönstret när man färgar tyg med batik? → Vax
+* kopd-0178 | Kropp och knopp | Vad smorde pestläkarna ofta in sina långa rockar med? → Vax
+* tekc-0062 | Teknik och uppfinningar | Vad är det som stiger och sjunker i en lavalampa när den värms upp? → Vax
+## vega
+his-0126 | Historia | Med vilket fartyg seglade Nordenskiöld genom Nordostpassagen 1878–1880? → Vega
+rymb-0003 | Rymden | Vilken är den ljusaste stjärnan i stjärnbilden Lyran? → Vega
+rymb-0004 | Rymden | Vilken stjärna var norra polstjärna för omkring 14 000 år sedan? → Vega
+* rymd-0034 | Rymden | Vilken stjärna blev den första att fotograferas, bortsett från solen? → Vega
+## ven
+geo-0070 | Geografi | Vilken svensk ö ligger mitt i Öresund? → Ven
+vet-0048 | Rymden | På vilken ö byggde Tycho Brahe sitt observatorium Uraniborg? → Ven
+## venedig
+sprb-0194 | Språk och ord | I vilken stad har ordet getto sitt ursprung? → Venedig
+geo-0230 | Geografi | Vilken italiensk stad är byggd på över hundra små öar i en lagun? → Venedig
+geoa-0134 | Geografi | I vilken stad ligger Markusplatsen? → Venedig
+fdnb-0034 | Fordon och resor | Vilken italiensk stads flygplats är uppkallad efter Marco Polo? → Venedig
+noj-0081 | Film | Vid vilken filmfestival delas Guldlejonet ut? → Venedig
+kona-0042 | Konst och design | Vilken stad är Canaletto mest känd för att ha avbildat i sina stadsvyer? → Venedig
+kona-0155 | Konst och design | I vilken stad var Tizian verksam och dog 1576? → Venedig
+kona-0216 | Konst och design | Vilken stad har arrangerat en internationell konstbiennal sedan 1895? → Venedig
+* konc-0055 | Konst och design | I vilken stad ligger konstmuseet Peggy Guggenheim Collection? → Venedig
+* kond-0164 | Konst och design | I vilken stad var renässansens store boktryckare Aldus Manutius verksam? → Venedig
+* flad-0124 | Flaggor och huvudstäder | Efter vilken stad har Venezuela fått sitt namn? → Venedig
+* flad-0192 | Flaggor och huvudstäder | I vilken stad slogs guldmyntet dukat för första gången? → Venedig
+* litd-0092 | Litteratur | I vilken italiensk stad föddes komediförfattaren Carlo Goldoni? → Venedig
+* litd-0238 | Litteratur | Till vilken stad flyttade Donna Leon, som skriver deckare om kommissarie Brunetti? → Venedig
+vara-0196 | Vardag och traditioner | Vilken italiensk stads karneval är berömd för sina masker? → Venedig
+* varc-0217 | Vardag och traditioner | I vilken stad började man 1507 tillverka glasspeglar belagda med tenn och kvicksilver? → Venedig
+mata-0205 | Mat och dryck | I vilken stad skapades drinken Bellini, på Harry's Bar? → Venedig
+* tekd-0190 | Teknik och uppfinningar | Vilken stad ska översvämningsbarriären MOSE skydda? → Venedig
+musa-0002 | Musik | I vilken stad föddes Antonio Vivaldi 1678? → Venedig
+musa-0071 | Musik | I vilken stad dog Richard Wagner 1883? → Venedig
+* sped-0151 | Spel | I vilken stad öppnade det första kända kasinot, Ridotto, år 1638? → Venedig
+## venezuela
+barb-0233 | Barn och unga | I vilket land ligger Paradisfallen dit Carl vill resa i Pixars Upp? → Venezuela
+geo-0229 | Geografi | I vilket land ligger Angelfallen, världens högsta vattenfall? → Venezuela
+* geoc-0071 | Geografi | Utanför vilket lands kust ligger ABC-öarna Aruba, Bonaire och Curaçao? → Venezuela
+* geoc-0224 | Geografi | Vilket land tillhör ön Isla Margarita? → Venezuela
+## venus
+kul-0270 | Mytologi och legender | Vad hette kärleksgudinnan Afrodite hos romarna? → Venus
+* mytd-0194 | Mytologi och legender | Med vilken planet identifierades mayaguden Kukulcán? → Venus
+varb-0006 | Vardag och traditioner | Vilken romersk gudinna har gett fredagen dess namn på bland annat franska och spanska? → Venus
+ryma-0023 | Rymden | Vilken planet behöver längre tid för att rotera ett varv kring sin axel än för att gå ett varv runt solen? → Venus
+ryma-0024 | Rymden | Vilken planet kallas både morgonstjärnan och aftonstjärnan? → Venus
+ryma-0164 | Rymden | Vilken planet är nästan lika stor som jorden? → Venus
+ryma-0174 | Rymden | Vilken planets faser bekräftade Galileo Galilei med sitt teleskop? → Venus
+rymb-0158 | Rymden | Vilken planet passerade Mariner 2 år 1962, som första rymdsond att flyga förbi en annan planet? → Venus
+* rymc-0108 | Rymden | Vilken planets dragningskraft använder Parker Solar Probe för att ta sig allt närmare solen? → Venus
+* rymc-0109 | Rymden | Vilken planet kartlade rymdsonden Magellan, som sköts ut från rymdfärjan Atlantis 1989? → Venus
+* rymd-0182 | Rymden | Vilken planets cykler byggde mayafolkets kalendrar delvis på, vid sidan av solen och månen? → Venus
+vrl-0125 | Rymden | Vilken planet har varmare yta än Merkurius, trots att den ligger längre från solen? → Venus
+## vergilius
+kul-0103 | Litteratur | Vem guidar Dante genom helvetet i Den gudomliga komedin? → Vergilius
+lita-0004 | Litteratur | Vem skrev Aeneiden, det romerska nationaleposet? → Vergilius
+## verner von heidenstam
+spra-0137 | Språk och ord | Vilken skald skrev versen som ordspråket ”Bättre lyss till den sträng som brast …” är en förvanskning av? → Verner von Heidenstam
+litb-0256 | Litteratur | Vilken svensk författare fick Nobelpriset i litteratur 1916? → Verner von Heidenstam
+## verona
+kul-0113 | Litteratur | I vilken stad utspelar sig Romeo och Julia? → Verona
+* mytc-0201 | Mytologi och legender | Vilken italiensk stad avses med Bern i namnet på sagohjälten Didrik av Bern? → Verona
+## vespasianus
+sprb-0114 | Språk och ord | Vilken romersk kejsare sa pecunia non olet – ”pengar luktar inte” – om en skatt på urinoarer? → Vespasianus
+* kund-0082 | Kungligheter och makthavare | Vem av fyrkejsarårets kejsare grundade en ny dynasti efter sin seger i december 69? → Vespasianus
+## vesuvius
+barb-0410 | Barn och unga | På vilken vulkan bor häxan Magica de Hex? → Vesuvius
+geo-0155 | Geografi | Vilken vulkan begravde Pompeji år 79? → Vesuvius
+## vete
+* ford-0190 | Företag och varumärken | Av vilket sädesslag består frukostflingorna Kalaspuffar? → Vete
+matb-0188 | Mat och dryck | Av vilket sädesslag görs mannagryn i handeln vanligtvis? → Vete
+* matd-0122 | Mat och dryck | Vilket sädesslag ingår i en weissbier utöver korn? → Vete
+## vetebröd
+* vard-0117 | Vardag och traditioner | Vilket bröd åt nygifta danskar i stället för rågbröd under sina ”hvedebrødsdage”? → Vetebröd
+* matd-0218 | Mat och dryck | Vad ska man traditionellt börja med att äta på ett svenskt kafferep? → Vetebröd
+## veterinär
+fdna-0102 | Fordon och resor | Vilket yrke hade däckpionjären John Boyd Dunlop? → Veterinär
+* kopd-0167 | Kropp och knopp | Vad arbetade D. E. Salmon som, mannen som gett namn åt salmonella? → Veterinär
+* matc-0025 | Mat och dryck | Vem har gett namn åt det kända danska smörrebrödet dyrlægens natmad? → En veterinär
+## victor hugo
+kul-0105 | Litteratur | Vem skrev romanen Les Misérables (Samhällets olycksbarn)? → Victor Hugo
+lita-0262 | Litteratur | Vem skrev den gotiska romanen Ringaren i Notre Dame från 1831? → Victor Hugo
+musa-0057 | Musik | Vilken författares drama ligger bakom Verdis opera Rigoletto? → Victor Hugo
+## victoria
+hisb-0013 | Historia | Vilket var det enda av Magellans fem fartyg som fullbordade hela världsomseglingen? → Victoria
+geob-0152 | Geografi | I vilken australisk delstat är Melbourne huvudstad? → Victoria
+* fdnd-0026 | Fordon och resor | I vilken australisk delstat går kustvägen Great Ocean Road? → Victoria
+flaa-0082 | Flaggor och huvudstäder | Vilken stad är huvudstad i den kanadensiska provinsen British Columbia? → Victoria
+flab-0153 | Flaggor och huvudstäder | Vad heter Seychellernas huvudstad? → Victoria
+kuna-0192 | Kungligheter och makthavare | Vilken drottning tog initiativ till slottet Solliden på Öland? → Victoria
+myta-0049 | Mytologi och legender | Vad hette segergudinnan Nike hos romarna? → Victoria
+* tekd-0162 | Teknik och uppfinningar | Vilken drottning öppnade världsutställningen i London 1851? → Victoria
+## victoriasjön
+* natc-0168 | Natur och väder | Vilken av dessa stora sjöar har sött vatten? → Victoriasjön
+hisb-0201 | Historia | Vilken sjö pekade John Speke ut som Nilens källa på 1860-talet? → Victoriasjön
+geo-0137 | Geografi | Vilken är Afrikas största sjö? → Victoriasjön
+## vietnam
+* sprd-0191 | Språk och ord | I vilket land är Nguyen det vanligaste efternamnet? → Vietnam
+* hisd-0037 | Historia | Vilket lands styrkor intog Phnom Penh i januari 1979 och störtade Röda khmererna? → Vietnam
+geo-0228 | Geografi | I vilket land ligger Ha Long-bukten? → Vietnam
+* fdnc-0217 | Fordon och resor | I vilket land ligger kuststaden Nha Trang? → Vietnam
+filb-0083 | Film | I vilket land utspelar sig Oliver Stones Plutonen från 1986? → Vietnam
+tvsa-0031 | Tv-serier | Från vilket land har Mitchell och Cameron adopterat dottern Lily i Modern Family? → Vietnam
+flab-0002 | Flaggor och huvudstäder | Vilket land har en röd flagga med en enda gul femuddig stjärna i mitten? → Vietnam
+flab-0165 | Flaggor och huvudstäder | Vilket land har valutan dong? → Vietnam
+* varc-0126 | Vardag och traditioner | Från vilket land kommer den traditionella dräkten áo dài? → Vietnam
+* matd-0069 | Mat och dryck | Vilket asiatiskt land var världens näst största kaffeproducent år 2020? → Vietnam
+var-0107 | Mat och dryck | Från vilket land kommer nudelsoppan phở? → Vietnam
+## vietnamesiska
+sprb-0085 | Språk och ord | Vilket asiatiskt språk skrivs i dag med latinska bokstäver och diakritiska tecken för tonerna? → Vietnamesiska
+* sprd-0063 | Språk och ord | Vilket språk har överlägset flest talare i den austroasiatiska språkfamiljen? → Vietnamesiska
+## vietnamkriget
+* fild-0215 | Film | Vilket krig är John Rambo veteran från i First Blood från 1982? → Vietnamkriget
+tvsa-0120 | Tv-serier | Vilket krig är medlemmarna i The A-Team veteraner från? → Vietnamkriget
+## viking
+* matc-0151 | Mat och dryck | Vad kallas en buffé på japanska, med ett lånord som syftar på Skandinavien? → Viking
+* rymc-0066 | Rymden | Vad hette Sveriges första satellit, som sköts upp 1986? → Viking
+## vikingatiden
+barb-0239 | Barn och unga | Under vilken tid utspelar sig filmen Draktränaren från 2010? → Vikingatiden
+hisa-0224 | Historia | Vad kallas den period i Nordens historia som varade från slutet av 700-talet till mitten av 1000-talet? → Vikingatiden
+## viktoria
+his-0100 | Kungligheter och makthavare | Vilken brittisk monark regerade 1837–1901? → Viktoria
+kuna-0023 | Kungligheter och makthavare | Vilken monark gjorde först Buckingham Palace till officiellt palats, 1837? → Viktoria
+kuna-0040 | Kungligheter och makthavare | Vilken brittisk monark kallades Europas mormor på grund av sina släktband? → Viktoria
+* kund-0193 | Kungligheter och makthavare | Vilken brittisk monark blev den sista av huset Hannover? → Viktoria
+* varc-0087 | Vardag och traditioner | Vilken brittisk drottning gifte sig i vit klänning 1840? → Viktoria
+## vilda västern
+* fdnc-0161 | Fordon och resor | Vilket tema har nöjesparken High Chaparral i Småland? → Vilda västern
+* fild-0222 | Film | Vilken miljö hamnar Doc Brown i av misstag i Tillbaka till framtiden del III? → Vilda västern
+## vildsvin
+barb-0611 | Barn och unga | Vilket djur jagar och äter Obelix allra helst? → Vildsvin
+djua-0011 | Djur | Vilket vilt djur är tamgrisen en domesticerad form av? → Vildsvin
+* djuc-0132 | Djur | Vilket djur rymde 1976 från ett hägn vid Åda gods i Sörmland och har sedan spridits i Sverige? → Vildsvin
+myta-0207 | Mytologi och legender | Vilket djur dödade den vackre Adonis när han var ute på jakt? → Ett vildsvin
+## vilhelm i
+kuna-0093 | Kungligheter och makthavare | Vem utropades till förste kejsare av Tyska riket i Versailles 1871? → Vilhelm I
+* kunc-0131 | Kungligheter och makthavare | Vilken tysk kejsare var morfar till Sveriges drottning Victoria av Baden? → Vilhelm I
+## vilhelm moberg
+* tvsd-0167 | Tv-serier | Vems roman bygger den omtyckta tv-serien Raskens från 1976 på? → Vilhelm Moberg
+kul-0001 | Litteratur | Vem skrev Utvandrarna? → Vilhelm Moberg
+noj-0072 | Musik | Vems romanserie bygger musikalen Kristina från Duvemåla på? → Vilhelm Moberg
+## vimmerby
+geo-0075 | Barn och unga | I vilken stad i Småland ligger Astrid Lindgrens Värld? → Vimmerby
+* ford-0044 | Företag och varumärken | I vilken småländsk stad har Åbro Bryggeri sitt säte? → Vimmerby
+kul-0062 | Litteratur | Var i Småland föddes Astrid Lindgren? → Vimmerby
+## vincent van gogh
+kona-0078 | Konst och design | Vem målade Potatisätarna 1885? → Vincent van Gogh
+kul-0162 | Konst och design | Vem målade Stjärnenatt? → Vincent van Gogh
+## vingar
+fora-0135 | Företag och varumärken | Vad ger Red Bull dig, enligt energidryckens slogan? → Vingar
+mytb-0158 | Mytologi och legender | Vad saknar den traditionella kinesiska draken, till skillnad från västerländska drakar? → Vingar
+## vinter
+* mytd-0154 | Mytologi och legender | Vilken årstid förknippas den ondskefulla anden wendigo ofta med i nordamerikansk folktro? → Vinter
+* spoc-0156 | Sport | Under vilken årstid har Svenska rallyt körts sedan 1965? → Vinter
+## vintergatan
+* mytd-0119 | Mytologi och legender | Vad ansåg inkafolket att vattenguden Illapa förvarade i ett krus, som gav regn när han skakade det? → Vintergatan
+rymb-0234 | Rymden | I vilken galax ligger vårt solsystem? → Vintergatan
+* rymd-0156 | Rymden | Vad kallas det diffusa ljusa band av stjärnor som syns över en mörk natthimmel? → Vintergatan
+## vintern
+* vetd-0169 | Vetenskap | Under vilken årstid uppstår främst industriell smog? → Vintern
+* vard-0236 | Vardag och traditioner | Vad är kung Bore en personifikation av? → Vintern
+## violett
+veta-0043 | Vetenskap | Vilken färg i det synliga spektrumet har kortast våglängd? → Violett
+* vard-0138 | Vardag och traditioner | Vilken färg har kyrkans textilier under fastan? → Violett
+## violin
+musa-0003 | Musik | Vilket instrument var Antonio Vivaldis huvudinstrument? → Violin
+musa-0052 | Musik | Vilket instrument spelade virtuosen Niccolò Paganini? → Violin
+## virginia woolf
+* fild-0187 | Film | Vilken författare spelar Nicole Kidman i Timmarna, som gav henne en Oscar 2003? → Virginia Woolf
+lita-0139 | Litteratur | Vem skrev romanen Mrs Dalloway från 1925? → Virginia Woolf
+## virus
+kopb-0245 | Kropp och knopp | Vilken sorts smittämne orsakade smittkoppor? → Ett virus
+* kopd-0121 | Kropp och knopp | Vad orsakar influensa? → Virus
+## visby
+geo-0015 | Geografi | Vilken stad kallas rosornas och ruinernas stad? → Visby
+noj-0028 | Tv-serier | I vilken stad spelades större delen av tv-serien Pippi Långstrump från 1969 in? → Visby
+* ford-0240 | Företag och varumärken | I vilken stad har det statliga spelbolaget Svenska Spel sitt huvudkontor? → Visby
+## visingsö
+geoa-0118 | Geografi | Vilken är den största ön i Vättern? → Visingsö
+* kunc-0002 | Kungligheter och makthavare | På vilken ö dog kung Magnus Ladulås år 1290? → Visingsö
+## vit
+djua-0191 | Djur | Vilken färg får skogsharen på vintern? → Vit
+* djuc-0223 | Djur | Vilken färg förknippas oftast med kattrasen turkisk angora? → Vit
+* djud-0248 | Djur | Vilken färg får vesslan på vintern i norra Sverige? → Vit
+* flad-0101 | Flaggor och huvudstäder | Vilken färg betyder det semitiska ord som gett Libanon dess namn? → Vit
+* kunc-0147 | Kungligheter och makthavare | Vilken färg hade hästen som Kristian X red på över den gamla dansk-tyska gränsen 1920? → Vit
+* litd-0232 | Litteratur | Vilken färg har valen Moby Dick i Herman Melvilles roman? → Vit
+* mytc-0177 | Mytologi och legender | Vilken färg har enhörningen oftast i avbildningar? → Vit
+spob-1009 | Sport | Vilken färg har bakgrunden på den olympiska flaggan? → Vit
+## vita
+* bard-0230 | Barn och unga | Vilken färg har mumintrollen i böckerna? → Vita
+* djuc-0051 | Djur | Vilken färg har tassarna hos kattrasen helig birma? → Vita
+* djuc-0068 | Djur | Vilken färg får camarguehästarna i Rhônedeltat när de blir äldre? → Vita
+nat-0046 | Natur och väder | Vilken färg har prickarna på en röd flugsvamp? → Vita
+* kopc-0152 | Kropp och knopp | Vilken färg får fingrarna vid Raynauds fenomen? → Vita
+## vita blodkroppar
+kop-0151 | Kropp och knopp | Vilka celler i blodet ingår i immunförsvaret och skyddar kroppen mot infektioner? → Vita blodkroppar
+kopa-0072 | Kropp och knopp | Vad består var, alltså pus, huvudsakligen av? → Vita blodkroppar
+## vita huset
+sprb-0229 | Språk och ord | Vad betyder stadsnamnet Casablanca? → Vita huset
+fora-0183 | Företag och varumärken | Vilket smeknamn har KFC:s huvudkontor fått på grund av sitt utseende? → Vita huset
+## vita rosen
+* bard-0058 | Barn och unga | Vad heter Kalle Blomkvists gäng i kriget mot Röda Rosen? → Vita Rosen
+* hisc-0118 | Historia | Vilken motståndsgrupp bildade studenter i München, bland dem syskonen Hans och Sophie Scholl? → Vita rosen
+## vita stenar
+bara-0096 | Barn och unga | Vad strör Hans och Greta på stigen första gången de lämnas i skogen? → Vita stenar
+bara-0112 | Barn och unga | Vad släpper Tummeliten efter sig för att hitta hem i Perraults saga? → Vita stenar
+## vithövdad havsörn
+dju-0022 | Djur | Vilken fågel är USA:s nationalfågel? → Vithövdad havsörn
+* spod-0049 | Sport | Vilken fågel var Sam, maskoten vid OS i Los Angeles 1984? → Vithövdad havsörn
+## vitsvanshjort
+barb-0203 | Barn och unga | Vilket djur är Bambi i Disneys film, till skillnad från rådjuret i boken? → Vitsvanshjort
+* djuc-0133 | Djur | Vilket nordamerikanskt hjortdjur planterades in i Finland på 1930-talet? → Vitsvanshjort
+## vitt
+* vard-0128 | Vardag och traditioner | Vilken färg bär man av tradition vid sorg i flera asiatiska kulturer? → Vitt
+* vard-0133 | Vardag och traditioner | Vilken färg har haft samma dystra roll som svart i sorgkläder för franska änkedrottningar? → Vitt
+## vitvaror
+fora-0237 | Företag och varumärken | Vad tillverkar det tyska familjeföretaget Miele? → Vitvaror
+* ford-0103 | Företag och varumärken | Vilken sorts produkter är Electrolux en av världens största tillverkare av? → Vitvaror
+## volfram
+vetb-0021 | Vetenskap | Vilken metall har högst smältpunkt av alla metaller? → Volfram
+spr-0027 | Språk och ord | Vilket grundämne kallas på engelska tungsten, efter svenskans ”tung sten”? → Volfram
+teka-0043 | Teknik och uppfinningar | Vilken metall är vanligast i glödtråden i en glödlampa? → Volfram
+## volkswagen
+forb-0184 | Företag och varumärken | För vilket bilmärke gjorde reklambyrån DDB den hyllade kampanjen Think Small? → Volkswagen
+* ford-0220 | Företag och varumärken | Vilken tysk fordonskoncern äger lastbilstillverkaren Scania genom dotterbolaget Traton? → Volkswagen
+## volkswagen golf
+fdna-0009 | Fordon och resor | Vilken modell ersatte Bubblan när den slutade tillverkas i Tyskland 1974? → Volkswagen Golf
+fdna-0206 | Fordon och resor | Vilken bilmodell har gett namn åt en hel storleksklass av bilar? → Volkswagen Golf
+## volleyboll
+filb-0132 | Film | Vad är Wilson, Tom Hanks rollfigurs låtsaskompis i Cast Away från 2000? → En volleyboll
+* flad-0201 | Flaggor och huvudstäder | Vilken sport blev 1991 Sri Lankas officiella nationalsport? → Volleyboll
+## voltaire
+* kunc-0130 | Kungligheter och makthavare | Vilken fransk författare gav 1731 ut en berömd historia om Karl XII? → Voltaire
+lita-0069 | Litteratur | Vem skrev den satiriska romanen Candide eller Optimismen från 1759? → Voltaire
+* litd-0115 | Litteratur | Vilken fransk upplysningsfilosof hette egentligen François-Marie Arouet? → Voltaire
+## volvo p1800
+fdna-0084 | Fordon och resor | Vilken Volvomodell körde Roger Moore i tv-serien Helgonet? → Volvo P1800
+* spoc-0091 | Sport | Vilken bilmodell formgav OS-seglaren Pelle Petterson? → Volvo P1800
+## voyager 1
+rymb-0155 | Rymden | Vilken rymdsond tog fotografiet ”Bleka blå pricken” av jorden år 1990? → Voyager 1
+sam-0078 | Rymden | Vilken rymdsond, uppskjuten 1977, lämnade solsystemet för den interstellära rymden 2012? → Voyager 1
+## voyager 2
+ryma-0095 | Rymden | Vilken rymdsond tog 1986 de första närbilderna av Uranus och dess ringar? → Voyager 2
+* rymc-0089 | Rymden | Vilken rymdsond sköts upp 20 augusti 1977, några veckor före sin tvilling? → Voyager 2
+## väduren
+* rymd-0003 | Rymden | Med vilket stjärntecken börjar zodiaken traditionellt, vid vårdagjämningen? → Väduren
+* rymd-0190 | Rymden | Vilket stjärntecken har den som är född den 1 april? → Väduren
+## vänern
+geo-0006 | Geografi | Vilken är Sveriges största sjö? → Vänern
+geo-0043 | Geografi | Vid vilken sjö börjar Göta kanal i väster? → Vänern
+geoa-0123 | Geografi | Vid vilken sjö ligger berget Kinnekulle? → Vänern
+* geod-0032 | Geografi | Vilken sjö är Europas tredje största insjö, efter Ladoga och Onega? → Vänern
+* geod-0206 | Geografi | Vid vilken sjö ligger Mariestad? → Vänern
+## vänersborg
+* geod-0152 | Geografi | Vilken stad ligger där Göta älv rinner ut ur Vänern? → Vänersborg
+* geod-0213 | Geografi | Vilken stad vid Vänern har kallats Lilla Paris? → Vänersborg
+## vänster
+* fdnd-0041 | Fordon och resor | På vilken sida kör tågen normalt på dubbelspåriga järnvägar i Sverige? → Vänster
+varb-0152 | Vardag och traditioner | På vilken sida om tallriken placeras gaffeln vid en vanlig västerländsk dukning? → Vänster
+## värmland
+* djuc-0131 | Djur | I vilket landskap fick ett vargpar sina första valpar 1983, sedan vargen återvänt till Mellansverige? → Värmland
+* geod-0115 | Geografi | I vilket landskap ligger Karlskoga? → Värmland
+lita-0133 | Litteratur | I vilket landskap utspelar sig Selma Lagerlöfs debutroman? → Värmland
+litb-0272 | Litteratur | I vilket landskap föddes skalden Gustaf Fröding? → Värmland
+## västberlin
+* hisd-0001 | Historia | Vilken stad försörjdes via en luftbro när Sovjetunionen spärrade vägarna dit 1948? → Västberlin
+* hisd-0142 | Historia | I vilken stad var Willy Brandt borgmästare innan han blev förbundskansler? → Västberlin
+## väster
+* natd-0195 | Natur och väder | I vilket väderstreck går solen ned? → Väster
+* vard-0086 | Vardag och traditioner | Från vilket väderstreck hörs göken när den enligt ramsan är ”bästergök”? → Väster
+## västergötland
+* sprc-0159 | Språk och ord | Vilket landskap räknas som centrum för götamålen? → Västergötland
+geo-0069 | Geografi | I vilket landskap ligger Borås? → Västergötland
+* geod-0113 | Geografi | I vilket landskap ligger Trollhättan? → Västergötland
+* geod-0181 | Geografi | I vilket landskap ligger Lidköping? → Västergötland
+## västervik
+* musc-0016 | Musik | I vilken stad växte ABBA-medlemmen Björn Ulvaeus upp? → Västervik
+* spoc-0083 | Sport | I vilken stad föddes tennisstjärnan Stefan Edberg? → Västervik
+## västerås
+* geod-0132 | Geografi | Vilken stad är residensstad i Västmanlands län? → Västerås
+* ford-0086 | Företag och varumärken | I vilken stad grundade Hakon Swenson 1917 det inköpsbolag som blev en del av Ica? → Västerås
+## västmanland
+* geod-0175 | Geografi | I vilket landskap ligger Västerås? → Västmanland
+* musc-0137 | Musik | Från vilket landskap kommer folkmelodin till Sveriges nationalsång? → Västmanland
+## västtyskland
+barb-0122 | Barn och unga | I vilket land började Playmobil tillverkas 1974? → Västtyskland
+* hisd-0137 | Historia | Till vilket land utvisades författaren Aleksandr Solzjenitsyn från Sovjetunionen 1974? → Västtyskland
+* tvsd-0136 | Tv-serier | Med vilket land samproducerades tv-serien Pippi Långstrump från 1969? → Västtyskland
+mata-0044 | Mat och dryck | Till vilket land spreds dönerkebaben med turkiska invandrare på 1970-talet och blev gatukökssuccé? → Västtyskland
+* musc-0025 | Musik | Vilket land representerade svenska Siw Malmkvist i Eurovision Song Contest 1969? → Västtyskland
+* musd-0137 | Musik | I vilket land fanns de experimentella rockband som fick samlingsnamnet krautrock? → Västtyskland
+* spoc-0007 | Sport | Mot vilket lag gjorde Kurt Hamrin sitt berömda solomål i VM-semifinalen 1958? → Västtyskland
+## väte
+vet-0005 | Vetenskap | Vilket är universums vanligaste grundämne? → Väte
+* natd-0178 | Natur och väder | Vilken gas fylls väderballonger ofta med eftersom den är billig? → Väte
+ryma-0003 | Rymden | Vilket grundämne är bränslet i solens kärnfusion? → Väte
+## väteperoxid
+vetb-0066 | Vetenskap | Vilken förening med formeln H2O2 används bland annat för att bleka hår? → Väteperoxid
+* vetd-0016 | Vetenskap | Vilket blekande ämne frigörs när natriumperkarbonat i tvättmedel löses i vatten? → Väteperoxid
+* vetd-0134 | Vetenskap | Vilket ämne används för att bleka gulnade datorer av ljus plast från 1980-talet? → Väteperoxid
+## vätgas
+* vetd-0087 | Vetenskap | Vilken av dessa fyllnadsgaser ger störst lyftkraft per kubikmeter i en ballong? → Vätgas
+fdnb-0145 | Fordon och resor | Vilken gas fyllde fysikern Jacques Charles sin ballong med 1783? → Vätgas
+## vättern
+geo-0036 | Geografi | Vid vilken sjö ligger Jönköping? → Vättern
+geoa-0116 | Geografi | Vilken är Sveriges näst största sjö? → Vättern
+* geod-0034 | Geografi | Vid vilken sjös strand reser sig berget Omberg? → Vättern
+* geod-0208 | Geografi | Vid vilken sjös västra strand ligger trästaden Hjo? → Vättern
+## växjö
+* geod-0006 | Geografi | Vilken stad är residensstad i Kronobergs län? → Växjö
+* litc-0044 | Litteratur | I vilket stift var skalden Esaias Tegnér biskop från 1824? → Växjö
+* matc-0096 | Mat och dryck | I vilken stad öppnade Johan Broqvist, som skapade den svenska napoleonbakelsen, sitt konditori 1876? → Växjö
+speb-0170 | Spel | I vilken stad grundades spelstudion DICE 1992? → Växjö
+## växt
+* kond-0174 | Konst och design | Vad har gett namn åt den rosa-lila färgen fuchsia? → En växt
+* musd-0179 | Musik | Vad är Audrey II i musikalen Little Shop of Horrors? → En växt
+## vågen
+* vard-0176 | Vardag och traditioner | Vilket stjärntecken heter Libra på latin och engelska? → Vågen
+* rymd-0014 | Rymden | Vilken stjärnbild i djurkretsen skapade romarna av det som tidigare var Skorpionens klor? → Vågen
+## våren
+* barc-0148 | Barn och unga | Under vilken årstid spelas det traditionellt kula på svenska skolgårdar? → Våren
+* vetd-0077 | Vetenskap | Under vilken antarktisk årstid är ozonhålet som störst? → Våren
+## wales
+bara-0035 | Barn och unga | I vilket land föddes Roald Dahl? → Wales
+natb-0051 | Natur och väder | Efter vilket lands latinska namn har den geologiska perioden kambrium fått sitt namn? → Wales
+spra-0237 | Språk och ord | Vilket land har fått sitt namn från samma gamla germanska ord för det främmande som -välska i rotvälska? → Wales
+geoa-0248 | Geografi | Vilken riksdel i Storbritannien heter Cymru på sitt eget språk? → Wales
+* fdnc-0024 | Fordon och resor | Från vilken del av Storbritannien fraktades Stonehenges så kallade blåstenar? → Wales
+flaa-0117 | Flaggor och huvudstäder | Vilken del av Storbritannien är inte representerad i unionsflaggan? → Wales
+* kunc-0221 | Kungligheter och makthavare | I vilket land föddes prinsessan Lilian, hertiginna av Halland? → Wales
+litb-0200 | Litteratur | I vilket land föddes poeten Dylan Thomas? → Wales
+mytb-0134 | Mytologi och legender | Från vilket land kommer berättelsesamlingen Mabinogion? → Wales
+## walesiska
+* sprd-0009 | Språk och ord | Efter vilket verkligt språk modellerade Tolkien alvspråket sindarin? → Walesiska
+spoa-0115 | Sport | Från vilket språk sägs ordet bandy komma? → Walesiska
+## wall
+musb-0205 | Musik | Vilket Pink Floyd-album från 1979 är en rockopera om social isolering? → The Wall
+* musd-0242 | Musik | Vilket Pink Floyd-album framförde Roger Waters i Berlin 1990? → The Wall
+## wallenberg
+forb-0247 | Företag och varumärken | Vilken familj har kontrollerat investmentbolaget Investor sedan starten 1916? → Wallenberg
+* ford-0230 | Företag och varumärken | Vilken finansfamilj låg bakom sammanslagningen av Saab och Scania-Vabis 1968? → Wallenberg
+## warszawa
+veta-0159 | Vetenskap | I vilken stad föddes Marie Curie? → Warszawa
+* hisc-0113 | Historia | I vilken huvudstad inledde motståndsrörelsen ett stort uppror mot tyskarna den 1 augusti 1944? → Warszawa
+* hisd-0011 | Historia | I vilken stad föll Willy Brandt på knä vid ett minnesmonument 1970? → Warszawa
+fdnb-0036 | Fordon och resor | Vilken huvudstads flygplats är sedan 2001 uppkallad efter kompositören Frédéric Chopin? → Warszawa
+geo-0025 | Flaggor och huvudstäder | Vad heter Polens huvudstad? → Warszawa
+## washington
+* hisd-0041 | Historia | I vilken stad undertecknades det första Osloavtalet officiellt i september 1993? → Washington
+* tvsc-0057 | Tv-serier | I vilken delstat ligger den fiktiva småstaden Twin Peaks? → Washington
+varb-0029 | Vardag och traditioner | I vilken stad hölls meridiankonferensen 1884, där Greenwich blev nollmeridian? → Washington
+* spod-0099 | Sport | I vilken amerikansk delstat uppfanns pickleball på en ö 1965? → Washington
+## washington d c
+* sprd-0019 | Språk och ord | I vilken stad ligger Gallaudet University, vars undervisning främst riktar sig till döva och hörselskadade? → Washington D.C.
+his-0113 | Historia | I vilken stad höll Martin Luther King talet I Have a Dream 1963? → Washington D.C.
+* konc-0057 | Konst och design | I vilken stad finns Leonardo da Vincis porträtt Ginevra de' Benci? → Washington D.C.
+musa-0138 | Musik | I vilken stad föddes Duke Ellington 1899? → Washington D.C.
+* rymc-0073 | Rymden | I vilken stad har NASA sitt högkvarter? → Washington, D.C.
+## weimar
+* kond-0197 | Konst och design | I vilken stad grundades designskolan Bauhaus 1919? → Weimar
+lita-0237 | Litteratur | I vilken stad gjorde Goethe karriär vid hovet och dog 1832? → Weimar
+## wellington
+* konc-0226 | Konst och design | I vilken stad ligger Te Papa Tongarewa, Nya Zeelands nationalmuseum? → Wellington
+geo-0110 | Flaggor och huvudstäder | Vad heter Nya Zeelands huvudstad? → Wellington
+## welsh corgi
+djua-0211 | Djur | Vilken hundras blev känd som drottning Elizabeth II:s favorithund? → Welsh corgi
+* djuc-0034 | Djur | Vilken brittisk hundras liknar den svenska västgötaspetsen i typ? → Welsh corgi
+## wessex
+kuna-0027 | Kungligheter och makthavare | Vilket anglosaxiskt kungarike styrde Alfred den store? → Wessex
+lita-0108 | Litteratur | Vad kallade Thomas Hardy det sydvästengelska landskap där hans romaner utspelar sig? → Wessex
+## westminster abbey
+* vetc-0237 | Vetenskap | I vilken kyrka begravdes Charles Darwin, nära Isaac Newton? → Westminster Abbey
+kuna-0002 | Kungligheter och makthavare | I vilken kyrka har engelska och brittiska monarker krönts sedan 1066? → Westminster Abbey
+musa-0008 | Musik | I vilken kyrka begravdes Georg Friedrich Händel 1759? → Westminster Abbey
+## westminsterpalatset
+hisb-0033 | Historia | Vilken byggnad i London planerade Guy Fawkes och hans medsammansvurna att spränga 1605? → Westminsterpalatset
+sam-0092 | Vardag och traditioner | Vad heter byggnaden i London där Storbritanniens parlament har sitt säte? → Westminsterpalatset
+## whist
+spea-0172 | Spel | Ur vilket äldre kortspel har bridge utvecklats? → Whist
+* sped-0226 | Spel | Vilket kortspel undervisade britten Edmond Hoyle i och skrev en populär handledning om på 1740-talet? → Whist
+## who
+* hisd-0230 | Historia | Vilken FN-organisation ledde Gro Harlem Brundtland 1998–2003? → WHO
+* tvsc-0076 | Tv-serier | Vilket band har gjort låten Who Are You, signaturmelodi till CSI? → The Who
+varb-0214 | Vardag och traditioner | Vilken FN-organisation har som syfte att alla människor ska uppnå så god hälsa som möjligt? → WHO
+musb-0039 | Musik | Vilket band gav 1969 ut rockoperan Tommy? → The Who
+## wien
+his-0128 | Historia | Vilken stad belägrade osmanerna utan framgång 1683? → Wien
+geoa-0138 | Geografi | I vilken stad ligger parken Prater med sitt berömda pariserhjul? → Wien
+fil-0007 | Film | I vilken stad utspelar sig filmen Den tredje mannen från 1949? → Wien
+tvsa-0218 | Tv-serier | I vilken stad arbetar polishunden i Kommissarie Rex? → Wien
+kona-0002 | Konst och design | I vilken stad visas den lilla stenåldersfiguren Venus från Willendorf? → Wien
+kona-0016 | Konst och design | I vilken stad finns tolv av Pieter Bruegel den äldres omkring 45 bevarade målningar? → Wien
+* konc-0111 | Konst och design | I vilken stad står Rachel Whitereads minnesmärke över Förintelsen från 2000? → Wien
+* konc-0122 | Konst och design | I vilken stad ligger Kunsthistorisches Museum, ett palats vid Ringstrasse? → Wien
+flaa-0253 | Flaggor och huvudstäder | Vad heter Österrikes huvudstad? → Wien
+kuna-0227 | Kungligheter och makthavare | I vilken stad ligger det före detta kejserliga residenset Hofburg? → Wien
+* kund-0214 | Kungligheter och makthavare | I vilken stad föddes Marie-Antoinette? → Wien
+kop-0017 | Kropp och knopp | I vilken stad bodde och verkade Sigmund Freud under större delen av sitt liv? → Wien
+varb-0093 | Vardag och traditioner | I vilken stad har Internationella atomenergiorganet IAEA sitt huvudkontor? → Wien
+varb-0100 | Vardag och traditioner | I vilken stad har oljeexportländernas organisation Opec haft sitt högkvarter sedan 1965? → Wien
+mata-0258 | Mat och dryck | Efter vilken stad har wienerschnitzeln fått sitt namn? → Wien
+* matc-0208 | Mat och dryck | Vilken stad syftar det nordiska namnet wienerbröd på? → Wien
+* matd-0057 | Mat och dryck | I vilken stad var kaffehuset Café Central en mötesplats för bland andra Trotskij och Theodor Herzl? → Wien
+musa-0033 | Musik | I vilken stad dog Ludwig van Beethoven 1827? → Wien
+* musc-0158 | Musik | I vilken stad vann Måns Zelmerlöw Eurovision Song Contest 2015? → Wien
+* musd-0011 | Musik | I vilken stad patenterades det första dragspelet 1829? → Wien
+spob-0205 | Sport | I vilken stad sprang Eliud Kipchoge 2019 som förste person ett maraton på under två timmar? → Wien
+* spoc-0029 | Sport | I vilken stad vann Sverige högst oväntat ishockey-VM 1987? → Wien
+## will smith
+fil-0120 | Film | Vem spelar Muhammad Ali i filmen Ali från 2001? → Will Smith
+filb-0242 | Film | Vem spelar Agent J i Men in Black från 1997? → Will Smith
+* tvsc-0109 | Tv-serier | Vem spelar huvudrollen i Fresh Prince i Bel Air? → Will Smith
+## william
+* sprd-0117 | Språk och ord | Vilket engelskt mansnamn är Bill en kortform av? → William
+* sprd-0120 | Språk och ord | Vilket namn är det irländska Liam en kortform av? → William
+## william shakespeare
+spr-0119 | Språk och ord | Vilken dramatiker satte orden ”Et tu, Brute?” i Caesars mun? → William Shakespeare
+kul-0005 | Litteratur | Vem skrev Hamlet? → William Shakespeare
+kul-0232 | Litteratur | Vilken dramatikers pjäser uruppfördes på Globe Theatre i London? → William Shakespeare
+lita-0254 | Litteratur | Vem skrev tragedin Romeo och Julia? → William Shakespeare
+litb-0178 | Litteratur | Vem skrev en berömd samling av 154 sonetter? → William Shakespeare
+* litc-0222 | Litteratur | Med vilken engelsk diktares betydelse har Bellmans betydelse för svensk litteratur jämförts? → William Shakespeare
+## william shatner
+* tvsc-0064 | Tv-serier | Vilken skådespelare spelade kapten James T. Kirk i den ursprungliga Star Trek? → William Shatner
+* rymc-0138 | Rymden | Vilken 90-årig skådespelare flög ut i rymden med Blue Origin 2021? → William Shatner
+## willy brandt
+fdnb-0040 | Fordon och resor | Efter vilken förbundskansler är Berlins flygplats BER uppkallad? → Willy Brandt
+kunb-0208 | Kungligheter och makthavare | Vilken västtysk förbundskansler fick Nobels fredspris 1971 för sin östpolitik? → Willy Brandt
+## winnipeg
+* geoc-0046 | Geografi | Vilken kanadensisk storstad har fått sitt namn efter en stor sjö drygt fem mil norr om staden? → Winnipeg
+* flac-0089 | Flaggor och huvudstäder | Vilken stad är huvudstad i provinsen Manitoba? → Winnipeg
+## winston churchill
+* hisd-0002 | Historia | Vem gjorde begreppet järnridån känt genom ett tal i USA 1946? → Winston Churchill
+filb-0066 | Film | Vilken statsman spelar Gary Oldman i Darkest Hour, en roll som gav honom Oscar 2018? → Winston Churchill
+kunb-0246 | Kungligheter och makthavare | Vilken brittisk premiärminister lovade sina landsmän blod, möda, tårar och svett? → Winston Churchill
+* kund-0204 | Kungligheter och makthavare | Vem var Storbritanniens premiärminister när Elizabeth II blev drottning 1952? → Winston Churchill
+kul-0075 | Litteratur | Vilken brittisk premiärminister fick Nobelpriset i litteratur 1953? → Winston Churchill
+## wisconsin
+tvsa-0041 | Tv-serier | I vilken delstat ligger den fiktiva småstaden Point Place i That '70s Show? → Wisconsin
+* matc-0153 | Mat och dryck | Vilken amerikansk delstat utsåg 2013 den danska kringlan, kringle, till sin officiella bakelse? → Wisconsin
+## wisła
+natb-0092 | Natur och väder | Efter vilken flod har Weichselistiden, den senaste istiden i Nordeuropa, fått sitt namn? → Wisła
+geo-0262 | Geografi | Vilken flod rinner genom Warszawa? → Wisła
+## wittelsbach
+kuna-0096 | Kungligheter och makthavare | Vilken ätt var Bayerns kungahus? → Wittelsbach
+kuna-0151 | Kungligheter och makthavare | Från vilket tyskt furstehus kom Greklands förste kung i modern tid, Otto? → Wittelsbach
+## wuhan
+* flac-0237 | Flaggor och huvudstäder | Vilken stad är huvudstad i den kinesiska provinsen Hubei? → Wuhan
+* kopd-0018 | Kropp och knopp | I vilken kinesisk stad startade utbrottet av covid-19 i december 2019? → Wuhan
+## wyoming
+* geoc-0130 | Geografi | I vilken delstat ligger nästan hela Yellowstone nationalpark? → Wyoming
+* flac-0082 | Flaggor och huvudstäder | Vilken delstat kallar sig Equality State, efter tidig kvinnlig rösträtt? → Wyoming
+## x
+* sprc-0245 | Språk och ord | Vilken bokstav uttalas som ks i svenskan? → X
+sam-0116 | Företag och varumärken | Vilket namn fick Twitter 2023? → X
+## xerox
+* forc-0018 | Företag och varumärken | Vilket företag öppnade det berömda forskningscentret PARC i Palo Alto 1970? → Xerox
+teka-0183 | Teknik och uppfinningar | Vilket företagsnamn används på engelska som ett vardagsord för en fotokopia? → Xerox
+tekb-0026 | Teknik och uppfinningar | Vilket företag konstruerade ursprungligen nätverkstekniken Ethernet på 1970-talet? → Xerox
+## xi an
+his-0031 | Historia | Nära vilken kinesisk stad finns terrakottaarmén? → Xi'an
+* flac-0159 | Flaggor och huvudstäder | Vilken nuvarande kinesisk stad hette Chang'an när den var Handynastins huvudstad? → Xi'an
+## y
+* sprc-0194 | Språk och ord | Vilken av dessa bokstäver betecknar en vokal i det svenska alfabetet? → Y
+flab-0056 | Flaggor och huvudstäder | Vilken bokstav liknar det gröna gaffelkorset på Sydafrikas flagga? → Y
+kop-0068 | Kropp och knopp | Vilken bokstav liknar antikropparna i vårt immunförsvar till formen? → Y
+## yangtze
+geo-0127 | Geografi | Vilken är Asiens längsta flod? → Yangtze
+tekb-0082 | Teknik och uppfinningar | Vid vilken flod ligger De tre ravinernas damm i Kina? → Yangtze
+## yasunari kawabata
+lita-0216 | Litteratur | Vem skrev romanen Snöns rike som gavs ut 1948? → Yasunari Kawabata
+litb-0231 | Litteratur | Vilken japansk författare fick Nobelpriset i litteratur 1968? → Yasunari Kawabata
+## yellowstone
+dju-0069 | Natur och väder | Vilken nationalpark grundades 1872 och är världens äldsta? → Yellowstone
+natb-0023 | Natur och väder | I vilken amerikansk nationalpark finns en av jordens supervulkaner? → Yellowstone
+## ystad
+* geod-0250 | Geografi | Vilken av dessa skånska städer ligger på sydkusten? → Ystad
+kul-0009 | Litteratur | I vilken stad arbetar kommissarie Kurt Wallander? → Ystad
+## yuandynastin
+vrl-0071 | Historia | Vilken kinesisk dynasti grundades av Khubilai khan? → Yuandynastin
+mata-0068 | Mat och dryck | Under vilken dynasti kan pekingankans historia spåras tillbaka till? → Yuandynastin
+## yucatánhalvön
+dju-0055 | Natur och väder | Under vilken halvö ligger Chicxulubkratern, ett nedslag från slutet av kritaperioden? → Yucatánhalvön
+* geoc-0054 | Geografi | Vilken halvö skiljer Karibiska havet från Mexikanska golfen? → Yucatánhalvön
+## z
+* litd-0159 | Litteratur | Vilken bokstav lämnar den maskerade hjälten Zorro som sitt märke? → Z
+varb-0032 | Vardag och traditioner | Vilken bokstav betecknar tidszonen kring Greenwich, ofta bokstaverad Zulu? → Z
+## zaire
+kunb-0129 | Kungligheter och makthavare | Vad hette Kongo-Kinshasa under Mobutu Sese Sekos styre? → Zaire
+spo-0194 | Sport | I vilket land gick boxningsmatchen The Rumble in the Jungle 1974? → Zaire
+## zambezi
+geo-0128 | Geografi | I vilken flod ligger Victoriafallen? → Zambezi
+geob-0133 | Geografi | I vilken flod har Karibasjön dämts upp? → Zambezi
+* flad-0095 | Flaggor och huvudstäder | Efter vilken flod har Zambia fått sitt namn? → Zambezi
+## zambia
+geob-0223 | Geografi | Vilket land hette Nordrhodesia före självständigheten 1964? → Zambia
+kunb-0137 | Kungligheter och makthavare | Vilket land fick Kenneth Kaunda som sin förste president 1964? → Zambia
+## zanzibar
+geob-0116 | Geografi | Vilken ögrupp utanför Östafrikas kust är ett delvis självstyrande örike i union med Tanzania? → Zanzibar
+* litd-0202 | Litteratur | På vilken ö föddes 2021 års nobelpristagare i litteratur, Abdulrazak Gurnah? → Zanzibar
+noj-0108 | Musik | Var föddes Queens sångare Freddie Mercury? → Zanzibar
+## zeus
+myta-0083 | Mytologi och legender | Vem var hjälten Herakles far? → Zeus
+spo-0144 | Mytologi och legender | Till vilken guds ära hölls antikens olympiska spel? → Zeus
+## zimbabwe
+hisa-0190 | Historia | Vilket afrikanskt land har tagit sitt namn från en medeltida stenstad? → Zimbabwe
+geob-0134 | Geografi | Vilket land i södra Afrika hette tidigare Rhodesia? → Zimbabwe
+flab-0194 | Flaggor och huvudstäder | Vilket afrikanskt land utvecklade på 2000-talet en inflationstakt utan motstycke i fredstid? → Zimbabwe
+## zink
+teka-0160 | Teknik och uppfinningar | Vilken metall beläggs stål med vid galvanisering, för att skydda mot rost? → Zink
+* tekc-0012 | Teknik och uppfinningar | Vilken metall, i form av pulver, utgör minuspolen i ett vanligt alkaliskt batteri? → Zink
+## zombier
+* filc-0109 | Film | Vad kämpar passagerarna mot ombord på snabbtåget i den sydkoreanska filmen Train to Busan? → Zombier
+* litc-0151 | Litteratur | Vilket slags varelser handlar John Ajvide Lindqvists roman Hanteringen av odöda om? → Zombier
+* spec-0201 | Spel | Vad kämpar de fyra överlevarna mot i Left 4 Dead? → Zombier
+## zürich
+hisb-0249 | Historia | I vilken schweizisk stad utvecklades Huldrych Zwingli till reformator? → Zürich
+kona-0108 | Konst och design | I vilken stad föddes dadaismen på Cabaret Voltaire 1916? → Zürich
+* ford-0015 | Företag och varumärken | I vilken stad fick Asea Brown Boveri sitt säte vid fusionen 1988? → Zürich
+## ägg
+bara-0249 | Barn och unga | Vad brukar Humpty Dumpty i den engelska barnramsan föreställa? → Ett ägg
+barb-0126 | Barn och unga | Vad betyder tamago, som ingår i namnet Tamagotchi? → Ägg
+kona-0194 | Konst och design | Vilket livsmedel innehåller de vanligaste temperafärgerna som bindemedel? → Ägg
+myta-0205 | Mytologi och legender | Ur vad kläcktes Helena och Polydeukes enligt myten om Leda och svanen? → Ett ägg
+mytb-0153 | Mytologi och legender | Ur vad föddes Pangu i den kinesiska skapelsemyten? → Ett ägg
+mata-0213 | Mat och dryck | Vad pocheras i den kryddiga tomatsåsen i shakshouka? → Ägg
+## äggskal
+* kopd-0248 | Kropp och knopp | Vilken köksrest krossade egyptierna och blandade i sitt tandpulver för tusentals år sedan? → Äggskal
+* mytc-0120 | Mytologi och legender | Vad kokade en mor gröt i för att få ett misstänkt trollbarn att avslöja sig, enligt sagan? → Ett äggskal
+## älg
+dju-0016 | Djur | Vilket är världens största nu levande hjortdjur? → Älg
+nat-0017 | Djur | Vilket djur kallas ibland skogens konung i Sverige och Finland? → Älg
+* flac-0065 | Flaggor och huvudstäder | Vilket djur vilar under en gran i Maines vapen på delstatsflaggan? → Älg
+* flad-0250 | Flaggor och huvudstäder | Vilket djur räknas som Sveriges nationaldjur? → Älg
+varb-0236 | Vardag och traditioner | För vilket stort djur finns varningsskyltar i bland annat Sverige, Finland, Norge, Estland och Ryssland? → Älg
+* matc-0082 | Mat och dryck | Vilket djur har sedan 1900-talet stått för det viktigaste viltköttet i Sverige? → Älg
+## äpple
+bara-0108 | Barn och unga | Vilket föremål ger drottningen Snövit för att förgifta henne i den mest kända scenen? → Ett äpple
+veta-0204 | Vetenskap | Vad hörde Isaac Newton enligt egen berättelse dunsa i marken, vilket satte igång hans tankar om tyngdkraften? → Ett äpple
+mytb-0097 | Mytologi och legender | Vad tvingades Wilhelm Tell skjuta ner från sin sons huvud? → Ett äpple
+* mytc-0013 | Mytologi och legender | Vilken frukt tros namnet på den mytiska ön Avalon vara besläktat med? → Äpple
+mata-0240 | Mat och dryck | Vilken av dessa frukter ingår i en waldorfsallad? → Äpple
+matb-0147 | Mat och dryck | Vad innehåller danska æbleskiver, trots namnet, inte? → Äpple
+matb-0190 | Mat och dryck | Vilken frukt görs cider vanligen av? → Äpple
+* matc-0036 | Mat och dryck | Vilken frukt används i den norska desserten tilslørte bondepiker, som liknar svensk änglamat? → Äpple
+## å
+* natc-0151 | Natur och väder | Vad kallas ett vattendrag som i allmänhet är större än en bäck men mindre än en älv? → Å
+* sprc-0118 | Språk och ord | Vilken bokstav står sist i det danska och norska alfabetet? → Å
+* sprc-0124 | Språk och ord | Vilken bokstav är också ett svenskt ord för ett mindre vattendrag? → Å
+* sprc-0125 | Språk och ord | Vilken gammal preposition lever kvar i uttryck som ”å ena sidan” och ”å mina vägnar”? → Å
+* fdnd-0061 | Fordon och resor | Vid vilken ort i Lofoten med ett namn på bara en bokstav slutar E10? → Å
+## åbo
+geo-0090 | Språk och ord | Vad heter den finska staden Turku på svenska? → Åbo
+hisa-0169 | Historia | Vilken finsk stads historia brukar räknas från ett påvebrev 1229 om att flytta biskopssätet? → Åbo
+* geod-0083 | Geografi | Vilken stad rinner Aura å igenom innan den når havet? → Åbo
+* fdnc-0086 | Fordon och resor | I vilken finländsk stad byggdes jättekryssningsfartyget Oasis of the Seas? → Åbo
+flaa-0034 | Flaggor och huvudstäder | Vilken stad var Finlands huvudstad innan Helsingfors tog över 1812? → Åbo
+vara-0225 | Vardag och traditioner | I vilken stad utlyses julfreden i Finland klockan tolv på julafton? → Åbo
+## åland
+* fdnc-0088 | Fordon och resor | Vilken ögrupp undantogs från EU:s skatteunion, så att Finlandsbåtarna fortfarande kan sälja taxfree? → Åland
+flaa-0124 | Flaggor och huvudstäder | Vilket självstyrande område har en blå flagga med ett rött kors med gula kanter? → Åland
+flaa-0249 | Flaggor och huvudstäder | Vilket självstyrande område har den nationella toppdomänen .ax? → Åland
+## ångermanland
+geo-0042 | Geografi | I vilket landskap ligger världsarvet Höga kusten? → Ångermanland
+* geod-0010 | Geografi | I vilket landskap ligger Örnsköldsvik? → Ångermanland
+tvsb-0136 | Tv-serier | I vilket landskap sänds SVT:s slow-tv-program Den stora älgvandringen? → Ångermanland
+## ånglok
+fdna-0249 | Fordon och resor | Vilken loktyp var den första användbara? → Ånglok
+* tekd-0087 | Teknik och uppfinningar | Vilka slags lok drog tågen på världens första tunnelbanelinje när den öppnade? → Ånglok
+## åre
+* hisd-0243 | Historia | På vilken svensk ort antogs den samiska flaggan vid en konferens 1986? → Åre
+* fdnc-0135 | Fordon och resor | I vilken svensk fjällort går Bergbanan, byggd 1908–1910? → Åre
+* fdnd-0228 | Fordon och resor | Var finns Sveriges enda kabinbana? → Åre
+* ford-0130 | Företag och varumärken | I vilken fjällort grundades klädmärket Peak Performance 1986? → Åre
+* spoc-0189 | Sport | Vilken svensk ort arrangerade VM i alpin skidsport 2019? → Åre
+## århus
+* geod-0067 | Geografi | Vilken är Danmarks näst största stad? → Århus
+* fdnc-0140 | Fordon och resor | I vilken dansk stad ligger friluftsmuseet Den Gamle By? → Århus
+* konc-0209 | Konst och design | I vilken dansk stad ligger konstmuseet ARoS? → Århus
+forb-0134 | Företag och varumärken | I vilken stad öppnade Jysk sin första butik 1979? → Århus
+* ford-0214 | Företag och varumärken | I vilken dansk stad grundades inredningskedjan Søstrene Grene 1973? → Århus
+## åsna
+spra-0160 | Språk och ord | Vilket djur står mellan två hötappar i liknelsen om den som inte kan välja? → Åsna
+vara-0078 | Vardag och traditioner | Vilket djur red Jesus på vid intåget i Jerusalem? → En åsna
+## åtta
+* barc-0249 | Barn och unga | Hur många dolda flikar med meddelanden finns på insidan av den vikta pappersleken fortune teller? → Åtta
+djua-0049 | Djur | Hur många nu levande björnarter brukar man räkna med? → Åtta
+* djud-0120 | Djur | Vilken form har honungsbiets dans när födan finns långt från kupan? → En åtta
+nat-0002 | Djur | Hur många ben har en spindel? → Åtta
+* natd-0089 | Natur och väder | Hur många årstider delas året in i enligt samisk tradition? → Åtta
+* natd-0132 | Natur och väder | Hur många odlingszoner delas Sverige in i, fjällen oräknade? → Åtta
+* natd-0220 | Natur och väder | Hur många länder har del av Alperna? → Åtta
+filb-0238 | Film | Hur många filmer består den ursprungliga filmserien om Harry Potter av? → Åtta
+flaa-0152 | Flaggor och huvudstäder | Hur många stjärnor finns i bågen på Venezuelas flagga? → Åtta
+flab-0016 | Flaggor och huvudstäder | Hur många strålar har solen på Filippinernas flagga? → Åtta
+kopa-0013 | Kropp och knopp | Av hur många små ben är handloven uppbyggd? → Åtta
+kopa-0133 | Kropp och knopp | Vilket nummer har visdomstanden, räknat från mitten av käken? → Åtta
+kopb-0101 | Kropp och knopp | Erik H. Eriksons teori om utvecklingen genom hela livet består av hur många faser? → Åtta
+* kopc-0009 | Kropp och knopp | Hur många olika B-vitaminer räknar man med? → Åtta
+* kopd-0071 | Kropp och knopp | Hur många framtänder har en vuxen människa sammanlagt? → Åtta
+mytb-0162 | Mytologi och legender | Hur många huvuden har draken Yamata no Orochi, som besegras av Susanoo? → Åtta
+mytb-0199 | Mytologi och legender | Hur många dagar varar den judiska högtiden chanukka? → Åtta
+vara-0207 | Vardag och traditioner | Hur många renar drar Sankt Nikolaus släde i dikten The Night Before Christmas? → Åtta
+* musd-0029 | Musik | Hur många strängar har en vanlig neapolitansk mandolin? → Åtta
+* rymd-0069 | Rymden | Vilken form har ett analemma, kurvan som visar solens läge vid samma klockslag under ett år? → En åtta
+vet-0008 | Rymden | Hur många planeter finns det i vårt solsystem? → Åtta
+speb-0233 | Spel | Hur många världar har det första Super Mario Bros.? → Åtta
+spo-0051 | Spel | Hur många bönder har varje spelare när ett schackparti börjar? → Åtta
+spo-0184 | Sport | Hur många guldmedaljer tog Michael Phelps vid OS i Peking 2008? → Åtta
+* spod-0141 | Sport | Vilken form har den japanska racerbanan Suzuka? → En åtta
+## öga
+* vard-0069 | Vardag och traditioner | Vad är ofta avbildat mitt i handflatan på amuletten Fatimas hand? → Ett öga
+* vard-0072 | Vardag och traditioner | Vad målar man på en japansk darumadocka när man har bestämt sig för ett mål? → Ett öga
+## ögat
+dju-0156 | Natur och väder | Vad kallas det lugna området i mitten av en tropisk cyklon? → Ögat
+vet-0058 | Kropp och knopp | Allvar Gullstrand fick Nobelpriset 1911 för forskning om hur ljuset bryts i vilket organ? → Ögat
+## öland
+geo-0020 | Geografi | Vilket är Sveriges till ytan minsta landskap? → Öland
+geo-0056 | Geografi | På vilken ö ligger det världsarvslistade Stora alvaret? → Öland
+geoa-0117 | Geografi | Vilken är Sveriges näst största ö? → Öland
+* geod-0171 | Geografi | På vilken ö ligger Borgholm? → Öland
+* geod-0172 | Geografi | På vilken ö står fyren Långe Erik? → Öland
+* kond-0220 | Konst och design | På vilken ö grundade Carl Malmsten hantverksskolan Capellagården? → Öland
+litb-0073 | Litteratur | På vilken ö utspelar sig Johan Theorins romaner Skumtimmen och Nattfåk? → Öland
+litb-0276 | Litteratur | På vilken ö föddes romantikens skald Erik Johan Stagnelius? → Öland
+vara-0096 | Vardag och traditioner | Vilken ö påstod Göteborgs-Posten den 1 april 1950 hade lossnat från havsbotten? → Öland
+## örebro
+* sprd-0183 | Språk och ord | Vilken svensk stad har fått sitt namn efter en bro vid en grusbank? → Örebro
+var-0081 | Företag och varumärken | I vilken stad grundades 1910 läskföretaget Roberts, känt för julmusten? → Örebro
+## öresund
+geo-0012 | Geografi | Vilket sund skiljer Helsingborg från Helsingör? → Öresund
+* geod-0096 | Geografi | Vid vilket sund ligger Köpenhamn? → Öresund
+## örn
+flab-0027 | Flaggor och huvudstäder | Vilken fågel finns under solen på Kazakstans ljusblå flagga? → En örn
+geo-0235 | Flaggor och huvudstäder | Vilken fågel finns på Mexikos flagga? → Örn
+mytb-0110 | Mytologi och legender | Vilken fågels huvud och vingar har fabeldjuret grip? → Örn
+## örnen
+his-0121 | Historia | Vad hette vätgasballongen i Andrées polarexpedition 1897? → Örnen
+myta-0004 | Mytologi och legender | Vilken fågel var guden Zeus heliga djur? → Örnen
+rymb-0005 | Rymden | Altair är den starkast lysande stjärnan i vilken stjärnbild? → Örnen
+## örnsköldsvik
+* ford-0018 | Företag och varumärken | I vilken stad grundade Åke Nordin friluftsföretaget Fjällräven 1960? → Örnsköldsvik
+spob-0101 | Sport | I vilken svensk stad hölls de första paralympiska vinterspelen 1976? → Örnsköldsvik
+* spoc-0202 | Sport | Från vilken stad kommer ishockeyklubben Modo Hockey? → Örnsköldsvik
+## österbotten
+hisb-0149 | Historia | I vilket finländskt landskap utkämpades klubbekriget 1596–1597? → Österbotten
+* geod-0085 | Geografi | Vilket finländskt landskaps centralort är Vasa? → Österbotten
+## östergötland
+geo-0049 | Geografi | I vilket landskap ligger Norrköping? → Östergötland
+* geod-0110 | Geografi | I vilket landskap ligger Motala? → Östergötland
+## österrike
+geoa-0080 | Geografi | I vilket land ligger den pittoreska sjöbyn Hallstatt? → Österrike
+fdna-0178 | Fordon och resor | Från vilket land kommer motorcykeltillverkaren KTM? → Österrike
+* fdnc-0081 | Fordon och resor | I vilket land går Semmeringbanan, en av världens första bergsjärnvägar? → Österrike
+* kond-0093 | Konst och design | Från vilket land kom Josef Frank, känd för sina blommiga tyger för Svenskt Tenn? → Österrike
+* flad-0144 | Flaggor och huvudstäder | Vilket land heter Österreich på det egna språket? → Österrike
+fora-0097 | Företag och varumärken | I vilket land har kristallglasföretaget Swarovski sitt huvudkontor? → Österrike
+mat-0150 | Företag och varumärken | I vilket land började energidrycken Red Bull säljas år 1987? → Österrike
+* litd-0207 | Litteratur | Från vilket land kommer nobelpristagaren Elfriede Jelinek? → Österrike
+vara-0026 | Vardag och traditioner | I vilket land framfördes julsången Stilla natt första gången, julafton 1818? → Österrike
+* varc-0013 | Vardag och traditioner | Vilket lands postförvaltning började 1869 ge ut färdiga brevkort, så kallade Correspondenz-Karte? → Österrike
+mata-0117 | Mat och dryck | Från vilket land kommer den strimlade pannkakan kaiserschmarrn? → Österrike
+* tekc-0086 | Teknik och uppfinningar | I vilket land började korslimmat trä, KL-trä, massproduceras på 1980-talet? → Österrike
+* musc-0241 | Musik | Vilket land vann Eurovision Song Contest 2025 med Wasted Love? → Österrike
+spoa-0002 | Sport | Vilket land drog sig ur fotbolls-VM 1938 efter att ha annekterats av Tyskland? → Österrike
+spob-1022 | Sport | I vilket land ligger Kitzbühel, känt för störtloppet Hahnenkamm? → Österrike
+* spoc-0109 | Sport | Vilket land besegrades av Färöarna 1990 i landslagets första seger i ett EM-kval? → Österrike
+## österrikisk
+* vetc-0080 | Vetenskap | Vilken nationalitet hade fysikern och filosofen Ernst Mach? → Österrikisk
+* filc-0179 | Film | Vilken nationalitet har regissören Michael Haneke, född i München 1942? → Österrikisk
+## östersjön
+natb-0078 | Natur och väder | Kring vilket hav finns de förnämsta förekomsterna av bärnsten? → Östersjön
+* geod-0145 | Geografi | I vilket hav ligger Gotland? → Östersjön
+## östersund
+geo-0045 | Geografi | Vilken stad ligger vid Storsjön i Jämtland? → Östersund
+* geod-0195 | Geografi | Vilken stad är residensstad i Jämtlands län? → Östersund
+* fdnc-0231 | Fordon och resor | I vilken stad ligger friluftsmuseet Jamtli? → Östersund
+* musc-0193 | Musik | I vilken stad hålls musikfestivalen Storsjöyran? → Östersund
+spo-0101 | Sport | Vilken svensk stad förlorade omröstningen om vinter-OS 1994 med 39 röster mot 45? → Östersund
+* spoc-0190 | Sport | I vilken svensk stad avgjordes VM i skidskytte 2019? → Östersund
+## östtyskland
+fdna-0032 | Fordon och resor | I vilket land tillverkades bilen Trabant? → Östtyskland
+varb-0174 | Vardag och traditioner | I vilket land skapades trafikljusgubben Ampelmännchen, med hatt, år 1961? → Östtyskland
+* varc-0174 | Vardag och traditioner | I vilket land blev det ryska ordet datja ett vanligt lånord, medan det var okänt i grannlandet? → Östtyskland
+* spoc-0097 | Sport | I vilket land vann Sverige handbolls-VM 1958? → Östtyskland

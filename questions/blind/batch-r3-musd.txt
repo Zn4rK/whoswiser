@@ -1,0 +1,250 @@
+musd-0001 [Instrumentkunskap] Vilken form har resonanskroppen på en rysk balalajka? | 0) Rund / 1) Trekantig / 2) Päronformad / 3) Åttformad
+musd-0002 [Världens instrument] Vilket långhalsat stränginstrument kännetecknar den grekiska stadsfolkmusiken rebetiko? | 0) Bouzouki / 1) Balalajka / 2) Sitar / 3) Banjo
+musd-0003 [Instrumentkunskap] Vad är spänt över resonanskroppen på en banjo? | 0) En tunn träskiva / 1) Ett metallnät / 2) En sidenduk / 3) Ett trumskinn
+musd-0004 [Världens instrument] Hur många trummor består den indiska tablan av? | 0) En / 1) Två / 2) Tre / 3) Fyra
+musd-0005 [Världens instrument] Vilken orkestertradition, dominerad av gongar och slagverk, har många utövare på Java och Bali? | 0) Gamelan / 1) Taiko / 2) Mariachi / 3) Steelband
+musd-0006 [Världens instrument] Vad används som klanglåda på det västafrikanska stränginstrumentet kora? | 0) Ett sköldpaddsskal / 1) En kokosnöt / 2) En urholkad trästam / 3) En halv kalebass
+musd-0007 [Världens instrument] Vilket päronformat stränginstrument, även kallat korthalsluta, är mycket vanligt i arabisk musik? | 0) Sitar / 1) Oud / 2) Balalajka / 3) Banjo
+musd-0008 [Japansk musik] Vilket japanskt tresträngat instrument spelas med ett yxformat plektrum? | 0) Koto / 1) Biwa / 2) Shakuhachi / 3) Shamisen
+musd-0009 [Världens instrument] Hur många strängar har det kinesiska stråkinstrumentet erhu? | 0) En / 1) Fyra / 2) Två / 3) Sex
+musd-0010 [Instrumentkunskap] Inom vilken musikstil blev det tyskutvecklade dragspelet bandoneon särskilt populärt? | 0) Samba / 1) Tango / 2) Flamenco / 3) Polka
+musd-0011 [Instrumentkunskap] I vilken stad patenterades det första dragspelet 1829? | 0) Paris / 1) Wien / 2) Berlin / 3) Prag
+musd-0012 [Instrumentkunskap] Vad måste man göra för att få ljud ur en kazoo? | 0) Blåsa hårt i den / 1) Slå på den / 2) Nynna i den / 3) Skaka den
+musd-0013 [Slagverk] Vad finns under plattorna på en marimba och ger den dess varma, dova ton? | 0) Små klockor / 1) Strängar / 2) Resonansrör / 3) En bälg
+musd-0014 [Slagverk] Vilket slagverksinstrument med stålplattor har en motor som får tonen att sväva? | 0) Marimba / 1) Xylofon / 2) Celesta / 3) Vibrafon
+musd-0015 [Ordets ursprung] Vad betyder namnet kastanjetter ursprungligen? | 0) Små klappare / 1) Små kastanjer / 2) Små skal / 3) Små trummor
+musd-0016 [Slagverk] Från vilket land kommer lådtrumman cajón, som spelaren sitter på? | 0) Kuba / 1) Spanien / 2) Peru / 3) Mexiko
+musd-0017 [Slagverk] Vilket skinn spänns traditionellt över den västafrikanska trumman djembe? | 0) Kohud / 1) Ormskinn / 2) Getskinn / 3) Fårskinn
+musd-0018 [Blåsinstrument] Vilken figur i Mozarts opera Trollflöjten spelar panflöjt? | 0) Tamino / 1) Sarastro / 2) Papageno / 3) Monostatos
+musd-0019 [Blåsinstrument] I vilket land utvecklades okarinan omkring 1860? | 0) Kina / 1) Peru / 2) Ungern / 3) Italien
+musd-0020 [Blåsinstrument] Under vilken epok uppstod blockflöjten? | 0) Antiken / 1) Senmedeltiden / 2) Barocken / 3) Romantiken
+musd-0021 [Blåsinstrument] Vilka toner kan man spela på ett alphorn, som saknar ventiler? | 0) Bara naturtoner / 1) Alla kromatiska toner / 2) Bara molltoner / 3) Bara en enda ton
+musd-0022 [Blåsinstrument] Under vilket årtionde skapade Adolphe Sax saxofonen? | 0) 1790-talet / 1) 1840-talet / 2) 1890-talet / 3) 1920-talet
+musd-0023 [Blåsinstrument] För vilken sorts orkester byggdes basinstrumentet sousafon? | 0) Symfoniorkester / 1) Marscherande orkester / 2) Stråkorkester / 3) Kammarorkester
+musd-0024 [Bland blåsarna] Vad syftade ordet tuba på under antiken? | 0) En grekisk lyra / 1) En egyptisk trumma / 2) En romersk vattenorgel / 3) En rak romersk stridstrumpet
+musd-0025 [Bland blåsarna] Vilket instrument är engelskt horn nära besläktat med? | 0) Oboe / 1) Valthorn / 2) Trumpet / 3) Klarinett
+musd-0026 [Ordets ursprung] Vad betyder franskans haut bois, som gett oboen dess namn? | 0) Fint trä / 1) Långt rör / 2) Högt trä / 3) Hög röst
+musd-0027 [Jazzhistoria] Vilket instrument spelade Louis Armstrong i början av sin bana, innan han blev känd som trumpetare? | 0) Klarinett / 1) Trombon / 2) Saxofon / 3) Kornett
+musd-0028 [Stråkinstrument] Vad betyder gamba i instrumentnamnet viola da gamba? | 0) Ben / 1) Knä / 2) Stor / 3) Gammal
+musd-0029 [Instrumentkunskap] Hur många strängar har en vanlig neapolitansk mandolin? | 0) Åtta / 1) Fyra / 2) Sex / 3) Tolv
+musd-0030 [Instrumentlära] Vad gnids mot strängarna på en vevlira? | 0) En stråke / 1) Ett plektrum / 2) Ett hartsat hjul / 3) En filtklubba
+musd-0031 [Instrumentlära] Med vad slår man an strängarna på ett hackbräde, även kallat cimbalom? | 0) En stråke / 1) Ett plektrum / 2) Fingertopparna / 3) Små hammare
+musd-0032 [Klaverinstrument] Vad slår mot strängen när man trycker ned en tangent på ett klavikord? | 0) En metalltunga / 1) En filtklädd hammare / 2) En fjäderpenna / 3) En träklubba
+musd-0033 [Elektriska instrument] Vad roterar i en klassisk hammondorgel och skapar tonerna? | 0) Tonhjul / 1) Orgelpipor / 2) Magnetband / 3) Metallstavar
+musd-0034 [Elektriska instrument] Vilket instrument står för flöjtljudet i introt till Beatles Strawberry Fields Forever? | 0) Mellotron / 1) Theremin / 2) Hammondorgel / 3) Celesta
+musd-0035 [Elgitarren] Vad består en elgitarrs pickup av? | 0) En mikrofon och ett membran / 1) En magnet och en spole / 2) En kristall och ett batteri / 3) En högtalare och en förstärkare
+musd-0036 [Elgitarren] Vilket märke tillverkar elgitarrmodellen Les Paul? | 0) Gibson / 1) Fender / 2) Gretsch / 3) Rickenbacker
+musd-0037 [Elgitarren] Vad hette Fenders gitarrmodell Telecaster när den lanserades 1950? | 0) Broadcaster / 1) Stratocaster / 2) Jazzmaster / 3) Mustang
+musd-0038 [I studion] Vilket ljudverktyg för att rätta orena toner blev känt som Chereffekten? | 0) Talkbox / 1) Auto-Tune / 2) Flanger / 3) Fuzz
+musd-0039 [I studion] Vad överför MIDI-protokollet mellan instrument och datorer? | 0) Meddelanden om toner, inte ljud / 1) Komprimerat ljud / 2) Analoga ljudsignaler / 3) Inspelade ljudfiler
+musd-0040 [Syntar] Inom vilken ny musikstil fick Rolands floppade bassynt TB-303 ett andra liv i slutet av 1980-talet? | 0) Grunge / 1) House / 2) Reggae / 3) Punk
+musd-0041 [Elektriska instrument] Hur spelas det tidiga elektroniska instrumentet ondes Martenot? | 0) Med händerna i luften utan beröring / 1) Med en ring som dras längs en tråd / 2) Med en stråke mot en metallskiva / 3) Genom att blåsa i ett munstycke
+musd-0042 [Bland blåsarna] Vilket instrument, presenterat av Johann Christoph Denner 1690, är grunden till klarinetten? | 0) Chalumeau / 1) Skalmeja / 2) Krumhorn / 3) Dulcian
+musd-0043 [Trummor] Vilka delar av ett vanligt trumset spelas med fötterna? | 0) Virveltrumma och golvpuka / 1) Cymbaler och hängpukor / 2) Bastrumma och virveltrumma / 3) Hi-hat och bastrumma
+musd-0044 [Stränginstrument] Under vilka epoker hade lutan sin glansperiod i Europa? | 0) Antiken och medeltiden / 1) Romantiken och 1900-talet / 2) Wienklassicismen och romantiken / 3) Renässansen och barocken
+musd-0045 [Instrument jorden runt] Av vad tillverkas steel pan, nationalinstrumentet i Trinidad och Tobago? | 0) Kokosnötter / 1) Bambu / 2) Oljefat / 3) Kopparkittlar
+musd-0046 [Instrument jorden runt] Vilket afrikanskt instrument kallas i Sverige ofta tumpiano? | 0) Kora / 1) Mbira / 2) Balafon / 3) Djembe
+musd-0047 [Instrument jorden runt] I vilket lands folkmusik är ramtrumman bodhrán ett vanligt inslag? | 0) Irland / 1) Skottland / 2) Spanien / 3) Grekland
+musd-0048 [Instrumentlära] Vad fungerar som resonator när man spelar mungiga? | 0) Bröstkorgen / 1) Munnen / 2) En kalebass / 3) En träram
+musd-0049 [Instrument jorden runt] Av vilket träslag tillverkas den armeniska duduken? | 0) Ebenholts / 1) Bambu / 2) Ceder / 3) Aprikosträ
+musd-0050 [Instrument jorden runt] Av vilket djurs sköld tillverkades charangons ljudlåda traditionellt? | 0) Bältdjurets / 1) Sköldpaddans / 2) Krokodilens / 3) Myrkottens
+musd-0051 [Från när och fjärran] I vilken brasiliansk kampdans används det ensträngade instrumentet berimbau flitigt? | 0) Samba / 1) Forró / 2) Capoeira / 3) Lambada
+musd-0052 [Slagverk] Hur spelar man på det latinamerikanska rytminstrumentet güiro? | 0) Drar en pinne över räfflor / 1) Skakar det / 2) Slår det mot handflatan / 3) Blåser i ett hål
+musd-0053 [Slagverk] Från vilket land kommer bongotrummorna, som spelaren håller mellan knäna? | 0) Brasilien / 1) Mexiko / 2) Nigeria / 3) Kuba
+musd-0054 [Bakom trummorna] I vilken stad grundades cymbaltillverkaren Zildjian år 1623? | 0) Venedig / 1) Konstantinopel / 2) Wien / 3) Aten
+musd-0055 [Bakom trummorna] Vilket alternativt namn har tamburinen på svenska? | 0) Spansk trumma / 1) Turkisk trumma / 2) Baskisk trumma / 3) Irländsk trumma
+musd-0056 [Från när och fjärran] Vilket orkesterinstrument påminner det afrikanska balafonet om? | 0) Harpan / 1) Pukorna / 2) Celestan / 3) Xylofonen
+musd-0057 [Japansk musik] Inom vilken religiös riktning används bambuflöjten shakuhachi som meditationsredskap? | 0) Zenbuddhism / 1) Shinto / 2) Taoism / 3) Hinduism
+musd-0058 [Japansk musik] Från vilket kinesiskt instrument härstammar den japanska koton? | 0) Erhu / 1) Pipa / 2) Guzheng / 3) Sheng
+musd-0059 [Japansk musik] Vad betyder taiko på japanska? | 0) Stortrumma / 1) Åska / 2) Hjärtslag / 3) Krigsrop
+musd-0060 [Nordiska instrument] Från vilken förhistorisk period kommer de S-formade blåsinstrumenten lurar? | 0) Bronsåldern / 1) Stenåldern / 2) Järnåldern / 3) Vikingatiden
+musd-0061 [Nordiska instrument] Vilket äldre norskt stränginstrument av cittratyp har en melodisträng och flera bordunsträngar? | 0) Hardingfela / 1) Langeleik / 2) Kantele / 3) Nyckelharpa
+musd-0062 [Effekter] Genom vad leds instrumentljudet in i musikerns mun när man använder en talkbox? | 0) En plastslang / 1) En hörlur / 2) Ett munstycke av metall / 3) En mikrofonkabel
+musd-0063 [Effekter] Vilken jazztrumpetare var känd för att använda wah-wah-pedal på sin elektriska trumpet? | 0) Miles Davis / 1) Louis Armstrong / 2) Dizzy Gillespie / 3) Chet Baker
+musd-0064 [Instrumentlära] Vad används kolofonium främst till inom musiken? | 0) Som lack på fioler / 1) Som lim i pianon / 2) Som harts på stråkar / 3) Som olja till ventiler
+musd-0065 [Instrumentlära] Hur hög är en kontrabas vanligen? | 0) 1–1,2 meter / 1) 1,3–1,5 meter / 2) 2,3–2,5 meter / 3) 1,8–2 meter
+musd-0066 [Bland blåsarna] Hur många ventiler har en modern trumpet vanligtvis? | 0) Två / 1) Fyra / 2) Tre / 3) Fem
+musd-0067 [Trummor] Till vilken instrumentgrupp hör alla trummor, där ett skinn är spänt över en kropp? | 0) Idiofoner / 1) Membranofoner / 2) Kordofoner / 3) Aerofoner
+musd-0068 [Notläsning] Vilken munk gav på 1000-talet namn åt tonstavelserna som blev do, re, mi? | 0) Gregorius den store / 1) Hildegard av Bingen / 2) Guido av Arezzo / 3) Thomas av Aquino
+musd-0069 [Do re mi] Vilken tonstavelse sjungs på den femte tonen i durskalan, efter do, re, mi, fa? | 0) Sol / 1) La / 2) Ti / 3) So-fa
+musd-0070 [Musikteori] Vilket intervall har kallats djävulsintervallet? | 0) Liten sekund / 1) Tritonus / 2) Stor septima / 3) Ren kvart
+musd-0071 [Musikteori] Vilka tre toner bygger en treklang på? | 0) En grundton, en kvart och en sext / 1) En grundton, en sekund och en kvart / 2) En grundton, en ters och en kvint / 3) En ters, en kvint och en oktav
+musd-0072 [Notläsning] Vilken durtonart skrivs helt utan förtecken? | 0) C-dur / 1) G-dur / 2) F-dur / 3) D-dur
+musd-0073 [Notläsning] Vad innebär det när det står da capo i noterna? | 0) Att stycket tar slut / 1) Att tempot ska sänkas / 2) Att en solist tar över / 3) Att något spelas en gång till
+musd-0074 [Musiktermer] Vad kallas en glidande övergång mellan två toner, som anges med gliss i noterna? | 0) Legato / 1) Arpeggio / 2) Tremolo / 3) Glissando
+musd-0075 [Musiktermer] Vad kallas små, snabba och regelbundna förändringar i tonhöjd när en ton spelas eller sjungs? | 0) Vibrato / 1) Glissando / 2) Fermat / 3) Synkop
+musd-0076 [Musiktermer] Vad betyder ritardando i noterna? | 0) Att tempot blir allt snabbare / 1) Att tonen blir allt starkare / 2) Att tonen blir allt svagare / 3) Att tempot blir allt långsammare
+musd-0077 [Musiktermer] Vad kallas ett tema som upprepas om och om igen, som i ledmotivet till filmen Hajen? | 0) Kadens / 1) Fermat / 2) Coda / 3) Ostinato
+musd-0078 [Ordets ursprung] Vad betyder det latinska ordet fuga, namnet på en barock kompositionsform? | 0) Lek / 1) Fläta / 2) Flykt / 3) Ekot
+musd-0079 [Musikens former] Vad kännetecknar musikformen rondo? | 0) Att den saknar melodi / 1) Att den spelas i en enda ton / 2) Ett återkommande huvudtema / 3) Att den alltid är för kör
+musd-0080 [Ordets ursprung] Vad betyder coda, italienska för den avslutande delen av ett musikstycke? | 0) Slut / 1) Kant / 2) Kläder / 3) Svans
+musd-0081 [Ordets ursprung] Vad betyder scherzo, namnet på en ofta humoristisk sats i symfonier? | 0) Dans / 1) Skämt / 2) Storm / 3) Lek
+musd-0082 [Dansens historia] Vid vilket lands hov introducerades menuetten kring 1650? | 0) Frankrikes / 1) Spaniens / 2) Englands / 3) Sveriges
+musd-0083 [Musiktermer] Vad kallas den ofta improviserade utsmyckning som en solist spelar över slutackorden i en konsert? | 0) Ouvertyr / 1) Intermezzo / 2) Solokadens / 3) Ritornell
+musd-0084 [På pianot] Vilka tangenter på ett piano bildar tillsammans en pentatonisk skala? | 0) De vita / 1) De tolv lägsta / 2) Varannan vit / 3) De svarta
+musd-0085 [Musikteori] Hur många toner per oktav har en heltonsskala? | 0) Fem / 1) Sju / 2) Sex / 3) Åtta
+musd-0086 [Musikteori] Vilken av kyrkotonarterna har grundtonen D? | 0) Frygisk / 1) Dorisk / 2) Lydisk / 3) Mixolydisk
+musd-0087 [1900-talsmusik] Vad kallas kretsen kring Arnold Schönberg och hans lärjungar Alban Berg och Anton Webern? | 0) Andra Wienskolan / 1) Femmannagruppen / 2) Les Six / 3) Darmstadtskolan
+musd-0088 [Musikalisk förmåga] Vad kallas den ovanliga förmågan att ange en tons exakta tonhöjd utan någon referenston? | 0) Relativt gehör / 1) Perfekt intonation / 2) Absolut gehör / 3) Synestesi
+musd-0089 [Ordets ursprung] Vad betyder latinets clavis, som gett klaven i notskriften dess namn? | 0) Nyckel / 1) Lås / 2) Linje / 3) Tecken
+musd-0090 [Musiktermer] Vad kallas det när ett ackords toner spelas en i taget i stället för samtidigt? | 0) Staccato / 1) Unison / 2) Tutti / 3) Arpeggio
+musd-0091 [Harmonilära] Vilken funktion har ackordet som byggs på tonartens grundton, till exempel C i C-dur? | 0) Tonika / 1) Dominant / 2) Subdominant / 3) Parallell
+musd-0092 [Musikteori] Vad kännetecknar liksvävande temperatur? | 0) Alla toner är rena kvinter / 1) Oktaven har sju toner / 2) Alla halvtonssteg är lika stora / 3) Bara svarta tangenter används
+musd-0093 [Notläsning] Med hur mycket förlängs en not som har en punkt efter sig? | 0) Med hälften av sitt värde / 1) Med en fjärdedel av sitt värde / 2) Den blir dubbelt så lång / 3) Med ett helt taktslag
+musd-0094 [Notläsning] Vad kallas det när ett taktslag delas upp i tre lika långa delar? | 0) Triol / 1) Treklang / 2) Terzett / 3) Hemiol
+musd-0095 [Musikens fackspråk] Vilket musikaliskt uttryck för avtagande styrka är motsatsen till crescendo? | 0) Accelerando / 1) Diminuendo / 2) Ritardando / 3) Sforzando
+musd-0096 [Musikteori] Mellan vilka toner i en durskala är det halva tonsteg? | 0) 3–4 och 7–8 / 1) 1–2 och 5–6 / 2) 2–3 och 6–7 / 3) 4–5 och 8–9
+musd-0097 [Musikens ordbok] Vad betyder latinets octava, som gett oktaven dess namn? | 0) Åttonde / 1) Åtta toner / 2) Dubbel / 3) Högsta
+musd-0098 [Ensembler] Vad kallas ett musikstycke för två sångare eller två instrument? | 0) Duo / 1) Terzett / 2) Duett / 3) Kanon
+musd-0099 [Ensembler] Hur många musiker spelar i en kvintett? | 0) Fyra / 1) Sex / 2) Sju / 3) Fem
+musd-0100 [Tonarter] Vilken molltonart är parallelltonart till C-dur? | 0) c-moll / 1) a-moll / 2) e-moll / 3) d-moll
+musd-0101 [Tempo] Vad mäter förkortningen bpm inom musiken? | 0) Toner per sekund / 1) Taktslag per minut / 2) Ljudstyrkan / 3) Antalet takter i ett stycke
+musd-0102 [Musikens ordbok] Vad betyder latinets durus, som gett ordet dur dess namn? | 0) Glad / 1) Hård / 2) Ljus / 3) Stark
+musd-0103 [Dynamik] Hur ska man spela när det står mezzoforte i noterna? | 0) Mycket starkt / 1) Mycket svagt / 2) Plötsligt starkt / 3) Medelstarkt
+musd-0104 [Musikens fackspråk] Vad betyder unison inom musiken? | 0) Flerstämmig / 1) Utan ackompanjemang / 2) Enstämmig / 3) I snabbt tempo
+musd-0105 [Musikens fackspråk] Vad kännetecknar polyfon musik? | 0) Flera melodier samtidigt / 1) En enda melodi utan ackord / 2) Bara slagverk / 3) Att alla sjunger samma ton
+musd-0106 [Musikens former] Vad kallas ett musikstycke som är avsett att öva upp färdigheten på ett instrument? | 0) Nocturne / 1) Rapsodi / 2) Kantat / 3) Etyd
+musd-0107 [Musikens former] Vilken tonsättare vidareutvecklade nocturnen för piano och skrev 21 sådana stycken? | 0) Frédéric Chopin / 1) Franz Liszt / 2) Robert Schumann / 3) Claude Debussy
+musd-0108 [Musikens ordbok] Vad betyder det latinska ordet requiem, namnet på dödsmässan? | 0) Sorg / 1) Bön / 2) Vila / 3) Ljus
+musd-0109 [Karibiska rytmer] Vilken musikstil introducerades på Jamaica 1966 som en långsammare efterföljare till ska? | 0) Dancehall / 1) Calypso / 2) Rocksteady / 3) Mento
+musd-0110 [Karibiska rytmer] Från vilket land härstammar musikstilen calypso? | 0) Jamaica / 1) Trinidad och Tobago / 2) Kuba / 3) Barbados
+musd-0111 [Karibiska rytmer] Vilka två musikstilar har gett namn åt den karibiska stilen soca? | 0) Soul och calypso / 1) Son och cumbia / 2) Ska och calypso / 3) Salsa och cha-cha-cha
+musd-0112 [Latinorytmer] I vilket land har dans- och musikstilen merengue sitt ursprung? | 0) Puerto Rico / 1) Venezuela / 2) Dominikanska republiken / 3) Panama
+musd-0113 [Latinorytmer] I vilken stad kom salsa i bruk som samlingsnamn för latinamerikansk musik på 1960-talet? | 0) Havanna / 1) Miami / 2) San Juan / 3) New York
+musd-0114 [Amerikansk folkmusik] Vilka två instrument är karakteristiska för zydeco från Louisiana? | 0) Banjo och fiol / 1) Munspel och kazoo / 2) Mandolin och kontrabas / 3) Dragspel och tvättbräda
+musd-0115 [Amerikansk folkmusik] Vilken musiker utvecklade bluegrass från mitten av 1940-talet och gav genren namn genom sitt band? | 0) Hank Williams / 1) Bill Monroe / 2) Johnny Cash / 3) Woody Guthrie
+musd-0116 [Musikens ordbok] Vad betyder engelskans gospel, som gett namn åt den kyrkliga musikgenren? | 0) Kör / 1) Lovsång / 2) Psalm / 3) Evangelium
+musd-0117 [Brittiska genrer] I vilken stad uppstod musikgenren grime i början av 2000-talet? | 0) Manchester / 1) Bristol / 2) London / 3) Birmingham
+musd-0118 [Brittiska genrer] I vilken stadsdel i London uppstod dubstep runt år 1998? | 0) Brixton / 1) Camden / 2) Hackney / 3) Croydon
+musd-0119 [Elektroniska genrer] Ungefär vilket tempo har drum and bass? | 0) 60–80 bpm / 1) 90–110 bpm / 2) 160–180 bpm / 3) 120–130 bpm
+musd-0120 [Asiatisk pop] Vad kallas den koreanska kulturvåg som K-pop spreds med i Asien från slutet av 1990-talet? | 0) Hallyu / 1) Hanbok / 2) Hangul / 3) Han
+musd-0121 [Afrikanska toner] I vilket lands kuststäder utvecklades den västafrikanska musikstilen highlife? | 0) Senegal / 1) Kenya / 2) Kamerun / 3) Ghana
+musd-0122 [Afrikanska toner] I vilket land växte afrobeat fram på 1960-talet? | 0) Ghana / 1) Sydafrika / 2) Etiopien / 3) Nigeria
+musd-0123 [Afrikanska toner] Från vilket land kommer folkmusikstilen raï? | 0) Marocko / 1) Egypten / 2) Tunisien / 3) Algeriet
+musd-0124 [Andlig musik] Inom vilken religiös tradition har den extatiska sångformen qawwali sina rötter? | 0) Hinduismen / 1) Buddhismen / 2) Sufismen / 3) Sikhismen
+musd-0125 [Från Indien] I vilken region har bhangra sitt ursprung, som musik till en skördefest? | 0) Punjab / 1) Bengalen / 2) Kerala / 3) Kashmir
+musd-0126 [Asiatisk pop] Från vilket land kommer den melankoliska balladgenren enka? | 0) Japan / 1) Kina / 2) Sydkorea / 3) Thailand
+musd-0127 [Folkmusik] Vilka spelade ursprungligen klezmer? | 0) Romska hovmusiker i Spanien / 1) Grekiska hamnarbetare / 2) Judiska spelmän i Östeuropa / 3) Irländska emigranter i USA
+musd-0128 [Dansens historia] I vilken region antas polkan ha uppstått på 1830-talet? | 0) Polen / 1) Bayern / 2) Böhmen / 3) Ungern
+musd-0129 [Dansens historia] Vilket lands nationaldans är mazurkan? | 0) Ungerns / 1) Rysslands / 2) Polens / 3) Österrikes
+musd-0130 [Dansens historia] Från vilket land kommer dansen csárdás, med långsam inledning och snabb, hetsig fortsättning? | 0) Rumänien / 1) Ungern / 2) Grekland / 3) Kroatien
+musd-0131 [Latinorytmer] Från vilket land kommer musikstilen cumbia ursprungligen? | 0) Chile / 1) Colombia / 2) Bolivia / 3) Uruguay
+musd-0132 [Latinorytmer] Vad kallas den karakteristiska rytmen i reggaeton? | 0) Clave / 1) Tresillo / 2) Dembow / 3) Riddim
+musd-0133 [Musikens rötter] Vilka skapade musikgenren spirituals? | 0) Afrikanska slavar i USA / 1) Irländska emigranter / 2) Mexikanska präster / 3) Engelska psalmförfattare
+musd-0134 [Rockens rötter] Vad kallades countrymusiken innan termen country & western blev vanlig på 1940-talet? | 0) Bluesmusik / 1) Hillbillymusik / 2) Cowboymusik / 3) Appalachmusik
+musd-0135 [Rockens rötter] Vilka två genrer blandades i rockabilly, en av rockens tidigaste former? | 0) Jazz och gospel / 1) Folk och soul / 2) Country och blues / 3) Swing och calypso
+musd-0136 [Rockens rötter] Vilken gitarreffekt var en viktig del av surfrockens sound i början av 1960-talet? | 0) Distorsion / 1) Fjäderreverb / 2) Wah-wah / 3) Vocoder
+musd-0137 [Rockgenrer] I vilket land fanns de experimentella rockband som fick samlingsnamnet krautrock? | 0) Nederländerna / 1) Österrike / 2) Danmark / 3) Västtyskland
+musd-0138 [Rockgenrer] Varifrån fick den brittiska rockgenren shoegazing sitt namn? | 0) Musikerna stirrade ner på skorna / 1) Ett band hette The Shoes / 2) Konserterna hölls i skofabriker / 3) Publiken dansade barfota
+musd-0139 [Musikens ordbok] Vad betydde punk i den amerikanska slang som gav punkrocken dess namn? | 0) Något upproriskt / 1) Något högljutt / 2) Något värdelöst / 3) Något smutsigt
+musd-0140 [Rockgenrer] Vem räknas som den första kvinnliga glamrockaren? | 0) Debbie Harry / 1) Suzi Quatro / 2) Joan Jett / 3) Chrissie Hynde
+musd-0141 [Elektronisk musik] Vem myntade begreppet musique concrète, konkret musik, år 1950? | 0) Karlheinz Stockhausen / 1) Pierre Schaeffer / 2) Edgar Varèse / 3) Pierre Boulez
+musd-0142 [Kyrkomusik] Efter vilken påve har den gregorianska sången fått sitt namn? | 0) Gregorius XIII / 1) Gregorius VII / 2) Gregorius den store / 3) Leo den store
+musd-0143 [Medeltida musik] I vilken region verkade medeltidens trubadurer vid hoven? | 0) Occitanien / 1) Flandern / 2) Bretagne / 3) Lombardiet
+musd-0144 [Sångstilar] I vilken stämma ligger melodin i barbershopsång? | 0) Tenor / 1) Baryton / 2) Lead / 3) Bas
+musd-0145 [Sångstilar] Vad bygger joddling på? | 0) Att sjunga in i en ihålig stock / 1) Snabba växlingar mellan bröströst och falsett / 2) Att sjunga två toner samtidigt / 3) Att sjunga med munnen stängd
+musd-0146 [Sångstilar] Vad uppfattar lyssnaren som särskilt med strupsång, som praktiseras av bland andra tuviner och mongoler? | 0) Att sången saknar ord / 1) Att sångaren andas in / 2) Flera tonhöjder på en gång / 3) Att tonen stiger hela tiden
+musd-0147 [Brasilianska toner] I vilket land uppstod konströrelsen och musikstilen tropicália i slutet av 1960-talet? | 0) Portugal / 1) Brasilien / 2) Kuba / 3) Mexiko
+musd-0148 [Elektroniska genrer] Från vilken stad härrör den snabba technostilen gabber? | 0) Berlin / 1) Bryssel / 2) Rotterdam / 3) Detroit
+musd-0149 [Dansmusik] Vilket lands skivbolag myntade namnet italo disco? | 0) Tysklands / 1) Italiens / 2) Frankrikes / 3) Spaniens
+musd-0150 [Brittiska genrer] Vilket av dessa band hörde till den brittiska 2 Tone-vågen, som blandade ska och punk? | 0) Oasis / 1) Duran Duran / 2) Def Leppard / 3) The Specials
+musd-0151 [Metal] I vilket land fick black metal ett nytt uppsving i början av 1990-talet med band som Mayhem och Darkthrone? | 0) Norge / 1) Sverige / 2) Finland / 3) Tyskland
+musd-0152 [Brasilianska toner] Vilka två musikstilar blandades i bossa nova? | 0) Samba och jazz / 1) Tango och blues / 2) Fado och soul / 3) Salsa och rock
+musd-0153 [Country] Vilket radioprogram från Nashville har sänts sedan 1925 och är USA:s äldsta fortlöpande? | 0) Louisiana Hayride / 1) Grand Ole Opry / 2) Austin City Limits / 3) Prairie Home Companion
+musd-0154 [Musikepoker] Vilken tonsättare räknas, vid sidan av Haydn och Mozart, ofta till wienklassicismen? | 0) Ludwig van Beethoven / 1) Johann Sebastian Bach / 2) Frédéric Chopin / 3) Richard Wagner
+musd-0155 [Gammeldans] Vad kallades schottisen också när den var populär i Tyskland på 1830-talet? | 0) Engelsk polka / 1) Fransk kadrilj / 2) Irländsk jigg / 3) Skotsk vals
+musd-0156 [Kubanska toner] I vilken stad låg den klubb som gett namn åt albumet och filmen Buena Vista Social Club? | 0) Santiago de Cuba / 1) Miami / 2) Havanna / 3) San Juan
+musd-0157 [Karibiska rytmer] Vem fick den första internationella ska-hiten med My Boy Lollipop 1964? | 0) Millie Small / 1) Desmond Dekker / 2) Prince Buster / 3) Jimmy Cliff
+musd-0158 [Musikens rötter] Ur vilka två genrer utvecklades soulmusiken under 1950- och 60-talen? | 0) Jazz och country / 1) Rock och folk / 2) Disco och funk / 3) Blues och gospel
+musd-0159 [Vad ordet betyder] Vad betyder franskans discothèque, som gett disco dess namn? | 0) Dansgolv / 1) Nattklubb / 2) Skivsamling / 3) Ljusshow
+musd-0160 [Vad ordet betyder] Vad betyder rock'n'roll ordagrant? | 0) Sten och rulle / 1) Gunga och rulla / 2) Skaka och snurra / 3) Hoppa och dansa
+musd-0161 [Elektronisk musik] Vem ska först ha myntat ambient som namn på en musikgenre under 1970-talet? | 0) Brian Eno / 1) Jean-Michel Jarre / 2) Mike Oldfield / 3) Vangelis
+musd-0162 [På musikalscenen] Vilka djur är huvudpersoner i en Andrew Lloyd Webber-musikal som hade premiär i London 1981? | 0) Råttor / 1) Hundar / 2) Fåglar / 3) Katter
+musd-0163 [På musikalscenen] Vem har skrivit musiken till musikalen Evita? | 0) Stephen Sondheim / 1) Claude-Michel Schönberg / 2) Andrew Lloyd Webber / 3) Leonard Bernstein
+musd-0164 [På musikalscenen] Vilken bibelgestalts perspektiv får stort utrymme i rockoperan Jesus Christ Superstar? | 0) Pontius Pilatus / 1) Judas Iskariot / 2) Johannes Döparen / 3) Lasaros
+musd-0165 [På musikalscenen] Vad har skådespelarna på fötterna när de spelar tåg i musikalen Starlight Express? | 0) Träskor / 1) Rullskridskor / 2) Steppskor / 3) Höga styltor
+musd-0166 [Musikalförlagor] Vilken Pucciniopera är musikalen Rent en moderniserad version av? | 0) La Bohème / 1) Tosca / 2) Turandot / 3) Madama Butterfly
+musd-0167 [Musikalförlagor] Vilken opera bygger musikalen Miss Saigon på? | 0) Aida / 1) Carmen / 2) La Traviata / 3) Madama Butterfly
+musd-0168 [Musikalförlagor] Vilken musikal bygger på Shakespeares komedi Så tuktas en argbigga? | 0) Guys and Dolls / 1) Hello, Dolly! / 2) Kiss Me, Kate / 3) Annie Get Your Gun
+musd-0169 [Musikalförlagor] Vilken film bygger musikalen Spamalot på? | 0) Ett herrans liv / 1) Monty Pythons galna värld / 2) Bröderna Marx i operan / 3) En fisk som heter Wanda
+musd-0170 [Musikalförlagor] Vilken film från 1939 är musikalen Wicked en parallell berättelse till? | 0) Trollkarlen från Oz / 1) Borta med vinden / 2) Pinocchio / 3) Ninotchka
+musd-0171 [Musikalförlagor] Vems barnbok från 1988 är musikalen Matilda baserad på? | 0) Roald Dahls / 1) Astrid Lindgrens / 2) Enid Blytons / 3) P.L. Travers
+musd-0172 [Broadway] Vem skrev den hiphopinspirerade musikalen Hamilton? | 0) Stephen Schwartz / 1) Lin-Manuel Miranda / 2) Jay-Z / 3) Robert Lopez
+musd-0173 [Broadway] Vilket scenpris brukar kallas teaterns motsvarighet till Oscar? | 0) Emmy Award / 1) Grammy Award / 2) Tony Award / 3) Obie Award
+musd-0174 [Broadway] I vilken stad ligger teaterdistriktet Broadway? | 0) Los Angeles / 1) Chicago / 2) London / 3) New York
+musd-0175 [Broadway] Vad heter Londons motsvarighet till Broadway? | 0) Greenwich / 1) West End / 2) Camden Town / 3) Canary Wharf
+musd-0176 [Musikalroller] Vilket yrke har Tevje i musikalen Spelman på taket? | 0) Skräddare / 1) Bagare / 2) Mjölkutkörare / 3) Skomakare
+musd-0177 [Musikalroller] Var bor den föräldralösa Annie i början av musikalen med samma namn? | 0) På en cirkus / 1) Hos sin farmor / 2) På en bondgård / 3) På ett barnhem
+musd-0178 [Musikalroller] Vad är Sweeney Todd, som fått ge namn åt en musikal av Stephen Sondheim? | 0) Slaktare / 1) Sotare / 2) Kusk / 3) Barberare
+musd-0179 [Musikalroller] Vad är Audrey II i musikalen Little Shop of Horrors? | 0) En växt / 1) En docka / 2) En papegoja / 3) En robot
+musd-0180 [Musikalroller] Vad spelas de flesta rollerna i Broadwaymusikalen Avenue Q av? | 0) Barn / 1) Hologram / 2) Robotar / 3) Dockor
+musd-0181 [Musikalens värld] Vilken ungdomsrörelse handlar musikalen Hair om? | 0) Punkrörelsen / 1) Hippierörelsen / 2) Modsen / 3) Beatgenerationen
+musd-0182 [Musikalens värld] Vilket brittiskt rockbands låtar bygger musikalen We Will Rock You på? | 0) The Who / 1) Queen / 2) Pink Floyd / 3) The Kinks
+musd-0183 [Musikalens värld] Vad kallas en musikal som byggs på redan kända låtar? | 0) Karaokemusikal / 1) Samplingsmusikal / 2) Potpurrimusikal / 3) Jukeboxmusikal
+musd-0184 [Musikalens värld] Vem skrev musiken till scenmusikalen Billy Elliot? | 0) Phil Collins / 1) Elton John / 2) Sting / 3) Gary Barlow
+musd-0185 [Musikalens värld] Vilken popstjärna skrev musiken till musikalen Kinky Boots? | 0) Madonna / 1) Kate Bush / 2) Cyndi Lauper / 3) Annie Lennox
+musd-0186 [Tysk musikteater] Vem skrev musiken till Bertolt Brechts Tolvskillingsoperan? | 0) Hanns Eisler / 1) Paul Hindemith / 2) Kurt Weill / 3) Carl Orff
+musd-0187 [Musikalkompositörer] Vem skrev musiken till musikalen Annie Get Your Gun? | 0) Cole Porter / 1) George Gershwin / 2) Irving Berlin / 3) Jerome Kern
+musd-0188 [Musikalkompositörer] Vem skrev sångtexterna till West Side Story, innan han blev en berömd musikalkompositör själv? | 0) Oscar Hammerstein II / 1) Alan Jay Lerner / 2) Fred Ebb / 3) Stephen Sondheim
+musd-0189 [Operettdags] Vem komponerade operetten Glada änkan? | 0) Johann Strauss den yngre / 1) Jacques Offenbach / 2) Franz Lehár / 3) Emmerich Kálmán
+musd-0190 [Musikalkompositörer] Vilken Ingmar Bergman-film ligger till grund för musikalen A Little Night Music? | 0) Sommarnattens leende / 1) Det sjunde inseglet / 2) Smultronstället / 3) Sommaren med Monika
+musd-0191 [Film i toner] Till vilken film slog Survivors låt Eye of the Tiger igenom 1982? | 0) Karate Kid / 1) Rocky III / 2) Top Gun / 3) Footloose
+musd-0192 [Film i toner] Vilken sång framför Audrey Hepburn i filmen Frukost på Tiffany's? | 0) Fly Me to the Moon / 1) Moon River / 2) Over the Rainbow / 3) Blue Moon
+musd-0193 [Film i toner] Vilken före detta Beatle skrev titellåten till Bondfilmen Leva och låta dö? | 0) John Lennon / 1) George Harrison / 2) Paul McCartney / 3) Ringo Starr
+musd-0194 [Film i toner] Vilka fordon anfaller till tonerna av Wagners Valkyrieritten i filmen Apocalypse Now? | 0) Stridsvagnar / 1) Motorcyklar / 2) Helikoptrar / 3) Jaktplan
+musd-0195 [Film i toner] Vilket stycke av Johann Strauss den yngre hörs i Stanley Kubricks År 2001 – ett rymdäventyr? | 0) Kejsarvalsen / 1) Tritsch-Tratsch-Polka / 2) Wiener Blut / 3) An der schönen blauen Donau
+musd-0196 [Filmkompositörer] Vem har skrivit musiken till Interstellar, Inception och Gladiator? | 0) Howard Shore / 1) Hans Zimmer / 2) Danny Elfman / 3) Alan Silvestri
+musd-0197 [Filmkompositörer] Vilken wienfödd kompositör har kallats filmmusikens fader? | 0) Erich Wolfgang Korngold / 1) Max Steiner / 2) Miklós Rózsa / 3) Franz Waxman
+musd-0198 [Filmkompositörer] Vilken fransman skrev musiken till både Amelie från Montmartre och Good Bye, Lenin!? | 0) Alexandre Desplat / 1) Éric Serra / 2) Yann Tiersen / 3) Michel Legrand
+musd-0199 [Julmusik] Vem spelade 1942 in Irving Berlins julsång White Christmas? | 0) Frank Sinatra / 1) Dean Martin / 2) Bing Crosby / 3) Nat King Cole
+musd-0200 [Skivor och band] Vad står förkortningen LP för? | 0) Large plate / 1) Long-playing / 2) Low pitch / 3) Light plastic
+musd-0201 [Skivor och band] Med hur många varv per minut spelas en vanlig vinylsingel? | 0) 33⅓ / 1) 45 / 2) 60 / 3) 78
+musd-0202 [Skivor och band] Vilket företag introducerade kassettbandet 1963? | 0) Philips / 1) Sony / 2) BASF / 3) Grundig
+musd-0203 [Skivor och band] Vad kallas baksidan på en singel, där den mindre kända låten brukar ligga? | 0) D-sidan / 1) X-sidan / 2) Mollsidan / 3) B-sidan
+musd-0204 [Skivor och band] Vilket hårt material var det dominerande i gamla 78-varvsskivor, stenkakor? | 0) Bakelit / 1) Schellack / 2) Celluloid / 3) Porslin
+musd-0205 [Skivor och band] Var på skivan börjar en cd-spelare läsa? | 0) Längst ut / 1) Mitt emellan inner- och ytterkant / 2) På etikettsidan / 3) Längst in
+musd-0206 [Ljudformat] Vilket företag utvecklade minidisc, som skulle ersätta kassettbandet? | 0) Philips / 1) Panasonic / 2) Apple / 3) Sony
+musd-0207 [Ljudformat] Vad utmärker ljudformatet FLAC jämfört med MP3? | 0) Det ger mindre filer / 1) Ingen ljudinformation går förlorad / 2) Det kan bara spelas i mono / 3) Det lagrar noter i stället för ljud
+musd-0208 [Ljudformat] Vilket amerikanskt bilmärke införde 1965 bandformatet Stereo 8 i sina bilar? | 0) Ford / 1) Chevrolet / 2) Chrysler / 3) Cadillac
+musd-0209 [Ljudformat] Vad står hi-fi för? | 0) High frequency / 1) High filter / 2) Hidden fidelity / 3) High fidelity
+musd-0210 [Ljudformat] Hur många högtalare utöver bashögtalaren har ett 5.1-system för surroundljud? | 0) Tre / 1) Fyra / 2) Sju / 3) Fem
+musd-0211 [Inspelat och klart] Vad försökte Dolbys första produkter minska på inspelningar? | 0) Speltiden / 1) Basen / 2) Bruset / 3) Ekot
+musd-0212 [Inspelat och klart] Vilken musikproducent utvecklade ljudbilden Wall of Sound på 1960-talet? | 0) George Martin / 1) Quincy Jones / 2) Brian Wilson / 3) Phil Spector
+musd-0213 [Inspelat och klart] I vilken stad ligger Abbey Road Studios? | 0) Liverpool / 1) London / 2) Manchester / 3) New York
+musd-0214 [Inspelat och klart] Vilken artist spelade in sin första skiva i Sun Studio i Memphis? | 0) Chuck Berry / 1) Elvis Presley / 2) Ray Charles / 3) Buddy Holly
+musd-0215 [Inspelat och klart] Vilken gitarrist lät bygga Electric Lady Studios i New York? | 0) Jimi Hendrix / 1) Eric Clapton / 2) Jimmy Page / 3) Carlos Santana
+musd-0216 [Inspelat och klart] Vad kallas en provinspelning som ett band skickar till skivbolag i hopp om kontrakt? | 0) Demo / 1) Master / 2) Remix / 3) Bootleg
+musd-0217 [Musikprylar] Vad är en jukebox? | 0) En trummaskin / 1) En hörselkåpa / 2) En orgelpipa / 3) En musikautomat
+musd-0218 [Musikprylar] Vilket djur lyssnar på en grammofon i logotypen för His Master's Voice? | 0) En katt / 1) En hund / 2) En papegoja / 3) En apa
+musd-0219 [Musikprylar] Vad är en pianola? | 0) Ett piano för fyra händer / 1) Ett självspelande piano / 2) Ett dragspel med pianotangenter / 3) Ett litet leksakspiano
+musd-0220 [Musikprylar] Vad knäpper piggarna på valsen mot i en speldosa? | 0) Små klockor / 1) Spända tarmsträngar / 2) En metallkam / 3) Glasstavar
+musd-0221 [Musikprylar] Vilken bokstav liknar en stämgaffel till formen? | 0) T / 1) S / 2) O / 3) U
+musd-0222 [Musikprylar] Vad gör en capo, eller capotasto, när den sätts på gitarrhalsen? | 0) Dämpar basen / 1) Höjer tonarten / 2) Skyddar halsen / 3) Förstärker volymen
+musd-0223 [I dj-båset] Vad betyder scratching för en dj? | 0) Att spela två låtar samtidigt / 1) Att dra skivan fram och tillbaka / 2) Att prata över musiken / 3) Att spela låten baklänges
+musd-0224 [I dj-båset] Vad kallas en alternativ version av en redan inspelad låt, ofta gjord för klubbar? | 0) Remix / 1) Demo / 2) Playback / 3) Medley
+musd-0225 [I dj-båset] Vilken ABBA-låt samplade Madonna i Hung Up? | 0) Dancing Queen / 1) Gimme! Gimme! Gimme! / 2) Voulez-Vous / 3) Lay All Your Love on Me
+musd-0226 [Festivalliv] I vilket land hålls metalfestivalen Wacken Open Air? | 0) Nederländerna / 1) Tyskland / 2) Österrike / 3) Belgien
+musd-0227 [Festivalliv] Vid vilken racerbana hålls festivalen Rock am Ring? | 0) Hockenheimring / 1) Nürburgring / 2) Red Bull Ring / 3) Sachsenring
+musd-0228 [Festivalliv] I vilken spansk stad hålls musikfestivalen Primavera Sound? | 0) Madrid / 1) Valencia / 2) Barcelona / 3) Sevilla
+musd-0229 [Festivalliv] Vilken helg har gett den nederländska festivalen Pinkpop dess namn? | 0) Påsken / 1) Midsommar / 2) Kristi himmelsfärd / 3) Pingsten
+musd-0230 [Festivalliv] I vilken stad har den amerikanska festivalen Lollapalooza haft sin bas sedan 2005? | 0) Austin / 1) Seattle / 2) Boston / 3) Chicago
+musd-0231 [Festivalliv] På vilken ö utanför Åbo hålls den finska festivalen Ruisrock? | 0) Sveaborg / 1) Korpo / 2) Nagu / 3) Runsalö
+musd-0232 [Klassiska konserter] I vilken konsertlokal hålls Last Night of the Proms? | 0) Barbican Hall / 1) Royal Opera House / 2) Royal Albert Hall / 3) Wigmore Hall
+musd-0233 [Klassiska konserter] Vilken familjs verk dominerar nyårskonserten från Wien? | 0) Bach / 1) Haydn / 2) Strauss / 3) Mozart
+musd-0234 [Klassiska konserter] I vilken stad ligger konserthuset Concertgebouw? | 0) Bryssel / 1) Antwerpen / 2) Rotterdam / 3) Amsterdam
+musd-0235 [Klubbar och scener] Vad bjuder evenemanget Edinburgh Military Tattoo på? | 0) Tatueringskonst / 1) Fäktningstävlingar / 2) Flyguppvisningar / 3) Militärorkestrar
+musd-0236 [Klassiska konserter] Vad kallas försänkningen framför scenen där musikerna sitter på en opera? | 0) Orkesterdike / 1) Orkesterbås / 2) Musikgrop / 3) Ljudschakt
+musd-0237 [Minnesvärda konserter] Vilken artist flög Concorde för att hinna uppträda på båda Live Aid-scenerna 1985? | 0) Phil Collins / 1) Sting / 2) David Bowie / 3) Elton John
+musd-0238 [Minnesvärda konserter] Vad gjorde Jimi Hendrix med sin gitarr under en berömd festivalspelning i Kalifornien 1967? | 0) Kastade ut den till publiken / 1) Slängde den i havet / 2) Tände eld på den / 3) Sågade den itu
+musd-0239 [Minnesvärda konserter] Vilken duo gav en gratiskonsert i Central Park i New York 1981? | 0) Hall & Oates / 1) Ike & Tina Turner / 2) Simon & Garfunkel / 3) The Everly Brothers
+musd-0240 [Minnesvärda konserter] Vad gjorde Bob Dylans spelning på Newport Folk Festival 1965 så kontroversiell? | 0) Han spelade elektriskt / 1) Han vägrade sjunga / 2) Han mimade till band / 3) Han spelade bara covers
+musd-0241 [Minnesvärda konserter] Vilken före detta Beatle stod bakom välgörenhetskonserten för Bangladesh 1971? | 0) Paul McCartney / 1) John Lennon / 2) Ringo Starr / 3) George Harrison
+musd-0242 [Minnesvärda konserter] Vilket Pink Floyd-album framförde Roger Waters i Berlin 1990? | 0) Animals / 1) Wish You Were Here / 2) The Wall / 3) The Dark Side of the Moon
+musd-0243 [Historiska spelningar] Från vilken delstat sändes Elvis Presleys satellitkonsert i januari 1973? | 0) Nevada / 1) Tennessee / 2) Kalifornien / 3) Hawaii
+musd-0244 [Klubbar och scener] I vilken stad låg Cavern Club, där Beatles spelade närmare 300 gånger? | 0) Hamburg / 1) London / 2) Liverpool / 3) Manchester
+musd-0245 [Klubbar och scener] I vilken stadsdel i New York ligger den berömda Apollo Theater? | 0) Brooklyn / 1) Greenwich Village / 2) Harlem / 3) Queens
+musd-0246 [På konsert] Vad kallas det när en artist kastar sig från scenen ut i publiken? | 0) Headbanging / 1) Stagediving / 2) Moshing / 3) Beatboxing
+musd-0247 [På konsert] Vad kallas gruppen som värmer upp publiken före huvudakten på en konsert? | 0) Förband / 1) Extranummer / 2) Supergrupp / 3) Husband
+musd-0248 [På konsert] Vad arbetar en roadie med? | 0) Turnéutrustning och scenbygge / 1) Biljettförsäljning / 2) Skivomslag / 3) Låtskrivande
+musd-0249 [På konsert] Vad utmärker spelningarna i programserien MTV Unplugged? | 0) De hålls utomhus / 1) De spelas utan publik / 2) De består bara av covers / 3) De är akustiska
+musd-0250 [På konsert] Vad kallas en musikgrupp vars medlemmar redan är berömda från andra håll? | 0) Supergrupp / 1) Storband / 2) Förband / 3) Allstarkör

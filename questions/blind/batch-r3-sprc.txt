@@ -1,0 +1,250 @@
+sprc-0001 [Ting och tankar] Vad kallas substantiv som betecknar sådant man inte kan ta på, som kärlek och fred? | 0) Konkreta substantiv / 1) Kollektiva substantiv / 2) Egennamn / 3) Abstrakta substantiv
+sprc-0002 [Ordklasser] Vilken ordklass skilde antikens greker och romare inte från substantiven, eftersom de böjdes likadant? | 0) Adverb / 1) Adjektiv / 2) Pronomen / 3) Verb
+sprc-0003 [Grammatik i världen] Hur många ordklasser räknar kinesiska grammatiker traditionellt med? | 0) Fyra / 1) Sju / 2) Två / 3) Tolv
+sprc-0004 [Ordklasser] Vilken ordklass räknas som sluten, alltså en som sällan får nya medlemmar? | 0) Pronomen / 1) Substantiv / 2) Verb / 3) Adjektiv
+sprc-0005 [Ordens ursprung] Vad betyder latinets pro nomen, som gett ordklassen pronomen dess namn? | 0) Före namnet / 1) I stället för namn / 2) För namnets skull / 3) Namnlöst ord
+sprc-0006 [Ordklasser] Vad kallas ordet att i uttrycket ”att springa”? | 0) Infinitivmärke / 1) Subjunktion / 2) Hjälpverb / 3) Preposition
+sprc-0007 [Språk i Europa] Vilket av dessa språk har ingen motsvarighet till svenskans att framför verb i infinitiv? | 0) Engelska / 1) Tyska / 2) Franska / 3) Spanska
+sprc-0008 [Räkneord] Vad kallas räkneord som första, andra och tredje? | 0) Grundtal / 1) Bråktal / 2) Ordningstal / 3) Mängdord
+sprc-0009 [Räkneord] Vilka två svenska ordningstal saknar samband med motsvarande grundtal? | 0) Första och andra / 1) Tredje och fjärde / 2) Femte och sjätte / 3) Elfte och tolfte
+sprc-0010 [Räkneord] Vilket av dessa ord räknas grammatiskt som substantiv och inte som räkneord? | 0) Tolv / 1) Tjugo / 2) Tredje / 3) Dussin
+sprc-0011 [Satslära] Vad kallas ord som ”eftersom”, ”att” och ”när”, som inleder bisatser? | 0) Interjektion / 1) Subjunktion / 2) Preposition / 3) Partikel
+sprc-0012 [Satslära] Vad kallas en sats som inte själv kan utgöra en mening? | 0) Huvudsats / 1) Fundament / 2) Bisats / 3) Satsradning
+sprc-0013 [Satslära] Vad står B:et för i grammatikens BIFF-regel? | 0) Bestämd form / 1) Bisats / 2) Böjning / 3) Betoning
+sprc-0014 [Ordföljd] Vilket germanskt språk är inte ett V2-språk, där verbet ska stå på andra plats i satsen? | 0) Tyska / 1) Nederländska / 2) Isländska / 3) Engelska
+sprc-0015 [Satsdelar] Vilken satsdel är ”henne” i meningen ”Jag serverade henne maten”? | 0) Indirekt objekt / 1) Direkt objekt / 2) Subjekt / 3) Predikativ
+sprc-0016 [Satsdelar] Vilken satsdel är ”lat” i meningen ”Han förefaller lat”? | 0) Adverbial / 1) Objekt / 2) Predikativ / 3) Agent
+sprc-0017 [Satsdelar] Vilken satsdel är den enda i uppmaningen ”Ät!”? | 0) Subjekt / 1) Objekt / 2) Attribut / 3) Predikat
+sprc-0018 [Verbens tider] Vilket tempus är verbet i ”hade köpt”? | 0) Perfekt / 1) Pluskvamperfekt / 2) Preteritum / 3) Futurum preteritum
+sprc-0019 [Verbens tider] Vad kallades tempuset preteritum, som i ”köpte”, förr i skolgrammatiken? | 0) Imperfekt / 1) Aorist / 2) Perfekt / 3) Supinum
+sprc-0020 [Verbens tider] Vilket tempus används i ”på tisdag äter jag tidig lunch”, trots att det handlar om framtiden? | 0) Futurum / 1) Preteritum / 2) Presens / 3) Perfekt
+sprc-0021 [Verbens modus] Vilket modus står verbet i, i den stelnade frasen ”Leve Sverige!”? | 0) Konjunktiv / 1) Imperativ / 2) Indikativ / 3) Passiv
+sprc-0022 [Verbens modus] Vad kallas det verbmodus som används för uppmaningar, som ”Spring!”? | 0) Konjunktiv / 1) Imperativ / 2) Infinitiv / 3) Supinum
+sprc-0023 [Kluriga verb] Vad kallas verb som andas och hoppas, som ser passiva ut men har aktiv betydelse? | 0) Partikelverb / 1) Modala hjälpverb / 2) Kausativa verb / 3) Deponensverb
+sprc-0024 [Verbformer] Vad kallas verbformen ”repande” av verbet repa? | 0) Perfekt particip / 1) Supinum / 2) Presens particip / 3) Imperativ
+sprc-0025 [Ordens ursprung] Vad betyder latinets particeps, som gett namn åt grammatikens particip? | 0) Delad / 1) Partisk / 2) Deltagande / 3) Förfluten
+sprc-0026 [Grannspråk] Hur många participformer har finskans verb? | 0) Två / 1) Sex / 2) Tre / 3) Fyra
+sprc-0027 [Kluriga verb] Vilken gammal stark preteritumform av simma har ersatts av ”simmade”? | 0) Sam / 1) Sum / 2) Sem / 3) Simt
+sprc-0028 [Kluriga verb] Vad kallas de starka verbens böjningsmönster i traditionell svensk grammatik? | 0) Första konjugationen / 1) Andra deklinationen / 2) Tredje avljudsklassen / 3) Fjärde konjugationen
+sprc-0029 [Kluriga verb] Vad kallas hjälpverb som vilja och kunna, som uttrycker avsikt eller möjlighet? | 0) Temporala hjälpverb / 1) Modala hjälpverb / 2) Kausativa hjälpverb / 3) Deponensverb
+sprc-0030 [Kluriga verb] Var ligger betoningen i ett partikelverb som ”ge upp”? | 0) På verbet / 1) Lika på båda / 2) På partikeln / 3) På ändelsen
+sprc-0031 [Gammal svenska] Vilket hjälpverb användes förr i pluskvamperfekt för rörelseverb, som i ”Hon … gången”? | 0) Bli / 1) Få / 2) Ha / 3) Vara
+sprc-0032 [En eller ett?] Vilket genus har svenska ett-ord? | 0) Neutrum / 1) Utrum / 2) Maskulinum / 3) Femininum
+sprc-0033 [Ordens ursprung] Vad betyder latinets uter, som gett namn åt genuset utrum? | 0) Ingendera / 1) Båda två / 2) Den andre / 3) Endera av två
+sprc-0034 [Böjningsformer] Vilka två svenska pluralformer är rester av den gamla dualisböjningen för par? | 0) Fötter och händer / 1) Bröder och systrar / 2) Ögon och öron / 3) Armar och ben
+sprc-0035 [Språk i Europa] Vilket romanskt språk anger, liksom svenskan, bestämd form med en ändelse på ordet? | 0) Italienska / 1) Rumänska / 2) Spanska / 3) Portugisiska
+sprc-0036 [Grannspråk] Vilket nordiskt språk saknar dubbel bestämdhet, som i svenskans ”det vackra huset”? | 0) Danska / 1) Norska / 2) Färöiska / 3) Isländska
+sprc-0037 [Skrivregler] Vilken genitivändelse får ett namn som slutar på x, som Marx, i modern svensk skrift? | 0) -es / 1) Ingen ändelse alls / 2) -s / 3) -ens
+sprc-0038 [Kasus] Vilket kasus används vid tilltal, som i den gamla psalmformen ”o Jesu mild”? | 0) Vokativ / 1) Dativ / 2) Ablativ / 3) Genitiv
+sprc-0039 [Kasus] Vilket kasus betecknar ursprungligen det varifrån något skiljs? | 0) Ackusativ / 1) Vokativ / 2) Nominativ / 3) Ablativ
+sprc-0040 [Ordens ursprung] Vad betyder latinets casus, som gett grammatiken ordet kasus? | 0) Form / 1) Lag / 2) Fall / 3) Ändelse
+sprc-0041 [Snällt sagt] Vad kallas en förskönande omskrivning för något obehagligt eller tabubelagt? | 0) Pleonasm / 1) Hyperbol / 2) Eufemism / 3) Neologism
+sprc-0042 [Språkforskare] Vilken språkforskare förknippas med uttrycket ”the euphemism treadmill”? | 0) Noam Chomsky / 1) David Crystal / 2) Ferdinand de Saussure / 3) Steven Pinker
+sprc-0043 [Elakt sagt] Vad kallas en medvetet nedsättande omskrivning, som ”dumburk” för tv? | 0) Dysfemism / 1) Litotes / 2) Antonomasi / 3) Perifras
+sprc-0044 [Öknamn] Vilken svensk stad har fått det nedsättande öknamnet Fjollträsk? | 0) Göteborg / 1) Stockholm / 2) Malmö / 3) Uppsala
+sprc-0045 [Onödiga ord] Vad kallas ord som kan strykas utan att innebörden ändras, som i ”känd sedan tidigare”? | 0) Pleonasm / 1) Ellips / 2) Litotes / 3) Kiasm
+sprc-0046 [Stilfigurer] Vilken stilfigur, där ord utelämnas för att de förstås ändå, beskrivs som pleonasmens motsats? | 0) Anafor / 1) Zeugma / 2) Hyperbol / 3) Ellips
+sprc-0047 [Underdrifter] Vad kallas en medveten underdrift, som när man säger ”det var inte dåligt” om något bra? | 0) Hyperbol / 1) Litotes / 2) Eufemism / 3) Ironi
+sprc-0048 [Överdrifter] Vilken stilfigur används i ”Väskan väger ett ton” om en väska på fem kilo? | 0) Litotes / 1) Metonymi / 2) Hyperbol / 3) Oxymoron
+sprc-0049 [Stilfigurer] Vilken stilfigur används när ”Bryssel” får stå för Europeiska unionen? | 0) Metafor / 1) Allitteration / 2) Metonymi / 3) Litotes
+sprc-0050 [Latin i retoriken] Vad betyder latinets pars pro toto, ett vanligt slags synekdoke? | 0) Helheten i stället för delen / 1) Delen i stället för det hela / 2) Ord för ord / 3) Allt eller inget
+sprc-0051 [Rim och ramsor] Vad kallas det när flera ord i följd börjar med samma ljud, som i ”en grön grangren”? | 0) Assonans / 1) Slutrim / 2) Onomatopoesi / 3) Allitteration
+sprc-0052 [Nya ord] Vad kallas ett ord som ”akustisk gitarr”, skapat i efterhand för att skilja det gamla från något nytt? | 0) Retronym / 1) Neologism / 2) Eponym / 3) Akronym
+sprc-0053 [Nya ord] Sedan vilket år finns ordet ”nyord” belagt i svensk skrift? | 0) 1786 / 1) 1874 / 2) 1965 / 3) 1914
+sprc-0054 [Motsägelser] Vad kallas ett uttryck av två led som motsäger varandra, som ”talande tystnad”? | 0) Pleonasm / 1) Oxymoron / 2) Tautologi / 3) Allitteration
+sprc-0055 [Talekonst] Vilken stilfigur har spegelformen A B B A, som i ”fråga inte vad ditt land kan göra för dig”? | 0) Kiasm / 1) Anafor / 2) Epifor / 3) Ellips
+sprc-0056 [Stilfigurer] Efter vilken grekisk bokstav har stilfiguren kiasm fått sitt namn? | 0) Kappa / 1) Psi / 2) Chi / 3) Sigma
+sprc-0057 [Skaldekonst] Vad syftar den fornnordiska poetiska omskrivningen ”valens väg” på? | 0) Havet / 1) Himlen / 2) Skeppet / 3) Döden
+sprc-0058 [Skaldekonst] Vad kallas en poetisk synonym som ”springare” för häst, till skillnad från en kenning? | 0) Drápa / 1) Galdr / 2) Níð / 3) Heiti
+sprc-0059 [Språkfel] Vad kallas en sammanblandning av två uttryck, som ”råda bukt på”? | 0) Folketymologi / 1) Kontamination / 2) Särskrivning / 3) Spoonerism
+sprc-0060 [Ordens väg] Vad kallas det när ett lånord omformas efter kända ord, som när hangmat blev hängmatta? | 0) Kontamination / 1) Avljud / 2) Folketymologi / 3) Metates
+sprc-0061 [Ordens väg] Vad betyder tyskans Fuchsschwanz, som blev namnet på sågen fogsvans? | 0) Fogkniv / 1) Lång tunga / 2) Vargtand / 3) Rävsvans
+sprc-0062 [Synonymer] Vilket av dessa ord är en synonym till skog? | 0) Mosse / 1) Äng / 2) Lund / 3) Hed
+sprc-0063 [Synonymer] Vilket av dessa ord är en synonym till glad? | 0) Butter / 1) Munter / 2) Trumpen / 3) Vresig
+sprc-0064 [Motsatser] Vad kallas ord med motsatt betydelse, som varm och kall? | 0) Antonymer / 1) Synonymer / 2) Homonymer / 3) Retronymer
+sprc-0065 [Motsatser] Vad kallas ett ord som kan betyda sin egen motsats, som damma – både sprida och torka bort damm? | 0) Retronym / 1) Pleonasm / 2) Neologism / 3) Autoantonym
+sprc-0066 [Motsatser] Vilket svenskt verb kan betyda både gråta och skratta? | 0) Flina / 1) Gnola / 2) Grina / 3) Snörvla
+sprc-0067 [Ordlekar] Vilket ord upprepas tre gånger i den svenska frågan om huruvida djuret föder lamm? | 0) Får / 1) Bär / 2) Lamm / 3) Gör
+sprc-0068 [Ordlära] Vad kallas ord som stavas likadant men kan uttalas olika? | 0) Homofoner / 1) Homografer / 2) Palindromer / 3) Synonymer
+sprc-0069 [Uttal] Vad kallas svenskans ordaccent 2, som hörs i ord med både huvudbetoning och bibetoning? | 0) Grav accent / 1) Akut accent / 2) Cirkumflex / 3) Trema
+sprc-0070 [Talekonst] Vad kallas stilfiguren när samma ord upprepas i början av flera satser i följd? | 0) Epifor / 1) Kiasm / 2) Anafor / 3) Ellips
+sprc-0071 [Berömda tal] Vilken stilfigur använde Franklin D. Roosevelt när han slutade flera meningar med ”without warning”? | 0) Anafor / 1) Epifor / 2) Kiasm / 3) Zeugma
+sprc-0072 [Stilfigurer] Vilken stilfigur används i ”Han tog flickan i armen och bussen till centrum”? | 0) Kiasm / 1) Litotes / 2) Anafor / 3) Zeugma
+sprc-0073 [Bildspråk] Vilken stilfigur jämför två saker med hjälp av orden ”som” eller ”liksom”? | 0) Metafor / 1) Metonymi / 2) Personifikation / 3) Liknelse
+sprc-0074 [Skiljetecken] Vem uppfann på 1580-talet ett särskilt frågetecken för retoriska frågor? | 0) Aldus Manutius / 1) William Caxton / 2) Henry Denham / 3) Samuel Johnson
+sprc-0075 [Skämt och vitsar] Vad kallas ordvitsar ibland i Sverige, efter en stad? | 0) Göteborgsvitsar / 1) Stockholmsvitsar / 2) Malmövitsar / 3) Uppsalavitsar
+sprc-0076 [Ordkonstnärer] Vilken svensk humorist blev känd för ordlekar som ”Utan tvivel är man inte riktigt klok”? | 0) Hasse Alfredson / 1) Tage Danielsson / 2) Povel Ramel / 3) Lasse Åberg
+sprc-0077 [Baklängesord] På vilket språk finns saippuakivikauppias, ett av världens längsta palindromord i dagligt bruk? | 0) Estniska / 1) Ungerska / 2) Samiska / 3) Finska
+sprc-0078 [Baklängesord] Vad betyder palindromordet saippuakivikauppias? | 0) Tvålfabrik / 1) Täljstenshandlare / 2) Stenhuggare / 3) Bastubyggare
+sprc-0079 [Palindromer] Vilken grekisk satiriker anges ofta som upphovet till palindromen? | 0) Aristofanes / 1) Lukianos / 2) Sotades / 3) Menandros
+sprc-0080 [Baklängesord] Hur slutar palindromen ”Mus rev inuits öra, sa röst i …”? | 0) universum / 1) rymden / 2) världen / 3) natten
+sprc-0081 [Läs baklänges] Vilket motto är en palindrom på ordnivå? | 0) Frihet, jämlikhet, broderskap / 1) Enighet ger styrka / 2) En för alla, alla för en / 3) Gud, kung och fosterland
+sprc-0082 [Baklängesord] Vilket svenskt ord nämns på Wikipedia som en fonetisk palindrom? | 0) Kattlucka / 1) Taktpinne / 2) Kakfat / 3) Kattattack
+sprc-0083 [Baklängesdatum] Vilket av dessa datum är en palindrom i formatet ÅÅÅÅ-MM-DD? | 0) 2020-02-02 / 1) 2022-02-02 / 2) 2020-01-02 / 3) 2002-02-20
+sprc-0084 [Baklängesnamn] Vilken svensk artist har ett namn som är en palindrom? | 0) Ebbot Lundberg / 1) Ola Salo / 2) Lars Winnerbäck / 3) Moneybrother
+sprc-0085 [Palindromer] Vilket språk talar man bra, enligt den kända svenska palindromen ”Ni talar bra …”? | 0) Grekiska / 1) Latin / 2) Franska / 3) Tyska
+sprc-0086 [Ordlekar i DNA] I vilken kromosom finns åtta långa palindromer som är nästan likadana framlänges och baklänges? | 0) Y-kromosomen / 1) X-kromosomen / 2) Kromosom 1 / 3) Kromosom 21
+sprc-0087 [Omkastade bokstäver] Vilket ord frågar Google skämtsamt om man menade, när man söker på ”anagram”? | 0) Ramagan / 1) Mangrar / 2) Magarna / 3) Grannam
+sprc-0088 [Omkastade bokstäver] Vilken rockstjärna gömde ett anagram av sitt namn, ”Mr. Mojo Risin’”, i låten L.A. Woman? | 0) Mick Jagger / 1) Iggy Pop / 2) Lou Reed / 3) Jim Morrison
+sprc-0089 [Omkastade bokstäver] Vilken svensk komiker blir ”Fin tysk herrchef” som anagram? | 0) Felix Herngren / 1) David Batra / 2) Robert Gustafsson / 3) Henrik Schyffert
+sprc-0090 [Alla bokstäverna] Vilket djur hoppar över den lata hunden i det kända engelska pangrammet? | 0) En katt / 1) En räv / 2) En hare / 3) En groda
+sprc-0091 [Alla bokstäverna] Vilka fåglar söker hwila på mjuka tuvor i ett klassiskt svenskt pangram? | 0) Tranor / 1) Ripor / 2) Bäckasiner / 3) Vipor
+sprc-0092 [Alla bokstäverna] Vad kallas en mening som innehåller alfabetets alla bokstäver? | 0) Pangram / 1) Anagram / 2) Palindrom / 3) Lipogram
+sprc-0093 [Alla bokstäverna] Vad kallas ett pangram där ingen bokstav förekommer mer än en gång? | 0) Äkta pangram / 1) Rent pangram / 2) Dubbelt pangram / 3) Perfekt pangram
+sprc-0094 [Svårt att säga] Vad kallas en fras som är konstruerad för att vara svår att uttala? | 0) Ordkedja / 1) Tungvrickare / 2) Ramsrim / 3) Läsprov
+sprc-0095 [Svårt att säga] Vilka sköter de sju sjösjuka sjömännen på skeppet Shanghai, i den kända svenska ramsan? | 0) Sju skånska sjöjungfrur / 1) Sju sjungande skeppare / 2) Sju sköna sjuksköterskor / 3) Sju sjövana skeppskockar
+sprc-0096 [Svårt att säga] Vad ligger i laxasken, enligt den svenska ramsan? | 0) Sex laxar / 1) Sju sillar / 2) Fem flundror / 3) Tolv torskar
+sprc-0097 [Svårt att säga] Vad säljer hon vid stranden i den engelska ramsan som börjar ”She sells …”? | 0) Sjöstjärnor / 1) Glass / 2) Musslor / 3) Snäckskal
+sprc-0098 [Hemliga språk] Vilken vokal läggs till efter varje konsonant i rövarspråket, innan konsonanten upprepas? | 0) O / 1) A / 2) E / 3) I
+sprc-0099 [Hemliga språk] Hur blir ordet sax på rövarspråket? | 0) Sosaxox / 1) Sosakosox / 2) Sosakoksos / 3) Saxoxax
+sprc-0100 [Hemliga språk] Vad kallas den franska slangen där stavelserna i ett ord kastas om? | 0) Argot / 1) Verlan / 2) Joual / 3) Patois
+sprc-0101 [Kodspråk] Vilken ändelse läggs till i engelska barns kodspråk Pig Latin, efter att första konsonanterna flyttats sist? | 0) -oo / 1) -ay / 2) -ish / 3) -ing
+sprc-0102 [Lekspråk] Vad blir ordet knasig på allspråket, i den vanligaste varianten? | 0) Knallasig / 1) Kallnasig / 2) Nasigallk / 3) Asigknall
+sprc-0103 [Lekspråk] Vilka sjöng ”Bi, bi, viti limm” på i-språket på 1970-talet? | 0) Magnus och Brasse / 1) Hasse och Tage / 2) Trazan och Banarne / 3) Ronny och Ragge
+sprc-0104 [Felhört] Vad kallas en felhörd sångtext som skapar en ny mening? | 0) Mondegreen / 1) Malapropism / 2) Spoonerism / 3) Homofoni
+sprc-0105 [Felhört] I vilken psalm har många hört ”trygga räkan”? | 0) Den blomstertid nu kommer / 1) Härlig är jorden / 2) Tryggare kan ingen vara / 3) Var hälsad, sköna morgonstund
+sprc-0106 [Fel ord] Vad kallas det när ett ord byts ut mot ett liknande ord med helt annan betydelse, gärna med komisk effekt? | 0) Malapropism / 1) Mondegreen / 2) Spoonerism / 3) Pleonasm
+sprc-0107 [Hopslagna ord] Vad kallas ett ord som bildats av början av ett ord och slutet av ett annat, som flextid? | 0) Kortord / 1) Akronym / 2) Retronym / 3) Teleskopord
+sprc-0108 [Hopslagna ord] Vad kallas teleskopord vanligen på engelska? | 0) Spoonerism / 1) Portmanteau / 2) Malapropism / 3) Backronym
+sprc-0109 [Hopslagna ord] Vilka två bestick har slagits ihop i ordet skaffel? | 0) Sked och gaffel / 1) Kniv och gaffel / 2) Kniv och sked / 3) Slev och gaffel
+sprc-0110 [Hopslagna ord] Vilka två ord har enligt Wikipedia smält samman i ordet tefat? | 0) Teservis och fat / 1) Tesked och fat / 2) Tekanna och fat / 3) Tekopp och fat
+sprc-0111 [Hopslagna ord] Vilka två ord har bildat genrebeteckningen faktion? | 0) Fakta och aktion / 1) Fakir och fiktion / 2) Fakta och fiktion / 3) Fakta och funktion
+sprc-0112 [Förkortningar] Vad kallas en förkortning av begynnelsebokstäver som uttalas som ett ord, som Ikea? | 0) Kortord / 1) Akronym / 2) Teleskopord / 3) Retronym
+sprc-0113 [Dikt och bokstäver] Vad kallas en dikt där radernas första bokstäver tillsammans bildar ett ord? | 0) Sonett / 1) Limerick / 2) Kväde / 3) Akrostikon
+sprc-0114 [Konstiga meningar] Vilket ord förekommer åtta gånger i rad i en känd, grammatiskt korrekt engelsk mening? | 0) Bison / 1) Boston / 2) Buffalo / 3) Moose
+sprc-0115 [Konstiga meningar] Vilken språkforskare konstruerade den meningslösa men grammatiska satsen ”colorless green ideas sleep furiously”? | 0) Steven Pinker / 1) Noam Chomsky / 2) Ferdinand de Saussure / 3) Roman Jakobson
+sprc-0116 [Bildgåtor] Vad kallas en ordgåta där ord eller meningar återges med bilder och symboler? | 0) Rebus / 1) Akrostikon / 2) Charad / 3) Kryptogram
+sprc-0117 [Upp och ner] Vad kallas ett ord som är skrivet så att det går att läsa även upp och ner eller spegelvänt? | 0) Ambigram / 1) Palindrom / 2) Anagram / 3) Monogram
+sprc-0118 [Grannalfabet] Vilken bokstav står sist i det danska och norska alfabetet? | 0) Ø / 1) Æ / 2) Ö / 3) Å
+sprc-0119 [Grannalfabet] Vilken bokstav i danska och norska motsvarar svenskans ö? | 0) Æ / 1) Ø / 2) Å / 3) Œ
+sprc-0120 [Bokstävernas historia] Vilka två bokstäver bildade ursprungligen det fornsvenska ä? | 0) A och I / 1) E och I / 2) A och E / 3) O och E
+sprc-0121 [Bokstävernas historia] Vilket tryckt verk från 1541 spred bruket av tyskans ä i stället för æ i svensk skrift? | 0) Sveriges rikes lag / 1) Olaus Magnus Carta marina / 2) Den första psalmboken / 3) Gustav Vasas bibel
+sprc-0122 [Bokstävernas historia] Vad placerades ovanför bokstaven a när å skapades i början av 1500-talet? | 0) Två prickar / 1) Ett litet e / 2) Ett litet o / 3) Ett litet a
+sprc-0123 [Danskt och norskt] Fram till vilket år skrev man aa i stället för å i danskan? | 0) 1948 / 1) 1906 / 2) 1917 / 3) 1972
+sprc-0124 [Korta ord] Vilken bokstav är också ett svenskt ord för ett mindre vattendrag? | 0) Ö / 1) Å / 2) E / 3) I
+sprc-0125 [Korta ord] Vilken gammal preposition lever kvar i uttryck som ”å ena sidan” och ”å mina vägnar”? | 0) Uti / 1) Ty / 2) Ifrån / 3) Å
+sprc-0126 [Stavningsreformer] Vilken bokstavskombination ersattes av t eller tt i stavningsreformen 1906, som när godt blev gott? | 0) th / 1) tz / 2) dt / 3) dh
+sprc-0127 [Stavningsreformer] Vad kallades stavningsreformen 1906 nedsättande när den genomdrevs? | 0) Bergsrevolutionen / 1) Stafningsukasen / 2) Bokstavskriget / 3) Skrivareförordningen
+sprc-0128 [Stavningsreformer] Hur stavades ordet älg före 1889? | 0) Elg / 1) Älj / 2) Ellg / 3) Elj
+sprc-0129 [Grannspråk] Vilka språk använder fortfarande stavningar med hv- och -dt, som svenskan slopade 1906? | 0) Isländska och färöiska / 1) Norska och danska / 2) Finska och estniska / 3) Tyska och nederländska
+sprc-0130 [Stavningens historia] Vem gav 1801 ut ”Afhandling om svenska stafsättet” på uppdrag av Svenska Akademien? | 0) Esaias Tegnér / 1) Johan Henric Kellgren / 2) Olof von Dalin / 3) Carl Gustaf af Leopold
+sprc-0131 [Stora och små] Vad kallas alfabetets stora bokstäver i typografin? | 0) Versaler / 1) Gemener / 2) Minuskler / 3) Serifer
+sprc-0132 [Stora och små] Varför kallas stora bokstäver ”upper case” på engelska? | 0) De står högre på raden / 1) De skrevs ovanför texten / 2) De låg i den övre typkasten / 3) De användes i överskrifter
+sprc-0133 [Stora och små] Vid vilken härskares hov skapades den första minuskelskriften, med små bokstäver i löptexten? | 0) Karl den store / 1) Alfred den store / 2) Otto den store / 3) Ludvig den fromme
+sprc-0134 [Stora och små] I vilket språk ska varje substantiv alltid börja med stor bokstav? | 0) Nederländska / 1) Engelska / 2) Tyska / 3) Franska
+sprc-0135 [Siffror och tecken] Vilket tecken används som decimaltecken i svenska? | 0) Punkt / 1) Kommatecken / 2) Kolon / 3) Apostrof
+sprc-0136 [Siffror och tecken] Hur ska man enligt Språkrådet skriva tio procent med siffror och tecken? | 0) 10% / 1) 10 o/o / 2) %10 / 3) 10 %
+sprc-0137 [Siffror och tecken] Av vilken bokstav, skriven två gånger, är paragraftecknet § bildat? | 0) P / 1) C / 2) G / 3) S
+sprc-0138 [Citattecken] Hur skiljer sig vanliga svenska citattecken i tryckt text från engelska? | 0) De sätts under raden / 1) De är alltid raka / 2) Samma tecken används före och efter / 3) De vänds mot texten
+sprc-0139 [Citattecken] Vad är den typografiska facktermen för dubbla vinkelcitattecken som » «? | 0) Måsvingar / 1) Gåsögon / 2) Hakar / 3) Svalstjärtar
+sprc-0140 [Parenteser] Vad kallas klammerparenteser, { }, i vardagligt tal? | 0) Måsvingar / 1) Gåsögon / 2) Hakklamrar / 3) Fiskkrokar
+sprc-0141 [Streck och streck] Vad kallas tankstrecket också, när det inleder repliker? | 0) Divis / 1) Snedstreck / 2) Understreck / 3) Pratminus
+sprc-0142 [Streck och streck] Vilket annat namn har bindestrecket? | 0) Divis / 1) Pratminus / 2) Lodstreck / 3) Tilde
+sprc-0143 [Streck och streck] Vilket ord ersätter snedstrecket i en blankett som frågar ”gift/ogift”? | 0) Och / 1) Eller / 2) Eller inte / 3) Per
+sprc-0144 [Skiljetecken] Vilka skiljetecken räknas som stora skiljetecken, eftersom de avgränsar meningar? | 0) Komma, kolon och semikolon / 1) Parentes, tankstreck och komma / 2) Punkt, frågetecken och utropstecken / 3) Kolon, punkt och komma
+sprc-0145 [Skiljetecken] Vem uppfann det moderna semikolonet år 1494? | 0) Johannes Gutenberg / 1) William Caxton / 2) Erasmus av Rotterdam / 3) Aldus Manutius
+sprc-0146 [Skiljetecken] Vilket skiljetecken består av två lodrätt satta punkter? | 0) Semikolon / 1) Kolon / 2) Trema / 3) Divis
+sprc-0147 [Siffror och tecken] Vad betyder utropstecknet inom matematiken, som i 5!? | 0) Fakultet / 1) Faktor / 2) Potens / 3) Kvadratrot
+sprc-0148 [Skiljetecken] Vad kallas tre punkter, …, som visar att något har utelämnats eller avbrutits? | 0) Tankstreck / 1) Kolon / 2) Uteslutningstecken / 3) Divis
+sprc-0149 [Tecken och prickar] Vad kallas ett tecken som bildats genom att två bokstäver skrivits ihop, som æ? | 0) Diakrit / 1) Ligatur / 2) Digraf / 3) Glyfvariant
+sprc-0150 [Tecken och prickar] Vad kallas tilläggstecknet ¨, de två prickarna över en bokstav? | 0) Cedilj / 1) Tilde / 2) Trema / 3) Cirkumflex
+sprc-0151 [Grannalfabet] I vilka nutida nordiska skriftspråk används bokstaven ð? | 0) Danska och norska / 1) Svenska och finska / 2) Norska och samiska / 3) Isländska och färöiska
+sprc-0152 [Gamla bokstäver] Vad kallades bokstaven æ i fornengelskan? | 0) Ash / 1) Thorn / 2) Wynn / 3) Yogh
+sprc-0153 [Isländska] I vilket språk räknas bokstäver med akut accent, som ó, som egna bokstäver i alfabetet? | 0) Isländska / 1) Danska / 2) Norska / 3) Finska
+sprc-0154 [Med andra ord] Vad kallas mellanslaget också i IT-kretsar, ett ord som är belagt sedan år 2000? | 0) Tomtecken / 1) Luftslag / 2) Blanksteg / 3) Glappslag
+sprc-0155 [Ihop eller isär] Vad kallas felaktiga särskrivningar på nederländska? | 0) Tyska skrivsättet / 1) Engelska sjukan / 2) Franska felet / 3) Svenska syndromet
+sprc-0156 [Ihop eller isär] Vad kallas motsatsen till särskrivning? | 0) Avstavning / 1) Bindning / 2) Kontraktion / 3) Sammanskrivning
+sprc-0157 [Dialektkartan] I hur många större dialektområden delas svenska dialekter traditionellt in? | 0) Tre / 1) Fyra / 2) Sex / 3) Nio
+sprc-0158 [Svenska dialekter] Vilket landskap räknas som centrum för de sydsvenska målen? | 0) Blekinge / 1) Skåne / 2) Halland / 3) Småland
+sprc-0159 [Svenska dialekter] Vilket landskap räknas som centrum för götamålen? | 0) Östergötland / 1) Småland / 2) Bohuslän / 3) Västergötland
+sprc-0160 [Svenska dialekter] Till vilket dialektområde räknas de svenska dialekterna i Finland och Estland? | 0) Östsvenska mål / 1) Norrländska mål / 2) Sveamål / 3) Gutamål
+sprc-0161 [Svenska dialekter] Vilken dansk ö har dialekter som hör till samma språkgemenskap som skånskan? | 0) Bornholm / 1) Själland / 2) Fyn / 3) Lolland
+sprc-0162 [Svenskbygder] I vilket land ligger Gammalsvenskby, där en gammal svensk dialekt har talats? | 0) Estland / 1) Ukraina / 2) Lettland / 3) Ryssland
+sprc-0163 [Svenskbygder] Från vilken ö i nuvarande Estland kom Gammalsvenskbys befolkning ursprungligen? | 0) Ösel / 1) Ormsö / 2) Runö / 3) Dagö
+sprc-0164 [Gnällbältet] Vilket ord, som betyder tråkigt eller segt, är typiskt för gnällbältet? | 0) Gräsligt / 1) Larvigt / 2) Träligt / 3) Tjatigt
+sprc-0165 [Gnällbältet] Invånare i vilka två städer brukar hävda att den andra stadens dialekt är gnälligast? | 0) Västerås och Örebro / 1) Eskilstuna och Västerås / 2) Eskilstuna och Örebro / 3) Örebro och Karlstad
+sprc-0166 [R-ljud] Vad avgör götaregeln i bland annat västgötsk dialekt? | 0) Var betoningen ligger / 1) Hur långa vokalerna blir / 2) Vilket genus orden får / 3) Hur r uttalas
+sprc-0167 [R-ljud] Hur kan ordet räv låta i delar av Östergötland och nordöstra Småland? | 0) Oäv / 1) Häv / 2) Gräv / 3) Rääv
+sprc-0168 [R-ljud] Vad kallas det skorrande r-ljud som görs med bakre delen av tungan? | 0) Tungspets-r / 1) Tungrots-r / 2) Rullande r / 3) Retroflext r
+sprc-0169 [Dialektord] Vad betyder götamålsordet ”möe”? | 0) Mest / 1) Mycket / 2) Mor / 3) Mjuk
+sprc-0170 [Dialektord] Hur låter ordet kaka i stora delar av Halland? | 0) Kacka / 1) Kåka / 2) Kaga / 3) Kakka
+sprc-0171 [Uttal] Vilka två vokaler sammanfaller i uppländskan, så att skepp och läpp får samma vokalljud? | 0) E och ä / 1) I och y / 2) O och å / 3) U och o
+sprc-0172 [Svenska dialekter] Vilket landskaps dialekter låg till grund för standardsvenskan, tillsammans med högstatusmål i Östergötland och Södermanland? | 0) Smålands / 1) Västergötlands / 2) Dalarnas / 3) Upplands
+sprc-0173 [Dialekter i norr] Vad kallar jämtarna själva sitt mål? | 0) Jamska / 1) Jämtbondska / 2) Härjemål / 3) Trönska
+sprc-0174 [Dalmål] I vilka två dalasocknar, som ursprungligen var norska, talas en dialekt som påminner om norska? | 0) Orsa och Mora / 1) Rättvik och Leksand / 2) Älvdalen och Våmhus / 3) Särna och Idre
+sprc-0175 [Dialekter i norr] Ur vilken norsk dialekt har de härjedalska dialekterna utvecklats? | 0) Bergensiska / 1) Nordnorska / 2) Tröndska / 3) Østlandsk
+sprc-0176 [Gotländskt] Vilken nordisk varietet talas i olika varianter på Gotland och Fårö? | 0) Jamska / 1) Gutamål / 2) Bondska / 3) Skånska
+sprc-0177 [Urnordiska drag] Vilket urnordiskt ljuddrag, som i stain för sten, är karakteristiskt för gutamålet? | 0) Tjockt l / 1) Skorrande r / 2) Långa konsonanter / 3) Diftonger
+sprc-0178 [Ljudlära] Vad kallas ett vokalljud som glider mellan två klangfärger i samma stavelse, som i paus? | 0) Diftong / 1) Schwa / 2) Umlaut / 3) Klusil
+sprc-0179 [Ungdomsspråk] Vilken språkforskare beskrev 1988 rinkebysvenska hos ungdomar i Rinkeby och Flemingsberg? | 0) Margareta Westman / 1) Ulla-Britt Kotsinas / 2) Catharina Grünbaum / 3) Siv Strömquist
+sprc-0180 [Dialekter i norr] Vad kallas Piteås stadsdialekt, till skillnad från det traditionella pitemålet på landsbygden? | 0) Pitebosska / 1) Stadspite / 2) Pitefint / 3) Pitesvensk
+sprc-0181 [Stockholmska] Vilken konstnär dokumenterade tidigt söderstockholmarnas talspråk i sin skämttidning Strix? | 0) Carl Larsson / 1) Anders Zorn / 2) Hasse Z / 3) Albert Engström
+sprc-0182 [Eget språk?] Vilket svenskt folkmål erkändes 2015 som ett eget språk av SIL International? | 0) Jamska / 1) Älvdalska / 2) Gutamål / 3) Pitemål
+sprc-0183 [Ordklasser] Vilken ordklass hör ord som ”på”, ”till” och ”från” till? | 0) Konjunktioner / 1) Adverb / 2) Prepositioner / 3) Pronomen
+sprc-0184 [Skolans ramsor] Hur slutar minnesramsan ”Substantiv är namn på ting, till exempel …”? | 0) boll och ring / 1) hus och sten / 2) bok och kort / 3) stol och bord
+sprc-0185 [Skolans ramsor] Hur slutar minnesramsan ”Verb är något du kan göra, till exempel …”? | 0) gå och stå / 1) se och höra / 2) läsa och skriva / 3) springa och hoppa
+sprc-0186 [Skolans ramsor] Hur slutar minnesramsan ”Adjektiven sedan lär, hurudana tingen är, till exempel …”? | 0) stor och svår / 1) glad och rar / 2) snäll och snar / 3) sur och tvär
+sprc-0187 [Jämförelser] Vad är komparativformen av adjektivet ”bra”? | 0) Bättre / 1) Bäst / 2) Brare / 3) Godare
+sprc-0188 [Jämförelser] Vilka ändelser får de flesta svenska adjektiv i komparativ och superlativ? | 0) -er och -est / 1) -re och -st / 2) -are och -ast / 3) -ig och -igast
+sprc-0189 [En eller ett] Vilka är de obestämda artiklarna i svenskan? | 0) Den och det / 1) De och dem / 2) En och ett / 3) Den och de
+sprc-0190 [Grannspråk] Vilket språk saknar både grammatiskt genus och bestämd och obestämd form? | 0) Finska / 1) Isländska / 2) Danska / 3) Norska
+sprc-0191 [Skrivregler] Hur skrivs genitiv av namnet Anna enligt svenska skrivregler? | 0) Anna:s / 1) Annas / 2) Anna-s / 3) Annes
+sprc-0192 [Skrivregler] Vilket tecken skrivs före ändelsen i förkortningar som tv:n och FN:s? | 0) Apostrof / 1) Bindestreck / 2) Punkt / 3) Kolon
+sprc-0193 [Skrivregler] Hur skrivs genitiv av Nato enligt svenska skrivregler? | 0) Nato:s / 1) Natos / 2) Nato-s / 3) Natons
+sprc-0194 [Bokstäver och ljud] Vilken av dessa bokstäver betecknar en vokal i det svenska alfabetet? | 0) J / 1) W / 2) Y / 3) H
+sprc-0195 [Bokstäver och ljud] Vilka tre vokaler är de vanligaste i världens språk? | 0) I, a och u / 1) A, e och o / 2) E, i och o / 3) A, o och y
+sprc-0196 [Bokstäver och ljud] Hur uttalas bokstaven C i svenskan när den följs av en mjuk vokal, som i cykel? | 0) Som K / 1) Som TJ / 2) Som SJ / 3) Som S
+sprc-0197 [Bokstäver och ljud] Vilka två bokstäver används generellt inte i det svenska ordförrådet, utom i lånord och namn? | 0) Q och W / 1) X och Z / 2) C och Q / 3) W och Z
+sprc-0198 [Språk i Europa] Vilket språk har de bestämda artiklarna der, das och die? | 0) Nederländska / 1) Tyska / 2) Danska / 3) Isländska
+sprc-0199 [Språk i Europa] Hur många genus har franskan? | 0) Ett / 1) Tre / 2) Två / 3) Fyra
+sprc-0200 [Latinets grammatik] Hur många kasus har latinet? | 0) Tre / 1) Fyra / 2) Åtta / 3) Sex
+sprc-0201 [Språkvetenskap] Vad kallas läran om ordens inre struktur och byggstenar? | 0) Fonologi / 1) Pragmatik / 2) Morfologi / 3) Etymologi
+sprc-0202 [Språkvetenskap] Vad kallas satsläran, läran om hur ord sätts samman till fraser och satser, också? | 0) Semantik / 1) Syntax / 2) Fonetik / 3) Stilistik
+sprc-0203 [Språkvetenskap] Vad kallas det vetenskapliga studiet av språklig betydelse? | 0) Semantik / 1) Syntax / 2) Morfologi / 3) Fonologi
+sprc-0204 [Språkvetenskap] Vad kallas läran om skriftspråket och rättstavningen? | 0) Kalligrafi / 1) Typografi / 2) Lexikografi / 3) Ortografi
+sprc-0205 [Motsatser] Vad kallas motsatsen till en utopi, alltså en mörk samhällsvision? | 0) Atopi / 1) Dystopi / 2) Eutopi / 3) Heterotopi
+sprc-0206 [Motsatser] Vad är motsatsen till konkav, alltså utåtbuktande? | 0) Konisk / 1) Konkret / 2) Konvex / 3) Kubisk
+sprc-0207 [Motsatser] Vilken livssyn beskrivs på Wikipedia som motsatsen till optimism? | 0) Pessimism / 1) Realism / 2) Cynism / 3) Nihilism
+sprc-0208 [Med andra ord] Vad kallas medurs också på svenska? | 0) Vänstervarv / 1) Rundvarv / 2) Framvarv / 3) Högervarv
+sprc-0209 [Till sjöss] Vad kallas den sida varifrån vinden blåser – motsatsen till lä? | 0) Babord / 1) Akterut / 2) Lovart / 3) Mellanbord
+sprc-0210 [Med andra ord] Vilket ord var det vanligaste för pojke innan svenskan lånade ordet pojke från finskan? | 0) Dräng / 1) Kille / 2) Grabb / 3) Gosse
+sprc-0211 [Med andra ord] Vilket av dessa ord är en synonym till flicka? | 0) Påg / 1) Tös / 2) Gosse / 3) Dräng
+sprc-0212 [Förkortningar] Vad står förkortningen S:t för, som i S:t Eriksgatan? | 0) Sankt / 1) Stora / 2) Stads / 3) Söder
+sprc-0213 [Förkortningar] Vad står förkortningen jfr för? | 0) Jämförelsevis / 1) Jämför / 2) Jämfört förr / 3) Jämnt fördelat
+sprc-0214 [Tunnelbanan] Vad betyder ”3 min.” med punkt på Stockholms tunnelbaneskyltar, till skillnad från ”3 min”? | 0) Tåget är försenat / 1) Tåget går direkt / 2) Tåget har färre vagnar / 3) Tiden gäller enligt tidtabell
+sprc-0215 [Låter som] Vilken svensk hiphopgrupp har ett namn som uttalas som ”just det”? | 0) Looptroop / 1) The Latin Kings / 2) Just D / 3) Petter
+sprc-0216 [Låter som] Vilken engelsk fras bygger namnet på chattprogrammet ICQ på? | 0) I seek you / 1) I chat quickly / 2) Internet chat query / 3) I call queue
+sprc-0217 [Böjningsformer] Vad heter flera hus på svenska, i obestämd form plural? | 0) Hus / 1) Husar / 2) Huser / 3) Husen
+sprc-0218 [En eller ett] Vilket av dessa substantiv är ett ett-ord? | 0) Stol / 1) Tak / 2) Bil / 3) Katt
+sprc-0219 [Böjningsformer] Vad heter plural av smörgås? | 0) Smörgäss / 1) Smörgåsor / 2) Smörgåsar / 3) Smörgåser
+sprc-0220 [Förkortningar] Hur kan ordet cirka förkortas med ett skiljetecken inuti förkortningen? | 0) ci:a / 1) cir: / 2) c:rk / 3) c:a
+sprc-0221 [Förkortningar] Vad står förkortningen t.ex. för? | 0) Till examen / 1) Tills vidare / 2) Till exempel / 3) Till extra
+sprc-0222 [Dialektkartan] Vilket dialektområde har Uppland som centrum? | 0) Sveamål / 1) Götamål / 2) Norrländska mål / 3) Östsvenska mål
+sprc-0223 [Svenska dialekter] Vilket landskaps dialekter räknas till götamålen men intar i flera avseenden en särställning? | 0) Gotlands / 1) Skånes / 2) Jämtlands / 3) Värmlands
+sprc-0224 [Ordklasser] Vilken ordklass hör ”och”, ”men” och ”eller” till? | 0) Prepositioner / 1) Konjunktioner / 2) Adverb / 3) Interjektioner
+sprc-0225 [Ordens ursprung] Vad betyder latinets infinitus, som gett namn åt verbformen infinitiv? | 0) Obestämd / 1) Oändlig / 2) Ofullbordad / 3) Oböjd
+sprc-0226 [Tecken och prickar] Vad anger akut accent i svenska lånord som armé och idé? | 0) Var betoningen ligger / 1) Att ordet är franskt / 2) Att vokalen är kort / 3) Att ordet är plural
+sprc-0227 [Korta ord] I vilken dansk tidning skapades förkortningen ”bil” för automobil år 1902? | 0) Berlingske / 1) Ekstra Bladet / 2) Jyllands-Posten / 3) Politiken
+sprc-0228 [Låter som] Vilken engelsk avskedsfras står förkortningen CU för i sms och chatt? | 0) Call us / 1) Catch up / 2) See you / 3) Cheers, until
+sprc-0229 [Rim och ramsor] Vad gör bagare Bengtsson bakom berget, enligt den svenska ramsan? | 0) Bakar bara brända bullar / 1) Bakar bröd åt bonden / 2) Blandar blåbärsbullar / 3) Borstar bort bullsmulor
+sprc-0230 [Rim och ramsor] Vad kallas rim där orden slutar med samma ljud, som sol och stol? | 0) Stavrim / 1) Inrim / 2) Slutrim / 3) Halvrim
+sprc-0231 [Bildspråk] Vad kallas det när ett ting eller ett abstrakt begrepp framställs som en person? | 0) Allegori / 1) Personifikation / 2) Metonymi / 3) Hyperbol
+sprc-0232 [Talekonst] Vilken stilfigur bygger på en skillnad mellan vad som sägs och vad som egentligen är fallet? | 0) Allitteration / 1) Anafor / 2) Pleonasm / 3) Ironi
+sprc-0233 [Bildspråk] Vad kallas ett bildligt uttryck där ett begrepp byts ut mot ett annat som liknar det, utan ordet ”som”? | 0) Liknelse / 1) Litotes / 2) Metafor / 3) Akronym
+sprc-0234 [Nya ord] Vad kallas den vanligaste formen av ordbildning i svenskan, som när hand och väska blir handväska? | 0) Avledning / 1) Lånord / 2) Förkortning / 3) Sammansättning
+sprc-0235 [Alfabetet] Vilken bokstav är den tjugoåttonde i det svenska alfabetet? | 0) Ä / 1) Å / 2) Ö / 3) Z
+sprc-0236 [Talekonst] Vad kallas en fråga som ställs så att svaret redan är givet? | 0) Ledande fråga / 1) Retorisk fråga / 2) Kuggfråga / 3) Motfråga
+sprc-0237 [Satsdelar] Vilken satsdel är ”katten” i satsen ”hunden jagar katten”? | 0) Subjekt / 1) Predikat / 2) Adverbial / 3) Objekt
+sprc-0238 [Satsdelar] Vilket betydelsetomt ord sätter svenskan som subjekt i väderverb som ”… regnar”? | 0) Det / 1) Den / 2) Man / 3) Här
+sprc-0239 [Streck och streck] Vilket av dessa streck är kortast? | 0) Tankstreck / 1) Minustecken / 2) Bindestreck / 3) Långt tankstreck
+sprc-0240 [Streck och streck] Vad betyder snedstrecket i hastigheten 220 km/h? | 0) Eller / 1) Per / 2) Och / 3) Gånger
+sprc-0241 [Bokstäver och ljud] Vilket äldre svenskt ord betyder vokal? | 0) Medljud / 1) Klangljud / 2) Självljud / 3) Stämljud
+sprc-0242 [Språk i världen] Vilket av dessa språk saknar helt kopula i presens, så att ”Jag är brevbärare” blir ”Jag brevbärare”? | 0) Tyska / 1) Ryska / 2) Franska / 3) Grekiska
+sprc-0243 [Språk i världen] Vad kallas språk där ett pronomen som subjekt ofta kan utelämnas? | 0) Pro-drop-språk / 1) V2-språk / 2) Tonspråk / 3) Isolerande språk
+sprc-0244 [Bokstavsfrekvens] Vilken fras bildades av bokstäverna i frekvensordning på linotypemaskinerna? | 0) Qwerty uiop / 1) Lorem ipsum / 2) Abcdef ghijk / 3) Etaoin shrdlu
+sprc-0245 [Alfabetet] Vilken bokstav uttalas som ks i svenskan? | 0) Z / 1) Q / 2) C / 3) X
+sprc-0246 [Alfabetet] Hur många av det svenska alfabetets bokstäver är latinska bokstäver med diakritiska tecken? | 0) Två / 1) Fyra / 2) Tre / 3) Fem
+sprc-0247 [Omkastade bokstäver] Vilken japansk stad har ett namn som är ett anagram av Tokyo? | 0) Kyoto / 1) Osaka / 2) Kobe / 3) Nagoya
+sprc-0248 [Tecken på tangentbordet] Vad kallas tecknet _, som ofta ersätter mellanslag i användarnamn och filnamn? | 0) Bindestreck / 1) Understreck / 2) Tankstreck / 3) Lodstreck
+sprc-0249 [Tecken på tangentbordet] Vad kallas tecknet | på svenska? | 0) Snedstreck / 1) Understreck / 2) Pratminus / 3) Lodstreck
+sprc-0250 [Tecken på tangentbordet] Vad kallas det omvända snedstrecket, \, också på svenska? | 0) Bakstreck / 1) Lodstreck / 2) Understreck / 3) Motstreck

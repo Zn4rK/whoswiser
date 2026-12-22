@@ -1,222 +1,242 @@
 [
  {
-  "id": "flab-0118",
-  "question": "Vad betyder namnet på Sudans huvudstad på arabiska?"
+  "id": "fil-0073",
+  "question": "Vad heter huvudpersonen i komedin Sällskapsresan från 1980?"
  },
  {
-  "id": "flab-0250",
-  "question": "Vad betyder namnet på Etiopiens huvudstad?"
+  "id": "fild-0144",
+  "question": "I vilken stad ligger Ghibli-museet?"
  },
  {
-  "id": "flab-0083",
-  "question": "Vad betyder namnet på Malaysias huvudstad?"
+  "id": "fild-0119",
+  "question": "Vem fick Oscar för filmmusiken till Pixarfilmen Upp?"
  },
  {
-  "id": "flab-0251",
-  "question": "Vad betyder namnet på Mongoliets huvudstad?"
+  "id": "fild-0167",
+  "question": "SKIP"
  },
  {
-  "id": "flab-0257",
-  "question": "Efter vem har Nya Zeelands huvudstad fått sitt namn?"
+  "id": "fild-0169",
+  "question": "Vem regisserade filmen Rymdimperiet slår tillbaka?"
  },
  {
-  "id": "flab-0127",
-  "question": "Vad hette Demokratiska republiken Kongos huvudstad före 1966?"
+  "id": "flac-0099",
+  "question": "Vad hette staden Ottawa ursprungligen?"
  },
  {
-  "id": "flab-0128",
-  "question": "Vilken huvudstad ligger mitt emot Demokratiska republiken Kongos huvudstad på andra sidan Kongofloden?"
+  "id": "flac-0100",
+  "question": "Vilken monark bestämde 1857 vilken stad som skulle bli Kanadas huvudstad?"
  },
  {
-  "id": "flab-0129",
-  "question": "Efter vem fick Republiken Kongos huvudstad sitt namn?"
+  "id": "flac-0140",
+  "question": "Vilken stad fungerade som Pakistans huvudstad medan den nuvarande byggdes på 1960-talet?"
  },
  {
-  "id": "flab-0179",
-  "question": "Vilket nordafrikanskt land har samma valutanamn som Förenade arabemiraten?"
+  "id": "flac-0143",
+  "question": "Vilken stad var Portugals huvudstad under medeltiden, före den nuvarande?"
  },
  {
-  "id": "flaa-0216",
-  "question": "Vem skrev texten till USA:s nationalsång?"
+  "id": "flac-0157",
+  "question": "Mellan vilka två rivaliserande städer var valet av Nicaraguas huvudstad en kompromiss?"
  },
  {
-  "id": "flaa-0109",
-  "question": "Vilken av dessa små stater har en kvadratisk nationsflagga?"
+  "id": "flac-0248",
+  "question": "Vilket förbundsland omsluter helt staden Wien?"
  },
  {
-  "id": "flab-0162",
-  "question": "Vad betyder namnet på Kinas valuta ordagrant?"
+  "id": "flac-0129",
+  "question": "Vilken delstat har gett hela Schweiz dess namn?"
  },
  {
-  "id": "flab-0190",
-  "question": "Efter vilket område har Sydafrikas valuta fått sitt namn?"
+  "id": "flac-0132",
+  "question": "Vilken delstat blev 1990 den sista i Schweiz att införa kvinnlig rösträtt?"
  },
  {
-  "id": "flab-0170",
-  "question": "Vilken valuta har en fast växelkurs på ett till ett mot Indiens valuta?"
+  "id": "flad-0187",
+  "question": "Vilken valuta användes i Finland innan landet fick en egen på 1860-talet?"
  },
  {
-  "id": "flab-0252",
-  "question": "Vilket land har en blå flagga med unionsflaggan, en stor stjärna och fem mindre vita stjärnor?"
+  "id": "flad-0168",
+  "question": "Med vilken förkortning betecknades Finlands gamla valuta ofta, i stället för FIM enligt ISO-standard?"
  },
  {
-  "id": "flab-0202",
-  "question": "Vilket land har en blå flagga med unionsflaggan och fyra stjärnor?"
+  "id": "fdnc-0079",
+  "question": "Vilka två historiska landskap förbinder bergsvägen Transfăgărășan?"
  },
  {
-  "id": "flaa-0134",
-  "question": "Vad håller fågeln i Mexikos flaggvapen i näbben?"
+  "id": "fdnd-0001",
+  "question": "Vem ritade stenbron Rialtobron, som invigdes 1591?"
  },
  {
-  "id": "flaa-0121",
-  "question": "I vilket nuvarande land föll Danmarks flagga enligt legenden från himlen under ett slag 1219?"
+  "id": "fdnc-0106",
+  "question": "Vilket år gick det brittiska företaget Thomas Cook i konkurs?"
  },
  {
-  "id": "flab-0189",
-  "question": "Vad heter Botswanas valuta?"
+  "id": "ford-0015",
+  "question": "I vilken stad fick ABB sitt säte vid fusionen 1988?"
  },
  {
-  "id": "fora-0082",
-  "question": "Vad hette det sportmärke som Adi Dasslers bror grundade, innan det bytte namn?"
+  "id": "ford-0238",
+  "question": "Vem grundade den danska butikskedjan Jysk 1979?"
  },
  {
-  "id": "fora-0206",
-  "question": "Vilken koncern äger klädkedjan Zara?"
+  "id": "ford-0179",
+  "question": "Vilken sorts smycken är företaget Pandora särskilt känt för?"
  },
  {
-  "id": "fora-0126",
-  "question": "Vad kallades Googles söktjänst i ett tidigt skede?"
+  "id": "ford-0069",
+  "question": "Vilket år grundades sjöfartsföretaget Mærsk?"
  },
  {
-  "id": "forb-0175",
+  "id": "ford-0155",
+  "question": "Vad föreställer rederiet Mærsks logotyp?"
+ },
+ {
+  "id": "fora-0104",
+  "question": "Vilket företags pc-tillverkning köpte Lenovo år 2004?"
+ },
+ {
+  "id": "forc-0043",
+  "question": "I vilket land har företaget Blackberry sitt säte?"
+ },
+ {
+  "id": "geod-0032",
+  "question": "Vilken är Europas tredje största insjö?"
+ },
+ {
+  "id": "geod-0106",
+  "question": "Vilken är Europas näst största ö?"
+ },
+ {
+  "id": "geoc-0069",
+  "question": "Vilken är den näst största ön i Västindien?"
+ },
+ {
+  "id": "geoc-0228",
+  "question": "Vilken ö i Alaska är USA:s näst största ö?"
+ },
+ {
+  "id": "geoc-0212",
+  "question": "Vilken huvudstad ligger vid samma flodmynning som Buenos Aires?"
+ },
+ {
+  "id": "geoc-0209",
+  "question": "Vid vilken stad mynnar Missourifloden?"
+ },
+ {
+  "id": "geoc-0049",
   "question": null
  },
  {
-  "id": "mat-0038",
+  "id": "hisc-0184",
   "question": null
  },
  {
-  "id": "geob-0112",
-  "question": "Vilken afrikansk sjö är världens näst djupaste?"
+  "id": "hisc-0189",
+  "question": "Vilket parti tog under Lenins ledning makten i den ryska oktoberrevolutionen?"
  },
  {
-  "id": "geo-0054",
-  "question": "Vilken ö nordost om Gotland är känd för sina kalkstensformationer?"
+  "id": "hisd-0006",
+  "question": "Vilken östtysk partifunktionär meddelade av misstag att gränserna var öppna?"
  },
  {
-  "id": "geob-0238",
-  "question": "Vid vilken flod ligger staden Agra?"
+  "id": "hisd-0036",
+  "question": "Vilket år överlämnades Macao till Kina?"
  },
  {
-  "id": "geob-0178",
-  "question": "Vilken delstat blev USA:s senaste år 1959?"
+  "id": "hisc-0230",
+  "question": "Vilken stad fungerade som det vita Finlands huvudstad under inbördeskriget?"
  },
  {
-  "id": "geoa-0152",
-  "question": "Vilket sund i Turkiet förbinder Egeiska havet med ett innanhav?"
+  "id": "hisd-0240",
+  "question": "Vad kallas krisen 1961 då det krävdes nya förhandlingar om Finlands VSB-avtal?"
  },
  {
-  "id": "var-0194",
-  "question": "Vilka två länder gick med i EU samtidigt som Sverige?"
+  "id": "hisd-0056",
+  "question": "Vid vilken fransk kurort slöts freden som ledde till Algeriets självständighet?"
  },
  {
-  "id": "hisb-0216",
-  "question": "Vilket avtal avslutade Sveriges sista krig?"
+  "id": "hisd-0088",
+  "question": "I korsningen mellan Sveavägen och vilken gata sköts Olof Palme?"
  },
  {
-  "id": "hisa-0120",
-  "question": "Mellan vilka två länder utkämpades kriget 1337–1453?"
+  "id": "hisd-0161",
+  "question": "Vad satte irakiska styrkor i brand under sin reträtt i Gulfkriget 1991?"
  },
  {
-  "id": "hisa-0068",
-  "question": "Vilken romersk fältherre besegrade Karthagos fältherre i slaget vid Zama 202 f.Kr.?"
+  "id": "hisd-0045",
+  "question": "Vad var USA:s kodnamn för anfallet mot Irak 1991?"
  },
  {
-  "id": "vrl-0052",
-  "question": "Vilken aztekisk härskare sände gåvor till den spanske conquistadoren när denne kom till Mexiko?"
+  "id": "hisd-0046",
+  "question": "Vad bidrog Sverige med till koalitionen i kriget mot Irak 1991?"
  },
  {
-  "id": "vrl-0043",
-  "question": "Vilken journalist fann den saknade skotske missionären och upptäcktsresanden 1871?"
+  "id": "hisd-0227",
+  "question": "Vilket lands myndigheter grep Raoul Wallenberg i januari 1945?"
  },
  {
-  "id": "vet-0145",
-  "question": "I vilken stad föddes dynamitens uppfinnare år 1833?"
+  "id": "hisd-0224",
+  "question": "Vilket lands ambassad i Stockholm ockuperades av terrorister 1975?"
  },
  {
-  "id": "hisb-0242",
-  "question": "Från vilken engelsk hamnstad seglade skeppet med pilgrimsfäderna år 1620?"
+  "id": "hisd-0055",
+  "question": "Nära vilken stad i dagens Zambia omkom Dag Hammarskjöld?"
  },
  {
-  "id": "hisb-0231",
-  "question": "I vilket nuvarande land ligger Waterloo, där Napoleon besegrades slutgiltigt?"
+  "id": "konc-0004",
+  "question": "SKIP"
  },
  {
-  "id": "hisa-0151",
-  "question": "Vem gav Grönland dess namn?"
+  "id": "konc-0148",
+  "question": "SKIP"
  },
  {
-  "id": "hisa-0185",
-  "question": "Vilket slag markerar enligt brittisk tradition slutet på vikingatiden?"
+  "id": "kond-0018",
+  "question": "Vilken sten har gett namn åt den blå-vita keramiken jaspergods?"
  },
  {
-  "id": "hisb-0214",
-  "question": "Vad hette fartyget som byggdes för den norska polarexpeditionen 1893?"
- },
- {
-  "id": "hisa-0092",
-  "question": "Vilken av Roms diktators förtrogna fanns bland de sammansvurna som mördade honom?"
- },
- {
-  "id": "hisb-0145",
-  "question": "Vilket år friköptes de sista slavarna i Sveriges karibiska koloni?"
- },
- {
-  "id": "hisa-0018",
-  "question": "Från vilken tidsålder kommer de berömda ristningarna i Tanum i Bohuslän?"
- },
- {
-  "id": "hisa-0154",
-  "question": "Vad kallas den stora stenen i Jelling ofta, eftersom den förkunnar kungens dop?"
- },
- {
-  "id": "hisb-0032",
-  "question": "Vilken kejserlig fältherre stod mot Sveriges kung Gustav II Adolf i slaget vid Lützen 1632?"
- },
- {
-  "id": "his-0025",
-  "question": "Vilken fred slöts 1648 och avslutade ett långt krig i Europa?"
- },
- {
-  "id": "vrl-0078",
-  "question": "Vilken ny stat bildades när Brittiska Indien delades?"
- },
- {
-  "id": "hisa-0142",
-  "question": "Vilken sjukdom orsakade Europas stora farsot på 1300-talet?"
- },
- {
-  "id": "mata-0023",
-  "question": "Vilken hotellägare samarbetade med en berömd fransk kock på bland annat Savoy i London?"
- },
- {
-  "id": "mata-0024",
-  "question": "Vilket år kom den berömda kokboken Le Guide culinaire, med cirka 5 000 recept?"
- },
- {
-  "id": "mat-0080",
-  "question": "Vilka två sockerarter består sockret i mjölk av?"
- },
- {
-  "id": "matb-0214",
-  "question": "Vad betyder rätten kaiserschmarrn ungefär?"
- },
- {
-  "id": "matb-0052",
+  "id": "kond-0203",
   "question": null
  },
  {
-  "id": "mata-0161",
-  "question": "Vilken svensk rätt bereds på samma sätt som den norska fermenterade fisken?"
+  "id": "kond-0214",
+  "question": "Vilken sorts möbel formgav Verner Panton, enligt vissa världens första i sitt slag?"
+ },
+ {
+  "id": "kond-0044",
+  "question": null
+ },
+ {
+  "id": "konc-0208",
+  "question": "Vad kallas offentlig, ofta olaglig konst i stadsmiljö?"
+ },
+ {
+  "id": "konc-0232",
+  "question": "SKIP"
+ },
+ {
+  "id": "konc-0234",
+  "question": "Vad hette Marc Chagalls hustru, som han träffade i sin hemstad 1909?"
+ },
+ {
+  "id": "konc-0051",
+  "question": null
+ },
+ {
+  "id": "kul-0203",
+  "question": "Vem ritade glaspyramiden framför Louvren?"
+ },
+ {
+  "id": "konc-0082",
+  "question": "Vilket år dog Pablo Picasso?"
+ },
+ {
+  "id": "konc-0203",
+  "question": "SKIP"
+ },
+ {
+  "id": "konc-0023",
+  "question": "I vilken nederländsk stad föddes målaren Willem de Kooning?"
  }
 ]

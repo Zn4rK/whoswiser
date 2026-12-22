@@ -1,22 +1,45 @@
 vetb-0086 [23 problem] Vilken matematiker presenterade år 1900 en lista med 23 olösta problem vid en konferens i Paris? → David Hilbert
 veta-0032 [Aggregationstillstånd] Vad kallas den kombination av tryck och temperatur där ett ämne kan vara fast, flytande och gas samtidigt? → Trippelpunkt
 veta-0107 [Aggregationstillstånd] Vilket aggregationstillstånd är det vanligaste hos den synliga materien i universum? → Plasma
-veta-0108 [Aggregationstillstånd] I vilket naturfenomen förekommer plasma naturligt på jorden? → Blixtar
+veta-0108 [Aggregationstillstånd] I vilket naturfenomen förekommer materiens fjärde aggregationstillstånd naturligt på jorden? → Blixtar
 veta-0229 [Aggregationstillstånd] Vad händer med temperaturen hos ett rent ämne medan det smälter? → Den hålls konstant
+* vetc-0042 [Alfred Nobel] I vilken stad dog Alfred Nobel år 1896? → Sanremo
+* vetc-0151 [Alfred Nobel] Under vilken månad tillkännages årets Nobelpristagare? → Oktober
+* vetc-0220 [Alfred Nobel] Vid vilken domstol lagfördes Alfred Nobels testamente? → Karlskoga häradsrätt
 vetb-0017 [Alkemi] Vilket grundämne upptäckte Hennig Brand 1669 när han försökte göra guld av urin? → Fosfor
 vetb-0140 [Alkemi] Vad trodde alkemisterna att de vises sten kunde förvandla oädla metaller till? → Ädla metaller
 vetb-0102 [Antikens Alexandria] I vilken stad levde och verkade filosofen och matematikern Hypatia? → Alexandria
 veta-0207 [Antikens fysik] Vad bad kung Hieron II av Syrakusa Arkimedes att ta reda på om en krona? → Guldhalten
+* vetc-0044 [Antikens tänkare] Vilken grekisk filosof får ofta äran för att ha grundat atomläran? → Demokritos
+* vetc-0085 [Antikens tänkare] Vilka var de fyra klassiska grundelementen? → Jord, luft, eld och vatten
+* vetc-0186 [Antikens tänkare] Vem räknas jämte Aristoteles som grundläggare av läran om växterna? → Theofrastos
 veta-0074 [Antimateria] Vilken partikel är elektronens antipartikel? → Positronen
-veta-0075 [Antimateria] Vilken fysiker förutsade positronens existens år 1928? → Paul Dirac
+veta-0075 [Antimateria] Vilken fysiker förutsade år 1928 existensen av antimateria? → Paul Dirac
+* vetc-0012 [Antimateria] Vilken antipartikel upptäckte den svenskättade amerikanske fysikern Carl D. Anderson? → Positronen
+* vetc-0016 [Antimateria] Vilken partikel upptäckte Emilio Segrè och Owen Chamberlain, vilket gav dem Nobelpriset 1959? → Antiprotonen
 vetb-0162 [Arkimedes favorit] Hur många gånger större volym har en cylinder som precis omsluter ett klot, jämfört med klotet? → 3/2
+* vetd-0242 [Atmosfären] Ungefär hur mycket kallare vore jorden utan växthusgaserna? → 30 grader
 veta-0087 [Atombomben] Vem har kallats ”atombombens fader” som ledare för Manhattanprojektet? → Robert Oppenheimer
+* vetc-0130 [Atombomben] Vad var kodnamnet på historiens första kärnvapenprov, den 16 juli 1945? → Trinity
+* vetc-0157 [Atombomben] Vilken general tog 1942 över som militär ledare för Manhattanprojektet? → Leslie Groves
+* vetc-0163 [Atombomben] Till vilken amerikansk president skickades Einstein–Szilárd-brevet om kärnvapen år 1939? → Franklin D. Roosevelt
+* vetc-0213 [Atombomben] Vem ledde det sovjetiska atombombsprojektet? → Igor Kurtjatov
+* vetc-0214 [Atombomben] Vilken fysiker från Los Alamos läckte information om atombomben till Sovjetunionen? → Klaus Fuchs
+* vetc-0235 [Atombomben] Vilket år skapades den första kontrollerade kedjereaktionen i reaktorn Chicago Pile-1? → 1942
 vet-0138 [Atomen] Vem drog efter försök med guldfolie slutsatsen att atomen har en liten, positivt laddad kärna? → Ernest Rutherford
 veta-0066 [Atomens värld] Vilken partikel visade J.J. Thomson år 1897 var en subatomär partikel, när han studerade katodstrålar? → Elektronen
 veta-0070 [Atomens värld] Vilken partikel upptäckte Ernest Rutherford 1918 genom att skjuta alfapartiklar in i kvävgas? → Protonen
 veta-0071 [Atomens värld] Vilken partikel påvisade James Chadwick experimentellt år 1932? → Neutronen
 veta-0165 [Atomens värld] Ungefär hur många gånger tyngre än elektronen är protonen? → Cirka 1 836
 veta-0190 [Atomens värld] Vilka partiklar består en atomkärna av? → Neutroner och protoner
+* vetd-0165 [Atomer] Vad heter den radioaktiva väteisotopen med två neutroner i kärnan? → Tritium
+* vetd-0206 [Atomer] Vad görs i fusionsenergi för att frigöra energi? → Lätta atomkärnor slås ihop
+* vetd-0207 [Atomer] Ungefär hur stor del av naturligt uran är den klyvbara isotopen uran-235? → 0,7 procent
+* vetc-0007 [Atomernas värld] Vad fick Jean Perrin Nobelpriset i fysik 1926 för att ha visat? → Att materien består av atomer
+* vetc-0025 [Atomernas värld] Vilket grundämnes atomer bombarderade Cockcroft och Walton med protoner i sitt nobelprisbelönade försök? → Litium
+* vetc-0183 [Atomernas värld] Vilken egenskap hos grundämnena visade Henry Moseley att deras röntgenspektra hänger ihop med? → Atomnummer
+* vetd-0058 [Avfall blir energi] Vad kallas processen där mikroorganismer bryter ned matavfall utan syre så att biogas bildas? → Rötning
+* vetd-0246 [Bakom mörka glas] Varför bar kinesiska domare på 1100-talet mörka glasögon? → För att dölja sina känslor
 veta-0181 [Balans] Vad kallas den punkt där tyngdkraften på en kropp kan anses angripa? → Tyngdpunkt
 veta-0017 [Berömda experiment] Vilka djur klarade inte att dra isär de magdeburgska halvkloten 1654? → Hästar
 veta-0048 [Berömda experiment] Vilket experiment visar ljusets våg-partikel-dualitet genom ett interferensmönster? → Dubbelspaltexperimentet
@@ -24,30 +47,68 @@ veta-0083 [Berömda experiment] Vad meddelade forskarna vid Advanced LIGO i febr
 veta-0084 [Berömda experiment] Vilken teori fick sitt första starka motbevis i Michelson–Morleys experiment 1887? → Läran om en ljusbärande eter
 veta-0085 [Berömda experiment] Vad bestämde Robert Millikan med sitt oljedroppsförsök från 1909? → Elementarladdningens storlek
 veta-0120 [Berömda experiment] Vem räknas som den förste som lyckades ”väga jorden”, i ett experiment 1797–1798? → Henry Cavendish
+* vetc-0229 [Berömda laboratorier] Vid vilket universitet finns fysikinstitutionen Cavendishlaboratoriet? → Cambridge
+* vetc-0125 [Bevingade ord] Vem myntade uttrycket ”survival of the fittest”? → Herbert Spencer
+* vetc-0243 [Bevingade ord] Vilken teori syftade Einstein på med sitt kända citat ”Gud kastar inte tärning”? → Kvantmekaniken
 vetb-0083 [Bevisat!] Vilken rysk matematiker lade 2002 fram ett bevis för Poincarés förmodan? → Grigorij Perelman
+* vetc-0114 [Bilder inifrån] Vilken medicinsk utrustning ledde Lauterburs och Mansfields nobelprisbelönade upptäckter fram till? → Magnetkameran
+* vetd-0073 [Bilkemi] Vilken amerikansk kemist, som också tog fram blyad bensin, syntetiserade freon 1928? → Thomas Midgley
+* vetd-0074 [Bilkemi] Vad mäter en bensins oktantal? → Hur bra den motstår att självantändas
+* vetd-0075 [Bilkemi] Vilket år förbjöds tillsatsen tetraetylbly i bensin i Sverige? → 1995
+* vetd-0176 [Bilkemi] Vilken sorts motorer sitter partikelfilter främst på? → Dieselmotorer
+* vetd-0177 [Bilkemi] Vad minskar en trevägskatalysator i bilavgaserna, utöver kolväten och kolmonoxid? → Kväveoxider
 vetb-0235 [Blandade metaller] Vad kallas ett material av två eller flera grundämnen, varav minst ett är metall, som brons? → Legering
 vetb-0066 [Blekmedel] Vilken förening med formeln H2O2 används bland annat för att bleka hår? → Väteperoxid
 vetb-0112 [Blind men flitig] Vilken schweizisk matematiker fortsatte arbeta trots att han var blind de sista sjutton åren av sitt liv? → Leonhard Euler
 vet-0104 [Blodet] Vilket protein i de röda blodkropparna transporterar syre? → Hemoglobin
+* vetc-0091 [Blommornas kung] Efter vilka delar av växterna byggde Carl von Linné sitt sexualsystem? → Ståndare och pistiller
+* vetc-0092 [Blommornas kung] I vilket land gav Carl von Linné ut den första upplagan av Systema Naturae? → Nederländerna
+* vetc-0179 [Blommornas kung] I vilken stad dog Carl von Linné år 1778? → Uppsala
 veta-0040 [Blå himmel] Vad kallas spridningen av solljus i atmosfären som gör att himlen ser blå ut? → Rayleigh-spridning
 veta-0144 [Blått sken] Vilket fenomen uppstår när en laddad partikel rör sig fortare än ljuset i det material den passerar? → Tjerenkovstrålning
 vetb-0169 [Bollens mönster] Av vilka två slags månghörningar består mönstret på en klassisk fotboll? → Femhörningar och sexhörningar
 vetb-0151 [Brandskydd] Vilka tre saker krävs enligt brandtriangeln för att en brand ska kunna uppstå? → Bränsle, syre och värme
 veta-0238 [Brasan] Vilken sorts energi finns lagrad i bränslen och frigörs när de förbränns? → Kemisk energi
+* vetc-0211 [Brittiska fysiker] Vid vilket universitet var Lord Kelvin professor från 1846 till 1899? → Glasgow
 vetb-0246 [Bråkdelar] Vad kallas tal som kan uttryckas som ett bråk av två heltal? → Rationella tal
+* vetc-0117 [Cellernas städning] För upptäckter om vilken process fick japanen Yoshinori Ohsumi Nobelpriset 2016? → Autofagi
 vetb-0242 [Cirkelns delar] Vad kallas avståndet från en cirkels medelpunkt till dess periferi? → Radie
 vetb-0177 [Cirkelns vinklar] Hur stor är medelpunktsvinkeln jämfört med en randvinkel på samma cirkelbåge? → Dubbelt så stor
+* vetc-0218 [DNA:s historia] Vilken kollega till Rosalind Franklin fortsatte hennes arbete och fick Nobelpriset i kemi 1982? → Aaron Klug
+* vetc-0234 [DNA:s historia] Vilket år beskrevs DNA-molekylens dubbelspiral för första gången? → 1953
+* vetc-0129 [Dansande korn] Vad såg Robert Brown röra sig kaotiskt i vatten 1827, i det som kallas brownsk rörelse? → Pollen
 vetb-0198 [Danska kemister] Vilken dansk kemist definierade 1923 en syra som en protondonator? → Johannes Brønsted
 vetb-0045 [Datering] Vem utvecklade kol-14-metoden för datering i slutet av 1940-talet? → Willard Libby
 vetb-0117 [Datorns logik] Vilken engelsk matematiker skapade den algebra som blivit grunden för datorers aritmetik? → George Boole
 vetb-0122 [Den förste filosofen] Från vilken stad kom Thales, som ofta kallas den förste filosofen? → Miletos
-vetb-0141 [Det första kemipriset] Vem fick det allra första Nobelpriset i kemi år 1901? → Jacobus van ’t Hoff
+* vetc-0194 [Den vetenskapliga metoden] Vilken arbetsmetod krävde 1600-talsfilosofen Francis Bacon att vetenskapen skulle använda? → Induktion
+vetb-0141 [Det första kemipriset] Vem fick det allra första Nobelpriset i kemi? → Jacobus van ’t Hoff
+* vetd-0203 [Djupt nere i berget] Vad kallas metoden där skiffer spräcks med vatten under högt tryck för att få ut gas? → Frackning
+* vetc-0215 [Djurens beteende] Med vilka två forskare delade Niko Tinbergen Nobelpriset i fysiologi eller medicin 1973? → Konrad Lorenz och Karl von Frisch
+* vetd-0190 [Doften av vardag] Vad får sin typiska lukt av ämnet geosmin? → Jord
+* vetd-0191 [Doften av vardag] Vad kallas den jordiga doft som känns när det regnar på torr mark? → Petrichor
+* vetd-0192 [Doften av vardag] Vad betyder ichor, senare delen av ordet petrichor, i grekisk mytologi? → Gudarnas blod
+* vetd-0193 [Doften av vardag] Vilken lukt förknippas gasen trimetylamin med? → Gammal fisk
 veta-0220 [Dragningskraft] Vad kallas den attraherande kraft som alla massor utsätter varandra för? → Gravitation
 veta-0028 [Drömmaskinen] Vad kallas en tänkt maskin som skulle gå för evigt utan att tillföras energi? → Perpetuum mobile
+* vetc-0015 [Dubbelt prisad] Vilken amerikansk fysiker fick Nobelpriset i fysik två gånger, 1956 och 1972? → John Bardeen
+* vetc-0060 [Dubbelt prisad] Vilken kemist fick Nobelpriset i kemi både 2001 och 2022? → Barry Sharpless
+* vetc-0037 [Döpt efter] Vilket grundämne namngavs av forskare vid Nobelinstitutet för fysik i Stockholm år 1957? → Nobelium
+* vetc-0039 [Döpt efter] Vilket av dessa grundämnen är inte uppkallat efter en forskare? → Europium
+* vetc-0203 [Döpt efter] Vilket grundämne framställde Edwin McMillan år 1940? → Neptunium
+* vetc-0232 [Döpt efter] Vilket grundämne är uppkallat efter Dmitrij Mendelejev? → Mendelevium
 veta-0112 [Einsteins mirakelår] Var arbetade Albert Einstein under sitt mirakelår 1905? → Patentverket i Bern
+* vetc-0127 [Einsteins år] Vilket lands president erbjöds Albert Einstein att bli år 1952? → Israel
+* vetc-0242 [Einsteins år] Till vilken amerikansk stad flyttade Albert Einstein när Hitler kom till makten 1933? → Princeton
+* vetd-0148 [Eld och lågor] Vad är det i en stearinljuslåga som lyser gult? → Glödande sotpartiklar
+* vetd-0149 [Eld och lågor] Vilket grundämne består sot till största delen av? → Kol
+* vetd-0150 [Eld och lågor] Vilken sorts brand är brandsläckare i klass F avsedda för? → Brinnande matolja
+* vetd-0226 [Eld och lågor] Vilket bakmedel finns i släckpulvret i vissa brandsläckare? → Bikarbonat
+* vetd-0227 [Eld och lågor] Hur släcker en kolsyresläckare en eld? → Den tränger undan syret och kyler
 vetb-0125 [Elden förklarad] Vad visade Antoine Lavoisier att förbränning innebär? → Att ämnen förenas med syre
 vet-0033 [Elektricitet] Vilken enhet används för elektrisk resistans? → Ohm
 vet-0050 [Elektricitet] Vad upptäckte den danske fysikern Hans Christian Ørsted? → Att elektrisk ström skapar magnetfält
+* vetc-0181 [Elektricitetens pionjärer] Vilken upptäckt inom elektriciteten tillskrivs Benjamin Franklin? → Negativ och positiv laddning
 veta-0060 [Elektriska pionjärer] Vilket fenomen började Michael Faraday upptäcka i en serie experiment från 1831? → Elektromagnetisk induktion
 veta-0061 [Elektriska pionjärer] Vad kallas ett ledande hölje som skärmar av sitt inre från elektriska fält? → Faradays bur
 veta-0063 [Elektriska pionjärer] Vilka djur studerade Luigi Galvani när han upptäckte galvanismen år 1780? → Grodor
@@ -67,32 +128,82 @@ veta-0134 [Energi] Vad står förkortningen eV för inom fysiken? → Elektronvo
 veta-0135 [Energi] Ungefär hur många joule motsvarar en kalori? → 4,184
 veta-0213 [Energi] Vad kallas förhållandet mellan nyttiggjord och tillförd energi i ett system? → Verkningsgrad
 veta-0214 [Energi] Vad kallas energimängden som omvandlas när en kraft förflyttar något en viss sträcka? → Arbete
+* vetd-0119 [Energi] Vilken av dessa råvaror kan biodiesel tillverkas av? → Rapsolja
+* vetd-0120 [Energi] Vilken sorts naturligt kol har högst kolhalt, 92–98 procent, och brinner med blå, rökfri låga? → Antracit
+* vetd-0202 [Energi] Vilken gas består fossilgas, eller naturgas, huvudsakligen av? → Metan
+* vetd-0220 [Energi] Vilken av dessa energikällor räknas inte som förnybar? → Fossilgas
+* vetd-0221 [Energi] Vilken förnybar energikälla kommer inte ursprungligen från solens energi? → Tidvattenkraft
+* vetc-0135 [Enheter med namn] Vilken storhet mäts i SI-enheten henry? → Induktans
+* vetc-0136 [Enheter med namn] Vilken storhet mäts i SI-enheten weber, uppkallad efter fysikern Wilhelm Weber? → Magnetiskt flöde
+* vetc-0137 [Enheter med namn] Vilken SI-enhet för konduktans är uppkallad efter en tysk industrialist? → Siemens
+* vetc-0139 [Enheter med namn] Vilket alternativt namn på atommassenheten används ofta för att ange proteiners massa? → Dalton
+* vetc-0077 [Enheternas namn] Vilken nationalitet hade fysikern Alessandro Volta, som gett namn åt enheten volt? → Italiensk
+* vetc-0078 [Enheternas namn] Vilken nationalitet hade fysikern Georg Simon Ohm? → Tysk
+* vetc-0079 [Enheternas namn] Vad ses fransmannen André-Marie Ampère som en av upptäckarna av? → Elektromagnetismen
+* vetc-0080 [Enheternas namn] Vilken nationalitet hade fysikern och filosofen Ernst Mach? → Österrikisk
+* vetc-0082 [Enheternas namn] Vilken nationalitet hade uppfinnaren James Watt? → Skotsk
 veta-0007 [Enkla maskiner] Vilken enkel maskin syftade Arkimedes på med orden ”Ge mig en fast punkt och jag skall rubba jorden”? → Hävstången
-veta-0008 [Enkla maskiner] Hävstången räknas som en av hur många klassiska enkla maskiner? → Fem
+veta-0008 [Enkla maskiner] Hur många klassiska enkla maskiner brukar man räkna? → Fem
 vetb-0069 [Ettor och nollor] Hur skrivs talet 3 i det binära talsystemet? → 11
+* vetd-0071 [Evighetskemikalier] Vilken produkt har varit en stor källa till PFAS-föroreningar runt flygplatser och brandövningsplatser? → Brandskum
+* vetd-0072 [Evighetskemikalier] I vilken kommun förorenades dricksvattnet med PFAS från brandövningar vid flygflottiljen F 17? → Ronneby
 dju-0045 [Evolution] Vilket år kom Charles Darwins bok Om arternas uppkomst ut? → 1859
+* vetc-0193 [Evolutionens försvarare] Vilken brittisk biolog kallade sig ”Darwins bulldogg” när han försvarade evolutionsteorin? → Thomas Henry Huxley
+* vetc-0031 [Evolutionens upptäckare] Vad hette Charles Darwins farfar, en läkare och naturfilosof som också hade en teori om arternas utveckling? → Erasmus Darwin
+* vetc-0093 [Evolutionens upptäckare] Vilken brittisk naturforskare skickade i juni 1858 en uppsats till Charles Darwin? → Alfred Russel Wallace
+* vetc-0161 [Evolutionens upptäckare] Vilken idé förknippas med lamarckismen, uppkallad efter fransmannen Lamarck? → Att förvärvade egenskaper hos en organism ärvs
 vetb-0205 [Fakultet] Vad är 0! (noll fakultet) definierat som? → 1
+* vetd-0011 [Farliga ämnen] Vilken alkohol kallas även träsprit? → Metanol
+* vetd-0012 [Farliga ämnen] Vilket ämne fungerar som motgift mot metanol, eftersom kroppens enzym hellre bryter ner det? → Etanol
 veta-0188 [Fart och fläkt] Vilken storhet anger förändring av hastighet per tidsenhet? → Acceleration
 vetb-0048 [Fasövergångar] Vad kallas det när ett ämne övergår direkt från fast form till gas, som torris gör? → Sublimering
 vetb-0176 [Femkantigt] Hur stor är summan av de inre vinklarna i en femhörning? → 540°
 vetb-0201 [Finsk kemi] Vilken finländsk kemist fick Nobelpriset 1945 för en metod att konservera djurfoder? → Artturi Virtanen
 vetb-0171 [Flaskan utan insida] Efter vilken matematiker är den ensidiga ytan ”flaskan” uppkallad, beskriven 1882? → Felix Klein
 vetb-0211 [Fler brev än fack] Vad kallas principen att något fack får minst två brev om man har fler brev än postfack? → Lådprincipen
+* vetd-0112 [Flyt eller inte] Vad kallas egenskapen att en vätska som ketchup blir mer lättflytande när den skakas? → Tixotropi
 vet-0003 [Flytande metall] Vilken metall är flytande vid normal rumstemperatur? → Kvicksilver
 vetb-0042 [Flytande ämnen] Vilket grundämne är en mörk, rödbrun vätska vid rumstemperatur? → Brom
+* vetc-0245 [Folkbildning] Vilken föreläsningstradition vid Royal Institution grundade Michael Faraday år 1825? → Julföreläsningarna
 vetb-0248 [Former] Vad kallas en fyrhörning där alla sidor är lika långa och alla vinklar är räta? → Kvadrat
+* vetc-0013 [Forskarliv] Till vilket land emigrerade Enrico Fermi med familjen efter att ha hämtat sitt Nobelpris i Stockholm 1938? → USA
+* vetc-0089 [Forskarliv] Vilket yrke började Michael Faraday lära sig som fjortonåring? → Bokbindare
+* vetc-0090 [Forskarliv] Vilken berömd kemist anställde den unge Michael Faraday som sekreterare efter en ögonskada? → Humphry Davy
+* vetc-0099 [Forskarliv] Vad hette Albert Einsteins första fru, som var hans studiekamrat? → Mileva Marić
+* vetc-0134 [Forskarliv] Inom vilket ämne tog Amedeo Avogadro först en doktorsexamen, innan han gick över till fysiken? → Juridik
+* vetc-0168 [Forskarnas ursprung] Vilken nationalitet hade kemisten Dmitrij Mendelejev? → Rysk
+* vetc-0169 [Forskarnas ursprung] Vilken nationalitet hade mikrobiologen Louis Pasteur? → Fransk
+* vetc-0170 [Forskarnas ursprung] Vilken nationalitet hade 1600-talsforskaren Christiaan Huygens? → Nederländsk
+* vetc-0171 [Forskarnas ursprung] Från vilken del av Storbritannien kom bakteriologen Alexander Fleming? → Skottland
+* vetc-0184 [Forskning på höjden] Vad använde Joseph Louis Gay-Lussac år 1804 för att forska på hög höjd? → En ballong
 vetb-0155 [Fotbollsmolekylen] Vilken sfärisk molekyl består av 60 kolatomer? → Buckminsterfulleren
 vetb-0028 [Fotografi förr] Vilken metall användes förr i blixtljuspulver för fotoblixtar? → Magnesium
 vetb-0096 [Fraktaler] Vilken matematiker var frontfigur inom fraktal geometri och har gett namn åt en berömd fraktal? → Benoît Mandelbrot
+* vetd-0197 [Fram med pipan] Vad gör den lilla kulan i en domarpipa? → Ger ljudet en drill
+* vetc-0204 [Fredspriset] Vilken organisation utser mottagarna av Nobels fredspris? → Norska Nobelkommittén
 veta-0006 [Fritt fall] Ungefär hur stor är tyngdaccelerationen vid jordytan? → Cirka 9,8 m/s²
 veta-0011 [Fritt fall] Från vilket torn ska Galileo Galilei enligt en obevisad uppgift ha släppt föremål i sina fallförsök? → Lutande tornet i Pisa
 veta-0179 [Fritt fall] Vad kallas den konstanta fart ett fallande föremål når när luftens bromskraft balanserar tyngdkraften? → Gränshastighet
 veta-0180 [Fritt fall] Luftmotståndet är proportionellt mot kvadraten på vad? → Föremålets hastighet
 vetb-0058 [Frätande] Vad kallas en vattenlösning av natriumhydroxid? → Natronlut
+* vetd-0163 [Från fält till tallrik] I vilket baslivsmedel kan arsenik hamna genom vattnet på fälten där det odlas? → Ris
+* vetd-0188 [Från havet] Från vilka organismer kommer alginat, som tandläkare gör avtryck med? → Brunalger
 vetb-0179 [Fyra dimensioner] Vad kallas den fyrdimensionella motsvarigheten till en kub? → Tesserakt
 vetb-0175 [Fyrhörningar] Vad kallas en fyrhörning där alla fyra sidor är lika långa, utan krav på räta vinklar? → Romb
 vetb-0157 [Fyrverkerier] Vilket grundämne används inom pyrotekniken för att ge röd lågfärg? → Strontium
 vetb-0158 [Fyrverkerier] Vilken lågfärg ger bariumnitrat i fyrverkerier? → Grön
+* vetd-0182 [Fysik i köket] Vad händer om man slår hastigt på en tjock blandning av majsstärkelse och vatten? → Den beter sig som ett fast ämne
+* vetd-0183 [Fysik i köket] Vad tillsätts ofta florsocker för att det inte ska klumpa sig? → Majsstärkelse
+* vetd-0201 [Fysik i köket] Vad kan hända med vatten som värms i en helt slät behållare? → Det blir överhettat utan att bubbla
+* vetd-0209 [Fysik i köket] Vad är det vita molnet ovanför en kastrull med kokande vatten egentligen? → Små vattendroppar
+* vetd-0210 [Fysik i köket] Vad finns i bubblorna när vatten kokar? → Vattenånga
+* vetd-0211 [Fysik i köket] Vad har en vätska som är hydrofob, som olja, svårt för? → Att lösa sig i vatten
+* vetd-0133 [Fysik i vardagen] Vad kallas det när en droppe karamellfärg sprids av sig själv i ett glas stillastående vatten? → Diffusion
+* vetd-0146 [Fysik i vardagen] Vad gör tvål eller diskmedel med vattnet så att man kan blåsa såpbubblor? → Gör ytskiktet mer elastiskt
+* vetd-0147 [Fysik i vardagen] Vad är skum, enligt fysiken? → Gasbubblor i en vätska eller ett fast ämne
+* vetd-0213 [Fysik i vardagen] Vad är det som får nytvättat, torrt hår att resa sig när man kammar det? → Statisk elektricitet
+* vetd-0214 [Fysik i vardagen] Vilken sorts lins sitter i ett förstoringsglas? → Konvex
+* vetd-0216 [Fysik i vardagen] Varför stiger drycken i ett sugrör när man suger? → Det blir undertryck i röret
 vrl-0114 [Fysikens experiment] Vad var Foucaults pendel tänkt att visa? → Att jorden roterar
 vet-0034 [Fysikens giganter] Vem formulerade relativitetsteorin? → Albert Einstein
 vet-0100 [Fysikens giganter] I vilket verk från 1687 lade Isaac Newton fram sina rörelselagar och gravitationslagen? → Principia
@@ -102,21 +213,46 @@ vrl-0118 [Fysikens giganter] Vad hette fysikern Lord Kelvin egentligen? → Will
 veta-0242 [Fysikens grenar] Vad kallas den del av fysiken som beskriver sambandet mellan kroppars rörelse och krafterna som påverkar dem? → Mekanik
 veta-0243 [Fysikens grenar] Vad kallas läran om energi och dess omvandlingar, särskilt mellan värme och arbete? → Termodynamik
 veta-0010 [Fysikens lagar] Vilken lag säger att en fjäders förlängning är proportionell mot kraften som drar i den? → Hookes lag
+* vetc-0002 [Fysikens pristagare] Vilken svag bindning mellan molekyler är uppkallad efter nobelpristagaren i fysik 1910? → Van der Waals-bindning
+* vetc-0006 [Fysikens pristagare] För vilket nickelstål, som knappt ändrar storlek vid uppvärmning, fick Charles Édouard Guillaume Nobelpriset 1920? → Invar
+* vetc-0024 [Fysikens pristagare] Vem blev 1949 den förste japan att få Nobelpriset i fysik? → Hideki Yukawa
+* vetc-0173 [Fysikens pristagare] Vilken elektronisk komponent ledde till Nobelpriset i fysik 1956? → Transistorn
+* vetc-0209 [Fysiker på planen] Vilken position spelade Niels Bohr i fotbollslaget Akademisk Boldklub? → Målvakt
 veta-0175 [Fysiker som skrev] Under vilken pseudonym skrev nobelpristagaren Hannes Alfvén romanen Sagan om den stora datamaskinen? → Olof Johannesson
 vetb-0084 [Färglägg kartan] Hur många färger räcker enligt en sats bevisad 1976 för att grannländer på en karta alltid får olika färg? → Fyra
 veta-0130 [Färglära] Vilken färg uppstår när rött och grönt ljus blandas? → Gult
+* vetd-0026 [Färgpigment] Vilken vit förening har använts som färgämne i godis och tandkräm med E-numret E 171? → Titandioxid
+* vetd-0027 [Färgpigment] Vilket giftigt vitt pigment var länge mycket vanligt i både konst- och byggnadsmåleri? → Blyvitt
+* vetd-0028 [Färgpigment] Vilket blått färgämne färgades jeans ursprungligen med? → Indigo
+* vetd-0029 [Färgpigment] Vilket grundämne ger jordpigmentet ockra dess gula och röda nyanser? → Järn
+* vetd-0030 [Färgpigment] Vilken metall ingår i det antika pigmentet egyptiskt blått? → Koppar
+* vetd-0151 [Färgpigment] Vilket gift gjorde 1800-talets populära färg schweinfurtergrönt farlig? → Arsenik
 vetb-0225 [För varje hundra] Vad betyder procent ordagrant, efter latinets per centum? → För varje hundrade
 vetb-0207 [Förbjudet] Hur betraktas division med noll i vanlig aritmetik? → Som odefinierad
+* vetc-0018 [Före lasern] För vilken uppfinning, en föregångare till lasern, fick Charles Townes Nobelpriset i fysik 1964? → Masern
 vetb-0182 [Första siffran] Vilken siffra är enligt Benfords lag vanligast som förstasiffra i stora datamängder? → 1
 vetb-0038 [Förutsagt ämne] Vilket grundämne, upptäckt 1886, visade sig vara Mendelejevs förutsagda ”ekakisel”? → Germanium
 vetb-0064 [Gammal koppar] Vad kallas den gröna beläggning som bildas på koppar och brons? → Ärg
 vetb-0030 [Gasens upptäckt] Vilken engelsman framställde 1766 en brännbar gas som senare fick namnet väte? → Henry Cavendish
 vetb-0234 [Gaser] Vilken färglös gas har den kemiska formeln CO2? → Koldioxid
+* vetd-0040 [Gaser i vardagen] Varför får man en ljus Kalle Anka-röst av att andas in helium? → Ljudet går fortare i helium
+* vetd-0056 [Gaser i vardagen] Varför luktar hushålls- och fordonsgas illa, fast metan i sig är luktfri? → Man tillsätter illaluktande svavelföreningar
+* vetd-0057 [Gaser i vardagen] Vilka djur står för en stor del av metanutsläppen genom sin matsmältning? → Kor och andra idisslare
+* vetd-0164 [Gaser i vardagen] Ungefär hur kall är torris när den övergår till gas? → −78 °C
+* vetd-0228 [Gaser i vardagen] Var i ett rum samlas koldioxid lättast, eftersom gasen är tyngre än luft? → Vid golvet
+* vetd-0249 [Gaser i vardagen] Vilken giftig gas tillsätts ibland i rött kött och tonfisk för att färgen ska se fräschare ut? → Kolmonoxid
 veta-0102 [Gaslagar] Vad säger Boyles lag om en gas vid konstant temperatur? → Volymen är omvänt proportionell mot trycket
 vetb-0204 [Gatlyktor] Vilken färg har skenet från en natriumlampa? → Gulaktigt
+* vetc-0109 [Generös gåva] Till vilket land skänkte Albert Szent-Györgyi sina Nobelprispengar år 1940? → Finland
+* vetd-0116 [Genom tuben] Vad bildar de regelbundna mönstren i ett kalejdoskop? → Speglar
+* vetd-0117 [Genom tuben] Vad betyder ordet kalejdoskop, ur grekiskan? → Betrakta vackra former
 vetb-0101 [Geometrins klassiker] Hur många böcker omfattar Euklides berömda verk Elementa? → 13
 vetb-0223 [Glasbruket] Vilken förening är alltid huvudbeståndsdelen i traditionellt glas? → Kiseldioxid
+* vetd-0217 [Glasklart] Vad skiljer glas från de flesta andra fasta ämnen? → Det saknar kristallstruktur
+* vetd-0218 [Glasklart] Vad kallas materialet om sandkornen är större än två millimeter? → Grus
 vetb-0249 [Glasstruten] Vilken geometrisk kropp kallas även strut? → Kon
+* vetd-0239 [Glid och gnid] Vilken kraft vill man minska när man smörjer en cykelkedja? → Friktionen
+* vetd-0240 [Glid och gnid] Vad kallas läran om friktion? → Tribologi
 veta-0235 [Gnid och gnugga] Vad omvandlas rörelseenergi främst till när två ytor gnids mot varandra? → Värme
 veta-0222 [Gnistor] Vad kallas en obalans mellan positiva och negativa laddningar på ytan av ett material? → Statisk elektricitet
 veta-0014 [Gravitation] Enligt Newtons gravitationslag är kraften mellan två kroppar omvänt proportionell mot vad? → Kvadraten på avståndet
@@ -126,7 +262,7 @@ vetb-0072 [Grekiska bokstäver] Vilken grekisk bokstav brukar beteckna gyllene s
 vetb-0259 [Grekiska bokstäver] Vilken grekisk bokstav används i versal form, Σ, som tecken för summa? → Sigma
 vetb-0183 [Grekiska rötter] Vad betyder ordet geometri ursprungligen på grekiska? → Lantmätarkonst
 vetb-0219 [Grekiska rötter] Vad betyder det grekiska ord som kvicksilvrets latinska namn hydrargyrum kommer från? → Vattensilver
-veta-0022 [Grekiska tecken] Vilken grekisk bokstav används ofta som beteckning för densitet? → Rå (ρ)
+veta-0022 [Grekiska tecken] Vilken grekisk bokstav används ofta som beteckning för materiens täthet? → Rå (ρ)
 veta-0216 [Grekiska tecken] Vilken grekisk bokstav används som symbol för enheten ohm? → Omega (Ω)
 vetb-0099 [Grekiska tänkare] På vilken ö föddes Pythagoras? → Samos
 vetb-0215 [Grekiska tänkare] Vad fick medlemmarna i Pythagoras sekt enligt Aristoteles inte äta? → Bönor
@@ -135,25 +271,55 @@ vet-0045 [Grundämnen] Vilken by i Stockholms skärgård har gett namn åt fyra 
 vet-0046 [Grundämnen] Vilket grundämne har fått sitt namn efter Stockholm? → Holmium
 vet-0047 [Grundämnen] Grundämnet hafnium har fått sitt namn efter det latinska namnet på vilken stad? → Köpenhamn
 vet-0074 [Grundämnen] Vilket grundämne döpte Jöns Jacob Berzelius efter åskguden Tor? → Torium
+* vetc-0036 [Grundämnen med namn] Ur stoftet från vilken händelse isolerades grundämnet einsteinium första gången 1952? → Den första vätebombsexplosionen
+* vetc-0038 [Grundämnen med namn] Vilken av dessa kvinnliga forskare har gett namn åt ett grundämne? → Lise Meitner
+* vetc-0180 [Grundämnen med namn] Vilket grundämne har fått sitt namn efter Marie Curie? → Curium
+* vetc-0231 [Grundämnen med namn] Vilket grundämne med atomnummer 95 fick sitt namn efter Amerika? → Americium
 vetb-0008 [Gruvans väsen] Vilket grundämne har fått namn efter kobolder, väsen som sades förtrolla malmen i gruvorna? → Kobolt
 vet-0022 [Gröna kemin] Vad kallas processen där växter omvandlar ljusenergi till kemisk energi? → Fotosyntes
+* vetd-0138 [Grönt tak] Ungefär hur lång tid tar det minst innan koppar får ett heltäckande lager naturlig ärg? → 50 år
 vetb-0012 [Gudomliga ämnen] Efter vilken fornnordisk gudinna, under namnet Vanadis, är grundämnet vanadin uppkallat? → Freja
 vetb-0016 [Gudomliga ämnen] Vilken gestalt i grekisk mytologi har gett namn åt grundämnet tantal? → Tantalos
 vetb-0063 [Guld värt] Hur många karat anges rent guld som? → 24
 vetb-0019 [Gulgrönt] Vilket grundämne har fått sitt namn efter grekiskans ord för gulgrön? → Klor
 vetb-0197 [Gummi] Vilket ämne värms rågummi med vid vulkanisering? → Svavel
 vetb-0232 [H2O] Hur många väteatomer finns det i en vattenmolekyl? → Två
+* vetd-0136 [Hemliga budskap] Hur får man fram ett meddelande som skrivits med citronsaft som osynligt bläck? → Man värmer papperet
 veta-0127 [Hemmafysik] Vad kallas ett rör eller en slang som för vätska till en lägre behållare utan pump? → Hävert
 veta-0210 [Hemmafysik] Vad kallas det när vatten övergår till gas utan att koka, som när en pöl torkar upp? → Avdunstning
 veta-0228 [Hemmafysik] Vad kallas det när vattenånga kyls ner och övergår till vätska, som imma på en spegel? → Kondensation
+* vetd-0078 [Het mat] Vad lindrar bäst hettan i munnen efter stark chili? → Mjölk
+* vetd-0189 [Het mat] Vilket ämne ger svartpeppar dess brännande smak? → Piperin
 vetb-0015 [Himlakroppar] Efter vilken himlakropp har grundämnet selen fått sitt namn? → Månen
+* vetd-0033 [Himlens färger] Varför blir solen rödare och rödare när den går ner? → Ljuset går en längre väg genom atmosfären
+* vetc-0112 [Hjärtats väg] Inom vilken metod gjorde Werner Forssmann en pionjärinsats, som gav honom Nobelpriset 1956? → Hjärtkateterisering
+* vetc-0113 [Hoppande gener] Vad upptäckte Barbara McClintock, något som gav henne Nobelpriset 1983? → Transposoner
 vetb-0054 [Hos tandläkaren] Vad kallas dikväveoxid, N2O, i vardagligt tal? → Lustgas
+* vetd-0142 [Hur varmt är det?] Vad kan den ofarliga metallegeringen galinstan ersätta i termometrar? → Kvicksilver
 veta-0005 [Hästkrafter] Ungefär hur många watt motsvarar en hästkraft? → Cirka 735
+* vetd-0068 [Hållbarhet] Vilket begrepp gjordes globalt känt av FN-rapporten Vår gemensamma framtid från 1987? → Hållbar utveckling
+* vetd-0069 [Hållbarhet] Hur många planetära gränser ingår i ramverket som Johan Rockströms forskargrupp presenterade 2009? → Nio
+* vetd-0121 [Hållbarhet] Vad markerar dagen som på engelska heter Earth Overshoot Day? → Årets naturresurser är förbrukade
 vet-0096 [Hårda fakta] Vilket värde har diamant på Mohs hårdhetsskala? → 10
+* vetd-0215 [Hårt eller mjukt?] Vad är det vita som fastnar i vattenkokaren där vattnet är hårt? → Kalk
+* vetd-0247 [Hårt eller mjukt?] Vad bildas när vanlig tvål används i hårt vatten? → Kalktvål
+* vetd-0039 [Hörlurar] Hur fungerar aktiv brusreducering i hörlurar? → Ljud i motfas tar ut bullret
 vetb-0105 [I badet] Vad ska Arkimedes enligt legenden ha ropat när han sprang genom gatorna efter sin upptäckt i badet? → Heureka!
+* vetd-0008 [I badrumsskåpet] Vilket lösningsmedel finns ofta i borttagningsmedel för nagellack? → Aceton
+* vetd-0015 [I badrumsskåpet] Vilken metall ingår i de salter som gör att antiperspiranter minskar svettningen? → Aluminium
+* vetc-0133 [I bokhyllan] Vilken bok gav evolutionsbiologen Richard Dawkins ut år 1976? → Den själviska genen
 veta-0223 [I farten] Vad kallas den energi en kropp har på grund av att den rör sig? → Rörelseenergi
+* vetd-0009 [I garaget] Vilket ämne används främst som frostskydd i bilars kylarvätska? → Etylenglykol
+* vetd-0010 [I garaget] Ungefär vilken fryspunkt får en blandning av hälften vatten och hälften glykol? → −40 °C
+* vetd-0014 [I garderoben] Vilket ämne användes förr för att tillverka malkulor? → Naftalen
+* vetd-0094 [I garderoben] Vad har viskostyg, som görs av cellulosa, traditionellt kallats? → Konstsilke
+* vetd-0095 [I garderoben] Hur kan goretextyg stänga ute regn men ändå släppa ut fukt från kroppen? → Porerna släpper bara igenom vattenånga
+* vetd-0096 [I garderoben] Vilken plast, även känd från stekpannor, består membranet i goretex av? → Teflon
+* vetd-0143 [I garderoben] Vad heter det klibbiga ämne som håller ihop de två fibrerna i en silkestråd? → Sericin
+* vetd-0144 [I garderoben] Varför kan ullfibrer tovas ihop till filt? → De är täckta av små fjäll
 veta-0241 [I glaset] Varför ser ett sugrör i ett glas vatten knäckt ut vid vattenytan? → Vatten har annat brytningsindex än luft
 vetb-0056 [I glaset] Vad heter den alkohol som finns i öl, vin och sprit? → Etanol
+* vetd-0135 [I gymmet] Vad består det vita pulver som gymnaster och klättrare har på händerna vanligen av? → Magnesiumkarbonat
 vet-0001 [I kemisalen] Vilket grundämne har den kemiska beteckningen Fe? → Järn
 vet-0002 [I kemisalen] Vilken kemisk beteckning har guld? → Au
 vet-0089 [I kemisalen] Vilken av följande gaser är en ädelgas? → Argon
@@ -166,10 +332,25 @@ vetb-0257 [I kemisalen] Vad heter grundämnet med tecknet Na, som ingår i koksa
 veta-0124 [I köket] Vilken effekt gör att vattendroppar på en mycket het kokplatta skyddas av ett ångskikt och avdunstar långsamt? → Leidenfrosteffekten
 vet-0092 [I köksskåpet] Vad kallas natriumklorid, NaCl, i vardagligt tal? → Koksalt
 vetb-0159 [I laboratoriet] Vilken form har en E-kolv, eller Erlenmeyerkolv? → Konformad
+* vetc-0045 [I laboratoriet] Vad heter den grunda skål som används i laboratorier för att odla mikroorganismer? → Petriskål
+* vetc-0144 [I laboratoriet] Vad kallas den eldfasta behållare som används inom kemi och metallhantering? → Degel
+* vetc-0146 [I laboratoriet] Vilken maskin separerar material med hjälp av en mycket snabb roterande rörelse? → Centrifug
+* vetc-0189 [I laboratoriet] Vad kallas det smala, graderade glasröret med en kran i nedre delen? → Byrett
+* vetc-0205 [I laboratoriet] Vad kallas det ventilerade skåp där man hanterar farliga kemikalier i ett laboratorium? → Dragskåp
+* vetd-0128 [I ljusets sken] Vad framställs paraffin till ljus vanligen av? → Petroleum
+* vetd-0129 [I ljusets sken] Vad är stearin, rent kemiskt? → En blandning av fettsyror
+* vetd-0231 [I luften] Vad kallas det när små partiklar eller droppar svävar i en gas, som i rök och dimma? → Aerosol
 vetb-0133 [I mammas fotspår] Vilken av Marie Curies döttrar fick Nobelpriset i kemi 1935? → Irène Joliot-Curie
+* vetc-0023 [I mikroskopet] Vilket instrument konstruerade Ernst Ruska, som gav honom Nobelpriset i fysik 1986? → Det första elektronmikroskopet
+* vetc-0026 [I mikroskopet] Vilken typ av mikroskop uppfann nederländaren Frits Zernike, vilket gav honom Nobelpriset 1953? → Faskontrastmikroskop
+* vetc-0073 [I mikroskopet] Vilken mikroskopiteknik belönades Dubochet, Frank och Henderson för med Nobelpriset i kemi 2017? → Kryoelektronmikroskopi
 vetb-0026 [I pennskrinet] Vad består stiftet i en blyertspenna huvudsakligen av? → Grafit
 vetb-0049 [I skafferiet] Vilket bakmedel har den kemiska formeln NaHCO3? → Bikarbonat
+* vetd-0222 [I skokartongen] Vad gör de små påsarna med kiselgel som följer med skor och elektronik? → Suger upp fukt
 veta-0224 [I trafiken] Ungefär hur många gånger längre är bromssträckan vid 100 km/h än vid 50 km/h? → Fyra gånger
+* vetd-0130 [I trädgården] Vad behöver en fungerande kompost god tillgång på, till skillnad från en biogasanläggning? → Syre
+* vetd-0118 [I vindens tecken] Ungefär hur stor del av vindens energi kan ett vindkraftverk som mest ta ut, enligt Betz lag? → 59 procent
+* vetd-0219 [I vindens tecken] Varifrån kommer egentligen energin i vinden? → Solen
 veta-0219 [I vägguttaget] Vilken fasspänning, den man har i vanliga vägguttag, anger elstandarden i Sverige och större delen av Europa? → 230 volt
 vetb-0074 [Imaginärt] Vad kallas talet i, vars kvadrat är lika med −1? → Imaginära enheten
 vetb-0144 [Indikatorer] Vilken färg får lackmuspapper i en sur lösning? → Röd
@@ -177,8 +358,15 @@ vetb-0145 [Indikatorer] Av vilka organismer framställs färgämnet lackmus? →
 vetb-0146 [Indikatorer] Vilken färg får indikatorn fenolftalein i en svagt basisk lösning? → Rosa
 vetb-0034 [Inne i atomen] Vad anger ett grundämnes atomnummer? → Antalet protoner i kärnan
 vetb-0043 [Inne i atomen] Vad skiljer olika isotoper av samma grundämne åt? → Antalet neutroner
+* vetc-0192 [Insekternas forskare] Vilka djur ägnade sig biologen Edward O. Wilson särskilt åt att forska om? → Myror
+* vetc-0083 [Instrumentlådan] Vad mäter man med en teodolit? → Vinklar
+* vetc-0141 [Instrumentlådan] Vad anger en dosimeter? → Stråldos
+* vetc-0148 [Instrumentlådan] Vad mäter en hydrometer, även kallad areometer? → Vätskors densitet
 vetb-0206 [Irrationellt] Vilka visade redan på 400-talet f.Kr. att roten ur 2 inte kan skrivas som ett bråk? → Pythagoréerna
 veta-0121 [Is och vatten] Ungefär vilken densitet har ren is? → Cirka 917 kg/m³
+* vetd-0131 [Iskall fysik] Vilken metall var den första som visade sig bli supraledande, vid 4,2 kelvin? → Kvicksilver
+* vetd-0132 [Iskall fysik] Hur stort elektriskt motstånd har en supraledare? → Inget alls
+* vetd-0204 [Iskall fysik] Ungefär hur kall måste naturgas bli för att kunna transporteras i flytande form? → −160 °C
 vetb-0190 [Iskallt] Vid ungefär vilken temperatur kokar flytande kväve? → −196 °C
 veta-0020 [Jorden snurrar] Vilken effekt, uppkallad efter en fransman, får stora luftmassor och stormar att rotera? → Corioliseffekten
 vet-0018 [Jordens form] Vilken form på jorden bekräftade den franska expeditionen till Lappland 1736–37, där Anders Celsius deltog? → Tillplattad vid polerna
@@ -187,25 +375,66 @@ vetb-0258 [Jordskorpan] Vilket grundämne är det vanligaste i jordskorpan, räk
 veta-0187 [Julbelysning] Vad kallas det när lamporna i en klassisk julgransbelysning är kopplade efter varandra längs ledningen? → Seriekoppling
 vetb-0260 [Jämnt eller udda] Vad kallas ett heltal som inte är en multipel av två? → Udda tal
 vetb-0152 [Jäsning] Vilka två ämnen bildas när jäst jäser socker? → Etanol och koldioxid
+* vetc-0058 [Jättemolekyler] Vilka slags jättemolekyler, grunden för plastindustrin, forskade Hermann Staudinger om? → Polymerer
 vetb-0059 [Kalkbruket] Vad kallas kalciumoxid, som framställs genom att hetta upp kalksten? → Bränd kalk
 vetb-0047 [Kall is] Vilket ämne består torris av? → Koldioxid
+* vetc-0004 [Kalla fakta] Vilken gas var Heike Kamerlingh Onnes först med att göra flytande? → Helium
+* vetc-0033 [Kalla fakta] Med vilken metod kylde Steven Chu atomer, något som gav honom Nobelpriset i fysik 1997? → Laserljus
+* vetc-0094 [Kalla fakta] Vilken temperaturskala har sin nollpunkt vid den absoluta nollpunkten? → Kelvin
+* vetc-0140 [Kalla fakta] Vilken temperaturskala utgår från absoluta nollpunkten men använder fahrenheitgrader? → Rankine
+* vetc-0246 [Kalla fakta] Inom vilket område fick Pjotr Kapitsa halva Nobelpriset i fysik 1978? → Lågtemperaturfysik
+* vetc-0250 [Kalla fakta] För teorin om vad fick sovjetiske Lev Landau Nobelpriset i fysik 1962? → Suprafluiditet
 veta-0109 [Kalla tillstånd] Vilket aggregationstillstånd kan en förtunnad gas av bosoner övergå till vid extremt låga temperaturer? → Bose–Einstein-kondensat
+* vetd-0022 [Kallt ljus] Vad kallas det när sockerbitar som gnids mot varandra i mörker avger svagt ljus? → Triboluminiscens
+* vetd-0023 [Kallt ljus] Vad får en lysstav att börja lysa när man böjer den? → En kemisk reaktion mellan två vätskor
+* vetd-0024 [Kallt ljus] Vilket ämne används inom kriminaltekniken för att påvisa blodspår, eftersom det lyser blått i kontakt med hemoglobin? → Luminol
+* vetd-0025 [Kallt ljus] Vad kallas enzymet som får ljusreaktionen hos eldflugor och andra självlysande organismer att ske? → Luciferas
+* vetd-0166 [Kallt ljus] Vad är skillnaden mellan fosforescens och fluorescens? → Fosforescerande ämnen lyser en stund efteråt
 veta-0065 [Kallt och strömförande] Vad upptäckte Heike Kamerlingh Onnes år 1911? → Supraledning
 vrl-0117 [Kallt, kallare, kallast] Vid vilken temperatur ligger absoluta nollpunkten? → −273,15 °C
+* vetc-0029 [Kamerans öga] Vilken bildsensor gav Willard Boyle och George Smith Nobelpriset i fysik 2009? → CCD-sensorn
+* vetd-0152 [Kemi i färg] Vilken färg har kopparsulfat när det innehåller kristallvatten? → Blå
+* vetd-0153 [Kemi i färg] Vilket gammalt växtfärgämne har gett kemikalien anilin dess namn? → Indigo
+* vetd-0154 [Kemi i färg] Vilken svart, tjock restprodukt från kol blev på 1800-talet en källa till anilin? → Stenkolstjära
+* vetd-0155 [Kemi i färg] Varför betar man tyg innan det färgas? → För att färgen ska fästa
+* vetd-0002 [Kemi i hemmet] Klorblekmedel kallas på franska eau de Javel efter en stadsdel i vilken stad? → Paris
+* vetd-0004 [Kemi i hemmet] Varför känns natronlut hal som tvålvatten när man får den på händerna? → Den gör om hudens fett till tvål
+* vetd-0050 [Kemi i köket] Med hjälp av vilken sorts organism framställs numera det mesta av all citronsyra? → En mögelsvamp
+* vetd-0106 [Kemi i köket] Vilken krydda får sin gula färg av ämnet kurkumin? → Gurkmeja
+* vetd-0107 [Kemi i köket] Vilket livsmedel är den främsta källan till det röda färgämnet lykopen? → Tomater
+* vetd-0108 [Kemi i köket] Vad händer med åtkomsten av lykopen när man kokar tomater till sås? → Den ökar
+* vetd-0224 [Kemi i köket] Vad kallas ren, koncentrerad ättiksyra eftersom den stelnar redan vid 16–17 grader? → Isättika
+* vetd-0225 [Kemi i köket] Vilken gas gör att en brustablett fräser i vatten? → Koldioxid
+* vetd-0161 [Kemi i labbet] I vad förvarar man ren kaliummetall så att den inte reagerar med luft och vatten? → Olja
+* vetd-0178 [Kemi i labbet] Vad kallas formaldehyd när det är löst i vatten? → Formalin
 vetb-0250 [Kemins byggstenar] Vad kallas en substans där alla atomer har samma antal protoner i kärnan? → Grundämne
 vetb-0251 [Kemins byggstenar] Vad kallas en grupp av två eller fler atomer som hålls ihop av kovalenta bindningar? → Molekyl
 vet-0039 [Kemins historia] Vilken svensk kemist skapade det system av kemiska beteckningar, som O för syre, som fortfarande används? → Jöns Jacob Berzelius
 vet-0040 [Kemins historia] Vilken gas upptäckte apotekaren Carl Wilhelm Scheele och kallade för ”eldluft”? → Syre
 vet-0124 [Kemins historia] Vilket grundämne döpte Marie Curie efter sitt hemland? → Polonium
+* vetc-0084 [Kemins historia] Vilken fransk naturforskare har kallats ”den moderna kemins fader”? → Antoine Lavoisier
+* vetc-0101 [Kemins historia] Vilka två grundämnen upptäckte den engelske kemisten Humphry Davy? → Natrium och kalium
+* vetc-0160 [Kemins historia] Vilken gas upptäckte skotten Joseph Black år 1755 och kallade ”fixerad luft”? → Koldioxid
+* vetc-0244 [Kemins historia] Vilken gas studerade Humphry Davy som laboratorieassistent i Bristol? → Lustgas
 vetb-0136 [Kemins ord] Vem införde 1835 begreppet katalys, i analogi med ordet analys? → Jöns Jacob Berzelius
+* vetc-0086 [Kemins pionjärer] Vad kallades det tänkta ämne som man förr trodde fanns i allt brännbart och försvann vid förbränning? → Flogiston
+* vetc-0147 [Kemins pionjärer] Vad kallas den äldre protovetenskap som den moderna kemin växte fram ur? → Alkemi
+* vetc-0212 [Kemins pionjärer] Under vilket latiniserat namn är 700-talskemisten Jabir ibn Hayyan känd i Europa? → Geber
 vetb-0046 [Kemins stora tal] Vilken konstant anger hur många partiklar en mol innehåller? → Avogadros konstant
+* vetc-0051 [Kemipriset] Vilket växtfärgämne forskade Richard Willstätter om, vilket gav honom Nobelpriset i kemi 1915? → Klorofyll
+* vetc-0054 [Kemipriset] Vem delade Nobelpriset i kemi 1931 med Friedrich Bergius för kemiska högtrycksmetoder? → Carl Bosch
+* vetc-0067 [Kemipriset] Vad upptäckte israelen Dan Shechtman, vilket gav honom Nobelpriset i kemi 2011? → Kvasikristaller
+* vetd-0124 [Kemisk förkortning] Vilket hormonstörande ämne i hårdplast förkortas BPA? → Bisfenol A
 vetb-0003 [Kemiska tecken] Vad heter metallen med det kemiska tecknet Sn? → Tenn
 vetb-0004 [Kemiska tecken] Vilket halvmetalliskt ämne har kemiskt tecken Sb? → Antimon
 vetb-0005 [Kemiska tecken] Vilket grundämne skrivs Si i kemiska formler? → Kisel
 vetb-0126 [Kemistens öga] Vilket synfel hade kemisten John Dalton, som ibland fått namnet daltonism efter honom? → Färgblindhet
 veta-0114 [Kilogrammet] Av vilka metaller tillverkades kilogramprototyperna från 1889? → Platina och iridium
 veta-0115 [Kilogrammet] I vilken stad förvaras Sveriges nationella kilogramprototyp sedan 1976? → Borås
+* vetd-0208 [Klimatet] Vad anger måttet koldioxidekvivalenter? → Olika växthusgasers klimatpåverkan
+* vetc-0172 [Klimatets fysik] Modeller av vad belönades Syukuro Manabe och Klaus Hasselmann för med Nobelpriset i fysik 2021? → Jordens klimat
 vetb-0134 [Klimatets pionjär] Vilken svensk forskare var 1896 först med att beskriva hur koldioxid i luften påverkar jordens temperatur? → Svante Arrhenius
+* vetc-0064 [Kolets former] Vad upptäckte Kroto, Curl och Smalley, vilket gav dem Nobelpriset i kemi 1996? → Fullerener
 vetb-0192 [Konstgjort ämne] Vilket grundämne har fått sitt namn av ett grekiskt ord för konstgjord? → Teknetium
 vetb-0128 [Konstgödselns kemi] Vilken tysk kemist fick Nobelpriset 1918 för att ha framställt ammoniak i industriell skala? → Fritz Haber
 vetb-0109 [Koordinater] Efter vilken filosof har det kartesiska koordinatsystemet fått sitt namn? → René Descartes
@@ -218,6 +447,7 @@ veta-0202 [Krafter i rörelse] Vad kallas inom fysiken ett föremåls motstånd 
 veta-0211 [Krafter i rörelse] Vad kallas kontaktkraften som verkar vinkelrätt mot en yta och hindrar föremål från att tränga igenom den? → Normalkraft
 veta-0193 [Kraftverket] Vilken maskin omvandlar rörelseenergi till elektrisk energi? → Generator
 vetb-0156 [Kranvatten] Vilket ämne bidrar främst, i form av joner, till att vatten blir hårt? → Kalcium
+* vetc-0202 [Kristallklart] För upptäckten av vad fick Max von Laue Nobelpriset i fysik för 1914? → Röntgendiffraktion i kristaller
 veta-0143 [Kristallström] Vilka upptäckte piezoelektriciteten år 1880? → Pierre och Jacques Curie
 vetb-0050 [Krita och marmor] Vilken förening består krita, kalksten och marmor främst av? → Kalciumkarbonat
 vetb-0060 [Krutdurk] Vilket ämne utgör största delen, omkring 75 procent, av svartkrut? → Salpeter
@@ -234,10 +464,19 @@ veta-0104 [Kvantvärlden] Vilken partikeltyp döpte Paul Dirac efter den indiske
 veta-0111 [Kvantvärlden] Vilken tysk fysiker räknas som kvantmekanikens främste upphovsman och fick Nobelpriset i fysik 1918? → Max Planck
 veta-0156 [Kvantvärlden] Vad föreslog Louis de Broglie i sin doktorsavhandling 1924? → Att partiklar kan uppföra sig som vågor
 veta-0172 [Kvantvärlden] Vad kallas det när partiklar är så kopplade att en ändring hos en påverkar de andra oavsett avstånd? → Kvantsammanflätning
+* vetc-0010 [Kvantvärlden] Med vem delade Erwin Schrödinger Nobelpriset i fysik 1933? → Paul Dirac
+* vetc-0019 [Kvantvärlden] För arbeten inom vilken teori delade Richard Feynman Nobelpriset i fysik 1965? → Kvantelektrodynamik
+* vetc-0034 [Kvantvärlden] Med vad experimenterade Aspect, Clauser och Zeilinger i de försök som gav Nobelpriset i fysik 2022? → Sammanflätade fotoner
+* vetc-0035 [Kvantvärlden] Vilket fenomen visade Clarke, Devoret och Martinis i en elektrisk krets, något som gav Nobelpriset i fysik 2025? → Kvantmekanisk tunnling
+* vetc-0156 [Kvantvärlden] Vilket år lade Max Planck grunden för sin strålningslag, vid ett datum som kallats den moderna fysikens födelsedag? → 1900
+* vetc-0200 [Kvantvärlden] Vad kallas de tolkningar av kvantmekaniken som växte fram kring Niels Bohrs institut på 1920-talet? → Köpenhamnstolkningen
 veta-0150 [Kvinnor i fysiken] Vilken symmetri visade Chien-Shiung Wu experimentellt att den svaga växelverkan bryter? → Spegelsymmetri
 veta-0152 [Kvinnor i fysiken] Vem blev 1963 den andra kvinnan att få Nobelpriset i fysik, efter Marie Curie? → Maria Goeppert-Mayer
 veta-0153 [Kvinnor i fysiken] Inom vilket område fick kanadensiskan Donna Strickland Nobelpriset i fysik 2018? → Laserfysik
 vetb-0227 [Kvinnor i matematiken] Vilken matematiker beskrevs av bland andra Einstein som den viktigaste kvinnan i matematikens historia? → Emmy Noether
+* vetc-0040 [Kvinnor i vetenskapen] I vilken byggnad i Paris begravdes Marie Curie 1995, som första kvinna för egna meriter? → Panthéon
+* vetc-0196 [Kvinnor i vetenskapen] Vem blev den första kvinnan att få Nobelpriset i fysiologi eller medicin? → Gerty Cori
+* vetc-0208 [Kvinnor i vetenskapen] Vem blev 1748 som första kvinna invald i Kungliga Vetenskapsakademien? → Eva Ekeblad
 vetb-0132 [Kvinnor och nobelpris] Vem blev 1964 den tredje kvinnan att få Nobelpriset i kemi, för arbeten med röntgenkristallografi? → Dorothy Hodgkin
 veta-0098 [Kända fysiker] Vilken amerikansk fysiker satt med i kommittén som 1986 utredde Challengerkatastrofen? → Richard Feynman
 veta-0101 [Kända fysiker] Vilket yrke hade James Prescott Joule, som gett namn åt energienheten? → Ölbryggare
@@ -249,45 +488,91 @@ vet-0098 [Kärnfysik] Vilken fysiker, med både österrikiskt och svenskt medbor
 veta-0086 [Kärnfysik] I vilken sorts lokal byggdes reaktorn Chicago Pile-1? → En före detta squashbana
 veta-0090 [Kärnfysik] Vad kallas sammanslagning av atomkärnor? → Fusion
 veta-0091 [Kärnfysik] Vilka grundämnen har isotoper med mest bindningsenergi per nukleon, vilket gör dem till fusionens sista steg? → Järn och nickel
+* vetc-0057 [Kärnklyvningen] Vilken tysk kemist, kallad ”kärnkemins fader”, fick Nobelpriset i kemi 1944 för upptäckten av kärnklyvningen? → Otto Hahn
+* vetc-0222 [Kärnklyvningen] Till vilken stad kom Lise Meitner i september 1938 för att arbeta vid Nobelinstitutet för fysik? → Stockholm
+* vetc-0046 [Labbutrustning] Vad kallas laboratoriets gasbrännare där luft och gas blandas före förbränningen? → Bunsenbrännare
+* vetc-0145 [Labbutrustning] Vad kallas den kraftiga skål där man stöter sönder till exempel kryddor eller medikamenter? → Mortel
+* vetc-0188 [Labbutrustning] Vad kallas laboratorieverktyget för att mäta upp och överföra en bestämd volym vätska? → Pipett
+* vetc-0190 [Labbutrustning] Vad kallas den trycksatta apparat som används för sterilisering i laboratorier och sjukvård? → Autoklav
+* vetc-0249 [Labbutrustning] Vad kallas kolven med plan botten, smal hals och en nivåmarkering som används för att mäta upp exakta volymer? → Mätkolv
+* vetc-0074 [Laddad forskning] Vilken typ av batteri tillskrivs nobelpristagaren John Goodenough upptäckten och utvecklingen av? → Litiumjonbatteriet
 veta-0191 [Laddat] Vilken elektrisk laddning har en neutron? → Ingen
 veta-0195 [Laddat] Vilken elektrisk laddning har en elektron? → Negativ
 veta-0231 [Laddat] Vilken partikel i atomkärnan är positivt laddad? → Protonen
 veta-0039 [Laserljus] Vilken kristall användes i den allra första lasern? → Rubin
 vetb-0061 [Legeringar] Vilket grundämne är traditionellt viktigast att legera järn med för att få stål? → Kol
 vetb-0076 [Lika med] Vilken walesisk matematiker införde likhetstecknet = år 1557? → Robert Recorde
+* vetd-0097 [Limmat och klart] Vad måste blandas i epoxiharts för att plasten ska stelna? → Härdare
+* vetd-0098 [Limmat och klart] Vad försökte Harry Coover ta fram 1942 när han i stället kom på ämnet i superlim? → Klar plast till vapensikten
+* vetd-0234 [Limmat och klart] Vad kokade man traditionellt lim av? → Djurhudar och fiskskinn
+* vetc-0198 [Linnés lärjungar] Vilken svensk biolog kallas iktyologins, fiskforskningens, fader? → Peter Artedi
+* vetc-0199 [Linnés lärjungar] Till vilken världsdel gick Pehr Kalms längsta resa, som påbörjades 1747? → Amerika
 dju-0125 [Linnés värld] Vilket år gav Carl von Linné ut Species plantarum, startpunkten för växternas vetenskapliga namn? → 1753
+* vetc-0098 [Linser och ljus] Vilken nederländsk linstillverkare konstruerade ett teleskop år 1608? → Hans Lippershey
+* vetc-0154 [Livets gåta] Vad kallas föreställningen att liv kan uppstå spontant, som Louis Pasteur gjorde slut på? → Uralstring
+* vetc-0166 [Livets gåta] Förhållanden från vilken tid försökte Stanley Miller och Harold Urey återskapa i sitt berömda experiment? → Jordens tidiga historia
+* vetc-0191 [Livets gåta] Vilken teori om cellernas ursprung är biologen Lynn Margulis känd för? → Endosymbiontteorin
 vetb-0237 [Livets kemi] Vilket grundämnes föreningar studeras främst inom den organiska kemin? → Kol
+* vetc-0128 [Livets molekyler] Vilken schweizisk forskare var 1869 den förste som isolerade nukleinsyra? → Friedrich Miescher
 veta-0049 [Ljud och toner] Under vilken frekvens räknas ljud som infraljud? → 20 hertz
 veta-0052 [Ljud och toner] Hur förändras frekvensen när en ton höjs en oktav? → Den fördubblas
 veta-0105 [Ljud och toner] Vilken ton har frekvensen 440 hertz? → Ettstrukna a
 veta-0189 [Ljud och toner] Vad kallas det när ett ljud reflekteras och hörs som ett separat ljud efter en stund? → Eko
+* vetd-0034 [Ljudets fysik] Hur förändras ljudets hastighet i luft när temperaturen stiger? → Den ökar
+* vetd-0036 [Ljudets fysik] Hur många gånger större effekt innebär en ökning med 10 decibel? → 10 gånger
+* vetd-0196 [Ljudets fysik] Med hur många decibel ska ljudet ha minskat när man mäter ett rums efterklangstid? → 60
+* vetd-0198 [Ljudets fysik] Vad används känsliga mikrofoner för infraljud till att övervaka runt om i världen? → Kärnvapentester
 veta-0192 [Ljudläran] Vad kallas läran om ljud? → Akustik
 veta-0225 [Ljudläran] I vilken enhet uttrycks ett ljuds ljudnivå? → Decibel
 veta-0234 [Ljudläran] Vad består ljud av enligt fysiken? → Små vibrationer
-veta-0250 [Ljudläran] Minst hur långt bort måste en reflekterande yta vara för att man ska uppfatta ett eko? → 17–18 meter
+veta-0250 [Ljudläran] Minst hur långt bort måste en reflekterande yta vara för att man ska uppfatta ljudets återkastning som ett separat ljud? → 17–18 meter
 vet-0009 [Ljudvågor] Ungefär hur snabbt färdas ljud i luft vid 20 °C? → 343 meter per sekund
 vet-0075 [Ljudvågor] Vad kallas fenomenet att en ambulanssiren låter lägre i tonhöjd när den har passerat? → Dopplereffekten
 vet-0148 [Ljudvågor] I vilket av dessa ämnen färdas ljud snabbast? → Järn
+* vetd-0017 [Ljus och färg] Vilken färg uppstår när rött och blått ljus blandas? → Magenta
+* vetd-0018 [Ljus och färg] Vad blir resultatet när rött, grönt och blått ljus blandas med balanserad styrka? → Vitt ljus
+* vetd-0020 [Ljus och färg] Efter vilket mineral har fenomenet fluorescens fått sitt namn? → Fluorit
+* vetd-0031 [Ljus och färg] Vad är polariserande solglasögon särskilt bra på att släcka ut? → Reflexer från vatten och is
+* vetd-0032 [Ljus och färg] Vilken effekt gör att avgaserna från en tvåtaktsmotor kan se blåaktiga ut? → Tyndalleffekten
+* vetd-0113 [Ljus och färg] Vilka tre grundfärger används oftast, förutom svart, vid färgtryck? → Cyan, magenta och gult
 vet-0099 [Ljusets fart] Ungefär hur långt färdas ljuset i vakuum på en sekund? → 300 000 km
 veta-0035 [Ljusets gåtor] Vilken holländsk forskare har gett namn åt lagen för ljusets brytning? → Willebrord Snell
 veta-0038 [Ljusets gåtor] Vilken typ av strålning upptäckte William Herschel med en termometer strax bortom spektrumets röda ände? → Infraröd strålning
 veta-0045 [Ljusets gåtor] Inom vilket våglängdsområde ligger det synliga ljuset ungefär? → 380–800 nanometer
 veta-0247 [Ljusets gåtor] Hur förändras ljusets hastighet när det går från vakuum in i ett material som glas? → Den minskar
+* vetc-0005 [Ljusets gåtor] Vad kallas det när spektrallinjer splittras i ett elektriskt fält, en upptäckt som gav Nobelpriset 1919? → Starkeffekten
+* vetc-0009 [Ljusets gåtor] Vad kallas effekten där ljus får en ny våglängd när det träffar elektroner, upptäckt 1923? → Comptoneffekten
+* vetc-0021 [Ljusets gåtor] För vilken metod fick ungersk-britten Dennis Gabor Nobelpriset i fysik 1971? → Holografi
+* vetc-0182 [Ljusets gåtor] Vad upptäckte optikern Joseph von Fraunhofer i solljusets spektrum? → Mörka linjer
 veta-0118 [Ljusmått] Vilken SI-enhet används för ljusflöde? → Lumen
 veta-0119 [Ljusmått] Vad mäter enheten lux? → Belysningsstyrka
 vetb-0110 [Logaritmer] Vilken skotsk matematiker upptäckte logaritmerna? → John Napier
 vetb-0087 [Logikens gränser] Vem lade 1931 fram ofullständighetssatserna om vad som kan bevisas i formella system? → Kurt Gödel
 vet-0004 [Luften vi andas] Vilken gas utgör största delen av jordens atmosfär? → Kväve
+* vetc-0063 [Luftens kemi] Vilket ämnes bildning och nedbrytning i atmosfären forskade Crutzen, Molina och Rowland om? → Ozon
 vetb-0020 [Luftens ämnen] Vad kallas den form av syre som har formeln O3? → Ozon
 vetb-0220 [Luftens ämnen] Ungefär hur stor del av jordens atmosfär består av syre? → 21 procent
 vetb-0221 [Luftens ämnen] Vilken är den vanligaste ädelgasen i jordens atmosfär? → Argon
+* vetd-0086 [Luftfärder] Vilken princip förklarar varför en luftballong lyfter? → Arkimedes princip
+* vetd-0087 [Luftfärder] Vilken av dessa fyllnadsgaser ger störst lyftkraft per kubikmeter i en ballong? → Vätgas
 vetb-0018 [Lukta på den] Föreningar med vilket grundämne luktar ofta som ruttna ägg? → Svavel
+* vetc-0066 [Lysande proteiner] Från vilket djur kommer det fluorescerande protein som Osamu Shimomura belönades för med Nobelpriset 2008? → Manet
 vetb-0024 [Lysande reklam] Vilken färg får ljuset i ett lysrör fyllt med bara neon? → Rött till orange
+* vetc-0111 [Läkekonstens pris] Vilket ämne upptäckte schweizaren Paul Hermann Müller kunde användas som insektsgift? → DDT
+* vetc-0123 [Läkekonstens pris] För upptäckter rörande vad fick Sakaguchi, Brunkow och Ramsdell Nobelpriset i medicin 2025? → Perifer immuntolerans
+* vetc-0219 [Läkekonstens pris] Infektioner orsakade av vad gällde den nya terapi som gav Campbell och Ōmura Nobelpriset 2015? → Parasitmaskar
+* vetc-0110 [Läkemedlens historia] Vad hette det första sulfapreparatet, vars bakteriedödande verkan Gerhard Domagk upptäckte? → Prontosil
+* vetc-0087 [Lärda sällskap] Vilket år grundades det brittiska vetenskapliga sällskapet Royal Society? → 1660
+* vetc-0088 [Lärda sällskap] Vilken berömd naturforskare var en av de sex grundarna av Kungliga Vetenskapsakademien 1739? → Carl von Linné
+* vetd-0059 [Läsk och bubbel] Vad består bubblorna i en kolsyrad dryck egentligen av? → Koldioxid
 vetb-0029 [Lätt som...] Vilket är det lättaste grundämnet som är fast vid rumstemperatur? → Litium
 vetb-0027 [Lättmetall] Vilken metall framställs huvudsakligen ur malmen bauxit? → Aluminium
-vetb-0252 [Lösningar] Vad kallas en vätska som löser upp andra ämnen så att en lösning bildas? → Lösningsmedel
+vetb-0252 [Lösningar] Vad kallas ämnet, oftast en vätska, i vilket andra ämnen kan lösas? → Lösningsmedel
 vetb-0261 [Lösningar] Vad kallas en homogen blandning av två eller flera ämnen, som saltvatten? → Lösning
 vetb-0210 [Magiska rutor] Vilket djur dyker upp ur floden i den kinesiska legenden om den första magiska kvadraten? → En sköldpadda
+* vetd-0060 [Magneter] Vilken av dessa metaller dras till en vanlig magnet? → Järn
+* vetd-0061 [Magneter] Av vilket mineral består de flesta naturligt förekommande magneter? → Magnetit
+* vetc-0132 [Magnetiska fakta] Vad heter William Gilberts skrift från år 1600 som grundlade läran om jordmagnetismen? → De Magnete
 veta-0058 [Magnetiskt] Vilken storhet mäts i SI-enheten tesla? → Magnetisk flödestäthet
 veta-0069 [Magnetiskt] Vilken sorts magnetisk pol finns rent fysikaliskt nära jordens geografiska nordpol? → En magnetisk sydpol
 veta-0141 [Magnetiskt] Vad kallas temperaturen över vilken ett ferromagnetiskt ämne förlorar sin ferromagnetism? → Curietemperaturen
@@ -300,19 +585,55 @@ vetb-0091 [Matematikens nobelpris] Under vilken ålder måste mottagarna av Fiel
 vetb-0092 [Matematikens nobelpris] Vem blev 2014 den första kvinnan att tilldelas Fieldsmedaljen? → Maryam Mirzakhani
 vetb-0229 [Matte och fotboll] Vilken dansk matematiker tog OS-silver i fotboll år 1908? → Harald Bohr
 vetb-0120 [Matte på film] Vilken matematikers liv skildras i filmen A Beautiful Mind? → John Nash
+* vetc-0056 [Medaljer i syra] Vad präglades efter kriget av guldet från de Nobelmedaljer som George de Hevesy löst upp 1940? → Ersättningsmedaljer
+* vetc-0102 [Medicinpriset] Vem fick det allra första Nobelpriset i fysiologi eller medicin år 1901? → Emil von Behring
+* vetc-0115 [Medicinpriset] Vilken bakteries roll för magsår upptäckte Barry Marshall och Robin Warren? → Helicobacter pylori
+* vetc-0174 [Medicinpriset] Vilket organ forskade schweizaren Theodor Kocher om, vilket gav honom Nobelpriset 1909? → Sköldkörteln
+* vetc-0236 [Medicinpriset] Vilket år fick Ivan Pavlov Nobelpriset i fysiologi eller medicin? → 1904
 vetb-0025 [Mest reaktiv] Vilket grundämne är det mest reaktiva och elektronegativa av alla? → Fluor
 vet-0091 [Metaller] Vilka två metaller består brons vanligen av? → Koppar och tenn
 vet-0158 [Metaller] Vilken metall var dansken H.C. Ørsted först med att framställa i metallisk form, år 1824? → Aluminium
+* vetd-0082 [Metaller] Vilken metall leder elektrisk ström allra bäst? → Silver
+* vetd-0099 [Metaller] Vad kallas metoden där aluminium får ett tjockare oxidskikt med hjälp av ström i ett syrabad? → Eloxering
+* vetd-0103 [Metaller] Vad kallas det när tennföremål får grå, upphöjda fläckar av att förvaras kallt? → Tennpest
+* vetd-0104 [Metaller] Vilken metall ger ifrån sig ett knastrande ”skrik” när en gjuten stång av den böjs? → Tenn
+* vetd-0140 [Metaller] Vilken metall ger nysilver dess silverliknande färg, trots att legeringen saknar silver? → Nickel
+* vetd-0230 [Metaller] Vilket grundämne är den vanligaste metallen i jordskorpan? → Aluminium
+* vetd-0100 [Metaller med minne] Vilka två metaller ingår i minnesmetallen nitinol? → Nickel och titan
+* vetd-0101 [Metaller med minne] Vad är speciellt med en så kallad minnesmetall? → Den kan återta sin ursprungliga form
 vetb-0202 [Metallernas historia] Vilken metall var den första som människan lärde sig att bearbeta? → Koppar
 vetb-0006 [Metallernas ursprung] Efter vilken ö har kopparn fått sitt latinska namn cuprum? → Cypern
 vetb-0082 [Miljonproblem] Hur stor prissumma utlovade Clay-institutet år 2000 för lösningen av varje millennieproblem? → En miljon dollar
+* vetd-0243 [Miljö i vardagen] Vilken är den största källan till buller i vår omgivning? → Biltrafiken
+* vetd-0245 [Miljö i vardagen] Vad kallas det när man delar upp avfallet redan där det uppstår, till exempel hemma? → Källsortering
+* vetd-0062 [Miljögifter] Vilken sjukdom bekämpas fortfarande med DDT, som då sprejas på husväggar inomhus? → Malaria
+* vetd-0063 [Miljögifter] Vad användes PCB till när det lanserades 1929, som ett brandsäkert alternativ till olja? → Isolering i transformatorer och kondensatorer
+* vetd-0064 [Miljögifter] I vilket byggmaterial kan miljögiftet PCB finnas i hus byggda eller renoverade 1956–1973? → Mjukfogar
+* vetd-0065 [Miljögifter] Vilket ämne orsakade Minamatasjukan, som upptäcktes i Japan 1956? → Kvicksilver
+* vetd-0162 [Miljögifter] Vilken tungmetall orsakade itai-itai-sjukan i Japan, vars namn betyder ungefär ”aj-aj”? → Kadmium
+* vetd-0066 [Miljöhistoria] I vilken stad hölls FN:s första miljökonferens år 1972? → Stockholm
+* vetd-0067 [Miljöhistoria] Vilken dag beslutade FN:s miljökonferens i Stockholm 1972 skulle bli Världsmiljödagen? → 5 juni
+* vetd-0171 [Miljöhistoria] I vilken stad släcktes lamporna för den allra första Earth Hour, år 2007? → Sydney
+* vetd-0172 [Miljöhistoria] Vad uppmanas människor att göra under kampanjen Earth Hour? → Släcka belysningen
+* vetd-0123 [Miljökatastrofer] I vilket land inträffade den kemiska Sevesokatastrofen 1976? → Italien
 vetb-0233 [Minsta beståndsdelen] Vad kallas den minsta enheten av ett grundämne som har grundämnets kemiska egenskaper? → Atom
 veta-0164 [Minsta möjliga] Vad kallas det elektromagnetiska fältets minsta energikvantum? → Foton
 vetb-0178 [Munkformen] Vad kallas den matematiska kropp som liknar en flottyrmunk eller badring? → Torus
+* vetd-0037 [Musikens fysik] Vad avgör främst klangfärgen, som gör att en flöjt och en fiol låter olika på samma ton? → Övertonerna
+* vetd-0038 [Musikens fysik] Varför är en stämgaffel bra för att ge en referenston? → Den ger efter en stund bara en frekvens
+* vetd-0194 [Musikens fysik] Vad kallas det när två nästan lika höga toner tillsammans hörs öka och minska i styrka? → Svävning
+* vetd-0195 [Musikens fysik] Vad kallas ljudet som dröjer kvar och tonar ut i en kyrka när musiken har tystnat? → Efterklang
 vetb-0118 [Mängder] Vilken matematiker räknas som grundare av mängdläran? → Georg Cantor
 vetb-0103 [Mäta jorden] Vad räknade Eratosthenes ut med hjälp av solens vinkel i Syene och Alexandria? → Jordens omkrets
 veta-0199 [Mätinstrument] Vilken storhet mäter en dynamometer? → Kraft
 veta-0236 [Mätinstrument] Vilket instrument används för att mäta elektrisk spänning? → Voltmeter
+* vetc-0047 [Mätinstrument] Vad mäter man med en kalorimeter? → Hur mycket energi som frigörs
+* vetc-0096 [Mätinstrument] Vad påvisar man med ett elektroskop? → Elektriska laddningar
+* vetc-0142 [Mätinstrument] Vad mäter en strålningspyrometer för att bestämma temperaturen hos ett hett föremål? → Värmestrålning
+* vetc-0149 [Mätinstrument] Vad visar ett oscilloskop? → Hur en elektrisk spänning varierar över tiden
+* vetd-0179 [Måla rätt] Vad utvinns terpentin främst ur? → Barrträd
+* vetd-0180 [Måla rätt] Vad görs lacknafta av, till skillnad från äkta terpentin? → Petroleum
+* vetd-0181 [Måla rätt] Varför bör trasor med linolja inte slängas direkt i soporna? → De kan självantända
 vetb-0172 [Månghörningar] Vad kallas en månghörning med sju hörn? → Heptagon
 vetb-0240 [Månghörningar] Hur många sidor har en hexagon? → Sex
 sam-0102 [Mått och enheter] Vem införde begreppet hästkraft omkring år 1783? → James Watt
@@ -324,12 +645,21 @@ veta-0023 [Mått och enheter] Vilken SI-enhet används för vridmoment? → Newt
 vet-0031 [Måttenheter] Vad mäts i enheten hertz? → Frekvens
 vet-0119 [Måttenheter] Vad mäts i enheten newton? → Kraft
 vet-0140 [Måttenheter] Vilken av dessa är en av SI-systemets sju grundenheter? → Kelvin
+* vetd-0109 [Naturens färglåda] Vad heter färgämnena som gör blåbär och blåklint blå? → Antocyaniner
 veta-0160 [Naturens krafter] Vilken av naturens grundläggande krafter orsakar betasönderfall? → Svag växelverkan
 veta-0248 [Naturens krafter] Vilken av naturens grundläggande krafter binder ihop kvarkar till protoner och neutroner? → Stark växelverkan
 veta-0249 [Naturens krafter] Vilka partiklar förmedlar de elektromagnetiska krafterna? → Fotoner
 veta-0113 [Naturkonstanter] Vilken naturkonstant används sedan 2019 för att definiera kilogrammet? → Plancks konstant
 veta-0145 [Newtons liv] Vid vilken institution började Isaac Newton arbeta 1696? → Det engelska myntverket
 veta-0046 [Newtons prisma] Vad kom Isaac Newton fram till om det vita ljuset genom sina optiska försök? → Det består av alla färger i regnbågsspektret
+* vetc-0126 [Newtons år] Vid vilket college i Cambridge började Isaac Newton studera år 1661? → Trinity College
+* vetc-0003 [Nobel i fysik] Vilken tysk fysiker fick Nobelpriset 1911 och har gett namn åt en strålningslag från 1893? → Wilhelm Wien
+* vetc-0022 [Nobel i fysik] Från vilket land kom Abdus Salam, som 1979 delade Nobelpriset i fysik? → Pakistan
+* vetc-0030 [Nobel i fysik] Vad upptäckte Albert Fert och Peter Grünberg, vilket gav dem Nobelpriset i fysik 2007? → Jättemagnetoresistans
+* vetc-0105 [Nobel i medicin] Vilket instrument uppfann Willem Einthoven, något som gav honom Nobelpriset 1924? → Elektrokardiograf
+* vetc-0116 [Nobel i medicin] För arbetet med vilken metod fick britten Robert Edwards Nobelpriset i fysiologi eller medicin 2010? → Provrörsbefruktning
+* vetc-0175 [Nobel i medicin] Vilket hormon isolerades i det arbete som gav Kendall, Hench och Reichstein Nobelpriset 1950? → Kortison
+* vetc-0001 [Nobelpris i fysik] Vilket års Nobelpris i fysik tilldelades Albert Einstein? → 1921
 vet-0041 [Nobelpriset] Vilken institution utser enligt Alfred Nobels testamente pristagarna i fysik och kemi? → Kungliga Vetenskapsakademien
 vet-0042 [Nobelpriset] Vem blev 1903 Sveriges första Nobelpristagare? → Svante Arrhenius
 vet-0051 [Nobelpriset] Vilken dansk fysiker fick Nobelpriset i fysik 1922 för sin forskning om atomens uppbyggnad? → Niels Bohr
@@ -339,14 +669,34 @@ veta-0092 [Nobelpriset] Vilka korta ljuspulser belönades Anne L'Huillier för m
 veta-0103 [Nobelpriset] Vilken fysiker fick 1915 Nobelpriset i fysik tillsammans med sin far, bara 25 år gammal? → Lawrence Bragg
 veta-0157 [Nobelpriset] Vilken indisk fysiker fick Nobelpriset i fysik 1930 för upptäckten av ljusets oelastiska spridning? → C.V. Raman
 veta-0173 [Nobelpriset] Vem delade Nobelpriset i fysik 2013 med Peter Higgs? → François Englert
+* vetc-0075 [Nobelrekord] Hur gammal var John B. Goodenough när han fick Nobelpriset i kemi 2019? → 97 år
+* vetc-0041 [Nobels arv] Vilket år skrev Alfred Nobel det testamente som instiftade Nobelpriset? → 1895
+* vetc-0150 [Nobels arv] Vad får varje Nobelpristagare, förutom ett diplom och en summa pengar? → En guldmedalj
+* vetc-0207 [Nobels arv] Vilken organisation förvaltar den förmögenhet som finansierar Nobelpriset? → Nobelstiftelsen
+* vetc-0221 [Nobels arv] Hur många uppfinningar stod Alfred Nobel för under sin livstid? → 355
+* vetc-0225 [Nobels historia] Under vilka år delades inget Nobelpris ut i någon kategori? → 1940–42
+* vetc-0226 [Nobels historia] Vilken stat förbjöd 1938 och 1939 tre pristagare, bland dem Gerhard Domagk, att ta emot sina Nobelpris? → Nazityskland
+* vetc-0048 [Nobels kemipris] Vilket grundämne isolerade fransmannen Henri Moissan, vilket gav honom Nobelpriset i kemi 1906? → Fluor
+* vetc-0052 [Nobels kemipris] För sin teori om vad fick britten Frederick Soddy Nobelpriset i kemi 1921? → Isotoper
+* vetc-0059 [Nobels kemipris] Vilket hormons molekylstruktur klarlade Frederick Sanger, något som gav honom Nobelpriset i kemi 1958? → Insulin
+* vetc-0070 [Nobels kemipris] Vad belönades Yaghi, Kitagawa och Robson för med Nobelpriset i kemi 2025? → Metallorganiska ramverk
+* vetc-0076 [Nobels regler] Hur många personer får som mest dela på ett och samma Nobelpris? → Tre
+* vetc-0178 [Nobels regler] Vad hade Ralph Steinman, utan att Nobelkommittén visste om det, gjort tre dagar innan han tilldelades priset 2011? → Avlidit
+* vetc-0210 [Nordiska forskare] Vilket danskt lärosäte var H.C. Ørsted med och grundade och ledde som förste direktör 1829–1851? → Polyteknisk Læreanstalt
 vetb-0094 [Nordiska genier] Vilken finländsk matematiker var 1936 en av de allra första som fick Fieldsmedaljen? → Lars Ahlfors
 vetb-0116 [Nordiska genier] Vilken norsk matematiker bevisade att den allmänna femtegradsekvationen inte kan lösas algebraiskt? → Niels Henrik Abel
 vetb-0230 [Nordiska genier] Vilken norsk matematiker utvecklade teorin om transformationsgrupper på 1800-talet? → Sophus Lie
 veta-0174 [Nordiska nobelpristagare] Vilket fenomen belönades norrmannen Ivar Giæver för med Nobelpriset i fysik 1973? → Tunnelfenomenet
 veta-0176 [Nordiska nobelpristagare] Vad hette Niels Bohrs son som fick Nobelpriset i fysik 1975? → Aage
+* vetc-0062 [Nordiska pristagare] Vilken norsk kemist delade Nobelpriset i kemi 1969 med britten Derek Barton? → Odd Hassel
+* vetc-0104 [Nordiska pristagare] Vilka små blodkärl forskade dansken August Krogh om, vilket gav honom Nobelpriset 1920? → Kapillärerna
+* vetc-0153 [Nordiska pristagare] För utvecklingen av vad fick dansken Morten Meldal Nobelpriset i kemi 2022? → Klickkemi
+* vetc-0223 [Nordiska pristagare] Vilken norskfödd kemist fick Nobelpriset i kemi 1968? → Lars Onsager
 vetb-0013 [Nordiska ämnen] Vilket grundämne har fått sitt namn efter Skandinavien? → Skandium
 vetb-0014 [Nordiska ämnen] Grundämnet gadolinium är indirekt uppkallat efter vilken kemist? → Johan Gadolin
 vet-0064 [Nordiskt ljus] Inom vilket område forskade nobelpristagaren Hannes Alfvén? → Plasmafysik
+* vetc-0028 [Nya material] För upptäckten av vilket material fick Andre Geim och Konstantin Novoselov Nobelpriset i fysik 2010? → Grafen
+* vetd-0041 [När åskan går] Varför mullrar åskan i stället för att låta som en enda smäll? → Ljudet från olika delar av blixten når fram vid olika tider
 vetb-0079 [Omöjligt problem] Vem visade 1882 att det är omöjligt att kvadrera cirkeln? → Ferdinand von Lindemann
 veta-0036 [Optik] Vad kallas det när ljus ändrar riktning vid övergången mellan två material, som luft och vatten? → Refraktion
 veta-0037 [Optik] Vilken måttenhet anger styrkan hos glasögon och kontaktlinser? → Dioptri
@@ -355,24 +705,37 @@ veta-0129 [Optik] Vad kallas en lins som är tjockare på mitten än vid kanten?
 veta-0182 [Optik] Vad kallas det när ljus böjs runt kanterna av en smal öppning? → Diffraktion
 veta-0042 [Optikens pionjärer] Vilken forskare, född i Basra år 965, räknas som en av optikens pionjärer? → Ibn al-Haytham
 veta-0072 [Ord och partiklar] Ur vilken roman hämtade Murray Gell-Mann namnet kvark? → Finnegans Wake
+* vetd-0229 [Ordet bakom] Vad betyder det latinska ord som gelatin och gelé går tillbaka på? → Frusen
+* vetd-0232 [Ordet bakom] Vad betydde det grekiska ordet bakom kristall, förutom bergkristall? → Is
+* vetd-0241 [Ordet bakom] Vad betyder förledet ultra i ordet ultraviolett? → Bortom
 veta-0067 [Ordets ursprung] Ordet elektricitet kommer av det grekiska ordet för vilket material? → Bärnsten
 vetb-0037 [Ordets ursprung] Vilken grupp grundämnen har ett namn som på grekiska betyder ungefär ”saltbildare”? → Halogener
 vetb-0107 [Ordets ursprung] Vilket begrepp har fått sitt namn efter den persiske matematikern al-Khwarizmi? → Algoritm
 vetb-0253 [Ordets ursprung] Från vilket språk kommer ordet algebra? → Arabiska
+* vetc-0248 [Ordets ursprung] Vilken tysk biolog skapade 1866 ordet för läran om organismernas samspel med sin miljö? → Ernst Haeckel
 vetb-0129 [Organisk kemi] Vilket ämne är Friedrich Wöhler mest känd för att ha framställt på konstgjord väg år 1828? → Urea
 vetb-0041 [Osynlig fara] Vilken radioaktiv ädelgas kan tränga in i hus från berggrund och mark? → Radon
 veta-0044 [Osynligt ljus] Vad kallas strålning med något kortare våglängd än det synliga ljuset? → Ultraviolett strålning
 veta-0184 [Osynligt ljus] Vilken typ av elektromagnetisk strålning har längst våglängd? → Radiovågor
+* vetc-0159 [Osynligt ljus] Vilken strålning upptäckte Johann Wilhelm Ritter, som han kallade ”kemiska strålar”? → Ultraviolett strålning
+* vetd-0076 [Ozonlagret] Vilket grundämne, som frigörs ur freoner, är det som bryter ned ozonet över Antarktis? → Klor
+* vetd-0077 [Ozonlagret] Under vilken antarktisk årstid är ozonhålet som störst? → Våren
 vetb-0254 [Oändliga decimaler] Vilken sorts tal är pi, eftersom det aldrig kan skrivas ut exakt med siffror? → Irrationellt
 vetb-0075 [Oändligheten] Vad kallas kurvan som formar oändlighetstecknet ∞? → Lemniskata
 vetb-0187 [Oändligt många rum] Vilken matematiker hittade på ett fiktivt hotell med oändligt många rum för att illustrera oändligheten? → David Hilbert
+* vetd-0084 [Papper] Vilken sorts kemiska bindningar håller ihop fibrerna i ett pappersark? → Vätebindningar
+* vetd-0085 [Papper] Vilket ämne från veden gör att papper av mekanisk massa gulnar i ljus? → Lignin
 vetb-0073 [Pappersformat] Vilket tal anger förhållandet mellan längd och bredd på ett papper i A-format, som A4? → Roten ur 2
 vetb-0090 [Paradoxalt] Vilket djur tävlar Akilles mot i Zenons mest kända paradox? → En sköldpadda
 vetb-0188 [Paradoxalt] Vilken yrkesman förekommer i ett populärt exempel på Russells paradox? → En barberare
 vet-0077 [Partikeljakt] Vilken partikel meddelade forskare vid CERN den 4 juli 2012 att de sannolikt hade hittat? → Higgsbosonen
+* vetc-0008 [Partikeljakten] Vilket instrument, som gör laddade partiklars banor synliga, uppfann skotten C.T.R. Wilson? → Dimkammaren
+* vetc-0014 [Partikeljakten] Vilken typ av partikelaccelerator uppfann Ernest Lawrence, något som gav honom Nobelpriset 1939? → Cyklotronen
+* vetc-0017 [Partikeljakten] Vilket instrument för partikelfysik uppfann Donald Glaser år 1952? → Bubbelkammaren
 veta-0161 [Partikelzoo] Hur många olika typer, så kallade aromer, av kvarkar finns det? → Sex
 veta-0162 [Partikelzoo] Vilken kvark var den sista att observeras, vid Fermilab 1995? → Toppkvarken
 veta-0163 [Partikelzoo] Vilken kraftbärande partikel, vars namn kommer av engelskans ord för lim, binder ihop kvarkar? → Gluon
+* vetd-0137 [Penna och papper] Vad blandades med lim och vatten till det äldsta bläcket i Kina och Egypten? → Sot
 vetb-0098 [Perfekta tal] Vilket är det minsta perfekta talet, lika med summan av sina delare utom sig självt? → 6
 vetb-0032 [Periodiska systemet] Hur många grupper, lodräta kolumner, har periodiska systemet i standardversionen? → 18
 vetb-0033 [Periodiska systemet] Hur många perioder, vågräta rader, har det vanliga periodiska systemet? → 7
@@ -380,15 +743,29 @@ vetb-0035 [Periodiska systemet] Vad kallas grundämnena i periodiska systemets g
 vetb-0036 [Periodiska systemet] Vad kallas metallerna i grupp 1, som natrium och kalium? → Alkalimetaller
 vetb-0078 [Pi med decimaler] Vilken nederländsk matematiker ägnade större delen av sitt liv åt att räkna ut pi med 35 decimaler? → Ludolph van Ceulen
 vetb-0213 [Pi på bråkform] Vilket bråk används ofta som en enkel approximation av pi? → 22/7
+* vetd-0088 [Plastens värld] Hur upptäcktes plasten polyeten, både 1898 och 1933? → Av misstag
+* vetd-0089 [Plastens värld] Av vilken gas framställs plasten polyeten? → Eten
+* vetd-0092 [Plastens värld] Vilken brandfarlig plast användes förr i biograffilm och har även använts i pingisbollar? → Celluloid
+* vetd-0167 [Plastens värld] Av vilken råvara görs ofta PLA, en populär plast i 3D-skrivare? → Majsstärkelse
+* vetd-0168 [Plastens värld] Vad kännetecknar bioplast, till skillnad från vanlig plast? → Den görs av biologiska råvaror
+* vetd-0223 [Plastens värld] Vilket grundämne är silikon uppbyggt kring? → Kisel
 vetb-0166 [Platons kroppar] Hur många platonska kroppar finns det? → Fem
 vetb-0216 [Polyedrar] Vad blir antalet hörn minus kanter plus sidor för en konvex polyeder, enligt Eulers formel? → 2
+* vetd-0093 [Prassligt värre] Vilket naturligt ämne från växter är råvaran till cellofan? → Cellulosa
 vetb-0080 [Primtalsjakt] Vilket berömt påstående säger att varje jämnt tal från 4 och uppåt är summan av två primtal? → Goldbachs hypotes
 vetb-0081 [Primtalsjakt] Vem formulerade 1859 en berömd hypotes om zetafunktionens nollställen? → Bernhard Riemann
 vetb-0104 [Primtalsjakt] Vilken sorts tal hittar man med Eratosthenes såll? → Primtal
 vetb-0185 [Primtalsjakt] På vilken form skrivs ett Mersenneprimtal? → 2ⁿ − 1
+* vetc-0103 [Pris i fångenskap] Vad var Robert Bárány när han tilldelades Nobelpriset i fysiologi eller medicin 1914? → Rysk krigsfånge
+* vetc-0108 [Prisad medicin] Vilket vitamin stod i fokus för Albert Szent-Györgyis upptäckter, som gav honom Nobelpriset 1937? → C-vitamin
+* vetc-0121 [Prisad medicin] Vilka små molekyler upptäckte Victor Ambros och Gary Ruvkun, vilket gav Nobelpriset 2024? → Mikro-RNA
+* vetc-0216 [Prisad medicin] Vad upptäckte Hermann Joseph Muller att röntgenstrålning framkallar, vilket gav honom Nobelpriset 1946? → Mutationer
+* vetc-0061 [Proteinernas form] Strukturen hos vilka två proteiner kartlade Max Perutz och John Kendrew, vilket gav Nobelpriset 1962? → Hemoglobin och myoglobin
 veta-0232 [På grekiska] Från vilket grekiskt ord, som betyder arbete, kommer ordet energi? → Energeia
 veta-0117 [På latin] Vad betyder ordet candela, namnet på SI-enheten för ljusstyrka, på latin? → Vaxljus
 veta-0221 [På latin] Vad betyder latinets gravis, som gett namn åt gravitationen? → Tung
+* vetd-0233 [På nöjesfältet] Vilken enda råvara, utöver färg och smak, görs sockervadd av? → Socker
+* vetd-0141 [På röntgen] Varför är väggarna i röntgenrum ofta klädda med bly? → Bly stoppar röntgenstrålningen
 veta-0080 [Radioaktivitet] Vad kallas tiden det tar för hälften av ett radioaktivt ämne att sönderfalla? → Halveringstid
 veta-0201 [Radioaktivitet] Vilken SI-enhet används för radioaktivt sönderfall? → Becquerel
 veta-0239 [Radioaktivitet] Vilka är de vanligaste typerna av radioaktiv strålning? → Alfa, beta och gamma
@@ -399,10 +776,17 @@ veta-0082 [Relativitet] Vid vilket naturfenomen mätte Arthur Eddington 1919 hur
 veta-0166 [Relativitet] Inom vilken teori uppträder den så kallade tvillingparadoxen? → Speciella relativitetsteorin
 veta-0244 [Relativitet] Vad kallas det att en klocka i rörelse, sett av en annan observatör, går långsammare? → Tidsdilatation
 veta-0245 [Relativitet] Vad kallas minskningen i längd som uppstår när ett föremål rör sig med mycket hög hastighet? → Längdkontraktion
+* vetd-0126 [Rent och fint] Vad gör att aktivt kol är så bra på att fånga upp föroreningar i till exempel vatten? → Enorm yta i små porer
+* vetd-0127 [Rent och fint] Vilket av dessa material kan användas för att framställa aktivt kol? → Kokosnötskal
+* vetd-0049 [Rent vatten] Vilken metod, där vatten pressas genom ett halvgenomsläppligt membran, gör dricksvatten av havsvatten? → Omvänd osmos
+* vetd-0174 [Rent vatten] Vilka tre steg ingår i ett traditionellt avloppsreningsverk? → Mekanisk, biologisk och kemisk rening
+* vetd-0175 [Rent vatten] Vilka två metaller måste grundvatten ofta renas från innan det blir kranvatten? → Järn och mangan
+* vetd-0134 [Retroprylar] Vilket ämne används för att bleka gulnade datorer av ljus plast från 1980-talet? → Väteperoxid
 vetb-0124 [Revolutionens offer] Vilken fransk kemist avrättades med giljotin år 1794? → Antoine Lavoisier
 vetb-0130 [Ringen sluten] Vilken molekyls ringformade strukturformel ställde August Kekulé upp på 1860-talet? → Bensen
 vetb-0167 [Rollspelstärningen] Hur många liksidiga trianglar består en ikosaeders yta av? → 20
 vetb-0031 [Rostfritt?] Vilka två ämnen måste finnas för att järn ska rosta? → Vatten och syre
+* vetd-0139 [Rostigt värre] Varför skyddar inte rost järnet under mot att rosta vidare? → Rosten är porös
 veta-0051 [Rymdens tystnad] Genom vilket av följande kan ljud inte färdas? → Vakuum
 vetb-0168 [Rymdgeometri] Vilken form har sidoytorna på en regelbunden dodekaeder? → Femhörningar
 vetb-0244 [Rymdgeometri] Vad kallas en yta där alla punkter ligger på samma avstånd från en medelpunkt? → Sfär
@@ -413,44 +797,73 @@ veta-0198 [SI-prefix] Vad betyder SI-prefixet nano? → Miljarddel
 veta-0116 [SI-systemet] Vad färdas enligt definitionen exakt en meter på 1/299 792 458 sekund? → Ljuset i vakuum
 veta-0230 [SI-systemet] Vilken storhet har SI-enheten kilogram? → Massa
 vetb-0089 [Samma födelsedag] Hur många personer räcker det med för att chansen att två fyller år samma dag ska överstiga 50 %? → 23
-vetb-0154 [Samma ämne, ny form] Vad kallas olika former av samma grundämne, som diamant och grafit av kol? → Allotroper
+vetb-0154 [Samma ämne, ny form] Vad kallas olika former av samma grundämne, som diamant och grafit? → Allotroper
 vetb-0212 [Sannolikhet] Vad hade matematikern Thomas Bayes, känd för Bayes sats, för yrke vid sidan av matematiken? → Präst
 vetb-0153 [Separera mera] Vilken separationsmetod utnyttjar att vätskor har olika kokpunkter? → Destillation
 vet-0052 [Siffror och tal] Matematikpriset Abelpriset delas ut av kungen i vilket land? → Norge
 vet-0073 [Siffror och tal] Vilken matematiker blev 1889 professor i Stockholm som första kvinna i Europa i modern tid med en sådan tjänst? → Sofia Kovalevskaja
 vetb-0108 [Siffror till Europa] I vilket verk från 1202 införde Fibonacci de indisk-arabiska siffrorna i Europa? → Liber Abaci
+* vetd-0005 [Silverputs] Vilket material lägger man silver mot i ett hett sodabad för att få bort svärtan? → Aluminiumfolie
 vetb-0106 [Sista orden] Vilken matematiker ska ha utropat ”Rubba inte mina cirklar!” till en romersk soldat? → Arkimedes
+* vetc-0237 [Sista vilan] I vilken kyrka begravdes Charles Darwin, nära Isaac Newton? → Westminster Abbey
+* vetc-0238 [Sista vilan] På vilken begravningsplats i Stockholm vilar Alfred Nobel? → Norra begravningsplatsen
 vetb-0085 [Sju broar] I vilken stad låg de sju broar som Leonhard Euler 1736 visade att man inte kan promenera över en gång var? → Königsberg
 vetb-0217 [Självlysande] Vilket radioaktivt grundämne användes förr för att göra självlysande klockvisare? → Radium
 veta-0126 [Skrivbordsfysik] Vad visar skrivbordsleksaken Newtons vagga? → Att rörelsemängd och energi bevaras
+* vetc-0100 [Skämtsamt pris] Vad heter parodin på Nobelpriset som premierar rolig forskning? → Ig Nobelpriset
+* vetc-0165 [Skärmens ursprung] Vad konstruerade Ferdinand Braun 1897, i tyskspråkiga länder kallat ”Braunska rör”? → Katodstrålerör
+* vetc-0106 [Smittans vägar] Genom vilka djur visade Charles Nicolle att fläcktyfus överförs till människan? → Klädlöss
+* vetd-0043 [Smältande is] Hur mycket energi krävs för att smälta 1 kg is som håller 0 °C till vatten? → 334 kJ
 vetb-0022 [Smälter i handen] Vilken metall smälter om man håller den i handen en stund? → Gallium
+* vetc-0068 [Små ljuskällor] För upptäckt och syntes av vad fick Bawendi, Brus och Ekimov Nobelpriset i kemi 2023? → Kvantprickar
+* vetc-0072 [Små maskiner] Vad designade och byggde Feringa, Stoddart och Sauvage enligt motiveringen till Nobelpriset i kemi 2016? → Molekylära maskiner
 vet-0044 [Små mått] Hur lång är längdenheten ångström, som är uppkallad efter en svensk fysiker? → 0,1 nanometer
 vetb-0147 [Snabbare reaktioner] Vad kallas ett ämne som påskyndar en kemisk reaktion utan att själv förbrukas? → Katalysator
+* vetc-0065 [Snabbare än blixten] Med vilken teknik studerade Ahmed Zewail kemiska reaktioner, vilket gav honom Nobelpriset i kemi 1999? → Femtosekundspektroskopi
 veta-0050 [Snabbare än ljudet] Vilket mått anger kvoten mellan ett föremåls hastighet och ljudets hastighet? → Machtal
 veta-0203 [Snabbare än ljudet] Vad sägs ett flygplan passera när det accelererar till över ljudets hastighet? → Ljudvallen
 veta-0128 [Snurrigt] Vilken bevarandeprincip demonstrerar ett gyroskop? → Rörelsemängdsmomentets bevarande
 vetb-0095 [Snöflingan] Vilken svensk matematiker beskrev 1904 en av de första fraktalerna, ”snöflingekurvan”? → Helge von Koch
+* vetd-0080 [Sol och skydd] Vad anger solskyddsfaktorn på en solkräm? → Hur många gånger längre man kan vara i solen
+* vetd-0081 [Sol och skydd] Vilken typ av strålning från solen absorberas nästan helt av atmosfären? → UVC
 veta-0151 [Sovjetisk fysiker] Vilket Nobelpris fick den sovjetiske fysikern Andrej Sacharov 1975? → Fredspriset
 vetb-0007 [Spanskt silver] Vilken ädelmetall har fått sitt namn av ett spanskt ord som betyder ”litet silver”? → Platina
+* vetd-0054 [Spegel, spegel] Vad vänder en spegel egentligen, enligt fysiken? → Fram och bak
+* vetd-0055 [Spegel, spegel] Med vilken metall började man på 1800-talet belägga speglar genom kemisk utfällning? → Silver
 veta-0178 [Speglar] Vilken sorts spegel förstorar bilden och används till exempel som sminkspegel? → Konkav spegel
 veta-0205 [Speglar] Vad kallas det när en våg, till exempel ljus, studsar tillbaka från en yta? → Reflexion
-vetb-0119 [Spelteori] Vem räknas tillsammans med Oskar Morgenstern som en ledande teoretiker bakom spelteorin? → John von Neumann
+* vetc-0095 [Spektralanalys] Vilket grundämne upptäckte Bunsen och Kirchhoff med spektralanalys år 1860? → Cesium
+* vetc-0201 [Spektralanalys] Vilket ljusfenomens spektrum var Anders Ångström 1867 först med att undersöka? → Norrskenet
+vetb-0119 [Spelteori] Vem räknas tillsammans med Oskar Morgenstern som författare till Theory of Games and Economic Behavior? → John von Neumann
 vetb-0208 [Spelteori] Inom vilken gren av matematiken är fångarnas dilemma ett känt exempel? → Spelteori
 vetb-0139 [Sprängstoff] Vilken italiensk kemist upptäckte nitroglycerinet? → Ascanio Sobrero
 vetb-0196 [Sprängämnen] Vilket ämne förkortas TNT? → Trinitrotoluen
+* vetc-0032 [Spökpartiklar] Vad visade upptäckten av neutrinooscillationer, som gav Nobelpriset i fysik 2015? → Att neutriner har massa
+* vetd-0122 [Stadsluft] Vilken gas skyddar oss högt uppe i atmosfären men är skadlig för växter och djur nära marken? → Ozon
+* vetd-0169 [Stadsluft] Under vilken årstid uppstår främst industriell smog? → Vintern
+* vetd-0170 [Stadsluft] I vilken stad var läkaren som anses ha myntat ordet smog bosatt? → London
+* vetd-0102 [Starka fibrer] Vilken nackdel har kolfiber jämfört med glasfiber? → Den tål slag sämre
 vetb-0203 [Starka magneter] Vilken sällsynt jordartsmetall används med järn och bor i mycket starka permanentmagneter? → Neodym
 vetb-0051 [Starka syror] Vilken syra har den kemiska formeln H2SO4? → Svavelsyra
 vetb-0180 [Statistik] Vad kallas det värde som förekommer flest gånger i ett statistiskt material? → Typvärde
 vetb-0181 [Statistik] Vilken sannolikhetsfördelning påminner om en klocka till formen? → Normalfördelningen
 vetb-0053 [Stickande lukt] Vilken gas, med en lukt som av gammal urin, har formeln NH3? → Ammoniak
+* vetc-0020 [Stjärnornas eld] Vad handlade Hans Bethes teori om, som gav honom Nobelpriset i fysik 1967? → Energiproduktionen i stjärnor
 vet-0049 [Stjärnskådare] Vad visade den danske astronomen Ole Rømer år 1676? → Att ljuset har en ändlig hastighet
+* vetc-0043 [Stockholm i december] I vilken byggnad delas Nobelprisen i fysik, kemi och medicin ut i Stockholm? → Konserthuset
+* vetc-0206 [Stockholm i december] I vilken byggnad delades de allra första Nobelprisen ut år 1901? → Kungliga Musikaliska Akademien
 vetb-0228 [Stockholmsgeometri] Vilken geometrisk form har fontänen vid Sergels torg i Stockholm? → En superellips
 veta-0168 [Stora experiment] Nära vilken stad ligger partikelacceleratorn LHC? → Genève
 veta-0169 [Stora experiment] Vilket år grundades den europeiska kärnforskningsorganisationen CERN? → 1954
 veta-0170 [Stora experiment] Var ligger neutrinoteleskopet IceCube? → I Antarktis
 vetb-0068 [Stora tal] Hur många nollor följer efter ettan i talet googol? → 100
 vetb-0243 [Stora tal] Hur många nollor har talet en miljard? → 9
-vet-0102 [Strålande fynd] Vem fick det allra första Nobelpriset i fysik, år 1901? → Wilhelm Röntgen
+* vetd-0173 [Strålande] Vad händer med ljudet från en geigermätare när strålningen blir starkare? → Knäppandet blir tätare
+* vetc-0138 [Strålande enheter] Vad mäts i SI-enheten gray? → Absorberad dos
+vet-0102 [Strålande fynd] Vem fick det allra första Nobelpriset i fysik? → Wilhelm Röntgen
+* vetc-0011 [Strålande fynd] För upptäckten av vad fick österrikaren Victor Hess Nobelpriset i fysik 1936? → Kosmisk strålning
+* vetc-0155 [Strålande fynd] Vilka salter undersöktes när radioaktiviteten av en slump upptäcktes år 1896? → Uransalter
+* vetc-0233 [Strålande fynd] Vilket år upptäcktes röntgenstrålningen? → 1895
 veta-0077 [Strålning] Vilken typ av strålning stoppas redan av ett papper? → Alfastrålning
 veta-0078 [Strålning] Alfapartiklar är atomkärnor av vilket grundämne? → Helium
 veta-0079 [Strålning] Vem upptäckte gammastrålningen år 1900 när han studerade uran? → Paul Villard
@@ -458,6 +871,7 @@ veta-0088 [Strålning] Vilken enhet för stråldos är uppkallad efter en svensk
 veta-0089 [Strålning] Vad mäter en geigermätare? → Radioaktivitet
 vrl-0109 [Strålning] Vilken fransk fysiker upptäckte radioaktiviteten, som makarna Curie sedan forskade om? → Henri Becquerel
 vetb-0218 [Strålning inombords] Vilket grundämnes radioaktiva isotop är den största källan till strålning inne i människokroppen? → Kalium
+* vetc-0164 [Strålningsmätare] Vem utvecklade geigermätaren tillsammans med Hans Geiger? → Walther Müller
 vetb-0067 [Ström genom vatten] Vilka två gaser bildas när vatten spjälkas med elektrolys? → Vätgas och syrgas
 veta-0158 [Strömkretsar] Vad beskriver de två lagar som Gustav Kirchhoff formulerade 1847? → Elektriska nät
 veta-0227 [Strömkretsar] Vilken koppling gör att de andra lamporna fortsätter lysa när en av dem går sönder? → Parallellkoppling
@@ -471,11 +885,19 @@ veta-0240 [Strömmen går] Vad kallas det när strömmen tar en oavsiktlig genv�
 vetb-0193 [Städernas ämnen] Vilket grundämne har fått sitt namn efter det forntida namnet på Paris? → Lutetium
 vetb-0194 [Städernas ämnen] Grundämnet strontium har fått sitt namn efter en by i vilket land? → Skottland
 vetb-0263 [Substansmängd] Vilken SI-enhet används för substansmängd? → Mol
+* vetd-0070 [Sura sjöar] Vad strör man ut över försurade sjöar för att återställa deras pH-värde? → Kalk
 vetb-0143 [Surt eller basiskt] Vad kallas lösningar med lågt pH-värde? → Sura
 veta-0099 [Svarta hål] Vilken fysiker förutsade teoretiskt att svarta hål avger strålning? → Stephen Hawking
+* vetc-0197 [Svensk fysik] Vilken svensk fysiker vidareutvecklade 1926 idén om en femte dimension? → Oskar Klein
+* vetd-0019 [Svensk färgforskning] Hur många elementarfärger utgår det svenska färgsystemet NCS från? → Sex
+* vetc-0049 [Svensk kemi] Vilket svenskt företag lyckades 1953 som första med säkerhet framställa syntetiska diamanter? → ASEA
+* vetc-0069 [Svensk kemi] Vilken svensk kemist upptäckte grundämnet tantal år 1802? → Anders Gustaf Ekeberg
+* vetc-0152 [Svensk kemi] Vilken svensk kemist har fått epitetet ”den svenska kemins fader”? → Jöns Jacob Berzelius
+* vetc-0185 [Svensk kemi] I vilken stad drev kemisten Carl Wilhelm Scheele apotek? → Köping
 veta-0171 [Svensk storforskning] I vilken stad byggs neutronforskningsanläggningen European Spallation Source? → Lund
 vetb-0097 [Svensk tidskrift] Vilken svensk matematiker grundade omkring 1882 tidskriften Acta Mathematica? → Gösta Mittag-Leffler
 vetb-0135 [Svensk upptäckt] Vilken svensk kemist upptäckte klorgasen år 1774? → Carl Wilhelm Scheele
+* vetc-0230 [Svensk vetenskap] Vilken stiftelse är läkaren och folkbildaren Hans Rosling känd för att ha arbetat med? → Gapminder
 vet-0015 [Svenska forskare] Vilken svensk har gett namn åt temperaturskalan där vatten fryser vid 0 grader? → Anders Celsius
 vet-0019 [Svenska forskare] Vem lade grunden till systemet där varje art får ett tvådelat latinskt namn? → Carl von Linné
 veta-0093 [Svenska fysiker] Vid vilket universitet leder nobelpristagaren Anne L'Huillier en attofysikgrupp? → Lunds universitet
@@ -484,16 +906,22 @@ veta-0095 [Svenska fysiker] Vilken svensk nobelpristagare i fysik var far till e
 veta-0096 [Svenska fysiker] Vad hände Gustaf Dalén samma år som han fick Nobelpriset i fysik 1912? → Han miste synen
 veta-0097 [Svenska fysiker] Vilken svensk fysiker i Lund har gett namn åt en formel för atomers spektrallinjer? → Janne Rydberg
 veta-0110 [Svenska fysiker] I vilken svensk stad utsågs Uddmanska huset till historisk plats för Lise Meitners roll i upptäckten av kärnklyvningen? → Kungälv
+* vetd-0013 [Svenska klassiker] Vilken alkohol utgör huvuddelen av den rosa tekniska spriten T-Röd? → Etanol
 vetb-0093 [Svenska matematiker] Vilken svensk matematiker fick Fieldsmedaljen år 1962? → Lars Hörmander
 vetb-0123 [Svenska matematiker] Vilken svensk matematiker tilldelades Abelpriset år 2006? → Lennart Carleson
 vetb-0231 [Svenska matematiker] Vilken svensk var en av förgrundsfigurerna inom statistikteorin under 1900-talet? → Harald Cramér
 vet-0160 [Svenska pionjärer] Vad kallade Carl von Linné sina främsta elever, av vilka många reste ut i världen? → Apostlar
+* vetc-0071 [Svenska pristagare] För studier av vad fick svensken Tomas Lindahl Nobelpriset i kemi 2015? → DNA-reparation
+* vetc-0119 [Svenska pristagare] Vilka ämnen gällde upptäckterna som gav två svenskar och britten John Vane Nobelpriset i medicin 1982? → Prostaglandiner
+* vetc-0224 [Svenska pristagare] Vad studerade Hans von Euler-Chelpin, enligt motiveringen till hans Nobelpris i kemi 1929? → Jäsning av socker
+* vetc-0240 [Svenska pristagare] Vilken svensk biokemist fick Nobelpriset i fysiologi eller medicin 1955? → Hugo Theorell
 vetb-0040 [Svenska rötter] Vilket var nobelpristagaren Glenn T. Seaborgs första språk i föräldrahemmet? → Svenska
+* vetd-0079 [Svenska skafferiet] Hur stark är ättiksprit, den vanliga ättikan i svenska kök? → 12 procent
 vetb-0184 [Svenska talnamn] Hur många nollor har talet en biljon på svenska? → 12
 vetb-0009 [Svenska upptäckter] Vilken svensk kemist fastställde 1751 att nickel är ett eget grundämne? → Axel Fredrik Cronstedt
 vetb-0010 [Svenska upptäckter] Vilken svensk kemist isolerade kobolt på 1730-talet? → Georg Brandt
 vetb-0011 [Svenska upptäckter] Vilket grundämne upptäckte Johan August Arfwedson år 1817? → Litium
-vetb-0199 [Svenska upptäckter] Vilken svensk kemist upptäckte grundämnena holmium och tulium? → Per Teodor Cleve
+vetb-0199 [Svenska upptäckter] Vilken svensk kemist upptäckte grundämnet tulium? → Per Teodor Cleve
 vetb-0200 [Svenska upptäckter] Vilken svensk kemist och bergsman framställde mangan genom att reducera brunsten med kol? → Johan Gottlieb Gahn
 veta-0019 [Svängningar] Vad beror en enkel pendels svängningstid på vid små utslag, förutom tyngdaccelerationen? → Trådens längd
 veta-0053 [Svängningar] Vad kallas det när ett system svänger med kraftigt ökande amplitud nära sin egenfrekvens? → Resonans
@@ -501,8 +929,14 @@ veta-0142 [Svävande djur] Vilket djur fick fysikern Andre Geim att sväva med m
 veta-0149 [Symmetrier] Vad motsvarar varje kontinuerlig symmetri enligt Noethers sats? → En bevarad storhet
 vetb-0150 [Syra möter bas] Vad bildas när en syra och en bas neutraliserar varandra? → Vatten och ett salt
 vetb-0052 [Syrlig fråga] Vilken är den enklaste karboxylsyran, även kallad metansyra? → Myrsyra
+* vetd-0184 [Syrligt] Hos vilken frukt är vinsyra särskilt vanlig? → Vindruvor
+* vetd-0185 [Syrligt] Vad omvandlas vinets skarpa äppelsyra till vid malolaktisk jäsning? → Mjölksyra
+* vetd-0186 [Syrligt] Vilken svensk kemist upptäckte mjölksyran 1780? → Carl Wilhelm Scheele
+* vetd-0187 [Syrligt] Vad motverkar konserveringsmedlet sorbinsyra, E 200, i ost och bröd? → Mögel och jäst
 vet-0090 [Syror och baser] Vilket pH-värde har en neutral lösning vid 25 °C? → 7
 vetb-0131 [Säkrare gruvor] Vad uppfann Humphry Davy år 1815 för att gruvarbetare skulle kunna arbeta tryggare? → En säkerhetslampa
+* vetd-0105 [Söta smaker] Ur vilken råvara från barrträd kan man framställa smakämnet vanillin? → Lignin
+* vetd-0125 [Söta smaker] Ungefär hur många gånger sötare än socker är sötningsmedlet aspartam? → Cirka 200
 vetb-0057 [Sött värre] Vilka två sockerarter är vanligt strösocker, sackaros, uppbyggt av? → Glukos och fruktos
 vet-0025 [Talens värld] Vilket är det minsta primtalet? → 2
 vet-0149 [Talens värld] Vilket värde avrundas talet pi ofta till i vardagen? → 3,14
@@ -518,8 +952,13 @@ veta-0033 [Termodynamik] Vilken storhet, betecknad S, mäter hur mycket värmeen
 veta-0034 [Termodynamik] Vilken fransk fysiker anses ha lagt grunden till termodynamiken med sin teori om värmemaskiner? → Sadi Carnot
 sam-0101 [Termometern] Vid hur många grader Fahrenheit fryser vatten? → 32
 veta-0137 [Termostaten] Varför böjer sig en bimetall när den värms upp? → Ena metallen utvidgar sig mer än den andra
+* vetd-0250 [Tiden rinner] Vad har man ibland fyllt timglas med i stället för sand? → Pulveriserade äggskal
+* vetd-0035 [Till sjöss] Vilken typ av vågor använder ett ekolod på en båt för att mäta djupet? → Ultraljud
+* vetd-0110 [Torrt och kallt] Vad händer med isen i maten när den frystorkas? → Den blir ånga utan att först smälta
 vetb-0115 [Tragiskt slut] Hur dog den unge franske matematikern Évariste Galois år 1832? → I en duell
 vetb-0088 [Tre dörrar] Hur stor chans att vinna har den som byter dörr i Monty Hall-problemet? → 2/3
+* vetd-0114 [Tredimensionellt] Vad uppfann den ungerske fysikern Dennis Gabor 1947, vilket gav honom Nobelpriset 1971? → Holografin
+* vetd-0115 [Tredimensionellt] Vilken uppfinning från 1960 gjorde att hologrammen fick sitt genomslag? → Lasern
 vetb-0174 [Trianglar] Vad kallas en triangel där alla tre sidor är lika långa? → Liksidig
 veta-0009 [Tryck och flytkraft] Enligt Arkimedes princip är lyftkraften på ett föremål i en vätska lika stor som vad? → Tyngden av den undanträngda vätskan
 veta-0024 [Tryck och flytkraft] Vilken princip om tryck i vätskor har viktiga tillämpningar inom hydrauliken? → Pascals princip
@@ -529,15 +968,25 @@ veta-0237 [Tungt och lätt] Vad kallas storheten massa delad med volym? → Dens
 vetb-0023 [Tungt värre] Vilket naturligt grundämne har den högsta densiteten? → Osmium
 vetb-0044 [Tungt väte] Vad kallas den väteisotop vars kärna har en proton och en neutron? → Deuterium
 vetb-0224 [Tvättstugan] Vad består tvål främst av? → Natriumsalter av fettsyror
+* vetd-0016 [Tvättstugan] Vilket blekande ämne frigörs när natriumperkarbonat i tvättmedel löses i vatten? → Väteperoxid
+* vetd-0021 [Tvättstugan] Vilken del av solljuset utnyttjar optiska vitmedel för att få tvätt att se renare ut? → Ultraviolett ljus
+* vetd-0111 [Tvättstugan] Vad gör tensiderna i tvätt- och diskmedel med vattnet? → Sänker ytspänningen
 vetb-0127 [Två nobelpris] Vilken amerikansk kemist och fredsaktivist fick Nobelpriset i kemi 1954 för sitt arbete med kemiska bindningar? → Linus Pauling
+* vetd-0006 [Tvål och såpa] Vilken lut används när man kokar såpa i stället för vanlig tvål? → Kalilut
+* vetd-0007 [Tvål och såpa] Vilket ämne bildas vid sidan av tvål när fett kokas med lut? → Glycerol
 vetb-0039 [Tyngst av alla] Vilket grundämne har atomnummer 118? → Oganesson
 vetb-0065 [Tyst fara] Vilken giftig gas med formeln CO är både färg- och luktlös? → Kolmonoxid
 vetb-0077 [Tårta på tal] Vilket datum firas pi-dagen? → 14 mars
 veta-0138 [Udda enheter] Vilken enhet för tvärsnitt inom kärnfysiken har fått namn efter det engelska ordet för ladugård? → Barn
+* vetd-0001 [Under diskbänken] Vilket ämne är hushållsblekmedel av typen Klorin en vattenlösning av? → Natriumhypoklorit
+* vetd-0003 [Under diskbänken] Vilket starkt basiskt ämne används ofta i propplösare för avlopp? → Natriumhydroxid
 veta-0139 [Under tryck] Vilken tryckenhet används främst för att ange blodtryck? → mmHg
 veta-0140 [Under tryck] Vad motsvarar trycket en bar ungefär? → Lufttrycket vid havsytan
 veta-0200 [Under tryck] Vad händer med lufttrycket ju högre upp över jordytan man kommer? → Det minskar
 vetb-0189 [Upp, upp och iväg] Vilken ädelgas används ofta för att fylla ballonger som ska sväva? → Helium
+* vetc-0055 [Uppfinnande kemister] Vad uppfann Irving Langmuir, som fick Nobelpriset i kemi 1932 för sitt arbete inom ytkemin? → Den gasfyllda glödlampan
+* vetc-0239 [Uppkallat efter] Vilket grundämne är uppkallat efter fysikern Ernest Rutherford? → Rutherfordium
+* vetc-0241 [Uppkallat efter] Vilket grundämne är uppkallat efter Niels Bohr? → Bohrium
 vetb-0137 [Uppsalakemi] Vilken apparat gav The Svedberg Nobelpriset i kemi 1926? → Ultracentrifugen
 vetb-0138 [Uppsalakemi] Vilken metod att separera molekyler med hjälp av ett elektriskt fält är Arne Tiselius känd för? → Elektrofores
 vetb-0055 [Ur kärret] Vilken gas kallas även sumpgas, eftersom den bildas i syrefattiga kärr? → Metan
@@ -556,7 +1005,22 @@ vrl-0105 [Ur matteboken] Vem presenterade 1994 det första giltiga beviset för 
 vrl-0106 [Ur matteboken] Vilken tysk matematiker delar äran med Isaac Newton för infinitesimalkalkylen? → Gottfried Wilhelm Leibniz
 vrl-0111 [Ur matteboken] Vilken grekisk matematiker visade att det finns oändligt många primtal? → Euklides
 vrl-0112 [Ur matteboken] I vilket land uppfanns det siffersystem som vi kallar arabiska siffror? → Indien
+* vetc-0217 [Utan Nobelpris] Vilka två uppfinnare nämndes 1915 som tänkbara mottagare av Nobelpriset i fysik men fick det aldrig? → Edison och Tesla
+* vetc-0195 [Utdöda djur] Vilken teori använde Georges Cuvier för att förklara att djurarter hade gått under? → Katastrofteori
+* vetd-0145 [Ute på camping] Varför fungerar ren butangas dåligt i campingkök på vintern? → Den förblir flytande under noll grader
+* vetd-0205 [Ute på mossen] Varför har torv i mossar inte förmultnat helt? → Det är brist på syre
+* vetc-0176 [Vaccinets historia] Mot vilken sjukdom tog Max Theiler fram ett vaccin, vilket gav honom Nobelpriset 1951? → Gula febern
 vetb-0186 [Vackraste formeln] Vilken ekvation brukar kallas Eulers identitet? → e^(iπ) + 1 = 0
+* vetd-0156 [Vad betyder namnet?] Vad betyder pigmentnamnet ultramarin? → Bortom havet
+* vetd-0157 [Vad betyder namnet?] Vilket halogenämne har fått sitt namn efter det grekiska ordet för violett? → Jod
+* vetd-0158 [Vad betyder namnet?] Vad betyder det grekiska ord som gett grundämnet brom dess namn? → Stank
+* vetd-0159 [Vad betyder namnet?] Vad betyder det grekiska ord som gett ädelgasen krypton dess namn? → Gömd
+* vetd-0160 [Vad betyder namnet?] Vilken färg syftar det grekiska namnet på grundämnet klor på? → Gulgrön
+* vetd-0212 [Vad betyder namnet?] Vad betyder de två ord som bildar namnet petroleum? → Klippa och olja
+* vetc-0053 [Vad mäter den?] Vilket instrument konstruerade Francis Aston, nobelpristagare i kemi 1922? → Masspektrografen
+* vetc-0097 [Vad mäter den?] Vad mäter en galvanometer? → Små elektriska strömmar
+* vetc-0143 [Vad mäter den?] Vad bestämmer man med en fotometer? → Ljusintensitet
+* vetc-0187 [Vad mäter den?] Vilket mekaniskt räkneredskap var vanligt innan miniräknare fanns? → Räknesticka
 veta-0016 [Vardagsfysik] Vad kallas kraften som motverkar rörelsen mellan två ytor som ligger mot varandra? → Friktion
 veta-0021 [Vardagsfysik] Ungefär hur mycket väger en kubikmeter vatten? → 1 000 kg
 veta-0030 [Vardagsfysik] Vad kallas den kalla luftström som sjunker från ett kallt fönster ner mot golvet? → Kallras
@@ -569,27 +1033,62 @@ vet-0035 [Varmt och kallt] Vid hur många grader Celsius kokar vatten vid normal
 veta-0025 [Varmt och kallt] Utifrån vilken naturkonstant definieras temperaturenheten kelvin? → Boltzmanns konstant
 veta-0029 [Varmt och kallt] Vad kallas värmeöverföring som sker genom att en vätska eller gas strömmar? → Konvektion
 veta-0136 [Varmt och kallt] Vad kallas det när en kropp ökar i storlek för att dess temperatur stiger? → Värmeutvidgning
+* vetd-0237 [Vatten överallt] Varför blir utsidan av ett glas med iskall dryck blöt en varm dag? → Vattenånga i luften kondenserar
+* vetd-0238 [Vatten överallt] Vad är frost på en bilruta gjord av? → Frusen luftfuktighet
 veta-0122 [Vattenytan] Vad kallas krafterna mellan molekyler vid gränsytan mellan en vätska och luft? → Ytspänning
 vet-0115 [Vattnets gåtor] Vid ungefär vilken temperatur har vatten sin högsta densitet? → 4 °C
+* vetd-0042 [Vattnets gåtor] Vad kallas det när vatten som fryser spränger sin behållare, till exempel ett vattenrör? → Frostsprängning
+* vetd-0044 [Vattnets gåtor] Vilket ämne kallas ofta ”det universella lösningsmedlet”? → Vatten
+* vetd-0045 [Vattnets gåtor] Ungefär hur stor är vinkeln mellan de två väteatomerna i en vattenmolekyl? → 104,5°
+* vetd-0046 [Vattnets gåtor] Vad kallas en molekyl som vatten, där ena änden är svagt negativt laddad och den andra svagt positivt? → Polär
+* vetd-0047 [Vattnets gåtor] Vad kallas det när vatten fortfarande är flytande fast temperaturen är under fryspunkten? → Underkylning
+* vetd-0048 [Vattnets gåtor] Ungefär hur mycket mer väger tungt vatten än vanligt vatten? → Cirka 10 procent
 vetb-0121 [Vem känner vem] Efter vilken ungersk matematiker är ett tal uppkallat som anger hur ”långt” en forskare är från honom? → Paul Erdős
+* vetc-0124 [Vetenskap mot kyrkan] Vilken bok gav Galileo Galilei ut år 1632? → Dialog om de två världssystemen
 vrl-0150 [Vetenskapens giganter] Vilken naturforskare kom 1838 fram till teorin om det naturliga urvalet? → Charles Darwin
+* vetc-0227 [Vetenskapens tidskrifter] Vilken brittisk vetenskaplig veckotidskrift började ges ut 1869? → Nature
+* vetc-0228 [Vetenskapens tidskrifter] Vilken amerikansk tidskrift har getts ut av American Association for the Advancement of Science sedan 1880? → Science
 vetb-0163 [Vinkelmått] Vilken vinkel motsvarar en radian? → Där cirkelbågen och radien är lika långa
 vetb-0173 [Vinklar] Vad kallas en vinkel som är större än 90 grader men mindre än 180 grader? → Trubbig
 vetb-0241 [Vinklar] Hur många grader är en rät vinkel? → 90
 vetb-0262 [Vinklar] Vad kallas en vinkel som är exakt 180 grader? → Rak vinkel
+* vetd-0051 [Vinterväglag] Vad gör salt med vattnets fryspunkt? → Sänker den
+* vetd-0235 [Vinterväglag] Vid ungefär vilken temperatur slutar vanligt vägsalt att vara effektivt? → −6 till −10 °C
+* vetd-0236 [Vinterväglag] Varför är blixthalka så svår att upptäcka? → Isen är genomskinlig
+* vetc-0118 [Virusjakt] Vilket virus upptäckte Luc Montagnier och Françoise Barré-Sinoussi? → HIV
+* vetc-0120 [Virusjakt] Vad visade Peyton Rous att vissa virus kan orsaka? → Cancer
+* vetc-0122 [Virusjakt] Vilket virus forskade Harvey Alter om, något som gav honom Nobelpriset 2020? → Hepatit C-viruset
+* vetc-0162 [Virusjakt] Vilket virus räknas som det första som upptäcktes? → Tobaksmosaikvirus
+* vetc-0177 [Virusjakt] Vilket virus upptäckte tysken Harald zur Hausen, något som gav honom Nobelpriset 2008? → HPV
+* vetc-0247 [Virusjakt] Vilket virus forskade Baruch Blumberg om, något som gav honom Nobelpriset 1976? → Hepatit B-viruset
+* vetd-0052 [Väder och vatten] Vad kallas den temperatur där luftens vattenånga börjar kondensera på kalla ytor? → Daggpunkt
+* vetd-0053 [Värme] Vilket material isolerar mot elektricitet men leder ändå värme bättre än koppar? → Diamant
+* vetd-0199 [Värme] Vilken form av värmeöverföring fungerar även genom tomma rymden? → Strålning
+* vetd-0200 [Värme] Vilken sorts strålning gör en värmekamera om till en bild? → Infraröd
 vetb-0148 [Värme ut] Vad kallas en kemisk reaktion där värme avges? → Exoterm
-veta-0154 [Värmens gåta] Vem introducerade begreppet entropi år 1865? → Rudolf Clausius
+veta-0154 [Värmens gåta] Vem introducerade år 1865 ett nytt begrepp inom termodynamiken som beskriver oordning? → Rudolf Clausius
 veta-0155 [Värmens gåta] Vad iakttog greve Rumford när han drog slutsatsen att värme är en form av arbete? → Kanonborrning
 veta-0208 [Värmestrålning] Vad kallas ett idealt objekt som absorberar all elektromagnetisk strålning som träffar det? → Svartkropp
+* vetc-0167 [Vätebomben] Vilken ungerskfödd fysiker är i USA känd som ”vätebombens fader”? → Edward Teller
 veta-0047 [Vågor] Vem formulerade principen att varje punkt på en vågfront är källan till en ny våg? → Christiaan Huygens
 veta-0183 [Vågor] Vad kallas en våg där mediet svänger i vågens utbredningsriktning, som en ljudvåg? → Longitudinell våg
 veta-0215 [Vågor] Vad kallas avståndet mellan ett ytterläge och nolläget i en svängningsrörelse? → Amplitud
 veta-0217 [Vågor] Vad kallas en våg som bildas av två vågor i motsatta riktningar och som ser ut att stå still? → Stående våg
+* vetc-0081 [Vågor i luften] Vems teori om ljuset bekräftade Heinrich Hertz genom experiment år 1886? → James Clerk Maxwell
 vet-0056 [Våra förfäder] Vilken utdöd människoarts arvsmassa är nobelpristagaren Svante Pääbo mest känd för att ha kartlagt? → Neandertalmänniskans
 vetb-0142 [pH-skalan] Vilken dansk kemist införde pH-skalan år 1909? → S.P.L. Sørensen
 vetb-0191 [Ädelgasjägaren] Vilken brittisk kemist upptäckte tillsammans med Morris Travers neon, krypton och xenon? → William Ramsay
 vetb-0222 [Ädelstenar] Vilket grundämne ger rubinen dess röda färg? → Krom
 vetb-0236 [Ädelt] Vilken av dessa metaller räknas som en ädelmetall? → Platina
+* vetd-0090 [Ädelt värre] Vilken metall kan ge vitguld en svagt gul ton, men används inte längre i svenskt vitguld? → Nickel
+* vetd-0091 [Ädelt värre] Vilken dyr ädelmetall skulle vitguld ersätta i smycken när det utvecklades på 1920-talet? → Platina
+* vetd-0248 [Ädelt värre] Hur stor del rent guld innehåller ett smycke av 18 karat? → 75 procent
+* vetc-0107 [Ärftlighetens historia] För upptäckten av vad, och deras placering i cellen, fick Thomas Hunt Morgan Nobelpriset 1933? → Gener
+* vetc-0131 [Ärftlighetens historia] Vilket centralt begrepp inom ärftlighetsläran infördes av dansken Wilhelm Johannsen? → Gen
+* vetc-0158 [Ärftlighetens historia] I vilken stad låg klostret där Gregor Mendel levde och gjorde sina försök? → Brno
 veta-0062 [Åskväder] Vad lät Benjamin Franklin enligt berättelsen flyga under ett åskväder 1752? → En drake
 veta-0177 [Åskväder] Ungefär hur varm blir luften längs en blixts urladdningsbana? → Cirka 30 000 °C
 veta-0251 [Åskväder] Man räknar sekunderna mellan blixt och dunder. Med vilket tal delar man för att få avståndet i kilometer? → 3
+* vetd-0083 [Återvinning] Hur stor del av energin går åt när aluminium görs av skrot, jämfört med ur bauxit? → Cirka 5 procent
+* vetc-0027 [Över våra huvuden] Vilket skikt i atmosfären fick britten Edward Appleton Nobelpriset i fysik 1947 för att ha utforskat? → Jonosfären
+* vetc-0050 [Överraskande pris] I vilket ämne fick Ernest Rutherford sitt Nobelpris år 1908? → Kemi

@@ -1,0 +1,250 @@
+litc-0001 [Eddans dikter] Vilken gud är det som talar i eddadikten Hávamál? | 0) Heimdall / 1) Tor / 2) Oden / 3) Loke
+litc-0002 [Snorres Edda] Som en handbok i vilken konst skrev Snorre Sturlasson sin Edda? | 0) Läkekonsten / 1) Runristningen / 2) Sjömanskapet / 3) Skaldekonsten
+litc-0003 [Sagornas tid] Mot vilket lands kung hade Snorre Sturlasson stött ett uppror när han dödades 1241? | 0) Sveriges / 1) Norges / 2) Englands / 3) Danmarks
+litc-0004 [Kungasagor] Vad betyder orden Kringla heimsins, som gett Snorres Heimskringla dess namn? | 0) Världens krets / 1) Hemmets ring / 2) Kungarnas bok / 3) Himlens hjul
+litc-0005 [Prinsen av Danmark] Vilket av Shakespeares dramer bygger på en berättelse i Saxo Grammaticus Gesta Danorum? | 0) Kung Lear / 1) Macbeth / 2) Stormen / 3) Hamlet
+litc-0006 [Hjältedikter] I vilket land ligger kungahallen Heorot i det fornengelska kvädet Beowulf? | 0) England / 1) Irland / 2) Danmark / 3) Norge
+litc-0007 [Isländska sagor] Vilken norsk kung har skalden Egil Skallagrimsson en personlig fejd med i sin saga? | 0) Olav den helige / 1) Erik Blodyx / 2) Magnus Barfot / 3) Harald Hårdråde
+litc-0008 [Isländska sagor] Vad heter gengångaren som Grette Asmundsson besegrar i sin saga? | 0) Ymer / 1) Fafner / 2) Grendel / 3) Glam
+litc-0009 [Isländska sagor] Hur går det för Njál och hans familj mot slutet av Njáls saga? | 0) De förvisas till Grönland / 1) De drunknar i en storm / 2) De dör i ett sjöslag / 3) De bränns inne på sin gård
+litc-0010 [Isländska sagor] Hur många gånger var Gudrun Osvifsdotter gift i Laxdalingarnas saga? | 0) Fyra / 1) Två / 2) Tre / 3) Fem
+litc-0011 [Vinlandsfärder] Vad kallade nordborna Nordamerikas urinvånare i Grönlänningasagan? | 0) Skrälingar / 1) Svartalfer / 2) Tursar / 3) Bärsärkar
+litc-0012 [Isländska sagor] Under vilket århundrade började islänningasagorna skrivas ned på pergament? | 0) 1000-talet / 1) 1400-talet / 2) 1100-talet / 3) 1200-talet
+litc-0013 [Riddarromaner] Eufemiavisorna är uppkallade efter en drottning i vilket land? | 0) Danmark / 1) Frankrike / 2) Norge / 3) Sverige
+litc-0014 [Medeltida krönikor] På vilket versmått är den medeltida Erikskrönikan skriven? | 0) Knittel / 1) Alexandrin / 2) Hexameter / 3) Blankvers
+litc-0015 [Skaldekonst] Vad kallas en poetisk omskrivning som Frejas tårar för guld, typisk för skaldediktningen? | 0) Omkväde / 1) Kenning / 2) Heiti / 3) Allitteration
+litc-0016 [Gamla handskrifter] I vilket bibliotek förvaras den äldsta bevarade handskriften av Snorres Edda? | 0) Linköpings stiftsbibliotek / 1) Uppsala universitetsbibliotek / 2) Lunds universitetsbibliotek / 3) Kungliga biblioteket
+litc-0017 [Skaldernas fader] Vilken skald har kallats den svenska skaldekonstens fader? | 0) Olof von Dalin / 1) Esaias Tegnér / 2) Carl Michael Bellman / 3) Georg Stiernhielm
+litc-0018 [Tidig press] Vilken engelsk tidskrift var främsta förebilden för Olof von Dalins veckoskrift Then Swänska Argus? | 0) The Times / 1) The Gentleman's Magazine / 2) Punch / 3) The Spectator
+litc-0019 [Gustaviansk opera] Tillsammans med vilken kung skrev Johan Henric Kellgren texten till operan Gustaf Wasa? | 0) Gustav III / 1) Adolf Fredrik / 2) Gustav IV Adolf / 3) Karl XIII
+litc-0020 [Vid tebordet] I vilken dikt från 1775 gisslar Anna Maria Lenngren skvallret bland damerna vid tebordet? | 0) The-Conseillen / 1) Hans nåds morgonsömn / 2) Grevinnans besök / 3) Pojkarne
+litc-0021 [Fredmans värld] Vilket yrke har titelpersonen i Bellmans Fredmans epistlar? | 0) Skomakare / 1) Tullskrivare / 2) Urmakare / 3) Sjökapten
+litc-0022 [Fredmans värld] Vilket smeknamn har Carl Michael Bellman fått, med syftning på en grekisk skald? | 0) Nordens Pindaros / 1) Nordens Sapfo / 2) Nordens Homeros / 3) Nordens Anakreon
+litc-0023 [Fredmans värld] Vilken av dessa gestalter förekommer i Carl Michael Bellmans sånger? | 0) Arvid Falk / 1) Ulla Winblad / 2) Sara Videbeck / 3) Gösta Berling
+litc-0024 [Fredmans värld] Vilken skald angrep Bellman i dikten Mina löjen men skrev senare förordet till Fredmans epistlar? | 0) Bengt Lidner / 1) Johan Henric Kellgren / 2) Thomas Thorild / 3) Carl Gustaf af Leopold
+litc-0025 [Litterära priser] Vilken konstnär instiftade Bellmanpriset tillsammans med sin hustru 1920? | 0) Bruno Liljefors / 1) Prins Eugen / 2) Anders Zorn / 3) Carl Larsson
+litc-0026 [Nordens Molière] I vilken norsk stad föddes komediförfattaren Ludvig Holberg 1684? | 0) Trondheim / 1) Bergen / 2) Kristiansand / 3) Stavanger
+litc-0027 [Parodier] Vem parodierade den franskklassiska tragedin i pjäsen Kierlighed uden Strømper från 1772? | 0) Ludvig Holberg / 1) Johan Herman Wessel / 2) Johannes Ewald / 3) Adam Oehlenschläger
+litc-0028 [Dansk romantik] Vilken dikt från 1802 var Adam Oehlenschlägers första i högromantisk anda? | 0) Guldhornene / 1) Aladdin / 2) Axel og Valborg / 3) Hakon Jarl
+litc-0029 [Norsk 1800-tal] Vilken norsk skald kämpade för att avskaffa judeparagrafen i Norges grundlag? | 0) Bjørnstjerne Bjørnson / 1) Henrik Ibsen / 2) Johan Sebastian Welhaven / 3) Henrik Wergeland
+litc-0030 [Norrlandsskald] Vilken norsk präst och poet skrev Nordlands Trompet? | 0) Thomas Kingo / 1) Petter Dass / 2) Ivar Aasen / 3) Henrik Wergeland
+litc-0031 [Andeskådaren] Vilken fransk författare var en av dem som influerades av Emanuel Swedenborg? | 0) Molière / 1) Michel de Montaigne / 2) Honoré de Balzac / 3) François Rabelais
+litc-0032 [Finlands nationalskald] I vilken stad föddes Johan Ludvig Runeberg 1804? | 0) Jakobstad / 1) Åbo / 2) Borgå / 3) Vasa
+litc-0033 [Finlands nationalskald] Vilken dikt av Runeberg handlar om en fattig bonde i Saarijärvi som trotsar år av missväxt? | 0) Älgskyttarne / 1) Kung Fjalar / 2) Bonden Paavo / 3) Svartsjukans nätter
+litc-0034 [Finlandssvenskt] Vilken historisk romanserie räknas som Zacharias Topelius främsta? | 0) Här under polstjärnan / 1) Sju bröder / 2) Fänrik Ståls sägner / 3) Fältskärns berättelser
+litc-0035 [Finsk litteratur] Vad hette den finska nationalförfattaren Aleksis Kivi egentligen? | 0) Alexis Granberg / 1) Alexis Lindqvist / 2) Alexis Stenvall / 3) Alexis Forsman
+litc-0036 [Finsk litteratur] Vilken torparsläkt följer Väinö Linna i trilogin Här under polstjärnan? | 0) Jukola / 1) Kalevala / 2) Koskela / 3) Niskavuori
+litc-0037 [Faraos läkare] Under vilken farao utspelar sig Mika Waltaris roman Sinuhe egyptiern? | 0) Thutmosis III / 1) Ramses II / 2) Cheops / 3) Echnaton
+litc-0038 [Kommissarier] Vad heter Mika Waltaris kommissarie i tre detektivromaner? | 0) Palmu / 1) Kallio / 2) Koskinen / 3) Virtanen
+litc-0039 [Finlandssvensk modernism] I vilken stad föddes poeten Edith Södergran 1892? | 0) Helsingfors / 1) Åbo / 2) Sankt Petersburg / 3) Viborg
+litc-0040 [Skärgårdssommar] Vem skrev Sommarboken från 1972, om flickan Sophia och hennes farmor på en ö? | 0) Märta Tikkanen / 1) Astrid Lindgren / 2) Sara Lidman / 3) Tove Jansson
+litc-0041 [Finska romaner] Vilken finländsk författare skrev romanen Harens år från 1975? | 0) Arto Paasilinna / 1) Kalle Päätalo / 2) Mika Waltari / 3) Väinö Linna
+litc-0042 [Nordiska rådets pris] För vilken roman fick Sofi Oksanen Nordiska rådets litteraturpris 2010? | 0) Stalins kossor / 1) När duvorna försvann / 2) Baby Jane / 3) Utrensning
+litc-0043 [Finlands flaggdagar] Vilken finländsk författares födelsedag är både flaggdag och jämställdhetens dag i Finland? | 0) Tove Jansson / 1) Edith Södergran / 2) Minna Canth / 3) Aino Kallas
+litc-0044 [Svensk romantik] I vilket stift var skalden Esaias Tegnér biskop från 1824? | 0) Växjö / 1) Linköping / 2) Lund / 3) Karlstad
+litc-0045 [Svensk romantik] Vilket litterärt sällskap, stiftat i Stockholm 1811, idealiserade hednatidens nordbor? | 0) Auroraförbundet / 1) Par Bricole / 2) Utile Dulci / 3) Götiska förbundet
+litc-0046 [Svensk romantik] Vilket romantiskt verk skrev Per Daniel Amadeus Atterbom? | 0) Drottningens juvelsmycke / 1) Frithiofs saga / 2) Singoalla / 3) Lycksalighetens ö
+litc-0047 [Svensk romantik] Vilken diktsamling gav Erik Johan Stagnelius ut i tre häften 1821? | 0) Vallfart och vandringsår / 1) Liljor i Saron / 2) Ljungblommor / 3) Guitarr och dragharmonika
+litc-0048 [Flykten 1851] Till vilket land flydde författaren Carl Jonas Love Almqvist 1851? | 0) USA / 1) Tyskland / 2) Ryssland / 3) England
+litc-0049 [Ramberättelser] Inom vilken ramberättelse samlade Carl Jonas Love Almqvist en stor del av sin skönlitteratur? | 0) Fältskärns berättelser / 1) Fredmans sånger / 2) Törnrosens bok / 3) Lycksalighetens ö
+litc-0050 [Kvinnors rätt] Vilken roman av Fredrika Bremer bidrog till att ogifta kvinnor 1858 fick rätt att bli myndiga? | 0) Hertha / 1) Fru Marianne / 2) Pengar / 3) Det går an
+litc-0051 [1800-talets romaner] Vilken av dessa romaner skrev Viktor Rydberg? | 0) Röda rummet / 1) Hertha / 2) Singoalla / 3) Gösta Berlings saga
+litc-0052 [Strindbergs liv] Vilken novellsamling av August Strindberg ledde till att han åtalades för hädelse? | 0) Svenska öden och äventyr / 1) Hemsöborna / 2) Giftas / 3) Röda rummet
+litc-0053 [Strindbergs liv] Vilken självbiografisk bok av Strindberg har en titel som syftar på att hans mor varit hushållerska? | 0) Ensam / 1) En dåres försvarstal / 2) Tjänstekvinnans son / 3) Inferno
+litc-0054 [Strindbergs Stockholm] Vad kallas huset på Drottninggatan i Stockholm där August Strindberg bodde sina sista år? | 0) Vita villan / 1) Blå tornet / 2) Gula huset / 3) Röda rummet
+litc-0055 [Strindbergs Stockholm] Vilken teater startade August Strindberg 1907 tillsammans med August Falck? | 0) Dramaten / 1) Vasateatern / 2) Intima teatern / 3) Oscarsteatern
+litc-0056 [Strindbergs skärgård] Vilken skärgårdsö fick Strindberg inte återvända till efter att ha skrivit Hemsöborna? | 0) Ornö / 1) Kymmendö / 2) Utö / 3) Sandhamn
+litc-0057 [Folkets pris] Vilken svensk författare hyllades 1912 med ett alternativt nobelpris, insamlat bland folket? | 0) Hjalmar Söderberg / 1) Gustaf Fröding / 2) Ellen Key / 3) August Strindberg
+litc-0058 [Strindbergs liv] Vilken skådespelerska gifte sig August Strindberg med 1901? | 0) Siri von Essen / 1) Frida Uhl / 2) Fanny Falkner / 3) Harriet Bosse
+litc-0059 [Kvinnor i Akademien] Vad blev Selma Lagerlöf den första kvinnan att bli ledamot av? | 0) Svenska Akademien / 1) Riksdagen / 2) Konstakademien / 3) Kungliga Vetenskapsakademien
+litc-0060 [Författarhem] På vilken värmländsk gård föddes och dog Selma Lagerlöf? | 0) Mårbacka / 1) Övralid / 2) Alster / 3) Rottneros
+litc-0061 [Värmlandssagor] Vilket yrke hade Gösta Berling innan han avsattes, i Selma Lagerlöfs roman? | 0) Läkare / 1) Officer / 2) Lärare / 3) Präst
+litc-0062 [Värmlandssagor] Vilken herrgård vid Fryken var förebild för Ekeby i Gösta Berlings saga? | 0) Mårbacka herrgård / 1) Övralids herrgård / 2) Rottneros herrgård / 3) Alsters herrgård
+litc-0063 [Nittiotalisterna] Med vilken diktsamling debuterade Verner von Heidenstam 1888? | 0) Fridolins visor / 1) Ljungblommor / 2) Guitarr och dragharmonika / 3) Vallfart och vandringsår
+litc-0064 [Författarhem] På vilken gård i Östergötland dog Verner von Heidenstam 1940? | 0) Alster / 1) Mårbacka / 2) Övralid / 3) Sjösala
+litc-0065 [Värmlandsskald] Vilken var Gustaf Frödings första diktsamling, från 1891? | 0) Stänk och flikar / 1) Guitarr och dragharmonika / 2) Gralstänk / 3) Nya dikter
+litc-0066 [Värmlandsskald] Vilken dikt av Gustaf Fröding ledde till ett uppmärksammat åtal efter utgivningen 1896? | 0) Ett gammalt bergslag / 1) Säv, säv, susa / 2) En morgondröm / 3) Det var dans bort i vägen
+litc-0067 [Akademiens folk] Vilken post fick Erik Axel Karlfeldt i Svenska Akademien 1913? | 0) Kansler / 1) Ständige sekreterare / 2) Skattmästare / 3) Bibliotekarie
+litc-0068 [Mord i dagboken] Vilket yrke har mannen som doktor Glas bestämmer sig för att mörda i Söderbergs roman? | 0) Bankir / 1) Officer / 2) Apotekare / 3) Präst
+litc-0069 [Söderbergs liv] I vilken stad dog författaren Hjalmar Söderberg 1941? | 0) Paris / 1) Berlin / 2) Stockholm / 3) Köpenhamn
+litc-0070 [Fiktiva städer] Vad heter den fiktiva stad där många av Hjalmar Bergmans romaner utspelar sig? | 0) Wadköping / 1) Maardam / 2) Lilla Paris / 3) Jante
+litc-0071 [Barnens sekel] Vilket verk av Ellen Key från 1900 har översatts till 26 språk? | 0) Missbrukad kvinnokraft / 1) Lifslinjer / 2) Skönhet för alla / 3) Barnets århundrade
+litc-0072 [Pseudonymer] Under vilken pseudonym skrev Victoria Benedictsson? | 0) Erik Ahlström / 1) Ernst Ahlgren / 2) Carl Westermann / 3) Ernst Lindgren
+litc-0073 [Vikingaromaner] Vem skrev vikingaromanen Röde Orm, utgiven i två delar 1941 och 1945? | 0) Vilhelm Moberg / 1) Frans G. Bengtsson / 2) Eyvind Johnson / 3) Fritiof Nilsson Piraten
+litc-0074 [Skrönans mästare] Vilken var Fritiof Nilsson Piratens debutroman från 1932? | 0) Bock i örtagård / 1) Bombi Bitt och jag / 2) Mälarpirater / 3) Markurells i Wadköping
+litc-0075 [Skrönans mästare] Vilket yrke hade Fritiof Nilsson Piraten vid sidan av författarskapet? | 0) Sjökapten / 1) Advokat / 2) Läkare / 3) Präst
+litc-0076 [Lagerkvists värld] I vilken roman från 1925 skildrar Pär Lagerkvist sin uppväxt och tonårens ångest? | 0) Gäst hos verkligheten / 1) Bödeln / 2) Dvärgen / 3) Sibyllan
+litc-0077 [Arbetarförfattare] Vilken självbiografisk roman från 1935 skrev Harry Martinson om sin barndom? | 0) Vägen till Klockrike / 1) Kvinnor och äppelträd / 2) Godnatt, jord / 3) Nässlorna blomma
+litc-0078 [Författarpar] Vilken författare var gift med Harry Martinson från 1929? | 0) Elin Wägner / 1) Karin Boye / 2) Agnes von Krusenstjerna / 3) Moa Martinson
+litc-0079 [Arbetarförfattare] Vilken självbiografisk romansvit gav Eyvind Johnson hans genombrott på 1930-talet? | 0) Krilontrilogin / 1) Hedebysviten / 2) Här under polstjärnan / 3) Romanen om Olof
+litc-0080 [Antiken i ny tappning] Vilken grekisk hjälte står i centrum i Eyvind Johnsons roman Strändernas svall? | 0) Akilles / 1) Jason / 2) Herakles / 3) Odysseus
+litc-0081 [Arbetarförfattare] På vilket torp nära Ösmo bodde Moa Martinson större delen av sitt liv? | 0) Mårbacka / 1) Johannesdal / 2) Övralid / 3) Sjösala
+litc-0082 [Utvandrare] Till vilken amerikansk delstat utvandrar gestalterna i Vilhelm Mobergs Utvandrarserie? | 0) Iowa / 1) Wisconsin / 2) Minnesota / 3) Illinois
+litc-0083 [Moberg mot mörkret] Vilken historisk roman av Vilhelm Moberg från 1941 brukar läsas som ett ställningstagande mot nazismen? | 0) Rid i natt! / 1) Raskens / 2) Din stund på jorden / 3) Soldat med brutet gevär
+litc-0084 [Statarskolan] Till vilken litterär skola räknas Ivar Lo-Johansson? | 0) Fosforisterna / 1) Statarskolan / 2) Fyrtiotalisterna / 3) Klarabohemerna
+litc-0085 [Arbetarförfattare] Vad heter huvudpersonen i Jan Fridegårds självbiografiska romantrilogi från 1935–1936? | 0) Martin Birck / 1) Olof / 2) Lars Hård / 3) Arvid Falk
+litc-0086 [Elin Wägner] Vilken organisation var författaren Elin Wägner med och grundade 1919? | 0) Svenska Röda korset / 1) Rädda Barnen / 2) Svenska Turistföreningen / 3) Fredrika-Bremer-förbundet
+litc-0087 [Elin Wägner] Vilken följetong i dagboksform, publicerad i Dagens Nyheter från 1907, skrev Elin Wägner? | 0) Kvinnor och äppelträd / 1) Röda rummet / 2) Norrtullsligan / 3) Pennskaftet
+litc-0088 [Fyrtiotalet] Med vilken roman debuterade Stig Dagerman 1945? | 0) Bränt barn / 1) Ormen / 2) Tysk höst / 3) De dömdas ö
+litc-0089 [Romansviter] Vilken romansvit i sju böcker av Agnes von Krusenstjerna väckte en av sin tids stora kulturdebatter? | 0) Romanen om Olof / 1) Hedebysviten / 2) Fröknarna von Pahlen / 3) Tony växer upp
+litc-0090 [Debutanter] Med vilken diktsamling debuterade Karin Boye 1922? | 0) Moln / 1) Gömda land / 2) Härdarna / 3) För trädets skull
+litc-0091 [Poeter i radio] Vilken poet var chef för Radioteatern 1936–1950? | 0) Gunnar Ekelöf / 1) Nils Ferlin / 2) Harry Martinson / 3) Hjalmar Gullberg
+litc-0092 [Fyrtiotalet] Vilken banbrytande diktsamling gav Erik Lindegren ut på eget förlag? | 0) sent på jorden / 1) mannen utan väg / 2) Färjesång / 3) Ångest
+litc-0093 [Poeternas städer] I vilken stad föddes poeten Nils Ferlin 1898? | 0) Stockholm / 1) Sundsvall / 2) Örebro / 3) Karlstad
+litc-0094 [Debutanter] Med vilken diktsamling debuterade Tomas Tranströmer 1954? | 0) 17 dikter / 1) Hemligheter på vägen / 2) Sorgegondolen / 3) Den stora gåtan
+litc-0095 [Norrlandsromaner] Med vilken roman debuterade Sara Lidman 1953? | 0) Hjortronlandet / 1) Ormen / 2) Tjärdalen / 3) Godnatt, jord
+litc-0096 [Augustpriset] Vilken roman av Per Olov Enquist från 1999 belönades med Augustpriset? | 0) Musikanternas uttåg / 1) Livläkarens besök / 2) Legionärerna / 3) Kapten Nemos bibliotek
+litc-0097 [Augustpriset] Vilken roman av Kerstin Ekman fick Augustpriset 1993? | 0) Rövarna i Skuleskogen / 1) Mörkret och blåbärsriset / 2) Händelser vid vatten / 3) Häxringarna
+litc-0098 [Värmlandsromaner] Vilken värmländsk ort återkommer i många av Göran Tunströms romaner, bland annat Juloratoriet? | 0) Arvika / 1) Sunne / 2) Filipstad / 3) Torsby
+litc-0099 [Västerbotten] Vilken roman från 1982 gav Torgny Lindgren hans stora genombrott? | 0) Ormens väg på hälleberget / 1) Hummelhonung / 2) Pölsan / 3) Juloratoriet
+litc-0100 [Kolonin i stan] Vad heter elvaåringen som smiter från barnkolonin i P.C. Jersilds Barnens ö? | 0) Reine / 1) Jonny / 2) Stig / 3) Benny
+litc-0101 [Författarnas födelseorter] I vilket land föddes författaren Sven Delblanc 1931? | 0) Kanada / 1) Brasilien / 2) USA / 3) Australien
+litc-0102 [Söders saga] Vem följer läsaren i Per Anders Fogelströms Mina drömmars stad? | 0) Henning Nilsson / 1) Lars Hård / 2) Martin Birck / 3) Arvid Falk
+litc-0103 [Nutida romaner] Vilken romantrilogi gav Jonas Gardell ut 2012–2013? | 0) Torka aldrig tårar utan handskar / 1) En komikers uppväxt / 2) Populärmusik från Vittula / 3) Egenmäktigt förfarande
+litc-0104 [Tornedalen] I vilken ort växte Mikael Niemi upp, författaren till Populärmusik från Vittula? | 0) Kiruna / 1) Gällivare / 2) Haparanda / 3) Pajala
+litc-0105 [Grinig granne] Vilket bilmärke kör Ove i Fredrik Backmans roman En man som heter Ove? | 0) Saab / 1) Mercedes / 2) Volkswagen / 3) Volvo
+litc-0106 [Hockeyorten] Vilken sport betyder allt för den lilla orten i Fredrik Backmans roman Björnstad? | 0) Ishockey / 1) Fotboll / 2) Handboll / 3) Bandy
+litc-0107 [Nobelpristagare] Vilken norsk författare fick Nobelpriset i litteratur 1903? | 0) Jonas Lie / 1) Henrik Ibsen / 2) Knut Hamsun / 3) Bjørnstjerne Bjørnson
+litc-0108 [Nobelpristagare] Vilka två danska författare delade Nobelpriset i litteratur 1917? | 0) Brandes och Drachmann / 1) Bang och Jacobsen / 2) Pontoppidan och Gjellerup / 3) Jensen och Nexø
+litc-0109 [Riktiga namn] Vad hette den norske författaren Knut Hamsun egentligen? | 0) Knut Pedersen / 1) Knut Hansen / 2) Knut Olsen / 3) Knut Larsen
+litc-0110 [Född i grannlandet] I vilket land föddes den norska författaren Sigrid Undset? | 0) Island / 1) Danmark / 2) Sverige / 3) Tyskland
+litc-0111 [Historiska romaner] Under vilken tid utspelar sig Sigrid Undsets Kristin Lavransdotter? | 0) 1800-talet / 1) Vikingatiden / 2) 1700-talet / 3) Medeltiden
+litc-0112 [Nobelpristagare] Vilken dansk författare fick Nobelpriset i litteratur 1944? | 0) Herman Bang / 1) Karen Blixen / 2) Martin Andersen Nexø / 3) Johannes V. Jensen
+litc-0113 [Ibsens liv] I vilken norsk stad föddes Henrik Ibsen 1828? | 0) Drammen / 1) Grimstad / 2) Bergen / 3) Skien
+litc-0114 [Ibsens beundrare] Vilket språk lärde sig James Joyce av intresse för Henrik Ibsens verk? | 0) Isländska / 1) Norska / 2) Svenska / 3) Danska
+litc-0115 [Pseudonymer] Under vilken pseudonym är Karen Blixen känd i engelskspråkiga länder? | 0) Isak Dinesen / 1) Anna Hansen / 2) Karl Dinesen / 3) Tania Blixen
+litc-0116 [Blixens rykte] Vilken nobelpristagare har sagt att Karen Blixen hade förtjänat priset mer än han? | 0) Ernest Hemingway / 1) John Steinbeck / 2) Albert Camus / 3) William Faulkner
+litc-0117 [Festmåltiden] På vilket språk skrev Karen Blixen ursprungligen berättelsen Babettes gästabud? | 0) Tyska / 1) Danska / 2) Franska / 3) Engelska
+litc-0118 [Darwin på danska] Vilken naturforskares verk översatte den danske författaren J.P. Jacobsen till danska? | 0) Carl von Linné / 1) Alexander von Humboldt / 2) Gregor Mendel / 3) Charles Darwin
+litc-0119 [Existentialism] Vilket verk från 1843 inledde Søren Kierkegaards egentliga filosofkarriär? | 0) Antingen–eller / 1) Fruktan och bävan / 2) Begreppet ångest / 3) Sjukdomen till döden
+litc-0120 [Existentialism] Vilken filosofisk riktning anses Søren Kierkegaard vara en av grundarna till? | 0) Strukturalismen / 1) Existentialismen / 2) Positivismen / 3) Pragmatismen
+litc-0121 [Sagoberättaren] Vilken roman från 1835, om en ung författare i Italien, skrev H.C. Andersen? | 0) De to baronesser / 1) Improvisatoren / 2) Kun en spillemand / 3) O.T.
+litc-0122 [Sagoberättaren] Ungefär hur många sagor skrev H.C. Andersen? | 0) Drygt 50 / 1) Över 500 / 2) Över 200 / 3) Drygt 100
+litc-0123 [Snöspår] Varifrån kom Smillas mamma i Peter Høegs Fröken Smillas känsla för snö? | 0) Färöarna / 1) Grönland / 2) Norge / 3) Island
+litc-0124 [Självbiografiskt] I hur många band är Karl Ove Knausgårds romansvit Min kamp? | 0) Tio / 1) Sex / 2) Tre / 3) Fyra
+litc-0125 [Deckare och pop] I vilket popband är deckarförfattaren Jo Nesbø sångare? | 0) a-ha / 1) deLillos / 2) DumDum Boys / 3) Di Derre
+litc-0126 [Kommissariens namn] Varifrån hämtade Henning Mankell namnet Kurt Wallander? | 0) En kyrkobok / 1) En telefonkatalog / 2) En gravsten / 3) En gammal klasslista
+litc-0127 [Millennium] Vilken tidskrift var Stieg Larsson chefredaktör för från 1999? | 0) Expo / 1) Millennium / 2) Arena / 3) Ordfront
+litc-0128 [Filosofins historia] Vad visar sig Sofie vara mot slutet av Jostein Gaarders Sofies värld? | 0) En fiktiv person i en bok / 1) Ett spöke från 1800-talet / 2) Filosofilärarens dotter / 3) En robot
+litc-0129 [Isländska namn] Vad hette Halldór Laxness ursprungligen? | 0) Halldór Sigurðsson / 1) Halldór Guðjónsson / 2) Halldór Einarsson / 3) Halldór Jónsson
+litc-0130 [Isländska deckare] Vad heter polisen i Arnaldur Indriðasons kriminalromaner från Reykjavik? | 0) Carl Mørck / 1) Varg Veum / 2) Konrad Sejer / 3) Erlendur Sveinsson
+litc-0131 [Ord och toner] Åt vilken isländsk sångerska har författaren Sjón skrivit sångtexter? | 0) Emilíana Torrini / 1) Anna Mjöll / 2) Laufey / 3) Björk
+litc-0132 [Resor i Norden] Vilken brittisk författare skrev en reseskildring från Sverige, Norge och Danmark, utgiven 1796? | 0) Mary Shelley / 1) Fanny Burney / 2) Jane Austen / 3) Mary Wollstonecraft
+litc-0133 [Exil i Norden] I vilket land bodde Bertolt Brecht i fem år i exil, innan han kom till Sverige 1939? | 0) Nederländerna / 1) Danmark / 2) Norge / 3) Schweiz
+litc-0134 [Exil i Norden] Vilken tysk författare och satiriker bodde i Hindås utanför Göteborg på 1930-talet? | 0) Erich Kästner / 1) Kurt Tucholsky / 2) Thomas Mann / 3) Heinrich Böll
+litc-0135 [Flykten 1940] Vilken svensk författare hjälpte Nelly Sachs att fly till Sverige 1940? | 0) Karin Boye / 1) Moa Martinson / 2) Selma Lagerlöf / 3) Elin Wägner
+litc-0136 [Svensk-tysk dramatik] Vilken pjäs gav den tysk-svenske författaren Peter Weiss hans internationella genombrott? | 0) Andorra / 1) Fysikerna / 2) Marat/Sade / 3) Mor Courage
+litc-0137 [Svensk-amerikanskt] Tillsammans med vilken amerikansk författare skrev Liza Marklund thrillern Postcard Killers? | 0) James Patterson / 1) Stephen King / 2) John Grisham / 3) Dan Brown
+litc-0138 [Ner i vulkanen] Genom vilken isländsk vulkan tar sig resenärerna ned i Jules Vernes Till jordens medelpunkt? | 0) Snæfellsjökull / 1) Katla / 2) Hekla / 3) Eyjafjallajökull
+litc-0139 [Tolkiens källor] Vilket nationalepos ledde J.R.R. Tolkien till finskan, som sedan inspirerade hans alvspråk quenya? | 0) Nibelungenlied / 1) Beowulf / 2) Kalevala / 3) Eddan
+litc-0140 [Sagornas ö] Vilken brittisk formgivare och författare reste regelbundet till Island för att studera sagalitteraturen? | 0) Oscar Wilde / 1) John Ruskin / 2) William Morris / 3) Dante Gabriel Rossetti
+litc-0141 [Ibsens kvinnor] Vad heter huvudpersonen i Henrik Ibsens pjäs Ett dockhem? | 0) Hedda / 1) Rebekka / 2) Solveig / 3) Nora
+litc-0142 [Ibsens kvinnor] Vem skrev pjäsen Hedda Gabler från 1890? | 0) Anton Tjechov / 1) August Strindberg / 2) Henrik Ibsen / 3) Bjørnstjerne Bjørnson
+litc-0143 [Ibsens kvinnor] Vad heter Peer Gynts mor i Ibsens versdrama? | 0) Anitra / 1) Ingrid / 2) Solveig / 3) Åse
+litc-0144 [Svensk naturalism] Under vilken natt utspelar sig Strindbergs Fröken Julie? | 0) Nyårsnatten / 1) Midsommarnatten / 2) Valborgsnatten / 3) Julnatten
+litc-0145 [Hjältedikter] Vad heter monstret som hemsöker kungahallen Heorot i kvädet Beowulf? | 0) Jörmungand / 1) Grendel / 2) Smaug / 3) Fafner
+litc-0146 [Nordiska författare] Från vilket land kommer Karl Ove Knausgård? | 0) Danmark / 1) Island / 2) Sverige / 3) Norge
+litc-0147 [Nordiska författare] Från vilket land kommer Peter Høeg, författaren till Fröken Smillas känsla för snö? | 0) Island / 1) Norge / 2) Danmark / 3) Grönland
+litc-0148 [Historiska romaner] Från vilket land kom Mika Waltari, författaren till Sinuhe egyptiern? | 0) Danmark / 1) Egypten / 2) Estland / 3) Finland
+litc-0149 [Millennium] Vilken författare fick i uppdrag att skriva en fjärde del i Stieg Larssons Millennium-serie? | 0) Jan Guillou / 1) Leif GW Persson / 2) David Lagercrantz / 3) Arne Dahl
+litc-0150 [Svenska deckare] Vad heter kommissarien i Lars Keplers deckarserie? | 0) Joona Linna / 1) Patrik Hedström / 2) Evert Bäckström / 3) Erik Winter
+litc-0151 [Svensk skräck] Vilket slags varelser handlar John Ajvide Lindqvists roman Hanteringen av odöda om? | 0) Troll / 1) Vampyrer / 2) Varulvar / 3) Zombier
+litc-0152 [Nobelpristagare] På vilken norsk skriftspråksform skriver Jon Fosse? | 0) Bokmål / 1) Riksmål / 2) Nynorska / 3) Samiska
+litc-0153 [Festmåltiden] I vilket land utspelar sig Karen Blixens berättelse Babettes gästabud, till skillnad från filmen? | 0) Frankrike / 1) Danmark / 2) Norge / 3) Sverige
+litc-0154 [Bellmans stad] I vilken stad föddes och dog Carl Michael Bellman? | 0) Stockholm / 1) Åbo / 2) Uppsala / 3) Göteborg
+litc-0155 [Bellman och kungen] Vilken kung tog Carl Michael Bellman parti för vid statskuppen 1772? | 0) Karl XII / 1) Adolf Fredrik / 2) Gustav III / 3) Gustav IV Adolf
+litc-0156 [Dalaskalden] I vilket landskap föddes skalden Erik Axel Karlfeldt? | 0) Dalarna / 1) Västmanland / 2) Hälsingland / 3) Värmland
+litc-0157 [Utvandrare] Från vilket landskap utvandrar gestalterna i Vilhelm Mobergs Utvandrarserie? | 0) Värmland / 1) Småland / 2) Dalarna / 3) Halland
+litc-0158 [Bokens fest] I vilken stad arrangeras den årliga Bokmässan, tidigare kallad Bok & Bibliotek? | 0) Uppsala / 1) Malmö / 2) Stockholm / 3) Göteborg
+litc-0159 [Tempelriddaren] Vad heter tempelriddaren som är huvudperson i Jan Guillous medeltidstrilogi? | 0) Birger Magnusson / 1) Folke Filbyter / 2) Arn Magnusson / 3) Erik Knutsson
+litc-0160 [Svenska deckare] I vilken stad utspelar sig Mons Kallentofts böcker om kriminalinspektör Malin Fors? | 0) Örebro / 1) Norrköping / 2) Linköping / 3) Jönköping
+litc-0161 [Svenska deckare] På vilken ö utspelar sig Anna Janssons deckare om kriminalinspektör Maria Wern? | 0) Orust / 1) Gotland / 2) Tjörn / 3) Öland
+litc-0162 [Svenska deckare] Vilket yrke har Patrik Hedström i Camilla Läckbergs Fjällbackaserie? | 0) Läkare / 1) Journalist / 2) Präst / 3) Polis
+litc-0163 [Svenska deckare] Vilken av dessa är en romanfigur hos deckarförfattaren Leif GW Persson? | 0) Evert Bäckström / 1) Joona Linna / 2) Patrik Hedström / 3) Erik Winter
+litc-0164 [Nutida romaner] Med vilken roman debuterade Jonas Hassen Khemiri 2003? | 0) Montecore / 1) Ett öga rött / 2) Pappaklausulen / 3) Allt jag inte minns
+litc-0165 [Nordiska rådets pris] Vilken norsk författare fick Nordiska rådets litteraturpris 1964 för Is-slottet? | 0) Jon Fosse / 1) Johan Borgen / 2) Tarjei Vesaas / 3) Knut Hamsun
+litc-0166 [Norska romaner] Vilken norsk författare skrev Dinas bok, filmatiserad som Jag är Dina? | 0) Karin Fossum / 1) Herbjørg Wassmo / 2) Linn Ullmann / 3) Anne Holt
+litc-0167 [Diktare som målade] Vilken svensk författare målade också symbolladdade skärgårdsmotiv i impressionistisk teknik? | 0) Hjalmar Söderberg / 1) August Strindberg / 2) Gustaf Fröding / 3) Pär Lagerkvist
+litc-0168 [Kända föräldrar] Vilka är föräldrar till den norska författaren Linn Ullmann? | 0) Liv Ullmann och Max von Sydow / 1) Bibi Andersson och Ingmar Bergman / 2) Liv Ullmann och Ingmar Bergman / 3) Harriet Andersson och Erland Josephson
+litc-0169 [Kungasagor] Vilket lands kungar skildras främst i Snorre Sturlassons Heimskringla? | 0) Sveriges / 1) Danmarks / 2) Norges / 3) Englands
+litc-0170 [Skaldekonst] Vad kallades de fornnordiska diktare som verkade vid kungars och hövdingars hov? | 0) Skalder / 1) Trubadurer / 2) Minnesångare / 3) Barder
+litc-0171 [Millennium] Vilken av Astrid Lindgrens figurer räknas till förebilderna för Stieg Larssons hackerhjältinna? | 0) Pippi Långstrump / 1) Lotta på Bråkmakargatan / 2) Madicken / 3) Ronja Rövardotter
+litc-0172 [Kungen i dikten] Vilken svensk kung förekommer i Lord Byrons berättande dikt Mazeppa från 1819? | 0) Gustav II Adolf / 1) Karl XII / 2) Karl X Gustav / 3) Gustav III
+litc-0173 [Ballader] Från vilket språk kommer stoffet till Goethes ballad Erlkönig? | 0) Isländska / 1) Danska / 2) Nederländska / 3) Svenska
+litc-0174 [Ibsens liv] Som vad började Henrik Ibsen arbeta i Grimstad som sextonåring? | 0) Smideslärling / 1) Skeppsbyggarlärling / 2) Apotekarlärling / 3) Boktryckarlärling
+litc-0175 [Sagoberättaren] Vad drömde den unge H.C. Andersen om att bli? | 0) Präst / 1) Sjökapten / 2) Läkare / 3) Skådespelare
+litc-0176 [Arbetarförfattare] Vem skrev romanen Kvinnor och äppelträd från 1933? | 0) Moa Martinson / 1) Karin Boye / 2) Elin Wägner / 3) Sara Lidman
+litc-0177 [Luffarliv] Vem skrev romanen Vägen till Klockrike från 1948? | 0) Ivar Lo-Johansson / 1) Eyvind Johnson / 2) Jan Fridegård / 3) Harry Martinson
+litc-0178 [Bönder i Jerusalem] Vem skrev romanen Jerusalem, utgiven i två delar 1901–1902? | 0) Selma Lagerlöf / 1) Ellen Key / 2) Victoria Benedictsson / 3) Verner von Heidenstam
+litc-0179 [Stockholmsromaner] Vem skrev romanen Kungsgatan från 1935? | 0) Eyvind Johnson / 1) Per Anders Fogelström / 2) Hjalmar Söderberg / 3) Ivar Lo-Johansson
+litc-0180 [Stockholmsromaner] Vem skrev romanen Gentlemen från 1980? | 0) Lars Gustafsson / 1) Ulf Lundell / 2) Klas Östergren / 3) P.C. Jersild
+litc-0181 [Kommissariens debut] Vilken är den första romanen om Kurt Wallander, från 1991? | 0) Hundarna i Riga / 1) Den vita lejoninnan / 2) Mördare utan ansikte / 3) Villospår
+litc-0182 [Hungerns stad] I vilken stad utspelar sig Knut Hamsuns roman Svält från 1890? | 0) Bergen / 1) Trondheim / 2) Köpenhamn / 3) Kristiania
+litc-0183 [Hundraåringens efterföljare] Vad heter Jonas Jonassons andra roman, efter Hundraåringen som klev ut genom fönstret och försvann? | 0) Analfabeten som kunde räkna / 1) En man som heter Ove / 2) Mördar-Anders och hans vänner / 3) Hundraåringen som kom tillbaka
+litc-0184 [Julklappsböcker] I vilket nordiskt land ges nya böcker traditionellt bort på julafton, i den så kallade julbokfloden? | 0) Finland / 1) Island / 2) Norge / 3) Färöarna
+litc-0185 [Vikingafilm] Vilken film från 2022, om vikingaprinsen Amleth, skrev Sjón tillsammans med regissören Robert Eggers? | 0) Pathfinder / 1) The Northman / 2) Valhalla Rising / 3) The 13th Warrior
+litc-0186 [Shakespeare i nytt ljus] Vilket Shakespearedrama skrev Jo Nesbø om till en kriminalroman i Hogarth Shakespeare-projektet? | 0) Othello / 1) Macbeth / 2) Hamlet / 3) Kung Lear
+litc-0187 [Runosångernas samlare] Vilket yrke hade den finländske folkdiktsforskaren Elias Lönnrot? | 0) Apotekare / 1) Sjökapten / 2) Läkare / 3) Präst
+litc-0188 [Runosångernas samlare] Genom vilken region fotvandrade Kalevalas sammanställare 1828 för att samla runosånger? | 0) Österbotten / 1) Karelen / 2) Tavastland / 3) Lappland
+litc-0189 [Pseudonymer] Vilken svensk deckarförfattare hyllas med förnamnet i pseudonymen Lars Kepler? | 0) Leif GW Persson / 1) Henning Mankell / 2) Stieg Larsson / 3) Lars Gustafsson
+litc-0190 [Svensk naturalism] Vilken litterär riktning är Strindbergs Fröken Julie den viktigaste pjäsen för? | 0) Expressionismen / 1) Romantiken / 2) Symbolismen / 3) Naturalismen
+litc-0191 [Vinlandsfärder] Vilket land namngav Erik Rödes son enligt Grönlänningasagan? | 0) Thule / 1) Vinland / 2) Island / 3) Grönland
+litc-0192 [Poetvänner] Vilken amerikansk poet var nära vän med Tomas Tranströmer? | 0) Allen Ginsberg / 1) Robert Lowell / 2) John Ashbery / 3) Robert Bly
+litc-0193 [Svensk komedi] Vem skrev komedin Swedenhielms från 1923? | 0) Pär Lagerkvist / 1) Hjalmar Bergman / 2) Vilhelm Moberg / 3) Hjalmar Söderberg
+litc-0194 [Augustpriset] Vilken debutroman av Susanna Alakoski tilldelades Augustpriset? | 0) Populärmusik från Vittula / 1) Egenmäktigt förfarande / 2) Ett öga rött / 3) Svinalängorna
+litc-0195 [Romaner bakom filmer] Vem skrev romanen Mitt liv som hund från 1983? | 0) Per Olov Enquist / 1) Reidar Jönsson / 2) P.C. Jersild / 3) Ulf Stark
+litc-0196 [Skämttecknare] Vilken tecknare och författare skapade skämtfiguren Kolingen? | 0) Albert Engström / 1) Hasse Zetterström / 2) Carl Larsson / 3) Birger Sjöberg
+litc-0197 [Översättare] Vem översatte Sagan om ringen till svenska i den första utgåvan 1959–1961? | 0) Åke Ohlmarks / 1) Thomas Warburton / 2) Britt G. Hallqvist / 3) Erik Andersson
+litc-0198 [Översättare] Vem översatte Shakespeares samlade dramer till svenska 1847–1851? | 0) Erik Gustaf Geijer / 1) Åke Ohlmarks / 2) Carl August Hagberg / 3) Esaias Tegnér
+litc-0199 [Bokens hus] Vad heter Sveriges nationalbibliotek, beläget i Humlegården i Stockholm? | 0) Carolina Rediviva / 1) Stadsbiblioteket / 2) Kungliga biblioteket / 3) Riksarkivet
+litc-0200 [Nordiskt 1800-tal] Vilken litterär period räknas dansken Georg Brandes som ideolog bakom? | 0) Guldåldern / 1) Det moderna genombrottet / 2) Fosforismen / 3) Nyromantiken
+litc-0201 [Strindbergs dramatik] Vem skrev tragedin Fadren från 1887? | 0) Hjalmar Söderberg / 1) Bjørnstjerne Bjørnson / 2) Henrik Ibsen / 3) August Strindberg
+litc-0202 [Hjältesagor] I vilket tyskt diktverk från omkring år 1200 finns en annan form av berättelsen i Völsungasagan? | 0) Parzival / 1) Tristan / 2) Hildebrandslied / 3) Nibelungenlied
+litc-0203 [Ord från Island] Vilket ord för berättelse lånades på 1700-talet från isländskan in i många språk? | 0) Fabel / 1) Runa / 2) Saga / 3) Edda
+litc-0204 [Hamsuns år i USA] I vilket land tillbringade Knut Hamsun flera år i ungdomen, något han skildrade kritiskt i en bok 1889? | 0) Tyskland / 1) Frankrike / 2) USA / 3) England
+litc-0205 [Ibsens kvinnor] I vilken stad spelades Ibsens Ett dockhem för första gången 1879? | 0) Kristiania / 1) Stockholm / 2) Köpenhamn / 3) Bergen
+litc-0206 [Danmarks krönika] På vilket språk skrev Saxo Grammaticus sin Danmarkshistoria Gesta Danorum? | 0) Danska / 1) Latin / 2) Grekiska / 3) Fornnordiska
+litc-0207 [Hjältedikter] Vad heter danernas kung i det fornengelska kvädet Beowulf? | 0) Hrothgar / 1) Wiglaf / 2) Offa / 3) Hygelac
+litc-0208 [Vampyrer i förorten] Vilken artists låt syftar titeln på John Ajvide Lindqvists Låt den rätte komma in på? | 0) Robert Smith / 1) Nick Cave / 2) Morrissey / 3) David Bowie
+litc-0209 [Vikingaromaner] Under vilken engelsk titel är vikingaromanen Röde Orm mest känd? | 0) The Long Ships / 1) The Dragon Ships / 2) The Sea Kings / 3) The Viking Way
+litc-0210 [Djävulsbibeln] I vilken stad togs Djävulsbibeln, Codex Gigas, som svenskt krigsbyte 1648? | 0) Prag / 1) Wien / 2) Kraków / 3) München
+litc-0211 [Finlands epos] I hur många sånger är Kalevala indelat? | 0) 75 / 1) 50 / 2) 100 / 3) 25
+litc-0212 [Isländska sagor] Vilken av dessa är en isländsk släktsaga? | 0) Kalevala / 1) Hrafnkels saga / 2) Nibelungenlied / 3) Rolandssången
+litc-0213 [Nordiska författare] Från vilket land kommer Jostein Gaarder, författaren till Sofies värld? | 0) Norge / 1) Sverige / 2) Finland / 3) Danmark
+litc-0214 [Sagoberättaren] Vilken engelsk författare besökte H.C. Andersen 1857, ett besök som drog ut till fem veckor? | 0) William Thackeray / 1) Charles Dickens / 2) Lewis Carroll / 3) Thomas Hardy
+litc-0215 [Uppfinnaren som diktade] Vem av dessa svenskar skrev, förutom poesi, skådespelet Nemesis? | 0) John Ericsson / 1) Gustaf de Laval / 2) Alfred Nobel / 3) Anders Celsius
+litc-0216 [Grinig granne] Under vilken titel filmatiserades Fredrik Backmans En man som heter Ove i USA 2022? | 0) The Grumpy Neighbor / 1) Ove Next Door / 2) The Man in Number Six / 3) A Man Called Otto
+litc-0217 [Nationalsånger] Vilken nobelpristagare skrev texten till Norges nationalsång Ja, vi elsker dette landet? | 0) Knut Hamsun / 1) Sigrid Undset / 2) Bjørnstjerne Bjørnson / 3) Henrik Ibsen
+litc-0218 [Svenska deckare] Vilket yrke har Sebastian Bergman i Hjorth och Rosenfeldts kriminalromaner? | 0) Journalist / 1) Kriminalpsykolog / 2) Åklagare / 3) Rättsläkare
+litc-0219 [Nya svenskar] I vilket land föddes författaren Theodor Kallifatides? | 0) Italien / 1) Grekland / 2) Cypern / 3) Turkiet
+litc-0220 [Finlands nationalroman] Var bor bröderna med sin mor i Aleksis Kivis Sju bröder? | 0) Impivaara / 1) Jukola / 2) Niskavuori / 3) Koskela
+litc-0221 [Svenska deckare] I vilken stad växte deckarförfattaren Åsa Larsson upp? | 0) Umeå / 1) Gällivare / 2) Kiruna / 3) Luleå
+litc-0222 [Fredmans värld] Med vilken engelsk diktares betydelse har Bellmans betydelse för svensk litteratur jämförts? | 0) John Milton / 1) Lord Byron / 2) Geoffrey Chaucer / 3) William Shakespeare
+litc-0223 [Lagerlöfs berättelser] Vem skrev Herr Arnes penningar från 1904? | 0) Hjalmar Bergman / 1) Victoria Benedictsson / 2) Selma Lagerlöf / 3) Verner von Heidenstam
+litc-0224 [Författarhem] Vid vilket berg låg Ellen Keys hem Strand? | 0) Hunneberg / 1) Omberg / 2) Billingen / 3) Kinnekulle
+litc-0225 [Augustpriset] I hur många kategorier delas Augustpriset ut sedan 1992? | 0) Fyra / 1) Två / 2) Tre / 3) Fem
+litc-0226 [Dansk kultur] Vad kallas perioden i danskt kulturliv från omkring 1800 till 1850? | 0) Guldåldern / 1) Frihetstiden / 2) Stormaktstiden / 3) Det moderna genombrottet
+litc-0227 [Rymdeposet] Till vilka planeter transporterar rymdskeppet Aniara emigranter i rymdeposet med samma namn? | 0) Venus och Merkurius / 1) Mars och Venus / 2) Jupiter och Saturnus / 3) Mars och Jupiter
+litc-0228 [Lagerkvists värld] Var utspelar sig Pär Lagerkvists roman Dvärgen från 1944? | 0) I antikens Rom / 1) I medeltidens Frankrike / 2) I renässansens Italien / 3) I 1700-talets Sverige
+litc-0229 [Danmarks krönika] Vad betyder tillnamnet Grammaticus hos krönikören Saxo Grammaticus? | 0) Den helige / 1) Den lärde / 2) Den blinde / 3) Den gamle
+litc-0230 [Norska deckare] I vilken norsk stad växte deckarförfattaren Jo Nesbø upp? | 0) Stavanger / 1) Bergen / 2) Molde / 3) Tromsø
+litc-0231 [Existentialism] Efter vad har Søren Kierkegaards släktnamn tagits? | 0) En kyrka i Köpenhamn / 1) En by på Fyn / 2) En ö i Kattegatt / 3) En gård i Jylland
+litc-0232 [Isländska deckare] Vad är den isländska deckarförfattaren Yrsa Sigurðardóttir utbildad till? | 0) Advokat / 1) Arkeolog / 2) Ingenjör / 3) Läkare
+litc-0233 [Isländska sagor] Vilket tillnamn har Grette Asmundsson i sin saga? | 0) Den gode / 1) Den starke / 2) Den vise / 3) Den röde
+litc-0234 [1800-talets romaner] Vilken roman räknas som Emilie Flygare-Carléns litterära mästerverk? | 0) Rosen på Tistelön / 1) Singoalla / 2) Det går an / 3) Hertha
+litc-0235 [Släktband] Vilken berömd författare var syster till deckarförfattaren Karin Alvtegens morfar? | 0) Selma Lagerlöf / 1) Maria Gripe / 2) Elsa Beskow / 3) Astrid Lindgren
+litc-0236 [Statarskolan] Med vilken roman fick Ivar Lo-Johansson sitt stora genombrott 1933? | 0) Statarna / 1) Bara en mor / 2) Kungsgatan / 3) Godnatt, jord
+litc-0237 [Poeternas städer] I vilken stad dog Karin Boye 1941? | 0) Alingsås / 1) Lund / 2) Göteborg / 3) Uppsala
+litc-0238 [Poeternas städer] I vilken stad föddes poeten Hjalmar Gullberg 1898? | 0) Kristianstad / 1) Lund / 2) Malmö / 3) Helsingborg
+litc-0239 [Nittiotalisterna] I vilket landskap föddes Verner von Heidenstam? | 0) Östergötland / 1) Närke / 2) Västergötland / 3) Värmland
+litc-0240 [Flykten 1851] I vilken tysk stad dog Carl Jonas Love Almqvist 1866? | 0) Bremen / 1) Hamburg / 2) Lübeck / 3) Berlin
+litc-0241 [1800-talets romaner] I vilken stad föddes Viktor Rydberg 1828? | 0) Växjö / 1) Göteborg / 2) Jönköping / 3) Kalmar
+litc-0242 [Mobergs soldater] Vad handlar Vilhelm Mobergs roman Raskens om? | 0) En utvandrarfamilj i Minnesota / 1) En statare på ett gods / 2) En sjökapten och hans besättning / 3) En indelt soldat och hans familj
+litc-0243 [Nordiska rådets pris] För vilken roman fick Kjell Westö Nordiska rådets litteraturpris 2014? | 0) Gå inte ensam ut i natten / 1) Hägring 38 / 2) Där vi en gång gått / 3) Drakarna över Helsingfors
+litc-0244 [Dansk modernism] Med vilken roman fick Klaus Rifbjerg sitt genombrott 1958? | 0) Lykke-Per / 1) Ved vejen / 2) Den kroniske uskyld / 3) Barndommens gade
+litc-0245 [Nutida romaner] Vilken roman från 1992 hör till Jonas Gardells mest uppmärksammade? | 0) Svinalängorna / 1) En komikers uppväxt / 2) Gentlemen / 3) Ett öga rött
+litc-0246 [Söderbergs Stockholm] Vad heter kvinnan som Arvid Stjärnblom älskar i romanen Den allvarsamma leken? | 0) Gertrud / 1) Lydia / 2) Helga / 3) Kristina
+litc-0247 [Andeskådaren] Vilket är Emanuel Swedenborgs mest kända teologiska verk, från 1758? | 0) Inferno / 1) Det förlorade paradiset / 2) Himmel och helvete / 3) Ondskans blommor
+litc-0248 [Författarhem] Till vilken norsk stad flyttade Sigrid Undset 1919? | 0) Trondheim / 1) Hamar / 2) Bergen / 3) Lillehammer
+litc-0249 [Strindbergs Stockholm] I vilken stad föddes och dog August Strindberg? | 0) Uppsala / 1) Stockholm / 2) Lund / 3) Göteborg
+litc-0250 [Finlandssvenskt] I vilken österbottnisk ort föddes Zacharias Topelius 1818? | 0) Nykarleby / 1) Jakobstad / 2) Gamlakarleby / 3) Vasa

@@ -1,27 +1,40 @@
-[
- {
-  "reword": "fora-0082",
-  "because_of": "sam-0029",
-  "note": "names Puma and Rudolf Dassler as founder, giving away sam-0029's answer (Puma)"
- },
- {
-  "reword": "fora-0206",
-  "because_of": "fora-0075",
-  "note": "'Vilken spansk koncern' reveals Zara is Spanish, the answer to fora-0075"
- },
- {
-  "reword": "fora-0126",
-  "because_of": "sam-0060",
-  "note": "'vid Stanford' gives away sam-0060's answer (Stanford)"
- },
- {
-  "reword": "forb-0175",
-  "because_of": "forb-0174",
-  "note": "names David Ogilvy, the answer to forb-0174"
- },
- {
-  "reword": "mat-0038",
-  "because_of": "fora-0024",
-  "note": "names Wasabröd, the answer to fora-0024"
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "ford-0015",
+   "because_of": "forb-0106",
+   "note": "Säger Asea Brown Boveri"
+  },
+  {
+   "reword": "ford-0238",
+   "because_of": "forb-0134",
+   "note": "Säger att första Jysk-butiken låg i Århus 1979"
+  },
+  {
+   "reword": "ford-0179",
+   "because_of": "ford-0055",
+   "note": "Säger danska Pandora"
+  },
+  {
+   "reword": "ford-0069",
+   "because_of": "forb-0136",
+   "note": "Säger danska Mærsk"
+  },
+  {
+   "reword": "ford-0155",
+   "because_of": "forb-0136",
+   "note": "Säger danska rederiet Mærsk"
+  },
+  {
+   "reword": "fora-0104",
+   "because_of": "forc-0196",
+   "note": "Säger kinesiska Lenovo"
+  },
+  {
+   "reword": "forc-0043",
+   "because_of": "forc-0042",
+   "note": "Säger Blackberry, tidigare Research In Motion"
+  }
+ ]
+}

@@ -1,32 +1,81 @@
+* rymd-0002 [Antik astronomi] På vilket museum finns i dag den egyptiska Dendera-zodiaken? → Louvren
+* rymd-0098 [Antikens astronomer] Vilken antik grek upptäckte jordaxelns precession? → Hipparchos
+* rymd-0099 [Antikens astronomer] Hur många storleksklasser, magnituder, hade antikens skala för stjärnornas ljusstyrka? → Sex
+* rymd-0100 [Antikens astronomer] I vilket kloster förvarades den palimpsest där delar av en berömd antik stjärnkatalog hittades 2022? → Katarinaklostret
+* rymd-0101 [Antikens astronomer] I vilken stad var Klaudios Ptolemaios verksam när han skrev Almagest? → Alexandria
+* rymd-0102 [Antikens astronomer] Vilken grekisk filosof hävdade på 400-talet f.Kr. att månen är en stor sten som reflekterar solens ljus? → Anaxagoras
 rymb-0041 [Antikens astronomi] Hur många stjärnbilder listade Ptolemaios i sitt verk Almagest? → 48
 rymb-0051 [Antikens astronomi] Vilken grekisk astronom gjorde västerlandets första stjärnkatalog? → Hipparchos
+* rymc-0021 [Apollo 13] Vad exploderade i servicemodulen på Apollo 13 i april 1970? → En syretank
+* rymc-0022 [Apollo 13] Vilken del av farkosten använde Apollo 13:s besättning som livbåt efter explosionen 1970? → Månlandaren
+* rymc-0023 [Apollo 13] Hur löd egentligen det berömda anropet från Apollo 13 till markkontrollen 1970? → Houston, we've had a problem
 rymb-0195 [Apolloprogrammet] Vad hände med Apollo 1 i januari 1967? → En brand utbröt under ett test på marken
 rymb-0196 [Apolloprogrammet] Vilket Apollouppdrag var det första där människor rundade månen, i december 1968? → Apollo 8
 rymb-0201 [Apolloprogrammet] Hur gick det för besättningen på Apollo 13 år 1970? → Alla tre kom hem levande
+* rymc-0018 [Apolloprogrammet] Vilket Apollouppdrag blev det första som sköts upp med besättning, 1968? → Apollo 7
+* rymc-0019 [Apolloprogrammet] Varför kunde Apollo 10:s besättning inte ha landat på månen och sedan åkt hem igen? → Landarens uppstigningssteg var inte fulltankat
+* rymc-0020 [Apolloprogrammet] Vilken obemannad sond besökte Apollo 12:s astronauter på månen 1969 för att ta med delar hem? → Surveyor 3
+* rymc-0024 [Apolloprogrammet] Vad var Apollo 17 i december 1972 NASA:s första av sitt slag? → Nattuppskjutning
+* rymc-0026 [Apolloprogrammet] Hur många av Apolloprogrammets sju bemannade försök att landa på månen lyckades? → Sex
+* rymc-0144 [Apolloprogrammet] Vilken högtid inföll när Apollo 8 kretsade runt månen i december 1968? → Julafton
+* rymc-0146 [Artemisprogrammet] Vad heter NASA:s nya månprogram, vars första obemannade färd sköts upp 2022? → Artemis
+* rymc-0147 [Artemisprogrammet] Vad heter rymdkapseln som ska föra astronauterna i NASA:s Artemisprogram? → Orion
+* rymc-0148 [Artemisprogrammet] Vilket land utöver USA har en astronaut i Artemis II-besättningen, som presenterades 2023? → Kanada
+* rymc-0216 [Artemisprogrammet] Vilken raket är Artemisprogrammets huvudsakliga bärraket? → Space Launch System
+* rymd-0010 [Asterismer] Vad kallas asterismen av stjärnor som bildar Lejonets huvud och man? → Skäran
+* rymd-0159 [Asterismer] Vad kallas ett stjärnmönster som inte räknas som en officiell stjärnbild? → Asterism
+* rymd-0160 [Asterismer] Vilken av dessa är en asterism och inte en stjärnbild? → Sommartriangeln
+* rymd-0219 [Asterismer] Vad kallas asterismen i Lilla björnen, som liknar en känd asterism i miniatyr? → Lilla karlavagnen
 ryma-0142 [Asteroider] Vilken asteroid kommer att passera bara cirka 30 000 km från jorden fredagen den 13 april 2029? → Apophis
 ryma-0144 [Asteroider] Vilken asteroidmåne träffades avsiktligt av NASA:s sond DART år 2022? → Dimorphos
 ryma-0146 [Asteroider] Efter vilken romersk gudinna är asteroiden Vesta uppkallad? → Eldens och härdens gudinna
 ryma-0148 [Asteroider] Vad kallas asteroiderna som delar bana med Jupiter, 60 grader före och efter planeten? → Trojaner
+* rymc-0103 [Asteroidsonder] Från vilken asteroid hämtade NASA:s sond OSIRIS-REx ett prov som landade på jorden 2023? → Bennu
+* rymc-0104 [Asteroidsonder] På vilken asteroid landade NEAR Shoemaker 2001, som första rymdsond på en asteroid? → Eros
+* rymc-0105 [Asteroidsonder] Vad är speciellt med asteroiden 16 Psyche, målet för en NASA-sond? → Den består till stor del av metall
+* rymc-0186 [Asteroidsonder] Vad heter ESA:s rymdsond som 2024 skickades till asteroiden som NASA:s DART krockade med? → Hera
+* rymd-0142 [Astrologi] Hur många grader av himlen omfattar vart och ett av de tolv stjärntecknen? → 30 grader
+* rymd-0144 [Astrologi] Vad kallas astrologiska förutsägelser som bygger på de tolv stjärntecknen? → Horoskop
 rymb-0187 [Astronauter] Vem blev 1961 den förste amerikanen i rymden? → Alan Shepard
 rymb-0188 [Astronauter] Vem blev 1962 den förste amerikanen i omloppsbana runt jorden? → John Glenn
 rymb-0189 [Astronauter] Hur gammal var John Glenn när han flög ut i rymden igen 1998? → 77 år
 rymb-0192 [Astronauter] Vilket var USA:s första rymdprogram med astronauter, med start 1959? → Mercuryprogrammet
 rymb-0193 [Astronauter] Hur många astronauter rymdes i en kapsel i USA:s Geminiprogram? → Två
 rymb-0228 [Astronauter] Vem blev 1978 den första tysken i rymden? → Sigmund Jähn
+* rymc-0039 [Astronauter] Vem blev 1983 den förste afroamerikanen i rymden? → Guion Bluford
+* rymc-0051 [Astronauter] Vem var den ende av de sju första amerikanska astronauterna som flög i både Mercury, Gemini och Apollo? → Wally Schirra
+* rymd-0124 [Astronomer] Vilket fenomen förklarade James Bradley 1727 när han studerade stjärnornas positioner? → Ljusets aberration
 ryma-0174 [Astronomihistoria] Vilken planets faser bekräftade Galileo Galilei med sitt teleskop? → Venus
 ryma-0176 [Astronomihistoria] I vilket nuvarande svenskt landskap föddes astronomen Tycho Brahe 1546? → Skåne
 ryma-0178 [Astronomihistoria] Vilken svensk lade 1734 fram den första versionen av idén att solsystemet bildats ur ett gasmoln? → Emanuel Swedenborg
 ryma-0230 [Astronomihistoria] I vilket nuvarande land föddes astronomen Nikolaus Kopernikus? → Polen
 ryma-0015 [Avstånd i rymden] Vad kallas längdmåttet som motsvarar medelavståndet mellan jorden och solen? → Astronomisk enhet
-ryma-0016 [Avstånd i rymden] Ungefär hur lång är en astronomisk enhet? → 150 miljoner km
+ryma-0016 [Avstånd i rymden] Ungefär hur långt är det mellan jorden och solen i genomsnitt? → 150 miljoner km
 rymb-0028 [Avstånd i rymden] Vem mätte år 1838 avståndet till stjärnan 61 Cygni, det första till någon annan stjärna än solen? → Friedrich Bessel
 rymb-0246 [Avstånd i rymden] Ungefär hur lång sträcka motsvarar ett ljusår? → Cirka 9 461 miljarder km
+* rymc-0188 [Brittisk rymdfart] För vilket godisföretag arbetade kemisten Helen Sharman innan hon 1991 blev Storbritanniens första rymdfarare? → Mars
+* rymc-0027 [Bygget i omloppsbana] Vilket land står bakom modulerna och robotarmen Kibō på Internationella rymdstationen? → Japan
+* rymc-0173 [Bygget i omloppsbana] Varifrån får Internationella rymdstationen sin elektricitet? → Solceller
+* rymc-0191 [Bygget i omloppsbana] Vilket år sköts den första modulen till Internationella rymdstationen upp? → 1998
+* rymc-0192 [Bygget i omloppsbana] Vad är Canadarm2 på Internationella rymdstationen? → En robotarm
+* rymd-0030 [Cassiopeja] Vilken amerikansk astronaut gav en stjärna i Cassiopeja smeknamnet Navi, sitt mellannamn Ivan baklänges? → Virgil Grissom
+* rymd-0108 [Copernicus] Med vilken metod kunde Copernicus kvarlevor identifieras år 2008? → DNA-teknik
+* rymd-0067 [Dagjämning] Ungefär vilket datum infaller vårdagjämningen? → 20 eller 21 mars
+* rymd-0068 [Dagjämning] Varför blir dagen något längre än natten även vid dagjämningen? → Solstrålarna bryts i atmosfären
+* rymc-0201 [Danmark i rymden] Med vilket rymdföretags farkost flög dansken Andreas Mogensen till ISS 2023? → SpaceX
 rymb-0183 [Djur i rymden] Vilka djur var Belka och Strelka, som sköts upp i omloppsbana 1960? → Hundar
+* rymc-0128 [Djur i rymden] Vilket djur var Ham, som flög ut i rymden 1961 inom Mercuryprogrammet? → En schimpans
+* rymc-0129 [Djur i rymden] Vilka djur blev 1947 de första som avsiktligt skickades upp i rymden, med en V2-raket? → Fruktflugor
+* rymc-0204 [Djur i rymden] Vilket djur var Félicette, som Frankrike skickade upp i rymden 1963? → En katt
+* rymc-0249 [Djur i rymden] Vilka djur färdades 1968 med sovjetiska Zond 5 runt månen, före de första människorna? → Sköldpaddor
 rymb-0011 [Djurkretsen] Vilken är den ljusstarkaste stjärnan i stjärnbilden Jungfrun? → Spica
 rymb-0015 [Djurkretsen] Vilken stjärnbild har fått sitt namn av stjärnorna Castor och Pollux? → Tvillingarna
 rymb-0017 [Djurkretsen] Vilken är den ljusstarkaste stjärnan i stjärnbilden Lejonet? → Regulus
 rymb-0043 [Djurkretsen] Vilken stjärnbild ingår formellt i zodiaken men saknas bland astrologins tolv stjärntecken? → Ormbäraren
 rymb-0235 [Djurkretsen] I hur många stjärntecken delas zodiaken traditionellt in? → Tolv
+* rymd-0003 [Djurkretsen] Med vilket stjärntecken börjar zodiaken traditionellt, vid vårdagjämningen? → Väduren
+* rymd-0013 [Djurkretsen] Vilken är den största stjärnbilden i djurkretsen? → Jungfrun
+* rymd-0242 [Djurkretsen] Vilken av dessa stjärnbilder ligger i djurkretsen? → Skytten
 ryma-0107 [Dvärgar i rymden] Vad kallade Percival Lowell den okända planet han letade efter bortom Neptunus? → Planet X
 ryma-0110 [Dvärgar i rymden] Vilket krav för att räknas som planet uppfyller inte en dvärgplanet? → Den har inte rensat sin omloppsbana
 ryma-0113 [Dvärgar i rymden] Vilken var den första asteroiden som upptäcktes, år 1801? → Ceres
@@ -35,7 +84,7 @@ ryma-0208 [Dvärgar i rymden] Dvärgplaneten Eris är uppkallad efter den grekis
 ryma-0105 [Dvärgplaneter] Vem föreslog namnet Pluto år 1930? → En elvaårig skolflicka i Oxford
 ryma-0108 [Dvärgplaneter] Vad består Plutos yta till största delen av? → Kväveis
 ryma-0111 [Dvärgplaneter] Vilken dvärgplanet kallades först inofficiellt Xena och solsystemets tionde planet? → Eris
-ryma-0114 [Dvärgplaneter] Vem upptäckte Ceres på nyårsdagen 1801? → Giuseppe Piazzi
+ryma-0114 [Dvärgplaneter] Vem upptäckte på nyårsdagen 1801 ett nytt objekt mellan Mars och Jupiter? → Giuseppe Piazzi
 ryma-0117 [Dvärgplaneter] Vilket kodnamn hade dvärgplaneten Makemake eftersom den hittades strax efter påsk? → Easterbunny
 ryma-0209 [Dvärgplaneter] Vilken Disneyfigur från 1930 tros ha fått sitt namn efter en nyupptäckt himlakropp? → Pluto
 vrl-0136 [Dvärgplaneter] Vilken av dessa himlakroppar räknas som dvärgplanet? → Ceres
@@ -43,22 +92,43 @@ rymb-0019 [Döda stjärnor] Ungefär hur stor diameter har en typisk neutronstj�
 rymb-0020 [Döda stjärnor] Vem upptäckte den första pulsaren år 1967? → Jocelyn Bell
 rymb-0021 [Döda stjärnor] Ungefär hur stor massa kan en vit dvärg högst ha enligt Chandrasekhargränsen? → 1,4 solmassor
 rymb-0022 [Döda stjärnor] Vad kallas en vit dvärg som har svalnat så mycket att den inte längre avger synligt ljus? → Svart dvärg
+* rymd-0179 [Egyptisk astronomi] Vilken stjärnas första synliga uppgång på året låg till grund för den egyptiska kalendern? → Sirius
 rymb-0095 [Einsteins arv] Vilken tysk astronom fann 1916 en lösning på Einsteins fältekvationer som beskriver ett svart hål? → Karl Schwarzschild
 vrl-0121 [Ett år i rymden] Ungefär hur lång tid tar det för Neptunus att gå ett varv runt solen? → 165 år
 vrl-0123 [Ett år i rymden] Hur lång är Merkurius omloppstid runt solen? → Cirka 88 dygn
+* rymc-0195 [Europeiska raketer] Vilket år gjorde den europeiska raketen Ariane 6 sin första uppskjutning? → 2024
+* rymc-0196 [Europeiska raketer] Vilket land leder och betalar största delen av den europeiska raketen Vega? → Italien
 rymb-0101 [Exoplaneter] Vilken exoplanet var den första som bekräftades kretsa kring en normal, solliknande stjärna? → 51 Pegasi b
 rymb-0102 [Exoplaneter] Hur många jordliknande planeter hade forskarna 2017 hittat kring stjärnan Trappist-1? → Sju
 rymb-0103 [Exoplaneter] Vad var rymdteleskopet Keplers huvuduppgift? → Att leta efter jordliknande planeter
 rymb-0233 [Exoplaneter] Vad kallas en planet som befinner sig utanför vårt eget solsystem? → Exoplanet
+* rymd-0149 [Fabeldjur på himlen] Vilket fabeldjur föreställer stjärnbilden Monoceros? → En enhörning
+* rymc-0070 [Finsk rymdfart] Vilka byggde Finlands första satellit Aalto-1, uppskjuten 2017? → Universitetsstudenter
 rymb-0154 [Flaskpost i rymden] Vad skickades med rymdsonderna Voyager 1 och 2 som en flaskpost till eventuella utomjordingar? → En grammofonskiva
 rymb-0156 [Flaskpost i rymden] Vad fästes på utsidan av rymdsonden Pioneer 10 som ett meddelande till utomjordingar? → En plakett med symboler
+* rymd-0032 [Forna polstjärnor] Vilken stjärna i stjärnbilden Draken var polstjärna under årtusendena fram till omkring 1800 f.Kr.? → Thuban
+* rymd-0183 [Forntida observatorier] Mot vilken soluppgång är Stonehenges nordöstra öppning riktad? → Midsommarsolens uppgång
+* rymc-0127 [Framtidens rymdfart] Vad kallas det tänkta bygget där last ska färdas längs en kabel från jordytan ut i rymden? → Rymdhiss
+* rymc-0187 [Framtidens rymdfart] Vad heter den planerade rymdstationen som ska kretsa runt månen? → Lunar Gateway
 rymb-0098 [Fysik i rymden] Vilket observatorium med detektorer i Louisiana och Washington ska fånga upp gravitationsvågor? → LIGO
 rymb-0005 [Fåglar på himlen] Altair är den starkast lysande stjärnan i vilken stjärnbild? → Örnen
 rymb-0044 [Fåglar på himlen] I vilken stjärnbild finns asterismen Norra korset? → Svanen
+* rymd-0152 [Fåglar på himlen] Vilken fågel föreställer stjärnbilden Pavo? → En påfågel
+* rymd-0238 [Fåglar på himlen] Vilken fågel föreställer stjärnbilden Cygnus? → En svan
+* rymd-0136 [Födelsetecken] Vilket stjärntecken har den som är född på julafton? → Stenbocken
+* rymd-0138 [Födelsetecken] Vilket stjärntecken har den som är född på halloween? → Skorpionen
+* rymd-0191 [Födelsetecken] Vilket stjärntecken har den som är född den 1 mars? → Fiskarna
+* rymd-0086 [Förmörkelseknep] Vilken princip gör att ljusfläckarna under ett lövträd visar formen på en förmörkad sol? → Hålkamera
 ryma-0152 [Förmörkelser] Varför blir månen rödaktig i stället för helt svart vid en total månförmörkelse? → Solljus bryts in genom jordens atmosfär
 ryma-0155 [Förmörkelser] Efter hur lång tid upprepas förmörkelser i nästan samma form enligt saroscykeln? → Drygt 18 år
 ryma-0158 [Förmörkelser] Vilken svensk blev 1733 den förste att beskriva solens protuberanser, vid en solförmörkelse i Göteborg? → Birger Wassenius
 ryma-0246 [Förmörkelser] Vilken sorts solförmörkelse är vanligast av totala och ringformiga? → Ringformiga
+* rymd-0093 [Förmörkelser] Vad kallas det när både solen och den förmörkade månen syns på himlen samtidigt? → Selenelion
+* rymd-0094 [Förmörkelser] Varifrån kan man se en månförmörkelse, till skillnad från en solförmörkelse? → Från jordens hela nattsida
+* rymd-0095 [Förmörkelser] Vad kan göra en total månförmörkelse ovanligt mörk, nästan grå? → Ett stort vulkanutbrott
+* rymd-0096 [Förmörkelser i historien] Vilket himlafenomen förutsade Columbus 1504 för att få fortsatt proviant av Jamaicas invånare? → En månförmörkelse
+* rymd-0097 [Förmörkelser i historien] Vilken filosof ska enligt Herodotos ha förutsagt solförmörkelsen som avbröt slaget vid Halys 585 f.Kr.? → Thales
+* rymd-0021 [Försvunna stjärnbilder] Vilken stor antik stjärnbild har delats upp i Kölen, Akterskeppet och Seglet? → Skeppet Argo
 rymb-0062 [Galaxer] Vad tros Vintergatan och Andromedagalaxen bli när de krockar i framtiden? → En stor elliptisk galax
 rymb-0064 [Galaxer] I vilken galax observerade man för första gången en spiralstruktur, cirka 1850? → Malströmsgalaxen
 rymb-0066 [Galaxer] Vad kallas en extremt ljusstark och avlägsen aktiv galaxkärna? → Kvasar
@@ -69,21 +139,47 @@ vrl-0155 [Galaxer] Vilken är Vintergatans närmaste granngalax, om man bortser 
 rymb-0059 [Galaxhopar] Vad kallas den grupp av ett 50-tal närbelägna galaxer som Vintergatan ingår i? → Lokala galaxhopen
 rymb-0060 [Galaxhopar] Vilken galax är den tredje största i Lokala galaxhopen, efter Andromedagalaxen och Vintergatan? → Triangelgalaxen
 rymb-0067 [Galaxhopar] Vad betyder Laniakea, namnet på den superhop av galaxer som Vintergatan ingår i? → Vidsträckt himmel
+* rymd-0118 [Galileo] Vilken vetenskapsman ställdes 1633 inför inkvisitionen för att ha försvarat att jorden kretsar kring solen? → Galileo Galilei
+* rymd-0119 [Galileo] Vad hette boken från 1610 där Galileo presenterade sina upptäckter på himlen? → Sidereus Nuncius
+* rymd-0120 [Galileo] Vad såg Galileo att Vintergatans töckniga band bestod av? → Enskilda stjärnor
+* rymd-0162 [Gamla instrument] Vilket instrument användes förr för att mäta himlakroppars höjd och ur den beräkna latituden? → Astrolabium
+* rymc-0012 [Geminiprogrammet] Vad lyckades Gemini 8 med Neil Armstrong ombord göra för första gången 1966? → Docka två farkoster i rymden
+* rymc-0246 [Geminiprogrammet] Hur nära varandra kom Gemini 6A och Gemini 7 när de flög i formation i december 1965? → Cirka 30 centimeter
+* rymd-0022 [Glömda stjärnbilder] Efter vilken nedlagd stjärnbild har meteorskuren kvadrantiderna fått sitt namn? → Murkvadranten
+* rymd-0178 [Gregorianska kalendern] Hur långt är den gregorianska kalenderns år i genomsnitt? → 365,2425 dagar
 ryma-0047 [Gudar i rymden] Vilken planet är uppkallad efter romarnas krigsgud? → Mars
 ryma-0061 [Gudar i rymden] Vilken planet är uppkallad efter den högste guden i romersk mytologi? → Jupiter
 ryma-0096 [Gudar i rymden] Vilken planet är uppkallad efter romarnas havsgud? → Neptunus
 ryma-0205 [Gudar i rymden] Vilken grekisk gud har gett namn åt planeten Uranus? → Himmelsguden Ouranos
 ryma-0235 [Gudar i rymden] Planeten Saturnus är uppkallad efter en romersk gud som dyrkades för vad? → Sådd och fruktbarhet
 ryma-0247 [Gudar i rymden] Vilken planet bär samma namn som romarnas gud för handel och köpmän? → Merkurius
+* rymd-0016 [Gudar och stjärnor] Vilka två gestalter förvandlade sig enligt myten till de fiskar som blev stjärnbilden Fiskarna? → Venus och Cupido
+* rymd-0017 [Gudar och stjärnor] Vilken gud från antikens mytologi anses stjärnbilden Ormbäraren föreställa? → Asklepios
+* rymd-0194 [Gudar och stjärnor] Vilken jordbruksgudinna brukar stjärnbilden Jungfrun oftast sägas föreställa? → Demeter
+* rymd-0123 [Halley] Till vilken ö reste Edmond Halley 1676 för att kartlägga södra stjärnhimlen? → S:t Helena
+* rymd-0008 [Herakles på himlen] Vilken stjärnbild i djurkretsen sägs föreställa djuret som Hera skickade för att störa Herakles kamp mot hydran? → Kräftan
+* rymd-0125 [Herschel] Vilket yrke hade William Herschel innan han blev astronom? → Musiker
+* rymd-0122 [Hevelius] Vilket yrke hade astronomen Johannes Hevelius i Danzig vid sidan av astronomin? → Bryggare
 ryma-0129 [Himlafenomen] Vad kallas ljusstrecket när en liten sten från rymden brinner upp i atmosfären? → Meteor
 ryma-0169 [Himlafenomen] Vad kallas en mindre himlakropp av is och stoft som får en lysande svans nära solen? → Komet
 ryma-0210 [Himlafenomen] Vad kallas de mörka områden som ibland syns på solens yta? → Solfläckar
+* rymd-0199 [Himlafenomen] Vad kallas det när månen passerar framför och tillfälligt döljer en stjärna eller planet? → Ockultation
 ryma-0024 [Himlakroppar] Vilken planet kallas både morgonstjärnan och aftonstjärnan? → Venus
 ryma-0099 [Himlakroppar] På vilken planet fanns den stora mörka fläcken som Voyager 2 fotograferade 1989? → Neptunus
 ryma-0166 [Himlakroppar] Vilken är den enda himlakropp där man vet att det finns liv? → Jorden
 ryma-0189 [Himlakroppar] Vilken är den enda himlakroppen utöver jorden som människor har landat på? → Månen
 ryma-0211 [Himlakroppar] Vilken är den närmaste stjärnan sett från jorden? → Solen
 ryma-0224 [Himlakroppar] Vilken är den enda stenplaneten med aktiv plattektonik? → Jorden
+* rymd-0023 [Himlar i andra kulturer] Vilken fågel ser flera australiska urinvånarkulturer i Vintergatans mörka stoftmoln? → En emu
+* rymd-0071 [Himlavalvet] Vad kallas den punkt på himlavalvet som ligger rakt ovanför betraktaren? → Zenit
+* rymd-0197 [Himlavalvet] Vad kallas punkten rakt under betraktaren, motsatsen till zenit? → Nadir
+* rymd-0225 [Himlavalvet] Vad kallas jordens ekvator projicerad ut på himlen? → Himmelsekvatorn
+* rymd-0233 [Himlavalvet] Vad kallas den himmelskoordinat som anger hur många grader norr eller söder om himmelsekvatorn ett objekt står? → Deklination
+* rymd-0147 [Himlens djur] Vilket djur föreställer stjärnbilden Delphinus? → En delfin
+* rymd-0150 [Himlens djur] Vilket djur föreställer stjärnbilden Musca? → En fluga
+* rymd-0153 [Himlens djur] Vilket djur föreställer stjärnbilden Taurus? → En tjur
+* rymd-0145 [Himlens läror] Vad kallas den förmenta konsten att ur himlakropparnas lägen dra slutsatser om människors öden? → Astrologi
+* rymd-0146 [Himlens läror] Vad kallas vetenskapen om himlakropparna och universum? → Astronomi
 ryma-0180 [Himlens mekanik] Vad kallas den tänkta bana på himlen som solen tycks följa under året? → Ekliptikan
 ryma-0181 [Himlens mekanik] Vad kallas rörelsen när en himlakropp går i motsatt riktning mot den normala i solsystemet? → Retrograd rörelse
 ryma-0182 [Himlens mekanik] Vad kallas de fem punkter där ett litet föremål kan följa med två stora himlakroppar i deras rotation? → Lagrangepunkter
@@ -91,40 +187,83 @@ ryma-0183 [Himlens mekanik] I vilken stad hölls IAU:s generalförsamling 2006, 
 ryma-0202 [Himlens mekanik] Vad kallas det när Jupiter och Saturnus står mycket nära varandra på himlen, ungefär vart 20:e år? → Stor konjunktion
 ryma-0249 [Himlens mekanik] Var i sin bana runt solen rör sig en planet snabbast? → Där den är närmast solen
 vet-0163 [Himlens upptäckter] Vilken planet hittades 1846 med hjälp av matematiska beräkningar av dess position? → Neptunus
+* rymd-0039 [Himmelska drottningar] Vilken stjärnbild symboliserar en egyptisk drottnings offrade hår? → Berenikes hår
+* rymd-0193 [Himmelska drottningar] Vilken drottning, mor till Andromeda, sattes enligt myten på himlen för att hon skrutit om sin skönhet? → Kassiopeia
+* rymd-0196 [Hitta på himlen] Vilka stjärnor i Karlavagnen använder man för att hitta Polstjärnan? → De två bakersta i själva vagnen
+* rymd-0140 [Horoskop] Vilket stjärntecken har den som är född på luciadagen? → Skytten
+* rymd-0224 [Horoskop] Vilket stjärntecken har den som är född på Sveriges nationaldag? → Tvillingarna
 ryma-0048 [I tur och ordning] Vilken planet är den fjärde i ordningen från solen? → Mars
 ryma-0079 [I tur och ordning] Vilken planet är den sjätte i ordningen från solen? → Saturnus
 ryma-0094 [I tur och ordning] Vilken planet är den sjunde i ordningen från solen? → Uranus
 ryma-0160 [I tur och ordning] Vilken planet ligger mellan Venus och Mars? → Jorden
 ryma-0185 [I tur och ordning] Vilken planet är den femte i ordningen från solen? → Jupiter
+* rymc-0189 [Indisk rymdfart] Vem blev 1984 den förste indiern i rymden? → Rakesh Sharma
 ryma-0021 [Innerst inne] Vilken teori förklarade till slut den gåtfulla förskjutningen av Merkurius bana? → Allmänna relativitetsteorin
 ryma-0203 [Innerst inne] Varför skiftar yttemperaturen så extremt på Merkurius, från –173 till +427 °C? → Den har nästan ingen atmosfär
 ryma-0236 [Innerst inne] När på dygnet kan man se planeten Merkurius från jorden? → Bara en kort stund morgon eller kväll
+* rymc-0214 [Interkosmos] Från vilket land kom Vladimír Remek, som 1978 blev den förste rymdfararen som varken var amerikan eller sovjetmedborgare? → Tjeckoslovakien
 ryma-0122 [Isiga besökare] På vilket berömt medeltida broderi finns Halleys komet avbildad? → Bayeuxtapeten
 ryma-0125 [Isiga besökare] Vad kallas det ljusa molnet av gas och stoft som omger en komets kärna? → Koma
 ryma-0128 [Isiga besökare] Vad uppstår när jorden passerar genom resterna i en komets bana? → Meteorregn
-ryma-0242 [Isiga besökare] Vilka upptäckte kometen Hale–Bopp år 1995? → Två amatörastronomer
+ryma-0242 [Isiga besökare] Vilka upptäckte den stora kometen år 1995? → Två amatörastronomer
 ryma-0088 [Isjättar] Ungefär hur lång tid tar det för Uranus att gå ett varv runt solen? → 84 år
 ryma-0092 [Isjättar] Vad ville upptäckaren av Uranus att planeten skulle heta? → Georgium Sidus
 ryma-0233 [Isjättar] Hur länge varar vintern vid Uranus poler, på grund av planetens extrema axellutning? → 42 år
+* rymd-0103 [Islamisk astronomi] Vilken persisk astronom beskrev Stora magellanska molnet redan på 900-talet? → As-Sufi
+* rymd-0104 [Islamisk astronomi] I vilken stad lät Timur Lenks sonson Ulug Beg bygga ett stort observatorium på 1420-talet? → Samarkand
+* rymc-0244 [Japans rymdfart] Vilket smeknamn fick den japanska månlandaren SLIM för sin extremt precisa landning 2024? → Moon Sniper
 ryma-0035 [Jordens följeslagare] Vad kallas den himlakropp av Mars storlek som tros ha kolliderat med jorden och gett upphov till månen? → Theia
 ryma-0038 [Jordens följeslagare] Ungefär hur stor är månens diameter jämfört med jordens? → En fjärdedel
 ryma-0042 [Jordens följeslagare] Vilken plats har jordens måne bland solsystemets största månar? → Femte största
 ryma-0046 [Jordens följeslagare] Vad heter månen på latin? → Luna
 ryma-0190 [Jordens följeslagare] Ungefär hur mycket väger man på månen jämfört med på jorden? → En sjättedel
+* rymd-0222 [Jordens år] Ungefär hur många dagar tar det för jorden att gå ett varv runt solen? → Cirka 365,24
 ryma-0031 [Jordklotet] Vad är huvudorsaken till att vi har årstider på jorden? → Jordaxelns lutning
 ryma-0223 [Jordklotet] När på året är jorden som närmast solen? → Ungefär två veckor efter vintersolståndet
 ryma-0069 [Jupiters månar] Vilken av Jupiters månar tros dölja ett hav av flytande vatten under sitt istäcke? → Europa
 ryma-0072 [Jupiters månar] Vad kallade Galileo de fyra månar han upptäckte 1610, för att hedra sin beskyddare? → De mediceiska stjärnorna
 ryma-0168 [Jupiters månar] Vilken av Jupiters fyra stora månar delar namn med en världsdel? → Europa
 ryma-0240 [Jupiters månar] Varför har Jupiters måne Europa nästan inga kratrar? → Den är täckt av is
-ryma-0063 [Jätteplaneten] Ungefär hur långt är ett dygn på Jupiter? → 10 timmar
+* rymc-0236 [Jupitersonder] Vad släppte rymdsonden Galileo ner i Jupiters atmosfär när den nådde planeten 1995? → En mätsond
+* rymc-0043 [Jurij Gagarin] Hur omkom Jurij Gagarin år 1968? → Hans plan havererade på en övningsflygning
+* rymc-0044 [Jurij Gagarin] Vilken rysk stad bytte 1968 namn till Gagarin för att hedra rymdpionjären? → Gzjatsk
+* rymc-0143 [Jurij Gagarin] Hur landade Jurij Gagarin efter sin rymdfärd 1961? → Han hoppade ut och landade i fallskärm
+* rymc-0230 [Jurij Gagarin] Vilket datum 1961 gjorde Jurij Gagarin sin rymdfärd med Vostok 1? → 12 april
+ryma-0063 [Jätteplaneten] Ungefär hur långt är ett dygn på solsystemets största planet? → 10 timmar
 ryma-0065 [Jätteplaneten] Vilka två ämnen består Jupiter huvudsakligen av? → Väte och helium
-ryma-0067 [Jätteplaneten] Vad var ovanligt med kometen Shoemaker–Levy 9 innan den kraschade? → Den kretsade runt Jupiter i stället för solen
+ryma-0067 [Jätteplaneten] Vad var ovanligt med kometen som 1994 gick sönder och kraschade på en planet? → Den kretsade runt Jupiter i stället för solen
 ryma-0199 [Jätteplaneten] Varför blev Jupiter aldrig en stjärna, trots att den består av samma ämnen? → Den hade för liten massa
+* rymd-0169 [Kalendern] Hur många dagar har ett skottår? → 366
+* rymd-0173 [Kalendern] Ungefär hur många månvarv går det på ett solår? → 12
+* rymd-0221 [Kalendern] Vilken sorts kalender är den gregorianska kalender som används i Sverige? → En solkalender
+* rymd-0105 [Kalenderreformer] Vilken persisk poet och astronom ledde arbetet med Jalal-kalendern på 1000-talet? → Omar Khayyam
+* rymd-0206 [Kalenderreformer] Vilket år införde Danmark och Norge den gregorianska kalendern, med astronomen Ole Rømer som drivande? → 1700
+* rymd-0175 [Kalendertyper] Vad kallas en kalender som, liksom den judiska och den kinesiska, följer både månen och solen? → Lunisolarkalender
+* rymd-0177 [Kalendertyper] Vad kallas den extra månad som läggs in i lunisolarkalendrar som den judiska? → Skottmånad
+* rymc-0056 [Kanadas rymdfart] Vilken före detta kanadensisk astronaut blev landets utrikesminister år 2021? → Marc Garneau
+* rymd-0024 [Karlavagnen] Vad kallades Karlavagnen i Skandinavien under vikingatiden? → Odens vagn
+* rymd-0025 [Karlavagnen] Vad kallas Karlavagnen ofta i Storbritannien? → Plogen
+* rymd-0239 [Kejserliga astronomer] Hos vilken kejsare var Johannes Kepler hovastronom från 1601? → Rudolf II
+* rymd-0114 [Kepler] Vilken nationalitet hade astronomen Johannes Kepler? → Tysk
+* rymd-0115 [Kepler] Vad handlar Johannes Keplers postumt utgivna verk Somnium om? → En resa till månen
+* rymd-0116 [Kepler] Med vilka geometriska kroppar försökte den unge Kepler förklara avstånden mellan planeternas sfärer? → De fem platonska kropparna
+* rymd-0117 [Kepler] Volymen av vad beräknade Kepler i ett geometriskt arbete från 1615? → Vinfat
+* rymd-0216 [Kikare och teleskop] Vad anger den andra siffran i en kikarbeteckning som 10x50? → Objektivets diameter i millimeter
+* rymd-0217 [Kikare och teleskop] Vad kallas ett teleskop som är uppbyggt av linser i stället för speglar? → Refraktor
+* rymd-0231 [Kikare och teleskop] Vad kallas linsen som man tittar i på ett teleskop? → Okular
+* rymc-0007 [Kinas raketer] Vilken historisk händelse har gett namn åt Kinas raketserie Chang Zheng? → Den långa marschen
 rymb-0182 [Kinas rymdfart] Vad heter Kinas första rover som har landat på en annan planet? → Zhurong
 rymb-0216 [Kinas rymdfart] Vad hette Kinas första bemannade rymdfarkost, uppskjuten 2003? → Shenzhou 5
 rymb-0217 [Kinas rymdfart] Vilket land driver rymdstationen Tiangong? → Kina
 rymb-0218 [Kinas rymdfart] Vad kallas kinesiska rymdfarare ofta? → Taikonauter
+* rymc-0033 [Kinas rymdfart] Vad betyder namnet Tiangong, som Kina har gett sina rymdstationer? → Det himmelska palatset
+* rymc-0049 [Kinas rymdfart] Vem blev år 2003 den förste kinesen i rymden? → Yang Liwei
+* rymc-0223 [Kinas rymdfart] Vilken sång spelade Kinas första satellit Dong Fang Hong 1 från 1970? → Östern är röd
+* rymd-0106 [Kinesisk astronomi] Vilken kinesisk vetenskapsman byggde 1093 en tolv meter hög vattendriven astronomisk klocka i Kaifeng? → Su Song
+* rymd-0180 [Kinesisk kalender] Vid vilken nymåne efter vintersolståndet brukar det kinesiska nyåret infalla? → Den andra
+* rymd-0204 [Kinesisk zodiak] Hur många år omfattar den kinesiska kalenderns cykel med djurnamn? → 12
+* rymd-0037 [Klara stjärnor] Vilken är den ljusstarkaste stjärnan på norra stjärnhimlen? → Arcturus
+* rymd-0235 [Klara stjärnor] Vilken är den ljusstarkaste stjärnan i stjärnbilden Orion? → Rigel
 ryma-0120 [Kometer] Efter vem är Halleys komet uppkallad? → Edmond Halley
 ryma-0123 [Kometer] Vilket gift upptäckte man i svansen på Halleys komet, vilket ledde till panik 1910? → Cyanid
 ryma-0126 [Kometer] Hur brukar en komets kärna beskrivas i bildlig mening? → Som en smutsig snöboll
@@ -133,6 +272,8 @@ vet-0164 [Kometer] Ungefär hur lång är omloppstiden för Halleys komet? → 7
 rymb-0171 [Kometjägare] Efter vilken historisk fornlämning har ESA:s kometsond Rosetta fått sitt namn? → Rosettestenen
 rymb-0172 [Kometjägare] Vad landade ESA:s landare Philae på i november 2014? → En komet
 rymb-0173 [Kometjägare] Vad gjorde en del av rymdsonden Deep Impact med kometen Tempel 1 år 2005? → Kolliderade med den
+* rymc-0102 [Kometsonder] Vad samlade NASA:s sond Stardust in och skickade hem till jorden 2006? → Partiklar från en komet
+* rymc-0237 [Kometsonder] Vad skilde ESA:s sond Rosetta från tidigare kometsonder som Giotto och Stardust? → Den följde med kometen i stället för att flyga förbi
 rymb-0245 [Kosmiska gåtor] Vad frågar sig den så kallade Olbers paradox? → Varför det är mörkt på natten
 rymb-0073 [Kosmologi] Vem visade 1924 med hjälp av cepheider att Andromedagalaxen ligger utanför Vintergatan? → Edwin Hubble
 rymb-0076 [Kosmologi] Vad slöt sig Edwin Hubble till när han såg att galaxerna rör sig från varandra? → Att universum expanderar
@@ -143,6 +284,12 @@ rymb-0152 [Kosmonauter] Vad heter centrumet för rysk kosmonaututbildning utanf�
 rymb-0153 [Kosmonauter] Vad kallas rymdfarare i Rysslands rymdorganisationer? → Kosmonauter
 rymb-0186 [Kosmonauter] Vem blev 1961 den första människan att sova i rymden? → German Titov
 rymb-0212 [Kosmonauter] Hur många dagar i sträck tillbringade kosmonauten Valerij Poljakov ombord på Mir? → 437
+* rymc-0008 [Kosmonauter] Ungefär hur länge kretsade German Titov runt jorden med Vostok 2 år 1961? → 25 timmar
+* rymc-0009 [Kosmonauter] Vad flög besättningen på Voschod 1 år 1964 för första gången utan? → Rymddräkter
+* rymc-0034 [Kosmonauter] Vilken kosmonaut omkom 1967 när fallskärmarna till Sojuz 1 trasslade ihop sig? → Vladimir Komarov
+* rymc-0035 [Kosmonauter] Varför förolyckades besättningen på Sojuz 11 vid hemfärden från Saljut 1 år 1971? → Luften läckte ut ur kapseln
+* rymc-0036 [Kosmonauter] Vilken kosmonaut befann sig ombord på Mir när Sovjetunionen upplöstes? → Sergej Krikaljov
+* rymc-0232 [Kosmonauter] Vad var Aleksej Leonov, mannen bakom den första rymdpromenaden, också verksam som? → Konstnär
 ryma-0070 [Kring Jupiter] Vilken av Jupiters månar har den äldsta och mest kraterfyllda ytan man känner till i solsystemet? → Callisto
 ryma-0073 [Kring Jupiter] Vad skapar vulkanismen på solsystemets mest geologiskt aktiva måne? → Tidvattenkrafter från Jupiter och grannmånarna
 ryma-0239 [Kring Jupiter] Vilken av Jupiters månar är den näst största, nästan lika stor som Merkurius? → Callisto
@@ -150,9 +297,11 @@ ryma-0081 [Kring Saturnus] Vilken gas utgör nästan hela atmosfären på månen
 ryma-0083 [Kring Saturnus] Vad har man hittat på ytan av månen Titan? → Sjöar av flytande kolväten
 ryma-0085 [Kring Saturnus] Vad heter den jättelika kratern som täcker en tredjedel av Saturnus måne Mimas diameter? → Herschel
 ryma-0087 [Kring Saturnus] Vilken är solsystemets största måne som inte är formad som ett klot? → Hyperion
-ryma-0119 [Kuiperbältet] Vilken irländsk astronom förutspådde redan 1943 det bälte som oftast kallas Kuiperbältet? → Kenneth Edgeworth
+ryma-0119 [Kuiperbältet] Vilken irländsk astronom förutspådde redan 1943 ett bälte av isiga småkroppar utanför planeternas banor? → Kenneth Edgeworth
 ryma-0234 [Kuiperbältet] Vad kallas himlakroppar som kretsar kring solen på större avstånd än Neptunus? → Transneptunska objekt
 ryma-0248 [Kuiperbältet] Vilken himlakropp var det första kända objektet bortom Neptunus bana? → Pluto
+* rymc-0106 [Kuiperbältet] Vilket objekt i Kuiperbältet, av pressen kallat Ultima Thule, passerade New Horizons på nyårsdagen 2019? → Arrokoth
+* rymc-0238 [Kuiperbältet] Vilket rekord satte New Horizons vid uppskjutningen 2006? → Snabbaste rymdsonden direkt efter start
 ryma-0064 [Kung Jupiter] Hur stor är Jupiters massa jämfört med alla andra planeter tillsammans? → Ungefär 2,5 gånger så stor
 ryma-0066 [Kung Jupiter] Vilken komet slog ned på Jupiter i flera delar i juli 1994? → Shoemaker–Levy 9
 ryma-0198 [Kung Jupiter] Ungefär hur många gånger större än jordens är Jupiters diameter? → 11 gånger
@@ -160,66 +309,140 @@ ryma-0200 [Kung Jupiter] Ungefär hur många år tar det för Jupiter att gå et
 rymb-0026 [Kvinnor i astronomin] Vilken amerikansk astronom fastslog 1912 sambandet mellan period och ljusstyrka hos cepheider? → Henrietta Swan Leavitt
 rymb-0069 [Kvinnor i astronomin] Vem upptäckte Hästhuvudnebulosan år 1888? → Williamina Fleming
 rymb-0085 [Kvinnor i astronomin] Vilken amerikansk astronom blev känd för att galaxernas rotation avviker från den förväntade? → Vera Rubin
+* rymd-0127 [Kvinnor i astronomin] Vilken amerikansk astronom fick en guldmedalj av Danmarks kung för upptäckten av en komet 1847? → Maria Mitchell
+* rymd-0128 [Kvinnor i astronomin] Vad arbetade Annie Jump Cannon med att klassificera? → Stjärnors spektrum
+* rymd-0129 [Kvinnor i astronomin] Vad trodde man att solen huvudsakligen bestod av innan Cecilia Payne 1925 visade att den mest är väte? → Järn
+* rymc-0037 [Kvinnor i rymden] Vem blev 2007 den första kvinnliga befälhavaren på Internationella rymdstationen? → Peggy Whitson
+* rymc-0038 [Kvinnor i rymden] Vem blev 1992 den första afroamerikanska kvinnan i rymden? → Mae Jemison
+* rymc-0040 [Kvinnor i rymden] Vad studerade Sally Ride och blev senare professor i? → Fysik
+* rymc-0045 [Kvinnor i rymden] Vad arbetade Chiaki Mukai, Japans första kvinnliga rymdfarare, som innan hon blev astronaut? → Läkare
+* rymc-0050 [Kvinnor i rymden] Vem blev 1999 den första kvinnan att föra befälet på en rymdfärja? → Eileen Collins
+* rymc-0145 [Kvinnor i rymden] Vad blev Samantha Cristoforetti först med att brygga och dricka på ISS 2015? → Espresso
 rymb-0160 [Landning på Mars] Vilket år landade NASA:s landare Viking 1 på Mars? → 1976
 rymb-0164 [Landning på Mars] Vad hette den lilla rover som landade på Mars med Mars Pathfinder 1997? → Sojourner
 rymb-0165 [Landning på Mars] På vilken planet landade NASA:s rover Curiosity år 2012? → Mars
 rymb-0166 [Landning på Mars] Vad för slags farkost var Ingenuity, som följde med rovern Perseverance till Mars? → En helikopter
 rymb-0180 [Landning på Mars] Efter vilket fartyg är den brittiska marslandaren Beagle 2 uppkallad? → HMS Beagle
 rymb-0181 [Landning på Mars] Vilket land skickade marssonden Hope, även kallad Al Amal, år 2020? → Förenade Arabemiraten
+* rymc-0149 [Lastfarkoster] Efter vilken författare fick ESA:s första obemannade lastfarkost till ISS sitt namn? → Jules Verne
+* rymc-0213 [Lastfarkoster] Vad heter de obemannade ryska rymdfarkoster som förser rymdstationer med förnödenheter? → Progress
+* rymd-0029 [Lilla björnen] Vilken grekisk tänkare står för det första omnämnandet av Lilla björnen i grekiska texter? → Thales
+* rymc-0167 [Livet i rymden] Vad använder en rymdtoalett i stället för tyngdkraften för att samla in avfallet? → Luftflöden
+* rymc-0181 [Livet i rymden] Var sover astronauterna på Internationella rymdstationen? → I små sovkabiner
+* rymc-0028 [Livet på ISS] Vad blev kosmonauten Jurij Malentjenko först med att göra medan han var ombord på ISS? → Gifta sig
+* rymc-0174 [Livet på ISS] Vilka två språk måste alla i besättningen på ISS tala flytande? → Engelska och ryska
+* rymd-0057 [Ljus på himlen] Vad orsakar zodiakalljuset, det svaga ljuskägla som syns längs ekliptikan? → Solljus som reflekteras från stoftpartiklar
+* rymd-0058 [Ljus på himlen] Vad kallas den mycket svaga ljusglöden som ibland syns på natthimlen rakt mittemot solen? → Gegenschein
 rymb-0001 [Ljusa stjärnor] I vilken stjärnbild finns den röda superjätten Betelgeuse? → Orion
 rymb-0002 [Ljusa stjärnor] Vilken färg har superjätten Rigel i Orion? → Blåvit
 rymb-0003 [Ljusa stjärnor] Vilken är den ljusaste stjärnan i stjärnbilden Lyran? → Vega
 rymb-0008 [Ljusa stjärnor] Vilken är den ljusstarkaste stjärnan i stjärnbilden Oxen? → Aldebaran
 rymb-0012 [Ljusa stjärnor] Vilken är natthimlens näst starkast lysande stjärna, efter Sirius? → Canopus
-rymb-0046 [Ljusa stjärnor] I vilken stjärnbild finns natthimlens ljusstarkaste stjärna Sirius? → Stora hunden
+rymb-0046 [Ljusa stjärnor] I vilken stjärnbild finns stjärnan Sirius? → Stora hunden
 rymb-0244 [Ljusets färger] Vad kallas det när ljuset från en källa som rör sig bort från oss får längre våglängd? → Rödförskjutning
 ryma-0100 [Längst ut] Mellan vilka år låg Pluto närmare solen än Neptunus? → 1979–1999
 ryma-0186 [Längst ut] Vilken färg har Neptunus atmosfär? → Blå
+* rymc-0054 [Markkontrollen] Vilken NASA-flygledare är mest känd för att ha lett räddningen av Apollo 13:s besättning? → Gene Kranz
+* rymc-0090 [Marsbilar] Roveren Opportunity planerades för 90 dagar på Mars. Ungefär hur länge fungerade den? → Över femton år
+* rymc-0091 [Marsbilar] Vad hette tvillingroveren till Opportunity, som landade på Mars i januari 2004? → Spirit
+* rymc-0094 [Marsbilar] I vilken krater landade NASA:s rover Perseverance i februari 2021? → Jezero
+* rymc-0095 [Marsbilar] Hur fick NASA:s marsrover Perseverance sitt namn? → Genom en namntävling
+* rymc-0098 [Marsbilar] Efter vilken forskare är ESA:s marsrover i ExoMarsprogrammet uppkallad? → Rosalind Franklin
+* rymc-0217 [Marsbilar] Varför kunde marsroveren Spirit fungera mycket längre än de planerade 90 dagarna? → Vindar blåste rent solcellerna
 ryma-0050 [Marsresan] Ungefär hur långt är ett dygn på Mars? → 24 timmar och 40 minuter
 ryma-0053 [Marsresan] Vad heter det stora nedslagsbäckenet på Mars, ett av solsystemets största kratrar? → Hellas Planitia
 ryma-0056 [Marsresan] Vilken italiensk astronom kartlade Mars 1877 och gav upphov till myten om kanaler på planeten? → Giovanni Schiaparelli
 ryma-0059 [Marsresan] I vilken satir förutsades redan 1726 att Mars har två månar? → Gullivers resor
 ryma-0228 [Marsresan] I vilken form finns det mesta vattnet på Mars i dag? → Som is
+* rymc-0082 [Marssonder] Ungefär hur länge sände den sovjetiska landaren Mars 3 från Mars yta 1971 innan kontakten bröts? → Cirka 15 sekunder
+* rymc-0085 [Marssonder] Vilken rymdsond blev 1971 den första att gå in i omloppsbana runt en annan planet? → Mariner 9
+* rymc-0096 [Marssonder] Varför fick ESA:s marssond Mars Express sitt namn? → Den byggdes snabbare än liknande sonder
+* rymc-0097 [Marssonder] Vad hände med ESA:s marslandare Schiaparelli år 2016? → Den kraschade på ytan
+* rymc-0099 [Marssonder] Vilket land skickade marssonden Mangalyaan i omloppsbana runt Mars 2014? → Indien
+* rymd-0121 [Martyrer för vetenskapen?] Vilken italiensk filosof, som hävdade att universum har oändligt många världar, avrättades i Rom år 1600? → Giordano Bruno
+* rymd-0182 [Mayakalendern] Vilken planets cykler byggde mayafolkets kalendrar delvis på, vid sidan av solen och månen? → Venus
 rymb-0023 [Mellan stjärna och planet] Vad kallas ett objekt som är tyngre än de tyngsta gasjättarna men för lätt för att fusionera väte? → Brun dvärg
+* rymc-0013 [Mercuryprogrammet] Vad hette kapseln som Alan Shepard flög i 1961? → Freedom 7
+* rymc-0014 [Mercuryprogrammet] Vad hette John Glenns Mercurykapsel, som kretsade runt jorden 1962? → Friendship 7
+* rymc-0015 [Mercuryprogrammet] Ungefär hur länge varade Alan Shepards rymdfärd 1961, en kastbanefärd? → 15 minuter
+* rymc-0016 [Mercuryprogrammet] Hur många astronauter ingick i NASA:s första astronautgrupp, som presenterades 1959? → Sju
+* rymc-0233 [Mercuryprogrammet] Vilken politisk post hade John Glenn när han flög ut i rymden igen 1998? → Senator
 ryma-0020 [Merkurius] Vad heter den största kända nedslagskratern på Merkurius? → Calorisbassängen
 ryma-0022 [Merkurius] Ungefär hur många jorddygn varar ett soldygn på Merkurius? → 176
 ryma-0221 [Merkurius] Vilket grundämne är Merkurius stora kärna mycket rik på? → Järn
 ryma-0237 [Merkurius] Vilken himlakropps yta liknar Merkurius yta mest? → Månens
+* rymc-0107 [Merkurius] Vilken NASA-sond blev 2011 den första att gå i omloppsbana runt Merkurius? → Messenger
+* rymd-0126 [Messier] Hur många objekt omfattar Messiers katalog i dag? → 110
 rymb-0063 [Messierobjekt] Vilket nummer har Andromedagalaxen i Messiers katalog? → M31
 rymb-0065 [Messierobjekt] Vad letade Charles Messier egentligen efter när han katalogiserade nebulosor och galaxer? → Kometer
 ryma-0134 [Meteorregn] Vilket meteorregn har sin topp omkring den 12 augusti varje år? → Perseiderna
-ryma-0135 [Meteorregn] Vilken komet ger upphov till meteorregnet perseiderna? → Swift–Tuttle
+ryma-0135 [Meteorregn] Vilken komet lämnar efter sig det stoft som ger upphov till ett meteorregn som syns i augusti? → Swift–Tuttle
 ryma-0136 [Meteorregn] I vilken månad har meteorregnet leoniderna sitt maximum? → November
 ryma-0137 [Meteorregn] Vilken typ av himlakropp ger upphov till meteorregnet geminiderna i december? → En asteroid
-ryma-0218 [Meteorregn] Efter vilken stjärnbild har meteorregnet perseiderna fått sitt namn? → Perseus
+ryma-0218 [Meteorregn] Efter vilken stjärnbild har det meteorregn som toppar i mitten av augusti fått sitt namn? → Perseus
 ryma-0251 [Meteorregn] Från vilken stjärnbild tycks meteorerna i leoniderna stråla ut? → Lejonet
+* rymd-0214 [Meteorregn] Vad kallas det när en meteorskur under vissa år blir ovanligt intensiv? → Meteorstorm
+* rymd-0220 [Meteorregn] Efter vilken stjärnbild har decembermeteorerna geminiderna fått sitt namn? → Tvillingarna
+* rymd-0049 [Meteorskurar] Vilket meteorregn har sitt maximum kring den 22–23 april? → Lyriderna
+* rymd-0050 [Meteorskurar] Vilken komet ligger bakom både Eta-aquariderna i maj och orioniderna i oktober? → Halleys komet
+* rymd-0051 [Meteorskurar] Vilken meteorsvärm har sitt maximum kring den 22–23 december? → Ursiderna
+* rymc-0029 [Miljonärer i rymden] Ungefär hur mycket betalade rymdturisten Dennis Tito för sin resa till ISS? → 20 miljoner dollar
+* rymc-0205 [Miljonärer i rymden] Vilket operativsystem står rymdturisten Mark Shuttleworth, som flög till ISS 2002, bakom? → Ubuntu
+* rymc-0206 [Miljonärer i rymden] Vilka program var rymdturisten Charles Simonyi med och ledde utvecklingen av på Microsoft? → Word och Excel
+* rymc-0110 [Misstag i rymden] Varför förstördes NASA:s sond Mars Climate Orbiter vid ankomsten till Mars? → Olika team räknade i olika måttenheter
+* rymd-0185 [Mitt på dagen] Vad kan man se på himlen mitt på dagen under en total solförmörkelse? → De ljusstarkaste stjärnorna och planeterna
 ryma-0026 [Morgonstjärnan] Ungefär hur många gånger högre än på jorden är lufttrycket vid Venus yta? → 90 gånger
 ryma-0029 [Morgonstjärnan] Efter vilken sorts gudinna är planeten Venus uppkallad? → Kärleksgudinna
+* rymc-0092 [Mot Mars] Var på Mars landade NASA:s landare Phoenix år 2008? → Nära nordpolen
+* rymc-0093 [Mot Mars] Vilket instrument var det centrala på NASA:s marslandare InSight från 2018? → En seismometer
+* rymc-0111 [Mot Mars] Vilket datum landade Mars Pathfinder på Mars 1997? → 4 juli
+* rymc-0178 [Mot Mars] Ungefär hur lång tid tog Mars Pathfinders resa från jorden till Mars? → Sju månader
 rymb-0167 [Mot de yttre planeterna] Vilken rymdsond sändes upp med rymdfärjan Atlantis 1989 för att utforska Jupiter? → Galileo
 rymb-0168 [Mot de yttre planeterna] Hur avslutades rymdsonden Cassinis uppdrag vid Saturnus 2017? → Den störtade in i Saturnus atmosfär
 rymb-0169 [Mot de yttre planeterna] På vilken måne landade ESA:s landare Huygens år 2005? → Titan
 rymb-0170 [Mot de yttre planeterna] Vad var nytt med rymdsonden Juno jämfört med tidigare sonder till Jupiter? → Den drevs av solenergi
 rymb-0227 [Musik i rymden] Vilken David Bowie-låt sjöng astronauten Chris Hadfield i en video från ISS? → Space Oddity
+* rymc-0221 [Myter] Vad använde ryssarna i stället, enligt den kända myten om NASA:s dyra rymdpenna? → Blyertspennor
 ryma-0219 [Månar] Vilken planet har månarna Titania, Oberon och Miranda? → Uranus
 ryma-0232 [Månar] Vilken planet har den största månen i förhållande till planetens egen storlek? → Jorden
 vrl-0122 [Månar] Vad heter Neptunus största måne? → Triton
 vrl-0130 [Månar] Vad heter Plutos största måne? → Charon
 vrl-0140 [Månar] Vilken är solsystemets största måne? → Ganymedes
 vrl-0141 [Månar] Vem upptäckte Mars två månar år 1877? → Asaph Hall
+* rymc-0158 [Månbilen] Ungefär vilken topphastighet hade Apolloprogrammets eldrivna månbil? → 13 km/h
 ryma-0033 [Månen] Ungefär hur långt är det i genomsnitt mellan jorden och månen? → 384 000 km
 ryma-0036 [Månen] Ungefär hur lång tid går det från en fullmåne till nästa? → 29,5 dygn
 ryma-0039 [Månen] Vad heter månens största nedslagskrater, som också är den största kända i solsystemet? → Sydpolen–Aitken-bassängen
 ryma-0043 [Månen] Vad kallas en andra fullmåne inom samma kalendermånad? → Blå måne
 ryma-0188 [Månen] Vad kallas den sida av månen som aldrig syns från jorden? → Baksidan
 ryma-0217 [Månen] Vad kallas i engelsktalande länder fullmånen närmast höstdagjämningen? → Skördemåne
+* rymd-0166 [Månen] Hur stor del av månens yta kan man med tiden se från jorden, tack vare librationen? → 59 procent
+* rymd-0167 [Månen] Hur lång är månens sideriska omloppstid, alltså ett varv runt jorden räknat mot stjärnorna? → Drygt 27 dygn
+* rymd-0201 [Månen] Vad kallas den punkt i månens bana där den är närmast jorden? → Perigeum
 ryma-0045 [Månens faser] Efter hur många år återkommer månens faser på samma datum enligt Metons cykel? → 19 år
 ryma-0170 [Månens faser] Vad kallas månfasen då månen och solen står på samma sida av jorden och månen inte syns? → Nymåne
 ryma-0212 [Månens faser] Ungefär hur lång tid efter nymåne är det fullmåne? → Två veckor
 ryma-0216 [Månens faser] Vad kallas det när jordens reflekterade solljus svagt lyser upp månens mörka del? → Jordsken
+* rymc-0052 [Månfararna] Vilken astronaut var med på både Apollo 8 och Apollo 13? → Jim Lovell
+* rymc-0139 [Månfararna] Vilket yrke hade Neil Armstrong innan han blev astronaut? → Testpilot
+* rymc-0140 [Månfararna] Från vilket land kommer Buzz Aldrins efternamn ursprungligen? → Sverige
+* rymc-0141 [Månfararna] Vad heter Buzz Aldrin egentligen i förnamn? → Edwin
+* rymd-0163 [Månfaser] Vad kallas månen när hela den sida som vetter mot jorden är upplyst av solen? → Fullmåne
+* rymd-0164 [Månfaser] När på dygnet syns en nytänd månskära bäst? → På kvällen
+* rymd-0165 [Månfaser] Vad kallas tidsintervallet från en nymåne till nästa? → Lunation
+* rymd-0091 [Månförmörkelser] Vems skugga förmörkar månen vid en månförmörkelse? → Jordens
+* rymd-0092 [Månförmörkelser] Vad kallas en månförmörkelse där månen bara passerar jordens halvskugga? → Halvskuggeförmörkelse
+* rymd-0211 [Månförmörkelser] Ungefär hur länge kan den totala fasen av en månförmörkelse vara som längst? → Över en och en halv timme
+* rymd-0212 [Månförmörkelser] Vilken sorts total förmörkelse kan man se oftast från en och samma plats på jorden? → Total månförmörkelse
+* rymd-0174 [Månkalendrar] Vilken sorts kalender är den muslimska kalendern? → En månkalender
+* rymd-0176 [Månkalendrar] Vad visar enligt Koranen tidpunkten då plikter som ramadanfastan ska börja? → Månens nytändning
 rymb-0137 [Månlandare] Vilket land blev 2023 det fjärde att mjuklanda en farkost på månen? → Indien
 rymb-0198 [Månlandningen] Hur många astronauter ingick i besättningen på Apollo 11? → Tre
 rymb-0199 [Månlandningen] Vem blev den andra människan att sätta sin fot på månen? → Buzz Aldrin
-rymb-0200 [Månlandningen] Vad hette kommandomodulen på Apollo 11, där Michael Collins stannade kvar runt månen? → Columbia
+rymb-0200 [Månlandningen] Vad hette kommandomodulen på Apollo 11, som blev kvar i omloppsbana medan månlandaren landade? → Columbia
+* rymc-0025 [Månlandningen] Vilket datum landade Apollo 11 på månen 1969? → 20 juli
+* rymc-0171 [Månlandningen] I vilket hav landade Apollo 11:s kommandomodul när besättningen kom hem 1969? → Stilla havet
+* rymc-0172 [Månlandningen] Vilken president välkomnade Apollo 11:s besättning ombord på hangarfartyget USS Hornet? → Richard Nixon
 vrl-0131 [Månlandningen] Vilket år landade de första människorna på månen? → 1969
 vrl-0132 [Månlandningen] Vem blev den första människan att gå på månen? → Neil Armstrong
 vrl-0133 [Månlandningen] Vad hette månlandaren som Armstrong och Aldrin landade med 1969? → Eagle
@@ -232,38 +455,85 @@ rymb-0202 [Månpromenader] Vilket fordon hade Apollo 15:s astronauter med sig p�
 rymb-0203 [Månpromenader] Hur många människor gick på månen under Apolloprogrammet? → 12
 rymb-0204 [Månpromenader] Vem var sist in i månlandaren efter den sista månpromenaden under Apollo 17 år 1972? → Eugene Cernan
 rymb-0205 [Månpromenader] Vilken utbildning hade Apollo 17-astronauten Harrison Schmitt i grunden? → Geolog
+* rymc-0193 [Månraketen] Hur många raketsteg hade månraketen Saturn V? → Tre
 vet-0120 [Månresan] Vem stannade kvar i omloppsbana runt månen när Armstrong och Aldrin landade med Apollo 11? → Michael Collins
+* rymd-0230 [Månsken] Varför ser månen rödare ut när den står nära horisonten? → Ljuset passerar genom mer av atmosfären
 rymb-0161 [Månsonder] Vilken sovjetisk rymdsond blev 1966 den första att mjuklanda på månen? → Luna 9
 rymb-0162 [Månsonder] Vad hette det sovjetiska fordon som 1970 blev det första att rulla på en annan himlakropp? → Lunochod 1
 rymb-0176 [Månsonder] Var på månen landade den kinesiska sonden Chang'e 4 i januari 2019? → På månens baksida
+* rymc-0079 [Månsonder] Vilken sovjetisk sond blev 1959 den första farkosten att nå månen, när den kraschade på ytan? → Luna 2
+* rymc-0080 [Månsonder] Vad fotograferade den sovjetiska sonden Luna 3 för första gången 1959? → Månens baksida
+* rymc-0081 [Månsonder] Vad förde den sovjetiska sonden Luna 16 hem till jorden 1970? → Ett markprov från månen
+* rymc-0100 [Månsonder] Vad hette landaren i Indiens Chandrayaan-3, som landade på månen 2023? → Vikram
+* rymc-0101 [Månsonder] Vad betyder Yutu, namnet på Kinas första månrover från 2013? → Jadekaninen
+* rymc-0185 [Månsonder] Vad har NASA:s månsond Lunar Reconnaissance Orbiter fotograferat sedan 2009? → Apollolandningarnas platser
 rymb-0083 [Mörk materia] Vad förutsade den schweiziske astronomen Fritz Zwicky, något som då ofta förlöjligades? → Mörk materia
 rymb-0084 [Mörk materia] Ungefär hur stor del av universums totala energi utgörs av vanlig materia, enligt mätningar? → 5 procent
+* rymc-0017 [NASA] Vilken amerikansk organisation för flygforskning uppgick i NASA när rymdstyrelsen bildades 1958? → NACA
+* rymc-0073 [NASA] I vilken stad har NASA sitt högkvarter? → Washington, D.C.
+* rymc-0074 [NASA] Vilken amerikansk president skrev 1958 under lagen som skapade NASA? → Dwight D. Eisenhower
+* rymc-0075 [NASA] I vilken kalifornisk stad ligger NASA:s Jet Propulsion Laboratory? → Pasadena
+* rymc-0076 [NASA] Nära vilken stad i Alabama ligger NASA:s Marshall Space Flight Center, där Wernher von Braun verkade? → Huntsville
+* rymc-0219 [Namn i rymden] Efter vem är NASA:s Johnson Space Center i Houston uppkallat? → Lyndon B. Johnson
+* rymc-0220 [Namn i rymden] Vem var James E. Webb, som James Webb-teleskopet har fått sitt namn efter? → Chef för NASA
+* rymd-0154 [Natthimlen] Vilket är det ljusaste objektet på himlen näst efter solen? → Månen
+* rymd-0155 [Natthimlen] Vad kallas det när överflödig konstgjord belysning gör natthimlen ljus och skymmer stjärnorna? → Ljusförorening
+* rymd-0156 [Natthimlen] Vad kallas det diffusa ljusa band av stjärnor som syns över en mörk natthimmel? → Vintergatan
+* rymd-0157 [Natthimlen] Ungefär hur många stjärnor är sammanlagt synliga för blotta ögat på hela himlen? → 6 000–10 000
+* rymd-0158 [Natthimlen] Vad kallas en kupolformad byggnad där stjärnhimlen visas med en projektor? → Planetarium
 vet-0161 [Natthimlen] Vilken stjärna syns alltid norrut på norra halvklotet och har länge använts för att hitta norr? → Polstjärnan
 vet-0162 [Natthimlen] Vilken astronom lade på 1500-talet fram vetenskapliga stöd för att jorden och planeterna kretsar kring solen? → Nikolaus Kopernikus
 rymb-0068 [Nebulosor] Vilken nebulosa syns med blotta ögat som den mittersta ”stjärnan” i Orions svärd? → Orionnebulosan
 rymb-0070 [Nebulosor] I vilken stjärnbild ligger den planetariska nebulosan Ringnebulosan? → Lyran
 rymb-0071 [Nebulosor] Varför fick planetariska nebulosor sitt namn? → De liknar gasjättar i små teleskop
+* rymd-0006 [Nebulosor] I vilken stjärnbild ligger Krabbnebulosan? → Oxen
 ryma-0138 [Nedslag] I vilket område inträffade den stora Tunguska-explosionen år 1908? → Sibirien
 ryma-0140 [Nedslag] I vilken amerikansk delstat ligger Barringerkratern, även kallad Meteor Crater? → Arizona
 ryma-0103 [Neptunus månar] Vad är unikt med månen Tritons omloppsbana bland solsystemets stora månar? → Den går åt motsatt håll mot planetens rotation
 ryma-0104 [Neptunus månar] Varifrån tros månen Triton ursprungligen komma? → Kuiperbältet
 rymb-0100 [Nobelpris] Vad belönades Andrea Ghez och Reinhard Genzel för med Nobelpriset i fysik 2020? → Ett supermassivt objekt i Vintergatans centrum
 rymb-0232 [Nordbor i rymden] Vem blev 2015 Danmarks förste astronaut i rymden? → Andreas Mogensen
+* rymd-0207 [Nordisk stjärnmyt] Vad gjorde Oden eller Tor med jätten Tjatses ögon enligt den nordiska myten? → Kastade upp dem på himlavalvet
+* rymd-0243 [Nordisk stjärnmyt] Vad kallade nordborna planeten Venus, efter en gudinna? → Friggjarstjärna
+* rymd-0244 [Nordisk stjärnmyt] Vilken kroppsdel hos Aurvandil kastade Tor upp på himlen, där den blev en stjärna? → Tån
+* rymd-0135 [Nordiska astronomer] Vilken finländsk astronom upptäckte 128 asteroider och var med och grundade föreningen Ursa 1921? → Yrjö Väisälä
+* rymd-0205 [Nordiska astronomer] Vilket ämbete fick den danske astronomen Ole Rømer i Köpenhamn år 1705? → Polis- och borgmästare
+* rymc-0203 [Nordiska satelliter] Vad hette Nordens första tele- och datakommunikationssatellit, uppskjuten 1989? → Tele-X
 rymb-0010 [Norra stjärnhimlen] I vilken stjärnbild ligger den klara stjärnan Arcturus? → Björnvaktaren
 rymb-0045 [Norra stjärnhimlen] Vilken stjärnbild är känd för asterismen ”Den stora kvadraten”? → Pegasus
+* rymd-0077 [Norrsken] Vad kallas det ringformade område runt den magnetiska polen där norrsken syns nästan varje klar natt? → Norrskensovalen
+* rymd-0078 [Norrsken] Över ungefär vilken svensk orts latitud ligger norrskensovalen oftast? → Kiruna
+* rymd-0187 [Norrsken] Varför ser man inte norrsken på dagen, fast det alltid finns polarsken på himlen? → Det är för ljust
+* rymd-0227 [Norrsken] Under vilken del av året kan man se norrsken i Abisko nationalpark? → Under vinterhalvåret
+* rymd-0079 [Norrsken i folktron] Vad förebådade starka och sprakande norrsken enligt svensk folktro? → Krig och onda tider
+* rymd-0080 [Norrsken i folktron] Vad trodde man längre söderut i Sverige att norrskenet kunde vara en spegling av? → Stora sillstim
+* rymd-0188 [Norrsken i folktron] Vad ansågs norrskenet vara i nordisk mytologi? → Ljus från valkyriornas rustningar och sköldar
+* rymd-0213 [Norrskenets former] Vad kallas norrsken som fladdrar som en ridå i vinden? → Draperier
+* rymd-0075 [Norrskenets färger] Vilken färg har norrsken som bildas högt upp, över cirka 200 kilometers höjd? → Rött
+* rymd-0076 [Norrskenets färger] Vilket ämne ger upphov till de sällsynta blå och violetta tonerna i norrsken? → Kväve
+* rymd-0081 [Norrskensforskning] Hur bestämde norrmannen Carl Størmer 1910 norrskenets höjd? → Med fotografier tagna samtidigt från två platser
+* rymd-0226 [Norrskensresor] Vilken lappländsk by med Aurora Sky Station räknas som en av världens bästa platser för norrsken? → Abisko
+* rymc-0069 [Norsk rymdfart] Vad orsakade en norsk forskningsraket från Andøya i januari 1995? → Larmberedskap i Ryssland
+* rymc-0161 [Norsk rymdfart] I vilket land ligger raketbasen Andøya Space? → Norge
+* rymc-0202 [Norsk rymdfart] Vad heter Norges myndighet för rymdfart? → Norsk Romsenter
 rymb-0013 [Nära grannar] Hur många stjärnor består Alfa Centauri-systemet av? → Tre
 rymb-0014 [Nära grannar] Vilken röd dvärg har den största kända egenrörelsen på stjärnhimlen? → Barnards stjärna
-rymb-0247 [Nära grannar] Vilken typ av stjärna är Proxima Centauri, den närmaste stjärnan efter solen? → Röd dvärg
+rymb-0247 [Nära grannar] Vilken typ av stjärna är solens närmaste granne bland stjärnorna? → Röd dvärg
 rymb-0074 [Observatorier] Vid vilket observatorium var Edwin Hubble verksam från 1919? → Mount Wilson-observatoriet
 rymb-0117 [Observatorier] I vilket land ligger Europeiska sydobservatoriets Very Large Telescope? → Chile
 rymb-0118 [Observatorier] Efter vilket folks ord har Very Large Telescopes fyra teleskop fått sina namn? → Mapuche
 rymb-0119 [Observatorier] På vilket berg på Hawaii ligger Keck-observatoriet? → Mauna Kea
 rymb-0124 [Observatorier] Vilken arkitekt började bygga observatoriet i Greenwich år 1675? → Christopher Wren
+* rymd-0107 [Observatorier] Vad är Jantar Mantar i bland annat Jaipur och Delhi? → Observatorier
 ryma-0197 [Ord i rymden] Vad betyder ordet planet ursprungligen på grekiska? → Vandrare
+* rymc-0118 [Ordets ursprung] Vad betyder ordet astronaut ungefär, utifrån grekiskan? → Stjärnfarare
+* rymd-0203 [Planetarier] Vad heter planetariet vid Naturhistoriska riksmuseet i Stockholm? → Cosmonova
 vrl-0137 [Planetbanor] Vad kallas den punkt i en omloppsbana där en himlakropp är närmast solen? → Perihelium
 rymb-0158 [Planetbesök] Vilken planet passerade Mariner 2 år 1962, som första rymdsond att flyga förbi en annan planet? → Venus
 rymb-0159 [Planetbesök] Vilken planet fotograferade rymdsonden Mariner 4 på nära håll i juli 1965? → Mars
 rymb-0163 [Planetbesök] Vilken rymdsond blev 1970 den första att landa på en annan planet och sända data till jorden? → Venera 7
+* rymd-0059 [Planeter på himlen] Vad kallas läget när en yttre planet står mitt emot solen på himlen och syns hela natten? → Opposition
+* rymd-0200 [Planeter på himlen] Vilket år stod Jupiter och Saturnus närmare varandra på himlen än någon gång sedan 1623? → 2020
 ryma-0019 [Planeterna] Vilken är solsystemets minsta planet? → Merkurius
 ryma-0163 [Planeterna] Hur många jätteplaneter finns det i vårt solsystem? → Fyra
 ryma-0167 [Planeterna] Vilken av dessa himlakroppar har varit känd sedan förhistorisk tid? → Saturnus
@@ -279,6 +549,7 @@ vrl-0125 [Planeterna] Vilken planet har varmare yta än Merkurius, trots att den
 ryma-0101 [Planetjakt] Vilken fransk matematiker räknade på 1840-talet ut var en okänd planet bortom Uranus borde finnas? → Urbain Le Verrier
 ryma-0102 [Planetjakt] Vilken tysk astronom hittade 1846 en ny planet på den plats som räknats fram i förväg? → Johann Gottfried Galle
 ryma-0204 [Planetjakt] Vilken planet var den första som upptäcktes i modern tid? → Uranus
+* rymd-0240 [Planetjakt] Vilken planet fick Johannes Kepler i uppgift att observera när han kom till Prag år 1600? → Mars
 ryma-0090 [Planetkunskap] Vad har Uranus och Neptunus börjat kallas för att skilja dem från Jupiter och Saturnus? → Isjättar
 ryma-0023 [Planetrekord] Vilken planet behöver längre tid för att rotera ett varv kring sin axel än för att gå ett varv runt solen? → Venus
 ryma-0032 [Planetrekord] Vilken av stenplaneterna har störst densitet? → Jorden
@@ -286,25 +557,59 @@ ryma-0062 [Planetrekord] Vilken planet har det kortaste dygnet i solsystemet? �
 ryma-0097 [Planetrekord] Vilken planet ligger längst bort från solen? → Neptunus
 ryma-0098 [Planetrekord] Vilken planet har solsystemets starkaste vindar? → Neptunus
 ryma-0068 [Planetringar] Vilka planeter har ringar? → Jupiter, Saturnus, Uranus och Neptunus
+* rymd-0073 [Polarnatt] Hur länge varar polarnatten vid själva Nordpolen? → Från höstdagjämning till vårdagjämning
+* rymd-0027 [Polstjärnan] Vilken svensk orden har Polstjärnan som symbol, med devisen nescit occasum? → Nordstjärneorden
+* rymd-0028 [Polstjärnan] Vad kallas Polstjärnan på samiska, i översättning? → Himlaspiken
+* rymd-0236 [Polstjärnan] Ungefär vilken plats har Polstjärnan på listan över natthimlens ljusstarkaste stjärnor? → 48:a
 rymb-0004 [Polstjärnor] Vilken stjärna var norra polstjärna för omkring 14 000 år sedan? → Vega
 rymb-0099 [Populärvetenskap] Vilken bok av Stephen Hawking från 1988 sålde i över tio miljoner exemplar? → Kosmos: en kort historik
 rymb-0242 [Populärvetenskap] Vilken astronom var programledare för tv-serien Cosmos från 1980? → Carl Sagan
+* rymd-0001 [Precession] Vilken stjärnbild motsvarar i dag stjärntecknet Väduren, på grund av jordaxelns precession? → Fiskarna
+* rymd-0064 [Precession] Ungefär hur lång tid tar det för vårdagjämningspunkten att vandra ett helt varv runt himlen? → 25 800 år
+* rymc-0155 [Privat rymdfart] Vad blev SpaceX:s kapsel Dragon 2012 den första privata farkosten att göra? → Docka med en rymdstation
+* rymc-0156 [Privat rymdfart] Vad var ett av huvudmålen med den privata rymdfärden Polaris Dawn 2024? → Att genomföra en rymdpromenad
+* rymc-0228 [Privat rymdfart] Vad döptes den Crew Dragon-kapsel till som 2020 förde Doug Hurley och Bob Behnken till ISS? → Endeavour
+* rymc-0229 [Privat rymdfart] Med vilken farkost kom Butch Wilmore och Sunita Williams till slut hem 2025, efter sin planerade åttadagarsfärd med Starliner? → SpaceX:s Crew-9
+* rymc-0245 [Privat rymdfart] Från samma startplatta som vilket berömt uppdrag sköts Falcon Heavy upp första gången 2018? → Apollo 11
 rymb-0050 [På grekiska] Efter vad delade Johann Bayer oftast ut de grekiska bokstäverna till stjärnorna i en stjärnbild? → Fallande ljusstyrka
 rymb-0240 [På grekiska] Vad betyder det grekiska uttryck som har gett oss ordet galax? → Mjölkringen
 rymb-0175 [På japanska] Vad betyder namnet på den japanska asteroidsonden Hayabusa? → Pilgrimsfalk
+* rymd-0036 [På latin] Vad betyder egentligen det latinska stjärnbildsnamnet Bootes, på svenska Björnvaktaren? → Oxdrivaren
+* rymd-0148 [På latin] Vilken stjärnbild heter Ursa Major på latin? → Stora björnen
+* rymd-0151 [På latin] Vilket djur föreställer stjärnbilden Camelopardalis? → En giraff
 rymb-0211 [På ryska] Vad betyder namnet på rymdstationen Mir? → Fred eller värld
+* rymd-0143 [På svenska] Vad kallas zodiaken med ett svenskt ord? → Djurkretsen
 rymb-0116 [Radioteleskop] Var låg det stora radioteleskopet Arecibo-observatoriet? → Puerto Rico
 rymb-0120 [Radioteleskop] I vilka två länder placeras radioteleskopet Square Kilometre Arrays antenner? → Sydafrika och Australien
 rymb-0125 [Radioteleskop] Nära vilken engelsk stad ligger radioobservatoriet Jodrell Bank? → Manchester
-rymb-0141 [Raketer] Vad var SpaceX:s raket Falcon 9 först med? → Ett återanvändbart första steg
+* rymc-0002 [Raket i Småland] I vilket svenskt landskap kraschade en tysk V-2-testraket i juni 1944? → Småland
+rymb-0141 [Raketer] Vad var raketen Falcon 9 först med? → Ett återanvändbart första steg
 rymb-0144 [Raketer] Under ledning av vilken raketingenjör utvecklades Saturn-raketerna? → Wernher von Braun
 rymb-0145 [Raketer] Ungefär hur hög var månraketen Saturn V? → 110 meter
 rymb-0237 [Raketer] Vilken raket användes för att skicka Apolloastronauterna mot månen? → Saturn V
 rymb-0243 [Raketer] Vilken raketserie har utvecklats inom den europeiska rymdorganisationen ESA? → Ariane
+* rymc-0123 [Raketer] I vilket land användes raketer i krig redan omkring år 1230? → Kina
+* rymc-0176 [Raketer] Vad måste en raketmotor ha med sig som en jetmotor kan hämta ur luften? → Syre
+* rymc-0177 [Raketer] Vilket land är det enda som själv utvecklat en bärraket för satelliter och sedan övergett tekniken? → Storbritannien
+* rymc-0194 [Raketföretag] Från vilket land skjuter Rocket Lab upp sina Electron-raketer från halvön Māhia? → Nya Zeeland
+* rymc-0001 [Raketpionjärer] Vilken tysk raket blev 1944 det första konstgjorda föremålet att nå ut i rymden? → V-2
+* rymc-0003 [Raketpionjärer] Vem lade 1923 fram principerna för raketdrift i rymdens vakuum i skriften Die Rakete zu den Planetenräumen? → Hermann Oberth
+* rymc-0142 [Raketpionjärer] Vad hette det amerikanska programmet som 1945 förde tyska raketforskare som Wernher von Braun till USA? → Operation Paperclip
+* rymc-0208 [Raketpionjärer] Under vilket krig användes den tyska V-2-raketen som vapen? → Andra världskriget
+* rymc-0114 [Raketteknik] Vad kallas en raket som stöter bort tomma delar allt eftersom bränslet tar slut? → Flerstegsraket
+* rymc-0119 [Raketteknik] Vad kallas en rymdfärd där farkosten inte får fart nog för en omloppsbana utan faller tillbaka? → Kastbanefärd
+* rymc-0121 [Raketteknik] Vad kallas en forskningsraket som bara gör en kort färd upp till några hundra kilometers höjd? → Sondraket
+* rymc-0180 [Raketteknik] Vad kallas lasten, till exempel en satellit, som en bärraket ska föra upp? → Nyttolast
 ryma-0074 [Ringplaneten] Vad består Saturnus ringar till allra största delen av? → Is
 ryma-0076 [Ringplaneten] Vad heter det stora mellanrummet mellan Saturnus A-ring och B-ring? → Cassinis delning
 ryma-0078 [Ringplaneten] Hur såg Saturnus ut för Galileo när han 1610 betraktade planeten i sitt teleskop? → Som tre planeter i en klump
 ryma-0201 [Ringplaneten] Ungefär hur många år tar det för Saturnus att gå ett varv runt solen? → 29,5 år
+* rymd-0014 [Romerska stjärnbilder] Vilken stjärnbild i djurkretsen skapade romarna av det som tidigare var Skorpionens klor? → Vågen
+* rymd-0184 [Runstaven] Vad användes gyllentalen på en runstav till att hålla reda på? → Nytändningen, månens första skära
+* rymc-0062 [Rymdbasen i Kiruna] Vilken europeisk organisation byggde rymdbasen Esrange utanför Kiruna 1964? → ESRO
+* rymc-0063 [Rymdbasen i Kiruna] Vad invigdes vid Esrange i januari 2023? → En anläggning för satellituppskjutningar
+* rymc-0200 [Rymdbasen i Kiruna] Vad släpps förutom sondraketer upp från Esrange för forskning? → Stratosfärsballonger
+* rymc-0226 [Rymdbasen i Kiruna] Vilken sorts forskning används sondraketerna från Esrange numera främst till? → Forskning i tyngdlöshet
 rymb-0131 [Rymdbaser] I vilket franskt departement i Sydamerika ligger rymdhamnen i Kourou? → Franska Guyana
 rymb-0132 [Rymdbaser] I vilket land ligger kosmodromen Bajkonur? → Kazakstan
 rymb-0133 [Rymdbaser] Varför fick kosmodromen vid Tjuratam namnet Bajkonur? → För att förvirra USA
@@ -312,8 +617,10 @@ rymb-0134 [Rymdbaser] I vilken amerikansk delstat ligger Kennedy Space Center? �
 rymb-0072 [Rymdbilder] I vilken nebulosa finns de berömda ”Skapelsens pelare” som fotograferades av Hubble? → Örnnebulosan
 rymb-0091 [Rymdbilder] I vilken galax låg det svarta hål som Event Horizon Telescope publicerade en bild av i april 2019? → Messier 87
 rymb-0155 [Rymdbilder] Vilken rymdsond tog fotografiet ”Bleka blå pricken” av jorden år 1990? → Voyager 1
-rymb-0197 [Rymdbilder] Vad heter det berömda fotografi som William Anders tog av jorden under Apollo 8 1968? → Jorduppgång
+rymb-0197 [Rymdbilder] Vad heter det berömda fotografi av jorden som William Anders tog 1968? → Jorduppgång
 rymb-0206 [Rymdbilder] Under vilket uppdrag togs fotografiet ”Den blå pärlan” av jorden år 1972? → Apollo 17
+* rymc-0240 [Rymddräkten] Varför är rymddräkterna för rymdpromenader vita? → För att reflektera värme och synas bra
+* rymc-0241 [Rymddräkten] Hur kyls en astronaut i rymddräkt, när värme är svår att bli av med i vakuum? → Med vätskekylda underkläder
 sam-0068 [Rymden] Vilken händelse ledde direkt till att NASA grundades 1958? → Sovjetunionens uppskjutning av Sputnik 1
 sam-0069 [Rymden] Vilket år fick Internationella rymdstationen ISS sin första fasta besättning? → 2000
 sam-0078 [Rymden] Vilken rymdsond, uppskjuten 1977, lämnade solsystemet för den interstellära rymden 2012? → Voyager 1
@@ -323,13 +630,25 @@ vet-0008 [Rymden] Hur många planeter finns det i vårt solsystem? → Åtta
 vet-0141 [Rymden] Vad mäter enheten ljusår? → Avstånd
 vet-0150 [Rymden] Vilken himlakropp omklassificerades 2006 från planet till dvärgplanet? → Pluto
 vet-0165 [Rymden] På vilken planet ligger vulkanen Olympus Mons? → Mars
+* rymc-0053 [Rymden på film] Vem spelade astronauten Jim Lovell i filmen Apollo 13 från 1995? → Tom Hanks
+* rymc-0207 [Rymden på film] Vad brukar Fritz Langs stumfilm Frau im Mond från 1929 anges vara först med? → Nedräkning före en raketuppskjutning
+* rymc-0239 [Rymden på tv] I vilken tv-serie gjorde astronauten Mae Jemison ett gästframträdande? → Star Trek: The Next Generation
 rymb-0143 [Rymdens gräns] På vilken höjd brukar man dra gränsen för var rymden börjar? → 100 km
 vet-0087 [Rymdfart] Vem blev 2006 den förste svensken i rymden? → Christer Fuglesang
 vet-0088 [Rymdfart] Nära vilken stad ligger den svenska rymdbasen Esrange? → Kiruna
-vet-0142 [Rymdfart] Vilket år sköt Sovjetunionen upp Sputnik 1, den första konstgjorda satelliten? → 1957
+vet-0142 [Rymdfart] Vilket år sköt Sovjetunionen upp den första konstgjorda satelliten? → 1957
 vet-0143 [Rymdfart] Vad hette hunden som 1957 blev den första levande varelsen i omloppsbana runt jorden? → Lajka
 vet-0144 [Rymdfart] Vem blev 1963 den första kvinnan i rymden? → Valentina Teresjkova
 vrl-0149 [Rymdfart] Vem blev 1961 den första människan i rymden? → Jurij Gagarin
+* rymc-0055 [Rymdfärjan] Vem var befälhavare på den allra första rymdfärjeflygningen år 1981? → John Young
+* rymc-0130 [Rymdfärjan] Hur många rymdfärjor användes för uppdrag i rymden i NASA:s rymdfärjeprogram? → Fem
+* rymc-0131 [Rymdfärjan] Vad hände med rymdfärjans två startraketer med fast bränsle efter starten? → De föll ner i fallskärm och återanvändes
+* rymc-0132 [Rymdfärjan] Var landade rymdfärjorna när de kom tillbaka från rymden? → På en landningsbana, som ett flygplan
+* rymc-0135 [Rymdfärjan] Vilken rymdfärja genomförde det sista uppdraget i rymdfärjeprogrammet 2011? → Atlantis
+* rymc-0136 [Rymdfärjan] Vilken rymdfärja placerade Hubbleteleskopet i omloppsbana 1990? → Discovery
+* rymc-0047 [Rymdfärjeolyckor] Vilket yrke hade Christa McAuliffe, som omkom med rymdfärjan Challenger 1986? → Lärare
+* rymc-0133 [Rymdfärjeolyckor] Vad orsakade att rymdfärjan Columbia förolyckades 2003? → Isoleringsskum som lossnade vid starten
+* rymc-0134 [Rymdfärjeolyckor] Vad låg bakom Challengerolyckan 1986, enligt utredningen? → En tätningsring som stelnat i kylan
 rymb-0146 [Rymdfärjor] Hur många gånger flög den sovjetiska rymdfärjan Buran ut i rymden? → En gång
 rymb-0147 [Rymdfärjor] Vilken rymdfärja gjorde den allra första rymdfärjeflygningen 1981? → Columbia
 rymb-0148 [Rymdfärjor] Vilket år förolyckades rymdfärjan Challenger? → 1986
@@ -340,35 +659,55 @@ rymb-0142 [Rymdföretag] Vilken farkost blev 2004 den första privatbyggda att n
 rymb-0222 [Rymdföretag] Vad heter SpaceX:s återanvändbara rymdkapsel som flyger astronauter till ISS? → Dragon
 rymb-0223 [Rymdföretag] Vilken SpaceX-farkost är tänkt att bli helt återanvändbar och kunna användas för att kolonisera Mars? → Starship
 rymb-0224 [Rymdföretag] Vilket företag har konstruerat bärraketen Falcon 9? → SpaceX
+* rymc-0126 [Rymdjuridik] Vad får ingen stat göra enligt det internationella rymdfördraget från 1967? → Göra anspråk på territorium i rymden
 rymb-0138 [Rymdkapplöpningen] Vilka två länder tävlade i rymdkapplöpningen från omkring 1957? → USA och Sovjetunionen
-rymb-0184 [Rymdkapplöpningen] Vad hette den rymdfarkost som Jurij Gagarin flög runt jorden 1961? → Vostok 1
+rymb-0184 [Rymdkapplöpningen] Vad hette farkosten som den första människan i rymden flög runt jorden i? → Vostok 1
 rymb-0185 [Rymdkapplöpningen] Ungefär hur länge varade Jurij Gagarins rymdfärd år 1961? → 108 minuter
 rymb-0194 [Rymdkapplöpningen] Vilken amerikansk president lovade att USA skulle sätta en människa på månen före 1960-talets slut? → John F. Kennedy
 rymb-0250 [Rymdkapplöpningen] Vad kallades Apollo-Sojuz-testprojektet 1975, den första dockningen mellan USA och Sovjetunionen, i pressen? → Handslaget i rymden
+* rymc-0243 [Rymdkapplöpningen] Hur lång tid tog det att rita, bygga och skjuta upp USA:s första satellit Explorer 1? → Mindre än tre månader
+* rymc-0112 [Rymdord] Vad kallas det när en rymdfarare vistas utanför sin farkost ute i rymden? → Rymdpromenad
+* rymc-0113 [Rymdord] Vad kallas uttjänta satelliter, raketsteg och fragment som kretsar runt jorden? → Rymdskrot
+* rymc-0115 [Rymdord] Vad kallas det när två rymdfarkoster låses ihop med varandra ute i rymden? → Dockning
+* rymc-0116 [Rymdord] Vad skyddar en rymdkapsel mot hettan när den åker in i atmosfären på väg hem? → En värmesköld
+* rymc-0117 [Rymdord] Vad kallas en uppskjutningsplats för rymdraketer på ryska? → Kosmodrom
 rymb-0128 [Rymdorganisationer] Vilket land står bakom rymdmyndigheten NASA? → USA
 rymb-0129 [Rymdorganisationer] Vad står förkortningen ESA för? → Europeiska rymdorganisationen
 rymb-0130 [Rymdorganisationer] I vilken stad har Europeiska rymdorganisationen ESA sitt huvudkontor? → Paris
 rymb-0135 [Rymdorganisationer] I vilken stad ligger NASA:s markkontroll för bemannade rymdfärder, Johnson Space Center? → Houston
 rymb-0136 [Rymdorganisationer] Vilket lands rymdmyndighet förkortas JAXA? → Japan
 rymb-0248 [Rymdorganisationer] Vad heter den statliga organisation som ansvarar för Rysslands rymdprogram? → Roskosmos
+* rymc-0071 [Rymdorganisationer] Vilka två organisationer slogs ihop och bildade ESA? → ESRO och ELDO
+* rymc-0072 [Rymdorganisationer] I vilket land ligger ESA:s största anläggning, det tekniska centret ESTEC? → Nederländerna
+* rymc-0168 [Rymdorganisationer] Vilket land har rymdmyndigheten CNES, grundad 1961? → Frankrike
+* rymc-0169 [Rymdorganisationer] Vilket land har rymdmyndigheten DLR, med huvudkontor i Köln? → Tyskland
 rymb-0149 [Rymdpionjärer] Vilken rysk pionjär brukar räknas som rymdfartens fader? → Konstantin Tsiolkovskij
 rymb-0150 [Rymdpionjärer] Vem avfyrade 1926 världens första raket med flytande bränsle? → Robert Goddard
 rymb-0151 [Rymdpionjärer] Vem var chefskonstruktören bakom Sputnik och Jurij Gagarins rymdfärd? → Sergej Koroljov
 rymb-0215 [Rymdpionjärer] Vilket år blev Sally Ride den första amerikanska kvinnan i rymden? → 1983
 rymb-0190 [Rymdpromenader] Vem genomförde den första rymdpromenaden år 1965? → Aleksej Leonov
 rymb-0191 [Rymdpromenader] Vem blev 1984 den första kvinnan att göra en rymdpromenad? → Svetlana Savitskaja
+* rymc-0010 [Rymdpromenader] Varför hade Aleksej Leonov svårt att ta sig in i luftslussen efter den första rymdpromenaden 1965? → Rymddräkten hade expanderat
+* rymc-0011 [Rymdpromenader] Vem gjorde USA:s första rymdpromenad, under Gemini 4 år 1965? → Edward White
+* rymc-0183 [Rymdpromenader] Vad blev Bruce McCandless först med under en rymdfärjeflygning 1984? → Att sväva fritt utan livlina
+* rymc-0184 [Rymdpromenader] Vad var speciellt med rymdpromenaden som Christina Koch gjorde från ISS i oktober 2019? → Den första med enbart kvinnor
 rymb-0174 [Rymdsonder] Vilken typ av motor drev NASA:s rymdsond Dawn till Vesta och Ceres? → Jonmotor
 rymb-0179 [Rymdsonder] Vilken grekisk hjälte har gett namn åt den europeiska solsonden Ulysses? → Odysseus
 rymb-0236 [Rymdsonder] Vad kallas en obemannad rymdfarkost som samlar in information för forskning? → Rymdsond
+* rymc-0086 [Rymdsonder] Vad skulle rymdsonderna Voyager 1 och 2 ha hetat från början? → Mariner 11 och 12
+* rymc-0087 [Rymdsonder] Vilken planet flög rymdsonden Mariner 10 förbi tre gånger 1974–1975? → Merkurius
+* rymc-0088 [Rymdsonder] Vilken rymdsond blev på 1970-talet den första att färdas genom asteroidbältet? → Pioneer 10
 vrl-0129 [Rymdsonder] Vilken rymdsond blev 2015 den första att passera nära Pluto? → New Horizons
 vrl-0139 [Rymdsonder] Vilken europeisk rymdsond flög nära Halleys komet i mars 1986? → Giotto
+* rymc-0120 [Rymdsondernas knep] Vad kallas manövern där en rymdsond utnyttjar en planets dragningskraft för att ändra fart och riktning? → Gravitationsslunga
 rymb-0207 [Rymdstationer] Vad hette världens första rymdstation, uppskjuten av Sovjetunionen 1971? → Saljut 1
 rymb-0208 [Rymdstationer] Vad hette USA:s första bemannade rymdstation, uppskjuten 1973? → Skylab
 rymb-0209 [Rymdstationer] Var föll delar av rymdstationen Skylab ned när den störtade år 1979? → Västra Australien
 rymb-0210 [Rymdstationer] Vilket land byggde rymdstationen Mir, som började sättas ihop 1986? → Sovjetunionen
 rymb-0213 [Rymdstationer] Ungefär hur lång tid tar det för ISS att gå ett varv runt jorden? → Cirka 92 minuter
 rymb-0214 [Rymdstationer] På ungefär vilken höjd över jorden kretsar ISS? → 340–400 km
-rymb-0109 [Rymdteleskop] Vilken del av Hubbleteleskopet visade sig vara felaktig efter uppskjutningen 1990? → Spegeln
+* rymc-0175 [Rymdstationer] Vilken farkost var åren närmast efter 2011 den enda som kunde föra människor till och från ISS? → Sojuz
+rymb-0109 [Rymdteleskop] Vilken del av det berömda rymdteleskopet visade sig vara felaktig när det väl var i omloppsbana? → Spegeln
 rymb-0110 [Rymdteleskop] Vilket år reparerades Hubbleteleskopets synfel av astronauter i rymden? → 1993
 rymb-0111 [Rymdteleskop] Vilket stort rymdteleskop sköts upp på juldagen 2021? → James Webb-teleskopet
 rymb-0112 [Rymdteleskop] Hur många segment består James Webb-teleskopets huvudspegel av? → 18
@@ -378,17 +717,38 @@ vet-0151 [Rymdteleskop] Vilket rymdteleskop sköt NASA och ESA upp år 1990? →
 rymb-0219 [Rymdturism] Vem blev 2001 världens första rymdturist? → Dennis Tito
 rymb-0220 [Rymdturism] Vem grundade rymdturismföretaget Virgin Galactic? → Richard Branson
 rymb-0221 [Rymdturism] Vad var speciellt med besättningen på rymdfärden Inspiration4 år 2021? → Den bestod helt av civila
+* rymc-0138 [Rymdturister] Vilken 90-årig skådespelare flög ut i rymden med Blue Origin 2021? → William Shatner
+* rymc-0153 [Rymdturister] Från vilken amerikansk delstat flyger Virgin Galactic sina rymdturister? → New Mexico
+* rymc-0154 [Rymdturister] Hur tar sig Virgin Galactics rymdplan SpaceShipTwo upp innan dess egen raketmotor tänds? → Det släpps från ett moderplan i luften
+* rymc-0215 [Rymdturister] Vad heter Blue Origins återanvändbara raket som tar turister upp till rymdens gräns? → New Shepard
+* rymd-0082 [Rymdväder] Vad orsakar oftast en geomagnetisk storm, som kan ge norrsken långt söderut? → En koronamassutkastning
+* rymd-0223 [Rymdväder] Vad kan en kraftig geomagnetisk storm orsaka här på jorden, förutom norrsken långt söderut? → Stora elavbrott
+* rymd-0245 [Rymdväder] Vad kallas de ständigt skiftande förhållandena i rymden kring jorden, som bland annat ger norrsken? → Rymdväder
+* rymd-0246 [Rymdväder] Vad kan högenergetiska partiklar från solen orsaka i datorerna ombord på satelliter? → Programkrascher
+* rymd-0250 [Rymdväder] Vilket år inträffade de kraftiga solstormarna den 10–13 maj, under solcykel 25? → 2024
 rymb-0226 [Ryska farkoster] Vad heter den serie ryska rymdfarkoster som använts för bemannade färder sedan 1960-talet? → Sojuz
+* rymc-0210 [Ryska ord] Vad betyder det ryska ordet Sojuz, namnet på de ryska rymdfarkosterna? → Förbund
+* rymc-0211 [Ryska ord] Vad betyder Zarja, namnet på Internationella rymdstationens första modul? → Gryning
+* rymc-0222 [Ryska rymdstäder] Vad hette staden Koroljov utanför Moskva, centrum för rysk rymdindustri, innan den bytte namn 1996? → Kaliningrad
+* rymc-0182 [Räknekonst] Vilken NASA-matematiker bad John Glenn om att för hand kontrollera hans bana runt jorden 1962? → Katherine Johnson
 ryma-0051 [Röda planeten] Vad kallas ett marsdygn, alltså ett dygn på Mars? → Sol
 ryma-0054 [Röda planeten] Ungefär hur stor är Mars diameter jämfört med jordens? → Ungefär hälften
 ryma-0057 [Röda planeten] Vilken av Mars månar kretsar närmare sin planet än någon annan måne i solsystemet? → Phobos
-ryma-0060 [Röda planeten] Efter vem i grekisk mytologi är Mars månar Phobos och Deimos uppkallade? → Krigsguden Ares söner
+ryma-0060 [Röda planeten] Efter vilka figurer i grekisk mytologi har Mars två månar fått sina namn? → Krigsguden Ares söner
 vrl-0126 [Röda planeten] Vilken planet kallas den röda planeten? → Mars
 vrl-0127 [Röda planeten] Vad ger planeten Mars dess röda färg? → Järnoxid
 rymb-0097 [Röntgenhimlen] Vilket objekt i Svanen blev det första som identifierades som ett svart hål med en stjärnas massa? → Cygnus X-1
 rymb-0114 [Röntgenhimlen] Vilken typ av strålning letar NASA:s Chandra-teleskop efter? → Röntgenstrålning
+* rymc-0234 [Satellitbanor] Ungefär på vilken höjd över ekvatorn ligger den geostationära banan? → Cirka 36 000 km
+* rymc-0235 [Satellitbanor] Vad står förkortningen LEO för inom rymdfarten? → Låg omloppsbana
 rymb-0177 [Satelliter] Vad hette USA:s första satellit, uppskjuten 1958? → Explorer 1
 rymb-0178 [Satelliter] Vilket strålningsbälte runt jorden upptäcktes med hjälp av satelliten Explorer 1? → Van Allen-bältet
+* rymc-0124 [Satelliter] Ungefär hur långa är sidorna på en kubsatellit, en så kallad CubeSat? → 10 centimeter
+* rymc-0125 [Satelliter] Vad heter SpaceX:s nätverk av tusentals satelliter för internetuppkoppling? → Starlink
+* rymc-0162 [Satelliter] Vad kallas satelliter som samlar in data som ligger till grund för väderprognoser? → Vädersatelliter
+* rymc-0170 [Satelliter] Vad tar satelliterna i Landsatprogrammet, som startade 1972? → Bilder av jordytan
+* rymc-0224 [Satelliter] Vilket land blev det tredje i världen att skjuta upp en satellit med egen raket? → Frankrike
+* rymc-0250 [Satelliter] Vad hette Frankrikes första satellit, som sköts upp 1965? → Astérix
 ryma-0075 [Saturnus] Ungefär hur tjocka är Saturnus ringar? → Mellan 5 och 30 meter
 ryma-0077 [Saturnus] Vem föreslog 1655 att Saturnus omges av en ring? → Christiaan Huygens
 ryma-0080 [Saturnus månar] Vilken är den enda månen i solsystemet med en tät atmosfär? → Titan
@@ -400,11 +760,17 @@ ryma-0150 [Skuggspel] Under vilken månfas kan en månförmörkelse inträffa? �
 ryma-0153 [Skuggspel] Vad kallas en solförmörkelse där månen är för långt bort för att täcka hela solen? → Ringformig solförmörkelse
 ryma-0156 [Skuggspel] Vilket år kunde man senast se en total solförmörkelse från Sverige? → 1954
 ryma-0159 [Skuggspel] Vad kallas den mörka, centrala delen av skuggan vid en förmörkelse? → Kärnskugga
+* rymc-0031 [Skylab] Hur många olika besättningar bodde ombord på Skylab 1973–1974? → Tre
+* rymc-0032 [Skylab] Vad byggdes USA:s rymdstation Skylab av? → Ett raketsteg från Saturn V
+* rymc-0247 [Skylab] Med vilka farkoster reste besättningarna till och från rymdstationen Skylab? → Apollofarkoster
+* rymd-0055 [Skymning] Vad kallas skymningen när solen står 12–18 grader under horisonten? → Astronomisk skymning
+* rymd-0056 [Skymning] Vilken skymning har fått sitt namn av att horisonten då fortfarande kan urskiljas till havs? → Nautisk skymning
+* rymd-0202 [Skymning] Vad kallas den stämningsfulla stunden i gryning och skymning när himlen är djupt blå? → Blå timmen
 ryma-0106 [Små världar] Efter vilken sorts gud är Pluto uppkallad? → Underjordens gud
 ryma-0109 [Små världar] Vilket år upptäcktes Plutos största måne? → 1978
 ryma-0112 [Små världar] Vad heter dvärgplaneten Eris måne? → Dysnomia
 ryma-0115 [Små världar] Vilken är den största himlakroppen i asteroidbältet? → Ceres
-ryma-0226 [Små världar] Varför räknas Ceres sedan 2006 som dvärgplanet och inte som asteroid? → Den är så massiv att den blivit rund
+ryma-0226 [Små världar] Varför räknas den största himlakroppen i asteroidbältet sedan 2006 inte längre som en vanlig asteroid? → Den är så massiv att den blivit rund
 ryma-0143 [Småplaneter] Vad var 'Oumuamua, som upptäcktes 2017? → Det första kända objektet från en annan stjärna
 ryma-0145 [Småplaneter] Från vilken asteroid förde den japanska sonden Hayabusa år 2010 hem det första provet från en asteroid? → Itokawa
 ryma-0147 [Småplaneter] Vilken asteroid i asteroidbältet visade sig 1994 ha en egen liten måne, Dactyl? → Ida
@@ -420,6 +786,7 @@ ryma-0017 [Solen] Ungefär hur lång tid tar det för solen att gå ett varv run
 vet-0036 [Solen] Ungefär hur lång tid tar det för solljuset att nå jorden? → Drygt åtta minuter
 vet-0107 [Solen] Vilket grundämne upptäcktes 1868 som en okänd gul linje i solljusets spektrum? → Helium
 vrl-0135 [Solen] Vilken typ av stjärna klassas solen som? → Gul dvärg
+* rymd-0069 [Solens bana] Vilken form har ett analemma, kurvan som visar solens läge vid samma klockslag under ett år? → En åtta
 ryma-0007 [Solens framtid] Vad kommer solen till slut att sjunka ihop till när bränslet tar slut? → En vit dvärg
 ryma-0008 [Solens framtid] Vad blir solen när den börjar förbränna helium och sväller upp? → En röd jätte
 ryma-0193 [Solens framtid] Ungefär hur länge till kommer solen att lysa ungefär som idag? → 5 miljarder år
@@ -436,6 +803,16 @@ ryma-0012 [Solfläckar] Ungefär hur lång är solfläckscykeln i genomsnitt? �
 ryma-0013 [Solfläckar] Varför ser solfläckar mörka ut? → De är svalare än omgivande solyta
 ryma-0014 [Solfläckar] Vad kallas perioden 1645–1715 då nästan inga solfläckar syntes? → Maunderminimum
 ryma-0207 [Solfläckar] Vad kallas den kraftigaste typen av utbrott på solen? → Flare
+* rymd-0087 [Solförmörkelser] Vad kallas en solförmörkelse som är total längs en del av sin väg och ringformig längs resten? → Hybrid solförmörkelse
+* rymd-0186 [Solförmörkelser] Vad kallas den vanligaste solförmörkelsen man får se, när månen bara täcker en del av solen? → Partiell solförmörkelse
+* rymd-0218 [Solförmörkelser] Över vilka nordliga ögrupper var solförmörkelsen den 20 mars 2015 total? → Färöarna och Svalbard
+* rymd-0228 [Solförmörkelser] Vilket sydeuropeiskt land korsades av totalitetszonen vid solförmörkelsen den 12 augusti 2026? → Spanien
+* rymd-0229 [Solförmörkelser] Vilket nordiskt land, förutom Grönland, fick total solförmörkelse den 12 augusti 2026? → Island
+* rymd-0234 [Solförmörkelser] I vilket land kunde man den 21 augusti 2017 se en total solförmörkelse från Stillahavskusten till Atlantkusten? → USA
+* rymd-0072 [Solnedgång] Vilken färg får solens kant för ett ögonblick vid det sällsynta fenomen som kallas blixten vid solnedgången? → Grön
+* rymc-0108 [Solsonder] Vilken planets dragningskraft använder Parker Solar Probe för att ta sig allt närmare solen? → Venus
+* rymd-0083 [Solstormen 1859] Vilken brittisk astronom observerade den stora solfacklan 1859, som följdes av en historisk geomagnetisk storm? → Richard Carrington
+* rymd-0084 [Solstormen 1859] Vad började gruvarbetare i Klippiga bergen göra mitt i natten under det starka norrskenet 1859? → Laga frukost
 ryma-0027 [Solsystemet] Vilka två planeter saknar helt månar? → Merkurius och Venus
 ryma-0118 [Solsystemet] Vad kallas bältet av små isiga himlakroppar bortom Neptunus bana? → Kuiperbältet
 ryma-0161 [Solsystemet] Vilken är solsystemets näst största planet? → Saturnus
@@ -445,6 +822,15 @@ vet-0059 [Solsystemet] Mellan vilka planeters banor ligger asteroidbältet? → 
 vet-0060 [Solsystemet] Ungefär hur stor del av solsystemets totala massa finns i solen? → Drygt 99 procent
 ryma-0184 [Solsystemet i Sverige] Vilken byggnad i Stockholm föreställer solen i den skalenliga modellen Sweden Solar System? → Globen
 vrl-0138 [Solsystemets utkant] Vad kallas det hypotetiska molnet av isiga objekt längst ut i solsystemet? → Oorts moln
+* rymc-0137 [Sovjetisk rymdfärja] Vad betyder Buran, namnet på Sovjetunionens rymdfärja? → Snöstorm
+* rymc-0006 [Sovjetiska raketer] Vilken sovjetisk robot användes i modifierad form för att skjuta upp Sputnik 1 år 1957? → R-7 Semjorka
+* rymc-0004 [Sputnik] Ungefär hur stor diameter hade Sputnik 1, världens första satellit? → 58 centimeter
+* rymc-0005 [Sputnik] Ungefär hur länge stannade Sputnik 1 i omloppsbana innan den brann upp? → Tre månader
+* rymc-0164 [Starship] Vad heter det första steget i SpaceX:s jätteraket Starship? → Super Heavy
+* rymc-0165 [Starship] Hur togs Starships första steg Super Heavy emot när det kom tillbaka i oktober 2024? → Det fångades av armar på tornet
+* rymc-0030 [Stationen Mir] Vilket år störtade rymdstationen Mir avsiktligt i Stilla havet? → 2001
+* rymc-0209 [Stationen Mir] Vilken rymdstation blev den första att vara permanent bemannad? → Mir
+* rymc-0231 [Stationen Mir] Vad var den sovjetiska rymdstationen Mirs huvudsakliga uppgift? → Att vara ett vetenskapligt laboratorium
 ryma-0130 [Stenar från rymden] Vad kallas en sten från rymden som har slagit ned på jordens yta? → Meteorit
 ryma-0131 [Stenar från rymden] Vad kallas en liten sten ute i rymden innan den har nått jordens atmosfär? → Meteoroid
 ryma-0139 [Stenar från rymden] I vilket land ligger Hobameteoriten, den största kända meteoriten i ett stycke? → Namibia
@@ -455,28 +841,55 @@ rymb-0033 [Stjärnbilder] Vilken stjärnbild är uppkallad efter en jättelik j�
 rymb-0036 [Stjärnbilder] I vilken stjärnbild ingår Karlavagnen? → Stora björnen
 rymb-0040 [Stjärnbilder] Hur många officiella stjärnbilder har Internationella astronomiska unionen fastställt? → 88
 rymb-0042 [Stjärnbilder] Vilken stjärnbild känns igen på att dess stjärnor bildar ett W? → Cassiopeja
-vrl-0134 [Stjärnbilder] I vilken stjärnbild ingår Polstjärnan? → Lilla björnen
+* rymd-0012 [Stjärnbilder] Vilken är den största av alla stjärnbilder på himlen? → Vattenormen
+* rymd-0033 [Stjärnbilder] Vilken lång och smal stjärnbild slingrar sig mellan Stora och Lilla björnen? → Draken
+* rymd-0208 [Stjärnbilder] Vad gäller oftast för stjärnorna i en och samma stjärnbild? → De ligger på mycket olika avstånd från oss
+* rymd-0209 [Stjärnbilder] Varför förändras stjärnbildernas mönster långsamt under årtusendenas lopp? → Stjärnornas egenrörelse
+vrl-0134 [Stjärnbilder] I vilken stjärnbild ingår stjärnan som ligger nära himlens nordpol? → Lilla björnen
+* rymd-0038 [Stjärnbildsmyter] Vilken kretensisk prinsessas krona blev enligt myten stjärnbilden Norra kronan? → Ariadne
+* rymd-0047 [Stjärnbildsmyter] Vilken stjärnbild förknippas med havsmonstret i myten om Perseus? → Valfisken
+* rymd-0195 [Stjärnbildsmyter] Vilken stjärnbild sägs ibland symbolisera tjuren som blev far till Minotauros? → Oxen
+* rymd-0045 [Stjärnbildsnamn] Varför gav Johannes Hevelius en ljussvag stjärnbild namnet Lodjuret? → Man behöver så god syn som ett lodjur
+* rymd-0192 [Stjärnbildsnamn] Vilken stjärnbild har fått sitt namn efter ett stränginstrument från antiken? → Lyran
 ryma-0132 [Stjärnfall] Ungefär på vilken höjd uppstår ljusskenet från ett stjärnfall? → 100 km
 ryma-0133 [Stjärnfall] Vad kallas en extremt ljusstark meteor som lyser starkare än fullmånen? → Bolid
+* rymd-0048 [Stjärnfall] Vilken meteorskur har sitt maximum kring den 3–4 januari varje år? → Kvadrantiderna
+* rymd-0052 [Stjärnfall] Med ungefär hur många års mellanrum ger leoniderna särskilt spektakulära skurar? → 33 år
+* rymd-0053 [Stjärnfall] Vilket helgons tårar har perseiderna kallats i Europa? → Sankt Lars
+* rymd-0054 [Stjärnfall] Vad kallas punkten på himlen som meteorerna i ett meteorregn tycks stråla ut från? → Radiant
 rymb-0007 [Stjärnhimlen] Vilka tre stjärnor bildar Sommartriangeln? → Vega, Altair och Deneb
 rymb-0034 [Stjärnhimlen] Vad kallas Orions bälte också på svenska? → Tre vise männen
 rymb-0035 [Stjärnhimlen] Vilken klar stjärna hittar man om man följer linjen genom Orions bälte åt sydost? → Sirius
 rymb-0037 [Stjärnhimlen] Hur många stjärnor brukar man räkna till Karlavagnen? → Sju
 rymb-0048 [Stjärnhimlen] Vilken stjärna bildar Vintertriangeln tillsammans med Sirius och Procyon? → Betelgeuse
+* rymd-0018 [Stjärnhimlen] Vad kallas stjärnbilder nära himmelspolen som aldrig går ner under horisonten? → Cirkumpolära
+* rymd-0026 [Stjärnhimlen] Vilken av dessa stjärnbilder går aldrig ner under horisonten sett från Europa? → Stora björnen
 vrl-0120 [Stjärnhimlen] Vilken är den starkast lysande stjärnan på natthimlen? → Sirius
 vrl-0156 [Stjärnhimlen] Vilken stjärna ligger närmast solen? → Proxima Centauri
-vrl-0157 [Stjärnhimlen] Ungefär hur långt från jorden ligger Proxima Centauri? → 4,24 ljusår
+vrl-0157 [Stjärnhimlen] Ungefär hur långt från jorden ligger den stjärna som är närmast solen? → 4,24 ljusår
+* rymd-0034 [Stjärnhistoria] Vilken stjärna blev den första att fotograferas, bortsett från solen? → Vega
 rymb-0018 [Stjärnhopar] Vilken stjärnhop i Oxen kallas även Sjustjärnorna? → Plejaderna
+* rymd-0004 [Stjärnhopar] Vilken V-formad stjärnhop ligger mitt i stjärnbilden Oxen? → Hyaderna
+* rymd-0009 [Stjärnhopar] I vilken stjärnbild finns den öppna stjärnhopen Praesepe, även kallad Bikupan? → Kräftan
 ryma-0175 [Stjärnkikare förr] Hur många lagar om planeternas rörelser formulerade Johannes Kepler? → Tre
 ryma-0177 [Stjärnkikare förr] I vilken stad dog Tycho Brahe år 1601? → Prag
 ryma-0179 [Stjärnkikare förr] Vilken astronom, syster till den man som upptäckte Uranus, blev känd för att ha upptäckt flera kometer? → Caroline Herschel
-ryma-0231 [Stjärnkikare förr] Vilket år publicerades Kopernikus verk Om himlakropparnas kretslopp, med solen i centrum? → 1543
+ryma-0231 [Stjärnkikare förr] Vilket år publicerades verket Om himlakropparnas kretslopp? → 1543
+* rymd-0061 [Stjärnljus] Vad innebär ett lägre magnitudvärde för en stjärna? → Att den är ljusstarkare
+* rymd-0062 [Stjärnljus] Vilken stjärna sattes som referens med magnituden +2 när skenbar magnitud infördes 1856? → Polstjärnan
 rymb-0006 [Stjärnnamn] Vad betyder det arabiska namnet på stjärnan Deneb? → Svans
 rymb-0009 [Stjärnnamn] Vilken stjärna har ett namn som betyder ”motståndare till Mars”? → Antares
 rymb-0016 [Stjärnnamn] Vad betyder det arabiska namnet på stjärnan Algol i Perseus? → Demonens huvud
 rymb-0038 [Stjärnnamn] Efter vilken härskare tros Karlavagnen ha fått sitt namn? → Karl den store
 rymb-0047 [Stjärnnamn] Vad betyder namnet på stjärnan Procyon i Lilla hunden? → Före hunden
 rymb-0049 [Stjärnnamn] Vilken tysk astronom gav stjärnorna beteckningar med grekiska bokstäver, som α Tauri? → Johann Bayer
+* rymd-0005 [Stjärnnamn] Vad betyder det arabiska stjärnnamnet Aldebaran? → Den efterföljande
+* rymd-0011 [Stjärnnamn] Vad betyder stjärnnamnet Spica? → Sädesax
+* rymd-0041 [Stjärnnamn] Vad betyder stjärnnamnet Fomalhaut? → Fiskens mun
+* rymd-0210 [Stjärnnamn] Från vilket språk kommer de flesta av stjärnornas egennamn? → Arabiska
+* rymd-0161 [Stjärnor] Varför tindrar stjärnorna på himlen? → Förändringar i luftens täthet
+* rymd-0035 [Stjärnor och myter] Vilken ljusstark stjärna i Kusken förknippas med en get i grekisk mytologi? → Capella
+* rymd-0130 [Stjärnornas diagram] Vilken dansk astronom har gett namn åt HR-diagrammet tillsammans med amerikanen Henry Norris Russell? → Ejnar Hertzsprung
 rymb-0024 [Stjärnornas liv] Vad kallas det diagonala band i HR-diagrammet där stjärnor omvandlar väte till helium? → Huvudserien
 rymb-0025 [Stjärnornas liv] Vilken spektraltyp har de hetaste stjärnorna i serien O, B, A, F, G, K, M? → O
 rymb-0238 [Stjärnornas liv] Vad kallas de största och ljusstarkaste stjärnorna, som Betelgeuse och Rigel? → Superjättar
@@ -488,11 +901,16 @@ vet-0101 [Stjärnskådare] Vilken planets fyra största månar upptäckte Galile
 vrl-0103 [Stjärnskådare] Vem upptäckte planeten Uranus år 1781? → William Herschel
 vrl-0116 [Stjärnskådare] Vilken form har planetbanorna enligt Keplers första lag? → Ellipser
 vrl-0128 [Stjärnskådare] Vem upptäckte dvärgplaneten Pluto 1930? → Clyde Tombaugh
+* rymd-0137 [Stjärntecken] Vilket stjärntecken har den som är född på alla hjärtans dag? → Vattumannen
+* rymd-0139 [Stjärntecken] Vilket stjärntecken har den som är född på USA:s nationaldag? → Kräftan
+* rymd-0141 [Stjärntecken] Vilket stjärntecken kommer direkt efter Lejonet? → Jungfrun
+* rymd-0190 [Stjärntecken] Vilket stjärntecken har den som är född den 1 april? → Väduren
 ryma-0071 [Stora månar] Vilken planet är mindre än både Jupiters måne Ganymedes och Saturnus måne Titan? → Merkurius
+* rymd-0015 [Sumerisk astronomi] Vilken blandvarelse kallade redan sumererna den stjärnbild som vi kallar Stenbocken? → Getfisken
 rymb-0029 [Supernovor] Vilken nebulosa består av resterna efter en supernova som sågs år 1054? → Krabbnebulosan
 rymb-0031 [Supernovor] I vilken stjärnbild syntes Tycho Brahes supernova år 1572? → Cassiopeja
 rymb-0032 [Supernovor] Vilket år flammade supernovan Keplers stjärna upp på himlen? → 1604
-ryma-0121 [Svansstjärnor] Vilket år förutsade Edmond Halley att hans komet skulle återkomma? → 1758
+ryma-0121 [Svansstjärnor] Vilket år skulle den berömda återkommande kometen enligt förutsägelsen visa sig igen? → 1758
 ryma-0124 [Svansstjärnor] Åt vilket håll pekar en komets svans? → Bort från solen
 ryma-0127 [Svansstjärnor] Vilken komet kunde ses med blotta ögat i rekordlånga 18 månader 1996–1997? → Hale–Bopp
 ryma-0187 [Svansstjärnor] Vad kallas en komet som återkommer till solens närhet med jämna mellanrum? → Periodisk komet
@@ -502,23 +920,74 @@ rymb-0090 [Svarta hål] Vilken fysiker myntade termen svart hål? → John Wheel
 rymb-0093 [Svarta hål] Vad kallas gränsen runt ett svart hål som ingenting, inte ens ljus, kan lämna inifrån? → Händelsehorisonten
 rymb-0094 [Svarta hål] Hur liten skulle jorden behöva pressas ihop för att bli ett svart hål? → Cirka 9 mm i radie
 rymb-0096 [Svarta hål] Vad kallas platsen i ett svart håls centrum där gravitationen enligt relativitetsteorin är oändligt stark? → Singularitet
-rymb-0030 [Svenska astronomer] Vilken svensk astronom kopplade på 1920-talet Krabbnebulosan till en kinesisk ”gäststjärna” från 1054? → Knut Lundmark
+* rymd-0189 [Svensk astronomihistoria] Vad låg egentligen bakom de svenska landskapsstjärnorna som utsågs 1997? → Ett skämt av astronomer i Lund
+* rymc-0064 [Svensk rymdfart] Vad heter Svenska rymdaktiebolaget, i folkmun Rymdbolaget, sedan 2011? → Swedish Space Corporation
+* rymc-0065 [Svensk rymdfart] Var sköt Sverige från 1961 upp sina första forskningsraketer för att studera nattlysande moln? → Kronogård
+* rymc-0068 [Svensk rymdfart] Vilket svenskt bolag utvecklade ESA:s månsond SMART-1, uppskjuten 2003? → Rymdbolaget
+* rymc-0159 [Svensk rymdfart] Vad heter den svenska statliga myndigheten för rymdverksamhet? → Rymdstyrelsen
+* rymc-0160 [Svensk rymdfart] Vilket statligt forskningsinstitut har sitt huvudkontor i Kiruna? → Institutet för rymdfysik
+* rymc-0227 [Svensk rymdfart] Vem äger Swedish Space Corporation, tidigare kallat Rymdbolaget? → Svenska staten
+rymb-0030 [Svenska astronomer] Vilken svensk astronom kopplade på 1920-talet en kinesisk ”gäststjärna” till en känd nebulosa? → Knut Lundmark
+* rymd-0132 [Svenska astronomer] Inom vilket annat ämne var 1700-talsastronomen Pehr Wargentin en pionjär? → Statistik
+* rymd-0133 [Svenska astronomer] Vilken svensk astronom föreslog först att Vintergatan roterar, med långsammare stjärnor längre ut? → Bertil Lindblad
+* rymd-0088 [Svenska förmörkelser] Ungefär hur ofta kan man i genomsnitt se en partiell solförmörkelse från Sverige? → Vart tredje år
+* rymd-0090 [Svenska förmörkelser] I vilken landsdel kan Sveriges nästa två totala solförmörkelser ses? → Norrland
+* rymd-0168 [Svenska månar] Vad kallas augustimånen ibland i Sverige, efter en svensk sedvänja? → Kräftmåne
 rymb-0121 [Svenska observatorier] Söder om vilken stad ligger Onsala rymdobservatorium? → Göteborg
 rymb-0122 [Svenska observatorier] På vilken ö ligger Svenska solteleskopet? → La Palma
 rymb-0123 [Svenska observatorier] Vilken känd astronom gav Uppsala dess första egentliga observatorium år 1741? → Anders Celsius
+* rymd-0134 [Svenska observatorier] Varför flyttade Stockholms observatorium 1931 från Observatoriekullen till Saltsjöbaden? → Ljusföroreningar
+* rymc-0066 [Svenska satelliter] Vad hette Sveriges första satellit, som sköts upp 1986? → Viking
+* rymc-0067 [Svenska satelliter] Från vilket land sköts den svenska forskningssatelliten Freja upp 1992? → Kina
+* rymc-0197 [Svenska satelliter] Vad skulle Sveriges första satellit Viking främst utforska? → Norrsken
+* rymc-0198 [Svenska satelliter] Efter vilken gud i fornnordisk mytologi är den svenska forskningssatelliten från 2001 uppkallad? → Oden
 rymb-0229 [Svenskar i rymden] Vem blev 2019 den första svenska kvinnan i rymden? → Jessica Meir
-rymb-0230 [Svenskar i rymden] Vad kallades Christer Fuglesangs första rymdfärd år 2006? → Celsiusuppdraget
+rymb-0230 [Svenskar i rymden] Vad kallades det svenska rymdfärdsuppdraget år 2006? → Celsiusuppdraget
 rymb-0231 [Svenskar i rymden] Vilket år sköts den svenske astronauten Marcus Wandt upp till ISS? → 2024
-rymb-0039 [Södra stjärnhimlen] Vilken är den minsta av de 88 stjärnbilderna? → Södra korset
+* rymc-0058 [Svenskar i rymden] Vilket ämne är Christer Fuglesang docent i? → Partikelfysik
+* rymc-0059 [Svenskar i rymden] Med vilken rymdfärja flög Christer Fuglesang ut i rymden 2006? → Discovery
+* rymc-0060 [Svenskar i rymden] Vilket annat medborgarskap har den svenske astronauten Marcus Wandt? → Norskt
+* rymc-0061 [Svenskar i rymden] Vad arbetar den svenske astronauten Marcus Wandt som i flygvapnet? → Stridspilot
+* rymc-0199 [Svenskar i rymden] Vad har Christer Fuglesang skrivit vid sidan av sin forskning? → Barnböcker
+* rymc-0225 [Svenskar i rymden] Vilken rymdorganisations astronautgrupp ingår svensken Marcus Wandt i? → ESA
+* rymd-0060 [Synvillor] Vad kallas den synvilla som får månens storlek att tyckas variera med var på himlen den står? → Månillusionen
+* rymd-0042 [Södra korset] Till vilken stjärnbild räknades Södra korsets stjärnor när Ptolemaios listade stjärnbilderna? → Kentauren
+* rymd-0043 [Södra korset] Varför går Södra korset inte längre upp över horisonten i Europa? → Precessionen
+rymb-0039 [Södra stjärnhimlen] Vilken är den minsta stjärnbilden på himlen? → Södra korset
 rymb-0061 [Södra stjärnhimlen] Vilka två dvärggalaxer kretsar kring Vintergatan och syns tydligt på södra stjärnhimlen? → Magellanska molnen
+* rymd-0019 [Södra stjärnhimlen] Var arbetade den franske astronomen Lacaille 1750–1754 när han kartlade södra stjärnhimlen? → Godahoppsudden
+* rymd-0020 [Södra stjärnhimlen] Vilken stjärnbild är uppkallad efter ett platåberg i Sydafrika, där Lacaille gjorde många observationer? → Taffelberget
+* rymd-0044 [Södra stjärnhimlen] I vilken stjärnbild ligger den svaga stjärna som räknas som södra himlens polstjärna? → Oktanten
+* rymd-0046 [Södra stjärnhimlen] Vilken mörk nebulosa syns för blotta ögat som en svart fläck i Vintergatan bredvid Södra korset? → Kolsäcken
+* rymd-0215 [Södra stjärnhimlen] Vilket samlingsnamn har stjärnbilderna Tukanen, Påfågeln, Tranan och ytterligare en ibland fått? → De sydliga fåglarna
 rymb-0127 [Teleskopets historia] Vilken typ av teleskop byggde Isaac Newton år 1671? → Spegelteleskop
-rymb-0126 [Tycho Brahe] Vad hette Tycho Brahes underjordiska observatorium på Ven? → Stjärneborg
+* rymd-0063 [Tid och himmel] Ungefär hur långt är ett stjärndygn, alltså jordens rotation räknat mot stjärnorna? → 23 timmar, 56 minuter
+* rymd-0070 [Tid och himmel] Vad kallas skillnaden mellan sann soltid och medelsoltid? → Tidsekvationen
+* rymd-0181 [Tideräkning] Från vilket år räknar astronomernas julianska dagnummer sina dygn? → 4713 f.Kr.
+* rymd-0248 [Totalitet] Vad orsakar Bailys pärlor, ljuspunkterna i månens kant strax före och efter en total solförmörkelse? → Berg och dalar längs månens kant
+* rymd-0249 [Totalitet] Vad kallas effekten när en enda ljuspunkt lyser i månens kant, som en sten i en ring, vid en solförmörkelse? → Diamantringen
+* rymd-0007 [Tvillingarna] Vad kallade naturforskaren John Hill på 1700-talet en liten asterism i Tvillingarna, för att håna alla nya stjärnbilder? → Daggmasken
+rymb-0126 [Tycho Brahe] Vad hette Tycho Brahes underjordiska observatorium? → Stjärneborg
+* rymd-0109 [Tycho Brahe] Vilken nationalitet hade astronomen Tycho Brahe? → Dansk
+* rymd-0110 [Tycho Brahe] Vilken kung gav Tycho Brahe den ö där han byggde sitt observatorium? → Frederik II
+* rymd-0111 [Tycho Brahe] Vad visade Tycho Brahe om den nya stjärnan 1572, i sin bok De Nova Stella? → Att den låg längre bort än månen
+* rymd-0112 [Tycho Brahe] Vilken teori om Tycho Brahes död kunde avskrivas när graven öppnades 2010? → Kvicksilverförgiftning
+* rymd-0113 [Tycho Brahe] Vad kallas i Sverige en dag då allt går åt skogen, efter en berömd astronom? → En Tycho Brahe-dag
+* rymc-0122 [Tyngdlöst] Varför svävar astronauterna fritt inne i en rymdstation i omloppsbana runt jorden? → Stationen befinner sig i fritt fall
+* rymc-0242 [Tyngdlöst] Vilket ord används i vetenskapliga sammanhang i stället för tyngdlöshet? → Mikrogravitation
 rymb-0078 [Universums början] Vad kallas den mest vedertagna teorin om universums tidiga utveckling? → Big bang
 rymb-0079 [Universums början] För ungefär hur länge sedan började universums utveckling enligt big bang-teorin? → 13,8 miljarder år
-rymb-0080 [Universums början] Vilken astronom myntade uttrycket big bang i en radiointervju 1949? → Fred Hoyle
+rymb-0080 [Universums början] Vilken astronom gav 1949 i en radiointervju teorin om universums uppkomst dess namn? → Fred Hoyle
 rymb-0081 [Universums början] Vilka två forskare upptäckte av en slump den kosmiska bakgrundsstrålningen på 1960-talet? → Arno Penzias och Robert Wilson
 rymb-0082 [Universums början] Vilka djur misstänktes först ligga bakom bruset när bakgrundsstrålningen upptäcktes? → Duvor
 rymb-0087 [Universums början] Vem föreslog inflationsteorin om universums allra första ögonblick år 1981? → Alan Guth
+* rymc-0077 [Uppskjutningsplatser] Vad hette Cape Canaveral i Florida mellan 1963 och 1973? → Cape Kennedy
+* rymc-0078 [Uppskjutningsplatser] Vilken rysk kosmodrom i Amur oblast gjorde sin första uppskjutning 2016? → Vostotjnyj
+* rymc-0150 [Uppskjutningsplatser] I vilket land ligger raket- och vapenprovplatsen Woomera? → Australien
+* rymc-0151 [Uppskjutningsplatser] I vilket land ligger rymdbasen i Alcântara? → Brasilien
+* rymc-0152 [Uppskjutningsplatser] I vilket land ligger rymdhamnen Tanegashima Space Center, öppnad 1969? → Japan
+* rymc-0166 [Uppskjutningsplatser] Varför är Kourou i Franska Guyana en bra plats för raketuppskjutningar? → Den ligger nära ekvatorn
+* rymc-0179 [Ur fysikboken] Vad kallas den fart ett föremål behöver för att lämna en himlakropp utan att dras tillbaka av dess gravitation? → Flykthastighet
 ryma-0089 [Uranus] Vilket ämne i atmosfären ger Uranus dess grönblå färg? → Metan
 ryma-0091 [Uranus] Efter vilka författares rollfigurer har Uranus månar fått sina namn? → Shakespeare och Pope
 ryma-0093 [Uranus] Vilken svensk astronom hjälpte 1781 till att visa att den nyupptäckta Uranus var en planet och inte en komet? → Eric Prosperin
@@ -535,13 +1004,36 @@ rymb-0105 [Utomjordiskt liv] Vilken fysiker ska år 1950 ha frågat ”Var är d
 rymb-0106 [Utomjordiskt liv] Mot vilken stjärnhop skickades Arecibomeddelandet år 1974? → M13
 rymb-0107 [Utomjordiskt liv] Vad kallas den starka radiosignal från rymden som fångades upp 1977 och varade i 72 sekunder? → Wow-signalen
 rymb-0108 [Utomjordiskt liv] Vad söker de forskningsprojekt som går under samlingsnamnet SETI efter? → Intelligent utomjordiskt liv
+* rymc-0041 [Valentina Teresjkova] Vad betyder Tjajka, Valentina Teresjkovas anropsnamn under rymdfärden 1963? → Måsen
+* rymc-0042 [Valentina Teresjkova] Vilken hobby bidrog till att Valentina Teresjkova antogs som kosmonaut? → Fallskärmshoppning
 rymb-0027 [Variabla stjärnor] Efter vilken stjärnbild har de variabla stjärnorna cepheider fått sitt namn? → Cepheus
+* rymd-0031 [Variabla stjärnor] Stjärnan Algol i Perseus var den första upptäckta av vilken sorts stjärna? → Förmörkelsevariabel
+* rymd-0241 [Variabla stjärnor] Vilken röd stjärna i Valfisken blev den första periodiska variabla stjärnan som upptäcktes? → Mira
+* rymd-0198 [Veckodagar] Vilken veckodag hette dies Martis, Mars dag, på latin? → Tisdag
 ryma-0025 [Venus] Vilken gas utgör huvuddelen av Venus atmosfär? → Koldioxid
 ryma-0028 [Venus] Vilket år inträffar nästa venuspassage, då Venus syns passera framför solskivan? → 2117
 ryma-0238 [Venus] Varför kan man inte se Venus yta med ett vanligt teleskop från jorden? → Planeten är helt täckt av moln
+* rymc-0083 [Venussonder] Vilken sovjetisk sond sände 1975 de första bilderna från Venus yta? → Venera 9
+* rymc-0084 [Venussonder] Vilka två himlakroppar har gett namn åt de sovjetiska rymdsonderna Vega 1 och Vega 2? → Venus och Halleys komet
+* rymc-0109 [Venussonder] Vilken planet kartlade rymdsonden Magellan, som sköts ut från rymdfärjan Atlantis 1989? → Venus
+* rymc-0218 [Venussonder] Efter vilken upptäcktsresande fick NASA:s venussond Magellan sitt namn? → Ferdinand Magellan
+* rymd-0074 [Vintergatan] Vad kallas Vintergatan i översättning på bland annat finska, estniska och litauiska? → Fågelvägen
+* rymd-0247 [Vintergatan] Vad kallas de täta, klotrunda samlingar av gamla stjärnor som finns i Vintergatans utkanter? → Klotformiga stjärnhopar
 rymb-0057 [Vintergatans hjärta] Vad heter radiokällan i Vintergatans centrum som anses vara ett supermassivt svart hål? → Sagittarius A*
 rymb-0058 [Vintergatans hjärta] Ungefär hur stor massa har det svarta hålet i Vintergatans centrum? → 4 miljoner solmassor
 rymb-0092 [Vintergatans hjärta] Vilket år publicerades den första bilden av Vintergatans svarta hål Sagittarius A*? → 2022
+* rymd-0040 [Vinterhimlen] Vad kallas den stora asterism av sex klara vinterstjärnor som man hittar genom att utgå från Orion? → Vintersexhörningen
+* rymd-0232 [Vinterhimlen] Vilken stjärnbild, uppkallad efter ett djur, ligger direkt söder om Orion? → Haren
+* rymc-0212 [Vostokprogrammet] Hur många bemannade färder gjordes i Sovjetunionens Vostokprogram 1961–1963? → Sex
+* rymc-0089 [Voyager] Vilken rymdsond sköts upp 20 augusti 1977, några veckor före sin tvilling? → Voyager 2
+* rymc-0190 [Voyager] Varför flög Voyager 1 aldrig förbi Uranus och Neptunus? → Den styrdes om för att passera Titan
+* rymd-0065 [Vändkretsar] Varför kallas norra vändkretsen för Kräftans vändkrets? → Solen stod i Kräftan vid sommarsolståndet under antiken
+* rymd-0066 [Vändkretsar] I vilken stjärnbild står solen numera vid vintersolståndet? → Skytten
+* rymc-0046 [Världens astronauter] Vilket lands första rymdfarare blev Yi So-yeon år 2008? → Sydkoreas
+* rymc-0048 [Världens astronauter] Ilan Ramon, som omkom med rymdfärjan Columbia 2003, var den förste rymdfararen från vilket land? → Israel
+* rymc-0057 [Världens astronauter] I vilket land föddes NASA-astronauten Kalpana Chawla? → Indien
+* rymc-0163 [Världens astronauter] Vilket land kommer astronauten Chris Hadfield från? → Kanada
+* rymc-0248 [Världens astronauter] Vad kallas franska rymdfarare ibland, med ett ord som bygger på franskans ord för rymd? → Spationauter
 ryma-0171 [Världsbilder] Vad kallas världsbilden där solen står i centrum och planeterna kretsar runt den? → Heliocentrisk
 ryma-0172 [Världsbilder] Vilken antik astronom beskrev runt år 150 e.Kr. en världsbild med jorden i centrum och planeter i epicykler? → Klaudios Ptolemaios
 ryma-0173 [Världsbilder] Vilken grekisk astronom blev antagligen den förste att beskriva en världsbild med solen i centrum? → Aristarchos från Samos
@@ -560,6 +1052,12 @@ ryma-0245 [Vår planet] Vad kallas området kring jorden där magnetfältet lede
 ryma-0005 [Vår stjärna] Vad kallas strömmen av laddade partiklar som solen ständigt skickar ut genom solsystemet? → Solvinden
 ryma-0006 [Vår stjärna] Vad kallas det område kring solen som domineras av solvinden? → Heliosfären
 ryma-0243 [Vår stjärna] Ungefär hur många jordklot skulle rymmas i solen? → Drygt en miljon
+* rymd-0170 [Årstider] Vad kallas den tidpunkt som ger norra halvklotet årets längsta dag? → Sommarsolståndet
+* rymd-0171 [Årstider] Kring vilket datum infaller vintersolståndet på norra halvklotet? → Cirka 21–23 december
+* rymd-0172 [Årstider] Vad har årets längsta natt, vid vintersolståndet, kallats på svenska? → Höknatten
+* rymd-0237 [Årstider] I vilken månad infaller vintersolståndet på södra halvklotet? → Juni
 ryma-0162 [Åtta planeter] Vad kallas de fyra inre planeterna, som mest består av sten och metall? → Stenplaneter
 ryma-0165 [Åtta planeter] Hur många planeter ligger närmare solen än jorden? → Två
 ryma-0196 [Åtta planeter] Vad kallas Jupiter, Saturnus, Uranus och Neptunus ibland, eftersom de ligger utanför asteroidbältet? → De yttre planeterna
+* rymd-0085 [Ögonskydd] Vilket av dessa skydd räcker inte för att titta på solen under en solförmörkelse? → Vanliga solglasögon
+* rymc-0157 [Östblocket i rymden] Vad hette det sovjetledda programmet som tog kosmonauter från östblocksländer ut i rymden? → Interkosmos

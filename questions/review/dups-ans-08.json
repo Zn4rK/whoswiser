@@ -1,0 +1,10 @@
+{
+ "duplicates": [
+  {
+   "keep": "natc-0151",
+   "drop": "sprc-0124",
+   "note": "Båda testar att å är ett mindre vattendrag, omvänt formulerat"
+  }
+ ],
+ "giveaways": []
+}

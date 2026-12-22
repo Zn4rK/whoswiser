@@ -1,0 +1,250 @@
+kopd-0001 [Farsoter] Efter vilken bysantinsk kejsare har pesten som härjade i östra Medelhavsområdet på 540-talet fått sitt namn? | 0) Theodosius I / 1) Justinianus I / 2) Konstantin den store / 3) Herakleios
+kopd-0002 [Smittor genom tiderna] I vilket rike härjade den så kallade antoninska pesten mellan år 165 och 180? | 0) Mayariket / 1) Romarriket / 2) Hanriket i Kina / 3) Perserriket
+kopd-0003 [Epidemier] Vilket år spred sig epidemin engelska svetten från England över kontinenten och nådde även Sverige? | 0) 1529 / 1) 1710 / 2) 1611 / 3) 1349
+kopd-0004 [Farsoter] I vilken stad gjordes 1494–1495 de första skriftliga anteckningarna om en syfilisepidemi i Europa? | 0) Lissabon / 1) Venedig / 2) Marseille / 3) Neapel
+kopd-0005 [Läkemedel] Vilket läkemedel mot syfilis utvecklade den tyske forskaren Paul Ehrlich år 1910? | 0) Streptomycin / 1) Salvarsan / 2) Kinin / 3) Prontosil
+kopd-0006 [Smittor genom tiderna] Vilken läkare kunde redan 1881 visa att gula febern sprids med myggor, men fick ingen större tilltro? | 0) Carlos Finlay / 1) Walter Reed / 2) Robert Koch / 3) Ronald Ross
+kopd-0007 [Smittkoppor] Vilken farao, död 1157 f.Kr., är kanske det tidigaste kända fallet av smittkoppor? | 0) Ramses II / 1) Cheops / 2) Ramses V / 3) Tutankhamon
+kopd-0008 [Smittkoppor] Av vilken sjukdom dog drottning Ulrika Eleonora år 1741? | 0) Tuberkulos / 1) Pest / 2) Smittkoppor / 3) Kolera
+kopd-0009 [Smittkoppor] Vilken blivande svensk kung lät variolisera sig mot smittkoppor 1769, tillsammans med sina syskon? | 0) Adolf Fredrik / 1) Karl XIII / 2) Gustav IV Adolf / 3) Gustav III
+kopd-0010 [Smittkoppor] Vilket år blev det obligatoriskt att vaccinera alla små barn mot smittkoppor i Sverige? | 0) 1816 / 1) 1874 / 2) 1902 / 3) 1756
+kopd-0011 [Smittkoppor] I vilket land noterades det sista fallet av smittkoppor år 1977? | 0) Somalia / 1) Etiopien / 2) Bangladesh / 3) Indien
+kopd-0012 [Epidemier] Vilken virussjukdom hos nötkreatur förklarade FN officiellt som utrotad år 2011? | 0) Boskapspest / 1) Mjältbrand / 2) Galna ko-sjukan / 3) Mul- och klövsjuka
+kopd-0013 [Pesten i Stockholm] Till vilken stad i Bergslagen flydde hovet när pesten härjade i Stockholm 1710? | 0) Sala / 1) Arboga / 2) Västerås / 3) Falun
+kopd-0014 [Farsoter] Vilket år drabbades Sverige för första gången av kolera? | 0) 1918 / 1) 1834 / 2) 1710 / 3) 1866
+kopd-0015 [Bakterier] Vilken bakterie orsakar kolera? | 0) Treponema pallidum / 1) Vibrio cholerae / 2) Salmonella typhi / 3) Yersinia pestis
+kopd-0016 [Pandemier] Vilken influensapandemi bröt ut 1968? | 0) Asiatiska influensan / 1) Hongkonginfluensan / 2) Svininfluensan / 3) Spanska sjukan
+kopd-0017 [Pandemier] Vilken subtyp av influensavirus orsakade svininfluensan 2009? | 0) H1N1 / 1) H7N9 / 2) H3N2 / 3) H5N1
+kopd-0018 [Pandemier] I vilken kinesisk stad startade utbrottet av covid-19 i december 2019? | 0) Wuhan / 1) Peking / 2) Shanghai / 3) Guangzhou
+kopd-0019 [Pandemier] Vilken månad 2020 meddelade WHO att spridningen av covid-19 skulle klassas som en pandemi? | 0) Mars / 1) Januari / 2) Augusti / 3) Maj
+kopd-0020 [Smittor genom tiderna] Vilket år upptäcktes sjukdomen aids? | 0) 1981 / 1) 1967 / 2) 1995 / 3) 1989
+kopd-0021 [Lepra] På vilken hawaiisk ö vårdade den belgiske missionären fader Damien leprasjuka? | 0) Maui / 1) Molokai / 2) Kauai / 3) Oahu
+kopd-0022 [Vaccin] Efter vilka två franska forskare har tuberkulosvaccinet BCG fått sitt namn? | 0) Calmette och Guérin / 1) Behring och Kitasato / 2) Yersin och Roux / 3) Pasteur och Roux
+kopd-0023 [Epidemier] Vilken sorts organism orsakar malaria? | 0) Bakterier / 1) Encelliga parasiter / 2) Svampar / 3) Virus
+kopd-0024 [Pest] I vilken stad isolerade läkaren Alexandre Yersin pestbakterien år 1894? | 0) Saigon / 1) Hongkong / 2) Kanton / 3) Bombay
+kopd-0025 [Vaccin] Mot vilka tre sjukdomar skyddar kombinationsvaccinet MPR? | 0) Malaria, påssjuka och röda hund / 1) Mässling, påssjuka och röda hund / 2) Mässling, polio och röda hund / 3) Mässling, påssjuka och rabies
+kopd-0026 [Vaccin] Vilken läkare låg bakom den artikel i The Lancet 1998 som felaktigt kopplade MPR-vaccin till autism? | 0) Brian Deer / 1) Richard Doll / 2) Andrew Wakefield / 3) Ben Goldacre
+kopd-0027 [Vaccinets historia] Vilken engelsk bonde ympade 1774 sin familj med kokoppor som skydd mot smittkoppor, drygt 20 år före Jenner? | 0) Thomas Dimsdale / 1) James Phipps / 2) Benjamin Jesty / 3) John Hunter
+kopd-0028 [Vaccinets historia] Vad hette i efternamn den åttaårige pojke som Edward Jenner ympade med kokoppor 1796? | 0) Nelmes / 1) Phipps / 2) Meister / 3) Jesty
+kopd-0029 [Antibiotika] Vilket enzym med antibiotisk effekt upptäckte Alexander Fleming år 1921? | 0) Lysozym / 1) Laktas / 2) Pepsin / 3) Amylas
+kopd-0030 [Antibiotika] Vad hade upptäckaren av penicillinet lämnat odiskat när han åkte på semester 1928? | 0) En kaffekopp / 1) En bakterieodling / 2) Ett provrör med blod / 3) En mjölkflaska
+kopd-0031 [Läkemedel] Vad användes Prontosil till innan dess antibakteriella egenskaper upptäcktes 1932? | 0) Råttgift / 1) Färgämne för textilier / 2) Lampolja / 3) Träskyddsmedel
+kopd-0032 [Antibiotika] Vad står M:et för i namnet på den antibiotikaresistenta bakterien MRSA? | 0) Mykobakterie / 1) Meticillin / 2) Multi / 3) Morfin
+kopd-0033 [Svensk medicin] Vilket lokalbedövningsmedel köpte Astra rättigheterna till 1943, en affär som blev bolagets viktigaste? | 0) Xylocain / 1) Losec / 2) Novocain / 3) Seloken
+kopd-0034 [Svensk medicin] Vilket blodförtunnande ämne klarlade Erik Jorpes vid Karolinska Institutet på 1930-talet? | 0) Warfarin / 1) Aspirin / 2) Insulin / 3) Heparin
+kopd-0035 [Nobelpriset] Vad lyckades Alexis Carrel sy ihop, ett arbete som ledde till Nobelpriset 1912? | 0) Nerver / 1) Senor / 2) Hjärtklaffar / 3) Blodkärl
+kopd-0036 [Prisad forskning] Vilket försöksdjur använde genetikern Thomas Hunt Morgan i sina berömda experiment? | 0) Zebrafisken / 1) Bananflugan / 2) Husmusen / 3) Marsvinet
+kopd-0037 [Nobelpriset] För arbete med vilken avbildningsteknik fick Allan Cormack och Godfrey Hounsfield Nobelpriset 1979? | 0) Datortomografi / 1) Magnetresonanstomografi / 2) Ultraljud / 3) Mammografi
+kopd-0038 [Prisad forskning] Vilken gröda studerade genetikern Barbara McClintock, nobelpristagare 1983? | 0) Ärtor / 1) Majs / 2) Ris / 3) Vete
+kopd-0039 [Nobelpriset] Vilken italiensk neurobiolog upptäckte nervernas tillväxtfaktor NGF och fick Nobelpriset 1986? | 0) Maria Montessori / 1) Rita Levi-Montalcini / 2) Luigi Galvani / 3) Camillo Golgi
+kopd-0040 [Prisad forskning] Vilka sjukdomsalstrande proteiner upptäckte Stanley Prusiner, vilket gav honom Nobelpriset 1997? | 0) Viroider / 1) Plasmider / 2) Prioner / 3) Bakteriofager
+kopd-0041 [Nobelpriset] Vilket slags djur klonade britten John Gurdon år 1958? | 0) En fisk / 1) En mus / 2) En groda / 3) Ett får
+kopd-0042 [Prisad forskning] Vilken rysk fysiolog fick Nobelpriset 1908 för forskning som ökade förståelsen av människans immunitet? | 0) Ivan Setjenov / 1) Ilja Metjnikov / 2) Ivan Pavlov / 3) Dmitrij Mendelejev
+kopd-0043 [Sjuksköterskor] Vad kallas den sortens cirkulära diagram som Florence Nightingale utvecklade för att visa soldaters dödlighet? | 0) Spindeldiagram / 1) Cirkeldiagram / 2) Rosdiagram / 3) Stapeldiagram
+kopd-0044 [Sjuksköterskor] Vilket smeknamn fick Florence Nightingale? | 0) Ängeln från Krim / 1) Systern med ljuset / 2) Den vita duvan / 3) Damen med lampan
+kopd-0045 [Sjuksköterskor] Från vilken karibisk ö kom sjukvårdaren Mary Seacole, som vårdade brittiska soldater på 1850-talet? | 0) Trinidad / 1) Kuba / 2) Jamaica / 3) Barbados
+kopd-0046 [Sjuksköterskor] Vilken organisation grundade den amerikanska sjuksköterskan Clara Barton? | 0) Frälsningsarmén / 1) Läkare utan gränser / 2) Rädda Barnen / 3) Amerikanska Röda korset
+kopd-0047 [Sjuksköterskor] I vilket land avrättades den brittiska sjuksköterskan Edith Cavell år 1915? | 0) Nederländerna / 1) Tyskland / 2) Frankrike / 3) Belgien
+kopd-0048 [Läkare] I vilket nuvarande land grundade läkaren Albert Schweitzer sitt sjukhus i Lambaréné? | 0) Gabon / 1) Kongo-Kinshasa / 2) Kamerun / 3) Senegal
+kopd-0049 [Berömda doktorer] Vilken kompositörs orgelverk var läkaren och missionären Albert Schweitzer en framstående tolkare av? | 0) Johann Pachelbel / 1) Johann Sebastian Bach / 2) Dietrich Buxtehude / 3) Georg Friedrich Händel
+kopd-0050 [Medeltidens läkare] Vilken persisk läkare och filosof är känd i latinska texter som Rhazes? | 0) Averroës / 1) Al-Razi / 2) Avicenna / 3) Al-Khwarizmi
+kopd-0051 [Hjärnan mäts] Vilken metod för att registrera hjärnans elektriska aktivitet utvecklade tysken Hans Berger? | 0) EEG / 1) EKG / 2) EMG / 3) MRT
+kopd-0052 [Svenska läkare] Vilken svensk läkare beskrev kronisk alkoholförgiftning som en egen sjukdom i verket Alcoholismus chronicus? | 0) Magnus Huss / 1) Pehr Henrik Ling / 2) Anders Retzius / 3) Olof Rudbeck
+kopd-0053 [Svenska läkare] Vem blev Sveriges första kvinnliga professor vid en statlig högskola? | 0) Ada Nilsson / 1) Karolina Widerström / 2) Elsa Brändström / 3) Nanna Svartz
+kopd-0054 [Svenska sjuksköterskor] Vilken svensk krigssjuksköterska blev känd som Sibiriens ängel? | 0) Ebba Ramsay / 1) Elsa Brändström / 2) Emmy Rappe / 3) Karolina Widerström
+kopd-0055 [Svenska sjuksköterskor] Vem var Sveriges första medicinskt utbildade yrkessjuksköterska? | 0) Sophie Adlersparre / 1) Karolina Widerström / 2) Emmy Rappe / 3) Elsa Brändström
+kopd-0056 [Läkare i litteraturen] Vilken berömd romandetektiv inspirerades av läkaren Joseph Bells legendariska observationsförmåga? | 0) Hercule Poirot / 1) Fader Brown / 2) Auguste Dupin / 3) Sherlock Holmes
+kopd-0057 [Förlossning] Vilka bedöms med den poängskala som läkaren Virginia Apgar introducerade 1953? | 0) Strokepatienter / 1) Narkospatienter / 2) Nyfödda barn / 3) Äldre med demens
+kopd-0058 [Läkare] Vilken alternativmedicinsk lära grundade den tyske läkaren Samuel Hahnemann? | 0) Kiropraktiken / 1) Homeopatin / 2) Naprapatin / 3) Antroposofin
+kopd-0059 [Läkekonstens gudar] Vilken grekisk gudinna, dotter till Asklepios, har gett namn åt ordet hygien? | 0) Panakeia / 1) Athena / 2) Hera / 3) Hygieia
+kopd-0060 [Berömda doktorer] Vid vilken drottnings två sista förlossningar var narkosläkaren John Snow förlossningsläkare? | 0) Drottning Alexandra / 1) Drottning Adelaide / 2) Drottning Charlotte / 3) Drottning Victoria
+kopd-0061 [Läkare] Vid vilket sjukhus i Paris var neurologen Jean-Martin Charcot professor? | 0) Hôpital Necker / 1) La Salpêtrière / 2) Hôtel-Dieu / 3) Val-de-Grâce
+kopd-0062 [Gamla sjukdomsnamn] Vad kallade Georges Gilles de la Tourette ursprungligen det syndrom som senare fick hans namn? | 0) Tics-sjukan / 1) Skakpareset / 2) Fallandesjukan / 3) Danssjukan
+kopd-0063 [Krigssjukvård] Vad skapade Napoleons militärkirurg Dominique Jean Larrey för att plocka upp sårade på slagfältet? | 0) En luftballong / 1) Ett sjukhuståg / 2) En ambulansvagn / 3) Ett sjukhusfartyg
+kopd-0064 [Instrument] Vilken kroppsdel tittar man i med ett otoskop? | 0) Näsan / 1) Ögonen / 2) Öronen / 3) Magsäcken
+kopd-0065 [I läkarväskan] Vilket instrument för att se stämbanden uppfann sångpedagogen Manuel García år 1854? | 0) Otoskopet / 1) Laryngoskopet / 2) Bronkoskopet / 3) Stetoskopet
+kopd-0066 [Instrument] Av vilket material var det allra första stetoskopet från 1816? | 0) Trä / 1) Gummi / 2) Elfenben / 3) Mässing
+kopd-0067 [Självförsök] Vad gjorde 1600-talsläkaren Santorio Santorio under 30 år för att studera kroppen? | 0) Mätte sin puls varje timme / 1) Vägde sig själv och allt han åt och drack / 2) Tog blodprov på sig själv dagligen / 3) Sov aldrig mer än fyra timmar
+kopd-0068 [I läkarväskan] Vad mäter man med en febertermometer? | 0) Blodtrycket / 1) Blodsockret / 2) Pulsen / 3) Kroppstemperaturen
+kopd-0069 [Instrument] Vad kallas den lilla raka kniven med utbytbart blad som används inom kirurgin? | 0) Skalpell / 1) Sond / 2) Lansett / 3) Pincett
+kopd-0070 [I läkarväskan] Vad används en defibrillator till? | 0) Att lyssna på lungorna / 1) Att mäta blodets syrehalt / 2) Att ge elstötar vid hjärtstillestånd / 3) Att söva patienter
+kopd-0071 [Tänderna] Hur många framtänder har en vuxen människa sammanlagt? | 0) Åtta / 1) Fyra / 2) Sex / 3) Tolv
+kopd-0072 [I munnen] Vilka av människans tänder har det längsta rotfästet? | 0) De första kindtänderna / 1) De nedre framtänderna / 2) Visdomständerna / 3) De övre hörntänderna
+kopd-0073 [Hos tandläkaren] Vad kallas läran om tandreglering? | 0) Ortodonti / 1) Endodonti / 2) Protetik / 3) Parodontologi
+kopd-0074 [Tänderna] Vad är tandrötterna klädda med, som håller fast tanden i käkbenet? | 0) Dentin / 1) Brosk / 2) Tandcement / 3) Emalj
+kopd-0075 [I munnen] Vad kallas tandens innersta del, som har blodkärl och nerver? | 0) Dentinet / 1) Kronan / 2) Emaljen / 3) Pulpan
+kopd-0076 [Hål i tänderna] Vilken syra bildar bakterierna som ger karies? | 0) Mjölksyra / 1) Citronsyra / 2) Saltsyra / 3) Myrsyra
+kopd-0077 [Hos tandläkaren] Vad heter tandköttet på fackspråk? | 0) Papilla / 1) Mukosa / 2) Pulpa / 3) Gingiva
+kopd-0078 [Svensk tandvård] Vilket år bildades Folktandvården i Sverige? | 0) 1924 / 1) 1938 / 2) 1955 / 3) 1974
+kopd-0079 [Tandborsten] Vilket material hade borststråna på den tandborste som lanserades i USA i februari 1938? | 0) Tagel / 1) Nylon / 2) Svinborst / 3) Gummi
+kopd-0080 [Mjölktänder] Vilka tänder brukar komma fram först hos ett spädbarn? | 0) Två framtänder i underkäken / 1) Hörntänderna / 2) Två framtänder i överkäken / 3) De första kindtänderna
+kopd-0081 [Munnen] Vad är halitos? | 0) Dålig andedräkt / 1) Tandgnissling / 2) Tandlossning / 3) Muntorrhet
+kopd-0082 [Hos tandläkaren] Vad kallas tandlossning med ett fackord? | 0) Bruxism / 1) Karies / 2) Gingivit / 3) Parodontit
+kopd-0083 [Huden] Vad heter hud på latin? | 0) Crusta / 1) Cutis / 2) Cortex / 3) Cranium
+kopd-0084 [Pigment] Vad kallas det ärftliga tillstånd där kroppen saknar färgpigment, så att hud och hår blir mycket ljusa? | 0) Albinism / 1) Psoriasis / 2) Anemi / 3) Vitiligo
+kopd-0085 [Hudsjukdomar] Vilken autoimmun sjukdom gör att huden och håret förlorar sitt pigment i fläckar? | 0) Rosacea / 1) Eksem / 2) Vitiligo / 3) Psoriasis
+kopd-0086 [Under lupp] Vad kallas finnar med ett fackord? | 0) Eksem / 1) Akne / 2) Psoriasis / 3) Herpes
+kopd-0087 [Hudsjukdomar] Vad kallas den farligaste formen av hudcancer? | 0) Kaposis sarkom / 1) Basalcellscancer / 2) Skivepitelcancer / 3) Malignt melanom
+kopd-0088 [Huden] Vad kallas de små bruna prickar på huden som ofta blir fler och mörkare i solen? | 0) Blåmärken / 1) Leverfläckar / 2) Födelsemärken / 3) Fräknar
+kopd-0089 [Fingeravtryck] Har enäggstvillingar likadana fingeravtryck? | 0) Ja, fram till puberteten / 1) Ja, alltid / 2) Ja, men bara på tummarna / 3) Nej, inte ens enäggstvillingar har det
+kopd-0090 [Fingeravtryck] Vilken brittisk antropolog vidareutvecklade 1892 metoden att identifiera människor med fingeravtryck? | 0) Joseph Bell / 1) Francis Galton / 2) Alphonse Bertillon / 3) Charles Darwin
+kopd-0091 [Under lupp] Vilket virus orsakar vårtor? | 0) Varicella-zostervirus / 1) Humant papillomvirus / 2) Epstein–Barr-virus / 3) Herpes simplex-virus
+kopd-0092 [Hudsjukdomar] Vilken sjukdom måste man ha haft för att kunna få bältros? | 0) Röda hund / 1) Mässling / 2) Vattkoppor / 3) Påssjuka
+kopd-0093 [Under lupp] Vad kallas hudinfektionen impetigo på svenska? | 0) Vattkoppor / 1) Fårkoppor / 2) Svinkoppor / 3) Hundkoppor
+kopd-0094 [Hudsjukdomar] Vad orsakar den kliande hudsjukdomen skabb? | 0) Ett kvalster / 1) Ett virus / 2) En svamp / 3) En lus
+kopd-0095 [I solen] Vad står förkortningen SPF för på solskyddsmedel? | 0) Solar particle filter / 1) Sun proof film / 2) Skin protection formula / 3) Sun protection factor
+kopd-0096 [Tatueringar] Vad hade ismannen Ötzi på kroppen, som tros ha varit avsett att bota värk? | 0) Brännmärken / 1) Kopparsmycken / 2) Ärr efter åderlåtning / 3) Tatueringar
+kopd-0097 [Håret] Vad kallas den del i huden som omger hårets rot? | 0) Papillarlinje / 1) Talgkörtel / 2) Hårsäck / 3) Svettpor
+kopd-0098 [Hårfina frågor] Vilken färg har grått eller vitt hår egentligen? | 0) Genomskinlig / 1) Silvergrå / 2) Ljust gul / 3) Ljust blå
+kopd-0099 [Håret] Vad kallas det tunna hår som bland annat finns hos foster och spädbarn? | 0) Canities / 1) Lanugo / 2) Alopeci / 3) Hirsutism
+kopd-0100 [Hårfärg] Vilket pigment finns det mycket av i rött hår? | 0) Feomelanin / 1) Hemoglobin / 2) Karoten / 3) Eumelanin
+kopd-0101 [Hårfina frågor] Vad kallas håravfall med ett fackord? | 0) Seborré / 1) Psoriasis / 2) Alopeci / 3) Lanugo
+kopd-0102 [Håret] Vilket hormon anses få hårsäckarna att krympa vid manligt håravfall? | 0) Melatonin / 1) Östrogen / 2) Dihydrotestosteron / 3) Insulin
+kopd-0103 [Hårfina frågor] Ungefär hur lång tid tar det för en ögonfrans att växa ut? | 0) 6–12 månader / 1) Ögonfransar växer aldrig ut igen / 2) 1–2 dagar / 3) 4–8 veckor
+kopd-0104 [Covid-19] Vilket virus orsakar sjukdomen covid-19? | 0) Hiv / 1) H1N1 / 2) Mers-cov / 3) Sars-cov-2
+kopd-0105 [Covid-19] Vilka två läkemedelsbolag utvecklade covid-19-vaccinet Comirnaty? | 0) Moderna och Novartis / 1) Sanofi och GSK / 2) Astra Zeneca och Oxford / 3) Biontech och Pfizer
+kopd-0106 [Covid-19] Vilket land utvecklade covid-19-vaccinet Sputnik V? | 0) Kina / 1) Indien / 2) Ryssland / 3) Kuba
+kopd-0107 [Svensk smittskydd] Vem var statsepidemiolog i Sverige under covid-19-pandemin? | 0) Agnes Wold / 1) Johan Carlson / 2) Johan Giesecke / 3) Anders Tegnell
+kopd-0108 [Svensk smittskydd] Vilken myndighet bildades 2014 genom en sammanslagning av Smittskyddsinstitutet och Statens folkhälsoinstitut? | 0) Folkhälsomyndigheten / 1) Socialstyrelsen / 2) Livsmedelsverket / 3) Läkemedelsverket
+kopd-0109 [Specialister] Vad kallas en kvinnoläkare med ett fackord? | 0) Urolog / 1) Endokrinolog / 2) Geriatriker / 3) Gynekolog
+kopd-0110 [På vårdcentralen] Vad kallas en läkare som är specialist på tumörsjukdomar? | 0) Hematolog / 1) Radiolog / 2) Patolog / 3) Onkolog
+kopd-0111 [Specialister] Vad kallas en läkare som är specialist på urinvägarnas sjukdomar? | 0) Kardiolog / 1) Endokrinolog / 2) Urolog / 3) Gynekolog
+kopd-0112 [På vårdcentralen] Vad kallas läran om åldrandets sjukdomar? | 0) Neurologi / 1) Pediatrik / 2) Ortopedi / 3) Geriatrik
+kopd-0113 [I vården] Vilken yrkesgrupp bistår och övervakar den födande vid en förlossning? | 0) Barnmorskor / 1) Dietister / 2) Undersköterskor / 3) Narkossjuksköterskor
+kopd-0114 [Medicinska ämnen] Vad kallas läran om immunförsvaret? | 0) Hematologi / 1) Immunologi / 2) Histologi / 3) Endokrinologi
+kopd-0115 [Medicinska ämnen] Vad kallas läran om läkemedel och hur de påverkar kroppen? | 0) Fysiologi / 1) Farmakologi / 2) Toxikologi / 3) Patologi
+kopd-0116 [Medicinska ämnen] Vad kallas läran om hur sjukdomar sprids och fördelar sig i befolkningen? | 0) Demografi / 1) Etiologi / 2) Patologi / 3) Epidemiologi
+kopd-0117 [Medicinska ämnen] Vilken sorts undersökning var radiologi från början läran om? | 0) Ultraljud / 1) Blodprovstagning / 2) Röntgenundersökning / 3) Pulsmätning
+kopd-0118 [I vården] Vad kallas apparaten som hjälper patienter att andas genom att pressa in luft i lungorna? | 0) Defibrillator / 1) Inhalator / 2) Dialysapparat / 3) Respirator
+kopd-0119 [Symtom] Vilken del av ögat blir gulaktig vid gulsot? | 0) Ögonvitorna / 1) Pupillerna / 2) Ögonfransarna / 3) Regnbågshinnorna
+kopd-0120 [Håret] Vad består mjäll i håret av? | 0) Torkat schampo / 1) Döda hudceller / 2) Avbrutna hårstrån / 3) Kalk från vattnet
+kopd-0121 [Smittsamt] Vad orsakar influensa? | 0) Bakterier / 1) Svampar / 2) Parasiter / 3) Virus
+kopd-0122 [Smittsamt] Var finns bakterien som orsakar stelkramp? | 0) I jord och smuts / 1) I luften inomhus / 2) I rått kött / 3) I dricksvatten
+kopd-0123 [Fackord] Vad heter lunginflammation med ett fackord? | 0) Bronkit / 1) Pleurit / 2) Pneumoni / 3) Astma
+kopd-0124 [Fackord] Vad kallas blindtarmsinflammation med ett fackord? | 0) Appendicit / 1) Gastrit / 2) Kolit / 3) Peritonit
+kopd-0125 [Smittsamt] Vad kallas körtelfeber i vardagligt tal, eftersom den sprids via saliv? | 0) Kyssjuka / 1) Sandlådesjuka / 2) Fyllesjuka / 3) Ryssjuka
+kopd-0126 [Fästingar] Vilken sorts smittämne orsakar borreliainfektion? | 0) En parasitmask / 1) En svamp / 2) Ett virus / 3) En bakterie
+kopd-0127 [Fästingar] Vad kallas den fästingburna sjukdomen TBE också i Sverige, efter ett kustområde norr om Stockholm? | 0) Hälsingesjukan / 1) Ådalssjukan / 2) Roslagssjukan / 3) Gästrikesjukan
+kopd-0128 [Berömda doktorer] Från vilket land kom fysiologen Frederick Banting? | 0) Skottland / 1) Kanada / 2) USA / 3) Australien
+kopd-0129 [Smittsamt] Hur smittas människor oftast av rabies? | 0) Genom myggstick / 1) Genom hund- eller kattbett / 2) Genom förorenat vatten / 3) Genom otillagat kött
+kopd-0130 [Farsoter] Vilket år påträffades ebolaviruset för första gången? | 0) 2014 / 1) 1956 / 2) 1976 / 3) 1989
+kopd-0131 [Förr i tiden] Vad kallas lepra också på svenska? | 0) Skörbjugg / 1) Fallandesot / 2) Lungsot / 3) Spetälska
+kopd-0132 [Gamla sjukdomsnamn] Vad kallas polio med ett äldre svenskt namn? | 0) Fallandesot / 1) Engelska sjukan / 2) Lungsot / 3) Barnförlamning
+kopd-0133 [Förr i tiden] Vilken sjukdom kallades förr bland annat lungsot och tvinsot? | 0) Kolera / 1) Lunginflammation / 2) Tuberkulos / 3) Astma
+kopd-0134 [Hiv och aids] Vilket tillstånd leder en obehandlad hivinfektion slutligen till? | 0) Leukemi / 1) Hepatit / 2) Sepsis / 3) Aids
+kopd-0135 [Huden] Vad kallas de små öppningar i huden där svett och talg kommer ut? | 0) Folliklar / 1) Porer / 2) Fjäll / 3) Papiller
+kopd-0136 [I solen] Vilken sorts strålning gör att huden blir solbränd? | 0) Mikrovågor / 1) Ultraviolett strålning / 2) Röntgenstrålning / 3) Infraröd strålning
+kopd-0137 [Hårfina frågor] Varför blir håret grått eller vitt? | 0) Det blir tunnare / 1) Det förlorar sitt pigment / 2) Det växer långsammare / 3) Det torkar ut
+kopd-0138 [Hjärtat byts] Vilken kirurg utförde världens första hjärttransplantation på en människa 1967? | 0) Norman Shumway / 1) Michael DeBakey / 2) Joseph Murray / 3) Christiaan Barnard
+kopd-0139 [Hjärtat byts] I vilken stad gjordes Sveriges första hjärttransplantation 1984? | 0) Lund / 1) Göteborg / 2) Uppsala / 3) Stockholm
+kopd-0140 [Reservdelar] Vilka leksaker gav idén till de första ögonproteserna av glas på 1830-talet? | 0) Tennsoldater / 1) Kulor / 2) Snurror / 3) Dockor
+kopd-0141 [Utryckning] Vad betydde ordet ambulans ursprungligen? | 0) En snabb häst / 1) En öppen vagn / 2) Ett flyttbart sjukhus / 3) En sårad soldat
+kopd-0142 [Utryckning] Varför skrivs ordet ambulans ibland spegelvänt på bilens front? | 0) Så att det kan läsas från luften / 1) Så att det syns bättre i mörker / 2) Så att det inte förväxlas med polis / 3) Så att det går att läsa i backspegeln
+kopd-0143 [På akuten] Vad betyder det franska ord som gett namn åt triage? | 0) Laga / 1) Skynda / 2) Vänta / 3) Sortera
+kopd-0144 [Antikens medicin] Vilket organ trodde antikens läkare producerade den svarta gallan? | 0) Bukspottkörteln / 1) Hjärtat / 2) Mjälten / 3) Njurarna
+kopd-0145 [Antikens medicin] Vilket temperament ansågs förr bero på för mycket gul galla? | 0) Flegmatiskt / 1) Sangviniskt / 2) Koleriskt / 3) Melankoliskt
+kopd-0146 [Blodets väg] Mellan vilka djur lyckades Richard Lower föra över blod i Oxford år 1665? | 0) Hästar / 1) Kaniner / 2) Katter / 3) Hundar
+kopd-0147 [Läkare] Vilken tysk läkare och politiker kallas ibland patologins fader? | 0) Rudolf Virchow / 1) Paul Ehrlich / 2) Max von Pettenkofer / 3) Robert Koch
+kopd-0148 [På slagfältet] Vilken sorts skador fick den franske kirurgen Ambroise Paré 1537 ett bättre sätt att behandla? | 0) Skottsår / 1) Ormbett / 2) Benbrott / 3) Köldskador
+kopd-0149 [Gift och bot] Till vad användes curare av ursprungsfolk i Sydamerika? | 0) Krigsmålning / 1) Hostmedicin / 2) Pilgift / 3) Myggmedel
+kopd-0150 [Gamla apoteket] Vilken drog var den verksamma ingrediensen i den gamla medicinen laudanum? | 0) Opium / 1) Belladonna / 2) Cannabis / 3) Kokain
+kopd-0151 [Läkemedel] Vilken substans fanns i läkemedlet Neurosedyn, som gav svåra fosterskador? | 0) Lidokain / 1) Warfarin / 2) Talidomid / 3) Penicillin
+kopd-0152 [Läkemedel] Mot vilket besvär var Viagra tänkt att verka från början? | 0) Astma / 1) Kärlkramp / 2) Magsår / 3) Migrän
+kopd-0153 [Läkemedel] Vilken sorts organism producerar nervgiftet i Botox? | 0) En orm / 1) En svamp / 2) En bakterie / 3) En groda
+kopd-0154 [Läkemedel] Vilken amerikansk biolog ledde på 1950-talet forskningen som gav p-pillret? | 0) Jonas Salk / 1) Gregory Pincus / 2) Linus Pauling / 3) Alfred Kinsey
+kopd-0155 [På slagfältet] Vilken sorts utrustning för sårade soldater ordnade Marie Curie under första världskriget? | 0) Röntgenanläggningar / 1) Konstgjorda ben / 2) Blodbanker / 3) Järnlungor
+kopd-0156 [Uppfinnare] Vilken svensk konstruerade den pacemaker som opererades in i en människa 1958? | 0) Håkan Lans / 1) Nils Alwall / 2) Rune Elmqvist / 3) Åke Senning
+kopd-0157 [Instrument] Vilken del av ögat undersöker läkaren med ett oftalmoskop? | 0) Hornhinnan / 1) Ögonlocket / 2) Ögonbotten / 3) Tårkanalen
+kopd-0158 [Frisk luft] Vad betyder det latinska ord som gett namn åt sanatorium? | 0) Bota / 1) Andas / 2) Vila / 3) Isolera
+kopd-0159 [Pandemier] Vilken region syftar bokstäverna ME på i sjukdomsnamnet Mers? | 0) Mellanöstern / 1) Melanesien / 2) Mellanamerika / 3) Medelhavet
+kopd-0160 [Smittvägar] I vilken europeisk huvudstad upptäcktes mpox 1958, hos försöksapor? | 0) Köpenhamn / 1) London / 2) Wien / 3) Paris
+kopd-0161 [Smittvägar] Vilka insekter sprider sjukdomen flodblindhet? | 0) Vägglöss / 1) Getingar / 2) Knott / 3) Loppor
+kopd-0162 [Smittvägar] Hur får människor i sig parasiten guineamask? | 0) Genom inandning / 1) Genom myggbett / 2) Genom rått kött / 3) Genom dricksvatten
+kopd-0163 [Smittor genom tiderna] Vilken kroppsdel angriper sjukdomen trakom? | 0) Öronen / 1) Lungorna / 2) Ögonen / 3) Lederna
+kopd-0164 [Epidemier] I vilken amerikansk delstat ligger Tulare, som gett harpesten namnet tularemi? | 0) Texas / 1) Florida / 2) Montana / 3) Kalifornien
+kopd-0165 [Hos grannarna] Vad heter sorkfeber på norska? | 0) Lemenpest / 1) Musepest / 2) Skogsyke / 3) Rottefeber
+kopd-0166 [Smittvägar] Vilka djur sprider sorkfeber i Sverige? | 0) Fästingar / 1) Skogssorkar / 2) Harar / 3) Rådjur
+kopd-0167 [Namnen bakom] Vad arbetade D. E. Salmon som, mannen som gett namn åt salmonella? | 0) Kock / 1) Veterinär / 2) Fiskare / 3) Präst
+kopd-0168 [Gamla sjukdomsnamn] Vilken sjukdom kallades förr rödsot? | 0) Dysenteri / 1) Mässling / 2) Scharlakansfeber / 3) Skörbjugg
+kopd-0169 [Förr i tiden] Vilken sjukdom kallades förr nervfeber? | 0) Malaria / 1) Rabies / 2) Tyfoidfeber / 3) Gula febern
+kopd-0170 [Gamla sjukdomsnamn] Vilken sjukdom har kallats stryparsjukan? | 0) Kikhosta / 1) Tuberkulos / 2) Difteri / 3) Påssjuka
+kopd-0171 [På grekiska] Vad betyder det grekiska ord som gett difteri dess namn? | 0) Hosta / 1) Läder / 2) Strupe / 3) Eld
+kopd-0172 [Barnsjukdomar] Vad är det som svullnar vid påssjuka? | 0) Halsmandlarna / 1) Spottkörtlarna / 2) Tungan / 3) Bihålorna
+kopd-0173 [Barnsjukdomar] Vad kallas infektionssjukdomen rubella på svenska? | 0) Röda hund / 1) Svinkoppor / 2) Mässling / 3) Vattkoppor
+kopd-0174 [Barnsjukdomar] Vilken sorts smittämne orsakar kikhosta? | 0) Ett kvalster / 1) En svamp / 2) En bakterie / 3) Ett virus
+kopd-0175 [Barnsjukdomar] Vilka bakterier orsakar scharlakansfeber? | 0) Salmonella / 1) Streptokocker / 2) Stafylokocker / 3) Klamydia
+kopd-0176 [Farsoter] Vad kallades den medeltida sjukdom som ofta orsakades av giftet i mjöldryga? | 0) Spetälska / 1) Antoniuseld / 2) Engelska svetten / 3) Danssjuka
+kopd-0177 [Kungligt] Hur trodde man förr att engelska och franska kungar kunde bota skrofler? | 0) Genom en blodgåva / 1) Genom beröring / 2) Genom att ge bort sin krona / 3) Genom att sjunga
+kopd-0178 [Pestens tid] Vad smorde pestläkarna ofta in sina långa rockar med? | 0) Honung / 1) Vax / 2) Tjära / 3) Vinäger
+kopd-0179 [Medeltida vård] Vilka sjuka vårdades på medeltidens svenska hospital? | 0) Leprasjuka / 1) Pestsjuka / 2) Koleradrabbade / 3) Blinda
+kopd-0180 [Medeltida vård] Vilken yrkesgrupp började under medeltiden även arbeta som kirurger? | 0) Barberare / 1) Smeder / 2) Skräddare / 3) Slaktare
+kopd-0181 [Hos barberaren] Vad står det röda för i barberarens traditionella röd- och vitrandiga stång? | 0) Blod / 1) Vin / 2) Rakskum / 3) Eld
+kopd-0182 [Gammal läkekonst] Vad kallas den gamla behandlingen där man tappade patienten på blod? | 0) Dialys / 1) Obduktion / 2) Åderlåtning / 3) Transfusion
+kopd-0183 [Tändernas historia] Vilket yrke hade Alexis Duchâteau, som uppfann tandprotesen i Frankrike 1774? | 0) Krukmakare / 1) Urmakare / 2) Apotekare / 3) Smed
+kopd-0184 [Tändernas historia] Av vilket material var den tandtråd som en tandläkare i New Orleans rekommenderade 1819? | 0) Vaxat silke / 1) Hästtagel / 2) Tvinnad bomull / 3) Tunn metalltråd
+kopd-0185 [Tändernas historia] Vilken fransman kallas den moderna tandvårdens fader? | 0) Claude Bernard / 1) Ambroise Paré / 2) René Laënnec / 3) Pierre Fauchard
+kopd-0186 [Tändernas historia] Av vilket material tror många felaktigt att George Washingtons löständer var gjorda? | 0) Porslin / 1) Glas / 2) Trä / 3) Silver
+kopd-0187 [Helgon] Mot vilket besvär åkallas helgonet Apollonia? | 0) Halsont / 1) Ryggont / 2) Huvudvärk / 3) Tandvärk
+kopd-0188 [Gamla apoteket] Vad malde europeiska apotekare förr till medicinen mumia? | 0) Mumier / 1) Älghorn / 2) Bärnsten / 3) Fossil
+kopd-0189 [Smittor genom tiderna] I vilken stad kunde mängder av människor inte sluta dansa sommaren 1518? | 0) Strasbourg / 1) Antwerpen / 2) Florens / 3) Prag
+kopd-0190 [Antikens medicin] Under vilket krig drabbades Aten av en svår farsot omkring år 430 f.Kr.? | 0) Trojanska kriget / 1) Perserkrigen / 2) Peloponnesiska kriget / 3) Tredje puniska kriget
+kopd-0191 [Första patienten] Vad arbetade Albert Alexander som, den förste som fick penicillin insprutat 1941? | 0) Bagare / 1) Polis / 2) Lärare / 3) Pilot
+kopd-0192 [Första patienten] Vilken medicin fick trettonåringen Leonard Thompson som förste patient i januari 1922? | 0) Kortison / 1) Insulin / 2) Streptomycin / 3) Penicillin
+kopd-0193 [Antikens medicin] Vilka patienter hade läkaren Galenos hand om i sin hemstad från år 157? | 0) Gladiatorer / 1) Galärslavar / 2) Senatorer / 3) Vestaler
+kopd-0194 [Medeltida vård] I vilken italiensk stad låg medeltidens berömda läkarskola, där även kvinnor undervisade? | 0) Siena / 1) Verona / 2) Pisa / 3) Salerno
+kopd-0195 [Berömda doktorer] Vilken fågels häckning studerade vaccinpionjären Edward Jenner noggrant? | 0) Svalans / 1) Gökens / 2) Ugglans / 3) Storkens
+kopd-0196 [Snilleblixtar] Vad från charkdisken använde Willem Kolff när han byggde sin första dialysapparat 1943? | 0) Benmjöl / 1) Köttkrokar / 2) Korvskinn / 3) Skinklådor
+kopd-0197 [Uppfinnare] Vilket gummiföretag gjorde på kirurgen William Halsteds begäran tunna sjukhushandskar? | 0) Pirelli / 1) Goodyear / 2) Dunlop / 3) Michelin
+kopd-0198 [Snilleblixtar] Vems hand syns på Wilhelm Röntgens berömda bild från 1895? | 0) Hans hustrus / 1) Kejsarens / 2) Hans dotters / 3) Hans egen
+kopd-0199 [I badrumsskåpet] Vad var munvattnet Listerine tänkt som när det togs fram på 1800-talet? | 0) Mattvätt / 1) Rakvatten / 2) Desinfektionsmedel vid operationer / 3) Hostmedicin
+kopd-0200 [Uppfinnare] Vilken metall var fransmannen Charles Pravaz injektionsnål på 1800-talet gjord av? | 0) Tenn / 1) Silver / 2) Guld / 3) Koppar
+kopd-0201 [Snilleblixtar] Vad ersatte John Gibbons maskin tillfälligt under en öppen operation 1953? | 0) Hjärnan / 1) Levern och mjälten / 2) Hjärtat och lungorna / 3) Njurarna
+kopd-0202 [Uppfinnare] Vilken sorts förgiftning användes järnlungan från början mot? | 0) Blyförgiftning / 1) Alkoholförgiftning / 2) Gasförgiftning / 3) Svampförgiftning
+kopd-0203 [Födelsemyter] Vilken romare sägs i en seglivad sägen ha fötts med kejsarsnitt? | 0) Nero / 1) Romulus / 2) Julius Caesar / 3) Marcus Antonius
+kopd-0204 [Pestens tid] Vad slog flagellanterna varandra med under digerdöden? | 0) Svärd / 1) Nässlor / 2) Gissel / 3) Käppar
+kopd-0205 [Läkare] Vilken tysk bakteriolog fick Nobelpriset i medicin 1905? | 0) Emil von Behring / 1) Robert Koch / 2) Paul Ehrlich / 3) Max Planck
+kopd-0206 [Berömda doktorer] Vilka djurs sjukdomar undersökte Louis Pasteur från 1865 för att rädda en fransk industri? | 0) Fårs / 1) Silkesmaskars / 2) Kaniners / 3) Ostrons
+kopd-0207 [Specialister] Vad är en ortoped specialist på? | 0) Mage och tarm / 1) Skelett och leder / 2) Ögon och öron / 3) Hud och hår
+kopd-0208 [På vårdcentralen] Vad hjälper en logoped människor med? | 0) Tal och språk / 1) Syn och glasögon / 2) Balans och yrsel / 3) Kost och vikt
+kopd-0209 [Specialister] Vem provar ut hörapparater? | 0) Ortopedtekniker / 1) Logoped / 2) Audionom / 3) Optiker
+kopd-0210 [På vårdcentralen] Vad kallas undersökningen av en död kropp? | 0) Biopsi / 1) Abduktion / 2) Amputation / 3) Obduktion
+kopd-0211 [Specialister] Vad är en hematolog specialist på? | 0) Blodets sjukdomar / 1) Levergifter / 2) Hudens sjukdomar / 3) Hjärnans sjukdomar
+kopd-0212 [På vårdcentralen] Med vilket äldre ord kallas en fysioterapeuts verksamhet? | 0) Naturläkekonst / 1) Kotknackning / 2) Sjukgymnastik / 3) Fältskärskonst
+kopd-0213 [Specialister] Vad arbetar en tandhygienist främst med? | 0) Käkkirurgi / 1) Tandproteser / 2) Förebyggande tandvård / 3) Tandreglering
+kopd-0214 [På grekiska] Vilken kroppsdel ingår i det grekiska ursprunget till ordet kiropraktik? | 0) Handen / 1) Foten / 2) Ryggen / 3) Armbågen
+kopd-0215 [Inflammerat] Vilket organ är inflammerat vid hepatit? | 0) Njuren / 1) Bukspottkörteln / 2) Hjärtat / 3) Levern
+kopd-0216 [Aj, aj, aj] Vad är inflammerat vid bronkit? | 0) Bihålorna / 1) Lederna / 2) Luftrören / 3) Magsäcken
+kopd-0217 [Inflammerat] Vad är gastrit? | 0) Halsbränna / 1) Blindtarmsinflammation / 2) Magkatarr / 3) Gallsten
+kopd-0218 [Aj, aj, aj] Vad drabbas av inflammation vid artrit? | 0) Tandköttet / 1) Lederna / 2) Ögonen / 3) Artärerna
+kopd-0219 [Inflammerat] Vad är meningit? | 0) Öroninflammation / 1) Lunginflammation / 2) Inflammation i menisken / 3) Hjärnhinneinflammation
+kopd-0220 [Aj, aj, aj] Vad är inflammerat vid halsfluss? | 0) Sköldkörteln / 1) Halsmandlarna / 2) Struplocket / 3) Stämbanden
+kopd-0221 [På grekiska] Vad betyder ordet leukemi ordagrant? | 0) Sjukt blod / 1) Tunt blod / 2) Svart galla / 3) Vitt blod
+kopd-0222 [Behandlingar] Vilket organs arbete ersätts vid dialys? | 0) Hjärtat / 1) Lungorna / 2) Levern / 3) Njurarna
+kopd-0223 [Behandlingar] Vad sticks in i kroppen vid akupunktur? | 0) Örter / 1) Nålar / 2) Stenar / 3) Iglar
+kopd-0224 [Behandlingar] Mot vilken sjukdom ges cellgifter? | 0) Cancer / 1) Astma / 2) Epilepsi / 3) Diabetes
+kopd-0225 [Undersökningar] Vilken del av kroppen undersöks vid en gastroskopi? | 0) Tjocktarmen / 1) Knäleden / 2) Lungorna / 3) Magsäcken
+kopd-0226 [Nyfödd] Vad kallas ett barn som är fött före graviditetsvecka 37? | 0) Neonatalt / 1) Prematurt / 2) Postumt / 3) Perinatalt
+kopd-0227 [Hjärnan] Vilket organ skadas vid Creutzfeldt–Jakobs sjukdom? | 0) Levern / 1) Hjärtat / 2) Lungorna / 3) Hjärnan
+kopd-0228 [Smittvägar] Vilka djur sprider denguefeber? | 0) Myggor / 1) Fladdermöss / 2) Fästingar / 3) Råttor
+kopd-0229 [Tänderna] Vad är odontofobi? | 0) Tandläkarskräck / 1) Rädsla för blod / 2) Rädsla för ormar / 3) Rädsla för sprutor
+kopd-0230 [I munnen] Vilket gummiliknande material brukar användas vid rotfyllning? | 0) Bakelit / 1) Akryl / 2) Guttaperka / 3) Ebonit
+kopd-0231 [Frisyrer] Vad kallas munkarnas rakade hjässa? | 0) Kalott / 1) Tonsur / 2) Celibat / 3) Tiara
+kopd-0232 [Frisyrer] Vad fick Ludvig XIV att börja använda peruk som 19-åring? | 0) Löss / 1) Ett ärr / 2) Gråa hår / 3) Håravfall
+kopd-0233 [Frisyrer] Vilket djurs fett ingick i 1700- och 1800-talens pomada för håret? | 0) Gåsens / 1) Valens / 2) Bäverns / 3) Björnens
+kopd-0234 [Frisyrer] På vilken ö finns avbildningar av dreadlocks som är omkring 3 600 år gamla? | 0) Kreta / 1) Sicilien / 2) Jamaica / 3) Madagaskar
+kopd-0235 [Frisyrer] Vilka idrottare har gett namn åt frisyren med kort lugg och långt hår i nacken? | 0) Fotbollsspelare / 1) Ishockeyspelare / 2) Tennisspelare / 3) Boxare
+kopd-0236 [Frisyrer] Vad betyder det franska ord som gett oss ordet polisonger? | 0) Soldat / 1) Kindben / 2) Tjuvpojke / 3) Poliskonstapel
+kopd-0237 [Sant eller falskt] Vad händer med hårets tjocklek när man rakar sig? | 0) Ingenting / 1) Håret blir tjockare / 2) Håret blir tunnare / 3) Varannat strå blir tjockare
+kopd-0238 [I solen] Vilken modeskapare bidrog till att göra solbränna modernt på 1920-talet? | 0) Christian Dior / 1) Jeanne Lanvin / 2) Elsa Schiaparelli / 3) Coco Chanel
+kopd-0239 [Hudbesvär] Vilken växt har gett namn åt de kliande utslag som kallas urtikaria? | 0) Brännässla / 1) Tistel / 2) Kardborre / 3) Giftmurgröna
+kopd-0240 [Hudbesvär] Vad orsakar ringorm? | 0) En mask / 1) Ett virus / 2) En svamp / 3) En orm
+kopd-0241 [Hudbesvär] Var på kroppen får man oftast liktornar? | 0) På händerna / 1) På öronen / 2) På ryggen / 3) På fötterna
+kopd-0242 [Hudbesvär] Smittar psoriasis? | 0) Ja, men bara under skov / 1) Ja, men bara genom blod / 2) Nej / 3) Ja, genom beröring
+kopd-0243 [Hudbesvär] Vad kallas en ansamling av var under huden? | 0) Liktorn / 1) Pormask / 2) Kvaddel / 3) Böld
+kopd-0244 [Huden] Vad kallas den ojämna hud som också går under namnet apelsinhud? | 0) Akne / 1) Celluliter / 2) Bristningar / 3) Eksem
+kopd-0245 [Huden] Vad är ett naevus i vardagligt tal? | 0) Ett blåmärke / 1) En vårta / 2) Ett ärr / 3) Ett födelsemärke
+kopd-0246 [I ansiktet] Vad är ögonbrynens huvuduppgift? | 0) Hålla pannan varm / 1) Förstärka synskärpan / 2) Skydda ögonen mot starkt solljus / 3) Hålla svett och regn borta från ögonen
+kopd-0247 [Håret] Vad gör den som lider av trikotillomani? | 0) Tvättar håret tvångsmässigt / 1) Är rädd för hår / 2) Samlar på hår / 3) Rycker ut sitt hår
+kopd-0248 [Tändernas historia] Vilken köksrest krossade egyptierna och blandade i sitt tandpulver för tusentals år sedan? | 0) Nötskal / 1) Fiskben / 2) Äggskal / 3) Olivkärnor
+kopd-0249 [Inflammerat] Vilken del av kroppen drabbas vid astma? | 0) Blodkärlen / 1) Tarmarna / 2) Lederna / 3) Luftvägarna
+kopd-0250 [Tänderna] Hur många visdomständer kan en människa normalt ha? | 0) Två / 1) Fyra / 2) Sex / 3) Åtta

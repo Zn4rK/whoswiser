@@ -1,4 +1,8 @@
+* matc-0169 [Advent] Vad lägger man traditionellt i glöggen i Sverige? → Russin och mandel
+* matc-0213 [Advent] Vilket slags vin är glögg vanligtvis baserad på? → Rött vin
 mat-0138 [Afrikanskt] Av vilket sädesslag bakas det etiopiska tunnbrödet injera? → Teff
+* matd-0219 [Afrikanskt örtte] Vad betyder rooibos på afrikaans? → Röd buske
+* matd-0220 [Afrikanskt örtte] Vilken svensk naturforskare spred på 1700-talet kunskapen om rooibos till Europa? → Carl Peter Thunberg
 mata-0017 [Afrikas kök] Vilket land har grytan ndolé, med bitterblad och nötter, som nationalrätt? → Kamerun
 mata-0114 [Afrikas kök] Vad görs fufu vanligtvis av i Västafrika? → Jams
 mata-0154 [Afrikas kök] Vilket land har den traditionella rätten thieboudienne, med fisk, ris och tomatsås? → Senegal
@@ -12,6 +16,7 @@ mata-0028 [Antikens kök] Vad är Apicius, uppkallad efter en romersk gourmet? �
 mata-0247 [Antikens kök] Vad hette spartanernas soppa på griskött, vin och vinäger? → Melas zomos
 var-0084 [Asiatiska köket] Vilken grönsak är oftast basen i koreansk kimchi? → Kinakål
 var-0107 [Asiatiska köket] Från vilket land kommer nudelsoppan phở? → Vietnam
+* matd-0223 [Asiatiskt te] Vad är det koffeinfria japanska teet mugicha gjort av? → Rostat korn
 mat-0013 [Bageriet] Vad görs med bageldegen innan den gräddas i ugnen? → Den kokas
 mat-0014 [Bageriet] I vilket land bakade judar de första baglarna på 1600-talet? → Polen
 mat-0017 [Bageriet] I vilken sorts ugn bakas naanbröd traditionellt? → Tandoor
@@ -22,6 +27,12 @@ matb-0059 [Bageriet] Vilket sädesslag bakas det tyska brödet pumpernickel av? 
 matb-0060 [Bageriet] Från vilken italiensk region kommer brödet focaccia ursprungligen? → Ligurien
 matb-0062 [Bageriet] Varför hade knäckebröd förr ett hål i mitten? → För att hängas på torkstänger
 matb-0067 [Bageriet] Vad sägs knuten i mitten av en pretzel symbolisera? → Två händer knäppta till bön
+* matc-0149 [Bageriet] Vad skiljer wienerdeg från smördeg? → Wienerdegen innehåller jäst
+* matc-0150 [Bageriet] Hur många fettlager ger den vanliga vikningen i ”tre treslag” när man gör wienerdeg? → 27
+* matc-0200 [Bageriet] Vilka tre huvudingredienser görs en sockerkaka på? → Ägg, socker och vetemjöl
+* matc-0201 [Bageriet] Vad rullar man ihop med fyllning när man gör en rulltårta? → En tunn sockerkaka
+* matd-0194 [Bak och kemi] Vad händer om man bakar en hög sockerkaka med hjorthornssalt? → Den kan smaka ammoniak
+* matd-0195 [Bak och kemi] Vad kommer förleden pott- i jäsmedlet pottaska av? → Krukan det bereddes i
 mat-0053 [Bakboken] Vilket år gavs receptboken Sju sorters kakor ut för första gången? → 1945
 matb-0061 [Bakkemi] Vad ger surdegsbröd dess syrliga smak? → Mjölk- och ättiksyra
 matb-0063 [Bakkemi] Vad framställdes jäsmedlet hjorthornssalt förr av? → Horn och klövar
@@ -29,6 +40,8 @@ matb-0064 [Bakkemi] Vem uppfann bakpulvret? → Alfred Bird
 matb-0065 [Bakkemi] Vilken gas bildas när bakpulver kommer i kontakt med vatten och får degen att jäsa? → Koldioxid
 matb-0066 [Bakkemi] Vilket ämne i äggen gör att briochedeg kan binda stora mängder smör? → Lecitin
 matb-0080 [Bakverk] Vilka två ingredienser består en maräng huvudsakligen av? → Äggvita och socker
+* matc-0111 [Bakverk] Vad heter den salta kringlan på tyska? → Brezel
+* matc-0112 [Bakverk] Vad har kringlan blivit en symbol för i många länder? → Bagerier
 var-0021 [Bakverk] Vilken dag är semlan särskilt förknippad med? → Fettisdagen
 var-0056 [Bakverk] Vilket datum firas kanelbullens dag? → 4 oktober
 var-0082 [Bakverk] Vilken hushållslärare publicerade det första receptet på det som i dag kallas prinsesstårta? → Jenny Åkerström
@@ -47,7 +60,17 @@ var-0110 [Barhyllan] Vad jäses mjöd av? → Honung
 var-0111 [Barhyllan] Av vilken råvara tillverkas rom? → Sockerrör
 mata-0189 [Belgien] Vad serveras med pommes frites i Belgiens nationalrätt moules frites? → Musslor
 mata-0257 [Belgien] Vilken dryck marineras nötköttet i när man gör den belgiska grytan carbonade flamande? → Mörkt öl
+* matd-0124 [Belgiskt öl] Vad får det belgiska ölet kriek jäsa en andra gång med? → Körsbär
+* matd-0125 [Belgiskt öl] Vilka måste brygga ett öl för att det ska få kallas trappistöl? → Munkar
+* matd-0154 [Berömda krogar] I vilken stil fick Parisrestaurangen Maxim's sin kända inredning år 1899? → Art nouveau
+* matd-0155 [Berömda krogar] I vilken stad ligger Sobrino de Botín, en restaurang från 1725? → Madrid
+* matd-0156 [Berömda krogar] Vilken konstnär ska enligt historien ha arbetat på restaurangen Sobrino de Botín som ung? → Francisco Goya
+* matd-0249 [Biffigt] Vad hade läkaren enligt historien ordinerat grevinnan som fick den första carpaccion i Venedig? → Rått kött
+* matd-0120 [Bittert] I vilken stad hade Gaspare Campari det kafé där aperitifen Campari föddes? → Milano
+* matd-0121 [Bittert] Vilken växt har gett vermouth dess namn? → Malört
+* matd-0184 [Blodigt eller genomstekt] Vilken innertemperatur brukar anges för oxfilé som är rare? → 53 °C
 mata-0225 [Bon appétit] Från vilken fransk region kommer den vinkokta köttgrytan bœuf bourguignon? → Bourgogne
+* matc-0141 [Bondebröd] Hur ofta bakade man bröd om man ville visa hög status i det gamla bondesamhället? → Två gånger per år
 mata-0162 [Bordsskick] I vilket land blev gaffeln populär bland furstehusen redan på 1300-talet? → Italien
 mata-0109 [Brasilien] I vilken olja friteras de afrobrasilianska bönbollarna acarajé? → Palmolja
 mata-0183 [Brittisk mat] Vilka bönor ingår i en traditionell engelsk frukost? → Vita bönor i tomatsås
@@ -59,8 +82,24 @@ mata-0123 [Brittiska köket] Vilket Londonvaruhus hävdar att det skapade scotch
 mata-0124 [Brittiska köket] I vilken stad uppstod chicken tikka masala enligt en vanlig uppgift? → Glasgow
 mata-0182 [Brittiska köket] Under vilken epok standardiserades innehållet i den engelska frukosten? → Viktoriansk tid
 mat-0118 [Brittiskt] Vad tillverkas det brittiska pålägget Marmite av? → Jästextrakt
+* matc-0221 [Brunost] Vad ger norsk brunost dess bruna färg och söta smak? → Mjölksockret karamelliseras vid kokningen
+* matc-0222 [Brunost] Till vilket asiatiskt land har norsk brunost spridit sig och blivit populär? → Sydkorea
+* matc-0223 [Brunost] I vilket land finns requeijão moreno, en mjölkprodukt som påminner påfallande om norsk brunost? → Brasilien
+* matc-0081 [Brödkorgen] Av vilket sädesslag bakas knäckebröd vanligtvis? → Råg
+* matc-0244 [Brödkorgen] Vilket judiskt bröd är det svenska barkiset, eller bergiset, en variant av? → Challah
+* matc-0017 [Brödkunskap] Vad kallas limpbröd som dubbelgräddats för att hålla längre? → Kavring
+* matc-0018 [Brödkunskap] Hur många brödskivor om dagen uppmanade Brödinstitutets omtalade reklamkampanj från 1976 svenskarna att äta? → 6–8
+* matc-0175 [Brödkunskap] Vilket mineral är rågbröd rikare på än vetebröd? → Järn
+* matd-0093 [Bubbel] Från vilket land kommer det mousserande vinet prosecco? → Italien
+* matd-0094 [Bubbel] Vad kallas mousserande vin från Tyskland? → Sekt
+* matd-0111 [Bubbel] Vad var Pierre Pérignon, som gett namn åt champagnen Dom Pérignon? → Benediktinmunk
+* matd-0112 [Bubbel] Vad betyder veuve i champagnemärket Veuve Clicquot? → Änka
+* matd-0136 [Bubbel] Vilken av champagnens tre vanliga druvor är grön? → Chardonnay
 matb-0099 [Bubbel och vatten] Vilken brustablett har sitt namn från samma tyska ort som seltersvatten? → Alka-Seltzer
 mata-0217 [Buon appetito] Vad varvas pastaplattorna med i en klassisk lasagne? → Béchamelsås, ost och köttfärssås
+* matc-0176 [Bär i skogen] Vad heter det europeiska blåbäret på amerikansk engelska, till skillnad från blueberry? → Bilberry
+* matc-0177 [Bär i skogen] Vilken färg har fruktköttet i ett fullmoget europeiskt blåbär? → Mörkt vinrött
+* matc-0206 [Bär i skogen] Vilket av dessa stämmer om lingonriset? → Det är vintergrönt
 mata-0113 [Centralasien] Vilken sorts rätt är manti, populär i Turkiet och Uzbekistan? → Köttfyllda degknyten
 mata-0132 [Centralasien] Vad betyder namnet på besjbarmak, en populär rätt i Kirgizistan? → Fem fingrar
 matb-0114 [Charkdisken] Vilken italiensk stad förknippas med korven mortadella? → Bologna
@@ -75,10 +114,20 @@ matb-0072 [Chokladfabriken] I vilket land började mjölkchoklad tillverkas år 
 matb-0136 [Chokladfabriken] Vilket ämne i choklad är giftigt för hundar? → Teobromin
 matb-0220 [Chokladfabriken] Ungefär vid vilken temperatur smälter kakaosmör? → 32–36 °C
 matb-0221 [Chokladfabriken] Vad blandas till ganache? → Grädde och choklad
+matb-0251 [Chokladfabriken] Vad betyder kakaoträdets grekiska släktnamn Theobroma? → Gudarnas föda
 matb-0019 [Citrusfamiljen] I vilket land verkade ordensbrodern som clementinen har fått sitt namn efter? → Algeriet
 matb-0028 [Citrusfamiljen] På vilken ö odlas främst blodapelsiner? → Sicilien
 matb-0153 [Citrusfamiljen] Vilken bitter citrusfrukt används färsk i marmelad och till att smaksätta likörer? → Pomerans
 matb-0154 [Citrusfamiljen] Hur brukar man äta den lilla citrusfrukten kumquat? → Hel och oskalad
+* matd-0189 [Citrusfrukt] Vad är zest i matlagning? → Yttersta skalet av citrusfrukt
+* matc-0199 [Dansk jul] Vad kallas de karamelliserade småpotatisar som hör till den danska julmiddagen? → Brunede kartofler
+* matc-0076 [Danska godsaker] Vilken produkt är den danska chokladtillverkaren Anthon Berg särskilt känd för? → Marsipanbröd
+* matc-0077 [Danska godsaker] Vad för slags dryck är danska Cocio, som tillverkas i Esbjerg? → Chokladmjölk
+* matc-0153 [Danska kringlor] Vilken amerikansk delstat utsåg 2013 den danska kringlan, kringle, till sin officiella bakelse? → Wisconsin
+* matc-0027 [Danska rätter] Vilken stek med spröd svål äter många danskar på julafton? → Fläskstek
+* matc-0028 [Danska rätter] Av vad kokas den danska frukostsoppan øllebrød? → Öl och rågbröd
+* matc-0031 [Danska rätter] Vilken dansk bärkräm med grädde används skämtsamt som uttalstest för utlänningar? → Rødgrød med fløde
+* matc-0172 [Danska rätter] I vilket land är rød pølse, en fläskkorv med knallrött skinn, typisk? → Danmark
 mat-0078 [Danskt] Vad kallas wienerbröd på engelska? → Danish pastry
 mat-0145 [Danskt] Vilket slags bröd är vanligast som bas i dansk smørrebrød? → Grovt fullkornsbröd
 mat-0125 [Desserter] Till vems ära skapades desserten peach Melba? → En operasopran
@@ -90,26 +139,68 @@ matb-0165 [Dessertmenyn] Vad är det som gör att glassen inte smälter när en 
 matb-0166 [Dessertmenyn] Vilken frukt läggs typiskt i den franska efterrätten clafoutis? → Körsbär
 matb-0167 [Dessertmenyn] Vilket vin smaksätter oftast den italienska äggkrämen zabaglione? → Marsala
 matb-0168 [Dessertmenyn] Vad kokas länge på svag värme för att göra dulce de leche? → Mjölk och socker
+* matd-0109 [Dessertvin] Vid ungefär vilken temperatur eller kallare skördas druvorna till isvin? → −7 °C
+* matd-0110 [Dessertvin] Vad kallas det när gråmögelsvampen gör nytta genom att angripa vindruvor till söta viner? → Ädelröta
+* matd-0142 [Dra ur korken] Vilket land producerar mest kork i världen? → Portugal
+* matd-0106 [Druvor i världen] Vilken druva räknas som Sydafrikas nationaldruva? → Pinotage
+* matd-0108 [Druvor i världen] Under vilket namn är druvan syrah känd i Australien? → Shiraz
+* matd-0115 [Druvor i världen] Vilken fågel tros druvan merlot vara uppkallad efter? → Koltrasten
+* matd-0117 [Druvor i världen] Vilket lands mest odlade druva är grüner veltliner? → Österrikes
+* matc-0192 [Dryck förr] Vad är svagdricka? → En jäst maltdryck med låg alkoholhalt
 mat-0115 [Dryckeshistoria] I vilket land började människan dricka te? → Kina
 matb-0109 [E-nummer] Vilket vitamin används som livsmedelstillsatsen E 300? → C-vitamin
 matb-0223 [E-nummer] Var är de livsmedelstillsatser som har E-nummer godkända? → I Europa
+* matd-0030 [Efter maten] Vad kallas en dryck som dricks efter måltiden för att underlätta matsmältningen? → Digestif
+* matd-0047 [Efterrätten] Vad kallas efterrätten med vaniljglass, inkokt päron och chokladsås? → Päron Belle Hélène
+* matd-0229 [Efterrätten] Vad betyder det franska verbet desservir, som ligger bakom ordet dessert? → Duka av
+* matd-0230 [Efterrätten] Vilka bär ingår i den engelska marängdesserten Eton mess? → Jordgubbar
+* matd-0231 [Efterrätten] Vilken sås hör till en klassisk marängsviss? → Chokladsås
+* matd-0232 [Efterrätten] Vilken frukts saft är basen i såsen till crêpes Suzette? → Apelsin
+* matc-0211 [Efterrätter] Vilken sås serveras ofta till äppelkaka i Sverige? → Vaniljsås
+* matc-0212 [Efterrätter] Vad serveras vanligen till svenska våfflor? → Sylt och vispad grädde
+* matc-0225 [Efterrätter] Vilka små kakor serveras ofta i nyponsoppa? → Mandelbiskvier
 mata-0237 [Engelska bordet] Vilken ugnsstekt kötträtt räknas ofta som Englands nationalrätt? → Rostbiff
 matb-0204 [Exotiska frukter] Vilken frukt får formen av en femuddig stjärna när man skivar den? → Carambola
 matb-0246 [Exotiska frukter] Vad kallas den vätska inuti en ung kokosnöt som brukar drickas kyld? → Kokosvatten
+* matc-0058 [Fettisdagen] Vad har den norska och danska fastelavnsbollen vanligen i stället för mandelmassa? → Sylt
+* matc-0179 [Fettisdagen] Vad är en Semmel i Österrike, ett ord besläktat med svenskans semla? → Ett vanligt småbröd, som en fralla
+* matc-0180 [Fettisdagen] Vilken semmelvariant sägs VM-konditorn Mattias Ljungberg ha skapat i mitten av 2010-talet? → Semmelwrap
+* matc-0134 [Fikabordet] I vilken stad skapades mariekexet 1874? → London
+* matc-0135 [Fikabordet] I vilket land blev mariekexet en symbol för den ekonomiska återhämtningen efter inbördeskriget? → Spanien
+* matc-0059 [Fikadags] Vad strös vanligen över en svensk kanelbulle innan den gräddas? → Pärlsocker
+* matc-0097 [Fikadags] Vilken amerikansk kaka är den svenska kladdkakan nära besläktad med? → Brownie
+* matc-0098 [Fikadags] Vilken ingrediens hoppar man över i kladdkaka, så att den blir kladdig? → Bakpulver
+* matc-0102 [Fikadags] Vad skiljer chokladbollar från de flesta andra kakor? → De gräddas inte
 mata-0136 [Filippinerna] Vad betyder namnet på den filippinska desserten halo-halo? → Blandning
+* matd-0164 [Finkrogen] Vad betyder det franska ordet haute i haute cuisine? → Hög
+* matd-0126 [Finländsk dryck] Vad smaksätts det finländska ölet sahti traditionellt med? → Enbär
+* matc-0047 [Finsk jul] Vilken sylt fylls de stjärnformade finska julkakorna joulutorttu med? → Plommonsylt
+* matc-0048 [Finsk jul] Hur spreds den karelska steken över hela Finland? → Med de evakuerade karelarna under andra världskriget
 mata-0159 [Finska köket] Vad är skalet på en karelsk pirog gjort av? → Rågdeg
 mata-0160 [Finska köket] Vilken finsk rätt från Savolax kallas ibland ”världens äldsta konserv”? → Kalakukko
+* matc-0042 [Finska smaker] Vilket datum äter man runebergstårta i Finland? → 5 februari
+* matc-0043 [Finska smaker] Inför vilket evenemang lanserades den finska färdigdrinken long drink, lonkero, år 1952? → Sommar-OS i Helsingfors
+* matc-0044 [Finska smaker] Vilket flottyrkokt bakverk är ett fast inslag i första maj-firandet i Finland? → Struvor
+* matc-0046 [Finska smaker] Vilken finländsk stad är känd för blodkorven mustamakkara? → Tammerfors
 mat-0089 [Finskt] Vid vilken högtid äter man den finska rågdesserten memma, mämmi? → Påsk
+* matd-0143 [Flaskpost] Vad kallas den korta, tjocka vinflaska klädd i bast som traditionellt använts för chianti? → Fiasco
+* matd-0199 [Fransk fågel] Vilket fett är vanligt att använda när man confiterar? → Ankfett
 mata-0223 [Fransk mat] Under vilket århundrade skapades begreppet haute cuisine i Frankrike? → 1600-talet
+* matc-0144 [Franska bakverk] Vilken fransk kock beskrev en variant av mille-feuille i boken Le Cuisinier françois år 1651? → François Pierre La Varenne
 mata-0051 [Franska köket] Vilket djur ska enligt originalreceptet kokas i rödvin i coq au vin? → Tupp
 mata-0052 [Franska köket] Vad äter man i den franska rätten escargots de Bourgogne? → Snäckor
 mata-0053 [Franska köket] Vilken ingrediens saknas i en äkta fransk quiche lorraine men finns ofta i svenska varianter? → Ost
 mata-0054 [Franska köket] Vilken baljväxt är basen i den franska grytan cassoulet? → Vita bönor
 mata-0188 [Franska köket] Vad är franska crêpes? → Tunna pannkakor
 mata-0222 [Franska köket] Vad kännetecknar nouvelle cuisine jämfört med det äldre franska köket? → Avsaknad av fettrika såser
+* matd-0038 [Franska köket] Vilka två skribenter lanserade på 1960-talet på nytt begreppet nouvelle cuisine? → Henri Gault och Christian Millau
 var-0186 [Franska köket] Vilken stad är fisksoppan bouillabaisse särskilt förknippad med? → Marseille
+* matd-0012 [Franska såser] Hur många varma grundsåser har det klassiska franska köket? → Fem
+* matd-0014 [Franska såser] Vad kallas en bearnaisesås som har smaksatts med tomatpuré? → Choronsås
+* matd-0020 [Franska såser] Vad betyder namnet på den bruna franska grundsåsen espagnole? → Spansk
 mat-0108 [Franskt] Vad heter den franska grönsaksröran med bland annat aubergine, squash och paprika? → Ratatouille
 mat-0147 [Franskt] Var lagras den franska blåmögelosten roquefort? → I grottor
+* matc-0126 [Fredagskväll] Under vilket årtionde etablerades begreppet fredagsmys i Sverige? → 1990-talet
 matb-0238 [Frukostbordet] Hur görs havregryn? → Havrekärnor ångas och valsas
 mat-0083 [Fruktdisken] Från vilket land härstammar kiwifrukten? → Kina
 mat-0084 [Fruktdisken] Vad är en banan, botaniskt sett? → Ett bär
@@ -122,6 +213,7 @@ matb-0020 [Fruktens ursprung] I vilket land har persikan troligen sina rötter, 
 matb-0021 [Fruktens ursprung] Vilket land syftar aprikosens vetenskapliga namn Prunus armeniaca på? → Armenien
 matb-0029 [Fruktens ursprung] I vilket land odlades litchi redan 2 000 år före Kristus? → Kina
 matb-0152 [Fruktens ursprung] Från vilken öken kommer vattenmelonen ursprungligen? → Kalahari
+* matc-0074 [Frysdisken] I vilket land började den frysta pizzan Grandiosa tillverkas 1980? → Norge
 matb-0137 [Från bikupan] Vad gör honungsbin honung av? → Nektar
 matb-0219 [Från bikupan] I vilket land har manukahonung sitt ursprung? → Nya Zeeland
 var-0096 [Från jord till bord] Från vilken världsdel kommer potatisen ursprungligen? → Sydamerika
@@ -132,8 +224,16 @@ matb-0127 [Från mejeriet] Vad kallas vätskan som blir över när man kärnar s
 matb-0138 [Från mejeriet] Vad tillsätts mjölken för att göra kefir? → Kefirkorn
 matb-0119 [Färgkemi] Vilket färgämne ger både laxkött och flamingor deras rosa färg? → Astaxantin
 matb-0233 [Färgkemi] Vilket rött färgämne, E162, framställs av rödbetor? → Betanin
+* matc-0220 [Färöarna] Vad är den färöiska delikatessen skerpikjøt? → Vindtorkat fårkött
+* matc-0094 [Fårikål] När firas fårikålens egen dag i Norge? → Sista torsdagen i september
+* matc-0121 [Förbud] Vilket nordiskt land hade totalförbud mot alkohol mellan 1919 och 1932? → Finland
+* matd-0031 [Före maten] Vad betyder latinets aperire, som ordet aperitif kan härledas till? → Att öppna
+* matc-0167 [Förrätter] Vilka skaldjur är huvudingrediensen i skagenröra? → Räkor
 mata-0116 [Gatukök] Från vilket land kommer den friterade degrätten lángos? → Ungern
 mata-0149 [Gatukök] Av vilket mjöl görs pannkakan socca, även kallad farinata? → Kikärtsmjöl
+* matc-0118 [Gatuköket] Vad består en halv special av i ett svenskt gatukök? → En korv i bröd med potatismos
+* matc-0119 [Gatuköket] Vilken dryck har traditionellt serverats till hel och halv special sedan 1950-talet? → Pucko
+* matc-0127 [Gatuköket] Vad brukar fyllningen i en varm tunnbrödsrulle från gatuköket främst bestå av? → Korv och potatismos
 mata-0013 [Gatumat] Vilken sorts rätt är laksa från Malaysia och Singapore? → Kryddig nudelsoppa
 mata-0019 [Gatumat] Av vilka bönor görs falafel i Egypten, där den kallas tameya? → Bondbönor
 mata-0044 [Gatumat] Till vilket land spreds dönerkebaben med turkiska invandrare på 1970-talet och blev gatukökssuccé? → Västtyskland
@@ -145,13 +245,32 @@ mata-0131 [Georgien] Vilken del av de georgiska klimparna chinkali brukar man l�
 matb-0081 [Glassbaren] Vad innehåller sorbet aldrig, till skillnad från vanlig glass? → Mjölk eller grädde
 matb-0171 [Glassbaren] På vilken världsutställning hade fyllda våffelstrutar premiär år 1904? → Saint Louis
 matb-0222 [Glassbaren] Vad är italiensk granita? → Smaksatt is
+* matd-0185 [Glasstillverkning] Vad kylde man de gamla vevade glassmaskinerna med? → Is och salt
+* matd-0186 [Glasstillverkning] Vem patenterade en glassmaskin i USA på 1840-talet? → Nancy Johnson
+* matc-0185 [Godis] Vad är O'boy, som säljs i de nordiska länderna? → Chokladpulver
+* matc-0186 [Godis] Vilken fyllning har chokladbiten Plopp? → Toffee
+* matc-0187 [Godis] Vad består en kexchoklad av under chokladöverdraget? → Rån med fyllning
+* matc-0188 [Godis] Vad är godiset Non stop? → Sockerdragerade chokladlinser
 mat-0094 [Godispåsen] Vilket salt ger salmiakgodis sin smak? → Ammoniumklorid
+* matc-0078 [Godispåsen] Vad består godiset Dumle från Fazer av? → Kola med chokladöverdrag
+* matc-0124 [Godispåsen] Vilken veckodag får många svenska barn traditionellt äta godis? → Lördag
+* matc-0125 [Godispåsen] Vilka svenska försök låg bakom rådet att barn bara ska äta godis en dag i veckan? → Vipeholmsexperimenten
+* matc-0129 [Godispåsen] I vilket land utvecklades saltlakritskaramellen Tyrkisk Peber 1977? → Danmark
+* matc-0156 [Godispåsen] Vilken smak har en klassisk polkagris? → Pepparmint
+* matc-0157 [Godispåsen] Vilken kvinna började tillverka polkagrisar i Småland på 1800-talet? → Amalia Eriksson
 matb-0073 [Godisskålen] Vilka två ingredienser består marsipan av? → Socker och mandel
 matb-0074 [Godisskålen] Från vilken nordtysk hansestad spreds fin marsipankonfekt internationellt under 1800-talet? → Lübeck
 matb-0075 [Godisskålen] Vilken fransk stad har gett ett äldre namn åt vit nougat? → Montélimar
 matb-0076 [Godisskålen] Vilken sorts halva är den mest spridda i världen? → Sesamhalva
 matb-0077 [Godisskålen] Efter vilken växt har marshmallows fått sitt namn? → Läkemalva
 var-0195 [Godisskålen] Vilken småländsk ort förknippas med polkagrisar? → Gränna
+* matc-0202 [Godissmaker] Vilket ämne i lakritsroten ger lakritsen dess söta smak? → Glycyrrhizin
+* matc-0194 [Gotland] Vilken sylt serveras traditionellt till gotländsk saffranspannkaka? → Salmbärssylt
+* matc-0049 [Gravlax] I vilken blandning får laxen ligga när man gör gravlax? → Salt och socker
+* matc-0050 [Gravlax] Vilken sås är ett vanligt tillbehör till gravad lax? → Hovmästarsås
+* matc-0068 [Gravlax] Från vilket land kommer gravlaxen ursprungligen? → Sverige
+* matc-0209 [Gravlax] Vilken process drar ut vätska ur laxen när den gravas i salt och socker? → Osmos
+* matc-0238 [Gravlax] Vad garneras gravlax ibland med, förutom färsk dill? → Grankvistar
 mata-0046 [Grekiska köket] Vad är grekisk souvlaki? → Grillspett
 mata-0145 [Grekiska köket] Vad är grekisk taramosalata gjord på? → Fiskrom
 mata-0210 [Grekiska köket] Vilket bröd serveras gyros ofta i? → Pitabröd
@@ -159,9 +278,18 @@ mata-0256 [Grekiska köket] Från vilket språk kommer namnet på den grekiska u
 mata-0260 [Grekiska köket] Vilka två länder är moussakan närmast förknippad med? → Grekland och Turkiet
 var-0192 [Grekiska köket] Vilken grönsak är basen i moussaka? → Aubergine
 var-0204 [Grekiska köket] Vilken grönsak ingår i tzatziki? → Gurka
+* matd-0059 [Grekiskt kaffe] Vilken sorts kaffe görs den grekiska iskaffedrycken frappé på? → Pulverkaffe
+* matd-0017 [Grillkväll] Vad skiljer barbecue från vanlig grillning? → Indirekt värme under längre tid
+* matd-0018 [Grillkväll] Vad kallas kryddblandningen som man gnider in köttet med före barbecue? → Rub
 mata-0086 [Grundsåser] Vad betyder namnet på den franska grundsåsen velouté? → Sammetslen
 mata-0087 [Grundsåser] Vilken brun grundsås blandas med mörk buljong och reduceras till demi-glace? → Espagnolesås
 mata-0226 [Grundsåser] Vad tillsätts bland annat en béchamelsås för att den ska bli mornaysås? → Riven ost
+* matc-0007 [Grytor] Vilka två kryddor är typiska i den svensk-finska grytan kalops? → Kryddpeppar och lagerblad
+* matc-0193 [Grönland] Vad fermenteras i ett sälskinn när man gör den grönländska vinterrätten kiviaq? → Små sjöfåglar
+* matc-0219 [Grönland] Vad för slags rätt är Grönlands nationalrätt suaasat? → En soppa
+* matc-0248 [Grönland] Vilka införde fårskötsel och boskapsskötsel på Grönland? → Nordborna
+* matc-0250 [Grönland] Vad är den grönländska inuitdelikatessen mattak? → Rå valhud
+* matd-0006 [Grönsaksbasen] Vad kallas den franska grönsaksbasen mirepoix i det italienska köket? → Soffritto
 matb-0032 [Grönsaksdisken] Vilken växt är broccoli en odlad variant av? → Kål
 matb-0033 [Grönsaksdisken] I vilket land odlades brysselkål ursprungligen? → Belgien
 matb-0034 [Grönsaksdisken] Vilken del av kronärtskockan är det man äter? → Blomknoppen
@@ -170,15 +298,33 @@ matb-0042 [Grönsaksdisken] Ungefär hur stor del av en vanlig gurka är vatten?
 mat-0081 [Grönsakslandet] Vilket vitamin är betakaroten, som finns i morötter, ett förstadium till? → A-vitamin
 matb-0155 [Grönt på tallriken] Var skördas vit sparris? → Under jord
 matb-0157 [Grönt på tallriken] Vilken grönsak görs surkål av? → Vitkål
+* matd-0070 [Grönt te] Hur hindras tebladen från att oxidera när grönt te görs på traditionellt japanskt vis? → Bladen ångas
+* matd-0237 [Gästfritt] Vad förväntas gästerna göra på ett knytkalas? → Ta med sig mat
 matb-0110 [Havets delikatesser] I vilket land anses den giftiga blåsfisken fugu vara en delikatess? → Japan
 mata-0238 [Hawaii] Vad består den hawaiianska nationalrätten poke främst av? → Rå fisk i bitar
+* matd-0034 [Helgmåltiden] Vilket år användes ordet brunch första gången, i en engelsk tidning? → 1895
 matb-0008 [Het på gröten] Vad mäter man med Scovilleskalan? → Hetta i chilipeppar
 matb-0193 [Het på gröten] Efter vilken mexikansk stad har chilin jalapeño fått sitt namn? → Xalapa
 mata-0169 [Hovets kök] Vilken vispgrädde med vanilj sägs hovmästaren François Vatel ha skapat? → Crème Chantilly
 mat-0010 [Husmanskost] Vilken variant av pyttipanna görs på råstekt potatis och kött av hög kvalitet? → Biff Rydberg
 mata-0158 [Husmanskost] Vilket kött görs en klassisk wallenbergare av? → Kalvkött
 mata-0185 [Husmanskost] Via vilket företags restauranger har den svenska köttbullen fått global spridning? → Ikea
+* matc-0001 [Husmanskost] Vad kallades köttbullar i Sverige innan de blev vanliga i mitten av 1800-talet? → Frikadeller
+* matc-0002 [Husmanskost] Vilken inlagd grönsak serveras traditionellt till pyttipanna, tillsammans med stekt ägg? → Rödbetor
+* matc-0005 [Husmanskost] Vad serveras raggmunk vanligen med? → Stekt fläsk och lingonsylt
+* matc-0006 [Husmanskost] I vilken dryck kokas sjömansbiff traditionellt? → Porter
+* matc-0010 [Husmanskost] Vad serveras skivad och stekt blodpudding traditionellt med? → Lingonsylt
+* matc-0110 [Husmanskost] Vilken brittisk sås serveras traditionellt till pyttipanna? → HP-sås
+* matd-0027 [Husmanskost] Vad gör man med kött eller fisk när man rimmar det? → Saltar det
 var-0080 [Husmanskost] Vilken veckodag äter man traditionellt ärtsoppa i Sverige? → Torsdag
+* matd-0205 [I Etiopien] Vad använder man traditionellt som bestick när man äter etiopisk mat? → Bitar av bröd
+* matd-0131 [I bryggeriet] Vad är malt? → Säd som har fått gro och torkats
+* matd-0132 [I bryggeriet] Till vilken växtfamilj hör humle? → Hampväxter
+* matd-0134 [I bryggeriet] Vad är barley wine? → Ett starköl
+* matd-0146 [I cocktailglaset] Vilka tre drycker blandas i lika delar i en negroni? → Gin, röd vermouth och Campari
+* matd-0191 [I degbunken] Vad är syftet med att knåda en bröddeg? → Att utveckla gluten
+* matd-0192 [I degbunken] Vad innebär det att skålla mjöl vid brödbakning? → Man häller hett vatten på det
+* matd-0193 [I degbunken] Vad är poolish, levain och biga exempel på? → Fördegar
 mata-0203 [I glaset] Vilken sprit ingår i drinken mojito? → Rom
 mata-0204 [I glaset] Varifrån kommer drinken piña colada ursprungligen? → Puerto Rico
 mata-0205 [I glaset] I vilken stad skapades drinken Bellini, på Harry's Bar? → Venedig
@@ -186,8 +332,10 @@ mata-0206 [I glaset] Vad ger det grekiska vinet retsina dess speciella smak? →
 mata-0233 [I glaset] Från vilket land kommer drinken caipirinha? → Brasilien
 var-0184 [I glaset] Vilken stad har gett namn åt ölsorten pilsner? → Pilsen
 var-0190 [I glaset] I vilken stad bryggs ölet Guinness huvudsakligen? → Dublin
-matb-0044 [I grönsakslandet] Vilken färg har en paprika alltid innan den mognar? → Grön
+* matd-0238 [I grytan] Vad blir enklare om man skållar tomater eller mandel? → Att skala dem
+* matd-0239 [I grytan] Vad är en fördel med att ångkoka grönsaker i stället för att koka dem i vatten? → Fler vitaminer blir kvar
 matb-0156 [I grönsakslandet] Till vilken växtfamilj hör auberginen? → Potatisväxter
+* matd-0050 [I kaffekoppen] Vad kallas det fasta skummet som täcker en nybryggd espresso? → Crema
 mat-0060 [I köket] Vad betyder den franska matlagningstermen sous vide ordagrant? → Under vakuum
 mat-0061 [I köket] Vad gör man med grönsaker när man blancherar dem? → Kokar dem kort och kyler dem snabbt
 mat-0062 [I köket] Vad innebär det att flambera en maträtt? → Man häller på sprit och sätter eld på den
@@ -199,28 +347,50 @@ mata-0180 [I köket] Vad kallas den tunna, rundbottnade stekpannan från Kina? �
 mata-0227 [I köket] Vad blandas i potatismoset när man gör pommes duchesse? → Äggula
 var-0018 [I köket] Vad är huvudingrediensen i guacamole? → Avokado
 var-0090 [I köket] Vilken baljväxt är basen i hummus? → Kikärter
+* matd-0011 [I köksbrigaden] Vad kallas en kock som har specialiserat sig på såser? → Saucier
+* matd-0029 [I köksbrigaden] Vad kallas på franska den kock som tillagar kalla rätter, på svenska kallskänka? → Garde-manger
+* matd-0165 [I köksbrigaden] Vad kallas den kock som leder ett restaurangkök? → Köksmästare
 matb-0111 [I köttdisken] Vad kallas de japanska nötkreatursraserna som är kända för sitt kraftigt marmorerade kött? → Wagyu
 matb-0112 [I köttdisken] Vad äter grisarna som ger den finaste spanska skinkan, jamón ibérico de bellota? → Ekollon
 matb-0163 [I köttdisken] Vilka använde traditionellt det soltorkade köttet biltong under långfärder? → Boerna
 matb-0049 [I osthyllan] Utanför vilken storstad ligger byn som gett namn åt osten gorgonzola? → Milano
 matb-0053 [I osthyllan] Vilket djurs mjölk görs äkta mozzarella di bufala av? → Vattenbuffel
+* matd-0234 [I poppkastrullen] Vilken sorts majs görs popcorn av? → Puffmajs
+* matd-0001 [I stekpannan] Vad betyder det franska ordet sauté, som gett namn åt att sautera, bokstavligen? → Hoppade
 matb-0022 [I trädgårdslandet] Vilket ämne gör att man inte äter rabarberns blad? → Oxalsyra
+* matd-0188 [I ugnen] Vad betyder det franska verbet gratter, som är besläktat med gratinera? → Skrapa
+* matd-0113 [I vinglaset] Vad innebär det att dekantera ett vin? → Hälla av det från bottensatsen
 matb-0100 [I vinkällaren] Vilka två orter är huvudorter för produktionen av champagne? → Reims och Épernay
 matb-0101 [I vinkällaren] Vilken spansk stad har gett namn åt starkvinet sherry? → Jerez
+* matd-0139 [I vinkällaren] Vad kallas metoden där sherry blandas av viner av olika ålder i staplade tunnor? → Solera
+* matd-0140 [I vinkällaren] Hur får portvin sin söta smak? → Druvsprit avbryter jäsningen
 matb-0190 [I äppellådan] Vilken frukt görs cider vanligen av? → Äpple
+* matd-0130 [I ölhallen] Vad är det som ger ölsorten stout dess nästan svarta färg? → Rostad malt
+* matd-0135 [I ölhallen] I vilken stad ska pilsner ha bryggts för första gången i Sverige, år 1871? → Borås
 mata-0078 [Indiska köket] Från vilket språk kommer namnet på risrätten biryani? → Persiska
 mata-0079 [Indiska köket] Vad täcks kycklingen med innan tandoorikyckling tillagas? → Yoghurt och tandoori masala
 mata-0080 [Indiska köket] Vilken kolonialmakts matlagning gav upphov till den indiska rätten vindaloo? → Portugals
 mata-0133 [Indiska köket] Vad är indisk pakora? → En friterad smårätt
 mata-0134 [Indiska köket] Vad är indisk kulfi? → En frusen dessert
 mata-0194 [Indiska köket] Vad är en indisk samosa? → Ett friterat degknyte
+* matd-0022 [Indiska köket] Vilken frukt är vanligast i en typisk chutney? → Mango
+* matd-0202 [Indiskt på köksbordet] Från vilket språk kommer ursprungligen ordet tandoor? → Arabiska
 mata-0012 [Indonesien] Från vilken indonesisk ö kommer den kryddiga kötträtten rendang? → Sumatra
 mata-0120 [Irland] Vad blandas med potatismoset i den irländska rätten colcannon? → Kål
 mat-0098 [Isländskt] Från vilket land kommer den filliknande mejeriprodukten skyr? → Island
 mat-0110 [Isländskt] Vad är den isländska delikatessen hákarl? → Fermenterad haj
+* matc-0040 [Isländskt] Hur kunde det isländska rågbrödet rúgbrauð bakas utan ugn? → Nedgrävt i marken nära en het källa
+* matc-0041 [Isländskt] Vilket kött slutade islänningarna i regel att äta efter kristnandet på 1000-talet? → Hästkött
+* matc-0079 [Isländskt] Vilken varningssymbol hade flaskorna med isländskt brennivín när drycken började säljas 1935? → En dödskalle
+* matc-0138 [Isländskt] Vilken amerikansk ex-president åt 2004 korv i Reykjavíks kända korvstånd Bæjarins Beztu Pylsur? → Bill Clinton
+* matc-0139 [Isländskt] Vad betyder det man säger på Island när man vill ha korven med alla tillbehör, ”eina með öllu”? → En med allt
+* matc-0173 [Isländskt] I vilket land är rätterna hangikjöt, kleinur och laufabrauð vanliga? → Island
 mata-0216 [Italiensk mat] Vad kokas riset i när man gör risotto? → Buljong
 mata-0231 [Italiensk mat] Vilken stad har gett namn åt köttfärssåsen bolognese? → Bologna
+* matd-0040 [Italiensk middag] Vad kallas den första varmrätten i en klassisk italiensk middag, ofta pasta eller risotto? → Primo piatto
+* matd-0041 [Italiensk middag] Vad betyder ammazzacaffè, ett italienskt smeknamn på en digestivo efter maten? → Kaffemördare
 mata-0032 [Italienska kokböcker] Vem skrev den berömda italienska kokboken La scienza in cucina e l'arte di mangiare bene? → Pellegrino Artusi
+* matd-0007 [Italienska kryddor] Vad ingår i den italienska kryddblandningen gremolata, förutom persilja och vitlök? → Citronskal
 mata-0095 [Italienska köket] Vilken köttdel används i den milanesiska grytan ossobuco? → Kalvlägg
 mata-0096 [Italienska köket] Vad består en enkel bruschetta i grunden av? → Grillat bröd med vitlök
 mata-0097 [Italienska köket] Vilken av dessa rissorter brukar rekommenderas till risotto? → Arborio
@@ -230,9 +400,17 @@ mata-0187 [Italienska köket] Vilken ört ger grön pesto dess färg? → Basili
 var-0091 [Italienska köket] Vilka nötter ingår i klassisk pesto? → Pinjenötter
 var-0095 [Italienska köket] Vilken ost ingår i desserten tiramisu? → Mascarpone
 var-0197 [Italienska köket] Vilken italiensk stad förknippas särskilt med pizzans ursprung? → Neapel
+* matd-0042 [Italienska matställen] Vad betyder den italienska restaurangbeteckningen tavola calda bokstavligen? → Hett bord
+* matd-0161 [Italienska matställen] Vad är en agriturismo i Italien? → En bondgård med mat och husrum
+* matd-0162 [Italienska matställen] Vad säljs i en italiensk paninoteca? → Smörgåsar
+* matd-0101 [Italienska viner] I vilken italiensk region görs vinet barolo? → Piemonte
+* matd-0103 [Italienska viner] Vad är speciellt med druvorna som amaronevin görs på? → De har torkats
 mat-0007 [Italienskt] Vilken krydda smaksätter den klassiska risotto alla milanese? → Saffran
 mat-0102 [Italienskt] Kring vilken italiensk stad har balsamvinägern sitt historiska ursprung? → Modena
 mat-0123 [Italienskt] Efter vem fick den tunt skivade kötträtten carpaccio sitt namn? → En venetiansk målare
+* matd-0051 [Italienskt kaffe] Vad serveras i en caffè romano tillsammans med espresson? → Citronskal
+* matd-0224 [Italienskt kaffe] Vad betyder lungo i kaffedrycken caffè lungo? → Lång
+* matd-0228 [Italienskt kaffe] Hur skiljer sig en caffè ristretto från en vanlig espresso? → Den bryggs med mindre vatten
 mata-0192 [Japan runt] Vad kallas den japanska rätten med panerade och friterade räkor och grönsaker? → Tempura
 matb-0018 [Japansk krydda] Var växer wasabi naturligt? → I strömmande vattendrag
 mata-0141 [Japansk mat] Vid vilken högtid äts japansk mochi framför allt av tradition? → Nyåret
@@ -245,32 +423,78 @@ mata-0139 [Japanska köket] Vad tillverkas den japanska, segt slemmiga nattō av
 mata-0140 [Japanska köket] Vilka två ingredienser används oftast till den japanska buljongen dashi? → Kombu och katsuobushi
 matb-0122 [Japanska köket] Vad är nori, som används till bland annat sushi? → Ätbara alger
 matb-0169 [Japanska köket] Vad görs japansk mochi av? → Klibbigt ris
+* matd-0019 [Japanska köket] Vad betyder teppan i den japanska matlagningsformen teppanyaki? → Järnplatta
+* matd-0043 [Japanska köket] Ur vilken japansk tradition har de eleganta kaisekimåltiderna sitt ursprung? → Teceremonin
 var-0083 [Japanska köket] Av vad bryggs den japanska drycken sake? → Ris
 var-0191 [Japanska köket] Vad smaksätts riset i sushi med? → En vinägerblandning
 mat-0097 [Japanskt] Vilken rot används ofta i ersättningspasta för äkta wasabi? → Pepparrot
 mat-0099 [Japanskt] Vad heter mögelsvampen som används för att jäsa japansk miso? → Kōji
 mat-0134 [Japanskt] Vilken japansk rätt består av bitar av rå fisk som serveras med bland annat wasabi och sojasås? → Sashimi
+* matd-0075 [Japanskt te] Vilket te är det överlägset populäraste i Japan? → Sencha
+* matd-0076 [Japanskt te] Vad är speciellt med odlingen av det fina japanska teet gyokuro? → Buskarna skuggas före skörden
+* matd-0077 [Japanskt te] Vad skiljer det japanska teet hōjicha från vanligt grönt te? → Det är rostat
+* matd-0092 [Japanskt te] Vad använder man oftast för att blanda matchapulver med vatten? → En bambuvisp
+* matc-0063 [Jul förr] Vad var en julhös, som förr ofta stod på julbordet i stället för skinkan? → Ett pyntat grishuvud
 matb-0199 [Julbak] Vilken av dessa kryddor ingår i klassiska pepparkakor? → Ingefära
 matb-0216 [Julbak] Vad är stollen? → En tysk julkaka
+* matc-0099 [Julbak] Vilket havsdjur har gett namn åt de små mandelkakor som fylls med sylt och grädde? → Mussla
+* matc-0137 [Julbak] Vad blir man av att äta pepparkakor, enligt en svensk myt? → Snäll
+* matc-0147 [Julbak] Vilken tysk stad blev redan under medeltiden ett centrum för pepparkakor? → Nürnberg
+* matc-0148 [Julbak] Som vad såldes pepparkakor förr året om i klosterapotek? → Medicin
+* matc-0159 [Julbak] Vad bygger många familjer av pepparkaksdeg till jul? → Små hus
 mat-0024 [Julbordet] Vilken italiensk stad är julkakan panettone en specialitet i? → Milano
 matb-0200 [Julbordet] Vilken juldessert består av kall risgrynsgröt blandad med vispad grädde? → Ris à la Malta
+* matc-0064 [Julbordet] Vad penslar man på julskinkan innan den griljeras? → Senap
+* matc-0158 [Julbordet] Vilken rotfrukt är basen i gratängen Janssons frestelse? → Potatis
+* matc-0171 [Julbordet] Vad ger den skånska julrätten brunkål dess bruna färg? → Den långa tillredningstiden
+* matc-0051 [Julens fisk] I vilka länder lever traditionen med lutfisk till jul kvar i dag? → Norge, Sverige och Finland
+* matc-0085 [Julens fisk] Vilket ämne, även kallat släckt kalk, ingår i luten som lutfisk läggs i? → Kalciumhydroxid
 matb-0198 [Julgodis] Vilka tre ingredienser kokas ihop i lika delar till knäck? → Sirap, socker och grädde
 matb-0213 [Julgodis] Vad är spanskt turrón? → En nougat
+* matc-0065 [Julgröten] Vad får den som hittar mandeln i julgröten i Danmark ofta som mandelgåva? → En marsipangris
+* matc-0115 [Julmust] Vilka två ölråvaror ingår i den svenska läskedrycken julmust? → Humle och malt
+* matd-0226 [Jäst te] Vad är den geléaktiga mattan på ytan av en kombuchakultur gjord av? → Cellulosa
+* matd-0178 [Kaffebryggning] Vad utmärker en perkolator jämfört med en vanlig kaffebryggare? → Vattnet passerar kaffet flera gånger
+* matd-0060 [Kaffebusken] Vilken kaffeart står för ungefär tre fjärdedelar av världens kaffeproduktion? → Arabica
+* matd-0061 [Kaffebusken] Hur många kaffebönor finns normalt i varje bär på en kaffebuske? → Två
+* matd-0062 [Kaffebusken] Vad kallas kaffebönor där bara ett runt frö har utvecklats i bäret? → Pärlkaffe
 matb-0172 [Kaffebönan] Vad är kaffebönor botaniskt sett? → Frön
 matb-0174 [Kaffebönan] Vad heter den lilla kanna där turkiskt kaffe kokas? → Cezve
 matb-0234 [Kaffebönan] Vilken växt har historiskt använts som kaffesurrogat? → Cikoria
+* matd-0214 [Kaffebönan] Vad kallas kaffebönor som har torkats och sorterats men inte rostats? → Grönt kaffe
+* matd-0215 [Kaffebönan] Vilken färg brukar ett moget bär på en kaffebuske ha? → Rött
+* matd-0216 [Kaffebönan] Varför har robustakaffe ibland kallats kongokaffe? → Det upptäcktes i Belgiska Kongo
+* matd-0063 [Kaffeceremonin] Vad heter kokkärlet av lera som används i den etiopiska kaffeceremonin? → Jebena
+* matd-0057 [Kaffehusen] I vilken stad var kaffehuset Café Central en mötesplats för bland andra Trotskij och Theodor Herzl? → Wien
+* matd-0065 [Kaffehusen] I vilken stad vet man att två kaffehus öppnade år 1554? → Konstantinopel
+* matd-0066 [Kaffehusen] Vilket kafé i Paris från 1686 hör till Europas äldsta som fortfarande är i drift? → Café Procope
 matb-0082 [Kaffekoppen] Vilket land var världens största kaffeproducent år 2020? → Brasilien
 matb-0084 [Kaffekoppen] Vilka började dricka caffè americano under andra världskriget? → Amerikanska soldater
 matb-0085 [Kaffekoppen] Var skapades drinken Irish coffee på 1940-talet, för att värma frusna flygpassagerare? → Foynes
 matb-0086 [Kaffekoppen] Hur görs en espresso? → Hett vatten pressas genom kaffet under högt tryck
+* matc-0020 [Kaffekoppen] Under vilket århundrade kom kaffet till Sverige enligt tullhandlingar i Göteborg? → 1600-talet
+* matc-0103 [Kaffekoppen] Vad kallas traditionellt den fjärde koppen kaffe, efter kaffetår, påtår och tretår? → Krusetår
+* matc-0104 [Kaffekoppen] Vad blandar man kaffet med i en kaffekask, även kallad kaffegök? → Brännvin eller konjak
+* matd-0068 [Kaffeländer] Vilket lands invånare var enligt uppgifter från 2011 mest kaffedrickande i världen? → Finland
+* matd-0069 [Kaffeländer] Vilket asiatiskt land var världens näst största kaffeproducent år 2020? → Vietnam
 mat-0026 [Kaffepaus] Vilka djur ska enligt legenden ha visat herden Kaldi att kaffebären var uppiggande? → Getter
 mat-0027 [Kaffepaus] Vilken sorts kaffebönor innehåller mest koffein? → Robusta
 mat-0028 [Kaffepaus] I vilket land ligger hamnstaden som gett namn åt mockakaffet? → Jemen
 mat-0030 [Kaffepaus] Vilket djur äter kaffebären som blir det dyra sibetkaffet, kopi luwak? → Palmmård
 var-0089 [Kaffepaus] I vilket land har kaffedrickandet sitt ursprung? → Etiopien
 var-0185 [Kaffepaus] Vad har gett kaffedrycken cappuccino dess namn? → Kapucinmunkarnas ordensdräkt
+* matc-0105 [Kafferepet] Vad ansågs enligt vissa om en värdinna som bakat fler än sju sorters kakor till kaffet? → Att hon var högfärdig
+* matd-0218 [Kafferepet] Vad ska man traditionellt börja med att äta på ett svenskt kafferep? → Vetebröd
+* matd-0210 [Kaffets kemi] Vem upptäckte ämnet koffein? → Friedlieb Ferdinand Runge
 matb-0217 [Kakbordet] Vilken sorts ost är fyllningen i en cheesecake? → Färskost
 matb-0071 [Kakburken] I vilken nederländsk stad tros sirapsvåfflan stroopwafel ha kommit till? → Gouda
+* matc-0091 [Kalasmat] Vad är en smörgåstårta? → En tårtliknande rätt av bröd med fyllning
+* matd-0221 [Kallt i glaset] Vid vilket evenemang i St. Louis 1904 fick isteet ett uppsving i USA? → Världsutställningen
+* matd-0196 [Kallt och torrt] Vad händer med isen när mat frystorkas? → Den blir ånga utan att smälta
+* matc-0145 [Kanelbullar] Efter vilken provins har de nederländska kanelbullarna zeeuwse bolussen fått sitt namn? → Zeeland
+* matc-0146 [Kanelbullar] Vid vilken måltid är kanelbullar vanliga i USA? → Frukost
+* matc-0197 [Kanelbullar] Vilken amerikansk stad har gett namn åt en typ av söta, kladdiga kanelbullar med honung och russin från 1700-talet? → Philadelphia
+* matd-0217 [Kapslat kaffe] Vilket livsmedelsföretag tog fram kapselsystemet Nespresso? → Nestlé
 mata-0184 [Karibien] Från vilket land kommer grillkryddningen jerk? → Jamaica
 mata-0239 [Kina runt] Vad kallas den kinesiska formen av fondue, där man kokar råvaror i en gemensam buljong? → Eldgryta
 mata-0230 [Kinesisk mat] Vad rullar man traditionellt in skivorna av pekingankans skinn i? → Små ångade pannkakor
@@ -280,6 +504,16 @@ mata-0070 [Kinesiska köket] Var uppfanns den kinesiska rätten chop suey i slut
 mata-0071 [Kinesiska köket] Vad är kinesisk baozi? → Ångkokt fyllt bröd
 mata-0191 [Kinesiska köket] Från vilket land kommer vårrullen? → Kina
 mata-0193 [Kinesiska köket] Vad är kinesisk jiaozi, som i Sverige ofta kallas dumplings? → Fyllda degknyten
+* matd-0003 [Kinesiska köket] Under vilken dynasti kom tekniken att snabbsteka små bitar i kupad panna till Kina från Centralasien? → Tangdynastin
+* matd-0071 [Kinesiskt te] Vilket grönt te från Hangzhou är känt under det engelska namnet Dragon Well? → Longjing
+* matd-0073 [Kinesiskt te] Vilken färg har oolong på den kinesiska färgskalan för teer? → Blå
+* matd-0074 [Kinesiskt te] I vilken kinesisk provins ligger staden Pu'er, som gett namn åt ett berömt te? → Yunnan
+* matd-0080 [Kinesiskt te] Vad kännetecknar kinesiskt gongfu-te jämfört med västerländsk tebryggning? → Mer te och kortare dragtid
+* matd-0089 [Kinesiskt te] Vad heter det gröna teet gunpowder på kinesiska, i översättning? → Pärlte
+* matc-0073 [Kock-VM] Vilket land vann Bocuse d'Or genom bland andra Bent Stiansen 1993 och Geir Skeie 2009? → Norge
+* matd-0153 [Kockar i tv] Vilken amerikansk kock reste världen runt i tv-serien No Reservations? → Anthony Bourdain
+* matd-0150 [Kockar på film] Vilken skådespelare spelar tv-kocken Julia Child i filmen Julie & Julia från 2009? → Meryl Streep
+* matd-0151 [Kockars förflutna] För vilken organisation, en föregångare till CIA, arbetade Julia Child under andra världskriget? → OSS
 mata-0035 [Kocktävlingar] Efter vilken kock är tävlingen Bocuse d'Or, ofta kallad Kock-VM, uppkallad? → Paul Bocuse
 mata-0173 [Kocktävlingar] Vilken svensk kock vann Bocuse d'Or år 1997? → Mathias Dahlgren
 mata-0029 [Kokböcker] Vem är känd för boken Book of Household Management från 1861? → Mrs Beeton
@@ -295,11 +529,28 @@ mat-0137 [Konditoriet] I vilken stad började traditionen med Gustav Adolfsbakel
 matb-0068 [Konditoriet] Vad betyder det franska namnet på bakelsen mille-feuille? → Tusen blad
 matb-0069 [Konditoriet] Vilken nöt mals och ingår i franska macarons? → Mandel
 matb-0070 [Konditoriet] Vilket brännvin stänks traditionellt på bottnarna i en schwarzwaldtårta? → Körsbärsbrännvin
+* matc-0060 [Konditoriet] Vad kallas en prinsesstårta med sylt i det undre lagret? → Operatårta
+* matc-0061 [Konditoriet] Vilket djur liknar bakelsen som är en liten prinsesstårta med ett snitt i marsipanen som mun? → En groda
+* matc-0095 [Konditoriet] Vilket franskt smördegsbakverk är napoleonbakelsen vanligen en variant av? → Mille-feuille
+* matc-0096 [Konditoriet] I vilken stad öppnade Johan Broqvist, som skapade den svenska napoleonbakelsen, sitt konditori 1876? → Växjö
+* matc-0107 [Konditoriet] Vilken färg har marsipanen på en klassisk prinsesstårta? → Grön
+* matc-0240 [Konditoriet] Vad pryds en klassisk prinsesstårta ofta med ovanpå? → En rosa marsipanros
+* matd-0209 [Konfekt] Vilken nöt används tillsammans med mandel ofta i nougat? → Hasselnöt
+* matc-0189 [Konserver] Efter vem är Bullens pilsnerkorv uppkallad? → Skådespelaren Erik ”Bullen” Berglund
+* matd-0147 [Koreansk dryck] Vilken råvara görs den koreanska spriten soju traditionellt av? → Ris
 mata-0077 [Koreanska köket] Vilket kött görs koreansk bulgogi traditionellt av? → Nötkött
 mata-0142 [Koreanska köket] Vad görs glasnudlarna i koreansk japchae av? → Sötpotatis
 mata-0143 [Koreanska köket] Vad kallas de små sidorätter som serveras med riset i koreansk matkultur? → Banchan
+* matd-0246 [Koreanska köket] Vad är gochujang i det koreanska köket? → Chilipasta
 mata-0172 [Korvar] Vad kallas wienerkorven i Wien? → Frankfurter
 mata-0197 [Korvar] Från vilket land kommer korven bratwurst? → Tyskland
+* matc-0008 [Korvar] Vilken lättrökt svensk korv har en syrlig smak och innehåller ofta korngryn och potatis? → Isterband
+* matc-0009 [Korvar] Vad kallades prinskorv från början, med ett ord från franskan? → Siskonkorv
+* matd-0213 [Kristidskaffe] Vad kallades kaffesurrogat i folkmun i Sverige under andra världskriget? → Kaffesurr
+* matd-0157 [Krogens historia] Vilken historisk händelse gjorde många adelskockar arbetslösa och bidrog till den moderna restaurangen? → Franska revolutionen
+* matd-0158 [Krogens historia] Vad hette Antoine de Beauvilliers restaurang i Paris från 1782, som var uppkallad efter en annan huvudstad? → La Grande Taverne de Londres
+* matd-0159 [Krogens historia] Från vilket land kom idén med automatrestauranger, där gästen stoppade mynt i väggen? → Tyskland
+* matd-0033 [Krogkultur] I vilket land började ordet gastropub användas på 1990-talet? → England
 mat-0151 [Krogliv] Vad är namnet på Köpenhamnsrestaurangen Noma en sammandragning av? → Nordisk mad
 mata-0081 [Krogspråk] Vad betyder uttrycket à la carte? → Enligt matsedeln
 mata-0082 [Krogspråk] Vad kallas en färdigkomponerad meny, till skillnad från à la carte? → Table d'hôte
@@ -307,6 +558,9 @@ mata-0083 [Krogspråk] Vad kallas den lilla aptitretare som finare restauranger 
 mata-0199 [Krogspråk] Vad kallas en person på restaurang med särskild kunskap om viner? → Sommelier
 mata-0200 [Krogspråk] Vad betydde det franska ordet brasserie ursprungligen? → Bryggeri
 mata-0201 [Krogspråk] Vad är en italiensk trattoria? → Ett enkelt matställe
+* matc-0011 [Kroppkakor] Vilka kroppkakor kallas gråa och görs nästan bara på råriven potatis? → Blekingekroppkakor
+* matc-0164 [Kroppkakor] Vad är den klassiska fyllningen i kroppkakor? → Fläsk och lök
+* matd-0225 [Kryddat te] Vilken krydda ingår i kapslar i traditionell masala chai? → Kardemumma
 matb-0007 [Kryddblandningar] Vad betyder namnet på den nordafrikanska kryddblandningen ras el hanout? → Butikens topp
 matb-0013 [Kryddblandningar] Vilken syrlig, röd krydda blandas med sesamfrön i kryddblandningen za'atar? → Sumak
 matb-0014 [Kryddblandningar] Vad betyder ordet garam i den indiska kryddblandningen garam masala? → Het
@@ -321,6 +575,8 @@ matb-0001 [Kryddhyllan] Vilket land är världens största exportör av kardemum
 matb-0003 [Kryddhyllan] Från vilket land kommer ceylonkanel, även kallad äkta kanel? → Sri Lanka
 matb-0010 [Kryddhyllan] Vilken av dessa pepparsorter är inte alls släkt med svartpeppar? → Rosépeppar
 matb-0011 [Kryddhyllan] På vilken ö har kryddpepparn sitt ursprung och sin största produktion? → Jamaica
+* matc-0113 [Kryddhyllan] Varifrån kommer kardemumman, så vanlig i nordiska bullar, ursprungligen? → Sri Lanka och Sydindien
+* matd-0016 [Kryddhyllan] Vilken blomma ingår i den franska kryddblandningen herbes de Provence? → Lavendel
 var-0019 [Kryddhyllan] Vilken krydda utvinns ur pistillmärken från en krokusart? → Saffran
 var-0097 [Kryddhyllan] Vilken sorts växt ger större delen av all naturlig vanilj? → Orkidé
 var-0098 [Kryddhyllan] Från vilken del av kanelträdet kommer kryddan kanel? → Barken
@@ -328,27 +584,64 @@ matb-0004 [Kryddkemi] Vilket ämne, som i stora mängder kan skada levern, finns
 matb-0043 [Kryddkemi] Vilket ämne ger den kraftiga doften när man pressar vitlök? → Allicin
 matb-0017 [Kryddor på engelska] Vad heter spiskummin på engelska? → Cumin
 matb-0002 [Kryddornas kung] I vilket land växer svartpeppar naturligt? → Indien
+* matd-0021 [Kryddsmöret] I vilken stad låg restaurangen Café de Paris, som gav namn åt det kända kryddsmöret? → Genève
+* matc-0062 [Kräftor] Vilken svensk kung krävde 1562 att få fram så många kräftor som möjligt till sin systers bröllop? → Erik XIV
+* matc-0116 [Kräftskivan] Vilket skaldjur äts vanligtvis på kräftskivor längs västkusten? → Havskräfta
+* matc-0181 [Kräftskivan] Vad brukar man bära på huvudet på en svensk kräftskiva? → En kräfthatt
+* matd-0248 [Kylda varor] Vad använde man för att hålla maten kall innan de elektriska kylskåpen kom? → Isskåp
 mata-0022 [Kända kockar] Vilken kock har kallats ”kockarnas kung och kungarnas kock”? → Auguste Escoffier
-mata-0023 [Kända kockar] Vilken hotellägare samarbetade kocken Auguste Escoffier med på bland annat Savoy i London? → César Ritz
-mata-0024 [Kända kockar] Vilket år kom Auguste Escoffiers kokbok Le Guide culinaire, med cirka 5 000 recept? → 1903
+mata-0023 [Kända kockar] Vilken hotellägare samarbetade med en berömd fransk kock på bland annat Savoy i London? → César Ritz
+mata-0024 [Kända kockar] Vilket år kom den berömda kokboken Le Guide culinaire, med cirka 5 000 recept? → 1903
 mata-0025 [Kända kockar] Vilken fransk kejsare var en av kocken Marie-Antoine Carêmes arbetsgivare? → Napoleon I
 mata-0030 [Kända kockar] Vilken kock fick 1933 tre stjärnor i Michelinguiden för restaurangen La Pyramide? → Fernand Point
 mata-0167 [Kända kockar] Vilken fransk kock hade 2016 hela 32 Michelinstjärnor, det högsta antalet någonsin? → Joël Robuchon
+* matc-0069 [Kändiskockar] Vilken kock grundade Köpenhamnsrestaurangen Noma tillsammans med Claus Meyer? → René Redzepi
+* matc-0070 [Kändiskockar] I vilket land föddes den svensk-amerikanske kocken Marcus Samuelsson? → Etiopien
+* matc-0071 [Kändiskockar] Vid vilken skandinavisk restaurang i New York blev Marcus Samuelsson känd som kökschef? → Aquavit
+* matc-0072 [Kändiskockar] I vilket landskap låg Magnus Nilssons hyllade restaurang Fäviken Magasinet? → Jämtland
+* matd-0045 [Kökets ordning] Vilken kock skapade köksorganisationen brigade de cuisine, med en hierarki av avdelningar? → Auguste Escoffier
+* matd-0005 [Köksmyter] Vilket påstående om att bryna kött stämmer? → Köttet tappar mer vätska än vid kokning
+* matd-0004 [Köksord] Vad kallas det att steka en råvara på hög värme utan fett, i panna eller på galler? → Halstra
+* matd-0025 [Köksord] Vad betyder det latinska ordet panis, som ordet panering ytterst kommer från? → Bröd
+* matd-0177 [Köksprylar] Vad använder en airfryer i stället för rikligt med olja? → Het luft
+* matd-0049 [Köksredskap] Vad maldes framför allt på den flata mesoamerikanska malstenen metate? → Majs
+* matd-0171 [Köksredskap] Varför heter skärverktyget mandolin som ett stränginstrument? → Handrörelsen liknar spelarens
+* matd-0240 [Köksredskap] Vad kallas en stekpanna med räfflad yta? → Grillpanna
+* matd-0241 [Köksredskap] Vad gör man med en champagnevisp? → Tar bort bubblor
+* matd-0242 [Köksredskap] Vad gjordes vispar ofta av förr i tiden? → Björkris
+* matd-0183 [Kökstermometern] Var i köttet ska spetsen på en stektermometer sitta? → I mitten av den tjockaste delen
+* matc-0067 [Köttbullar] Vilka bär serveras traditionellt till svenska köttbullar? → Lingon
+* matc-0142 [Köttbullar] I kokböcker från vilken stad har kryddade köttbullsrecept från omkring år 1000 hittats? → Bagdad
+* matc-0143 [Köttbullar] Vad heter köttbullar i det spanska köket? → Albóndigas
 mata-0008 [Landets rätt] Vad är ugali, som räknas som Tanzanias nationalrätt? → Fast gröt
 mata-0010 [Landets rätt] Vilket land har vepřo-knedlo-zelo, fläsk med knödel och surkål, som nationalrätt? → Tjeckien
 mata-0018 [Landets rätt] Vad är asado, Argentinas nationalrätt? → Grillat nötkött
 mata-0115 [Landets rätt] Vilket lands nationalrätt är grytan bigos, med surkål och flera sorters kött? → Polen
 mata-0248 [Landets rätt] Vilket land räknar bryndzové halušky, potatisbitar med fårost och bacon, som en nationalrätt? → Slovakien
 mata-0254 [Landets rätt] Vilket område räknar den brödliknande rätten calentita som sin nationalrätt? → Gibraltar
+* matc-0014 [Landskapsmat] Vilket landskap har två gånger utsett tjälknölen till sin landskapsrätt? → Medelpad
+* matd-0176 [Lerkärl] Vad ska man göra med en lergryta av typen Römertopf innan man använder den? → Lägga den i blöt
+* matc-0155 [Levertran] Vem uppfann 1850 en metod att utvinna levertran som fått hans namn? → Peter Möller
+* matc-0205 [Levertran] Vilket smeknamn fick levertranen i reklamen under 1900-talet? → Bottled sunshine
+* matc-0232 [Levertran] Från vilken fisk utvinns levertran? → Torsk
+* matc-0170 [Lucia] Vilken bokstav liknar den vanligaste formen av lussekatt? → S
 matb-0025 [Lurad i butiken] Vilket ämne används oftast för att färga gröna oliver svarta? → Järnglukonat
+* matc-0154 [Lutfisk] Vilken småstad i Minnesota kallar sig världens lutfiskhuvudstad? → Madison
 matb-0123 [Lyxråvaror] Vad är tryffel för slags organism? → En svamp
 matb-0124 [Lyxråvaror] Från vilken stad i Piemonte kommer det mesta av Italiens vita tryffel? → Alba
+* matc-0075 [Läsk] Vilket socker är den danska läskedrycken Faxe Kondi känd för att innehålla? → Druvsocker
 mat-0044 [Läsk och bubbel] Vilket ämne gör att tonic water lyser under UV-ljus? → Kinin
 matb-0094 [Läskbacken] Vilken åkomma har gett namn åt läskedrycken Pepsi? → Dyspepsi
 matb-0095 [Läskbacken] Vilket ämne innehöll läskedrycken 7 Up när den lanserades 1929? → Litiumcitrat
 matb-0177 [Läskbacken] I vilket land tillverkas den populära läskedrycken Inca Kola? → Peru
 matb-0178 [Läskbacken] Vilken krydda smaksätter ginger ale? → Ingefära
 matb-0179 [Läskbacken] Vilken växt smaksätter klassisk amerikansk root beer främst? → Sassafras
+* matd-0160 [Lån från öster] Från vilket språk har ordet bistro möjligen sitt ursprung, innan det kom till franskan? → Ryska
+* matc-0106 [Långlopp] Vilken soppa serveras traditionellt till åkarna i Vasaloppet? → Blåbärssoppa
+* matc-0196 [Långpannan] Vad strör man traditionellt över glasyren på kärleksmums? → Kokosflingor
+* matd-0036 [Långsam mat] Vem grundade den internationella rörelsen Slow Food i Italien år 1986? → Carlo Petrini
+* matd-0037 [Långsam mat] I vilken italiensk stad har matrörelsen Slow Food sitt säte? → Bra
+* matd-0166 [Mat på hjul] Vilket ord rekommenderas på svenska som alternativ till foodtruck? → Matbil
 matb-0107 [Matens historia] Vilken kejsare utlyste en belöning som ledde till att margarinet uppfanns 1869? → Napoleon III
 mat-0056 [Mathistoria] Vilken härskare beordrade i början av 1800-talet att Frankrike skulle bygga upp en sockerbetsindustri? → Napoleon
 mat-0077 [Mathistoria] Vem uppfann på 1790-talet att konservera mat genom upphettning i tillslutna glasflaskor? → Nicolas Appert
@@ -368,12 +661,27 @@ matb-0030 [Matkemi] Vilket enzym från papaya används bland annat för att mör
 matb-0078 [Matkemi] Vilket gelémedel utvinns ur rödalger? → Agar
 matb-0079 [Matkemi] Vilket protein utvinns gelatin ur? → Kollagen
 matb-0106 [Matkemi] Vad kallas det när socker hettas upp till över 165 °C och bryts ned till brunt? → Karamellisering
+* matc-0229 [Matkemi] Vilken svensk kemist isolerade citronsyra för första gången 1784, ur citronsaft? → Carl Wilhelm Scheele
+* matc-0243 [Matkultur] Vad kallades den virala nätdebatten om att svenska familjer inte bjuder gästande barn på middag? → Swedengate
+* matc-0022 [Matord] Vem var en husman, som gett namn åt den svenska husmanskosten? → Ägare till ett litet hus utan egen jord
 matb-0186 [Matsäkerhet] Varför ska kidneybönor inte ätas råa eller dåligt tillagade? → De innehåller lektinet fytohemagglutinin
 matb-0226 [Matsäkerhet] Varför avråder man från att ge honung till barn under ett år? → Risken för botulism
+* matd-0039 [Matälskare] Vad kallas en matälskare för vilken mängden mat oftast är det centrala, till skillnad från en gourmet? → Gourmand
+* matd-0243 [Medelhavsmat] Vilket matfett används mer i norra Italiens kök än i södra? → Smör
+* matc-0087 [Medeltida mat] Vilken fisk handlades på den stora medeltida Skånemarknaden vid Skanör och Falsterbo? → Sill
+* matc-0178 [Medeltida mat] Vad sötades pepparkakorna med under medeltiden? → Honung
+* matd-0200 [Mejeridisken] Vilken fördel har crème fraiche framför gräddfil i varm mat? → Den tål att kokas
 mat-0066 [Mejeriet] Vad tillverkas norsk brunost av? → Vassla
-mat-0080 [Mejeriet] Vilka två sockerarter består mjölksockret laktos av? → Glukos och galaktos
+mat-0080 [Mejeriet] Vilka två sockerarter består sockret i mjölk av? → Glukos och galaktos
+* matc-0089 [Mejeriet] Vad kännetecknar konsistensen hos långfil? → Den är seg och sammanhängande
+* matc-0117 [Mejeriet] Vad görs den gamla svenska efterrätten kalvdans av? → Råmjölk
+* matc-0136 [Mejeriet] Vilken östeuropeisk mejeriprodukt anges som förebild för svensk gräddfil? → Smetana
 matb-0139 [Mejerihyllan] Var har yoghurten sitt ursprung? → I Turkiet och sydöstra Europa
 matb-0227 [Mejerihyllan] Hur hög fetthalt har svensk standardmjölk? → 3 procent
+matb-0253 [Mejerihyllan] Med vilken sorts organismer syras filmjölk? → Bakterier
+* matd-0168 [Mellan brödskivorna] Vad sägs den 4:e earlen av Sandwich ha gjort medan han åt sin berömda smörgås? → Spelat kort
+* matd-0169 [Mellan brödskivorna] Hur många rostade brödskivor brukar en club sandwich innehålla? → Tre
+* matd-0170 [Mellan brödskivorna] Vilken inlagd grönsak hör till en amerikansk reubensandwich med corned beef? → Surkål
 mata-0213 [Mellanöstern] Vad pocheras i den kryddiga tomatsåsen i shakshouka? → Ägg
 mata-0214 [Mellanöstern] Vad ingår i den libanesiska salladen fattoush, förutom grönsaker? → Rostat pitabröd
 mata-0215 [Mellanöstern] Vilket gryn är basen i den levantinska rätten kibbeh? → Bulgur
@@ -381,9 +689,24 @@ mata-0106 [Mexikanska köket] Vad betyder nahuatlordet tamalli, som gett tamales
 mata-0107 [Mexikanska köket] Vilken frukt står för den röda färgen i den mexikanska rätten chiles en nogada? → Granatäpple
 mata-0196 [Mexikanska köket] Vad fylls en quesadilla med, förutom kött eller grönsaker? → Ost
 mata-0209 [Mexikanska köket] Vilken av dessa ingredienser kan ingå i den mexikanska såsen mole? → Choklad
+* matd-0145 [Mexiko i glaset] Vad är mezcal ett samlingsnamn för? → Sprit gjord på agave
+* matd-0206 [Mexikos skafferi] Vilka tre råvaror är det mexikanska köket huvudsakligen uppbyggt av? → Majs, bönor och squash
+* matc-0122 [Midsommar] Vilka bär äts traditionellt till efterrätt på midsommar i Sverige? → Jordgubbar
+* matc-0123 [Midsommar] Vad firades midsommar förr ofta med, innan sill och nypotatis blev tradition? → Fil och lutfisk
+* matc-0182 [Midsommar] Vilken fisk står traditionellt på midsommarbordet i Sverige, tillsammans med potatis? → Sill
+* matd-0032 [Mitt i middagen] Vilken spritdryck är vanligast i ett normandiskt hål, en paus mitt i en lång måltid? → Calvados
 matb-0225 [Mjölkens värld] Ungefär vid vilken temperatur värmebehandlas UHT-mjölk? → 135–140 °C
 matb-0247 [Mjölkens värld] Vilket protein står för omkring 80 procent av proteinet i komjölk? → Kasein
+* matc-0083 [Motsvarigheter] Vad heter blodpuddingens brittiska motsvarighet? → Black pudding
+* matd-0137 [Mousserande] Var sker den andra jäsningen när champagne görs? → I flaskan
+* matd-0138 [Mousserande] Vad kallas det höga, smala champagneglaset som lanserades på 1950-talet? → Flûte
+* matc-0162 [Must] Vad kallas julmusten när den säljs runt påsk? → Påskmust
+* matc-0163 [Must] Vilken sorts läsk förlorade enligt Aftonbladet 2001 halva sin försäljningsandel i Sverige i december? → Cola
 matb-0041 [Myter i köket] Vad ska enligt en spridd faktoid ha fått spenat att verka tio gånger mer järnrik än den är? → Ett felplacerat decimalkomma
+* matd-0179 [Måttligt bra] Vem uppfann den svenska måttsatsen med deciliter-, matsked-, tesked- och kryddmått? → Anna-Britt Agnsäter
+* matd-0190 [Mört och gott] Vad gör en marinad med köttet, förutom att ge smak? → Gör det mörare
+* matd-0222 [Namn i tekoppen] Vilket politiskt ämbete hade den earl Grey som teet är uppkallat efter? → Premiärminister
+* matc-0090 [Nationalrätt?] Vilken maträtt föreslogs 2004 i en riksdagsmotion som Sveriges officiella nationalrätt? → Ostkaka
 mata-0001 [Nationalrätter] Vilken råvara är grunden i den portugisiska rätten bacalhau? → Saltad, torkad torsk
 mata-0002 [Nationalrätter] I vilket land är risrätten nasi lemak, kokt i kokosmjölk, nationalrätt? → Malaysia
 mata-0003 [Nationalrätter] Vilket land räknar de grillade färsrullarna ćevapčići som sin nationalrätt? → Bosnien och Hercegovina
@@ -391,10 +714,13 @@ mata-0004 [Nationalrätter] I vilket land ses dal bhat, ris med linssoppa, framf
 mata-0005 [Nationalrätter] Vilket land har de fyllda potatisbollarna cepelinai som nationalrätt? → Litauen
 mata-0007 [Nationalrätter] Vilken ris- och bönrätt räknas som nationalrätt i både Costa Rica och Nicaragua? → Gallo pinto
 mata-0119 [Nederländerna] Från vilket land kommer de friterade köttbollarna bitterballen? → Nederländerna
+* matc-0114 [Nobelfesten] I vilken sal hålls Nobelbanketten? → Blå hallen
+* matc-0130 [Nobelfesten] Var hölls Nobelbanketten före 1930? → På Grand Hôtel i Stockholm
+* matc-0131 [Nobelfesten] När får gästerna på Nobelbanketten veta vad som står på menyn? → Först under middagen
 matb-0145 [Nordiska bakverk] Vad fylls en karelsk pirog traditionellt med? → Risgrynsgröt
 matb-0146 [Nordiska bakverk] I vilket land är det tunna, mjuka brödet lefse särskilt vanligt? → Norge
 matb-0147 [Nordiska bakverk] Vad innehåller danska æbleskiver, trots namnet, inte? → Äpple
-mata-0161 [Nordiska köket] Vilken svensk rätt bereds på samma sätt som den norska rakfisken? → Surströmming
+mata-0161 [Nordiska köket] Vilken svensk rätt bereds på samma sätt som den norska fermenterade fisken? → Surströmming
 matb-0056 [Nordiska ostar] I vilket land ligger gården som osten havarti är uppkallad efter? → Danmark
 matb-0205 [Nordiska ostar] I vilket land ligger det gamla landskap som gett namn åt osten Jarlsberg? → Norge
 matb-0117 [Nordiska råvaror] Till vilket land går en stor del av Norges torrfisk på export? → Italien
@@ -402,11 +728,29 @@ matb-0149 [Nordiska råvaror] Vad kallas fisk som konserverats genom fermenterin
 mat-0082 [Nordiska smaker] Vilket land har utsett får i kål till sin nationalrätt? → Norge
 mat-0101 [Nordiska smaker] Vad är den samiska delikatessen suovas? → Rökt renkött
 mat-0109 [Nordiska smaker] Vilka kryddor måste ett brännvin smaksättas med för att få kallas akvavit inom EU? → Kummin eller dill
+* matc-0012 [Norrländskt] Vad kallas det när man skär upp en palt, tar ut fläsket och fyller hålet med smör? → Smörbrunn
+* matc-0013 [Norrländskt] Hur är köttet när man sätter in en tjälknöl i ugnen? → Djupfryst
+* matc-0198 [Norsk chark] Vilken sorts skinka är norsk spekeskinke? → Lufttorkad skinka
+* matc-0033 [Norsk jul] På vad ångkokas de saltade fårrevbenen i norsk pinnekjøtt traditionellt? → Björkpinnar
+* matc-0034 [Norska bakverk] Vid vilken högtid är det vanligt att äta tornkakan kransekake i Norge? → Nationaldagen 17 maj
+* matc-0236 [Norska bakverk] Vilket italienskt bakverk liknar de norska krumkakorna, som gräddas i ett mönstrat järn? → Pizzelle
+* matc-0241 [Norska bakverk] Vad betyder namnet på den norska julkakan krumkake? → Böjd kaka
+* matc-0249 [Norska bakverk] I vilka delar av USA är norska krumkakor vanliga tack vare norska invandrare? → New England och Mellanvästern
+* matc-0037 [Norska ostar] Vad kallas den mjuka, bredbara varianten av norsk brunost? → Prim
+* matc-0038 [Norska ostar] Vad heter den övermogna, fräna bruna ost som är vanlig i Norge? → Gammelost
+* matc-0032 [Norska rätter] Vad består den västnorska rätten smalahove av? → Huvudet av ett får
+* matc-0035 [Norska rätter] Vilka bär blandas med vispgrädde i den norska juldesserten moltekrem? → Hjortron
+* matc-0036 [Norska rätter] Vilken frukt används i den norska desserten tilslørte bondepiker, som liknar svensk änglamat? → Äpple
+* matc-0039 [Norska rätter] Vad kokas den norska gröten rømmegrøt på? → Gräddfil
+* matc-0093 [Norskt gatukök] Vad rullar man ofta in grillad korv i på norska gatukök och bensinstationer? → En lompe
 mata-0039 [Nudlar] Vilket lands nudelsoppa är förebild till japansk ramen? → Kina
 mata-0075 [Nudlar] Av vad görs japanska sobanudlar framför allt? → Bovete
+* matc-0132 [Nya nordiska köket] Vilket år skrevs manifestet som lade grunden till det nya nordiska köket? → 2004
+* matc-0230 [Nya nordiska köket] Vilken sorts råvaror lyfter det nya nordiska köket fram? → Lokala råvaror efter säsong
 matb-0128 [Näringslära] Vilken sockerart kallas även mjölksocker? → Laktos
 matb-0135 [Näringslära] Vilket ämne kan personer med celiaki inte tåla? → Gluten
 matb-0224 [Näringslära] I vilken sorts livsmedel finns vitamin B12 naturligt? → Animaliska livsmedel
+* matc-0021 [Nödår] Vad blandades i nödbröd i stora delar av Sverige under 1700- och 1800-talen när säden inte räckte? → Bark
 mat-0088 [Nötter och frön] Vilken växtfamilj tillhör jordnöten? → Ärtväxter
 matb-0024 [Nötter och kärnor] Från vilket land kommer cashewträdet ursprungligen? → Brasilien
 matb-0206 [Nötter och kärnor] Vad är mandel botaniskt sett? → Fröet i en stenfrukt
@@ -415,10 +759,13 @@ matb-0208 [Nötter och kärnor] Vilket spårämne är paranötter kända för at
 matb-0209 [Nötter och kärnor] Vilken amerikansk delstat har pekanträdet som symbol? → Texas
 mata-0155 [Oceanien] Vad tillagas maten med i den maoriska matlagningsmetoden hāngi? → Uppvärmda stenar
 mata-0156 [Oceanien] Vilken brittisk produkt var förebild för det australiska pålägget Vegemite? → Marmite
+* matc-0203 [Ord på bordet] Vad betyder smörgåsbord i bildlig mening, både på svenska och engelska? → Ett stort och varierat utbud
 matb-0023 [Ordens ursprung] Vilken frukts portugisiska namn har sannolikt gett oss ordet marmelad? → Kvitten
 matb-0027 [Ordens ursprung] Från vilket språk kommer ordet avokado ytterst? → Nahuatl
 matb-0031 [Ordens ursprung] Vilken stad syftar ordet sviskon ursprungligen på? → Damaskus
 matb-0228 [Ordens ursprung] Från vilket språk kommer ordet sago, som i sagogryn? → Malajiska
+* matc-0216 [Ordens ursprung] Från vilket engelskt ord, som betyder köttskivor, kommer namnet på grytan kalops? → Collops
+* matc-0231 [Ordens ursprung] Vad betydde det fornnordiska ordet kringla, som gett bakverket dess namn? → Ring eller cirkel
 mata-0067 [Ordets ursprung] Efter vilket folk har biff tartar fått sitt namn? → Tatarerna
 mata-0105 [Ordets ursprung] Vilket språks ord för att konservera tros ha gett pastrami dess namn? → Rumänska
 mata-0112 [Ordets ursprung] Vad betyder persiskans kufte, som gett köfte dess namn? → Knådad
@@ -446,6 +793,9 @@ matb-0210 [Ostdisken] Vilken är den enda tillåtna tillsatsen i Parmigiano-Regg
 matb-0211 [Ostdisken] Från vilken italiensk region kommer färskosten mascarpone ursprungligen? → Lombardiet
 matb-0212 [Ostdisken] Vem ska ha uppfunnit camembertosten år 1791? → Marie Harel
 matb-0191 [Ostkemi] Vilket ämne, uppkallat efter latinets ord för get, ger getost dess karaktäristiska smak? → Kaprinsyra
+* matc-0015 [Pannbiffar] Vad heter varianten av wallenbergare som görs på fläskfärs och kaffegrädde? → Broströmmare
+* matc-0184 [Pannbiffar] Vilka två ingredienser, förutom lök och potatis, gör biff à la Lindström speciell? → Rödbetor och kapris
+* matc-0174 [Pannkakor] Vad kallas de små, runda pannkakor som kan gräddas i en särskild lagg? → Plättar
 mata-0066 [Pasta] Vilka två filmstjärnor gjorde fettuccine Alfredo berömd när de åt den i Rom 1927? → Douglas Fairbanks och Mary Pickford
 matb-0129 [Pastafabriken] Vem har kineserna hävdat tog med sig pastan från Kina till Italien? → Marco Polo
 mat-0006 [Pastafat] Vilket charkuteri används traditionellt i pasta carbonara? → Guanciale
@@ -463,18 +813,31 @@ mata-0207 [Pizza] Vilket år blev konsten att tillaga napolitansk pizza immateri
 mata-0262 [Pizza] I vilket land anses kebabpizzan ha kommit till? → Sverige
 mata-0255 [Polska köket] Sedan vilket århundrade ingår pierogi i det polska köket? → 1200-talet
 mata-0148 [Portugisiska köket] Vilken grönsak ger den portugisiska soppan caldo verde dess gröna färg? → Grönkål
+* matd-0104 [Portugisiska viner] Vad betyder namnet på det portugisiska vinet vinho verde? → Grönt vin
 matb-0038 [Potatislandet] Vilket giftigt ämne bildas när potatis utsätts för ljus och blir grön? → Solanin
 matb-0039 [Potatislandet] Vem var den förste svensk som odlade potatis för dess nytta? → Jonas Alströmer
+* matc-0165 [Potatisrätter] Vad består en råraka främst av? → Råriven potatis
 mata-0057 [Provence] Vad betyder det occitanska ordet tapena, som gett namn åt tapenade? → Kapris
+* matd-0064 [Pulverkaffe] Vilken japansk forskare i Chicago hör till pionjärerna bakom snabbkaffet omkring 1901? → Satori Kato
 mata-0153 [På arabiska] Vad betyder namnet på den levantinska risrätten maqluba? → Uppochned
+* matd-0247 [På brittisk pub] Vilken veckodag är i Storbritannien särskilt förknippad med fish and chips? → Fredag
+* matd-0250 [På brittisk pub] Vad är mushy peas, ett klassiskt tillbehör till fish and chips? → Grönt ärtmos
+* matd-0198 [På charkbrädan] Vad kännetecknar det franska pålägget rillettes? → Trådigt kött kokat i fett
+* matc-0003 [På danska] Vad kallas pyttipanna i Danmark? → Biksemad
+* matc-0029 [På danska] Vad kallas den danska jul- och påskbuffén som motsvarar det svenska smörgåsbordet? → Det store kolde bord
+* matc-0030 [På danska] Vilken måltid kallas frokost på danska? → Lunch
 matb-0037 [På engelska] Vad kallas kålrot oftast i Storbritannien? → Swede
+* matc-0101 [På engelska] Vad kallas rulltårta på engelska? → Swiss roll
+* matc-0109 [På engelska] Vad kallas raggmunk på engelska? → Potato pancake
 mat-0067 [På franska] Vad betyder det franska kökuttrycket mise en place? → Allt i ordning
 mata-0055 [På franska] Vad betyder namnet på den franska rätten pot-au-feu? → Gryta på elden
 mata-0084 [På franska] Vad betyder hors d'œuvre egentligen? → Utanför verket
 matb-0159 [På franska] Vad betyder foie gras? → Fet lever
 matb-0162 [På franska] Vad betyder styckdetaljen entrecôte ordagrant? → Mellan revbenen
 matb-0243 [På franska] Vad betyder ordet baguette på franska? → Liten käpp
+* matd-0055 [På franska] Vad betyder café au lait? → Kaffe med mjölk
 mata-0045 [På grekiska] Vad betyder det grekiska ordet gyros? → Varv eller sväng
+* matd-0207 [På hebreiska] Vad kallas mat som inte är kosher och därför inte får ätas av rättrogna judar? → Treif
 mata-0011 [På indonesiska] Vad betyder nasi goreng på indonesiska? → Stekt ris
 mat-0023 [På italienska] Vad betyder namnet på desserten panna cotta? → Kokt grädde
 mata-0038 [På italienska] Vad betyder ”al forno” i lasagne al forno? → Från ugnen
@@ -489,17 +852,33 @@ matb-0239 [På italienska] Vad betyder ordet barista på italienska? → Bartend
 mata-0074 [På japanska] Vad betyder ordet teriyaki ungefär? → Glänsande stekning
 mata-0138 [På japanska] Vad betyder japanska bentō? → Lunchlåda
 mata-0245 [På japanska] Vad betyder ”yaki” i japanska rätter som yakitori och okonomiyaki? → Grilla eller steka
+* matd-0044 [På japanska] Vilket japanskt ord betyder japansk matlagning? → Washoku
 var-0078 [På julbordet] Vilken fisk ingår i Janssons frestelse? → Ansjovis
 var-0099 [På julbordet] Vilka fiskar används vanligen till lutfisk i Sverige? → Långa eller sej
+* matd-0052 [På kaféet] Vad blandas med espresso och ångad mjölk i lika delar i en caffè mocha? → Varm choklad
+* matd-0053 [På kaféet] Hur stor del av en klassisk caffè latte är espresso? → En fjärdedel
+* matd-0054 [På kaféet] Vad kallas en espressomugg med enbart ångad mjölk, ofta pudrad med choklad? → Babycino
+* matd-0227 [På kaféet] Vad späds espresso ut med när man gör en caffè americano? → Hett vatten
 mata-0006 [På koreanska] Vad betyder namnet på den koreanska rätten bibimbap? → Blandat mål
 mata-0202 [På krogen] Vad kallas restaurangens arbetsledare för serveringspersonalen? → Hovmästare
 mata-0235 [På krogen] Vad kallas kocken som assisterar köksmästaren och tar över köket när denne är borta? → Souschef
+* matd-0008 [På köksfranska] Vad betyder beurre noisette, det franska namnet på brynt smör, ordagrant? → Hasselnötssmör
+* matd-0009 [På köksfranska] Vad betyder det franska ordet roux, som används om en sorts redning? → Rödbrun
+* matd-0010 [På köksfranska] Vad kallas buljong på köksfranska? → Fond
+* matd-0035 [På köksfranska] Vad betyder det franska verbet concasser, som gett namn åt tomatconcassé? → Krossa
 mata-0240 [På menyn] Vilken av dessa frukter ingår i en waldorfsallad? → Äpple
 mata-0040 [På spanska] Vad betyder ordet burrito på spanska? → Liten åsna
 mata-0049 [På spanska] Vad betyder verbet empanar, som gett empanadan dess namn? → Att panera
 mata-0229 [På spanska] Vad betyder det spanska ordet salsa? → Sås
 matb-0164 [På spanska] Vad syftar ordet serrano i jamón serrano på? → Berg
 matb-0173 [På spanska] Vad betyder kaffedrycken cortado på spanska? → Skuren
+* matd-0105 [På vingården] Vilket land står för omkring tre fjärdedelar av världens malbecviner? → Argentina
+* matd-0107 [På vingården] Vad heter den kaliforniska druvan zinfandel i Apulien i Italien? → Primitivo
+* matd-0114 [På vingården] Vilken druva är den viktigaste i röda bourgogneviner? → Pinot noir
+* matd-0116 [På vingården] Vad betyder gewürz i druvnamnet gewürztraminer? → Krydda
+* matc-0218 [Pålägg] Vad görs den leverpastej som säljs i Norden normalt på? → Grislever och fett fläsk
+* matc-0160 [Påskbordet] Vad åt man traditionellt på långfredagen i Sverige fram till 1900-talet? → Saltad fisk
+* matc-0239 [Reklam] Vilket instrument spelade smörfiguren Douglas i Lurpaks brittiska reklamfilmer från 1985? → Trombon
 mata-0031 [Restaurangens historia] Vad sålde Boulanger, mannen bakom ordet restaurang, år 1765? → Soppor
 mata-0036 [Restaurangens historia] I vilken stad uppkom den moderna restaurangen i slutet av 1700-talet? → Paris
 mata-0059 [Restaurangklassiker] I vilken stad serverades waldorfsalladen första gången? → New York
@@ -514,24 +893,41 @@ mata-0221 [Restaurangvärlden] I vilken spansk region låg den experimentella st
 mata-0249 [Restaurangvärlden] Hur går bedömningen av restaurangerna i Michelinguiden till? → Inspektörer skickas ut i hemlighet
 mata-0250 [Restaurangvärlden] Vilket år gavs Michelinguiden ut för första gången? → 1900
 mata-0252 [Restaurangvärlden] Vilken rätt är Parisrestaurangen La Tour d'Argent mest känd för? → Pressad anka
+* matc-0226 [Restmat] Vad görs fattiga riddare av? → Bröd doppat i ägg och mjölk som steks
+* matd-0119 [Rosa i glaset] Hur får ett rosévin oftast sin färg? → Blå druvors skal får ligga med en tid
 matb-0036 [Rotfrukter] Vilken amerikansk gröda odlades på Påskön, Nya Zeeland och Hawaii långt innan européerna kom dit? → Sötpotatis
 matb-0040 [Rotfrukter] Vilken färg hade morötterna i Europa på 900-talet? → Lila
 mata-0125 [Ryska köket] Vilken rysk rätt av fyllda degknyten liknar italiensk ravioli? → Pelmeni
 mata-0126 [Ryska köket] Av vilket mjöl bakas ryska blinier traditionellt? → Bovetemjöl
 mata-0127 [Ryska köket] Vilket kött bestod den tatariska spetträtten sjasjlyk ursprungligen av? → Lammkött
 mat-0106 [Ryskt] Efter vad är biff Stroganoff uppkallad? → En rysk adelsfamilj
+* matd-0002 [Rökeriet] Vid ungefär vilken temperatur sker kallrökning? → 30 °C eller kallare
+* matc-0245 [Saft] Av vilken buskes blommor görs den saft som många svenskar gör på försommaren? → Fläder
 mat-0116 [Salladsbaren] Vilken ost hör till den italienska salladen insalata caprese? → Mozzarella
+* matc-0233 [Saltlakrits] Vad har salmiak, ammoniumklorid, historiskt använts som? → Hostmedicin
+* matc-0234 [Saltlakrits] Vilken form har traditionella saltlakritspastiller? → Romb
+* matc-0235 [Saltlakrits] Vilket område utanför Norden är, liksom norra Tyskland, känt för saltlakrits? → Benelux
+* matc-0247 [Saltlakrits] Vad kallas saltlakrits i Nederländerna? → Zoute drop
+* matc-0128 [Samisk mat] Hur görs de tunna skivorna till renskav? → De skärs från fruset renkött
 mata-0118 [Schweiz] I vilken del av Schweiz har potatisrätten rösti sitt ursprung? → Den tysktalande
 mata-0178 [Schweiz] Vad doppar man traditionellt i en ostfondue? → Brödbitar
+* matd-0175 [Schweiziska uppfinningar] Vad arbetade schweizaren Karl Zysset med när han skapade sin vitlökspress omkring 1950? → Cykelmekaniker
 mat-0107 [Schweiziskt] Vilket lands nationalrätt är ostfondue med vitt vin och smält ost? → Schweiz
+* matd-0163 [Sen kväll] Vad kallas en måltid som serveras klockan 20 eller senare? → Supé
 mata-0098 [Sicilien] Vad har de sicilianska risbollarna arancini fått sitt namn efter? → Apelsiner
 mata-0099 [Sicilien] Vilken grönsak är basen i den sicilianska röran caponata? → Aubergine
+* matc-0120 [Sill] Vilket landskap är särskilt känt för de historiska sillperioderna? → Bohuslän
+* matc-0224 [Sill] Vad läggs inlagd sill in i? → En lag av salt, ättika och kryddor
+* matc-0092 [Sjömat] Vad är huvudingrediensen i västkustsallad? → Skaldjur
 matb-0130 [Skafferiet] Vad görs tahini av? → Sesamfrön
 matb-0131 [Skafferiet] Vad kokas den italienska gröten polenta på? → Majsmjöl
 matb-0184 [Skafferiet] Vad kallas den torkade frövitan i kokosnöten, som man pressar kokosolja ur? → Kopra
 matb-0194 [Skafferiet] Vad är kapris? → Inlagda omogna blomknoppar
 matb-0202 [Skafferiet] Vad kallas den finaste kvalitetsklassen av olivolja? → Extra jungfruolja
 matb-0203 [Skafferiet] Vad är ister? → Smält fett från gris
+* matc-0168 [Skål!] Vad sjunger man traditionellt i Sverige precis innan man dricker en snaps? → En snapsvisa
+* matc-0088 [Skånska kakor] På vad ringlas smeten när man bakar en skånsk spettekaka? → Ett roterande träspett
+* matc-0166 [Skånskt] Vad serveras traditionellt till den dansk-skånska äggakakan? → Stekt fläsk
 mata-0009 [Smaka på världen] Vilket kött ingår i Maltas nationalrätt stuffat tal-fenek? → Kanin
 mata-0014 [Smaka på världen] Vilket land har den grillade rätten chelo kabab som en av sina nationalrätter? → Iran
 mata-0020 [Smaka på världen] Vilket land har rökt fläskkarré med bondbönor, judd mat gaardebounen, som nationalrätt? → Luxemburg
@@ -541,13 +937,34 @@ mata-0026 [Smakens fysiologi] Vilken fransk gastronom skrev boken Physiologie du
 matb-0015 [Smaksättare] Vilken fransk stad har gett namn åt en skarp senap gjord på svartsenap? → Dijon
 matb-0125 [Smaksättare] Vilka är, förutom salt och vatten, grundingredienserna i sojasås? → Sojabönor och vete
 matb-0126 [Smaksättare] Vilken syra ger vinäger dess sura smak? → Ättiksyra
+* matc-0004 [Smeknamn] Vilket smeknamn efter en veckotidning har pyttipanna fått, eftersom den ofta görs på rester? → Hänt i veckan
+* matc-0100 [Småkakor] Var har småkakorna finska pinnar sitt ursprung, trots namnet? → I Sverige
+* matc-0227 [Småländskt] Var börjar man enligt småländsk tradition att äta en ostkaka? → I mitten
+* matc-0228 [Småländskt] Vilken sylt äts traditionellt till småländsk ostkaka? → Klarbärssylt
 matb-0144 [Smörgåsbordet] Vilken nöt ingår i pålägget Nutella? → Hasselnöt
+* matc-0053 [Smörgåsbordet] Vid vilket evenemang fick smörgåsbordet sitt internationella genombrott 1939? → Världsutställningen i New York
+* matc-0054 [Smörgåsbordet] Ur vilken äldre svensk förrätt utvecklades smörgåsbordet på 1800-talet? → Brännvinsbordet
+* matc-0055 [Smörgåsbordet] I hur många bestämda turer skulle smörgåsbordet ätas enligt Tore Wretman? → Fem
+* matc-0151 [Smörgåsbordet] Vad kallas en buffé på japanska, med ett lånord som syftar på Skandinavien? → Viking
+* matc-0152 [Smörgåsbordet] Vad betyder ordet för buffé ordagrant på bland annat estniska, litauiska och ryska? → Svenskt bord
+* matc-0108 [Smörmärken] Vilket forntida blåsinstrument har gett namn och logotyp åt det danska smörmärket Lurpak? → Luren
+* matc-0204 [Smörmärken] Vilken färg är det danska smörmärket Lurpaks förpackning känd för? → Silver
+* matc-0023 [Smörrebröd] Hur äter man traditionellt danskt smörrebröd? → Med kniv och gaffel
+* matc-0024 [Smörrebröd] Vilken fisk ligger på det danska smörrebrödet Sol over Gudhjem, tillsammans med en rå äggula? → Rökt sill
+* matc-0025 [Smörrebröd] Vem har gett namn åt det kända danska smörrebrödet dyrlægens natmad? → En veterinär
+* matc-0026 [Smörrebröd] Vad betyder namnet på det danska smörrebrödet stjerneskud? → Stjärnfall
 mat-0003 [Snabbmat] Från vilket land kommer snabbmatsrätten poutine, pommes frites med ostmassa och sky? → Kanada
 mat-0126 [Snabbmat] I vilken stad började Herta Heuwer sälja currywurst år 1949? → Berlin
 mat-0128 [Snabbmat] Vilket land anser många vara pommes fritesens ursprungsland? → Belgien
 mat-0149 [Snabbmat] Av vilket sädesslag görs popcorn? → Majs
 mata-0163 [Snabbmat] Vem uppfann snabbnudlarna och grundade Nissin Foods? → Momofuku Ando
 mata-0135 [Snabbt och gott] Vilken sås serveras vanligen till de grillade spetten satay? → Jordnötssås
+* matc-0056 [Snaps] Vad betyder latinets aqua vitae, som gett akvavit dess namn? → Livets vatten
+* matc-0057 [Snaps] Vart skickades den last brännvin 1805 som kom i retur och lade grunden till norsk fatlagrad akvavit? → Australien
+* matc-0195 [Snaps] Vilken linje passerar fatlagrad norsk Linie Aquavit två gånger innan den tappas på flaska? → Ekvatorn
+* matc-0217 [Snaps] Vilket fossilt material destilleras en av danska Aalborgs akvaviter med? → Bärnsten
+* matc-0242 [Snaps] Till vilket ”bälte” av länder räknas Sverige, med sin tradition av brännvin och snaps till maten? → Vodkabältet
+* matc-0210 [Sommarbär] Vad trär man enligt en gammal sed upp smultron på när man hittar ett smultronställe? → Ett grässtrå
 var-0093 [Soppkastrullen] Vilken rotfrukt ger soppan borsjtj dess röda färg? → Rödbetor
 mata-0056 [Soppor] Vad är den franska soppan vichyssoise gjord på? → Potatis och purjolök
 mata-0089 [Soppor] Vad brukar man klara buljongen med när man gör consommé? → Äggvita
@@ -562,11 +979,22 @@ mata-0147 [Spanska köket] Från vilken stad kommer den kalla tomat- och brödso
 mata-0190 [Spanska köket] Vad kan verbet tapar, som gett tapas dess namn, översättas med? → Att täcka
 var-0017 [Spanska köket] Från vilket land kommer rätten paella? → Spanien
 var-0092 [Spanska köket] Vilken region i Spanien anses vara ursprunget till den kalla soppan gazpacho? → Andalusien
+* matd-0118 [Spanska viner] Vilken druva är huvuddruvan i det spanska vindistriktet Rioja? → Tempranillo
 mat-0074 [Starka saker] Vilket ämne ger chilipeppar dess hetta? → Kapsaicin
 mat-0075 [Starka saker] Vilka djur påverkas inte av hettan i chili, vilket utnyttjas i viss djurmat? → Fåglar
 mat-0100 [Starka saker] Vilket lands kök är den starka chilisåsen harissa särskilt förknippad med? → Tunisien
 mata-0168 [Stjärnkockar] Vilken brittisk kock är känd för restaurangen The Fat Duck och för naturvetenskap i köket? → Heston Blumenthal
+* matd-0149 [Stjärnkockar] I vilket land blev den franskfödde stjärnkocken Alain Ducasse medborgare 2008? → Monaco
+* matd-0152 [Stjärnkockar] Vad arbetade Ferran Adrià med på Ibiza innan han kom till El Bulli? → Diskare
+* matc-0133 [Stjärnkrogar] Vilken restaurang blev 2018 den första i Sverige med tre stjärnor i Michelinguiden? → Frantzén
+* matd-0233 [Styckningsschemat] Vad kallas ryggbiff som skivas med både ben och filé? → T-benstek
 matb-0237 [Superfrön] Var användes chiafrön som basföda? → I Mesoamerika
+* matc-0052 [Surströmming] Vilken brist gjorde att surströmmingen blev vanlig i Sverige på 1500-talet? → Saltbrist
+* matc-0084 [Surströmming] Vilken gas, som luktar ruttna ägg, bildas när surströmming jäser? → Svavelväte
+* matc-0161 [Surströmming] Vilken potatissort används klassiskt i en surströmmingsklämma? → Mandelpotatis
+* matc-0214 [Surströmming] Varför förbjöd flera stora flygbolag surströmming ombord år 2006? → Burkarna ansågs kunna explodera
+* matc-0215 [Surströmming] I vilken tysk stads domstol öppnades 1984 en burk surströmming för att bevisa lukten i en hyrestvist? → Köln
+* matc-0246 [Surströmming] Var äts surströmming ofta på grund av den starka lukten? → Utomhus
 mata-0228 [Sushibaren] Vad är gari, som serveras till sushi? → Inlagd ingefära
 mata-0170 [Sushins historia] Vad var sushi ursprungligen? → Fisk som lagts in med ris och salt
 matb-0185 [Svampkorgen] Vilken svamp, även kallad ekmussling, används flitigt i det japanska köket? → Shiitake
@@ -578,6 +1006,10 @@ mat-0127 [Svensk husmanskost] Vilken stad förknippas särskilt med palt på pot
 matb-0116 [Svensk husmanskost] Vilken fisk görs den svenska fiskkonserven ansjovis oftast av? → Skarpsill
 matb-0118 [Svensk husmanskost] Hur konserveras surströmming? → Genom jäsning
 matb-0120 [Svensk husmanskost] Vilka kryddor ger svensk matjessill dess typiska smak? → Sandelträ och kanel
+* matd-0056 [Svensk kaffehistoria] Vilka låg bakom 1980-talets kampanj som lanserade café au lait över stora delar av Sverige? → Mjölkproducenterna
+* matd-0067 [Svensk kaffehistoria] Hur tillagades kaffe vanligast i Sverige innan bryggning tog över? → Det kokades
+* matd-0211 [Svensk kaffehistoria] Vilken svensk kung blev förtjust i kaffe under sin tid i Osmanska riket? → Karl XII
+* matd-0212 [Svensk kaffehistoria] Var såldes kaffe först i Sverige i slutet av 1600-talet? → På apotek
 mata-0033 [Svensk mathistoria] Vem skrev 1700-talets inflytelserika kokbok Hjelpreda i hushållningen för unga fruentimber? → Cajsa Warg
 var-0077 [Svensk matkultur] När infaller den traditionella surströmmingspremiären? → Tredje torsdagen i augusti
 var-0079 [Svensk matkultur] Vad syftar ordet 'skiva' på i kräftskiva? → Bordsskiva
@@ -597,11 +1029,13 @@ mat-0025 [Svenska desserter] Vilka två landskap har var sin klassisk variant av
 matb-0180 [Svenska drycker] Vilka två drycker har gett den svenska läskedrycken Pommac dess namn? → Pommery och cognac
 matb-0181 [Svenska drycker] Vilka smaker har den svenska läskedrycken Trocadero? → Apelsin och äpple
 matb-0248 [Svenska drycker] Vilken spritdryck är svensk punsch baserad på? → Arrak
+matb-0252 [Svenska kakor] Vilka klassiska småkakor bakas ofta med jäsmedlet hjorthornssalt? → Drömmar
 mat-0032 [Svenska klassiker] Vad är huvudingrediensen i Kalles kaviar? → Rökt torskrom
 mat-0045 [Svenska klassiker] Vilken kock skapade förrätten toast Skagen? → Tore Wretman
 mat-0048 [Svenska klassiker] I vilken stad introducerades biff à la Lindström år 1862? → Kalmar
 mat-0065 [Svenska klassiker] Vilken olja blandas med smöret i Bregott? → Rapsolja
 mat-0130 [Svenska klassiker] Vilken frukt ingår i den svenska kycklingrätten flygande Jacob? → Banan
+* matc-0016 [Svenska klassiker] Vad arbetade Ove Jacobsson med, mannen bakom kycklingrätten flygande Jacob? → Flygfrakt
 mata-0174 [Svenska krogar] Vilken författare var med och grundade Gastronomiska akademien 1958? → Fritiof Nilsson Piraten
 mata-0175 [Svenska krogar] På vilken Stockholmsrestaurang blev schweizaren Werner Vögeli kökschef på 1950-talet? → Operakällaren
 matb-0012 [Svenska kryddnamn] Vilken illaluktande krydda kallades förr dyvelsträck på svenska? → Asafoetida
@@ -611,12 +1045,14 @@ matb-0197 [Svenskt bröd] Vilket sädesslag bakades det traditionella tunnbröde
 mat-0057 [Svenskt jordbruk] I vilket landskap odlas den absoluta majoriteten av Sveriges sockerbetor? → Skåne
 mata-0015 [Sydamerika] Av vad görs arepan, som både Colombia och Venezuela räknar som nationalrätt? → Majsmjöl
 mata-0181 [Sydamerika] I vad marineras den råa fisken när man gör ceviche? → Lime
+* matd-0144 [Sydamerika i glaset] Vilka två länder gör båda anspråk på att vara spritdrycken piscos ursprungsland? → Peru och Chile
 matb-0132 [Sädesslagen] Vad består bulgur av? → Vetekärnor
 matb-0133 [Sädesslagen] Vad betyder namnet basmati på hindi? → Väldoftande
 matb-0134 [Sädesslagen] Vilken växt är bovete nära släkt med, trots namnet? → Rabarber
 matb-0187 [Sädesslagen] Vad kallas speltvete också? → Dinkel
 matb-0188 [Sädesslagen] Av vilket sädesslag görs mannagryn i handeln vanligtvis? → Vete
 matb-0236 [Sädesslagen] Vilket sädesslag är det som vanligen mältas? → Korn
+* matd-0013 [Såsens historia] Efter vilken kung hade restaurangen fått sitt namn där bearnaisesåsen skapades år 1836? → Henrik IV
 mat-0050 [Såser] Vilken sorts sås tros ordet ketchup ursprungligen komma från? → En kinesisk fisksås
 mat-0064 [Såser] Vad består en klassisk roux av? → Vetemjöl och smör
 mat-0068 [Såser] Vilken grundsås består av mjölk som reds med smör och mjöl? → Béchamelsås
@@ -624,6 +1060,7 @@ mat-0069 [Såser] Var härstammar hollandaisesåsen troligen ifrån, trots sitt 
 mata-0058 [Såser] Vad betyder namnet aioli bokstavligen? → Vitlök och olja
 mata-0108 [Såser] Varifrån tros den argentinska grillsåsen chimichurri ursprungligen komma? → Baskien
 mata-0261 [Såser] Vilken indisk sås anses den grekiska tzatzikin ha sitt ursprung i? → Raita
+* matd-0197 [Såser] Vilken sås är utgångspunkten för både remouladsås och tartarsås? → Majonnäs
 var-0105 [Såser] Vilken ört är typisk i bearnaisesås? → Dragon
 var-0200 [Såser] I vilket land skapades worcestershiresåsen? → England
 matb-0158 [Sötningsmedel] Vilket var det först upptäckta artificiella sötningsmedlet? → Sackarin
@@ -633,10 +1070,19 @@ matb-0121 [Sött och klibbigt] Vilket land producerar större delen av världens
 matb-0218 [Sött och klibbigt] Vad består farinsocker av? → Sockerkristaller och rörsockersirap
 mata-0146 [Tapas] Vad är tapasrätten patatas bravas? → Stekta potatisbitar med het sås
 mata-0251 [Tapas] Vad kallas traditionen att gå från bar till bar och äta tapas i Spanien? → Tapeo
+* matd-0090 [Te i Sverige] Vilken svensk vetenskapsman försökte utan framgång införa teodling i Sverige? → Carl von Linné
 matb-0175 [Te i världen] Vad är en samovar? → En vattenkokare
 matb-0176 [Te i världen] Vilket smör används traditionellt i tibetanskt smörte? → Jaksmör
+* matd-0084 [Te i världen] Vad betyder namnet på den skummiga malaysiska tedrycken teh tarik? → Draget te
+* matd-0085 [Te i världen] Vad heter metallröret med filter som man dricker yerba mate genom? → Bombilla
+* matd-0078 [Teceremonin] Vem gav den japanska teceremonin den form som praktiseras i dag? → Sen no Rikyu
+* matd-0079 [Teceremonin] Varför är ingången till det japanska tehuset ofta låg? → Gästerna ska böja huvudet i ödmjukhet
 matb-0092 [Tedags] Vad blandas med grönt te i det japanska teet genmaicha? → Rostat ris
 matb-0093 [Tedags] Vad betyder masala chai? → Kryddat te
+* matd-0091 [Teets ord] Från vilken kinesisk hamnstad fick holländarna ordet för te, som sedan nådde svenskan? → Xiamen
+* matd-0086 [Tehistoria] Vad heter världens äldsta bok om te, skriven av Lu Yu på 700-talet? → Chajing
+* matd-0087 [Tekannan] Vad är en japansk tetsubin gjord av? → Gjutjärn
+* matd-0088 [Tekannan] Vad är den kinesiska staden Yixing känd för att tillverka? → Tekannor
 mat-0033 [Tekoppen] Vad gör man med tebladen till svart te, men inte med bladen till grönt te? → Låter dem oxidera
 mat-0034 [Tekoppen] Vad kallas det te som vi kallar svart te i Kina, efter dryckens färg? → Rött te
 mat-0035 [Tekoppen] Vilket svart te torkas över eld av tall, vilket ger det en tjäraktig doft? → Lapsang souchong
@@ -651,25 +1097,70 @@ matb-0091 [Tekoppen] Vilken dryck görs genom att jäsa sötat te med bakterier 
 var-0088 [Tekoppen] Vilken citrusfrukt ger teet Earl Grey sin smak? → Bergamott
 var-0108 [Tekoppen] Var uppfanns bubble tea på 1980-talet? → Taiwan
 var-0203 [Tekoppen] Vad utmärker det gröna teet matcha? → Det är ett finmalet pulver
+* matd-0081 [Teländer] Vilket afrikanskt land hör till världens största teproducenter? → Kenya
+* matd-0082 [Teländer] I vilken bergskedja odlas det indiska teet darjeeling? → Himalaya
+* matd-0083 [Teländer] Vilken indisk delstat har gett namn åt den tesort som står för den största producerade volymen te? → Assam
 mata-0041 [Tex-mex] Vilket mansnamn är nacho ett spanskt smeknamn för? → Ignacio
 mata-0179 [Tex-mex] Vad betyder chili con carne? → Chilipeppar med kött
 mata-0195 [Tex-mex] Vad består nachos av? → Tortillachips med smält ost
 mata-0246 [Tex-mex] Vilka två områdens matkulturer blandas i tex-mex-köket? → Texas och Mexiko
+* matd-0235 [Thailändska köket] Vad ger ofta sältan i thailändsk mat? → Fisksås
+* matd-0236 [Thailändska köket] Vilka förde på 1500-talet med sig chilin till Thailand? → Portugiserna
 mata-0016 [Tibet] Vilket rostat sädesslag mals till tsampa, som brukar kallas Tibets nationalrätt? → Korn
 matb-0201 [Till teet] I vilket land har bakverket scones sitt ursprung? → Skottland
 matb-0189 [Torkat och gott] Vad är russin? → Torkade vindruvor
 matb-0245 [Torkat och gott] Vilken frukt torkas till sviskon? → Plommon
+* matc-0045 [Tornedalen] Vad händer när man tuggar kaffeost som den är, utan att lägga den i kaffet? → Den gnisslar
+* matc-0086 [Torrfisk] Hur torkas osaltad torrfisk, även kallad stockfisk, traditionellt? → Av sol och vind på ställningar
 matb-0249 [Torsdagsmat] Vilken sorts ärtor används i klassisk svensk ärtsoppa? → Gula ärtor
+* matc-0066 [Torsdagsmat] Vad brukar serveras som efterrätt till ärtsoppa i Sverige? → Pannkaka med sylt
+* matc-0183 [Torsdagsmat] Vilket tillbehör serveras klassiskt vid sidan om svensk ärtsoppa? → Senap
+* matc-0019 [Torsdagssoppa] Vilken dryck serveras sedan 1800-talet ibland till svensk ärtsoppa? → Punsch
+* matd-0098 [Toskanska viner] Vilket djur är kännetecknet på flaskhalsen hos viner från Chianti Classico? → En svart tupp
+* matd-0099 [Toskanska viner] Vilken druva är den huvudsakliga i chiantiviner? → Sangiovese
+* matd-0058 [Turkiskt kaffe] Vad betyder det turkiska ordet för frukost, kahvaltı, ordagrant? → Före kaffet
 mata-0150 [Tyska köket] Vad betyder namnet på den sydtyska degrätten spätzle? → Liten sparv
 mata-0151 [Tyska köket] Vad betyder den sydtyska köttspecialiteten Leberkäse bokstavligen? → Leverost
+* matd-0133 [Törstsläckare] Vad betyder radler, den tyska blandningen av öl och läsk, på svenska? → Cyklist
 mata-0152 [Ungerska köket] Vilken fransk rätt brukar den ungerska grönsaksröran lecsó jämföras med? → Ratatouille
+* matd-0096 [Ungerskt vin] Vad sägs ha fördröjt skörden 1631 så att tokajvinet blev ädelrötat? → Ett osmanskt infall
 mat-0148 [Uppfinningar] Vem uppfann kolsyrat vatten 1767, genom att hänga en skål vatten över ett ölkar i Leeds? → Joseph Priestley
 matb-0182 [Uppiggande] Vilket ämne innehåller guaranafrön ungefär dubbelt så mycket av som kaffebönor? → Koffein
+* matd-0148 [Utan promille] Vad kallas en alkoholfri cocktail, med ett engelskt teleskopord? → Mocktail
+* matd-0167 [Utflyktsmat] Från vilket språk kommer ordet picknick? → Franska
 matb-0005 [Vaniljens väg] På vilken ö kom en tolvårig pojke 1841 på hur man handpollinerar vanilj? → Réunion
 matb-0006 [Vaniljens väg] Vilket land var världens största vaniljproducent fram till mitten av 1800-talet? → Mexiko
+* matc-0190 [Vardagsmat] Vilken korv används i den svenska rätten korv stroganoff? → Falukorv
+* matc-0191 [Vardagsmat] Vad serveras klassiskt till svensk pannbiff, förutom potatis och sås? → Stekt lök
+* matd-0172 [Vassa saker] Från vilket land kommer kockkniven santoku? → Japan
+* matd-0173 [Vassa saker] Vad används kniven som kallas förskärare till? → Att skära stek i tunna skivor
+* matd-0174 [Vassa saker] Varför har en filékniv ett böjligt blad? → Det ska följa fiskens former
+* matd-0208 [Vegohistoria] Under vilket århundrade myntades ordet vegetarian? → 1800-talet
 mat-0076 [Vetenskap i köket] Efter vem har pastörisering fått sitt namn? → Louis Pasteur
 mat-0142 [Vetenskap i köket] Vilken gas avger mognande äpplen, så att annan frukt i närheten mognar snabbare? → Eten
+* matd-0180 [Vid bakbordet] Vad är en kruskavel gjord för att baka? → Knäckebröd
+* matd-0046 [Vid bordet] Vad innebär servering à la russe, på ryskt vis? → Rätterna serveras en i taget
+* matd-0181 [Vid dukningen] Vad betyder italienskans tagliare, som ordet tallrik ytterst kommer från? → Skära
+* matd-0182 [Vid dukningen] Vad betyder det franska ordet terrine, som gett namn åt soppskålen terrin? → Lerkärl
+* matd-0201 [Vid fonduegrytan] Vad kallas den kinesiska eldgrytan i Malaysia? → Ångbåt
+* matd-0023 [Vid spisen] Vad kallas det att koka något på svag värme så att vattnet bara bubblar lite grann? → Sjudning
+* matd-0024 [Vid spisen] Vid ungefär vilken temperatur håller man vanligen oljan när man friterar? → 180 °C
+* matd-0026 [Vid spisen] I vilken ordning vänds något som ska dubbelpaneras? → Mjöl, ägg, ströbröd
+* matd-0028 [Vid spisen] Vad används ett vattenbad ofta till i köket? → Att smälta choklad
+* matd-0187 [Vid spisen] Vad betyder franskans blanchir, som gett namn åt blanchering, ordagrant? → Göra vit
+* matd-0203 [Vid sushidisken] Vad kallas fet tonfisk på en japansk sashimimeny? → Toro
+* matd-0204 [Vid sushidisken] Vad kallas den inlagda ingefäran som serveras till sushi? → Gari
+* matd-0244 [Vietnamesiska köket] Vad heter den vietnamesiska nudelsoppan som kommer från landets norra del? → Pho
+* matd-0245 [Vietnamesiska köket] Vilket europeiskt lands kök har påverkat det vietnamesiska mest, på grund av kolonisering? → Frankrikes
+* matc-0082 [Viltkött] Vilket djur har sedan 1900-talet stått för det viktigaste viltköttet i Sverige? → Älg
+* matd-0095 [Vindruvor] Vad heter sedan 2009 den vindruva som tidigare kallades prosecco? → Glera
+* matd-0097 [Vindruvor] Vilken grön druva är Tysklands mest spridda? → Riesling
+* matd-0100 [Vindruvor] Vilken romersk gud har enligt namnets betydelse lånat sitt blod åt druvan sangiovese? → Jupiter
+* matd-0102 [Vindruvor] Vilket väderfenomen tros den italienska druvan nebbiolo vara uppkallad efter? → Dimma
+* matd-0141 [Vinets fiender] Vilken skadeinsekt från USA förstörde större delen av Europas vinodlingar på 1800-talet? → Vinlusen
 var-0086 [Vinkällaren] Vilken stad har gett namn åt portvinet? → Porto
+* matc-0140 [Vinterkost] Vilket vitamin fick svenskarna förr från lingonsylt och surkål under vintern? → C-vitamin
+* matd-0072 [Vitt te] Vad ger vitt te dess vita utseende? → Silverfärgat hår på knopparna
 matb-0143 [Världens bakverk] Vad brukar spanska churros ätas tillsammans med? → En kopp varm choklad
 matb-0096 [Världens drycker] Vad görs den östeuropeiska drycken kvass traditionellt av? → Rågbröd
 matb-0097 [Världens drycker] Vad pressar man för att göra den valencianska drycken horchata de chufa? → Jordmandlar
@@ -690,15 +1181,25 @@ var-0187 [Världens kök] Vem skapade caesarsalladen på 1920-talet? → Caesar 
 var-0188 [Världens kök] Vilket lands nationalrätt är gulasch? → Ungern
 matb-0229 [Växtprotein] Från vilket land kommer tempeh ursprungligen? → Indonesien
 matb-0230 [Växtprotein] Vad är köttersättningen seitan gjord av? → Vetegluten
-matb-0214 [Wienerkonditoriet] Vad betyder den österrikiska pannkaksrätten kaiserschmarrn ungefär? → Kejserlig spis
+* matc-0207 [Wienerbröd] Efter vilken stad kallas wienerbröd i Österrike och Bayern? → Köpenhamn
+* matc-0208 [Wienerbröd] Vilken stad syftar det nordiska namnet wienerbröd på? → Wien
+* matc-0237 [Wienerbröd] Vilket danskt begrepp för mys och trivsel har wienerbrödet kommit att symbolisera? → Hygge
+matb-0214 [Wienerkonditoriet] Vad betyder rätten kaiserschmarrn ungefär? → Kejserlig spis
 matb-0215 [Wienerkonditoriet] I vilken stad skapades chokladpralinen Mozartkugel år 1881? → Salzburg
 mat-0140 [Ystning] Ur vilket organ hos kalvar utvinns traditionellt löpe till ostframställning? → Magen
 matb-0026 [Äppelsorter] I vilket land hittade odlaren Maria Ann Smith äppelsorten Granny Smith? → Australien
 matb-0196 [Äppelsorter] I vilket land hittades äppelsorten Golden Delicious på 1890-talet? → USA
 matb-0232 [Äppelsorter] På vilken dansk ö har äppelsorten Ingrid Marie sitt ursprung? → Fyn
+* matc-0080 [Ölets historia] Vilken dansk forskare beskrev 1883 ölsjästen Saccharomyces carlsbergensis? → Emil Christian Hansen
+* matd-0122 [Ölkunskap] Vilket sädesslag ingår i en weissbier utöver korn? → Vete
+* matd-0123 [Ölkunskap] I vilken tysk stad bryggs främst den mörka överjästa ölsorten altbier? → Düsseldorf
+* matd-0127 [Ölkunskap] Vilken krydda är vanlig i det tyska veteölet gose, förutom salt? → Koriander
+* matd-0128 [Ölkunskap] Vad blandas Berliner Weisse ofta med, så att ölet blir rött eller grönt? → Saft
+* matd-0129 [Ölkunskap] För transport till vilket land togs ölsorten IPA fram på 1700-talet? → Indien
 matb-0009 [Örtagården] Vad betyder rosmarinens latinska släktnamn rosmarinus? → Havets dagg
 matb-0016 [Örtagården] Vilken krydda hör till samma växtsläkte, Origanum, som oregano? → Mejram
 matb-0235 [Örtagården] Vilken ört kallas på tyska Maggikraut, eftersom den smakar som buljongkryddan Maggi? → Libbsticka
+* matd-0015 [Örtagården] Vilken ört ingår vanligtvis i fines herbes tillsammans med persilja, gräslök och dragon? → Körvel
 mata-0117 [Österrike] Från vilket land kommer den strimlade pannkakan kaiserschmarrn? → Österrike
 mata-0258 [Österrike] Efter vilken stad har wienerschnitzeln fått sitt namn? → Wien
 mata-0259 [Österrike] Vilken rätt ska fältmarskalken Radetzky enligt en teori ha tagit med till Wien 1857? → Cotoletta alla milanese

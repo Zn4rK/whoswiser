@@ -1,92 +1,130 @@
-[
- {
-  "reword": "fila-0198",
-  "because_of": "fil-0060",
-  "note": "Asks who plays the knight playing chess with Death; 'schack' gives away fil-0060's answer."
- },
- {
-  "reword": "filb-0199",
-  "because_of": "filb-0041",
-  "note": "Wording 'Bondfilmen Casino Royale' gives away the answer to filb-0041."
- },
- {
-  "reword": "filb-0207",
-  "because_of": "noj-0043",
-  "note": "Calls Toy Story the first fully computer-animated feature, giving away noj-0043's answer."
- },
- {
-  "reword": "filb-0060",
-  "because_of": "filb-0061",
-  "note": "'for The Revenant' gives away the answer to filb-0061."
- },
- {
-  "reword": "filb-0099",
-  "because_of": "filb-0071",
-  "note": "'i filmen Philadelphia' gives away the answer to filb-0071."
- },
- {
-  "reword": "filb-0225",
-  "because_of": "filb-0072",
-  "note": "Names När lammen tystnar, the answer to filb-0072."
- },
- {
-  "reword": "filb-0014",
-  "because_of": "filb-0094",
-  "note": "'titelrollen i Joker' gives away the answer to filb-0094."
- },
- {
-  "reword": "fila-0064",
-  "because_of": "fila-0134",
-  "note": "Names Det hände en natt (answer of fila-0134); fila-0134 in turn mentions 'fem'."
- },
- {
-  "reword": "fil-0052",
-  "because_of": "noj-0078",
-  "note": "'av George Lucas' gives away the answer to noj-0078."
- },
- {
-  "reword": "fil-0047",
-  "because_of": "noj-0139",
-  "note": "'Akira Kurosawas De sju samurajerna' gives away the answer to noj-0139."
- },
- {
-  "reword": "noj-0064",
-  "because_of": "noj-0029",
-  "note": "'danska filmserien Olsen-banden' gives away the answer to noj-0029."
- },
- {
-  "reword": "fila-0111",
-  "because_of": "fila-0110",
-  "note": "Names Mandomsprovet, the answer to fila-0110."
- },
- {
-  "reword": "noj-0132",
-  "because_of": "noj-0082",
-  "note": "'Guldbjörnen i Berlin' gives away the answer (Berlin) to noj-0082."
- },
- {
-  "reword": "filb-0116",
-  "because_of": "noj-0081",
-  "note": "'Guldlejonet ... i Venedig' gives away the answer to noj-0081."
- },
- {
-  "reword": "fil-0011",
-  "because_of": "noj-0016",
-  "note": "'Guldpalmen vid filmfestivalen i Cannes' gives away the answer to noj-0016."
- },
- {
-  "reword": "fila-0031",
-  "because_of": "fil-0009",
-  "note": "'vid galan 1929' gives away the answer (1929) to fil-0009."
- },
- {
-  "reword": "filb-0201",
-  "because_of": "fil-0085",
-  "note": "'följde Dogma 95-manifestet' gives away the answer to fil-0085."
- },
- {
-  "reword": "filb-0078",
-  "because_of": "fil-0054",
-  "note": "Names Schindler's List, the answer to fil-0054."
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "filc-0186",
+   "because_of": "noj-0064",
+   "note": "Texten nämner Egon Olsen och Olsen-banden"
+  },
+  {
+   "reword": "filc-0063",
+   "because_of": "noj-0064",
+   "note": "Texten nämner Egon Olsen som ledare för Olsen-banden"
+  },
+  {
+   "reword": "filc-0218",
+   "because_of": "noj-0064",
+   "note": "Texten nämner Egon Olsen i Olsen-banden"
+  },
+  {
+   "reword": "filc-0020",
+   "because_of": "noj-0030",
+   "note": "Texten ger smeknamnet Sickan för Charles-Ingvar Jönsson"
+  },
+  {
+   "reword": "filc-0200",
+   "because_of": "noj-0030",
+   "note": "Texten ger smeknamnet Sickan i Jönssonligan"
+  },
+  {
+   "reword": "filc-0031",
+   "because_of": "noj-0082",
+   "note": "Texten säger att Guldbjörnen delas ut i Berlin"
+  },
+  {
+   "reword": "filc-0111",
+   "because_of": "noj-0082",
+   "note": "Texten säger Guldbjörnen i Berlin"
+  },
+  {
+   "reword": "filc-0141",
+   "because_of": "noj-0081",
+   "note": "Texten säger Guldlejonet i Venedig"
+  },
+  {
+   "reword": "filc-0231",
+   "because_of": "noj-0081",
+   "note": "Texten säger att Guldlejonet har delats ut i Venedig"
+  },
+  {
+   "reword": "filc-0054",
+   "because_of": "noj-0122",
+   "note": "Texten ger året 1895 för första betalande visningen"
+  },
+  {
+   "reword": "filc-0110",
+   "because_of": "filc-0026",
+   "note": "Texten säger att Bronshästen delas ut i Stockholm"
+  },
+  {
+   "reword": "filc-0027",
+   "because_of": "fil-0083",
+   "note": "Texten nämner Göteborg Film Festival"
+  },
+  {
+   "reword": "filc-0157",
+   "because_of": "noj-0083",
+   "note": "Texten säger att första Guldbaggegalan var 1964"
+  },
+  {
+   "reword": "filc-0171",
+   "because_of": "noj-0059",
+   "note": "Texten säger Lasse Hallströms Mitt liv som hund"
+  },
+  {
+   "reword": "filc-0172",
+   "because_of": "fila-0155",
+   "note": "Texten säger Anita Ekberg i Det ljuva livet"
+  },
+  {
+   "reword": "filc-0176",
+   "because_of": "fila-0207",
+   "note": "Texten avslöjar att Ingrid Bergman fick tre Oscar"
+  },
+  {
+   "reword": "filc-0201",
+   "because_of": "fil-0002",
+   "note": "Texten säger Eisensteins Pansarkryssaren Potemkin"
+  },
+  {
+   "reword": "filc-0205",
+   "because_of": "fila-0153",
+   "note": "Texten säger Roberto Rossellinis Rom – öppen stad"
+  },
+  {
+   "reword": "filc-0059",
+   "because_of": "fil-0086",
+   "note": "Texten kopplar Dancer in the Dark till Cannes 2000"
+  },
+  {
+   "reword": "filc-0224",
+   "because_of": "filc-0112",
+   "note": "Texten säger Gong Li i en Zhang Yimou-film"
+  },
+  {
+   "reword": "fil-0073",
+   "because_of": "filc-0173",
+   "note": "Texten kopplar Lasse Åberg till Sällskapsresan"
+  },
+  {
+   "reword": "fild-0144",
+   "because_of": "filc-0178",
+   "note": "Tokyo och Ghibli avslöjar att studion är japansk"
+  },
+  {
+   "reword": "fild-0119",
+   "because_of": "filb-0208",
+   "note": "Texten säger Pixarfilmen Upp från 2009"
+  },
+  {
+   "reword": "fild-0167",
+   "because_of": "filb-0235",
+   "note": "Texten säger Jedins återkomst från 1983"
+  },
+  {
+   "reword": "fild-0169",
+   "because_of": "fil-0051",
+   "note": "Texten säger Rymdimperiet slår tillbaka från 1980"
+  }
+ ]
+}

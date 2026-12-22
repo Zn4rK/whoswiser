@@ -1,290 +1,242 @@
 [
  {
-  "id": "vrl-0110",
-  "question": "Vilken poet var far till en berömd kvinnlig matematiker?"
+  "id": "spoc-0183",
+  "question": "Vid vilka olympiska spel vann Sonja Henie guld?"
  },
  {
-  "id": "tekb-0142",
-  "question": "Vilka två personer grundade Wikipedia?"
+  "id": "spod-0226",
+  "question": "Vad symboliserar de olympiska ringarna?"
  },
  {
-  "id": "tekb-0130",
-  "question": "Vilket djur föreställer den kända maskoten Tux?"
+  "id": "spoc-0213",
+  "question": "Vilken svensk vann Vezina Trophy säsongen 2011–12?"
  },
  {
-  "id": "tekb-0053",
-  "question": "Vad hette det operativsystem som Microsoft köpte och gjorde om till sitt eget?"
- },
- {
-  "id": "teka-0223",
-  "question": "Var sitter ögat på en symaskinsnål?"
- },
- {
-  "id": "teka-0068",
-  "question": "Vem fick patent på den torra kopieringstekniken som de första kopiatorerna byggde på?"
- },
- {
-  "id": "tekb-0216",
-  "question": "Vilken digital mobilstandard gjorde sms möjligt?"
- },
- {
-  "id": "teka-0180",
-  "question": "Vad fick Alfred Nobel svenskt patent på 1864?"
- },
- {
-  "id": "teka-0139",
-  "question": "Vilket av dessa verktyg uppfanns av en svensk år 1888?"
- },
- {
-  "id": "var-0028",
-  "question": "Vilken av dessa uppfinningar gjordes av en svensk nobelpristagare i fysik?"
- },
- {
-  "id": "tekb-0152",
+  "id": "spob-0229",
   "question": null
  },
  {
-  "id": "teka-0169",
-  "question": "Hur många patent tog den amerikanske glödlampsuppfinnaren i USA under sin livstid?"
+  "id": "spoc-0016",
+  "question": "Vilket land förlorade med 4–0 mot Sverige i fotbolls-VM 1994?"
  },
  {
-  "id": "vet-0131",
-  "question": "Vilken apparat, en föregångare till grammofonen, uppfann den amerikanske glödlampsuppfinnaren?"
- },
- {
-  "id": "teka-0116",
-  "question": "Vilken amerikansk statsman lät göra de första bifokala glasögonen?"
- },
- {
-  "id": "tekb-0145",
-  "question": "Vad kallas den teoretiska beräkningsmodell från 1936 som består av ett band och ett läs- och skrivhuvud?"
- },
- {
-  "id": "tekb-0176",
-  "question": "Vilket år tog man på Newfoundland emot de första radiosignalerna över Atlanten?"
- },
- {
-  "id": "teka-0062",
-  "question": "Hur många rader per blad har den första stora tryckta bibeln i Europa?"
- },
- {
-  "id": "teka-0247",
-  "question": "I vilken stad grundade en svensk fotograf och köpman ett kameraföretag år 1948?"
- },
- {
-  "id": "teka-0088",
-  "question": "Vem upptäckte av misstag år 1938 det non-stick-ämne som används i stekpannor?"
- },
- {
-  "id": "teka-0133",
-  "question": "Ungefär vilken temperatur når innehållet i en modern kastrull för hemmabruk med tätslutande lock och ventil?"
- },
- {
-  "id": "teka-0009",
-  "question": "Från vilket århundrade finns de första säkra beläggen för ett tidmätande instrument med sand som rinner mellan två glaskolvar?"
- },
- {
-  "id": "teka-0214",
-  "question": "Vad har de flesta passagerarlyftar i höghus för att motorn inte ska behöva lyfta så tungt?"
- },
- {
-  "id": "tvsa-0065",
-  "question": "Vem spelar Walter White i Breaking Bad?"
- },
- {
-  "id": "tvsa-0250",
-  "question": "Vilken drog börjar Walter White tillverka i Breaking Bad?"
- },
- {
-  "id": "tvsa-0011",
-  "question": "Vad heter mannen som arbetar på kaféet i Vänner?"
- },
- {
-  "id": "tvsa-0157",
-  "question": "Vilken ras av cyborg-mutanter utkämpade Tidskriget i Doctor Who?"
- },
- {
-  "id": "fil-0143",
-  "question": "Vem är svensk berättarröst i Kalle Anka och hans vänner önskar god jul?"
- },
- {
-  "id": "tvsb-0060",
-  "question": "Vilken amerikansk affärsman grundade tillsammans med Reese Schonfeld en välkänd nyhetskanal?"
- },
- {
-  "id": "tvsb-0199",
-  "question": "Vem av dessa var domare i första säsongen av den svenska matlagningstävlingen för amatörkockar 2011?"
- },
- {
-  "id": "tvsa-0049",
-  "question": "Vad heter butlern i den klassiska tv-serien om en makaber och excentrisk familj?"
- },
- {
-  "id": "tvsa-0201",
-  "question": "Vem spelar Logan Roy i HBO-serien Succession?"
- },
- {
-  "id": "tvsb-0176",
+  "id": "spoc-0128",
   "question": null
  },
  {
-  "id": "tvsb-0084",
-  "question": "Vilken sång sjungs i slutscenen av Kalle Anka och hans vänner önskar God Jul?"
+  "id": "spod-0104",
+  "question": "Vad är Karsten Solheim känd för att ha designat?"
  },
  {
-  "id": "tvsb-0074",
-  "question": "Vilken statsminister berättade värmlandshistorier i ett känt svenskt pratprogram i tv?"
- },
- {
-  "id": "varb-0250",
-  "question": "Vilket år grundades Unicef?"
- },
- {
-  "id": "varb-0091",
-  "question": "I vilken stad har FN:s organisation för utbildning, vetenskap och kultur sitt säte?"
- },
- {
-  "id": "sam-0011",
-  "question": "I vilken stad har FN:s hälsoorgan sitt huvudkontor?"
- },
- {
-  "id": "varb-0246",
-  "question": "I vilken stad har FN:s flyktingorgan UNHCR sitt säte?"
- },
- {
-  "id": "sam-0024",
-  "question": "Vilket emblem antogs 2006 som ett neutralt alternativ till de äldre emblemen?"
- },
- {
-  "id": "vara-0078",
-  "question": "Vilket djur red Jesus på vid intåget i Jerusalem?"
- },
- {
-  "id": "vara-0081",
-  "question": "Vad tecknar prästen på deltagarnas pannor vid en särskild mässa en onsdag i slutet av vintern?"
- },
- {
-  "id": "vara-0003",
-  "question": "Vilket varuhus lät 1939 skapa sagan om jultomtens mest kända ren?"
- },
- {
-  "id": "vara-0008",
-  "question": "Från vilket land anländer den nederländska motsvarigheten till jultomten med ångbåt varje november?"
- },
- {
-  "id": "vara-0211",
-  "question": "Vilken kappsegling startar i Australien på annandag jul?"
- },
- {
-  "id": "vara-0055",
-  "question": "Vilken siffra bör helst ingå i nyårspengen som kinesiska barn får?"
- },
- {
-  "id": "vara-0051",
-  "question": "Vilken sång förknippas starkt med det skotska nyårsfirandet?"
- },
- {
-  "id": "vara-0154",
-  "question": "Vilken leksak hör traditionellt till en judisk vinterhögtid?"
- },
- {
-  "id": "vara-0152",
-  "question": "Vad doppar man äpple i under det judiska nyåret?"
- },
- {
-  "id": "vara-0138",
-  "question": "Vilken högtid avslutar den muslimska fastemånaden?"
- },
- {
-  "id": "vrl-0084",
-  "question": "Vad kallas den pilgrimsfärd som varje frisk vuxen muslim som har råd bör göra?"
- },
- {
-  "id": "vara-0173",
-  "question": "I vilken stad sägs namnet på dagen efter thanksgiving ha uppstått, på grund av trafiken?"
- },
- {
-  "id": "vara-0085",
-  "question": "Vilket år återuppstod karnevalen i den italienska lagunstaden efter nästan två sekler?"
- },
- {
-  "id": "vara-0125",
-  "question": "Vad dricker många finländare traditionellt på valborgsmässoafton?"
- },
- {
-  "id": "vara-0045",
-  "question": "Vilket år fick alla helgons dag i Sverige sin nuvarande placering i kalendern?"
- },
- {
-  "id": "varb-0070",
-  "question": "I vilket europeiskt land skiljer sig varningsmärkena från de flesta andra länders?"
- },
- {
-  "id": "varb-0129",
-  "question": "Vilket nödnummer hade Sverige innan det nuvarande infördes 1996?"
- },
- {
-  "id": "varb-0147",
-  "question": "Hur många ledamöter har förbundsrådet, regeringen i Bern?"
- },
- {
-  "id": "varb-0178",
-  "question": "Vilken byggnad i Genève, tidigare högkvarter för FN:s föregångare, tog FN över 1946?"
- },
- {
-  "id": "veta-0075",
-  "question": "Vilken fysiker förutsade år 1928 existensen av antimateria?"
- },
- {
-  "id": "veta-0108",
-  "question": "I vilket naturfenomen förekommer materiens fjärde aggregationstillstånd naturligt på jorden?"
- },
- {
-  "id": "veta-0008",
-  "question": "Hur många klassiska enkla maskiner brukar man räkna?"
- },
- {
-  "id": "veta-0250",
-  "question": "Minst hur långt bort måste en reflekterande yta vara för att man ska uppfatta ljudets återkastning som ett separat ljud?"
- },
- {
-  "id": "vetb-0154",
-  "question": "Vad kallas olika former av samma grundämne, som diamant och grafit?"
- },
- {
-  "id": "vetb-0119",
-  "question": "Vem räknas tillsammans med Oskar Morgenstern som författare till Theory of Games and Economic Behavior?"
- },
- {
-  "id": "vetb-0252",
-  "question": "Vad kallas ämnet, oftast en vätska, i vilket andra ämnen kan lösas?"
- },
- {
-  "id": "veta-0154",
-  "question": "Vem introducerade år 1865 ett nytt begrepp inom termodynamiken som beskriver oordning?"
- },
- {
-  "id": "vetb-0183",
+  "id": "sprc-0129",
   "question": null
  },
  {
-  "id": "veta-0022",
-  "question": "Vilken grekisk bokstav används ofta som beteckning för materiens täthet?"
+  "id": "sprc-0046",
+  "question": "Vilken stilfigur bygger på att ord utelämnas för att de förstås ändå?"
  },
  {
-  "id": "veta-0216",
+  "id": "sprc-0056",
+  "question": "SKIP"
+ },
+ {
+  "id": "sprc-0108",
+  "question": "SKIP"
+ },
+ {
+  "id": "sprc-0093",
   "question": null
  },
  {
-  "id": "vetb-0199",
-  "question": "Vilken svensk kemist upptäckte grundämnet tulium?"
+  "id": "sprc-0086",
+  "question": "I vilken kromosom finns åtta långa så kallade palindromer?"
  },
  {
-  "id": "vetb-0141",
-  "question": "Vem fick det allra första Nobelpriset i kemi?"
+  "id": "sprc-0177",
+  "question": "SKIP"
  },
  {
-  "id": "vet-0102",
-  "question": "Vem fick det allra första Nobelpriset i fysik?"
+  "id": "tekc-0056",
+  "question": "Vad brukar falla ner i änden av en smältsäkring av porslin när den har löst ut?"
+ },
+ {
+  "id": "tekc-0067",
+  "question": "Från vilket land kom glödlampsföretaget Tungsram?"
+ },
+ {
+  "id": "tekc-0124",
+  "question": "Vilka bakterier vill man förhindra genom att hålla husets varmvatten på omkring 60 grader?"
+ },
+ {
+  "id": "tekc-0015",
+  "question": "Hur många seriekopplade celler finns i ett blybatteri på 12 volt?"
+ },
+ {
+  "id": "tekc-0010",
+  "question": null
+ },
+ {
+  "id": "tekc-0221",
+  "question": "Vad kan regnvattnet från taket ledas ned längs, i stället för ett stuprör?"
+ },
+ {
+  "id": "tekd-0213",
+  "question": "SKIP"
+ },
+ {
+  "id": "tekd-0058",
+  "question": "Vilket ämne suger upp nitroglycerinet i den ursprungliga dynamiten?"
+ },
+ {
+  "id": "tekd-0103",
+  "question": "Vad heter filosofen John Searles tankeexperiment från 1980 som ifrågasätter att datorer kan tänka?"
+ },
+ {
+  "id": "tvsd-0242",
+  "question": "Vad heter Ture Knyckertz lillasyster i SVT:s julkalender 2021?"
+ },
+ {
+  "id": "tvsc-0136",
+  "question": "Vem spelar popstjärnan Hannah Montana i tv-serien med samma namn?"
+ },
+ {
+  "id": "tvsd-0113",
+  "question": "Vad heter skurken som ställer till det för invånarna i LazyTown?"
+ },
+ {
+  "id": "tvsd-0219",
+  "question": "Vilken entreprenör och idrottsman skapade barnprogrammet LazyTown?"
+ },
+ {
+  "id": "tvsb-0030",
+  "question": "Under vilket namn sänds Strictly Come Dancing i USA?"
+ },
+ {
+  "id": "tvsd-0245",
+  "question": "Vad betyder namnet på tv-programmet Ođđasat?"
+ },
+ {
+  "id": "tvsd-0224",
+  "question": "Vilket år började kanalen som i dag heter SVT Barn att sända?"
+ },
+ {
+  "id": "tvsd-0234",
+  "question": "Vad hette inslaget om avföring i Myror i brallan?"
+ },
+ {
+  "id": "tvsc-0110",
+  "question": "Vem spelade Alexis i Dynastin (Dynasty)?"
+ },
+ {
+  "id": "tvsc-0206",
+  "question": "Vem spelade den allra första Doktorn i tv-serien Doctor Who?"
+ },
+ {
+  "id": "tvsc-0194",
+  "question": "Vilket instrument spelar Phoebe Buffay i Vänner?"
+ },
+ {
+  "id": "tvsc-0052",
+  "question": "Vem spelar Don Draper i Mad Men?"
+ },
+ {
+  "id": "tvsc-0205",
+  "question": "Vem spelar Laura Palmer i Twin Peaks?"
+ },
+ {
+  "id": "tvsc-0054",
+  "question": null
+ },
+ {
+  "id": "tvsc-0126",
+  "question": "Vem spelade J.R. Ewing i Dallas?"
+ },
+ {
+  "id": "vard-0114",
+  "question": "SKIP"
+ },
+ {
+  "id": "varc-0219",
+  "question": "Vad symboliserar en bindi, bland annat?"
+ },
+ {
+  "id": "varc-0178",
+  "question": "SKIP"
+ },
+ {
+  "id": "vard-0085",
+  "question": null
+ },
+ {
+  "id": "vard-0007",
+  "question": "Vilken stad föll både den 13 april 1204 och år 1453?"
+ },
+ {
+  "id": "vard-0083",
+  "question": null
+ },
+ {
+  "id": "vard-0042",
+  "question": "Vilken svensk film gav nytt liv åt skrocket om bokstäver på brunnslock?"
+ },
+ {
+  "id": "vard-0050",
+  "question": "Vilket flygbolag ändrade 2007 sin logotyp efter klagomål på antalet punkter i den?"
+ },
+ {
+  "id": "vard-0061",
+  "question": "SKIP"
+ },
+ {
+  "id": "vard-0081",
+  "question": null
+ },
+ {
+  "id": "vard-0220",
+  "question": "Vad skulle en brittisk man enligt traditionen ge en kvinna vars frieri han avböjde?"
+ },
+ {
+  "id": "vard-0239",
+  "question": "Vad kallas svensexor i Finland, efter ett tyskt ord?"
+ },
+ {
+  "id": "vetc-0102",
+  "question": "Vem fick det allra första Nobelpriset i fysiologi eller medicin?"
+ },
+ {
+  "id": "vetc-0206",
+  "question": "I vilken byggnad delades de allra första Nobelprisen ut?"
+ },
+ {
+  "id": "vetb-0140",
+  "question": "Vad trodde man förr att de vises sten kunde förvandla oädla metaller till?"
+ },
+ {
+  "id": "vetd-0058",
+  "question": "Vad kallas processen där mikroorganismer bryter ned matavfall så att biogas bildas?"
+ },
+ {
+  "id": "vetd-0191",
+  "question": "Vad kallas doften som känns när det regnar på torr mark?"
+ },
+ {
+  "id": "vetd-0192",
+  "question": "Vad betyder ichor i grekisk mytologi?"
+ },
+ {
+  "id": "vetd-0052",
+  "question": "Vad kallas temperaturen där luftens vattenånga börjar bilda droppar på kalla ytor?"
+ },
+ {
+  "id": "vetd-0010",
+  "question": null
+ },
+ {
+  "id": "vetd-0004",
+  "question": "SKIP"
+ },
+ {
+  "id": "vetd-0108",
+  "question": null
  }
 ]

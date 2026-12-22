@@ -1,0 +1,250 @@
+sprd-0001 [Påhittade språk] Vad står de fem uddarna i esperantorörelsens gröna stjärna för? | 0) Fem världsdelar / 1) Fem vokaler / 2) Fem grundregler / 3) Fem grundarländer
+sprd-0002 [Påhittade språk] I vilken fransk stad hölls esperantos första världskongress år 1905? | 0) Lyon / 1) Marseille / 2) Bordeaux / 3) Boulogne-sur-Mer
+sprd-0003 [Påhittade språk] Vad betyder namnet på det konstgjorda språket volapük? | 0) Fredsspråket / 1) Världsspråket / 2) Folkspråket / 3) Framtidsspråket
+sprd-0004 [Påhittade språk] Vilket konstgjort språk är en reformerad variant av esperanto, framlagd 1908? | 0) Volapük / 1) Interlingua / 2) Ido / 3) Lojban
+sprd-0005 [Språkuppfinnare] Vilken dansk språkforskare skapade planspråket novial 1928? | 0) Rasmus Rask / 1) Otto Jespersen / 2) Louis Hjelmslev / 3) Vilhelm Thomsen
+sprd-0006 [Språkuppfinnare] Vad bygger det franska planspråket solresol från 1800-talet sina ord på? | 0) Morsetecken / 1) Latinska rötter / 2) Kinesiska tecken / 3) Musiknoter
+sprd-0007 [Filmspråk] Vem skapade språket na'vi till James Camerons film Avatar? | 0) Paul Frommer / 1) Marc Okrand / 2) David J. Peterson / 3) Sonja Lang
+sprd-0008 [Filmspråk] Vilket Shakespearedrama har getts ut i sin helhet på klingonska? | 0) Macbeth / 1) Kung Lear / 2) Hamlet / 3) Othello
+sprd-0009 [Tolkiens språk] Efter vilket verkligt språk modellerade Tolkien alvspråket sindarin? | 0) Walesiska / 1) Finska / 2) Isländska / 3) Iriska
+sprd-0010 [I bokhyllan] I vilken roman talas det förenklade språket nyspråk, på engelska Newspeak? | 0) Du sköna nya värld / 1) Fahrenheit 451 / 2) 1984 / 3) Djurfarmen
+sprd-0011 [Påhittade språk] Hur många ord hade det minimalistiska konstruerade språket toki pona ursprungligen? | 0) 40 / 1) 120 / 2) 500 / 3) 2 000
+sprd-0012 [På engelska] Hur många grundord har förenklingen Basic English, som C.K. Ogden utarbetade på 1920-talet? | 0) 300 / 1) 2 500 / 2) 5 000 / 3) 850
+sprd-0013 [Språkuppfinnare] Vilken medeltida kvinna skapade det påhittade språket Lingua ignota? | 0) Hildegard av Bingen / 1) Heliga Birgitta / 2) Katarina av Siena / 3) Christine de Pizan
+sprd-0014 [Språkuppfinnare] Vilken språkgrupp har gett planspråket interlingua största delen av dess ordförråd? | 0) Slaviska språk / 1) Romanska språk / 2) Baltiska språk / 3) Keltiska språk
+sprd-0015 [Teckenspråk] Vilket år erkände Sveriges riksdag teckenspråk som dövas modersmål? | 0) 1955 / 1) 1968 / 2) 1999 / 3) 1981
+sprd-0016 [Teckenspråk] Vem skapade det svenska handalfabetet år 1808? | 0) Per Henrik Ling / 1) Carl Ulrik Broocman / 2) Pär Aron Borg / 3) Esaias Tegnér
+sprd-0017 [Teckenspråk] Vilket land i södra Europa har nästan samma handalfabet som Sverige, sedan en svensk dövlärare grundade en skola där på 1820-talet? | 0) Spanien / 1) Italien / 2) Portugal / 3) Grekland
+sprd-0018 [Dövas historia] I vilken stad beslutade en internationell kongress för dövlärare 1880 att teckenspråk skulle bort ur undervisningen? | 0) Paris / 1) Milano / 2) Wien / 3) London
+sprd-0019 [Dövas historia] I vilken stad ligger Gallaudet University, vars undervisning främst riktar sig till döva och hörselskadade? | 0) Boston / 1) New York / 2) Chicago / 3) Washington D.C.
+sprd-0020 [Teckenspråk] Vilket teckenspråk har amerikanskt teckenspråk, ASL, störst likheter med? | 0) Franskt teckenspråk / 1) Brittiskt teckenspråk / 2) Tyskt teckenspråk / 3) Spanskt teckenspråk
+sprd-0021 [Teckenspråk] Vilket teckenspråk är nära besläktat med brittiskt teckenspråk, BSL? | 0) Amerikanskt teckenspråk / 1) Franskt teckenspråk / 2) Australiskt teckenspråk / 3) Svenskt teckenspråk
+sprd-0022 [Dövas historia] I vilket land utvecklade döva skolbarn själva ett helt nytt teckenspråk under 1970- och 1980-talen? | 0) Guatemala / 1) Nicaragua / 2) Kuba / 3) Honduras
+sprd-0023 [Teckenspråk] Vilket teckenspråk bygger isländskt teckenspråk på? | 0) Danskt teckenspråk / 1) Norskt teckenspråk / 2) Svenskt teckenspråk / 3) Brittiskt teckenspråk
+sprd-0024 [Kända ordböcker] Vem gav 1755 ut A Dictionary of the English Language, Englands främsta ordbok i över ett sekel? | 0) Noah Webster / 1) James Boswell / 2) Jonathan Swift / 3) Samuel Johnson
+sprd-0025 [Kända ordböcker] Vems ordbok från 1828 kom att standardisera amerikansk engelska? | 0) Samuel Johnson / 1) Benjamin Franklin / 2) Daniel Webster / 3) Noah Webster
+sprd-0026 [Kända ordböcker] Vad skiljer Oxford English Dictionarys stavning från den vanligaste brittiska? | 0) Ändelsen -our i stället för -or / 1) Ändelsen -re i stället för -er / 2) Suffixet -ize i stället för -ise / 3) Dubbelt l i travelled
+sprd-0027 [Kända ordböcker] Vilket yrke hade William C. Minor, en av de största bidragsgivarna till Oxford English Dictionary? | 0) Präst / 1) Militärläkare / 2) Sjökapten / 3) Bibliotekarie
+sprd-0028 [Kända ordböcker] Vilket språk handlar ordboken Duden om? | 0) Tyska / 1) Nederländska / 2) Danska / 3) Polska
+sprd-0029 [Språkakademier] Vad kallas ledamöterna i Franska akademien? | 0) De vise / 1) De lärda / 2) De odödliga / 3) De utvalda
+sprd-0030 [Språkakademier] Vilken kardinal stiftade Franska akademien år 1635? | 0) Richelieu / 1) Mazarin / 2) Fleury / 3) Dubois
+sprd-0031 [Språkakademier] Vilken institution var förebild när Spaniens språkakademi Real Academia Española grundades 1713? | 0) Royal Society / 1) Svenska Akademien / 2) Preussiska vetenskapsakademien / 3) Franska akademien
+sprd-0032 [Kända ordböcker] Vilket år blev Svenska Akademiens ordbok, SAOB, färdig, sedan första häftet kommit 1893? | 0) 1974 / 1) 2023 / 2) 1999 / 3) 2012
+sprd-0033 [Kända ordböcker] Vilket år kom Svenska Akademiens grammatik ut, fast den planerats redan när akademien grundades 1786? | 0) 1886 / 1) 1936 / 2) 1974 / 3) 1999
+sprd-0034 [Kända ordböcker] Till hur många fastställde den kinesiska Kangxi-ordboken antalet radikaler, teckendelarna som tecknen sorteras efter? | 0) 26 / 1) 88 / 2) 214 / 3) 540
+sprd-0035 [Norska] Vilken språkforskare skapade landsmålet, det skriftspråk som i dag kallas nynorska? | 0) Knud Knudsen / 1) Ivar Aasen / 2) Henrik Wergeland / 3) Bjørnstjerne Bjørnson
+sprd-0036 [På nätet] Vilken sorts uttryck samlar webbuppslagsverket Urban Dictionary? | 0) Slanguttryck / 1) Ordspråk / 2) Fackuttryck / 3) Citat
+sprd-0037 [Språk på eget språk] Vilket språk heter magyar på det egna språket? | 0) Rumänska / 1) Bulgariska / 2) Ungerska / 3) Slovakiska
+sprd-0038 [Språk på eget språk] Vilket språk kallas euskara av sina talare? | 0) Katalanska / 1) Galiciska / 2) Bretonska / 3) Baskiska
+sprd-0039 [Språkfamiljer] Vilket språk hör, liksom finskan, till den östersjöfinska språkgruppen? | 0) Estniska / 1) Lettiska / 2) Litauiska / 3) Ungerska
+sprd-0040 [Språkfamiljer] Vilket centralasiatiskt språk räknas ofta som en varietet av persiska? | 0) Uzbekiska / 1) Tadzjikiska / 2) Kazakiska / 3) Turkmeniska
+sprd-0041 [Forntida språk] Vilket språk är en sen form av fornegyptiskan? | 0) Arameiska / 1) Feniciska / 2) Koptiska / 3) Nubiska
+sprd-0042 [Språkfamiljer] Vilket av dessa språk är ett indoeuropeiskt språk? | 0) Arabiska / 1) Persiska / 2) Turkiska / 3) Hebreiska
+sprd-0043 [Språkfamiljer] Till vilken språkfamilj hör georgiskan? | 0) Indoeuropeiska språk / 1) Turkspråk / 2) Semitiska språk / 3) Kartvelska språk
+sprd-0044 [Skrift i Asien] Hur många tecken består det koreanska alfabetet hangul av? | 0) 24 / 1) 16 / 2) 33 / 3) 46
+sprd-0045 [Gåtfull skrift] Vilket språk visade sig den mykenska skriften Linear B återge när den dechiffrerades 1952? | 0) Grekiska / 1) Feniciska / 2) Egyptiska / 3) Etruskiska
+sprd-0046 [Gåtfull skrift] Vilket yrke hade Michael Ventris, som löste gåtan med skriften Linear B? | 0) Arkeolog / 1) Arkitekt / 2) Kryptolog / 3) Präst
+sprd-0047 [Gåtfull skrift] Vilken svensk diplomat tolkade 1802 alla egennamn i Rosettestenens demotiska text? | 0) Carl Peter Thunberg / 1) Jacob Berzelius / 2) Johan David Åkerblad / 3) Johan Gabriel Oxenstierna
+sprd-0048 [Gåtfull skrift] Var användes det förmodade skriftsystemet rongorongo? | 0) Hawaii / 1) Madagaskar / 2) Kreta / 3) Påskön
+sprd-0049 [Gåtfull skrift] Under vilket århundrade skrevs det gåtfulla Voynichmanuskriptet, på ett okänt språk eller chiffer? | 0) 900-talet / 1) 1200-talet / 2) 1400-talet / 3) 1700-talet
+sprd-0050 [Skriftsystem] Vad kallas ett skriftsystem som huvudsakligen bara skriver ut konsonanterna? | 0) Abugida / 1) Abjad / 2) Syllabarium / 3) Logografi
+sprd-0051 [Skriftsystem] Vilket djur syftar ordet bustrofedon på, om skrift där varannan rad går åt motsatt håll? | 0) Oxe / 1) Orm / 2) Häst / 3) Get
+sprd-0052 [Forntida skrift] På vad skrevs kilskrift oftast? | 0) Papyrus / 1) Pergament / 2) Bambustickor / 3) Lertavlor
+sprd-0053 [Snabbskrift] Vilken engelsman publicerade 1837 ett stenografisystem som spreds över hela den engelskspråkiga världen? | 0) John Robert Gregg / 1) Isaac Pitman / 2) Samuel Pepys / 3) Charles Dickens
+sprd-0054 [Skrift i Afrika] Vilket berberfolk har bevarat den gamla alfabetiska skriften tifinagh? | 0) Beduinerna / 1) Massajerna / 2) Fulanierna / 3) Tuaregerna
+sprd-0055 [Skrift i Afrika] Vilket språk skrivs med den etiopiska skriften ge'ez? | 0) Amhariska / 1) Swahili / 2) Somaliska / 3) Arabiska
+sprd-0056 [Skrift i Asien] Vilken japansk skrift kallades förr ”kvinnohand”, eftersom den användes i många kvinnors litterära verk? | 0) Katakana / 1) Kanji / 2) Hiragana / 3) Romaji
+sprd-0057 [Kinesiska tecken] Vilka två områden har behållit de traditionella kinesiska tecknen trots att de inlemmats i Folkrepubliken Kina? | 0) Tibet och Xinjiang / 1) Hongkong och Macao / 2) Hainan och Guangdong / 3) Shanghai och Tianjin
+sprd-0058 [Kilskriftens gåta] Vilken brittisk officer var först med att översätta fornpersisk kilskrift, med hjälp av Behistuninskriften? | 0) Howard Carter / 1) Arthur Evans / 2) Austen Henry Layard / 3) Henry Rawlinson
+sprd-0059 [Språkfamiljer] Till vilken språkfamilj hör maori, språket hos Nya Zeelands ursprungsbefolkning? | 0) Papuanska språk / 1) Australiska språk / 2) Austronesiska språk / 3) Sinotibetanska språk
+sprd-0060 [Språk på eget språk] Vilket språk heter kalaallisut på det egna språket? | 0) Grönländska / 1) Samiska / 2) Färöiska / 3) Inuktitut
+sprd-0061 [Skriftsystem] Vilken skrift använder många inuitspråk i Kanada, till skillnad från grönländskan? | 0) Kyrilliska alfabetet / 1) Inuitisk stavelseskrift / 2) Cherokesisk stavelseskrift / 3) Ogam
+sprd-0062 [Språkfamiljer] Vilket språk är ett av thailändskans närmaste släktspråk? | 0) Laotiska / 1) Vietnamesiska / 2) Khmer / 3) Burmesiska
+sprd-0063 [Språkfamiljer] Vilket språk har överlägset flest talare i den austroasiatiska språkfamiljen? | 0) Khmer / 1) Thai / 2) Burmesiska / 3) Vietnamesiska
+sprd-0064 [Folk och språk] Vad betyder ordet ainu på ainufolkets eget språk? | 0) Björn / 1) Norr / 2) Människa / 3) Havet
+sprd-0065 [Språk i Afrika] Vilket västafrikanskt språk, med flest talare i Nigeria, räknas till tchadspråken? | 0) Hausa / 1) Yoruba / 2) Igbo / 3) Wolof
+sprd-0066 [Språk i Europa] Vilket språk är enligt Irlands konstitution landets första officiella språk? | 0) Engelska / 1) Skotsk gaeliska / 2) Lågskotska / 3) Iriska
+sprd-0067 [Språk i Europa] Vilket språk blev 1984 officiellt språk i Luxemburg, jämte tyska och franska? | 0) Nederländska / 1) Luxemburgiska / 2) Vallonska / 3) Rätoromanska
+sprd-0068 [Judiska språk] Vilket språk talas traditionellt av sefardiska judar? | 0) Jiddisch / 1) Arameiska / 2) Ladino / 3) Amhariska
+sprd-0069 [Språk i Europa] Vilket västslaviskt minoritetsspråk talas i Lausitz i östligaste Tyskland? | 0) Kasjubiska / 1) Sorbiska / 2) Slovakiska / 3) Sloveniska
+sprd-0070 [På isländska] Vad betyder det isländska ordet för teater, leikhús, ordagrant? | 0) Ljushus / 1) Folkhus / 2) Spelhus / 3) Sånghus
+sprd-0071 [Språkforskare] Vilken dansk språkforskare formulerade tidigt den ljudlag som senare kom att kallas Grimms lag? | 0) Karl Verner / 1) Otto Jespersen / 2) Vilhelm Thomsen / 3) Rasmus Rask
+sprd-0072 [Språknamn] Vad betyder det turkiska ord som gett språket urdu dess namn? | 0) Läger / 1) Palats / 2) Folk / 3) Flod
+sprd-0073 [På kinesiska] Vad betyder putonghua, det kinesiska namnet på standardkinesiska? | 0) Nationellt språk / 1) Gemensamt tal / 2) Kejserligt tal / 3) Norra dialekten
+sprd-0074 [På kinesiska] Kring vilken stad talas den mandarindialekt som standardkinesiskan bygger på? | 0) Shanghai / 1) Kanton / 2) Peking / 3) Nanjing
+sprd-0075 [Namn från grekiskan] Vilket kvinnonamn kommer från grekiskans ord för fred? | 0) Irene / 1) Sofia / 2) Agnes / 3) Doris
+sprd-0076 [Namn från grekiskan] Vad betyder det grekiska namn som gett oss Peter och Petrus? | 0) Fiskare / 1) Nyckel / 2) Herde / 3) Klippa
+sprd-0077 [Namn från grekiskan] Vilket djur ingår i betydelsen av det grekiska namnet Filip? | 0) Lejon / 1) Varg / 2) Örn / 3) Häst
+sprd-0078 [Namn och yrken] Vilket yrke syftar namnet Georg på i grekiskan? | 0) Bonde / 1) Smed / 2) Fiskare / 3) Soldat
+sprd-0079 [Persiska rötter] Vad betyder det persiska ord som ligger bakom namnet Margareta? | 0) Ros / 1) Stjärna / 2) Pärla / 3) Drottning
+sprd-0080 [Namn från grekiskan] Vad betyder det grekiska ord som namnet Sofia kommer från? | 0) Skönhet / 1) Vishet / 2) Kärlek / 3) Lycka
+sprd-0081 [Namn från latinet] Vad betyder det latinska ord som gett oss namnet Stella? | 0) Blomma / 1) Måne / 2) Vattenfall / 3) Stjärna
+sprd-0082 [Namn från latinet] Vad betyder det latinska namnet Viktor? | 0) Härskare / 1) Beskyddare / 2) Segrare / 3) Vägvisare
+sprd-0083 [Djuriska namn] Vilket kvinnonamn är bildat av det latinska ordet för björnhona? | 0) Ursula / 1) Paula / 2) Regina / 3) Beatrice
+sprd-0084 [Namn från latinet] Vilken titel är namnet Regina ordet för på latin? | 0) Prästinna / 1) Drottning / 2) Prinsessa / 3) Hertiginna
+sprd-0085 [Ryska namn] Vad betyder Nadezjda, det ryska namn som Nadja är en förkortad form av? | 0) Tro / 1) Hopp / 2) Kärlek / 3) Tröst
+sprd-0086 [Hellas gåvor] Vilka två grekiska ord har bildat namnet Teodor? | 0) Ljus och folk / 1) Himmel och hav / 2) Seger och man / 3) Gud och gåva
+sprd-0087 [Hellas gåvor] Vilka två grekiska ord har bildat namnet Nikolaus? | 0) Seger och folk / 1) Vinter och gåva / 2) Vän och häst / 3) Ljus och hav
+sprd-0088 [Djuriska namn] Vilket djur betyder det fornnordiska mansnamnet Ulf? | 0) Björn / 1) Uggla / 2) Varg / 3) Järv
+sprd-0089 [Djuriska namn] Vilket mansnamn betyder på forntyska stark som en björn? | 0) Bernhard / 1) Albert / 2) Rikard / 3) Ludvig
+sprd-0090 [Djuriska namn] Vilket djur betyder det hebreiska namn som Jonas är en variant av? | 0) Val / 1) Fisk / 2) Lamm / 3) Duva
+sprd-0091 [Djuriska namn] Vilken insekt betyder både det hebreiska Debora och det grekiska Melissa? | 0) Fjäril / 1) Myra / 2) Bi / 3) Trollslända
+sprd-0092 [Djuriska namn] Vilket djur betyder både Leo på latin och Singh på punjabi? | 0) Tiger / 1) Lejon / 2) Elefant / 3) Örn
+sprd-0093 [Bibliska namn] Vad betyder det arameiska ord som ligger bakom namnet Tomas? | 0) Tvivlare / 1) Tvilling / 2) Lärjunge / 3) Snickare
+sprd-0094 [Bibliska namn] Vad betyder ordet ’adâmâh, som namnet Adam härleds från? | 0) Jord / 1) Ande / 2) Början / 3) Revben
+sprd-0095 [Bibliska namn] Vilket bibliskt namn betyder ”han skrattar” på hebreiska? | 0) Daniel / 1) Samuel / 2) Josef / 3) Isak
+sprd-0096 [Bibliska namn] Vad betyder det bibliska namnet Immanuel? | 0) Guds rike / 1) Gud är min domare / 2) Gud med oss / 3) Gud är barmhärtig
+sprd-0097 [Bibliska namn] Vilken kunglig titel motsvarar betydelsen av det semitiska namnet Sara? | 0) Prinsessa / 1) Kejsarinna / 2) Änkedrottning / 3) Hovdam
+sprd-0098 [Bibliska namn] Vilket bibliskt mansnamn betyder ”den älskade”? | 0) Mikael / 1) Benjamin / 2) David / 3) Elias
+sprd-0099 [Arabiska namn] Vad betyder det arabiska namnet Muhammed? | 0) Rättvis / 1) Tålmodig / 2) Tapper / 3) Lovvärd
+sprd-0100 [Arabiska namn] Vad betyder mansnamnet Karim på arabiska? | 0) Stark / 1) Generös / 2) Förstfödd / 3) Klok
+sprd-0101 [Namn från latinet] Vad betyder namnet Aurora på latin? | 0) Norrsken / 1) Regnbåge / 2) Morgonrodnad / 3) Fullmåne
+sprd-0102 [Romerska rötter] Vad betyder den latinska ordstammen bakom namnet Felix? | 0) Snabb / 1) Trogen / 2) Modig / 3) Lycklig
+sprd-0103 [Romerska rötter] Vad betydde det latinska namnet Franciskus ursprungligen? | 0) Den fattige / 1) Fransmannen / 2) Den fromme / 3) Fågelvännen
+sprd-0104 [Romerska rötter] Vilket namn är bildat av latinets ord för skog och betyder ungefär skogsman? | 0) Sylvester / 1) Valentin / 2) Konstantin / 3) Maximilian
+sprd-0105 [Romerska rötter] Vilket namn kommer från latinets máximus, den störste? | 0) Viktor / 1) Leo / 2) Emil / 3) Maximilian
+sprd-0106 [I almanackan] Vilken romersk krigsgud har gett namn åt Martin? | 0) Mars / 1) Merkurius / 2) Vulcanus / 3) Saturnus
+sprd-0107 [I almanackan] Vad betyder namnet Paulus, som gett oss Paul, Pål och Paula? | 0) Den sände / 1) Den lille / 2) Den blinde / 3) Den vise
+sprd-0108 [Hellas gåvor] Vad betyder namnet Kristoffer på grekiska? | 0) Kristi vän / 1) Kristi soldat / 2) Kristusbärare / 3) Kristen kung
+sprd-0109 [Hellas gåvor] Vad betydde det grekiska namnet Stefanos, som gett oss Stefan? | 0) Landsflyktig / 1) Budbärare / 2) Bergsbo / 3) Bekransad
+sprd-0110 [Vad heter du?] Vilket namn syftade på den som talar ett obegripligt språk? | 0) Agata / 1) Katarina / 2) Barbara / 3) Helena
+sprd-0111 [I almanackan] Vilket träd har gett namn åt Olivia? | 0) Olivträdet / 1) Lagerträdet / 2) Körsbärsträdet / 3) Fikonträdet
+sprd-0112 [Namn och högtider] Vilken högtid syftar det latinska uttrycket bakom namnet Natalia på? | 0) Påsken / 1) Julen / 2) Midsommar / 3) Nyår
+sprd-0113 [Bibliska namn] Vilken betydelse har det latinska ordet angelus, som gett namnet Angela? | 0) Vinge / 1) Ängel / 2) Himmel / 3) Helgon
+sprd-0114 [Namn på nordiska] Vilket vapen syftar det fornnordiska mansnamnet Orvar på? | 0) Pil / 1) Svärd / 2) Spjut / 3) Yxa
+sprd-0115 [Namn på nordiska] Vilket trädslag syftar det fornnordiska namnet Embla troligen på? | 0) Björk / 1) Rönn / 2) Ek / 3) Alm
+sprd-0116 [Namn på nordiska] Vilket finskt kvinnonamn skapade Elias Lönnrot, Kalevalas författare? | 0) Helmi / 1) Kaisa / 2) Aino / 3) Tarja
+sprd-0117 [Smeknamn] Vilket engelskt mansnamn är Bill en kortform av? | 0) William / 1) Benjamin / 2) Robert / 3) Bernard
+sprd-0118 [Smeknamn] Vilket engelskt mansnamn är Dick ett smeknamn för? | 0) David / 1) Richard / 2) Donald / 3) Frederick
+sprd-0119 [Smeknamn] Vilket namn är Harry ett traditionellt engelskt smeknamn för? | 0) Howard / 1) Hugh / 2) Henry / 3) Herbert
+sprd-0120 [Smeknamn] Vilket namn är det irländska Liam en kortform av? | 0) Leonard / 1) Elias / 2) Malcolm / 3) William
+sprd-0121 [Kort och gott] Vilket kvinnonamn är Greta, Rita och Margot alla former av? | 0) Margareta / 1) Marianne / 2) Henrietta / 3) Birgitta
+sprd-0122 [Kort och gott] Vilket längre namn är Lars en kortform av? | 0) Lazarus / 1) Laurentius / 2) Leonardus / 3) Lambertus
+sprd-0123 [Kort och gott] Vilket namn är Bengt en svensk förkortning av? | 0) Benjamin / 1) Bernhard / 2) Benedictus / 3) Bartolomeus
+sprd-0124 [Kort och gott] Vilket helgonnamn är Nils en nordisk kortform av? | 0) Nestor / 1) Natanael / 2) Kornelius / 3) Nikolaus
+sprd-0125 [Samma namn] Vilket namn är det svenska Göran en form av? | 0) Georg / 1) Gregorius / 2) Gerhard / 3) Gustav
+sprd-0126 [Samma namn] Vilket namn motsvaras av Ivan på ryska och Ian i Skottland? | 0) Jakob / 1) Josef / 2) Johannes / 3) Isak
+sprd-0127 [Samma namn] Vilket bibliskt namn är James den engelska varianten av? | 0) Johannes / 1) Jakob / 2) Josef / 3) Judas
+sprd-0128 [Samma namn] Vilket svenskt namn motsvarar det engelska och franska Charles? | 0) Kasper / 1) Klas / 2) Kurt / 3) Karl
+sprd-0129 [Namn på resa] Vilket namn motsvarar det spanska Pablo? | 0) Peter / 1) Patrik / 2) Paul / 3) Filip
+sprd-0130 [Namn på resa] Vilket namn är italienskans Giovanni en form av? | 0) Josef / 1) Jakob / 2) Julius / 3) Johannes
+sprd-0131 [Namn på resa] Vilket namn motsvaras av Miguel på spanska och Mikko på finska? | 0) Markus / 1) Mikael / 2) Matteus / 3) Mårten
+sprd-0132 [Ryska namn] Vilket kvinnonamn betyder egentligen ljus på ryska? | 0) Svetlana / 1) Tatjana / 2) Ludmila / 3) Olga
+sprd-0133 [Barn nummer åtta] Vilket namn gavs i Sverige förr ofta åt åttonde barnet, eftersom det liknade siffran? | 0) Oktavius / 1) Åke / 2) Olof / 3) Otto
+sprd-0134 [Namn på modet] Vilken kortform av namn på -lind, som Belinda och Rosalinda, blev ett eget kvinnonamn? | 0) Bella / 1) Linda / 2) Lina / 3) Rosa
+sprd-0135 [Gröna öns namn] Vilket namn betyder vacker födelse, från iriskans Caoimhín? | 0) Brian / 1) Dennis / 2) Kevin / 3) Fergus
+sprd-0136 [Riddarnamn] Vilken drottning ur Arthursagan har gett oss namnet Jennifer? | 0) Guinevere / 1) Morgana / 2) Isolde / 3) Elaine
+sprd-0137 [Amerikas namn] Vilken amerikansk delstat har fått sitt namn efter det spanska ordet för rödfärgad? | 0) Colorado / 1) Nevada / 2) Montana / 3) Arizona
+sprd-0138 [Amerikas namn] Vilken amerikansk delstats namn kommer av franskans ord för grönt berg? | 0) Maine / 1) Vermont / 2) Delaware / 3) Oregon
+sprd-0139 [Amerikas namn] Efter vilken fransk kung är Louisiana uppkallat? | 0) Ludvig IX / 1) Ludvig XVI / 2) Ludvig XVIII / 3) Ludvig XIV
+sprd-0140 [Amerikas namn] Vilken delstat är namngiven efter Henrietta Maria, drottning av England? | 0) Virginia / 1) Georgia / 2) Maryland / 3) Pennsylvania
+sprd-0141 [Amerikas namn] Vilken delstat har ett namn som på senecafolkets språk betyder ”vacker flod”? | 0) Ohio / 1) Iowa / 2) Utah / 3) Kansas
+sprd-0142 [Amerikas namn] Vad betyder delstatsnamnet Oklahoma på choctaw? | 0) Stort vatten / 1) Rött folk / 2) Blå himmel / 3) Långt gräs
+sprd-0143 [Amerikanska städer] Vilken amerikansk storstad är uppkallad efter en indianhövding? | 0) Denver / 1) Houston / 2) Seattle / 3) Atlanta
+sprd-0144 [Amerikanska städer] Vilken titel hade den blivande Jakob II, som New York fick sitt namn efter? | 0) Prins av Wales / 1) Earl av York / 2) Biskop av York / 3) Hertig av York
+sprd-0145 [Amerikanska städer] Efter vilken brittisk premiärminister är Pittsburgh uppkallat? | 0) Robert Walpole / 1) William Pitt / 2) Benjamin Disraeli / 3) George Grenville
+sprd-0146 [Amerikanska städer] Vad betyder det franska stadsnamnet Baton Rouge? | 0) Röda båten / 1) Röda kvarnen / 2) Röda floden / 3) Röda käppen
+sprd-0147 [Kanadas namn] Vad betyder algonkinordet Odawa, som gett Ottawa dess namn? | 0) Handel / 1) Vattenfall / 2) Vinter / 3) Mötesplats
+sprd-0148 [Kanadas namn] I vilket land ligger staden som gett kapten George Vancouver hans efternamn? | 0) Belgien / 1) Danmark / 2) Nederländerna / 3) Irland
+sprd-0149 [Latinamerikas namn] Efter vilka fick Perus huvudstad Lima namnet Kungarnas stad? | 0) Inkarikets härskare / 1) Spaniens kungapar / 2) De tre vise männen / 3) Kung David och kung Salomo
+sprd-0150 [Afrikas namn] Vilket afrikanskt lands namn kommer av det latinska ordet för fri? | 0) Liberia / 1) Namibia / 2) Etiopien / 3) Gambia
+sprd-0151 [Afrikas namn] Efter vilken amerikansk president har Liberias huvudstad fått sitt namn? | 0) James Madison / 1) James Monroe / 2) Andrew Jackson / 3) Abraham Lincoln
+sprd-0152 [Afrikas namn] Vad är Kenya uppkallat efter? | 0) En flod / 1) En kung / 2) En sjö / 3) Ett berg
+sprd-0153 [Afrikas namn] Vad betyder namnet Nairobi ungefär på massajernas språk? | 0) Hög slätt / 1) Kallt vatten / 2) Lejonets hem / 3) Röd jord
+sprd-0154 [Afrikas namn] Vad betyder uttrycket på shona som gett Zimbabwe dess namn? | 0) Stenhus / 1) Solens land / 2) Stor flod / 3) Fri jord
+sprd-0155 [Afrikas namn] Vilken nigeriansk storstad fick sitt namn efter en stad i portugisiska Algarve? | 0) Abuja / 1) Kano / 2) Ibadan / 3) Lagos
+sprd-0156 [Asiens namn] Vilken asiatisk stad har ett namn som betyder ”den doftande hamnen”? | 0) Shanghai / 1) Singapore / 2) Hongkong / 3) Nagasaki
+sprd-0157 [Asiens namn] Vad betyder efterledet -stan i namn som Afghanistan? | 0) Berg / 1) Folk / 2) Plats / 3) Öken
+sprd-0158 [Asiens namn] Vilken planet, som var på uppgång när staden grundades, har gett Kairo dess namn? | 0) Venus / 1) Saturnus / 2) Jupiter / 3) Mars
+sprd-0159 [Europas namn] Vilken klippa har ett arabiskt namn som betyder ”Tariqs berg”? | 0) Gibraltar / 1) Capri / 2) Montserrat / 3) Meteora
+sprd-0160 [Öar med historia] Vilket djur har gett Kanarieöarna deras namn? | 0) Kanariefågel / 1) Hund / 2) Kanin / 3) Säl
+sprd-0161 [Öar med historia] Vad betyder önamnet Madeira på portugisiska? | 0) Vin / 1) Trä / 2) Blomster / 3) Mor
+sprd-0162 [Öar med historia] Vilken grekisk ö har fått sitt namn av det antika ordet för ros? | 0) Rhodos / 1) Kreta / 2) Korfu / 3) Samos
+sprd-0163 [Öar med historia] Vilken ö har ett latinskt namn som betyder att den är större än grannön? | 0) Ibiza / 1) Sicilien / 2) Mallorca / 3) Sardinien
+sprd-0164 [Öar med historia] Vilken österrikisk kejsare är en rysk ögrupp i Arktis uppkallad efter? | 0) Karl VI / 1) Josef II / 2) Ferdinand I / 3) Frans Josef I
+sprd-0165 [Öar med historia] Vem är huvudorten Longyearbyen på Svalbard uppkallad efter? | 0) En amerikansk gruvägare / 1) En norsk polarforskare / 2) En engelsk valfångare / 3) En norsk kung
+sprd-0166 [Europas namn] Vilket lands namn betyder rent etymologiskt ”gränsland”? | 0) Polen / 1) Ukraina / 2) Slovakien / 3) Moldavien
+sprd-0167 [Europas namn] Vad betydde det germanska ord som gett Wales dess engelska namn? | 0) Bergsbo / 1) Herde / 2) Främling / 3) Krigare
+sprd-0168 [Europas namn] Efter vilken germansk stam kallar fransmännen Tyskland för Allemagne? | 0) Saxarna / 1) Bajuvarerna / 2) Teutonerna / 3) Alemannerna
+sprd-0169 [Europas städer] Vad syftar vadstället i det engelska stadsnamnet Oxford på? | 0) Åsnor / 1) Får / 2) Munkar / 3) Oxar
+sprd-0170 [Europas städer] Vilken huvudstads namn kommer av de iriska orden för svart och göl? | 0) Dublin / 1) Edinburgh / 2) Cardiff / 3) Belfast
+sprd-0171 [Europas städer] Vilka har gett München dess namn? | 0) Mjölnare / 1) Munkar / 2) Myntmästare / 3) Musikanter
+sprd-0172 [Europas städer] Vilken gudom gav namn åt den antika grekiska kolonin Nikaia, dagens Nice? | 0) Athena / 1) Hera / 2) Nike / 3) Demeter
+sprd-0173 [Europas städer] Vilken nordisk gud har gett namn åt den danska staden Odense? | 0) Tor / 1) Balder / 2) Frej / 3) Oden
+sprd-0174 [Europas städer] Vad betyder det tyska namnet Königsberg, som staden Kaliningrad bar förr? | 0) Kungsberg / 1) Kejsarborg / 2) Klosterberg / 3) Kopparberg
+sprd-0175 [Europas städer] Efter vilken apostel är Sankt Petersburg döpt? | 0) Paulus / 1) Filippos / 2) Petrus / 3) Andreas
+sprd-0176 [Nere på södra halvklotet] Vad betyder det grekiska ord som gett Antarktis dess namn? | 0) Det eviga isfältet / 1) Motsatsen till Arktis / 2) Bortom haven / 3) Landet utan björnar
+sprd-0177 [Nere på södra halvklotet] Vilken post hade lord Sydney, som fick ge namn åt Australiens storstad? | 0) Guvernör / 1) Amiral / 2) Ärkebiskop / 3) Inrikesminister
+sprd-0178 [Till sjöss] Vad betyder det nederländska ordet Kattegatt? | 0) Kattöga / 1) Kattsvans / 2) Katthål / 3) Kattsand
+sprd-0179 [Nordens namn] Vad betyder ordet aros, som ingick i Uppsalas och Västerås gamla namn? | 0) Handelsplats / 1) Åmynning / 2) Kungsgård / 3) Offerlund
+sprd-0180 [Nordens namn] Vilket träd ingår i betydelsen av det finska namnet Haparanda? | 0) Asp / 1) Björk / 2) Tall / 3) Al
+sprd-0181 [Nordens namn] Vilken fågel har gett Kiruna dess namn, via finskan och samiskan? | 0) Kungsörnen / 1) Lavskrikan / 2) Fjällugglan / 3) Fjällripan
+sprd-0182 [Nordens namn] Vad betyder förleden vi i ortnamnet Visby? | 0) Hamn / 1) Helig plats / 2) Skog / 3) Mur
+sprd-0183 [Nordens namn] Vilken svensk stad har fått sitt namn efter en bro vid en grusbank? | 0) Hultsfred / 1) Linköping / 2) Örebro / 3) Eslöv
+sprd-0184 [Efternamn och yrken] Vilket yrke ligger bakom det engelska efternamnet Smith? | 0) Smed / 1) Slaktare / 2) Skräddare / 3) Stenhuggare
+sprd-0185 [Efternamn och yrken] Vilket yrke betyder det tyska efternamnet Müller? | 0) Murare / 1) Målare / 2) Mjölnare / 3) Myntslagare
+sprd-0186 [Efternamn och yrken] Vilket yrke gömmer sig i formel 1-föraren Michael Schumachers efternamn? | 0) Smed / 1) Skomakare / 2) Skeppsbyggare / 3) Schäfer
+sprd-0187 [Efternamn och yrken] Vilket yrke betyder det tyska efternamnet Zimmermann? | 0) Städare / 1) Värdshusvärd / 2) Hovmästare / 3) Snickare
+sprd-0188 [Efternamn och yrken] Vad tillverkade den som ursprungligen bar det engelska yrkesnamnet Cooper? | 0) Tunnor / 1) Kopparkärl / 2) Hönsburar / 3) Kappor
+sprd-0189 [Efternamn och yrken] Vilken yrkesgrupp syftade det engelska efternamnet Clark på? | 0) Klockare / 1) Krögare / 2) Väktare / 3) Klerker
+sprd-0190 [Efternamn i världen] Vad betyder det skotska efternamnet MacDonald? | 0) Donalds son / 1) Donalds borg / 2) Donalds vän / 3) Donalds land
+sprd-0191 [Efternamn i världen] I vilket land är Nguyen det vanligaste efternamnet? | 0) Thailand / 1) Vietnam / 2) Filippinerna / 3) Indonesien
+sprd-0192 [Efternamn i världen] Bland vilket folk bär nästan hälften något av familjenamnen Kim, Lee eller Park? | 0) Japaner / 1) Kineser / 2) Koreaner / 3) Mongoler
+sprd-0193 [Efternamn i världen] Vad betyder det japanska efternamnet Yamamoto? | 0) Foten av berget / 1) Den gula floden / 2) Risfältets mitt / 3) Skogens väktare
+sprd-0194 [Efternamn i världen] Vilken del av namnet Mao Zedong är familjenamnet? | 0) Zedong / 1) Mao / 2) Ze / 3) Dong
+sprd-0195 [Efternamn i världen] Vad betyder efternamnet Klein på tyska? | 0) Klok / 1) Ren / 2) Rik / 3) Liten
+sprd-0196 [Efternamn i världen] Vilken grupp i det gamla Israel antyder efternamnet Cohen härstamning från? | 0) Kungarna / 1) Herdarna / 2) Prästerna / 3) Domarna
+sprd-0197 [Efternamn i världen] Vad betyder titeln khan, som också blivit ett vanligt efternamn? | 0) Ryttare / 1) Krigare / 2) Furste / 3) Helig man
+sprd-0198 [Namnkunskap] Vad kallas ett tillnamn som är bildat av faderns förnamn? | 0) Pseudonym / 1) Patronymikon / 2) Toponym / 3) Akronym
+sprd-0199 [Namnkunskap] Vilket namn sorteras islänningar efter i alfabetiska register? | 0) Efternamnet / 1) Gårdsnamnet / 2) Moderns namn / 3) Förnamnet
+sprd-0200 [Namnkunskap] Vad står mellan förnamnet och efternamnet i en ryss fullständiga namn? | 0) Ett fadersnamn / 1) Ett helgonnamn / 2) Ett ortnamn / 3) Ett yrkesnamn
+sprd-0201 [Namnkunskap] Hur många namn hade romerska män från den högre klassen alltid? | 0) Ett / 1) Två / 2) Fem / 3) Tre
+sprd-0202 [Svenska efternamn] Vilka bar från början efternamn som Rask, Dolk, Sköld och Svärd? | 0) Soldater / 1) Präster / 2) Slaktare / 3) Smeder
+sprd-0203 [Svenska efternamn] Vilket efternamn gick 2012 om Johansson som Sveriges vanligaste? | 0) Karlsson / 1) Nilsson / 2) Andersson / 3) Eriksson
+sprd-0204 [Svenska efternamn] Vad betyder Petri i reformatorn Olaus Petris namn? | 0) Från Sankt Petri / 1) Son till Petrus / 2) Den stenhårde / 3) Peterskyrkans präst
+sprd-0205 [Finska namn] Vad betyder virta, som det finska efternamnet Virtanen är bildat av? | 0) Skog / 1) Ström / 2) Berg / 3) Strand
+sprd-0206 [Vad är det kort för?] Vilket engelskt namn är Jimmy vanligen ett smeknamn för? | 0) John / 1) Joseph / 2) James / 3) Jeremy
+sprd-0207 [Vad är det kort för?] Vilket engelskt namn är Tony en kortform av? | 0) Anthony / 1) Thomas / 2) Timothy / 3) Theodore
+sprd-0208 [Vad är det kort för?] Vilket kvinnonamn är Sandra en kortform av? | 0) Sabrina / 1) Susanna / 2) Rosalinda / 3) Alexandra
+sprd-0209 [Vad är det kort för?] Vilket namn är Sasja ett ryskt smeknamn för? | 0) Aleksandr / 1) Sergej / 2) Stanislav / 3) Vasilij
+sprd-0210 [Vad är det kort för?] Vilket äldre namn är Mats en svensk kortform av? | 0) Mauritz / 1) Martin / 2) Markus / 3) Mattias
+sprd-0211 [Vad är det kort för?] Vilket dubbelnamn har dragits ihop till Marlene? | 0) Marta Helena / 1) Marie Louise / 2) Maria Magdalena / 3) Margareta Lena
+sprd-0212 [Namn på resande fot] Vad betyder mansnamnet Pierre som vanligt ord på franska? | 0) Bröd / 1) Sten / 2) Fader / 3) Hamn
+sprd-0213 [Namn på resande fot] Vilket svenskt mansnamn motsvarar det franska Jean? | 0) Jörgen / 1) Johan / 2) Joakim / 3) Jesper
+sprd-0214 [Namn på nordiska] Vad betydde det fornnordiska ordet som gett oss namnet Sven? | 0) Ung man / 1) Svan / 2) Stark arm / 3) Stor båt
+sprd-0215 [I bokhyllan] Vad betyder namnet Tarzan på det apspråk som Edgar Rice Burroughs hittade på? | 0) Stark arm / 1) Djungelns kung / 2) Vitt skinn / 3) Hårlös unge
+sprd-0216 [I bokhyllan] Vad är Juronjaure i Lappland, som gett Ronja Rövardotter hennes namn? | 0) Ett fjäll / 1) En by / 2) En nationalpark / 3) En sjö
+sprd-0217 [Tolkiens språk] Vilket nordiskt språk var en av Tolkiens förebilder för alvspråket quenya? | 0) Danska / 1) Isländska / 2) Samiska / 3) Finska
+sprd-0218 [Europeiska tungomål] Vilket språk är flamländska en variant av? | 0) Franska / 1) Tyska / 2) Nederländska / 3) Danska
+sprd-0219 [Europeiska tungomål] Vilket världsspråk kallas också kastilianska? | 0) Portugisiska / 1) Spanska / 2) Italienska / 3) Franska
+sprd-0220 [Språk i världen] Vilket är världens folkrikaste spanskspråkiga land? | 0) Mexiko / 1) Spanien / 2) Argentina / 3) Peru
+sprd-0221 [Romanska språk] Vilken italiensk regions dialekter bygger dagens standarditalienska till stor del på? | 0) Lombardiet / 1) Sicilien / 2) Kampanien / 3) Toscana
+sprd-0222 [Språk i världen] Vilket europeiskt språk dominerar i både Angola och Moçambique? | 0) Portugisiska / 1) Spanska / 2) Franska / 3) Engelska
+sprd-0223 [Språk i världen] Vilket språk är världens mest talade, räknat i antal modersmålstalare? | 0) Engelska / 1) Spanska / 2) Kinesiska / 3) Hindi
+sprd-0224 [Språk i Europa] Vilket av de slaviska språken är det största? | 0) Polska / 1) Ryska / 2) Ukrainska / 3) Tjeckiska
+sprd-0225 [Bokstavsjakt] I vilket av dessa språk används bokstaven ł, ett l med ett snett streck genom? | 0) Tjeckiska / 1) Ungerska / 2) Rumänska / 3) Polska
+sprd-0226 [Bokstavsjakt] Vilken reformator införde de flesta av tjeckiskans bokstäver med hakar och accenter? | 0) Martin Luther / 1) Jean Calvin / 2) Jan Hus / 3) John Wycliffe
+sprd-0227 [Språk i Norden] Vilken biskop i Åbo har kallats det finska skriftspråkets fader? | 0) Mikael Agricola / 1) Elias Lönnrot / 2) Biskop Henrik / 3) Zacharias Topelius
+sprd-0228 [Språk i världen] Vilket är det officiella språket i Bangladesh? | 0) Hindi / 1) Bengali / 2) Urdu / 3) Tamil
+sprd-0229 [Språk i världen] Vilket språk är officiellt i Kenya, Tanzania och Uganda? | 0) Zulu / 1) Hausa / 2) Swahili / 3) Amhariska
+sprd-0230 [Romanska språk] Vad kallas det folkliga talspråk som de romanska språken utvecklades ur? | 0) Kyrkolatin / 1) Vulgärlatin / 2) Kökslatin / 3) Klassiskt latin
+sprd-0231 [Romanska språk] Vilken stad har de romanska språken fått sitt namn efter? | 0) Rouen / 1) Rimini / 2) Ravenna / 3) Rom
+sprd-0232 [Språkfamiljer] Vilket av dessa språk är ett germanskt språk? | 0) Engelska / 1) Franska / 2) Iriska / 3) Lettiska
+sprd-0233 [Keltiska språk] Vilket keltiskt språk, återupplivat efter att ha dött ut, hör hemma i Cornwall? | 0) Bretonska / 1) Manx / 2) Korniska / 3) Kymriska
+sprd-0234 [Keltiska språk] På vilken ögrupp bor de flesta som talar skotsk gaeliska? | 0) Hebriderna / 1) Orkneyöarna / 2) Shetlandsöarna / 3) Kanalöarna
+sprd-0235 [Språk i Asien] Hur många floder syftar namnet på regionen Punjab och språket punjabi på? | 0) Två / 1) Tre / 2) Sju / 3) Fem
+sprd-0236 [Språk i Europa] Vilket är det officiella språket i Monaco? | 0) Italienska / 1) Franska / 2) Katalanska / 3) Monegaskiska
+sprd-0237 [Språk i världen] Vilket språk talas av nästan alla i Argentina? | 0) Portugisiska / 1) Spanska / 2) Italienska / 3) Quechua
+sprd-0238 [Bokstavsjakt] Vilket alfabet används för att skriva ukrainska? | 0) Latinska / 1) Grekiska / 2) Kyrilliska / 3) Glagolitiska
+sprd-0239 [Kanadas namn] Vad betyder algonkinordet som gett Québec dess namn? | 0) Snöfall / 1) Bäverdamm / 2) Klippa / 3) Avsmalning
+sprd-0240 [Amerikas namn] Vilken stat i USA har ett namn som betyder ungefär indianernas land? | 0) Indiana / 1) Idaho / 2) Illinois / 3) Iowa
+sprd-0241 [Till sjöss] Vilket ord ingår i Ålands namn, enligt den vanliga tolkningen av den gamla formen Ahvaland? | 0) Ål / 1) Ö / 2) Vatten / 3) Skog
+sprd-0242 [Nere på södra halvklotet] Vilken titel hade Adelaide, som den australiska staden är uppkallad efter? | 0) Drottning / 1) Guvernörsfru / 2) Abbedissa / 3) Kejsarinna
+sprd-0243 [Språk i världen] Vilket språk är i modern tid lingua franca, alltså gemensamt hjälpspråk, i större delen av världen? | 0) Latin / 1) Esperanto / 2) Franska / 3) Engelska
+sprd-0244 [Skrift i Asien] Hur många olika skrifter blandas i vanlig japansk text, romerska bokstäver oräknade? | 0) Två / 1) Tre / 2) Fyra / 3) Fem
+sprd-0245 [Skrift i Asien] Vilket alfabet är urduns skrift en variant av? | 0) Det grekiska / 1) Det arabiska / 2) Det hebreiska / 3) Det tibetanska
+sprd-0246 [Vad är det kort för?] Vilket kvinnonamn är Kate en kortform av? | 0) Karolina / 1) Kassandra / 2) Katarina / 3) Klementina
+sprd-0247 [Norska] Hur många officiella skriftvarianter har norskan? | 0) Två / 1) En / 2) Tre / 3) Fyra
+sprd-0248 [Europas städer] Vems hage syftar Haags fullständiga nederländska namn på? | 0) Kungens / 1) Biskopens / 2) Amiralens / 3) Grevens
+sprd-0249 [Hellas gåvor] Vilket grekiskt namn betyder ungefär ”männens försvarare”? | 0) Alexander / 1) Andreas / 2) Georg / 3) Nikolaus
+sprd-0250 [Vad är det kort för?] Vilket kvinnonamn är Fanny en engelsk kortform av? | 0) Florentina / 1) Stefanie / 2) Franciska / 3) Felicia

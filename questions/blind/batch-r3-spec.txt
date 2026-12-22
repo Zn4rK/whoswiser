@@ -1,0 +1,250 @@
+spec-0001 [Svampriket] Vilket land är prinsessan Daisy prinsessa över i Mario-spelen? | 0) Subcon / 1) Sarasaland / 2) Isle Delfino / 3) Dark Land
+spec-0002 [Spökjakt] Vad för slags apparat är Poltergust 3000, som Luigi använder i Luigi's Mansion? | 0) En ficklampa / 1) En kamera / 2) En dammsugare / 3) En vattenkanon
+spec-0003 [Bowsers barn] Efter vilka har de flesta av Bowsers Koopalings fått sina namn? | 0) Romerska kejsare / 1) Kända musiker / 2) Grekiska filosofer / 3) Kända målare
+spec-0004 [Ondskans son] Under vilken förklädnad ställer Bowser Jr. till med trubbel i Super Mario Sunshine? | 0) Shadow Mario / 1) Dark Luigi / 2) Mecha Mario / 3) Mr. L
+spec-0005 [Bakom kulisserna] Vilket japanskt spel gjordes om till det västerländska Super Mario Bros. 2? | 0) Kid Icarus / 1) Balloon Fight / 2) Doki Doki Panic / 3) Ice Climber
+spec-0006 [Paddan Wart] Vad kastar spelaren mot Warts mun för att besegra honom i Super Mario Bros. 2? | 0) Svampar / 1) Grönsaker / 2) Ägg / 3) Eldbollar
+spec-0007 [Svampriket] Vilken matsvamp är de bruna svampfienderna i Mario-spelen baserade på? | 0) Flugsvamp / 1) Shiitake / 2) Kantarell / 3) Champinjon
+spec-0008 [Spöken i Svampriket] Vad gör spökena Boo i Mario-spelen när Mario tittar på dem? | 0) De börjar sjunga / 1) De delar sig i två / 2) De flyger rakt mot honom / 3) De håller för ögonen
+spec-0009 [Fiender i luften] Vad flyger Mario-fienden Lakitu omkring i? | 0) En ballong / 1) Ett luftskepp / 2) En kanonkula / 3) Ett moln
+spec-0010 [Rymdmamma] I vilket spel är Rosalina adoptivmamma till de stjärnliknande varelserna Lumas? | 0) Super Mario Sunshine / 1) Super Mario Odyssey / 2) Super Mario 64 / 3) Super Mario Galaxy
+spec-0011 [Semester på ön] Vad är F.L.U.D.D., som Mario bär på ryggen i Super Mario Sunshine? | 0) En jetpack / 1) En dammsugare / 2) En vattenkanon / 3) En talande ryggsäck
+spec-0012 [Ny Mario-teknik] Vad kan Mario kasta som en bumerang i Super Mario Odyssey från 2017? | 0) Sin hammare / 1) Ett koopaskal / 2) En eldblomma / 3) Sin hatt
+spec-0013 [Första banan] Vilken fiende möter Mario allra först i bana 1-1 i Super Mario Bros.? | 0) En Koopa Troopa / 1) En Piranha Plant / 2) En Goomba / 3) En Hammer Bro
+spec-0014 [Kungens namn] Från vilket lands kök kommer maträtten som gett Bowser hans japanska namn Kuppa? | 0) Korea / 1) Kina / 2) Thailand / 3) Vietnam
+spec-0015 [Junior räddar pappa] Vem har låst in Donkey Kong i en bur i arkadspelet Donkey Kong Jr. från 1982? | 0) Bowser / 1) Wario / 2) Mario / 3) King K. Rool
+spec-0016 [Arkadklassiker] Vad kastar Donkey Kong mot hjälten på första banan i arkadspelet Donkey Kong från 1981? | 0) Bananer / 1) Kokosnötter / 2) Stenar / 3) Tunnor
+spec-0017 [Damen i nöd] Vad heter kvinnan som ska räddas i arkadspelet Donkey Kong från 1981? | 0) Peach / 1) Pauline / 2) Daisy / 3) Rosalina
+spec-0018 [Apornas fiende] Vilket slags djur är Donkey Kongs ärkefiende King K. Rool? | 0) En krokodil / 1) En orm / 2) En padda / 3) En gorilla
+spec-0019 [Kong-familjen] Vilken Kong i Donkey Kong Country sägs vara den ursprungliga Donkey Kong från 1980-talets arkadspel? | 0) Diddy Kong / 1) Funky Kong / 2) Chunky Kong / 3) Cranky Kong
+spec-0020 [Zelda 1986] Vad gjorde ett batteri i kassetten möjligt i det första The Legend of Zelda? | 0) Att spela med vibrationer / 1) Att visa grafik i färg / 2) Att spela två samtidigt / 3) Att spara sina framsteg
+spec-0021 [Den heliga reliken] Vilka tre egenskaper står den heliga relikens tre delar för i Zelda-spelen? | 0) Liv, död och tid / 1) Ljus, mörker och skymning / 2) Eld, vatten och jord / 3) Visdom, styrka och mod
+spec-0022 [Döpt efter spel] Efter vilken spelfigur döpte skådespelaren Robin Williams sin dotter? | 0) Prinsessan Peach / 1) Prinsessan Daisy / 2) Prinsessan Zelda / 3) Samus Aran
+spec-0023 [Tidsloopen] Hur lång tidscykel upplever huvudpersonen om och om igen i The Legend of Zelda: Majora's Mask? | 0) Tre dagar / 1) En dag / 2) En vecka / 3) Sju timmar
+spec-0024 [Parallellvärlden] Vad heter parallellvärlden där The Legend of Zelda: Majora's Mask utspelar sig? | 0) Termina / 1) Koholint / 2) Lorule / 3) Holodrum
+spec-0025 [Hjältens häst] Vad heter hjältens häst i Zelda-spelen? | 0) Agro / 1) Roach / 2) Epona / 3) Shadowfax
+spec-0026 [Legendariskt svärd] Vad heter det legendariska svärdet som hjälten brukar söka efter i Zelda-spelen? | 0) Excalibur / 1) Master Sword / 2) Buster Sword / 3) Keyblade
+spec-0027 [Ocarina of Time] Vilket folk är skurken kung över i The Legend of Zelda: Ocarina of Time? | 0) Goron / 1) Zora / 2) Kokiri / 3) Gerudo
+spec-0028 [Fånga dem alla] Vilken barndomshobby hos Pokémons skapare blev en viktig inspiration till spelen? | 0) Att samla frimärken / 1) Att fiska / 2) Att spela schack / 3) Att samla insekter
+spec-0029 [Fånga dem alla] Vilket Game Boy-tillbehör gav idén att spelare skulle kunna byta pokémon med varandra? | 0) Länkkabeln / 1) Kameran / 2) Skrivaren / 3) Vibrationskassetten
+spec-0030 [Fånga dem alla] Hur många pokémon får en spelare som mest ha i sitt aktiva lag i huvudspelen? | 0) Fyra pokémon / 1) Åtta pokémon / 2) Tolv pokémon / 3) Sex pokémon
+spec-0031 [Typfördelar] Vilken typ av attacker är markpokémon immuna mot? | 0) Elattacker / 1) Vattenattacker / 2) Eldattacker / 3) Gräsattacker
+spec-0032 [Nya typer] I vilka Pokémon-spel introducerades typen fe? | 0) Pokémon X och Y / 1) Pokémon Guld och Silver / 2) Pokémon Ruby och Sapphire / 3) Pokémon Sun och Moon
+spec-0033 [Pokémonvärlden] Vilken ögrupp inspirerade spelvärlden Alola i Pokémon Sun och Moon? | 0) Okinawa / 1) Hawaii / 2) Kanarieöarna / 3) Filippinerna
+spec-0034 [Pokémonvärlden] Vilket land är regionen Galar i Pokémon Sword och Shield baserad på? | 0) Frankrike / 1) Tyskland / 2) Irland / 3) Storbritannien
+spec-0035 [Pokémonvärlden] I vilken region utspelar sig Pokémon Guld och Silver? | 0) Hoenn / 1) Sinnoh / 2) Johto / 3) Unova
+spec-0036 [Elmusen] Vilken pokémon utvecklas Pikachu till med hjälp av en åsksten? | 0) Pichu / 1) Raichu / 2) Jolteon / 3) Electabuzz
+spec-0037 [Många former] Vilken pokémon kan utvecklas till bland annat Vaporeon, Jolteon och Flareon? | 0) Ditto / 1) Pikachu / 2) Snorlax / 3) Eevee
+spec-0038 [Sonics vänner] Vilket fullständigt namn har Sonics vän Tails? | 0) Max Power / 1) Miles Prower / 2) Mike Speed / 3) Miles Rocket
+spec-0039 [Sonics vänner] Hur många svansar har Sonics vän Tails? | 0) Två svansar / 1) En svans / 2) Tre svansar / 3) Nio svansar
+spec-0040 [Ny rival] I vilket spel gjorde Knuckles debut 1994, då som Sonics motståndare? | 0) Sonic the Hedgehog 3 / 1) Sonic the Hedgehog 2 / 2) Sonic CD / 3) Sonic Adventure
+spec-0041 [Snabb igelkott] Vilken stor ädelsten vaktar Knuckles i Sonic-spelen? | 0) Master Emerald / 1) Chaos Ruby / 2) Star Sapphire / 3) Sol Diamond
+spec-0042 [Första zonen] Vad heter den första banan i Sonic the Hedgehog från 1991? | 0) Green Hill Zone / 1) Marble Zone / 2) Chemical Plant Zone / 3) Emerald Hill Zone
+spec-0043 [Robotfabriken] Vad har skurken spärrat in i sina robotar, Badniks, i det första Sonic-spelet? | 0) Skogsdjur / 1) Ringar / 2) Kaos-smaragder / 3) Sonics vänner
+spec-0044 [Spelmusik] Från vilket japanskt band kom Masato Nakamura, som skrev musiken till det första Sonic-spelet? | 0) X Japan / 1) Yellow Magic Orchestra / 2) Southern All Stars / 3) Dreams Come True
+spec-0045 [Snabb igelkott] Vilken färg har igelkotten Amy Rose i Sonic-spelen? | 0) Lila / 1) Gul / 2) Rosa / 3) Grön
+spec-0046 [Kirbys värld] Vad heter Kirbys ärkefiende i Nintendos spel? | 0) King Boo / 1) King K. Rool / 2) King Dedede / 3) King Bob-omb
+spec-0047 [Kirbys värld] Vad var tanken med Kirby när figuren skapades för Kirby's Dream Land 1992? | 0) Att bli Nintendos nya maskot / 1) Att ersätta Mario / 2) Att göra reklam för en dammsugare / 3) Att vara en tillfällig platshållare
+spec-0048 [Djurbyn] Vad kallas det pratljud som djurfigurerna talar i Animal Crossing? | 0) Simlish / 1) Animalese / 2) Gibberish / 3) Hylian
+spec-0049 [Djurbyn] Vilket år släpptes Animal Crossing: New Horizons till Nintendo Switch? | 0) 2017 / 1) 2020 / 2) 2018 / 3) 2022
+spec-0050 [Museets föreståndare] Vilket djur är Blathers, som sköter museet i Animal Crossing? | 0) En tvättbjörn / 1) En sköldpadda / 2) En uggla / 3) En hund
+spec-0051 [Rymdpiloter] Under vilket namn släpptes Star Fox i Europa 1993? | 0) Lylat Wars / 1) Starwing / 2) Star Pilot / 3) Space Fox
+spec-0052 [Rymdpiloter] Vad heter rymdskeppet som spelaren flyger i Star Fox-spelen? | 0) Arwing / 1) X-wing / 2) Viper / 3) Great Fox
+spec-0053 [Prisjägaren] Vad kallas förmågan som låter Samus Aran rulla ihop sig till en boll i Metroid? | 0) Screw Attack / 1) Morph Ball / 2) Spin Dash / 3) Ball Mode
+spec-0054 [Nintendos slagsmål] Hur besegrar man en motståndare i Super Smash Bros.? | 0) Genom att tömma dess hälsomätare / 1) Genom att samla flest mynt / 2) Genom att nå mållinjen först / 3) Genom att slå ut den ur banan
+spec-0055 [Splatoon] Vad är målet i en vanlig match i Splatoon? | 0) Att erövra motståndarnas flagga / 1) Att samla flest stjärnor / 2) Att täcka störst yta med sitt lags bläck / 3) Att vara sist kvar på banan
+spec-0056 [Hundliv] Vilken del av Nintendo DS använder man bland annat för att ge kommandon till hunden i Nintendogs? | 0) Kameran / 1) Mikrofonen / 2) Rörelsesensorn / 3) Vibrationsmotorn
+spec-0057 [Små vandrare] Vad kunde spelaren inte göra med figurerna i Lemmings, till skillnad från i andra plattformsspel? | 0) Låta dem gräva / 1) Styra dem direkt / 2) Låta dem bygga ramper / 3) Låta dem blockera andra
+spec-0058 [Myst] Vad hittar spelaren i början av Myst, som för hen till en ödslig ö? | 0) En karta / 1) En nyckel / 2) En spegel / 3) En bok
+spec-0059 [Myst] Vilka bröder skapade äventyrsspelet Myst från 1993? | 0) Sam och Dan Houser / 1) Rand och Robyn Miller / 2) Philip och Andrew Oliver / 3) Tim och Chris Stamper
+spec-0060 [Nöjesparken] Vem skapade simulatorspelet Rollercoaster Tycoon från 1999? | 0) Peter Molyneux / 1) Will Wright / 2) Chris Sawyer / 3) Sid Meier
+spec-0061 [Bullfrog-klassiker] Vilken roll har spelaren i Populous från 1989? | 0) En borgmästare / 1) En general / 2) En gudomlighet / 3) En upptäcktsresande
+spec-0062 [I skidbacken] Vad börjar jaga spelaren efter 2 000 meter i Microsofts skidspel SkiFree? | 0) En lavin / 1) En snöskoter / 2) Ett monster / 3) En isbjörn
+spec-0063 [Ur slottet] Vad heter soldaten som spelaren styr i Wolfenstein 3D? | 0) B.J. Blazkowicz / 1) Duke Nukem / 2) Gordon Freeman / 3) Sam Fisher
+spec-0064 [Evig utveckling] Vilket spel tog över 14 år att utveckla innan det till slut släpptes? | 0) Team Fortress 2 / 1) Half-Life 2 / 2) Duke Nukem Forever / 3) Diablo III
+spec-0065 [Klonat demo] Vilket Nintendo-spel kopierade id Softwares grundare i ett pc-demo som de visade för Nintendo? | 0) The Legend of Zelda / 1) Metroid / 2) Donkey Kong / 3) Super Mario Bros. 3
+spec-0066 [Rymdhandel] Vad syftar titeln på i rymdhandelsspelet Elite från 1984? | 0) Spelarens rymdskepp / 1) En hemlig planet / 2) Ett pirathandelsbolag / 3) Den högsta stridsrangen
+spec-0067 [Textäventyr] Vilket företags första produkt blev textäventyret Zork? | 0) Infocom / 1) Sierra On-Line / 2) Brøderbund / 3) Activision
+spec-0068 [Persisk prins] Vad heter den onde vesiren i Prince of Persia från 1989? | 0) Razul / 1) Jaffar / 2) Zarok / 3) Mozenrath
+spec-0069 [Fransk kultklassiker] Vad var ovanligt med hur actionäventyret Another World från 1991 gjordes? | 0) Det saknade helt ljud / 1) Det gjordes på en vecka / 2) Det skapades av en enda person / 3) Det ritades för hand på papper
+spec-0070 [Spelmusik] Vem gjorde bakgrundsmusiken till förstapersonsskjutaren Quake? | 0) Hans Zimmer / 1) Trent Reznor / 2) Danny Elfman / 3) Moby
+spec-0071 [Skelettnoir] Vilken högtid präglar stora delar av designen i äventyrsspelet Grim Fandango? | 0) Halloween / 1) Allhelgonadagen / 2) De dödas dag / 3) Karnevalen
+spec-0072 [Tentakelns dag] Vilken färg har tentakeln som vill ta över världen i Day of the Tentacle? | 0) Grön / 1) Röd / 2) Lila / 3) Blå
+spec-0073 [Peka och klicka] Vilket spel har gett namn åt LucasArts klassiska äventyrsmotor SCUMM? | 0) Maniac Mansion / 1) The Secret of Monkey Island / 2) Loom / 3) Zak McKracken
+spec-0074 [Rollspelsvärldar] I vilken fiktiv värld utspelar sig rollspelsserien Ultima huvudsakligen? | 0) Azeroth / 1) Britannia / 2) Tamriel / 3) Faerûn
+spec-0075 [Tänk med portaler] Vilka färger har de två portalerna som spelaren skapar i Portal? | 0) Röd och grön / 1) Svart och vit / 2) Gul och lila / 3) Blå och orange
+spec-0076 [Tänk med portaler] Vilket föremål med ett rosa hjärta måste spelaren bära med sig genom en testkammare i Portal? | 0) Aperture Science Turret / 1) Portal Gun / 2) Personality Core / 3) Weighted Companion Cube
+spec-0077 [Spelmusik] Vem skrev sången Still Alive, som avslutar spelet Portal? | 0) Weird Al Yankovic / 1) Danny Elfman / 2) Jonathan Coulton / 3) Jeremy Soule
+spec-0078 [Kampen mot Combine] I vilken stad vaknar huvudpersonen upp i Half-Life 2? | 0) Black Mesa / 1) Rapture / 2) City 17 / 3) Raccoon City
+spec-0079 [Lagbaserat] Vad heter de två lagen i Team Fortress 2? | 0) RED och BLU / 1) Alpha och Omega / 2) GDI och Nod / 3) Terrorists och Counter-Terrorists
+spec-0080 [Diablo 1996] Var tar sig spelaren ner våning efter våning för att hitta Diablo i det första spelet från 1996? | 0) I en gruva / 1) I ett fyrtorn / 2) I en pyramid / 3) I en katedral
+spec-0081 [Kommando] Vilken fraktion strider mot Global Defense Initiative i det första Command & Conquer? | 0) The Combine / 1) Brotherhood of Nod / 2) Soviet Union / 3) The Covenant
+spec-0082 [Efter bomben] Varifrån kommer huvudpersonen i det första Fallout från 1997? | 0) En underjordisk bunker / 1) En rymdstation / 2) Ett fängelse / 3) Ett ubåtsvrak
+spec-0083 [Efter bomben] Vilket år släpptes atombomberna över Nordamerika i Fallout-spelens historia? | 0) 2052 / 1) 2099 / 2) 2161 / 3) 2077
+spec-0084 [Ond maskin] Vad heter den artificiella intelligens som spelaren ska stoppa i System Shock från 1994? | 0) GLaDOS / 1) SHODAN / 2) HAL 9000 / 3) Skynet
+spec-0085 [Fantasyvärldar] Vad heter världen där Warcraft-spelen utspelar sig? | 0) Sanctuary / 1) Tamriel / 2) Britannia / 3) Azeroth
+spec-0086 [Realtidsstrategi] Vilket realtidsstrategispel från 1992 inspirerade skaparna av Warcraft: Orcs & Humans? | 0) Command & Conquer / 1) Populous / 2) Civilization / 3) Dune II
+spec-0087 [Hjältar och magi] Vilken sorts spel är serien Heroes of Might and Magic? | 0) Realtidsstrategispel / 1) Förstapersonsskjutare / 2) Racingspel / 3) Turordningsbaserade strategispel
+spec-0088 [Spelsnack] Vad kallas det när en spelfigur dyker upp igen efter att ha dött? | 0) Reboot / 1) Respawn / 2) Remake / 3) Rush
+spec-0089 [Spelsnack] Vad kallas det när en spelare håller sig kvar på samma plats för att överraska andra i skjutspel? | 0) Rushing / 1) Strafing / 2) Camping / 3) Farming
+spec-0090 [Fuskkoder] Vad kallas ett fusk som gör spelarens figur odödlig? | 0) God mode / 1) Noclip / 2) Hard mode / 3) Photo mode
+spec-0091 [Extra liv] Vad kallas ett föremål som ger spelaren ett extra liv? | 0) 1-up / 1) Power-up / 2) Checkpoint / 3) Buff
+spec-0092 [Chattspråk] Vad står förkortningen AFK för i onlinespel? | 0) Ask for kill / 1) Away from keyboard / 2) All fighters kneel / 3) Aim for knees
+spec-0093 [Chattspråk] Vad betyder GG, som spelare ofta skriver när en match är slut? | 0) Get going / 1) Great goal / 2) Good game / 3) Gold gained
+spec-0094 [Chattspråk] Vad kallas en spelare som gör misstag som en erfaren spelare borde undvika? | 0) Pro / 1) Noob / 2) Tryhard / 3) Main
+spec-0095 [Ilsket avhopp] Vad kallas det att lämna ett spel mitt i av ren frustration? | 0) Respawn / 1) Rage quit / 2) Speedrun / 3) Save scum
+spec-0096 [Nytt utseende] Vad kallas ett kosmetiskt utseende som man kan låsa upp eller köpa till sin spelfigur? | 0) Skin / 1) Mod / 2) Patch / 3) Perk
+spec-0097 [Köpa sig fördelar] Vad kallas spel där man kan köpa sig fördelar för riktiga pengar? | 0) Pay to win / 1) Play to earn / 2) Early access / 3) Buy to play
+spec-0098 [Ofärdigt men spelbart] Vad kallas det när man kan köpa och spela ett spel medan det fortfarande utvecklas? | 0) Early access / 1) Season pass / 2) Day one / 3) Remaster
+spec-0099 [Snabbresor] Vad kallas funktionen som låter spelaren förflytta sig direkt till redan upptäckta platser? | 0) Fast travel / 1) Noclip / 2) Respawn / 3) Quicksave
+spec-0100 [Börja om härifrån] Vad kallas en punkt på en bana där spelaren börjar om efter att ha dött? | 0) Hub / 1) Checkpoint / 2) Lobby / 3) Kill screen
+spec-0101 [Magiska krafter] Vad kallas resursen som avgör hur mycket magi en spelfigur kan använda? | 0) Mana / 1) Stamina / 2) Aggro / 3) Karma
+spec-0102 [Spela och prata] Vad kallas videor där en spelare kommenterar medan hen spelar igenom ett spel? | 0) Speedrun / 1) Trailer / 2) Let's Play / 3) Demo
+spec-0103 [På tangentbordet] Vilka fyra tangenter används traditionellt för att förflytta sig i pc-spel? | 0) W, A, S och D / 1) Q, E, R och F / 2) I, J, K och L / 3) Z, X, C och V
+spec-0104 [Mellan spelandet] Vad kallas en filmsekvens i ett spel där spelaren inte styr och som för handlingen framåt? | 0) Tutorial / 1) Trailer / 2) Speedrun / 3) Cutscene
+spec-0105 [Pusselgenrer] Vilken spelgenre tillhör Bejeweled och Candy Crush Saga? | 0) Match-3 / 1) Endless runner / 2) Tower defense / 3) Idle game
+spec-0106 [Balansering] Vad kallas det när en uppdatering försvagar ett vapen eller en figur för att balansera spelet? | 0) Nerf / 1) Buff / 2) Patch / 3) Grind
+spec-0107 [Kollisioner] Vad kallas det osynliga område som avgör om en attack träffar i ett spel? | 0) Sprite / 1) Hitbox / 2) Skybox / 3) Hub
+spec-0108 [Pixelfigurer] Vad kallas en tvådimensionell bild som utgör en figur eller ett föremål i ett 2D-spel? | 0) Sprite / 1) Polygon / 2) Textur / 3) Voxel
+spec-0109 [Nöta och nöta] Vad kallas det att om och om igen utföra samma tidsödande sak för att kunna gå vidare i ett spel? | 0) Camping / 1) Kiting / 2) Spamming / 3) Grinding
+spec-0110 [Rollfördelning] Vad kallas en tålig figur som drar till sig fiendernas attacker så att lagkamraterna kan anfalla? | 0) Healer / 1) Tank / 2) Sniper / 3) Glass cannon
+spec-0111 [Okänd terräng] Vad kallas det som döljer outforskade delar av kartan och fiendens enheter i strategispel? | 0) Fog of war / 1) Skybox / 2) Minimap / 3) Kill screen
+spec-0112 [Snabba knapptryck] Vad kallas det när spelaren plötsligt måste trycka på en visad knapp inom kort tid för att lyckas? | 0) Cooldown / 1) Quick time event / 2) Hitscan / 3) Combo breaker
+spec-0113 [Spöklika spel] Vad kallas ett spel som annonseras och utvecklas länge men aldrig släpps eller ställs in? | 0) Vaporware / 1) Shovelware / 2) Abandonware / 3) Freeware
+spec-0114 [Övertid] Vad kallas det när spelutvecklare tvingas arbeta mycket övertid inför en deadline? | 0) Grind / 1) Crunch / 2) Sprint / 3) Rush
+spec-0115 [Spel på rekordtid] Vad kallas ett evenemang där deltagarna gör ett spel från grunden på mycket kort tid? | 0) LAN-party / 1) Betatest / 2) Game jam / 3) Speedrun
+spec-0116 [Bråkstakar] Vad kallas en spelare som med flit trakasserar och förstör för andra i flerspelarspel? | 0) Griefer / 1) Smurf / 2) Carry / 3) Main
+spec-0117 [Spelar sig självt] Vad kallas spel där man gör framsteg även när man inte spelar eller har stängt av spelet? | 0) Sandbox / 1) Walking simulator / 2) Roguelike / 3) Idle game
+spec-0118 [Kulregn] Vad kallas shoot 'em up-spel där spelaren ska väja för ett överväldigande regn av projektiler? | 0) Bullet time / 1) Bullet sponge / 2) Hitscan / 3) Bullet hell
+spec-0119 [Svåra spel] Efter vilken spelserie har den svåra spelgenren soulslike fått sitt namn? | 0) Soulcalibur / 1) Soul Reaver / 2) Dark Souls / 3) Shin Megami Tensei
+spec-0120 [Hänga i luften] Vilken tecknad figur har gett namn åt mekaniken som låter en spelfigur hoppa strax efter att den lämnat en kant? | 0) Hjulben / 1) Daffy Duck / 2) Snurre Sprätt / 3) Wile E. Coyote
+spec-0121 [Racingfusk] Vad kallas det när datorstyrda motståndare i racingspel plötsligt kommer ikapp spelaren? | 0) Rubber banding / 1) Drafting / 2) Drifting / 3) Boosting
+spec-0122 [Samma figur, ny färg] Vad kallas det när spelfigurer bara skiljer sig åt genom att färgerna har bytts ut? | 0) Palette swap / 1) Head swap / 2) Ragdoll / 3) Motion blur
+spec-0123 [Raketfart] Vad kallas tekniken att skjuta en raket mot sina egna fötter för att hoppa högre? | 0) Bunny hopping / 1) Wall jumping / 2) Rocket jumping / 3) Strafe jumping
+spec-0124 [Teleporterat] Vad kallas det att döda en motståndare genom att teleportera sig till platsen där den står? | 0) Headshot / 1) Backstab / 2) Telefrag / 3) Gank
+spec-0125 [Fyra X] Vilka fyra ord står X:en för i strategigenren 4X? | 0) Excavate, export, exchange, exhibit / 1) Explore, expand, exploit, exterminate / 2) Examine, extend, exceed, escape / 3) Expedite, extract, explode, exist
+spec-0126 [Arga fåglar] Vilket år släpptes Angry Birds första gången, till Apples iOS? | 0) 2007 / 1) 2009 / 2) 2011 / 3) 2013
+spec-0127 [Godisregn] Vad är det man flyttar och matchar i Candy Crush Saga? | 0) Juveler / 1) Frukter / 2) Bubblor / 3) Karameller
+spec-0128 [Godisregn] På vilken plattform släpptes Candy Crush Saga i april 2012, innan mobilversionerna kom? | 0) Myspace / 1) Steam / 2) Facebook / 3) Nintendo DS
+spec-0129 [Fruktsallad] Vad måste spelaren undvika att skära i mobilspelet Fruit Ninja? | 0) Bomber / 1) Bananer / 2) Kokosnötter / 3) Ninjastjärnor
+spec-0130 [Juveljakt] Vilket företag utvecklade pusselspelet Bejeweled från 2001? | 0) King / 1) Rovio / 2) Zynga / 3) PopCap Games
+spec-0131 [Hoppa uppåt] Hur styr man figuren i mobilspelet Doodle Jump? | 0) Genom att blåsa i mikrofonen / 1) Genom att svepa uppåt / 2) Genom att skaka telefonen / 3) Genom att luta telefonen
+spec-0132 [Trädgårdsförsvar] Vad ger solrosorna spelaren i Plants vs. Zombies? | 0) Extra liv / 1) Ärtor / 2) Vatten / 3) Solenergi
+spec-0133 [Växter mot zombier] Vilken spelgenre tillhör Plants vs. Zombies från 2009? | 0) Survival horror / 1) Tower defense / 2) Battle royale / 3) Roguelike
+spec-0134 [Mobilgenrer] Vilken spelgenre tillhör mobilspelet Temple Run från 2011? | 0) Tower defense / 1) Match-3 / 2) Idle game / 3) Endless runner
+spec-0135 [Spring för livet] Vad har upptäcktsresanden i Temple Run gjort när spelet börjar? | 0) Hittat en skattkarta / 1) Väckt en drake / 2) Stulit en uråldrig relik / 3) Kraschat med ett flygplan
+spec-0136 [Om Nom] Vad ska spelaren mata det lilla gröna monstret Om Nom med i Cut the Rope? | 0) Ostar / 1) Bananer / 2) Kakor / 3) Godis
+spec-0137 [Över vägen] Vilket djur är standardfiguren i mobilspelet Crossy Road? | 0) En groda / 1) En kyckling / 2) En anka / 3) En hare
+spec-0138 [Prinsessan Ida] Vilken konstnärs bilder har pusselspelet Monument Valley ofta jämförts med? | 0) Salvador Dalí / 1) Piet Mondrian / 2) M.C. Escher / 3) René Magritte
+spec-0139 [Kortstrider] Vad ska spelaren förstöra hos motståndaren i mobilspelet Clash Royale? | 0) Bron / 1) Flaggan / 2) Guldgruvan / 3) Tornen
+spec-0140 [Among Us] Vad kallas förrädarna i Among Us, som försöker sabotera för besättningen? | 0) Crewmates / 1) Ghosts / 2) Outlaws / 3) Impostors
+spec-0141 [Bygg ditt spel] Vad hette Roblox när det började utvecklas 2004? | 0) Blockland / 1) Buildworld / 2) Dynablocks / 3) Minibricks
+spec-0142 [Fall Guys] Vad liknar figurerna som tävlar i Fall Guys? | 0) Ägg / 1) Kuddar / 2) Gelégodis / 3) Bönor
+spec-0143 [Fall Guys] Hur många spelare börjar en match i Fall Guys? | 0) 20 / 1) 40 / 2) 60 / 3) 100
+spec-0144 [Spelvaluta] Vad heter valutan i Fortnite? | 0) V-Bucks / 1) Robux / 2) Simoleons / 3) Gems
+spec-0145 [Blockvärlden] Vilken drake är det stora målet att besegra i Minecraft? | 0) Netherdraken / 1) Creeperdraken / 2) Enderdraken / 3) Obsidiandraken
+spec-0146 [Blockvärlden] Vilket material bygger man en portal till Nether av i Minecraft? | 0) Guld / 1) Diamant / 2) Netherrack / 3) Obsidian
+spec-0147 [Blockvärlden] Vad kan man bära på huvudet i Minecraft för att skydda sig mot endermän? | 0) En pumpa / 1) En hink / 2) En melon / 3) En kittel
+spec-0148 [Blockvärlden] I vilket spelläge i Minecraft är spelaren odödlig och kan flyga? | 0) Överlevnadsläge / 1) Kreativt läge / 2) Hardcoreläge / 3) Äventyrsläge
+spec-0149 [Svenska spelbolag] Vilken svensk spelstudio utvecklade Mirror's Edge från 2008? | 0) Starbreeze / 1) DICE / 2) Massive Entertainment / 3) Avalanche Studios
+spec-0150 [Över hustaken] Vad heter huvudpersonen i Mirror's Edge, en kurir som springer över hustaken? | 0) Faith Connors / 1) Lara Croft / 2) Jill Valentine / 3) Alyx Vance
+spec-0151 [Svensk spelteknik] Vad heter DICE:s svenska spelmotor, känd för att klara förstörbara spelmiljöer? | 0) Frostbite / 1) Snowdrop / 2) Glacier / 3) Avalanche Engine
+spec-0152 [Krigsspel] Vilket år kom det första Battlefield-spelet, Battlefield 1942? | 0) 1999 / 1) 2002 / 2) 2005 / 3) 2008
+spec-0153 [Två bröder] Hur styr man de två bröderna i Brothers: A Tale of Two Sons? | 0) Med var sin spak på samma handkontroll / 1) Med två olika handkontroller / 2) Genom att växla mellan dem / 3) Med rörelsekontroll
+spec-0154 [Samarbetsspel] Vad måste Leo och Vincent göra i Hazelights spel A Way Out? | 0) Råna en bank / 1) Hitta en försvunnen bror / 2) Rymma från ett fängelse / 3) Överleva på en öde ö
+spec-0155 [Fångade i fiktionen] Vilket yrke har Zoe och Mio i Hazelights spel Split Fiction från 2025? | 0) Författare / 1) Poliser / 2) Forskare / 3) Skådespelare
+spec-0156 [Unravel] Vad är figuren Yarny i pusselspelet Unravel gjord av? | 0) Garn / 1) Papper / 2) Lera / 3) Tyg
+spec-0157 [Unravel] Naturen runt vilken svensk stad inspirerade landskapen i Unravel? | 0) Umeå / 1) Kiruna / 2) Östersund / 3) Luleå
+spec-0158 [Mörka sagor] Vilken gammal svensk sed bygger Simogos spel Year Walk på? | 0) Valborgsfirande / 1) Årsgång / 2) Lussevaka / 3) Midsommarstång
+spec-0159 [Svensk skräck] I vilken svensk stad har Frictional Games, skaparna av skräckspelet Amnesia, sin bas? | 0) Lund / 1) Helsingborg / 2) Karlskrona / 3) Halmstad
+spec-0160 [Svensk skräck] Var vaknar Daniel utan minne i skräckspelet Amnesia: The Dark Descent? | 0) I ett preussiskt slott / 1) På ett mentalsjukhus / 2) I en övergiven gruva / 3) På ett fartyg
+spec-0161 [Nytt namn] Vad hette skräckspelet Little Nightmares först, innan namnet byttes för att inte förväxlas med Hunger Games? | 0) Hungry / 1) Six / 2) Hunger / 3) The Maw
+spec-0162 [Coffee Stain] Vad bygger spelaren på en främmande planet i Coffee Stains Satisfactory? | 0) Fabriker / 1) Rymdhamnar / 2) Städer / 3) Djurparker
+spec-0163 [Magiker] Vilken svensk symbol påminner hästarna i spelet Magicka starkt om? | 0) Gävlebocken / 1) Midsommarstången / 2) Dalahästen / 3) Trekronor
+spec-0164 [Svenska spelbolag] Vilken svensk studio utvecklade Helldivers 2 från 2024? | 0) Arrowhead Game Studios / 1) Fatshark / 2) Massive Entertainment / 3) Starbreeze
+spec-0165 [Medeltida ätter] Vilket år börjar handlingen i strategispelet Crusader Kings från 2004? | 0) 1016 / 1) 1096 / 2) 1215 / 3) 1066
+spec-0166 [Ny stad] Vilket finländskt företag utvecklade stadsbyggarspelet Cities: Skylines från 2015? | 0) Remedy Entertainment / 1) Rovio / 2) Colossal Order / 3) Housemarque
+spec-0167 [Alan Wake] Vilket yrke har huvudpersonen i Remedys spel Alan Wake? | 0) Författare / 1) Polis / 2) Journalist / 3) Präst
+spec-0168 [Alan Wake] Vad gör fienderna i Alan Wake synliga och sårbara? | 0) Vatten / 1) Ljus / 2) Ljud / 3) Eld
+spec-0169 [Dansk skräck] Vilken dansk spelstudio gjorde Limbo och Inside? | 0) Tarsier Studios / 1) Frictional Games / 2) Ghost Ship Games / 3) Playdead
+spec-0170 [Norsk resa] Vad heter huvudpersonen i det norska äventyrsspelet Den längsta resan från 1999? | 0) Zoë Castillo / 1) April Ryan / 2) Kate Walker / 3) Faith Connors
+spec-0171 [Ubisoft-katastrof] Under vilken shoppingdag börjar smittan spridas i Tom Clancy's The Division? | 0) Cyber Monday / 1) Black Friday / 2) Julafton / 3) Boxing Day
+spec-0172 [Kaos på ön] Vad heter CIA-agenten som spelaren styr i actionspelet Just Cause? | 0) Sam Fisher / 1) Rico Rodriguez / 2) Max Payne / 3) Tommy Vercetti
+spec-0173 [E-sport på tv] Vilket svenskt tv-bolag direktsände 2012 finaler i Dota 2 och Starcraft II från Dreamhack? | 0) SVT / 1) TV4 / 2) Kanal 5 / 3) TV3
+spec-0174 [Spelmusik] I vilken svensk stad lockade spelmusikkonserten Joystick 17 000 åhörare 2006? | 0) Göteborg / 1) Stockholm / 2) Malmö / 3) Jönköping
+spec-0175 [Habbo] Vilket år stängde den svenska versionen av nätcommunityn Habbo? | 0) 2009 / 1) 2015 / 2) 2012 / 3) 2018
+spec-0176 [Spelstäder] Vilken verklig stad är Los Santos i Grand Theft Auto V baserad på? | 0) Los Angeles / 1) Las Vegas / 2) San Diego / 3) Houston
+spec-0177 [Rån i Los Santos] Hur många spelbara huvudpersoner har berättelsen i Grand Theft Auto V? | 0) Tre / 1) En / 2) Två / 3) Fyra
+spec-0178 [Gängliv] Vad heter huvudpersonen, kallad CJ, i Grand Theft Auto: San Andreas? | 0) Carl Johnson / 1) Claude Speed / 2) Niko Bellic / 3) Tommy Vercetti
+spec-0179 [Vilda västern] Vad heter huvudpersonen i Red Dead Redemption 2 från 2018? | 0) John Marston / 1) Arthur Morgan / 2) Dutch van der Linde / 3) Cole Phelps
+spec-0180 [Uncharted] Vilket yrke har Nathan Drake i Uncharted-spelen? | 0) Polis / 1) Pilot / 2) Skattjägare / 3) Arkeologiprofessor
+spec-0181 [Far och son] Vad heter Kratos son i God of War från 2018? | 0) Atreus / 1) Ares / 2) Deimos / 3) Baldur
+spec-0182 [Lönnmördare] I vilket land utspelar sig Assassin's Creed II? | 0) Frankrike / 1) Spanien / 2) Grekland / 3) Italien
+spec-0183 [Utopin] Var ligger staden Rapture i spelet Bioshock? | 0) På månen / 1) I molnen / 2) Under havet / 3) Inne i en vulkan
+spec-0184 [Bioshock Infinite] Vad är speciellt med staden Columbia i Bioshock Infinite? | 0) Den svävar i luften / 1) Den ligger under jord / 2) Den ligger på en isflak / 3) Den är byggd på ett tåg
+spec-0185 [Halo] Vad heter alliansen av utomjordingar som anfaller mänskligheten i Halo-spelen? | 0) Covenant / 1) Flood / 2) Combine / 3) Locust
+spec-0186 [Rymdäventyr] Vad heter rymdskeppet som kommendör Shepard för befäl över i Mass Effect? | 0) Enterprise / 1) Normandy / 2) Pillar of Autumn / 3) Millennium Falcon
+spec-0187 [Drakfödd] Vad kallas spelarfiguren, född med en draksjäl, i The Elder Scrolls V: Skyrim? | 0) Dovahsil / 1) Alduin / 2) Greybeard / 3) Dovahkiin
+spec-0188 [Gatuslagsmål] Vilket land representerar brottaren Zangief i Street Fighter II? | 0) Polen / 1) Bulgarien / 2) Mongoliet / 3) Sovjetunionen
+spec-0189 [Gatuslagsmål] Vilken boxare är Street Fighter II-figuren Balrog baserad på? | 0) Mike Tyson / 1) Muhammad Ali / 2) George Foreman / 3) Evander Holyfield
+spec-0190 [Final Fantasy] Vad är en chocobo i Final Fantasy-spelen? | 0) En flygande katt / 1) En liten drake / 2) En ridbar fågel / 3) En magisk kristall
+spec-0191 [Legosoldaten] Vad heter huvudpersonen i Final Fantasy VII, en före detta soldat? | 0) Squall / 1) Tidus / 2) Zidane / 3) Cloud
+spec-0192 [Vapensmeden] Från vilken svensk stad kommer vapensmeden Torbjörn i Overwatch? | 0) Stockholm / 1) Malmö / 2) Kiruna / 3) Göteborg
+spec-0193 [Rare-klassiker] Vilka djur är Banjo och Kazooie i Nintendo 64-spelet Banjo-Kazooie? | 0) En björn och en fågel / 1) En hund och en katt / 2) En räv och en uggla / 3) En apa och en papegoja
+spec-0194 [Rymdmekanikern] Vad för slags varelse är Clank i spelserien Ratchet & Clank? | 0) En lombax / 1) En robot / 2) En utomjording / 3) En hund
+spec-0195 [Jägaren Aloy] Vilka varelser styr landet där jägaren Aloy lever i Horizon Zero Dawn? | 0) Drakar / 1) Robotdinosaurier / 2) Jättemyror / 3) Zombier
+spec-0196 [Silent Hill] Vad täcker ofta staden i skräckspelserien Silent Hill? | 0) Dimma / 1) Snö / 2) Aska / 3) Vatten
+spec-0197 [Kolossjakt] Hur många kolosser måste Wander besegra i Shadow of the Colossus? | 0) Sexton / 1) Sju / 2) Tolv / 3) Tjugo
+spec-0198 [Solgudinnan] I vilken djurform uppträder solgudinnan Amaterasu i spelet Ōkami? | 0) En röd räv / 1) En vit varg / 2) En gyllene drake / 3) En svart katt
+spec-0199 [Professor Layton] Vad löser spelaren framför allt i spelserien Professor Layton? | 0) Pussel / 1) Mordfall i rätten / 2) Matematiska bevis / 3) Korsord
+spec-0200 [Ace Attorney] Vilket yrke har Phoenix Wright i spelserien Ace Attorney? | 0) Domare / 1) Polisinspektör / 2) Åklagare / 3) Försvarsadvokat
+spec-0201 [Överlevarna] Vad kämpar de fyra överlevarna mot i Left 4 Dead? | 0) Robotar / 1) Utomjordingar / 2) Vampyrer / 3) Zombier
+spec-0202 [Galenhuset] Vem tar kontroll över mentalsjukhuset i Batman: Arkham Asylum från 2009? | 0) Jokern / 1) Pingvinen / 2) Två-Ansikte / 3) Gåtan
+spec-0203 [GTA-musik] Hur får spelaren höra musik i Grand Theft Auto III? | 0) Via en freestyle-spelare / 1) Via radiostationer i bilarna / 2) Via konserter på gatan / 3) Bara i huvudmenyn
+spec-0204 [Retroljud] Från vilket årtionde kom den kända musiken i Grand Theft Auto: Vice City? | 0) 1960-talet / 1) 1970-talet / 2) 1990-talet / 3) 1980-talet
+spec-0205 [Tiden rinner ut] Vad händer med musiken i Super Mario Bros. när spelaren börjar få ont om tid? | 0) Den tystnar / 1) Den byter tonart till moll / 2) Tempot höjs / 3) Den spelas baklänges
+spec-0206 [Ljudchippet] Vad hette det berömda ljudchippet i hemdatorn Commodore 64? | 0) Paula / 1) YM2612 / 2) SID / 3) SPC700
+spec-0207 [Soundtrack] Vilken musikgenre präglar soundtracket i actionspelet Brütal Legend? | 0) Hiphop / 1) Heavy metal / 2) Jazz / 3) Techno
+spec-0208 [Grammyvinnare] Vilket ledmotiv till Civilization IV blev 2011 den första spelmusik som vann en Grammy? | 0) Still Alive / 1) One-Winged Angel / 2) Baba Yetu / 3) Dragonborn
+spec-0209 [Grammyvinnare] Vilket år delades Grammypriset för bästa datorspelsmusik ut för första gången? | 0) 2023 / 1) 2013 / 2) 2017 / 3) 2020
+spec-0210 [Musikspel] Vad kallas musikspel där man ska hålla sig till musikens rytm? | 0) Karaokespel / 1) Pusselspel / 2) Partyspel / 3) Rytmspel
+spec-0211 [Guitar Hero] Vad för slags handkontroll spelar man med i det ursprungliga Guitar Hero? | 0) En mikrofon / 1) En plastgitarr / 2) En dansmatta / 3) En ratt
+spec-0212 [Arkadmusik] Hur spelar man Dance Dance Revolution? | 0) Med fötterna på en dansmatta / 1) Med en ljuspistol / 2) Med en mikrofon / 3) Med en plastgitarr
+spec-0213 [Partyspel] Vad för slags spel är Buzz! till Playstation? | 0) Racing / 1) Dans / 2) Pussel / 3) Frågesport
+spec-0214 [Labyrinten] När är en bana avklarad i arkadspelet Pac-Man? | 0) När alla spöken är uppätna / 1) När tiden tar slut / 2) När alla piller är uppätna / 3) När man nått utgången
+spec-0215 [Fallande block] Vad händer när en vågrät rad är helt fylld i Tetris? | 0) Spelet tar slut / 1) Raden försvinner / 2) Blocken byter färg / 3) Raden blir solid sten
+spec-0216 [Fallande block] Hur många olika blockformer finns det i Tetris? | 0) Fem / 1) Sex / 2) Sju / 3) Åtta
+spec-0217 [Fallande block] Vem skapade det klassiska pusselspelet Tetris? | 0) Sergej Brin / 1) Jevgenij Kaspersky / 2) Aleksej Pazjitnov / 3) Pavel Durov
+spec-0218 [Grodhopp] Vad ska grodan ta sig över i arkadspelet Frogger från 1981? | 0) En väg och en flod / 1) En bro och en järnväg / 2) Ett berg och en sjö / 3) En öken och ett hav
+spec-0219 [Kubhopp] Vad ändrar Q*bert på kuberna han hoppar på i arkadspelet från 1982? | 0) Deras storlek / 1) Deras form / 2) Deras placering / 3) Deras färg
+spec-0220 [Gamla grottor] Vilket spel från omkring 1980 har gett namn åt genren roguelike? | 0) Nethack / 1) Zork / 2) Rogue / 3) Adventure
+spec-0221 [Marios jobb] Vilket yrke har Mario i de flesta av Nintendos spel? | 0) Rörmokare / 1) Snickare / 2) Bagare / 3) Brandman
+spec-0222 [Zeldas hjälte] Vilken färg har hjältens tunika i Zelda-spelen? | 0) Blå / 1) Röd / 2) Grön / 3) Brun
+spec-0223 [Dinosaurievän] Vilken färg har den Yoshi som oftast är spelbar i Nintendos spel? | 0) Röd / 1) Grön / 2) Blå / 3) Gul
+spec-0224 [Fånga dem alla] Vad fångar man normalt vilda pokémon med i huvudspelen? | 0) Håvar / 1) Pokébollar / 2) Burar / 3) Kristaller
+spec-0225 [Första valet] Av vilka tre typer kan man vanligen välja sin första pokémon? | 0) Eld, vatten och gräs / 1) Eld, is och el / 2) Vatten, sten och luft / 3) Gräs, gift och insekt
+spec-0226 [Among Us] Hur bestämmer besättningen i Among Us vem som ska kastas ut? | 0) Genom lottdragning / 1) Genom en duell / 2) Genom omröstning / 3) Kaptenen bestämmer
+spec-0227 [Fruktsallad] Hur skär man frukterna i Fruit Ninja? | 0) Genom att skaka telefonen / 1) Genom att dra fingret över skärmen / 2) Genom att blåsa i mikrofonen / 3) Genom att luta telefonen
+spec-0228 [Roblox] Vem skapar många av spelen på plattformen Roblox? | 0) Bara Roblox Corporation / 1) Nintendo / 2) Användarna själva / 3) Robotar med AI
+spec-0229 [Celeste] Vad försöker Madeline göra i plattformsspelet Celeste från 2018? | 0) Rädda sin bror / 1) Fly från ett slott / 2) Hitta en skatt / 3) Bestiga ett berg
+spec-0230 [Hollow Knight] Vilka slags varelser befolkar det fallna kungariket Hallownest i Hollow Knight? | 0) Insekter / 1) Spöken / 2) Svampar / 3) Fiskar
+spec-0231 [World of Warcraft] Vad drabbade spelarna i World of Warcraft under Corrupted Blood-incidenten 2005? | 0) En serverkrasch / 1) En hackerattack / 2) En virtuell pandemi / 3) En gratisvecka
+spec-0232 [Mobilsuccé] I vilket land har företagen bakom mobilspelet Subway Surfers sitt säte? | 0) Finland / 1) Nederländerna / 2) Kanada / 3) Danmark
+spec-0233 [Bilrally] Vilket spelbolag, senare känt för Max Payne, utvecklade bilspelet Death Rally från 1996? | 0) Bugbear Entertainment / 1) Remedy Entertainment / 2) Psygnosis / 3) Codemasters
+spec-0234 [Svenska spelbolag] I vilken svensk stad grundades Coffee Stain Studios av högskolestudenter 2010? | 0) Växjö / 1) Karlskrona / 2) Borås / 3) Skövde
+spec-0235 [Rymdinvasion] Vad ska spelaren skjuta ner i arkadspelet Space Invaders från 1978? | 0) Meteoriter / 1) Flygplan / 2) Spöken / 3) Utomjordingar
+spec-0236 [Ormen växer] Vad måste spelaren hindra ormen från att krocka med i Snake-spel? | 0) Hinder och sig själv / 1) Äpplen och mynt / 2) Stjärnor och hjärtan / 3) Skärmens mitt
+spec-0237 [Igelkotten] Vilken förmåga är Sonic the Hedgehog mest känd för? | 0) Sin styrka / 1) Sin snabbhet / 2) Sin flygförmåga / 3) Sin osynlighet
+spec-0238 [Trädgårdsförsvar] Vad ska spelaren skydda mot zombierna i Plants vs. Zombies? | 0) En skola / 1) En bondgård / 2) Sitt hus / 3) Ett köpcentrum
+spec-0239 [Angry Birds] Vad händer om spelaren nuddar fågeln medan den flyger i Angry Birds? | 0) Den gör en specialattack / 1) Den byter riktning / 2) Den landar direkt / 3) Den lägger ett ägg
+spec-0240 [Labyrinten] Vilka bonussaker kan Pac-Man äta förutom piller? | 0) Frukter / 1) Mynt / 2) Godisbitar / 3) Stjärnor
+spec-0241 [Disneymagi] Vad heter den fjortonårige pojke som är huvudperson i Kingdom Hearts? | 0) Riku / 1) Sora / 2) Roxas / 3) Kairi
+spec-0242 [God of War] Vilken mytologi bygger God of War från 2018 på? | 0) Egyptisk / 1) Keltisk / 2) Nordisk / 3) Japansk
+spec-0243 [Svensk e-sport] Under vilket alias är den svenska Counter-Strike-ikonen Emil Christensen känd? | 0) f0rest / 1) GeT_RiGhT / 2) olofmeister / 3) HeatoN
+spec-0244 [Svensk e-sport] Vilket svenskt lag vann den första majorturneringen i Counter-Strike: Global Offensive, på DreamHack Winter 2013? | 0) Ninjas in Pyjamas / 1) Alliance / 2) Team Dignitas / 3) Fnatic
+spec-0245 [Battle royale] Vilket år släpptes onlinespelet Fortnite? | 0) 2013 / 1) 2015 / 2) 2019 / 3) 2017
+spec-0246 [Halo] Vad är en Halo i spelserien med samma namn? | 0) Ett utomjordiskt rymdskepp / 1) En elitstyrka av soldater / 2) En artificiell intelligens / 3) Ett uråldrigt ringformat vapen
+spec-0247 [Labyrinten] Vilka färger har de fyra spökena i Pac-Man? | 0) Rött, grönt, gult och lila / 1) Rött, blått, rosa och orange / 2) Vitt, grått, svart och blått / 3) Grönt, gult, rosa och brunt
+spec-0248 [Ny rival] Vilken färg har Knuckles i Sonic-spelen? | 0) Blå / 1) Gul / 2) Röd / 3) Lila
+spec-0249 [Nivåtaket] Vilken är den högsta nivå en pokémon kan nå i huvudspelen? | 0) Nivå 50 / 1) Nivå 99 / 2) Nivå 255 / 3) Nivå 100
+spec-0250 [Lagskjutare] Vilket år släpptes Blizzards lagbaserade skjutspel Overwatch? | 0) 2012 / 1) 2014 / 2) 2019 / 3) 2016

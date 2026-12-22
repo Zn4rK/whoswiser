@@ -1,16 +1,1 @@
-[
- {
-  "keep": "fdna-0236",
-  "drop": [
-   "tvsa-0119"
-  ],
-  "why": "Both ask which car model KITT in Knight Rider resembles (Pontiac Trans Am)."
- },
- {
-  "keep": "geo-0240",
-  "drop": [
-   "flab-0235"
-  ],
-  "why": "Both ask South Africa's currency (rand; ZAR is its code)."
- }
-]
+{"duplicates":[{"keep":"kond-0180","drop":"vard-0129","note":"Gul som den kinesiske kejsarens förbehållna färg"}],"giveaways":[]}

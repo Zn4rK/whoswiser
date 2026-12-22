@@ -1,49 +1,56 @@
-[
- {
-  "keep": "geo-0090",
-  "drop": [
-   "spr-0087"
-  ],
-  "why": "Same fact reversed: Turku = Åbo."
- },
- {
-  "keep": "geo-0084",
-  "drop": [
-   "nat-0057"
-  ],
-  "why": "Both ask where the word gejser comes from (Iceland/Icelandic)."
- },
- {
-  "keep": "spo-0210",
-  "drop": [
-   "spr-0031"
-  ],
-  "why": "Both ask the meaning of Lego from Danish 'leg godt'."
- },
- {
-  "keep": "kul-0258",
-  "drop": [
-   "spr-0069"
-  ],
-  "why": "Both: Wednesday is named after Odin."
- },
- {
-  "keep": "spr-0036",
-  "drop": [
-   "var-0153"
-  ],
-  "why": "Haribo = Hans Riegel Bonn; the Bonn question is a subset of the full expansion."
- },
- {
-  "keep": "sprb-0008",
-  "drop": [
-   "sprb-0032"
-  ],
-  "why": "Same fact reversed: Tok Pisin is the creole official in Papua New Guinea."
- },
- {
-  "reword": "spra-0173",
-  "because_of": "spra-0016",
-  "note": "Wording says Hin håle is a noaord for Satan, which gives away the answer 'Satan' to the 'ett hår av Hin' question."
- }
-]
+{
+ "duplicates": [
+  {
+   "keep": "spra-0237",
+   "drop": "sprd-0167",
+   "note": "Wales: germanska ordet för främling, omvänd fråga"
+  },
+  {
+   "keep": "sprc-0099",
+   "drop": "sprc-0098",
+   "note": "Båda testar rövarspråkets regel med o mellan dubblerad konsonant"
+  },
+  {
+   "keep": "sprd-0076",
+   "drop": "sprd-0212",
+   "note": "Peter/Pierre betyder klippa/sten"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "sprc-0129",
+   "because_of": "sprc-0126",
+   "note": "nämner stavningen -dt som slopades 1906"
+  },
+  {
+   "reword": "sprc-0046",
+   "because_of": "sprc-0045",
+   "note": "nämner pleonasm som motsats till att utelämna ord"
+  },
+  {
+   "reword": "sprc-0056",
+   "because_of": "sprc-0055",
+   "note": "nämner kiasm"
+  },
+  {
+   "reword": "sprc-0108",
+   "because_of": "sprc-0107",
+   "note": "nämner teleskopord"
+  },
+  {
+   "reword": "sprc-0093",
+   "because_of": "sprc-0092",
+   "note": "nämner pangram med förklaring"
+  },
+  {
+   "reword": "sprc-0086",
+   "because_of": "spr-0101",
+   "note": "förklarar palindrom som lika framlänges och baklänges"
+  },
+  {
+   "reword": "sprc-0177",
+   "because_of": "sprc-0176",
+   "note": "nämner gutamål"
+  }
+ ]
+}

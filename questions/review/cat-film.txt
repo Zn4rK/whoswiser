@@ -1,5 +1,6 @@
 filb-0197 [Abba på film] På vilken grekisk ö spelades större delen av Mamma Mia! från 2008 in? → Skopelos
 filb-0198 [Abba på film] Vem regisserade musikalfilmen Mamma Mia! från 2008? → Phyllida Lloyd
+* fild-0047 [Actionhjältar] Vilken rollfigur spelar Bruce Willis i Die Hard-filmerna? → John McClane
 filb-0002 [Actionklassiker] Vem spelar den formskiftande roboten T-1000 i Terminator 2 från 1991? → Robert Patrick
 filb-0003 [Actionklassiker] Vad heter skyskrapan där Die Hard från 1988 utspelar sig? → Nakatomi Plaza
 fil-0018 [Agent 007] Hur vill James Bond ha sin vodka martini? → Skakad, inte rörd
@@ -13,13 +14,29 @@ fila-0218 [Agent 007] Vilken amerikansk guldreserv vill skurken spränga i Bondf
 filb-0040 [Agent 007] Vem spelar James Bond i Goldeneye från 1995? → Pierce Brosnan
 filb-0042 [Agent 007] Vilken skådespelerska tog över rollen som M i Bondfilmen Goldeneye från 1995? → Judi Dench
 noj-0121 [Agent 007] Vem spelade James Bond i den första Bondfilmen, Agent 007 med rätt att döda från 1962? → Sean Connery
+* fild-0011 [Agentens fiender] Vem spelar Bondskurken Max Zorin i Levande måltavla från 1985? → Christopher Walken
+* fild-0012 [Agentens fiender] Vem spelar förrädaren Alec Trevelyan, agent 006, i Goldeneye från 1995? → Sean Bean
+* fild-0013 [Agentens fiender] Vem spelar skurken Lyutsifer Safin i No Time to Die från 2021? → Rami Malek
 filb-0245 [Agenter] Vem spelar agenten Jason Bourne i The Bourne Identity från 2002? → Matt Damon
+* fild-0199 [Agentparodier] Vilka filmer är filmerna om Austin Powers framför allt en parodi på? → James Bond-filmerna
+* filc-0128 [Almodóvar] För vilken film fick Pedro Almodóvar en Oscar för bästa manus 2003? → Tala med henne
 fila-0115 [Andra världskriget] Vilken skådespelare spelar fången Hilts, The Cooler King, i Den stora flykten från 1963? → Steve McQueen
+* fild-0083 [Andra världskriget] Vem spelar Oskar Schindler i Steven Spielbergs Schindler's List från 1993? → Liam Neeson
+* filc-0040 [Animation] I vilken fransk stad hålls en stor festival för animerad film, som startade 1960? → Annecy
+* fild-0140 [Animationshistoria] Vilken tysk animatör arbetade 1923–1926 på silhuettfilmen Prins Achmeds äventyr? → Lotte Reiniger
 fil-0013 [Animationsstudior] Vilken it-entreprenör finansierade Pixar när bolaget blev självständigt 1986? → Steve Jobs
 fil-0014 [Animationsstudior] Vad för slags föremål är Pixars maskot Luxo Jr.? → En skrivbordslampa
+* fild-0135 [Animationsstudior] Vilken stop motion-studio, känd för Coraline, ägs av Nikes medgrundare Phil Knight? → Laika
+* fild-0136 [Animationsstudior] Vilken studio skapade den datoranimerade filmen Ice Age från 2002? → Blue Sky Studios
+* fild-0148 [Animationsstudior] Vilken studio filmatiserade Karl-Alfred och Stålmannen på 1930- och 1940-talen? → Fleischer Studios
 filb-0168 [Anime] Vem skrev och regisserade den animerade japanska filmen Your Name från 2016? → Makoto Shinkai
 filb-0169 [Anime] Vem regisserade den animerade japanska kultfilmen Akira från 1988? → Katsuhiro Ōtomo
 noj-0118 [Anime] Vem regisserade den Oscarsbelönade animerade filmen Spirited Away? → Hayao Miyazaki
+* filc-0178 [Anime på bio] Från vilket land kommer animationsstudion Studio Ghibli? → Japan
+* filc-0195 [Anime på bio] Vad tillkallar Totoro för att hjälpa Mei i Min granne Totoro? → Kattbussen
+* filc-0196 [Anime på bio] Vad förvandlas Chihiros föräldrar till i Spirited Away? → Grisar
+* filc-0197 [Anime på bio] Vilka djur har uppfostrat flickan San i Prinsessan Mononoke? → Vargar
+* filc-0226 [Anime på bio] Vilket japanskt ord används utanför Japan om animerad film därifrån? → Anime
 filb-0218 [Animerad film] Vilken tecknad Disneyfilm från 1991 nominerades till Oscar för bästa film? → Skönheten och odjuret
 filb-0221 [Animerad film] Vem regisserade den delvis animerade Vem satte dit Roger Rabbit från 1988? → Robert Zemeckis
 filb-0223 [Animerad film] Vilken var Dreamworks Animations första film, från 1998? → Antz
@@ -33,24 +50,52 @@ filb-0246 [Antihjältar] Vem spelar Wade Wilson i Deadpool från 2016? → Ryan 
 fil-0030 [Antiken på film] Vem spelar titelrollen i Stanley Kubricks film Spartacus från 1960? → Kirk Douglas
 fil-0119 [Antiken på film] Vilken drottning spelar Elizabeth Taylor i den påkostade filmen från 1963? → Kleopatra
 fil-0126 [Antiken på film] Vem regisserade monumentalfilmen Ben-Hur från 1959? → William Wyler
+* fild-0197 [Antiken på film] Vilken grekisk hjälte spelar Brad Pitt i filmen Troja från 2004? → Akilles
+* fild-0198 [Antiken på film] Vilken stadsstats kung spelar Gerard Butler i filmen 300 från 2006? → Sparta
+* filc-0153 [Asiatisk film] Från vilket land kommer Farbror Boonmee som minns sina tidigare liv, Guldpalmen 2010? → Thailand
 fil-0067 [Astrid på film] Vem skrev musiken till sången Hujedamej, sånt barn han var i filmen Emil i Lönneberga från 1971? → Georg Riedel
 fil-0069 [Astrid på film] Vem regisserade filmen Ronja Rövardotter från 1984? → Tage Danielsson
+* fild-0219 [Austen i Beverly Hills] Vilken roman av Jane Austen är Clueless från 1995 löst baserad på? → Emma
 fila-0246 [Australisk film] Vem spelar trafikpolisen Max i Mad Max från 1979? → Mel Gibson
 filb-0170 [Australisk film] Vem spelar huvudrollen i Crocodile Dundee från 1986? → Paul Hogan
 filb-0171 [Australisk film] Vilken popgrupp är Muriel besatt av i den australiska filmen Muriels bröllop från 1994? → ABBA
+* filc-0148 [Australisk film] Vilken pianists liv bygger den australiska filmen Shine från 1996 på? → David Helfgott
+* filc-0150 [Australisk film] Vem regisserade den australiska dansfilmen Strictly Ballroom från 1992? → Baz Luhrmann
+* filc-0185 [Australisk film] I vilket lands vildmark bor krokodiljägaren i filmen Crocodile Dundee från 1986? → Australien
+* filc-0202 [Australisk film] Vilken australisk regissör är mest känd för Mad Max-filmerna? → George Miller
+* filc-0221 [Australisk film] Vad färdas de tre dragqueens i genom Australien i filmen Priscilla – öknens drottning? → En buss
 fil-0046 [Bakom kameran] Vem regisserade filmen Social Network från 2010 om Facebooks tillkomst? → David Fincher
 fil-0056 [Bakom kameran] Vilken regissör var med och grundade filmbolaget DreamWorks? → Steven Spielberg
+* fild-0130 [Bakom kameran] Vilken färg har bakgrunden vanligen vid filmtekniken chroma key? → Grön eller blå
 fila-0043 [Bakom kulisserna] Vad kallades Hollywoods självcensurregler som började tillämpas strikt 1934? → Hays-koden
+* fild-0010 [Bakom kulisserna] Vem spelade Bonds uppfinnare och vapenexpert Q i 17 Bondfilmer? → Desmond Llewelyn
+* fild-0237 [Bakom kulisserna] Vilka i filmbranschen har använt pseudonymen Alan Smithee när de inte velat stå för en film? → Regissörer
+* fild-0164 [Bakom masken] Vem bar Darth Vaders dräkt i den ursprungliga Star Wars-trilogin? → David Prowse
+* fild-0065 [Bakom murarna] Vem spelar den oskyldigt dömde bankmannen Andy Dufresne i Nyckeln till frihet från 1994? → Tim Robbins
+* fild-0239 [Bakom murarna] Vem spelar fången Red, Andys vän, i Nyckeln till frihet från 1994? → Morgan Freeman
 filb-0007 [Bakom rollen] Vilken verklig savant stod modell för Raymond Babbitt i Rain Man från 1988? → Kim Peek
 filb-0068 [Bakom rollen] Vad har Natalie Portmans rollfigur Nina Sayers för yrke i Black Swan från 2010? → Ballerina
 fil-0071 [Barnskådisar] Vilken senare Batman-skådespelare medverkade i filmatiseringen av Mio, min Mio? → Christian Bale
 fila-0082 [Barnstjärnor] Vilken barnstjärna från 1930-talet blev senare USA:s ambassadör i Ghana? → Shirley Temple
+* fild-0057 [Barnstjärnor] Vem spelar den lilla flickan Gertie i Spielbergs E.T. från 1982? → Drew Barrymore
+* filc-0212 [Belgisk film] Från vilket land kommer regissörsbröderna Dardenne, som vunnit Guldpalmen två gånger? → Belgien
+* filc-0242 [Bergman i ord] Vad heter Ingmar Bergmans självbiografi? → Laterna Magica
 noj-0130 [Bergmanfilmer] Vem spelar professor Isak Borg i Ingmar Bergmans Smultronstället från 1957? → Victor Sjöström
 fil-0059 [Bergmans värld] På vilken ö spelade Ingmar Bergman in flera av sina filmer? → Fårö
 fil-0060 [Bergmans värld] Vilket spel spelar riddaren mot Döden i Ingmar Bergmans Det sjunde inseglet? → Schack
 fil-0061 [Bergmans värld] Hur många Oscar vann Ingmar Bergmans Fanny och Alexander? → Fyra
 fil-0062 [Bergmans värld] I vilken film från 1978 regisserade Ingmar Bergman Ingrid Bergman? → Höstsonaten
+* filc-0001 [Bergmans värld] Vem spelar Döden i Ingmar Bergmans Det sjunde inseglet från 1957? → Bengt Ekerot
+* filc-0002 [Bergmans värld] Under vilken farsot utspelar sig Ingmar Bergmans Det sjunde inseglet? → Digerdöden
+* filc-0005 [Bergmans värld] Vilken Bergmanfilm från 1961 belönades med en Oscar för bästa utländska film 1962? → Såsom i en spegel
+* filc-0006 [Bergmans värld] Vilken Bergmanfilm från 1960, efter manus av Ulla Isaksson, vann en Oscar för bästa utländska film? → Jungfrukällan
+* filc-0175 [Bergmans värld] Vilken författares roman bygger Ingmar Bergmans Sommaren med Monika från 1953 på? → Per Anders Fogelström
+* filc-0030 [Berlins filmfestival] Till vilken månad flyttades filmfestivalen i Berlin 1978? → Februari
+* filc-0031 [Berlins filmfestival] Vilken bildhuggare gjorde förlagan till Guldbjörnen, som delas ut vid filmfestivalen i Berlin? → Renée Sintenis
+* filc-0199 [Berlins filmfestival] Vad kallas filmfestivalen i Berlin i kortform? → Berlinale
 fil-0146 [Berömda repliker] Vilken skådespelare gjorde repliken "I'll be back" berömd i The Terminator från 1984? → Arnold Schwarzenegger
+* fild-0074 [Bessons värld] Vilken fransk skådespelare spelar torpeden i titelrollen i Luc Bessons Léon från 1994? → Jean Reno
+* fild-0182 [Besvärjelser] Vem spelar magizoologen Newt Scamander i Fantastiska vidunder och var man hittar dem? → Eddie Redmayne
 fila-0227 [Bildformat] Vilket filmbolag lanserade bredbildsformatet CinemaScope 1953? → 20th Century Fox
 fila-0116 [Biljakter] Vilken bilmodell kör Steve McQueen i den berömda biljakten i Bullitt från 1968? → Ford Mustang
 fila-0072 [Billy Wilder] Vem spelar den bortglömda stumfilmsstjärnan Norma Desmond i Sunset Boulevard från 1950? → Gloria Swanson
@@ -62,10 +107,19 @@ fil-0124 [Biografier på film] Vilken film från 2014 skildrar Alan Turings arbe
 fila-0135 [Biografrekord] Hur länge gick Gökboet på bio i Stockholm, vilket är ett svenskt rekord? → I över tio år
 filb-0066 [Biopics] Vilken statsman spelar Gary Oldman i Darkest Hour, en roll som gav honom Oscar 2018? → Winston Churchill
 filb-0079 [Biopics] Vem spelar titelrollen i Richard Attenboroughs Gandhi från 1982? → Ben Kingsley
+* fild-0177 [Björntjänst] Vem ger röst åt Baloo i Disneys nyinspelning av Djungelboken från 2016? → Bill Murray
+* fild-0213 [Bland barnen] Vilken actionstjärna spelar huvudrollen i komedin Dagissnuten från 1990? → Arnold Schwarzenegger
 filb-0082 [Blixen på film] Vem spelar Karen Blixen i Mitt Afrika från 1985? → Meryl Streep
+* fild-0214 [Bluesiga bröder] Vilka två spelar huvudrollerna i The Blues Brothers från 1980? → John Belushi och Dan Aykroyd
+* fild-0191 [Bluffmakare] Vem spelar den unge bluffmakaren Frank Abagnale i Steven Spielbergs Catch Me If You Can? → Leonardo DiCaprio
 fila-0076 [Bogart] Vilken skådespelerska var gift med Humphrey Bogart från 1945 fram till hans död? → Lauren Bacall
 fila-0077 [Bogart] För vilken film fick Humphrey Bogart sin enda Oscar? → Afrikas drottning
 filb-0172 [Bollywood] Vilken sport avgör vadet mellan byborna och engelsmännen i den indiska filmen Lagaan från 2001? → Cricket
+* filc-0118 [Bollywood] Vilken av dessa skådespelare medverkar i den indiska klassikern Sholay från 1975? → Amitabh Bachchan
+* filc-0121 [Bollywood] Vilken indisk skådespelare och regissör kallades ”Indiens Charles Chaplin”? → Raj Kapoor
+* filc-0122 [Bollywood] Vilken skönhetstävling vann Bollywoodstjärnan Aishwarya Rai 1994? → Miss World
+* filc-0123 [Bollywood] På vilket språk är Bollywoodfilmerna gjorda? → Hindi
+* filc-0187 [Bollywood] Vilka inslag har blivit synonyma med Bollywoodfilmer? → Dans- och sångnummer
 fila-0219 [Bond, James Bond] Vilken bilmodell kan förvandlas till ubåt i Bondfilmen Älskade spion från 1977? → Lotus Esprit
 fila-0220 [Bond, James Bond] Vilken klassisk sportbil förknippas med Bond sedan filmen Goldfinger från 1964? → Aston Martin DB5
 fila-0221 [Bond, James Bond] Vilket filmbolag grundade Albert R. Broccoli och Harry Saltzman 1961 för att göra Bondfilmerna? → EON Productions
@@ -73,7 +127,15 @@ filb-0041 [Bondfilmer] Vilken Bondfilm var Daniel Craigs första som agent 007? 
 filb-0045 [Bondfilmer] Vem spelar James Bond för första gången i Iskallt uppdrag från 1987? → Timothy Dalton
 filb-0043 [Bondlåtar] Vem sjunger ledmotivet till Bondfilmen Skyfall från 2012? → Adele
 filb-0044 [Bondlåtar] Vilket band framför ledmotivet till Bondfilmen Levande måltavla från 1985? → Duran Duran
-filb-0199 [Bondskurkar] Vem spelar skurken Le Chiffre i Bondfilmen Casino Royale från 2006? → Mads Mikkelsen
+* fild-0014 [Bondmusik] Vilken brittisk kompositör av många Bondfilmers musik fick Oscar för Mitt Afrika från 1985? → John Barry
+* fild-0115 [Bondmusik] Vem framförde Writing's on the Wall, titelsången till Bondfilmen Spectre som vann Oscar 2016? → Sam Smith
+filb-0199 [Bondskurkar] Vem spelar skurken Le Chiffre i Bondfilmen från 2006? → Mads Mikkelsen
+* fild-0001 [Bondskurkar] Vilken tysk skådespelare spelar skurken i Bondfilmen Goldfinger från 1964? → Gert Fröbe
+* fild-0002 [Bondskurkar] Vad heter Goldfingers hantlangare, spelad av Harold Sakata, som kastar sin hatt som vapen? → Oddjob
+* fild-0003 [Bondskurkar] Vem spelar den ståltandade hantlangaren Hajen (Jaws) i Älskade spion och Moonraker? → Richard Kiel
+* fild-0004 [Bondskurkar] Vilket djur brukar Bondskurken Ernst Stavro Blofeld ha i knät? → En vit perserkatt
+* fild-0005 [Bondskurkar] Vem spelar Ernst Stavro Blofeld i Bondfilmen Spectre från 2015? → Christoph Waltz
+* fild-0007 [Bondskurkar] Vem spelar Bondskurken Francisco Scaramanga i Mannen med den gyllene pistolen från 1974? → Christopher Lee
 fila-0087 [Borta med vinden] Vem spelar Scarlett O'Hara i Borta med vinden från 1939? → Vivien Leigh
 fila-0088 [Borta med vinden] Vem blev den första svarta skådespelaren att vinna en Oscar, för rollen som Mammy i Borta med vinden? → Hattie McDaniel
 fila-0089 [Borta med vinden] Vilken regissör stod 1939 för både Borta med vinden och Trollkarlen från Oz? → Victor Fleming
@@ -86,11 +148,17 @@ filb-0164 [Brasiliansk film] I vilken stads slumkvarter utspelar sig den brasili
 filb-0175 [Brittisk film] Vad vill elvaårige Billy hellre ägna sig åt än boxning i Billy Elliot från 2000? → Balett
 filb-0176 [Brittisk film] Vilken industri har sagt upp männen som börjar strippa i Allt eller inget från 1997? → Stålindustrin
 filb-0177 [Brittisk film] Vem regisserade Trainspotting från 1996? → Danny Boyle
+* filc-0151 [Brittisk film] I vilken stad ligger Ealing Studios, kända för Ealingkomedierna 1947–1955? → London
+* filc-0152 [Brittisk film] Vilken brittisk regissör vann Guldpalmen 1996 med Hemligheter och lögner? → Mike Leigh
 fila-0251 [Brittisk komik] Vad slår väpnarna ihop för att låta som hästhovar i Monty Pythons galna värld från 1975? → Kokosnötskal
 fila-0252 [Brittisk komik] Vilken Beatle var exekutiv producent för Monty Pythons Ett herrans liv från 1979? → George Harrison
 filb-0122 [Bröderna Coen] Vem spelar polischefen Marge Gunderson i bröderna Coens Fargo från 1996? → Frances McDormand
 filb-0123 [Bröderna Coen] Vem spelar Jeffrey Lebowski, kallad The Dude, i The Big Lebowski från 1998? → Jeff Bridges
+* filc-0131 [Buñuel] Till vilket land flyttade Luis Buñuel 1946 och gjorde film där? → Mexiko
+* filc-0132 [Buñuel] Vilken Buñuelfilm från 1972 vann Oscar för bästa utländska film? → Borgarklassens diskreta charm
+* fild-0245 [Bygg så kommer de] Vad bygger bonden på sitt majsfält i Drömmarnas fält från 1989? → En basebollplan
 filb-0056 [Cannes] Med vilken film blev Jane Campion den första kvinnliga regissören att vinna Guldpalmen? → Pianot
+* filc-0008 [Cannes] Vilket specialpris fick Bergmans Sommarnattens leende i Cannes 1956? → Priset för poetisk humor
 filb-0103 [Cannesvinnare] Vilka syskon gjorde Barton Fink, som vann Guldpalmen i Cannes 1991? → Joel och Ethan Coen
 filb-0106 [Cannesvinnare] Vem skrev och regisserade Amour, som vann Guldpalmen i Cannes 2012? → Michael Haneke
 filb-0110 [Cannesvinnare] Vem regisserade Titane, som vann Guldpalmen i Cannes 2021? → Julia Ducournau
@@ -105,13 +173,24 @@ fila-0012 [Chaplins värld] Vilken verklig diktator parodierar Chaplin som Adeno
 fila-0013 [Chaplins värld] Vem förälskar sig luffaren i, i Chaplins film Stadens ljus från 1931? → En blind blomsterförsäljerska
 filb-0230 [Choklad] Vem spelar Willy Wonka i Tim Burtons Kalle och chokladfabriken från 2005? → Johnny Depp
 fil-0031 [Choklad på film] Vem spelade chokladfabrikören i filmatiseringen av Kalle och chokladfabriken från 1971? → Gene Wilder
+* fild-0196 [Cirkuskonster] Vilken cirkusdirektör spelar Hugh Jackman i The Greatest Showman från 2017? → P.T. Barnum
 filb-0231 [Dagboken] Vem spelar Bridget Jones i Bridget Jones dagbok från 2001? → Renée Zellweger
+* fild-0207 [Dansfilm] Vilket arbete har huvudpersonen i Flashdance från 1983 på dagarna? → Svetsare
+* fild-0208 [Dansfilm] Vad är förbjudet i småstaden dit Ren flyttar i Footloose från 1984? → Att dansa
+* fild-0209 [Dansfilm] Vem spelar dansinstruktören Johnny i Dirty Dancing från 1987? → Patrick Swayze
 fil-0085 [Dansk film] Vilken filmrörelse var Lars von Trier med och grundade? → Dogma 95
 fil-0086 [Dansk film] För vilken film vann Lars von Trier Guldpalmen i Cannes år 2000? → Dancer in the Dark
 fil-0087 [Dansk film] Vilken dansk regissör vann Guldpalmen 1992 med Den goda viljan, efter manus av Ingmar Bergman? → Bille August
 fil-0135 [Dansk film] Vilken dansk regissör gjorde den Oscarsbelönade filmen Druk från 2020? → Thomas Vinterberg
-filb-0201 [Dansk film] Vilken film från 1998 var den första som följde Dogma 95-manifestet? → Festen
+filb-0201 [Dansk film] Vilken film från 1998 var den första som följde Lars von Triers filmmanifest? → Festen
 filb-0202 [Dansk film] Vilken dansk regissör vann Oscar för bästa utländska film 2011 med Hämnden? → Susanne Bier
+* filc-0061 [Dansk film] Vilket filmbolag grundade Lars von Trier 1992 tillsammans med Peter Aalbæk Jensen? → Zentropa
+* filc-0062 [Dansk film] Till vilken ö reser Lasse och sonen Pelle i Bille Augusts Pelle Erövraren? → Bornholm
+* filc-0063 [Dansk film] Vilka är Egon Olsens två kumpaner i den danska filmserien Olsen-banden? → Benny och Kjeld
+* filc-0064 [Dansk film] I vilken film av Nicolas Winding Refn gjorde Mads Mikkelsen sin filmdebut 1996? → Pusher
+* filc-0170 [Dansk film] Vad tvingas de tyska krigsfångarna göra i den danska filmen Under sanden från 2015? → Röja landminor
+* filc-0186 [Dansk komedi] Varifrån kommer Egon Olsen i början av nästan varje film om Olsen-banden? → Från fängelset
+* filc-0218 [Dansk komedi] Vem spelade Egon Olsen i de danska filmerna om Olsen-banden? → Ove Sprogøe
 filb-0112 [Dansk triumf] Vilken svensk skådespelare Oscarsnominerades för sin roll i den dansk-svenska filmen Pelle Erövraren? → Max von Sydow
 filb-0146 [Datorer på film] Vilket filmbolag producerade science fiction-filmen Tron från 1982? → Walt Disney Productions
 fila-0095 [David Lean] Vem spelar titelrollen i Lawrence av Arabien från 1962? → Peter O'Toole
@@ -135,30 +214,54 @@ fil-0040 [Disneymagi] Vilken berättelse blev 1940 Walt Disneys andra tecknade l
 fil-0044 [Disneymagi] Vad heter syrsan som är Pinocchios samvete i Disneys film från 1940? → Benjamin Syrsa
 fil-0053 [Disneymagi] Hur många Oscar vann Walt Disney själv under sin karriär som filmproducent? → 22
 fil-0098 [Disneymagi] Vad heter Simbas farbror som tar makten i Lejonkungen? → Scar
+* fild-0118 [Disneymusik] Vilken kompositör skrev Disneysånger tillsammans med textförfattaren Howard Ashman fram till 1992? → Alan Menken
+* fild-0138 [Disneys början] Vilken tecknad kanin skapade Walt Disney för kortfilmer från Universal Pictures 1927? → Oswald the Lucky Rabbit
 fila-0106 [Divor] Vilka två rivaliserande stjärnor spelar systrar i Vad hände med Baby Jane? från 1962? → Bette Davis och Joan Crawford
 fil-0045 [Djungelfilm] Vilket djur är kung Louie i Disneys Djungelboken från 1967? → Orangutang
 fil-0128 [Djur på film] Vilken pingvinart har huvudrollerna i den animerade filmen Happy Feet från 2006? → Kejsarpingvin
 fil-0150 [Djur på film] Vilken hundras är filmhunden Lassie? → Collie
 filb-0240 [Docklivet] Vem spelar titelrollen i filmen Barbie från 2023? → Margot Robbie
 filb-0241 [Docklivet] Vem regisserade Barbie från 2023 och skrev manus med Noah Baumbach? → Greta Gerwig
+* filc-0156 [Dokumentärfilm] I vilken öken bor nomadfamiljen i dokumentären Den gråtande kamelen från 2003? → Gobiöknen
+* filc-0182 [Dokumentärfilm] Vilken dykpionjär gjorde dokumentären Den tysta världen från 1956 tillsammans med Louis Malle? → Jacques-Yves Cousteau
+* filc-0222 [Dokumentärfilm] Vilken svensk dokumentärfilmare gjorde Modstrilogin, som inleddes med Dom kallar oss mods 1968? → Stefan Jarl
 fila-0007 [Dokumentärt] Vilket folk skildras i Robert Flahertys dokumentärfilm Nanook, köldens son från 1922? → Inuiter
 filb-0134 [Dokusåpa] Vem spelar Truman Burbank, ovetande huvudperson i en dokusåpa, i Truman Show från 1998? → Jim Carrey
 fil-0068 [Drakar på film] Var byggdes modellen av draken Katla till filmen Bröderna Lejonhjärta från 1977? → Pinewood Studios utanför London
+* fild-0181 [Drakröst] Vem gör draken Smaugs röst i Peter Jacksons filmer om Hobbiten? → Benedict Cumberbatch
 fila-0222 [Drömfabriken] Vad pryder stenarna i trottoarerna på Hollywood Walk of Fame? → En femuddig stjärna
 filb-0017 [Drömmar] Vad ska Cobb och hans team plantera i en persons undermedvetna i Inception från 2010? → En idé
 filb-0144 [En enda tagning] På vilket sätt ser Birdman från 2014 ut att vara inspelad? → I en enda tagning
 filb-0022 [En galax långt borta] Vad heter episod VI i Star Wars, filmen som hade premiär 1983? → Jedins återkomst
 filb-0023 [En galax långt borta] Vem spelar Rey i Star Wars: The Force Awakens från 2015? → Daisy Ridley
 filb-0252 [Ensam hemma] I vilken stad hamnar Kevin i Ensam hemma 2 från 1992? → New York
+* fild-0215 [Ensam mot alla] Vilket krig är John Rambo veteran från i First Blood från 1982? → Vietnamkriget
 filb-0132 [Ensam på en ö] Vad är Wilson, Tom Hanks rollfigurs låtsaskompis i Cast Away från 2000? → En volleyboll
+* filc-0179 [Europeisk film] Vilken nationalitet har regissören Michael Haneke, född i München 1942? → Österrikisk
+* filc-0219 [Europeisk film] Vilken nederländsk regissör, född i Amsterdam 1938, gjorde bland annat Robocop och Basic Instinct? → Paul Verhoeven
+* fild-0079 [Familjen Corleone] Vem fick sitt genombrott som Sonny Corleone i Gudfadern från 1972? → James Caan
+* fild-0080 [Familjen Corleone] Vilken skådespelerska spelar både Connie Corleone i Gudfadern och Adrian i Rocky? → Talia Shire
 noj-0120 [Fantasy på film] Vem regisserade filmtrilogin Sagan om ringen? → Peter Jackson
 filb-0257 [Fart och bomber] Vem spelar SWAT-polisen Jack Traven i actionfilmen Speed från 1994? → Keanu Reeves
 fila-0154 [Fellini] Vilken skådespelerska var Federico Fellinis hustru och stjärna i La strada? → Giulietta Masina
 fila-0157 [Fellini] I vilken stad föddes regissören Federico Fellini? → Rimini
+* filc-0077 [Fellini] Vad betyder titeln på Federico Fellinis film Amarcord från 1973? → Jag minns
+* filc-0078 [Fellini] Vem spelar den råa kraftkarlen Zampanò i Fellinis La strada från 1954? → Anthony Quinn
+* filc-0172 [Fellini] I vilken fontän vadar Anita Ekberg i Fellinis Det ljuva livet från 1960? → Fontana di Trevi
 filb-0114 [Festivalnamn] Vems filmroll gav Sundance Film Festival dess namn 1991? → Robert Redford
+* filc-0028 [Festivalstäder] På vilken ö i Venedig hålls den årliga filmfestivalen? → Lido
+* filc-0037 [Festivalstäder] I vilken stad arrangeras den afrikanska filmfestivalen Fespaco? → Ouagadougou
+* filc-0039 [Festivalstäder] I vilken tjeckisk kurort hålls en stor internationell filmfestival, som startade 1946? → Karlovy Vary
+* filc-0190 [Festivalstäder] I vilken sydkoreansk stad hålls en av Asiens mest betydande filmfestivaler, första gången 1996? → Busan
 fil-0007 [Film noir] I vilken stad utspelar sig filmen Den tredje mannen från 1949? → Wien
 fila-0074 [Film noir] Vad betyder film noir ordagrant på franska? → Svart film
 fila-0075 [Film noir] Vilken regissör debuterade med Riddarfalken från Malta från 1941? → John Huston
+* filc-0052 [Filmarkiv] Vem grundade det franska filmarkivet Cinémathèque française 1936, tillsammans med Georges Franju? → Henri Langlois
+* filc-0204 [Filmbolag] Vilket stort tyskt filmbolag grundades i Berlin 1917 genom en sammanslagning? → Ufa
+* fild-0216 [Filmcitat] Från vilken film med Tom Cruise kommer repliken "Show me the money"? → Jerry Maguire
+* filc-0054 [Filmens födelse] På vilket kafé i Paris visade bröderna Lumière film för betalande publik första gången 1895? → Grand Café
+* filc-0232 [Filmens födelse] Vad kallades bröderna Lumières apparat för att visa film? → Kinematograf
+* filc-0233 [Filmens födelse] I vilken stad låg fabriken som arbetarna lämnar i en av bröderna Lumières första filmer? → Lyon
 noj-0122 [Filmens födelse] Vilket år höll bröderna Lumière sin första filmvisning för betalande publik? → 1895
 fil-0003 [Filmens pionjärer] Vem regisserade den franska stumfilmen Resan till månen från 1902? → Georges Méliès
 fila-0003 [Filmens pionjärer] Vem regisserade den omdebatterade stumfilmen Nationens födelse från 1915? → D.W. Griffith
@@ -167,6 +270,11 @@ fila-0228 [Filmens pionjärer] Vilken av bröderna Lumières första kortfilmer 
 fila-0248 [Filmfamiljer] Vilken Psycho-stjärna är mor till Jamie Lee Curtis? → Janet Leigh
 fila-0224 [Filmfestivaler] Vilket år hölls den första filmfestivalen i Cannes, efter att kriget skjutit upp den? → 1946
 fila-0225 [Filmfestivaler] Vilken är världens äldsta filmfestival? → Filmfestivalen i Venedig
+* filc-0026 [Filmfestivaler] Vad heter Stockholms filmfestivals främsta pris? → Bronshästen
+* filc-0027 [Filmfestivaler] Vad heter huvudpriset vid Göteborg Film Festival, som går till bästa nordiska film? → Dragon Award
+* filc-0035 [Filmfestivaler] I vilken stad i Utah hålls Sundance Film Festival sedan 1981? → Park City
+* filc-0038 [Filmfestivaler] Vilken skådespelare grundade Tribeca Film Festival i New York 2002, tillsammans med Jane Rosenthal? → Robert De Niro
+* filc-0217 [Filmfestivaler] I vilken svensk stad hålls Fantastisk Filmfestival, med inriktning på fantasy, science fiction och skräck? → Lund
 noj-0016 [Filmfestivaler] Vid vilken filmfestival delas Guldpalmen ut? → Cannes
 noj-0060 [Filmfestivaler] Vilken svensk regissör vann Guldpalmen 2022 med Triangle of Sadness? → Ruben Östlund
 noj-0075 [Filmfestivaler] Vilken film vann Guldpalmen i Cannes 1994? → Pulp Fiction
@@ -182,7 +290,8 @@ noj-0143 [Filmklassiker] I vilken amerikansk delstat utspelar sig filmen Borta m
 noj-0080 [Filmländer] I vilken indisk stad finns filmindustrin som kallas Bollywood? → Mumbai
 filb-0095 [Filmlåtar] Vilket band framför Take My Breath Away, den Oscarsbelönade sången från Top Gun? → Berlin
 filb-0097 [Filmlåtar] Vem spelade in (Everything I Do) I Do It for You till filmen Robin Hood: Prince of Thieves från 1991? → Bryan Adams
-filb-0099 [Filmlåtar] Vilken artist skrev Streets of Philadelphia, som vann Oscar för bästa sång i filmen Philadelphia? → Bruce Springsteen
+filb-0099 [Filmlåtar] Vilken artist skrev sången Streets of Philadelphia, som vann en Oscar för bästa sång? → Bruce Springsteen
+* filc-0238 [Filmmanifest] I vilken tysk stad undertecknade unga regissörer 1962 ett manifest som räknas som den nya tyska filmens födelse? → Oberhausen
 fil-0008 [Filmmusik] Vilket instrument spelade Anton Karas i den berömda temamusiken till Den tredje mannen? → Cittra
 fil-0035 [Filmmusik] För vilken sång fick Bob Dylan en Oscar 2001? → Things Have Changed
 fil-0057 [Filmmusik] Vilken sång från Trollkarlen från Oz (1939) vann en Oscar för bästa originalsång? → Over the Rainbow
@@ -193,29 +302,58 @@ fila-0123 [Filmmusik] Vilken italiensk kompositör skrev musiken till Gudfadern 
 filb-0021 [Filmmusik] Vilken kompositör skrev My Heart Will Go On, ledmotivet till Titanic från 1997, med Will Jennings? → James Horner
 filb-0088 [Filmmusik] För vilken Tarantinofilm fick Ennio Morricone sin Oscar för bästa filmmusik? → The Hateful Eight
 filb-0091 [Filmmusik] Vem skrev musiken till Steven Spielbergs E.T. från 1982, som gav honom en Oscar? → John Williams
+* fild-0092 [Filmmusik] Vilken kompositör skrev musiken till både King Kong från 1933 och Borta med vinden? → Max Steiner
+* fild-0093 [Filmmusik] Vilken kompositör skrev musiken till både Tillbaka till framtiden och Forrest Gump? → Alan Silvestri
+* fild-0094 [Filmmusik] För vilken film belönades Jerry Goldsmith med en Oscar för bästa originalmusik? → Omen
+* fild-0095 [Filmmusik] Vilken kompositör skrev det berömda huvudtemat till Rosa Pantern-filmerna? → Henry Mancini
 fil-0084 [Filmpriser] Vilken konstnär formgav statyetten till det svenska filmpriset Guldbaggen? → Karl Axel Pehrson
 fila-0226 [Filmpriser] Sedan vilket år delas Golden Globe-priset ut? → 1944
+* filc-0043 [Filmpriser] I vilket land delas filmpriset Goya ut? → Spanien
+* filc-0203 [Filmpriser] Vad står förkortningen BAFTA för? → British Academy of Film and Television Arts
 noj-0081 [Filmpriser] Vid vilken filmfestival delas Guldlejonet ut? → Venedig
 noj-0082 [Filmpriser] I vilken stad delas filmpriset Guldbjörnen ut? → Berlin
 noj-0083 [Filmpriser] Sedan vilket år delas det svenska filmpriset Guldbaggen ut? → 1964
-noj-0132 [Filmpriser] Vilken blev 1952 den första svenska filmen att vinna Guldbjörnen i Berlin? → Hon dansade en sommar
+noj-0132 [Filmpriser] Vilken blev 1952 den första svenska filmen att vinna Guldbjörnen? → Hon dansade en sommar
 noj-0150 [Filmpriser] I vilket land delas filmpriset César ut? → Frankrike
 filb-0004 [Filmskurkar] Vem spelar terroristen Hans Gruber i Die Hard från 1988? → Alan Rickman
 filb-0013 [Filmskurkar] Vem spelar Jokern i The Dark Knight från 2008? → Heath Ledger
 filb-0121 [Filmskurkar] Vem fick Oscar 2010 för rollen som SS-översten Hans Landa i Inglourious Basterds? → Christoph Waltz
-filb-0225 [Filmskurkar] Vem spelar seriemördaren Hannibal Lecter i När lammen tystnar från 1991? → Anthony Hopkins
+filb-0225 [Filmskurkar] Vem spelar seriemördaren Hannibal Lecter i filmen från 1991? → Anthony Hopkins
+* fild-0016 [Filmskurkar] Vem fick Oscar för rollen som den stränga syster Ratched i Gökboet från 1975? → Louise Fletcher
+* fild-0017 [Filmskurkar] Vem fick Oscar för rollen som den besatta beundrarinnan Annie Wilkes i Lida (Misery) från 1990? → Kathy Bates
+* fild-0018 [Filmskurkar] Vem fick Oscar för rollen som den kallblodige Anton Chigurh i bröderna Coens No Country for Old Men? → Javier Bardem
+* fild-0019 [Filmskurkar] Vem spelar den onde Agent Smith i Matrix från 1999? → Hugo Weaving
+* fild-0020 [Filmskurkar] Vem fick Oscar för rollen som finanshajen Gordon Gekko i Wall Street från 1987? → Michael Douglas
+* fild-0021 [Filmskurkar] Vem fick Oscar för bästa manliga huvudroll som den korrupte polisen i Training Day från 2001? → Denzel Washington
+* fild-0125 [Filmsmink] Vilken maskör fick Oscar för både En amerikansk varulv i London och Men in Black? → Rick Baker
+* filc-0227 [Filmstilar] Vilket lands filmer förknippas särskilt med diskbänksrealism från slutet av 1950-talet? → Storbritannien
+* filc-0228 [Filmstilar] Vad kallas stilen i fransk film på 1930-talet, med filmer som L'Atalante och Pépé från Marseille? → Poetisk realism
 fil-0142 [Filmstjärnor] Vilken filmstjärna föddes 1926 som Norma Jeane Mortenson? → Marilyn Monroe
 fila-0161 [Filmstudior] Vem invigde den stora filmstudion Cinecittà i Rom 1937? → Benito Mussolini
+* filc-0094 [Filmstudior] I vilken stad ligger filmstudion Studio Babelsberg, öppnad 1912? → Potsdam
 filb-0179 [Filmsverige] Vilket yrke har Daniel Daréus, som återvänder till sin hemby i Så som i himmelen från 2004? → Dirigent
 filb-0182 [Filmsverige] Under vilken titel visades den svenska filmen Fucking Åmål i engelsktalande länder? → Show Me Love
 filb-0185 [Filmsverige] Vems roman bygger Mikael Håfströms Oscarsnominerade Ondskan från 2003 på? → Jan Guillou
 filb-0188 [Filmsverige] Till vilka berg reser Stig-Helmer och Ole i Sällskapsresan II – Snowroller från 1985? → Alperna
+* fild-0106 [Filmsånger] Vem skrev sången You've Got a Friend in Me till Toy Story? → Randy Newman
+* fild-0112 [Filmsånger] Med ledmotivet till vilken film vann Isaac Hayes en Oscar för bästa sång? → Mitt namn är Shaft
+* fild-0113 [Filmsånger] Vilken artist fick Oscar för I Just Called to Say I Love You ur En tjej i rött från 1984? → Stevie Wonder
+* fild-0114 [Filmsånger] Ur vilken film kommer Lionel Richies Oscarsbelönade sång Say You, Say Me? → Vita nätter
+* fild-0116 [Filmsånger] Vem framför den Oscarsbelönade sången You'll Be in My Heart i Disneys Tarzan från 1999? → Phil Collins
 fil-0103 [Filmteknik] Vilken kamerateknik var Stanley Kubrick en av de första att använda, i The Shining från 1980? → Steadicam
 filb-0155 [Filmtyskland] Hur många minuter har Lola på sig att skaffa fram pengarna i Spring Lola från 1998? → 20
 filb-0157 [Filmtyskland] Vem spelar Adolf Hitler i den tyska filmen Undergången från 2004? → Bruno Ganz
 fil-0088 [Finsk film] Vilken finländsk regissör vann juryns stora pris i Cannes 2002 med Mannen utan minne? → Aki Kaurismäki
+* filc-0065 [Finsk film] På vilken dag har den finska krigsfilmen Okänd soldat från 1955 traditionellt visats i finsk tv? → Självständighetsdagen
+* filc-0066 [Finsk film] Vad profilerar sig rockgruppen i Aki Kaurismäkis Leningrad Cowboys Go America med? → Överdimensionerade elvisfrisyrer
+* filc-0067 [Finsk film] I vilken film av sin bror debuterade Aki Kaurismäki som skådespelare 1981? → Lögnaren
+* filc-0069 [Finsk film] I vilken finländsk stad hålls en internationell kortfilmsfestival varje år sedan 1970? → Tammerfors
+* filc-0167 [Finsk film] Till vilket land skickas finske Eero som krigsbarn i filmen Den bästa av mödrar? → Sverige
+* filc-0168 [Finska komiker] Vilken skådespelare spelade den finska filmfiguren Uuno Turhapuro? → Vesa-Matti Loiri
 filb-0012 [Fladdermusmannen] Vem regisserade Batman från 1989 med Michael Keaton i huvudrollen? → Tim Burton
 filb-0233 [Fladdermusmannen] Vem spelar Bruce Wayne i The Batman från 2022? → Robert Pattinson
+* fild-0089 [Framtidens Los Angeles] Vilken rollfigur spelar Harrison Ford i Blade Runner från 1982? → Rick Deckard
+* fild-0090 [Framtidens Los Angeles] Vem spelar replikanten Roy Batty i Blade Runner från 1982? → Rutger Hauer
 filb-0127 [Framtidsvisioner] Vem spelar replikanten K i Denis Villeneuves Blade Runner 2049 från 2017? → Ryan Gosling
 fila-0145 [Fransk film] Vilken skådespelerska spelar Catherine, som både Jules och Jim förälskar sig i, i Truffauts film? → Jeanne Moreau
 fila-0146 [Fransk film] Vem regisserade Paradisets barn från 1945, med manus av Jacques Prévert? → Marcel Carné
@@ -224,47 +362,78 @@ fila-0152 [Fransk film] Vad fraktar lastbilschaufförerna i Henri-Georges Clouzo
 fila-0272 [Fransk film] Vem regisserade En man och en kvinna, som vann Guldpalmen 1966? → Claude Lelouch
 filb-0160 [Fransk film] Vem regisserade den franska science fiction-filmen Det femte elementet från 1997? → Luc Besson
 filb-0162 [Fransk film] Vem spelar servitrisen Amélie i Amelie från Montmartre från 2001? → Audrey Tautou
+* filc-0044 [Fransk film] Vilken djurart följs i den franska Oscarsbelönade dokumentären Pingvinresan från 2005? → Kejsarpingvin
+* filc-0045 [Fransk film] Vem regisserade antikrigsfilmen Den stora illusionen från 1937, om franska krigsfångar? → Jean Renoir
+* filc-0046 [Fransk film] Vilken författare skrev manus till Alain Resnais film Hiroshima – min älskade från 1959? → Marguerite Duras
+* filc-0048 [Fransk film] Vem spelar titelrollen i den franska filmen Cyrano de Bergerac från 1990? → Gérard Depardieu
+* filc-0180 [Fransk film] Vem spelar huvudrollen i Jacques Demys musikalfilm Paraplyerna i Cherbourg från 1964? → Catherine Deneuve
+* filc-0250 [Fransk komedi] Vart förflyttas postchefen Philippe som straff i den franska komedin Bienvenue chez les Ch'tis från 2008? → Till norra Frankrike
 fila-0147 [Fransk komik] Vilken fransk komiker skapade den tystlåtne Monsieur Hulot med pipa och hatt? → Jacques Tati
 fila-0148 [Fransk komik] Vilket pris vann Jacques Tatis Min onkel 1959? → Oscar för bästa utländska film
 fil-0012 [Franska priser] Vem har gett namn åt det franska filmpriset César? → Skulptören César Baldaccini
+* filc-0055 [Franska stjärnor] I vilken Luchino Visconti-film från 1960 fick Alain Delon sitt genombrott? → Rocco och hans bröder
+* filc-0181 [Franska stjärnor] Vilken fransk filmstjärna och sexsymbol blev senare känd som djurrättsaktivist? → Brigitte Bardot
 filb-0206 [Från Pixar] Vilket år köptes Pixar av Disney? → 2006
 filb-0208 [Från Pixar] Vilken Pixarfilm hade världspremiär på filmfestivalen i Cannes i maj 2009? → Upp
 filb-0210 [Från Pixar] Vem regisserade Pixars Insidan ut från 2015, som han även fick idén till? → Pete Docter
+* fild-0248 [Från andra sidan] Vem fick en Oscar för bästa kvinnliga biroll i Ghost från 1990? → Whoopi Goldberg
 fila-0044 [Från bassängen] Vilken olympisk simmare blev känd som Tarzan i filmer från 1932 och framåt? → Johnny Weissmuller
 filb-0009 [Från bok till film] Vilken författares kortroman bygger Nyckeln till frihet från 1994 på? → Stephen King
 filb-0124 [Från bok till film] Vem skrev romanen som David Finchers Fight Club från 1999 bygger på? → Chuck Palahniuk
 filb-0259 [Från rymden] Vad är på väg mot jorden i Michael Bays katastroffilm Armageddon från 1998? → En asteroid
 filb-0077 [Från slummen] I vilken frågesport tävlar Jamal Malik i Slumdog Millionaire från 2008? → Vem vill bli miljonär?
+* fild-0210 [Fyrbenta stjärnor] Vilken hundras är familjens stora hund i filmen Beethoven från 1992? → Sankt bernhardshund
+* fild-0211 [Fyrbenta stjärnor] Vilken hundras tillhör den vilda hunden i filmen Marley & jag från 2008? → Labrador retriever
+* fild-0190 [Fältherrar på film] Vem spelar titelrollen i Ridley Scotts Napoleon från 2023? → Joaquin Phoenix
 fila-0255 [Före Stjärnornas krig] Vem regisserade Sista natten med gänget (American Graffiti) från 1973? → George Lucas
+* fild-0187 [Författare på film] Vilken författare spelar Nicole Kidman i Timmarna, som gav henne en Oscar 2003? → Virginia Woolf
 filb-0148 [Förklädd] Vem spelar Daniel Hillard, som klär ut sig till hushållerska, i Välkommen Mrs. Doubtfire från 1993? → Robin Williams
 fila-0030 [Första Oscarsgalan] Vilken tysk skådespelare fick den allra första Oscarn för bästa manliga huvudroll? → Emil Jannings
-fila-0031 [Första Oscarsgalan] Vem fick den första Oscarn för bästa kvinnliga huvudroll, vid galan 1929? → Janet Gaynor
+fila-0031 [Första Oscarsgalan] Vem fick den första Oscarn för bästa kvinnliga huvudroll? → Janet Gaynor
+* fild-0162 [Galaktiska drottningar] Vem spelar Padmé Amidala i Star Wars: Episod I – Det mörka hotet från 1999? → Natalie Portman
+* fild-0161 [Galaktiska syskon] Vem visar sig vara Luke Skywalkers tvillingsyster i Star Wars? → Leia
 filb-0247 [Gangsterfilm] Vem spelar den kubanske flyktingen Tony Montana i Scarface från 1983? → Al Pacino
 fila-0029 [Garbo] I vilken film från 1939 gjorde Greta Garbo sin första komedi? → Ninotchka
 fila-0209 [Garbo] Vilken regissör följde med Greta Garbo när de bjöds in till Hollywood 1925? → Mauritz Stiller
-fila-0064 [Golden Age] Hur många Oscar fick Det hände en natt med Clark Gable och Claudette Colbert från 1934? → Fem
+* fild-0144 [Ghibli] I vilken förort till Tokyo ligger Ghibli-museet? → Mitaka
+fila-0064 [Golden Age] Hur många Oscar fick filmen från 1934 med Clark Gable och Claudette Colbert i huvudrollerna? → Fem
 fila-0065 [Golden Age] Vilken ängel försöker förtjäna sina vingar i Livet är underbart från 1946? → Clarence
 fila-0066 [Golden Age] Vem spelar den idealistiske senatorn i Mr. Smith i Washington från 1939? → James Stewart
-noj-0064 [Grannlandet] Vad heter ledaren för ligan i den danska filmserien Olsen-banden? → Egon Olsen
+noj-0064 [Grannlandet] Vad heter ledaren för ligan i den danska filmserie där ligan ständigt planerar nya kupper? → Egon Olsen
+* filc-0155 [Grekisk film] Vilken grekisk regissör vann Guldpalmen 1998 med Evigheten och en dag? → Theo Angelopoulos
+* fild-0202 [Grönt ansikte] Vem spelar bankmannen Stanley Ipkiss, som förvandlas i The Mask från 1994? → Jim Carrey
 fila-0120 [Gudfadern] Vem regisserade Gudfadern från 1972? → Francis Ford Coppola
 fila-0121 [Gudfadern] Vem spelar Michael Corleone i Gudfadern-filmerna? → Al Pacino
 fila-0122 [Gudfadern] Vem spelar den unge Vito Corleone i Gudfadern del II från 1974? → Robert De Niro
+* filc-0157 [Guldbaggen] Vilken Bergmanfilm belönades vid den allra första Guldbaggegalan 1964? → Tystnaden
 filb-0118 [Guldbjörnen] Vilken brasiliansk film vann Guldbjörnen vid filmfestivalen i Berlin 1998? → Central do Brasil
-filb-0116 [Guldlejonet] Vem regisserade Poor Things, som vann Guldlejonet vid filmfestivalen i Venedig 2023? → Yorgos Lanthimos
+filb-0116 [Guldlejonet] Vem regisserade Poor Things, som vann Guldlejonet 2023? → Yorgos Lanthimos
 filb-0117 [Guldlejonet] Vilken film av Alfonso Cuarón vann Guldlejonet i Venedig 2018? → Roma
 filb-0101 [Guldpalmen] Vem skrev och regisserade Sex, lögner och videoband, som vann Guldpalmen i Cannes 1989? → Steven Soderbergh
 filb-0104 [Guldpalmen] Vilken dokumentärfilm av Michael Moore vann Guldpalmen i Cannes 2004? → Fahrenheit 9/11
 filb-0107 [Guldpalmen] Vem regisserade Jag, Daniel Blake, som vann Guldpalmen i Cannes 2016? → Ken Loach
+* filc-0034 [Guldpalmen] Från vilket land kom Fyra månader, tre veckor och två dagar, som vann Guldpalmen 2007? → Rumänien
+* filc-0050 [Guldpalmen] Vilka delade Guldpalmen 2013 med Abdellatif Kechiche, regissören av Blå är den varmaste färgen? → Filmens två huvudrollsinnehavare
+* filc-0144 [Guldpalmen] För vilken film, om en strejkledare i Gdańsk, fick Andrzej Wajda Guldpalmen 1981? → Järnmannen
+* filc-0145 [Guldpalmen] Med vilken film vann Emir Kusturica sin första Guldpalm, 1985? → När pappa var borta
 fila-0132 [Gökboet] Vem spelar Randle McMurphy i Gökboet från 1975? → Jack Nicholson
 fila-0133 [Gökboet] Vem regisserade Gökboet från 1975? → Miloš Forman
+* fild-0249 [Gömstället] Var göms Whoopi Goldbergs rollfigur undan gangstrar i En värsting till syster från 1992? → I ett nunnekloster
 fila-0124 [Hajen] Vad heter sommarön där Spielbergs Hajen från 1975 utspelar sig? → Amity
 fila-0261 [Hajen] Vem spelar polischefen Martin Brody i Hajen från 1975? → Roy Scheider
+* fild-0176 [Hakuna matata] Vilket djur är Timon i Disneys Lejonkungen från 1994? → En surikat
+* filc-0022 [Hasse & Tage] Kring vilken skånsk ort spelade Hasse & Tage in Äppelkriget från 1971, som första film i trakten? → Tomelilla
+* filc-0245 [Hasse & Tage] Vilken konstnärs liv, från vaggan till graven, följer Hasse & Tages surrealistiska komedi från 1978? → Pablo Picasso
+* filc-0246 [Hasse & Tage] Vilken nöjespark vill man bygga på natursköna Änglamark i Hasse & Tages Äppelkriget? → Deutschneyland
 fila-0022 [Helan och Halvan] För vilken kortfilm fick Helan och Halvan en Oscar 1932? → Pianoexpressen
 fila-0262 [Helan och Halvan] Vem av Stan Laurel och Oliver Hardy kallas Helan på svenska? → Oliver Hardy
 fila-0267 [Hitchcock] Vilken av dessa filmer regisserades av Alfred Hitchcock? → Fåglarna
+* fild-0246 [Hjälte från Wakanda] Vem spelar kung T'Challa i Black Panther från 2018? → Chadwick Boseman
 filb-0027 [Hogwarts på bio] Vem spelar Albus Dumbledore i de två första filmerna om Harry Potter? → Richard Harris
 filb-0237 [Hogwarts på bio] Vem är främst känd för rollen som Ron Weasley i Harry Potter-filmerna? → Rupert Grint
 filb-0253 [Hogwarts på bio] Vem spelar Lord Voldemort i de sista Harry Potter-filmerna? → Ralph Fiennes
+* fild-0042 [Hogwarts på film] Vem spelar den illvilliga Dolores Umbridge i Harry Potter och Fenixorden från 2007? → Imelda Staunton
+* fild-0043 [Hogwarts på film] Vem spelar Bellatrix Lestrange i filmerna om Harry Potter? → Helena Bonham Carter
 noj-0144 [Hollywood] Vilket ord bildade Hollywoodskylten när den restes 1923? → Hollywoodland
 fil-0029 [Hollywoodklassiker] Vilket instrument spelar Marilyn Monroe som Sugar Kane i I hetaste laget från 1959? → Ukulele
 fil-0113 [Hollywoodklassiker] Vilken tidningsmagnat anses ha varit förebild för Charles Foster Kane i Citizen Kane? → William Randolph Hearst
@@ -273,14 +442,32 @@ fila-0036 [Hollywoods studior] Vilket djur ryter i logotypen för filmbolaget Me
 fila-0037 [Hollywoods studior] Vilket år bildades filmbolaget Metro-Goldwyn-Mayer genom en sammanslagning? → 1924
 fila-0038 [Hollywoods studior] Hur många bröder Warner grundade filmbolaget Warner Bros. 1923? → Fyra
 fila-0040 [Hollywoods studior] Vilka två bolag slogs ihop 1935 och bildade 20th Century Fox? → Fox Film och Twentieth Century Pictures
+* filc-0114 [Hongkongfilm] Vem skrev, regisserade och producerade In the Mood for Love från 2000? → Wong Kar-wai
+* filc-0115 [Hongkongfilm] Var föddes actionstjärnan Jackie Chan 1954? → Hongkong
+* filc-0116 [Hongkongfilm] Vilken skådespelare hade ofta huvudrollen i John Woos actionfilmer från Hongkong? → Chow Yun-fat
+* filc-0117 [Hongkongfilm] I vilken stad grundades filmstudion Shaw Brothers 1925? → Shanghai
 filb-0142 [Hotellet] Vem skrev och regisserade The Grand Budapest Hotel från 2014? → Wes Anderson
 filb-0005 [Husdjur från helvetet] Vad får man inte göra med en mogwai enligt skötselråden i Gremlins från 1984? → Mata den efter midnatt
+* fild-0240 [Hämndbegär] Vem spelar Bruden i Quentin Tarantinos Kill Bill från 2003? → Uma Thurman
+* fild-0250 [Hämndbegär] Vilket djur dödas av gangstrar så att John Wick vill hämnas i filmen från 2014? → Hans hund
+* fild-0034 [Häxor på film] Vem spelar den onda häxan från Väst i Trollkarlen från Oz från 1939? → Margaret Hamilton
+* fild-0159 [Hårda klor] Vad heter den påhittade metall som täcker Wolverines skelett? → Adamantium
 filb-0141 [I Tokyo] I vilken stad utspelar sig Sofia Coppolas Lost in Translation från 2003? → Tokyo
+* fild-0180 [I Underlandet] Vilken rollfigur spelar Johnny Depp i Tim Burtons Alice i Underlandet från 2010? → Den galne hattmakaren
 filb-0019 [I arenan] Vem spelar generalen Maximus i Gladiator från 2000? → Russell Crowe
 filb-0137 [I boxningsringen] Vilken boxare spelar Robert De Niro i Martin Scorseses Tjuren från Bronx från 1980? → Jake LaMotta
+* fild-0039 [I en galax långt borta] Vem spelar Darth Maul i Star Wars: Episod I – Det mörka hotet från 1999? → Ray Park
+* fild-0040 [I en galax långt borta] Vem spelar Kylo Ren i Star Wars: The Force Awakens från 2015? → Adam Driver
+* fild-0041 [I en galax långt borta] Vem är känd för rollen som kejsar Palpatine, Darth Sidious, i Star Wars-filmerna? → Ian McDiarmid
 fila-0071 [I hetaste laget] Till vilken delstat reser damorkestern i Billy Wilders I hetaste laget från 1959? → Florida
 filb-0008 [I klassrummet] Vilket ämne undervisar läraren John Keating i, i Döda poeters sällskap från 1989? → Engelska
 noj-0085 [I köket] Vad drömmer råttan Remy om att bli i Pixarfilmen Råttatouille? → Kock
+* fild-0169 [I regissörsstolen] Vem regisserade Rymdimperiet slår tillbaka från 1980? → Irvin Kershner
+* fild-0170 [I regissörsstolen] Vem regisserade Star Wars: The Force Awakens från 2015? → J.J. Abrams
+* fild-0183 [I regissörsstolen] Vilken mexikansk regissör gjorde Harry Potter och fången från Azkaban från 2004? → Alfonso Cuarón
+* fild-0037 [I ringen] Vem spelar boxaren Clubber Lang i Rocky III från 1982? → Mr. T
+* fild-0071 [I rosa] Vem spelar juriststudenten Elle Woods i Legally Blonde från 2001? → Reese Witherspoon
+* fild-0091 [I rymden hör ingen] Vem spelar androiden Ash i Alien från 1979? → Ian Holm
 fila-0241 [I rymden hörs ingen] Vilken skådespelerska fick sitt genombrott i Ridley Scotts Alien från 1979? → Sigourney Weaver
 fila-0242 [I rymden hörs ingen] Vem regisserade science fiction-skräckfilmen Alien från 1979? → Ridley Scott
 fila-0243 [I rymden hörs ingen] Vad heter rymdfraktskeppet i Alien från 1979? → Nostromo
@@ -289,9 +476,20 @@ fila-0058 [Ikoniska roller] Vilken stjärna står på ett tunnelbanegaller så a
 fila-0107 [Ikoniska roller] Vem fick en Oscar för rollen som advokaten Atticus Finch, i filmen Skuggor över Södern från 1962? → Gregory Peck
 fila-0265 [Ikoniska roller] I vilken stad upptäcker prinsessan Ann friheten i Prinsessa på vift från 1953? → Rom
 fila-0266 [Ikoniska roller] I vilken stad bor Holly Golightly i Frukost på Tiffany's från 1961? → New York
+* fild-0086 [Indiana Jones] Vem spelar Marion Ravenwood i Jakten på den försvunna skatten från 1981? → Karen Allen
+* fild-0087 [Indiana Jones] Vem spelar unge Mutt Williams i Indiana Jones och Kristalldödskallens rike från 2008? → Shia LaBeouf
+* fild-0088 [Indiana Jones] Vad heter Indiana Jones 11-årige kumpan i Indiana Jones och de fördömdas tempel från 1984? → Short Round
+* filc-0127 [Indien på film] Från slummen i vilken stad kommer Jamal Malik i Slumdog Millionaire? → Mumbai
 fila-0182 [Indisk film] Vem regisserade den bengalispråkiga Sången om vägen (Pather Panchali) från 1955? → Satyajit Ray
 fila-0183 [Indisk film] I vilken stad levde den indiske regissören Satyajit Ray från födelse till död? → Calcutta
-fila-0198 [Ingmar Bergman] Vem spelar riddaren som spelar schack med Döden i Det sjunde inseglet från 1957? → Max von Sydow
+* filc-0119 [Indisk film] I vilken stad har den teluguspråkiga filmindustrin Tollywood sitt centrum? → Hyderabad
+* filc-0120 [Indisk film] På vilket språk görs filmerna i Kollywood, filmindustrin i Chennai? → Tamil
+* filc-0188 [Indisk film] Vilken indisk regissör fick en heders-Oscar 1992, några veckor före sin död? → Satyajit Ray
+* filc-0236 [Indisk film] Vilken sång från den indiska filmen RRR vann en Oscar för bästa originalsång? → Naatu Naatu
+* filc-0237 [Indisk film] Under vilken resa förälskar sig Raj och Simran i Bollywoodfilmen Dilwale Dulhania Le Jayenge från 1995? → En semesterresa genom Europa
+* filc-0206 [Indiska stjärnor] Vilken Bollywoodstjärna kallas i medierna ”King Khan”? → Shah Rukh Khan
+* filc-0211 [Indiska stjärnor] Vilken Bollywoodstjärna spelar ingenjörsstudenten Rancho i 3 Idiots från 2009? → Aamir Khan
+fila-0198 [Ingmar Bergman] Vem spelar riddaren som utmanar Döden på ett spel i Det sjunde inseglet från 1957? → Max von Sydow
 fila-0199 [Ingmar Bergman] Vilken Hollywoodroll fick Max von Sydow tack vare Det sjunde inseglet? → Jesus i Mannen från Nasaret
 fila-0200 [Ingmar Bergman] Vilket pris vann Ingmar Bergmans Smultronstället 1958? → Guldbjörnen
 fila-0201 [Ingmar Bergman] Vilka två skådespelerskor spelar sköterskan och patienten i Bergmans Persona från 1966? → Bibi Andersson och Liv Ullmann
@@ -299,8 +497,15 @@ fila-0202 [Ingmar Bergman] Vilken fotograf fick Oscar för Bergmans Viskningar o
 fila-0206 [Ingrid Bergman] Vilken svensk film från 1936 tog Ingrid Bergman till Hollywood? → Intermezzo
 fila-0207 [Ingrid Bergman] Hur många Oscar vann Ingrid Bergman under sin karriär? → Tre
 fila-0208 [Ingrid Bergman] För vilken film fick Ingrid Bergman sin första Oscar? → Gasljus
+* filc-0176 [Ingrid Bergman] För vilken film fick Ingrid Bergman sin tredje Oscar, för bästa kvinnliga biroll? → Mordet på Orientexpressen
 fil-0090 [Inspelningsplatser] Vid vilken norsk klippa spelades scener till Mission: Impossible – Fallout in? → Preikestolen
 fil-0130 [Inspelningsplatser] Vilken antik klippstad syns i Indiana Jones och det sista korståget från 1989? → Petra
+* filc-0146 [Iransk film] Vilken iransk regissör fick Oscar för både Nader och Simin – En separation och The Salesman? → Asghar Farhadi
+* filc-0147 [Iransk film] För vilken film fick Jafar Panahi Guldkameran i Cannes 1995? → Den vita ballongen
+* filc-0220 [Irländsk film] I vilken stad utspelar sig filmen The Commitments från 1991, om ett soulband? → Dublin
+* filc-0070 [Isländsk film] Från vilket land kommer Naturens barn, som Oscarsnominerades för bästa utländska film 1992? → Island
+* filc-0071 [Isländsk film] Vem regisserade den isländska komedin 101 Reykjavík från 2000? → Baltasar Kormákur
+* fild-0137 [Istiden] Vad letar den sabeltandade ekorren Scrat efter ett gömställe åt i Ice Age? → Ett ekollon
 fil-0005 [Italiensk film] Vem regisserade den neorealistiska filmen Cykeltjuven från 1948? → Vittorio De Sica
 fil-0006 [Italiensk film] Vem regisserade filmen 8½ från 1963? → Federico Fellini
 fila-0158 [Italiensk film] Vilken amerikansk stjärna spelar prinsen av Salina i Viscontis Leoparden från 1963? → Burt Lancaster
@@ -308,7 +513,15 @@ fila-0159 [Italiensk film] I vilken stad utspelar sig Michelangelo Antonionis Bl
 fila-0160 [Italiensk film] För vilken film av Vittorio De Sica fick Sophia Loren en Oscar? → De två kvinnorna
 filb-0152 [Italiensk film] Vem regisserade och spelade huvudrollen i Livet är underbart från 1997? → Roberto Benigni
 filb-0153 [Italiensk film] Vem skrev och regisserade Cinema Paradiso från 1988? → Giuseppe Tornatore
+* filc-0074 [Italiensk film] Vart deporteras Guido och hans lille son i den italienska filmen Livet är underbart från 1997? → Till ett koncentrationsläger
+* filc-0075 [Italiensk film] Vilket yrke har Alfredo, pojken Totòs vän, i Cinema Paradiso? → Biografmaskinist
+* filc-0076 [Italiensk film] Vilken poet delar brevbäraren Mario ut post till i Il postino – postiljonen från 1994? → Pablo Neruda
+* filc-0081 [Italiensk film] Vilken regissör gjorde Matteusevangeliet från 1964, om Jesu liv? → Pier Paolo Pasolini
+* filc-0194 [Italiensk film] I vilken stad spelades den Oscarsbelönade italienska filmen Den stora skönheten från 2013 in? → Rom
+* filc-0084 [Italienska stjärnor] I vilken stad föddes den italienska filmstjärnan Claudia Cardinale 1938? → Tunis
+* filc-0016 [Jan Troell] Vilken författares romansvit om Olof filmatiserade Jan Troell i Här har du ditt liv från 1966? → Eyvind Johnson
 fil-0015 [Japansk animation] Vilken figur är Studio Ghiblis maskot? → Totoro
+* filc-0101 [Japansk animation] Vem regisserade den japanska animerade filmen Ghost in the Shell från 1995? → Mamoru Oshii
 fila-0174 [Japansk film] Vilket pris vann Akira Kurosawas Rashomon (Demonernas port) i Venedig? → Guldlejonet
 fila-0175 [Japansk film] Vilken Shakespearepjäs flyttade Akira Kurosawa till samurajmiljö i Blodets tron från 1957? → Macbeth
 fila-0176 [Japansk film] Vilken Kurosawafilm från 1961 gjorde Sergio Leone om till västern i För en handfull dollar? → Yojimbo – Livvakten
@@ -317,13 +530,35 @@ fila-0178 [Japansk film] För vilken film fick Akira Kurosawa en Oscar för bäs
 fila-0181 [Japansk film] Vilken stad föddes och dog den japanske regissören Yasujiro Ozu i? → Tokyo
 filb-0166 [Japansk film] Vilket yrke får den arbetslöse cellisten Daigo i den Oscarsbelönade japanska filmen Avsked från 2008? → Kistläggare
 filb-0167 [Japansk film] Vilken författares novell bygger den japanska Oscarsvinnaren Drive My Car från 2021 på? → Haruki Murakami
+* filc-0099 [Japansk film] Vilken japansk regissör vann regipriset Silverlejonet i Venedig 1953 med Ugetsu monogatari? → Kenji Mizoguchi
+* filc-0100 [Japansk film] Vilket smeknamn använder den japanske regissören och komikern Takeshi Kitano? → Beat Takeshi
+* filc-0102 [Japansk film] Vilka tvingas av en diktatur att slåss mot varandra i den japanska filmen Battle Royale från 2000? → En skolklass
 noj-0139 [Japansk film] Vem regisserade De sju samurajerna från 1954? → Akira Kurosawa
 fila-0151 [Jazz på film] Vilken jazzmusiker improviserade musiken till Louis Malles Hiss till galgen från 1958? → Miles Davis
+* fild-0243 [Jazz på liv och död] Vilket instrument spelar den unge Andrew i Whiplash från 2014? → Trummor
+* fild-0163 [Jediriddare] Vem spelar den unge Obi-Wan Kenobi i Star Wars: Episod I – Det mörka hotet från 1999? → Ewan McGregor
 fil-0152 [Julfilmer] Vem spelar Kevin, som lämnas ensam hemma över julen, i Ensam hemma från 1990? → Macaulay Culkin
+* fild-0205 [Julfilmer] Vem spelar Buddy, som vuxit upp bland tomtenissar, i julkomedin Elf från 2003? → Will Ferrell
+* filc-0020 [Jönssonligan] Vem spelar Charles-Ingvar ”Sickan” Jönsson i den första Jönssonligan-filmen från 1981? → Gösta Ekman
+* filc-0021 [Jönssonligan] Vilken bil tar sig Jönssonligan fram i? → En Chevrolet Impala
+* filc-0200 [Jönssonligan] Vem spelar Sickan i nyinspelningen Se upp för Jönssonligan från 2020? → Henrik Dorsin
+* fild-0193 [Kampen för rättvisa] Vilken medborgarrättsledare spelar David Oyelowo i Selma från 2014? → Martin Luther King
+* fild-0194 [Kampen för rättvisa] Vem spelar titelrollen i Spike Lees Malcolm X från 1992? → Denzel Washington
 fila-0184 [Kampsport] Vilken kampsportsstjärna spelade huvudrollen i I drakens tecken från 1973? → Bruce Lee
 fila-0185 [Kampsport] I vilken stad föddes kampsportsstjärnan Bruce Lee 1940? → San Francisco
+* fild-0073 [Kampsport] Vem spelar karateläraren Mr. Miyagi i Karate Kid-filmerna på 1980-talet? → Pat Morita
 filb-0165 [Kampsport på film] Vem regisserade wuxiafilmen Crouching Tiger, Hidden Dragon från 2000? → Ang Lee
+* filc-0184 [Kampsport på film] I vilken stad föddes kampsportsstjärnan Jet Li 1963? → Peking
+* filc-0216 [Kampsport på film] Vem regisserade den kinesiska kampsportskomedin Kung Fu Hustle från 2004? → Stephen Chow
 filb-0018 [Kassasuccéer] Vilken film gick i januari 2010 om Titanic och blev den film som dragit in mest pengar dittills? → Avatar
+* filc-0089 [Kejserligt] Vilken kejsarinna skildras i filmtrilogin om Sissi från 1955–1957? → Elisabeth av Österrike
+* filc-0090 [Kejserligt] Vem blev redan som tonåring berömd för rollen som Sissi i filmerna från 1950-talet? → Romy Schneider
+* filc-0111 [Kinesisk film] Vilken kinesisk film efter Mo Yans roman vann Guldbjörnen i Berlin 1988? → Det röda fältet
+* filc-0112 [Kinesisk film] Vilken kinesisk skådespelerska brukar kallas regissören Zhang Yimous favoritaktris? → Gong Li
+* filc-0113 [Kinesisk film] Vilket land räknades Crouching Tiger, Hidden Dragon till när den fick Oscar för bästa utländska film? → Taiwan
+* filc-0224 [Kinesisk film] Vilken hustru i ordningen spelar Gong Li i Zhang Yimous Den röda lyktan från 1991? → Den fjärde
+* filc-0230 [Kinesisk film] Vilken scenkonst står i centrum i Chen Kaiges Farväl, min konkubin från 1993? → Pekingopera
+* fild-0200 [Klantiga poliser] Vem spelar polisen Frank Drebin i Den nakna pistolen från 1988? → Leslie Nielsen
 fil-0058 [Klassiska rekvisita] Vilken sorts skor bär Dorothy i filmen Trollkarlen från Oz från 1939? → Rubinröda
 fil-0137 [Klassiska scener] Vilket monument ser Charlton Hestons rollfigur i slutet av Apornas planet från 1968? → Frihetsgudinnan
 fila-0169 [Komik] Vem var den förste att spela kommissarie Clouseau i filmerna om Rosa pantern? → Peter Sellers
@@ -331,20 +566,48 @@ fila-0083 [Komikgäng] Vilken av bröderna Marx var stum på film och bar en bil
 filb-0086 [Kompositörer] Vilken grekisk musiker fick Oscar för musiken till Triumfens ögonblick från 1981? → Vangelis
 filb-0090 [Kompositörer] Vem komponerade den Oscarsbelönade musiken till filmtrilogin om Härskarringen? → Howard Shore
 filb-0093 [Kompositörer] Vilken kompositör skrev musiken till både Batman från 1989 och Edward Scissorhands från 1990? → Danny Elfman
+* fild-0101 [Kompositörer] Vem komponerade och framförde musiken i Ridley Scotts Blade Runner från 1982? → Vangelis
+* fild-0102 [Kompositörer] För vilken film fick Giorgio Moroder Oscar för bästa filmmusik 1979? → Midnight Express
+* fild-0103 [Kompositörer] Vem skrev och producerade syntetiska Axel F, temat till Snuten i Hollywood från 1984? → Harold Faltermeyer
+* fild-0104 [Kompositörer] Vilken kompositör är mest känd för musik till westernfilmer som Sheriffen och Duell i solen? → Dimitri Tiomkin
+* filc-0108 [Koreansk film] Vilken sydkoreansk regissör gjorde monsterfilmen The Host från 2006? → Bong Joon-ho
+* filc-0109 [Koreansk film] Vad kämpar passagerarna mot ombord på snabbtåget i den sydkoreanska filmen Train to Busan? → Zombier
+* filc-0110 [Koreansk film] Vilken sydkoreansk regissör gjorde Oldboy, som vann Bronshästen i Stockholm 2004? → Park Chan-wook
 fila-0256 [Krig och satir] Vem regisserade krigssatiren M*A*S*H från 1970? → Robert Altman
 filb-0083 [Krig på film] I vilket land utspelar sig Oliver Stones Plutonen från 1986? → Vietnam
 filb-0113 [Krig på film] Vem spelar pianisten Władysław Szpilman i Roman Polańskis The Pianist från 2002? → Adrien Brody
 filb-0136 [Krig på film] Vilken landstigning skildras i den 24 minuter långa öppningsscenen i Rädda menige Ryan från 1998? → Omaha Beach
+* fild-0081 [Krigsfilm] Vem spelar den mytomspunne överste Kurtz i Apocalypse Now från 1979? → Marlon Brando
 fila-0233 [Kubrick] I vilket land bodde Stanley Kubrick från början av 1960-talet till sin död? → England
 fila-0234 [Kubrick] Hur många roller spelar Peter Sellers i Kubricks Dr. Strangelove från 1964? → Tre
+* fild-0082 [Kubricks värld] Vem spelar ligaledaren Alex DeLarge i A Clockwork Orange från 1971? → Malcolm McDowell
 fila-0253 [Kultfilm] Vem spelar Dr. Frank-N-Furter i The Rocky Horror Picture Show från 1975? → Tim Curry
 fil-0114 [Kultfilmer] Vem spelar Mia Wallace i Quentin Tarantinos Pulp Fiction? → Uma Thurman
 fila-0084 [Kungen av Hollywood] Vilken skådespelare utsågs 1937 till King of Hollywood? → Clark Gable
 filb-0063 [Kungligt på film] Vilken drottning spelar Helen Mirren i Stephen Frears film The Queen från 2006? → Elizabeth II
 filb-0064 [Kungligt på film] Vilken brittisk kung spelar Colin Firth i The King's Speech från 2010? → Georg VI
+* fild-0189 [Kungligt på film] Vem spelar prinsessan Diana i filmen Spencer från 2021? → Kristen Stewart
+* fild-0224 [Kuppfilm] I vilken stad planerar Danny Ocean att råna tre kasinon i Ocean's Eleven från 2001? → Las Vegas
+* filc-0097 [Kurosawa] Vilket Shakespearedrama flyttade Akira Kurosawa till det medeltida Japan i Ran från 1985? → Kung Lear
+* filc-0098 [Kurosawa] Vilken uppgift får tjuven i Akira Kurosawas Kagemusha från 1980? → Att vara krigsherrens dubbelgångare
+* filc-0229 [Kurosawa] Vilken japansk författares noveller bygger Kurosawas Demonernas port (Rashomon) på? → Ryūnosuke Akutagawa
+* fild-0204 [Kärlek i London] Vilken roll spelar Hugh Grant i Love Actually från 2003? → Storbritanniens premiärminister
 fila-0063 [Kärlek och skandal] Vilken skådespelare var Elizabeth Taylor gift med två gånger? → Richard Burton
 fila-0112 [Laglösa] Vilka två skådespelare spelar titelrollerna i Bonnie och Clyde från 1967? → Faye Dunaway och Warren Beatty
 fila-0117 [Laglösa] Vem spelar polisen Harry Callahan i Dirty Harry från 1971? → Clint Eastwood
+* filc-0056 [Lars von Trier] Hur ser byns hus ut i Lars von Triers film Dogville från 2003? → De är bara ritade på golvet
+* filc-0057 [Lars von Trier] Vad närmar sig jorden i Lars von Triers film Melancholia från 2011? → En planet
+* filc-0058 [Lars von Trier] I vilket land utspelar sig Lars von Triers Breaking the Waves från 1996? → Skottland
+* filc-0059 [Lars von Trier] Vilken isländsk musiker prisades som bästa kvinnliga skådespelare i Cannes 2000 för Dancer in the Dark? → Björk
+* filc-0060 [Lars von Trier] I och kring vilken svensk stad spelades Dancer in the Dark in? → Trollhättan
+* filc-0171 [Lasse Hallström] Till vilket landskap skickas pojken Ingemar över sommaren i Lasse Hallströms Mitt liv som hund? → Småland
+* filc-0134 [Latinamerikansk film] Från vilket land kommer Hemligheten i deras ögon, Oscar för bästa utländska film 2010? → Argentina
+* filc-0135 [Latinamerikansk film] I vilket land uppstod filmrörelsen Cinema Novo på 1960-talet? → Brasilien
+* filc-0136 [Latinamerikansk film] Från vilket land kom En fantastisk kvinna, som vann Oscar för bästa icke-engelskspråkiga film 2018? → Chile
+* fild-0105 [Ledmotiv] Vem skrev musiken till Hitta Nemo, Wall-E och American Beauty? → Thomas Newman
+* fild-0107 [Ledmotiv] För vilken film fick Hans Zimmer sin andra Oscar, år 2022? → Dune
+* fild-0108 [Ledmotiv] För vilken film vann John Williams sin första Oscar, för bearbetad filmmusik? → Spelman på taket
+* fild-0109 [Ledmotiv] Vilken film från 1976 blev kompositören Bernard Herrmanns sista? → Taxi Driver
 filb-0096 [Ledmotivet] Ur vilken film från 1987 kommer den Oscarsbelönade duetten (I've Had) The Time of My Life? → Dirty Dancing
 filb-0098 [Ledmotivet] Vem sjunger den Oscarsbelönade Flashdance... What a Feeling ur filmen Flashdance från 1983? → Irene Cara
 filb-0100 [Ledmotivet] Vem vann Oscar för bästa sång med What Was I Made For? från filmen Barbie, tillsammans med Finneas? → Billie Eilish
@@ -353,22 +616,36 @@ filb-0215 [Lera och dockor] Vilka regisserade Aardmans Flykten från hönsgårde
 filb-0216 [Lera och dockor] Vilken Wallace & Gromit-film vann Oscar för bästa animerade långfilm? → Varulvskaninens förbannelse
 noj-0151 [Lera och ost] Vad älskar uppfinnaren Wallace i filmerna om Wallace och Gromit? → Ost
 fil-0043 [Leranimation] Vem skapade de animerade filmerna om Wallace och Gromit? → Nick Park
+* fild-0133 [Leranimation] I vilken stad grundades den brittiska leranimationsstudion Aardman 1972? → Bristol
+* fild-0134 [Leranimation] Med vilket amerikanskt filmbolag inledde Aardman ett samarbete i och med Flykten från hönsgården? → DreamWorks
 filb-0219 [Lettiskt] Från vilket land kommer den dialoglösa Flow, som vann Oscar för bästa animerade film 2025? → Lettland
 noj-0029 [Ligan] Vilken dansk filmserie låg bakom idén till Jönssonligan? → Olsen-banden
 noj-0030 [Ligan] Vilket smeknamn har Jönssonligans ledare Charles-Ingvar Jönsson? → Sickan
 fil-0001 [Ljudfilmens födelse] Vilken artist sjunger sex sånger i Jazzsångaren från 1927, filmen som bidrog till ljudfilmens genomslag? → Al Jolson
 fila-0018 [Ljudfilmens födelse] Vilken svenskfödd skådespelare spelar Al Jolsons far i Jazzsångaren från 1927? → Warner Oland
 fila-0039 [Ljudfilmens födelse] Vilket filmbolag tog risken att satsa på ljudfilm med Jazzsångaren 1927? → Warner Bros.
+* fild-0139 [Looney Tunes] Vem regisserade merparten av kortfilmerna om Gråben och Hjulben (Wile E. Coyote och Road Runner)? → Chuck Jones
+* filc-0047 [Luc Besson] Vilken sport står i centrum i Luc Bessons film Det stora blå från 1988? → Fridykning
+* fild-0149 [Läderlappen] Vilken tv-läkare tog över Batmans mask i Batman & Robin från 1997? → George Clooney
 fil-0109 [Maffiafilm] Vem spelar maffiabossen Vito Corleone i Gudfadern från 1972? → Marlon Brando
 noj-0074 [Maffiafilm] Vem skrev romanen Gudfadern som filmatiserades av Francis Ford Coppola? → Mario Puzo
+* filc-0215 [Maffian på film] Vilken författares bok om camorran bygger filmen Gomorra från 2008 på? → Roberto Saviano
 filb-0034 [Marvels universum] Vilken film från 2008 är den första i Marvel Cinematic Universe? → Iron Man
 filb-0036 [Marvels universum] Vem regisserade Black Panther från 2018? → Ryan Coogler
 filb-0244 [Marvels universum] Vem spelar Steve Rogers i Captain America: The First Avenger från 2011? → Chris Evans
+* fild-0075 [Maskerade hjältar] Vem spelar Zorro i Zorro – Den maskerade hämnaren från 1998? → Antonio Banderas
+* fild-0062 [Maskinernas krig] Vem spelar Sarah Connor i Terminator från 1984? → Linda Hamilton
+* filc-0234 [Mexikansk film] Vilken mexikansk komiker kallades av Charlie Chaplin för ”världens roligaste man”? → Cantinflas
+* filc-0244 [Mexikansk film] I vilken mexikansk stad föddes regissören Guillermo del Toro? → Guadalajara
 fil-0038 [Midgård på film] Vem spelar trollkarlen Gandalf i Peter Jacksons filmer om Härskarringen? → Ian McKellen
 fil-0123 [Midgård på film] Vem spelar Sam Gamgi i Peter Jacksons filmtrilogi om Härskarringen? → Sean Astin
 filb-0029 [Midgård på film] I vilket land spelades Peter Jacksons filmtrilogi Sagan om ringen in? → Nya Zeeland
 filb-0031 [Midgård på film] Vilken skådespelare var den förste att knytas till Sagan om ringen, som Frodo 1999? → Elijah Wood
 filb-0235 [Midgård på film] Vem spelar hobbiten Bilbo i Hobbit: En oväntad resa från 2012? → Martin Freeman
+* fild-0050 [Midgård på film] Vem spelar alvdrottningen Galadriel i Peter Jacksons Sagan om ringen? → Cate Blanchett
+* filc-0166 [Millennium] Vilken dansk regissör gjorde den svenska filmen Män som hatar kvinnor från 2009? → Niels Arden Oplev
+* fild-0072 [Modevärlden] Vem spelar den fruktade redaktören Miranda Priestly i Djävulen bär Prada från 2006? → Meryl Streep
+* fild-0203 [Modevärlden] Vilket yrke har titelfiguren Derek i komedin Zoolander från 2001? → Fotomodell
 fil-0149 [Monster på film] Vilken skyskrapa klättrar King Kong upp på i filmen från 1933? → Empire State Building
 fila-0041 [Monster på film] Vem spelar monstret i Universals film Frankenstein från 1931? → Boris Karloff
 fila-0042 [Monster på film] Vilken skådespelerska bärs av King Kong i filmen från 1933? → Fay Wray
@@ -376,11 +653,15 @@ fila-0179 [Monster på film] Vilket japanskt filmbolag skapade Godzilla 1954? �
 fila-0180 [Monster på film] Vad heter monstret Godzilla på japanska? → Gojira
 fila-0264 [Monster på film] Vilket slags djur är King Kong i filmen från 1933? → En jättegorilla
 fila-0268 [Monster på film] Vilken skräckstjärna begravdes 1956 iklädd sin Dracula-cape? → Bela Lugosi
+* filc-0209 [Monster på film] Vilken Oscar vann den japanska filmen Godzilla Minus One? → Bästa visuella effekter
+* filc-0210 [Monster på film] Vad kallas japanska jättemonster som Godzilla? → Kaiju
+* fild-0126 [Monsterdesign] Vilken schweizisk konstnär designade utomjordingarna i Alien från 1979? → H.R. Giger
 fila-0090 [Monumentalfilm] Hur många Oscar vann Ben-Hur från 1959? → 11
 fila-0091 [Monumentalfilm] Vilken sorts tävling är den berömda actionscenen mellan Judah och Messala i Ben-Hur från 1959? → Kappkörning med hästvagnar
 fila-0092 [Monumentalfilm] Vem spelar Moses i De tio budorden från 1956? → Charlton Heston
 fila-0093 [Monumentalfilm] Vem regisserade De tio budorden både som stumfilm 1923 och i färg 1956? → Cecil B. DeMille
 noj-0146 [Monumentalfilm] Vem spelar Judah Ben-Hur i filmen Ben-Hur från 1959? → Charlton Heston
+* filc-0161 [Moodysson] Vad startar de trettonåriga flickorna i Lukas Moodyssons Vi är bäst! från 2013? → Ett punkband
 filb-0080 [Mozart på bio] Vem regisserade Amadeus från 1984? → Miloš Forman
 fila-0079 [Musikalens guldålder] Vilken danspartner gjorde tio Hollywoodmusikaler med Fred Astaire, bland annat Top Hat? → Ginger Rogers
 fila-0080 [Musikalens guldålder] Vilken omvälvning i filmbranschen kring 1927 handlar Singin' in the Rain om? → Ljudfilmens genombrott
@@ -396,19 +677,34 @@ noj-0145 [Musikaler] I vilken stad utspelar sig musikalen Sound of Music? → Sa
 filb-0151 [Musikalfilm] Vem regisserade musikalfilmen Moulin Rouge! från 2001? → Baz Luhrmann
 filb-0255 [Musikalfilm] Vem spelar Mia Dolan, en blivande skådespelare, i La La Land från 2016? → Emma Stone
 filb-0256 [Musikalfilm] Vem skrev och regisserade La La Land från 2016? → Damien Chazelle
+* fild-0058 [Musikalfilm] Vem spelar sotaren Bert i Mary Poppins från 1964? → Dick Van Dyke
 fil-0034 [Musikerliv] Vem spelar Johnny Cash i filmen Walk the Line från 2005? → Joaquin Phoenix
 fil-0121 [Musikerliv] Vem spelar Freddie Mercury i filmen Bohemian Rhapsody från 2018? → Rami Malek
 fil-0127 [Musikerliv] Vad heter Beatles första film, som hade premiär 1964? → A Hard Day's Night
+* fild-0184 [Musiklegender på film] Vem fick en Oscar för titelrollen som Ray Charles i Ray från 2004? → Jamie Foxx
+* fild-0188 [Musiklegender på film] Vilken rocksångare spelar Val Kilmer i Oliver Stones The Doors från 1991? → Jim Morrison
+* fild-0076 [Muskelmän] Vilken barbarkrigare spelade Arnold Schwarzenegger i en film från 1982? → Conan
+* fild-0077 [Muskelmän] Vem spelar He-Man i filmen Masters of the Universe från 1987? → Dolph Lundgren
 filb-0243 [Mutanter] Med vilken roll fick Hugh Jackman sitt genombrott i X-Men från 2000? → Wolverine
+* fild-0157 [Mutanter] Vem spelar den äldre Magneto i X-Men-filmerna? → Ian McKellen
+* fild-0158 [Mutanter] Vilken rollfigur spelar Patrick Stewart i X-Men-filmerna? → Professor X
 fil-0101 [Mästaren] Vilken Hitchcockfilm vann Oscar för bästa film? → Rebecca
 fil-0102 [Mästaren] Vilken Hitchcockfilm toppade 2012 British Film Institutes kritikeromröstning om världens bästa film? → Vertigo
 fil-0112 [Mästaren] Vad heter motellet där Marion Crane tar in i Hitchcocks Psycho från 1960? → Bates Motel
 filb-0234 [Mästerdetektiven] Vem spelar Sherlock Holmes i Guy Ritchies film från 2009? → Robert Downey Jr.
+* fild-0084 [Mästerdetektiver] Vilken brittisk skådespelare spelade Sherlock Holmes i fjorton filmer? → Basil Rathbone
+* fild-0085 [Mästerdetektiver] Vem spelar Hercule Poirot i Mordet på Orientexpressen från 1974? → Albert Finney
 fila-0137 [Neo-noir] Vem spelar privatdetektiven Jake Gittes i Chinatown från 1974? → Jack Nicholson
 fila-0153 [Neorealism] Vem regisserade den neorealistiska Rom – öppen stad från 1945? → Roberto Rossellini
+* filc-0085 [Neorealism] Vilken film utsågs till den bästa någonsin i filmtidskriften Sight & Sounds första omröstning 1952? → Cykeltjuven
+* filc-0205 [Neorealism] Under vilken period utspelar sig Roberto Rossellinis Rom – öppen stad? → Under den nazityska ockupationen 1944
+* fild-0061 [Nittiotalskult] Vem spelar Tyler Durden i Fight Club från 1999? → Brad Pitt
 filb-0138 [Nolan] Vilken minnesstörning lider huvudpersonen Leonard av i Christopher Nolans Memento från 2000? → Anterograd amnesi
 filb-0139 [Nolan] Vilken evakuering under andra världskriget skildras i Christopher Nolans Dunkirk från 2017? → Operation Dynamo
 filb-0140 [Nolan] Vem spelar J. Robert Oppenheimer i Christopher Nolans Oppenheimer från 2023? → Cillian Murphy
+* fild-0015 [Nordbor i Bond] Vilken dansk skådespelare spelar den mystiske Mr. White i tre Bondfilmer med Daniel Craig? → Jesper Christensen
+* filc-0068 [Nordbor i Hollywood] Vilken finländsk regissör gjorde actionfilmerna Die Hard 2 och Cliffhanger? → Renny Harlin
+* fild-0142 [Nordisk animation] Vilken norsk filmskapare gjorde dockfilmen Flåklypa Grand Prix? → Ivo Caprino
 fila-0192 [Nordisk film] Vilken dokumentärfilm blev 1951 den första norska filmen att vinna en Oscar? → Kon-Tiki
 fila-0193 [Nordisk film] Vilken norsk konståkerska blev en av Hollywoods högst betalda skådespelerskor på 1930-talet? → Sonja Henie
 fila-0194 [Nordisk film] Vems flykt till Sverige 1943 skildras i den norska filmen Nio liv från 1957? → Jan Baalsruds
@@ -417,21 +713,46 @@ fila-0196 [Nordisk film] I vilken stad föddes den norska skådespelerskan Liv U
 fila-0197 [Nordisk film] Vilken av Carl Th. Dreyers filmer vann Guldlejonet i Venedig 1955? → Ordet
 noj-0131 [Nordisk film] Vilken dansk film efter en berättelse av Karen Blixen fick Oscar för bästa utländska film 1988? → Babettes gästabud
 filb-0094 [Nordisk filmmusik] För vilken film från 2019 fick isländska Hildur Guðnadóttir Oscar för bästa filmmusik? → Joker
+* fild-0100 [Nordisk filmmusik] Vilken isländsk kompositör prisades vid Golden Globe-galan 2015 för musiken till The Theory of Everything? → Jóhann Jóhannsson
 fila-0024 [Nordisk stumfilm] Vilken dansk skådespelerska räknas som en av stumfilmens första stora stjärnor? → Asta Nielsen
 fila-0025 [Nordisk stumfilm] Vilket danskt filmbolag startade Ole Olsen i Köpenhamn 1906? → Nordisk Film
 fila-0034 [Nordisk stumfilm] Vilken dansk regissör gjorde stumfilmen En kvinnas martyrium om Jeanne d'Arc från 1928? → Carl Theodor Dreyer
 fila-0035 [Nordisk stumfilm] Vilken roll spelade regissören Benjamin Christensen själv i sin film Häxan från 1922? → Djävulen
+* filc-0041 [Nordiska filmpriser] I vilken stad delas det norska filmpriset Amanda ut, i samband med den norska filmfestivalen? → Haugesund
+* filc-0042 [Nordiska filmpriser] Efter vem är det danska filmpriset Robert uppkallat? → Skulptören Robert Jacobsen
+* filc-0169 [Nordiska filmpriser] Efter vilka är det danska filmpriset Bodil uppkallat? → Skådespelarna Bodil Ipsen och Bodil Kjer
 filb-0203 [Norsk film] Vem spelar Julie i Joachim Triers Världens värsta människa, en roll som gav henne pris i Cannes 2021? → Renate Reinsve
 filb-0204 [Norsk film] Vilket land kommer Oscarsnominerade Elling från 2001 ifrån? → Norge
+* filc-0072 [Norsk film] Vad heter racerbilen i den norska dockfilmen Flåklypa Grand Prix från 1975? → Il Tempo Gigante
+* filc-0073 [Norsk film] Vilken norsk skådespelerska regisserade Trolösa, efter manus av Ingmar Bergman? → Liv Ullmann
+* filc-0223 [Norsk film] Vad för slags djur är Solan Gundersen i den norska dockfilmen Flåklypa Grand Prix? → En skata
 fila-0141 [Nya vågen] Vem regisserade De 400 slagen från 1959, sin första långfilm? → François Truffaut
 fila-0142 [Nya vågen] Vad heter pojken som är huvudperson i Truffauts De 400 slagen från 1959? → Antoine Doinel
 fila-0143 [Nya vågen] Vem regisserade Till sista andetaget från 1960 med Jean-Paul Belmondo? → Jean-Luc Godard
 fila-0144 [Nya vågen] Vad kallas den franska filmrörelse kring 1960 som Godard, Truffaut och Agnès Varda förknippas med? → Nya vågen
-fil-0047 [Nyinspelningar] Vilken westernfilm från 1960 är en nyinspelning av Akira Kurosawas De sju samurajerna? → 7 vågade livet
+* filc-0049 [Nya vågen] Vem regisserade Cléo från 5 till 7 från 1962? → Agnès Varda
+* filc-0051 [Nya vågen] Vilket franskt filmmagasin, startat 1951, skrev Godard och Truffaut i innan de blev regissörer? → Cahiers du cinéma
+* filc-0213 [Nya vågen] I vilket land föddes Anna Karina, Jean-Luc Godards stjärna i sju filmer? → Danmark
+fil-0047 [Nyinspelningar] Vilken westernfilm från 1960 är en nyinspelning av De sju samurajerna? → 7 vågade livet
 filb-0085 [Nyinspelningar] Vilken Hongkongfilm är Martin Scorseses The Departed från 2006 en nyinspelning av? → Infernal Affairs
+* fild-0006 [Nyinspelningar] Vilken Bondfilm från 1965 är den inofficiella Never Say Never Again från 1983 en ny version av? → Åskbollen
+* fild-0033 [Nyinspelningar] Vem spelar Max Cady i originalet Cape Fear från 1962, som Martin Scorsese gjorde om 1991? → Robert Mitchum
+* fild-0178 [Nyinspelningar] Vem spelar Belle i Disneys nyinspelning av Skönheten och odjuret från 2017? → Emma Watson
+* fild-0221 [Nyinspelningar] Från vilket land kom originalet till komedin Tre män och en baby från 1987? → Frankrike
+* fild-0223 [Nyinspelningar] Vem regisserade nyinspelningen av West Side Story från 2021? → Steven Spielberg
+* filc-0149 [Nyzeeländsk film] Vilket folks traditioner skildras i den nyzeeländska filmen Whale Rider från 2002? → Maoriernas
+* filc-0193 [Nyzeeländsk film] Från vilket land kommer regissören Jane Campion? → Nya Zeeland
+* fild-0242 [Nätverkande] Vem spelar Mark Zuckerberg i The Social Network från 2010? → Jesse Eisenberg
+* fild-0212 [Omaka tvillingar] Vem spelar Arnold Schwarzeneggers tvillingbror i komedin Twins från 1988? → Danny DeVito
 filb-0020 [Ombord på Titanic] Vem spelar Rose DeWitt Bukater i Titanic från 1997? → Kate Winslet
+* fild-0048 [Ombord på Titanic] Vad heter Leonardo DiCaprios rollfigur i Titanic från 1997? → Jack Dawson
 filb-0048 [Omöjliga uppdrag] Vilken rollfigur spelar Tom Cruise i filmerna om Mission: Impossible? → Ethan Hunt
 filb-0049 [Omöjliga uppdrag] Vem spelar Ilsa Faust i flera filmer om Mission: Impossible sedan 2015? → Rebecca Ferguson
+* fild-0030 [Onda planer] Vem spelar Pingvinen i Batman – återkomsten från 1992? → Danny DeVito
+* fild-0031 [Onda planer] Vem spelar Jokern i Tim Burtons Batman från 1989? → Jack Nicholson
+* fild-0038 [Onda planer] Vem spelar skurken Bane i The Dark Knight Rises från 2012? → Tom Hardy
+* fild-0150 [Onda planer] Vem spelar Gåtan i Batman Forever från 1995? → Jim Carrey
+* fild-0154 [Onda planer] Vilken rollfigur spelar Margot Robbie i Suicide Squad från 2016? → Harley Quinn
 fila-0223 [Oscar] Vilket år grundades den amerikanska filmakademin, som delar ut Oscar? → 1927
 fila-0229 [Oscar] Vilken komiker var värd för Oscarsgalan nitton gånger mellan 1940 och 1978? → Bob Hope
 fila-0230 [Oscar] Vem blev 1964 den förste afroamerikan att vinna Oscar för bästa manliga huvudroll? → Sidney Poitier
@@ -441,6 +762,9 @@ fil-0010 [Oscarsgalan] Vad föreställer Oscarsstatyetten? → En riddare
 fila-0257 [Oscarsgalan] Vem fick postumt en Oscar för rollen som nyhetsuppläsaren Howard Beale i Network från 1976? → Peter Finch
 fila-0258 [Oscarsgalan] Vilken film med Dustin Hoffman och Jon Voight vann Oscar för bästa film 1970? → Midnight Cowboy
 fila-0259 [Oscarsgalan] Vilken film från 1979 handlar om en vårdnadstvist mellan Dustin Hoffman och Meryl Streep? → Kramer mot Kramer
+* fild-0233 [Oscarsgalan] Hur många Oscar vann Everything Everywhere All at Once vid galan 2023? → Sju
+* fild-0234 [Oscarsgalan] Vilken film om en hörande tonåring i en döv familj vann Oscar för bästa film 2022? → CODA
+* fild-0235 [Oscarsgalan] För vilken film fick Hilary Swank sin andra Oscar, i rollen som boxare? → Million Dollar Baby
 noj-0026 [Oscarsgalan] Hur många Oscar vann filmen Titanic vid Oscarsgalan 1998? → 11
 noj-0065 [Oscarsgalan] För vilken film vann Alicia Vikander en Oscar för bästa kvinnliga biroll 2016? → The Danish Girl
 fil-0004 [Oscarshistoria] Vilken krigsfilm vann den allra första Oscarn för bästa film? → Wings
@@ -454,35 +778,56 @@ fila-0134 [Oscarsrekord] Vilken film vann 1935 som första film de fem tyngsta O
 filb-0033 [Oscarsrekord] Hur många Oscar vann Sagan om konungens återkomst från 2003? → 11
 filb-0055 [Oscarsrekord] För vilken film vann Chloé Zhao Oscar för bästa regi vid galan 2021? → Nomadland
 filb-0072 [Oscarsrekord] Vilken film blev vid galan 1992 den första skräckfilmen att vinna Oscar för bästa film? → När lammen tystnar
-filb-0014 [Oscarsvinnare] Vem fick Oscar för bästa manliga huvudroll vid galan 2020 för titelrollen i Joker? → Joaquin Phoenix
+* fild-0117 [Oscarsrekord] Vilken Hollywoodkompositör vann nio Oscar, det tredje högsta antalet för en enskild person? → Alfred Newman
+* fild-0131 [Oscarsrekord] I vilken kategori vann Stanley Kubrick sin enda Oscar, för 2001 – ett rymdäventyr? → Bästa visuella effekter
+* fild-0229 [Oscarsrekord] Vem har rekordet för flest Oscarsnomineringar bland skådespelare? → Meryl Streep
+* fild-0230 [Oscarsrekord] Vilket barn vann en Oscar för Paper Moon från 1973 och är den yngsta som vunnit för en roll? → Tatum O'Neal
+* fild-0231 [Oscarsrekord] Vilken skådespelare blev först med att vinna tre Oscar för bästa manliga huvudroll? → Daniel Day-Lewis
+* fild-0232 [Oscarsrekord] Vilken kostymtecknare vann åtta Oscar under sin karriär? → Edith Head
+* fild-0132 [Oscarsstatyetten] Vilken scenograf ritade förlagan till Oscarsstatyetten, som skulptören George Stanley sedan formade? → Cedric Gibbons
+filb-0014 [Oscarsvinnare] Vem fick Oscar för bästa manliga huvudroll vid galan 2020? → Joaquin Phoenix
 filb-0058 [Oscarsvinnare] Vem regisserade The Shape of Water, som vann Oscar för bästa film 2018? → Guillermo del Toro
-filb-0060 [Oscarsvinnare] Vem vann Oscar för bästa regi 2016 för The Revenant? → Alejandro González Iñárritu
+filb-0060 [Oscarsvinnare] Vem vann Oscar för bästa regi vid galan 2016? → Alejandro González Iñárritu
 filb-0071 [Oscarsvinnare] För vilken film fick Tom Hanks sin första Oscar för bästa manliga huvudroll? → Philadelphia
 noj-0149 [Oscarsvinnare] Vem spelar titelrollen i Forrest Gump från 1994? → Tom Hanks
 filb-0251 [Pandora] Vem spelar marinsoldaten Jake Sully i Avatar från 2009? → Sam Worthington
 fila-0254 [Parodier] Vem regisserade skräckparodin Det våras för Frankenstein från 1974? → Mel Brooks
 filb-0024 [Pirater] Vem spelar Bootstrap Bill Turner i Pirates of the Caribbean: Död mans kista från 2006? → Stellan Skarsgård
 filb-0025 [Pirater] Vem spelar kapten Jack Sparrow i Pirates of the Caribbean från 2003? → Johnny Depp
+* fild-0059 [Pirater] Vem spelar den bläckfiskskäggige kaptenen Davy Jones i Pirates of the Caribbean: Död mans kista? → Bill Nighy
+* fild-0060 [Pirater] Vem spelar kapten Barbossa i Pirates of the Caribbean: Svarta Pärlans förbannelse från 2003? → Geoffrey Rush
 filb-0205 [Pixar] Från vilket filmbolag knoppades Pixar av när företaget grundades 1986? → Lucasfilm
-filb-0207 [Pixar] Vem regisserade Toy Story, den första helt datoranimerade långfilmen, från 1995? → John Lasseter
+filb-0207 [Pixar] Vem regisserade filmen Toy Story från 1995? → John Lasseter
 filb-0209 [Pixar] Vem skrev och regisserade Pixars Råttatouille från 2007? → Brad Bird
 filb-0211 [Pixar] Under vilken mexikansk högtid råkar Miguel hamna i dödsriket i Pixars Coco från 2017? → De dödas dag
+* fild-0147 [Pixar] I vilken stad i Kalifornien har Pixar sitt huvudkontor? → Emeryville
 fil-0021 [Pixarfigurer] Vad heter cowboydockan som är Andys favoritleksak i Toy Story? → Woody
 fil-0129 [Pixarfigurer] Vilken leksak i Toy Story är övertygad om att han är en riktig rymdjägare? → Buzz Lightyear
 fil-0033 [Politik på film] Vilken film från 1976 med Dustin Hoffman och Robert Redford skildrar Watergateaffären? → Alla presidentens män
+* filc-0142 [Polsk film] Vad bygger de tio filmerna i Krzysztof Kieślowskis Dekalogen från 1989 på? → De tio budorden
+* filc-0143 [Polsk film] Vem regisserade den svartvita polska Oscarsvinnaren Ida från 2013? → Paweł Pawlikowski
+* filc-0192 [Polsk film] I vilken polsk stad ligger filmskolan där Krzysztof Kieślowski studerade? → Łódź
 filb-0130 [Postapokalyps] Vem spelar Imperator Furiosa i Mad Max: Fury Road från 2015? → Charlize Theron
 filb-0062 [Presidenter på film] Vem spelar Abraham Lincoln i Steven Spielbergs Lincoln från 2012? → Daniel Day-Lewis
+* fild-0160 [Prisjakt i rymden] Vilket yrke har Boba Fett i Star Wars-filmerna? → Prisjägare
+* filc-0029 [Prisregn] Vad heter priset som delas ut till bästa skådespelare vid filmfestivalen i Venedig? → Volpipokalen
+* filc-0036 [Prisregn] Vad heter huvudpriset vid filmfestivalen i schweiziska Locarno? → Guldleoparden
+* fild-0179 [Pälsgalen] Vem spelar titelrollen i Disneyfilmen Cruella från 2021? → Emma Stone
 filb-0102 [På Croisetten] Vilken regissör vann Guldpalmen i Cannes 1990 med Wild at Heart? → David Lynch
 filb-0105 [På Croisetten] Vem regisserade The Tree of Life med Brad Pitt, som vann Guldpalmen i Cannes 2011? → Terrence Malick
 filb-0109 [På Croisetten] Vilken japansk regissör vann Guldpalmen i Cannes 2018 med Shoplifters? → Hirokazu Kore-eda
-fil-0011 [På festival] Vilket år instiftades Guldpalmen vid filmfestivalen i Cannes? → 1955
+* filc-0198 [På bio] Vad hette biografkedjan Filmstaden tidigare? → SF Bio
+fil-0011 [På festival] Vilket år instiftades Guldpalmen? → 1955
 fil-0083 [På festival] I vilken svensk stad hålls sedan 1979 en stor filmfestival varje januari? → Göteborg
+* filc-0086 [På italienska] Vad betyder giallo, namnet på en italiensk thrillergenre som Dario Argento är känd för? → Gul
+* filc-0243 [På japanska] Vad betyder hanabi, titeln på Takeshi Kitanos film som vann Guldlejonet 1997? → Fyrverkeri
 filb-0087 [På löparbanan] Vilka olympiska spel skildras i den brittiska filmen Triumfens ögonblick från 1981? → Paris 1924
 filb-0174 [På motorcykel] Vilken blivande revolutionär skildras som ung i Dagbok från en motorcykel från 2004? → Che Guevara
 filb-0180 [På svensk bio] Vilken skådespelare spelar titelrollen i filmen En man som heter Ove från 2015? → Rolf Lassgård
 filb-0183 [På svensk bio] Vem skrev och regisserade Fucking Åmål från 1998? → Lukas Moodysson
 filb-0186 [På svensk bio] Vem spelar Johan ”JW” Westlund i Snabba cash från 2010? → Joel Kinnaman
 filb-0189 [På svensk bio] Vem regisserade Änglagård från 1992 med Helena Bergström? → Colin Nutley
+* fild-0201 [Radarpar] Vem har huvudrollen tillsammans med Jim Carrey i Dum & Dummare från 1994? → Jeff Daniels
 fil-0054 [Regissörer] För vilken film fick Steven Spielberg sin första Oscar för bästa regi? → Schindler's List
 fil-0115 [Regissörer] Vem regisserade Forrest Gump från 1994? → Robert Zemeckis
 fil-0155 [Regissörer] Vem regisserade Oppenheimer, som fick Oscar för bästa film 2024? → Christopher Nolan
@@ -491,24 +836,49 @@ filb-0030 [Ringens värld] Vem fick rollen som Aragorn i Peter Jacksons Sagan om
 filb-0032 [Ringens värld] Vem gjorde röst och rörelser för Gollum i Peter Jacksons filmer om Härskarringen? → Andy Serkis
 filb-0236 [Ringens värld] Vem fick sitt stora genombrott som alven Legolas i Sagan om ringen 2001? → Orlando Bloom
 filb-0111 [Roadmovie] Vilken tysk regissör gjorde Paris, Texas, som vann Guldpalmen i Cannes 1984? → Wim Wenders
+* fild-0063 [Roadmovie] Vilka två skådespelerskor spelar titelrollerna i Thelma & Louise från 1991? → Susan Sarandon och Geena Davis
+* fild-0165 [Robotar på film] Vilken robot har Anthony Daniels spelat i Star Wars-filmerna? → C-3PO
+* fild-0166 [Robotar på film] Vem satt inuti roboten R2-D2 i den ursprungliga Star Wars-trilogin? → Kenny Baker
 filb-0016 [Rollbesättning] Vem spelar Morpheus i Matrix från 1999? → Laurence Fishburne
+* fild-0022 [Rollen som skurk] Vem spelar SS-officeren Amon Göth i Schindler's List från 1993? → Ralph Fiennes
+* fild-0036 [Rollen som skurk] Vem spelar hushållerskan Mrs. Danvers i Rebecca från 1940? → Judith Anderson
 fil-0032 [Romaner på film] Vem spelade Mr Darcy både i BBC:s Stolthet och fördom från 1995 och i filmerna om Bridget Jones? → Colin Firth
 fil-0049 [Romaner på film] Vem spelade Jay Gatsby i filmatiseringen av Den store Gatsby från 1974? → Robert Redford
 fil-0055 [Romaner på film] Vems bästsäljande roman bygger Steven Spielbergs Hajen från 1975 på? → Peter Benchley
 fil-0104 [Romaner på film] Vem skrev romanen som Stanley Kubricks A Clockwork Orange bygger på? → Anthony Burgess
 fil-0125 [Romaner på film] Vilken fransk regissör filmatiserade Ray Bradburys Fahrenheit 451 år 1966? → François Truffaut
+* filc-0103 [Romaner på film] Vilken brittisk författares bok bygger Miyazakis Det levande slottet från 2004 på? → Diana Wynne Jones
+* filc-0214 [Romaner på film] Vilken författares roman bygger den franska filmen Jean de Florette från 1986 på? → Marcel Pagnol
 filb-0226 [Romantik] Vem spelar Vivian Ward mot Richard Gere i Pretty Woman från 1990? → Julia Roberts
+* fild-0069 [Romantisk komedi] Vem spelar Sally Albright i När Harry träffade Sally... från 1989? → Meg Ryan
+* fild-0206 [Romantisk komedi] Vem spelar mot Tom Hanks i Sömnlös i Seattle från 1993? → Meg Ryan
+* filc-0023 [Ruben Östlund] Vilken händelse utlöser krisen i familjen i Ruben Östlunds Turist från 2014? → En lavin
 filb-0131 [Rymden på bio] Vem spelar piloten Cooper i Christopher Nolans Interstellar från 2014? → Matthew McConaughey
 filb-0135 [Rymden på bio] Vem spelar astronauten Ryan Stone i Gravity från 2013? → Sandra Bullock
+* fild-0155 [Rymdens väktare] Vad heter den trädlika figuren som Vin Diesel ger röst åt i Guardians of the Galaxy? → Groot
+* fild-0156 [Rymdens väktare] Vilket djur är den vapengalne Rocket i Guardians of the Galaxy? → En tvättbjörn
 filb-0001 [Rymdskräck] Vem spelar Ellen Ripley i Aliens – Återkomsten från 1986? → Sigourney Weaver
+* fild-0168 [Rymdspioner] Vad ska rebellerna stjäla i Star Wars-filmen Rogue One från 2016? → Ritningarna till Dödsstjärnan
 fil-0051 [Rymdäventyr] Vad heter den första uppföljaren till Stjärnornas krig, från 1980? → Rymdimperiet slår tillbaka
-fil-0052 [Rymdäventyr] Vilket företag köpte rättigheterna till Star Wars av George Lucas 2012? → Walt Disney Company
+fil-0052 [Rymdäventyr] Vilket företag köpte rättigheterna till Star Wars av dess skapare 2012? → Walt Disney Company
 fila-0263 [Rymdäventyr] Vad heter Han Solos andrepilot, en wookie, i Stjärnornas krig från 1977? → Chewbacca
 noj-0078 [Rymdäventyr] Vem skapade Star Wars, vars första film hade premiär 1977? → George Lucas
+* filc-0139 [Rysk film] Vad är speciellt med Aleksandr Sokurovs Den ryska arken från 2002? → Den är inspelad i en enda tagning
+* filc-0191 [Rysk film på Gotland] På vilken svensk ö spelade Andrej Tarkovskij in sin sista film Offret? → Gotland
 fila-0232 [Rättegångsdrama] Vem regisserade rättegångsdramat 12 edsvurna män från 1957? → Sidney Lumet
+* filc-0032 [Röda mattan] Under vilken månad hålls filmfestivalen i Cannes sedan 1952? → Maj
+* filc-0033 [Röda mattan] Vilken händelse gjorde att filmfestivalen i Cannes avbröts 1968? → Majrevolten
+* fild-0127 [Rörelsefångst] Vem spelar fem roller med hjälp av performance capture i Polarexpressen från 2004? → Tom Hanks
+* fild-0035 [Röster bakom] Vem gör rösten till den elake Scar i originalversionen av Lejonkungen från 1994? → Jeremy Irons
+* fild-0146 [Röster bakom] Vem gör talrösten till Jessica Rabbit i Vem satte dit Roger Rabbit från 1988? → Kathleen Turner
+* fild-0171 [Röster bakom] Vem gör Åsnans röst i originalversionen av Shrek från 2001? → Eddie Murphy
+* fild-0172 [Röster bakom] Vem gör prinsessan Fionas röst i originalversionen av Shrek från 2001? → Cameron Diaz
+* fild-0174 [Röster bakom] Vem gör den enögde Mike Wazowskis röst i originalversionen av Monsters, Inc.? → Billy Crystal
+* fild-0238 [Röster bakom] Vem har gjort Yodas röst i Star Wars-filmerna, bland annat i The Force Awakens? → Frank Oz
 filb-0052 [Röster i rutan] Vem gör rösten till Shrek i originalversionen av filmen från 2001? → Mike Myers
 filb-0053 [Röster i rutan] Vem gör den engelska rösten till cowboydockan Woody i Toy Story från 1995? → Tom Hanks
 fil-0099 [Sagofigurer] Vad för slags varelse är Shrek? → Ett träsktroll
+* fild-0023 [Sagoskurkar] Vem spelar den onda fen i Maleficent från 2014? → Angelina Jolie
 filb-0133 [Samma dag igen] I vilken liten stad fastnar Bill Murrays väderreporter i Måndag hela veckan från 1993? → Punxsutawney
 filb-0150 [Satir] Vem regisserade den satiriska komedin Jojo Rabbit från 2019? → Taika Waititi
 fil-0048 [Science fiction] Vilka regisserade science fiction-filmen Matrix från 1999? → Syskonen Wachowski
@@ -521,14 +891,25 @@ fila-0130 [Scorsese] Vem spelar taxichauffören Travis Bickle i Taxi Driver frå
 fila-0131 [Scorsese] Vilket pris vann Martin Scorseses Taxi Driver vid filmfestivalen i Cannes 1976? → Guldpalmen
 noj-0032 [Sedlar och stjärnor] Vilken filmregissör pryder den svenska tvåhundrakronorssedel som blev giltig 2015? → Ingmar Bergman
 filb-0125 [Seriemördare] Efter vilket tema mördar seriemördaren sina offer i David Finchers Seven från 1995? → De sju dödssynderna
+* fild-0218 [Shakespeare på skolgården] Vilken Shakespearepjäs bygger ungdomsfilmen 10 orsaker att hata dig från 1999 på? → Så tuktas en argbigga
 filb-0074 [Skottland på film] Vem fick Oscar för bästa regi för Braveheart, där han även spelar William Wallace? → Mel Gibson
 filb-0229 [Skräckhotellet] Vem spelar vaktmästaren Jack Torrance i Stanley Kubricks The Shining från 1980? → Jack Nicholson
+* fild-0032 [Skräckikoner] Vem spelar Freddy Krueger i Terror på Elm Street från 1984? → Robert Englund
+* fild-0217 [Skräckikoner] Vilken sorts mask förknippas mördaren Jason Voorhees i Fredagen den 13:e med? → En ishockeymask
 fila-0138 [Skräckklassiker] Vilken svensk skådespelare spelar fader Merrin i Exorcisten från 1973? → Max von Sydow
 fila-0168 [Skräckklassiker] Vilken skådespelare slog igenom som greve Dracula i Hammerfilmen I Draculas klor från 1958? → Christopher Lee
 fila-0247 [Skräckklassiker] Vem regisserade och komponerade musiken till skräckfilmen Halloween från 1978? → John Carpenter
 fila-0260 [Skräckklassiker] Vem regisserade Exorcisten från 1973? → William Friedkin
 filb-0145 [Skräckklassiker] Vilket berättargrepp använder The Blair Witch Project från 1999? → Found footage
+* fild-0066 [Skräckklassiker] Vem spelar Rosemary Woodhouse i Roman Polańskis Rosemarys baby från 1968? → Mia Farrow
+* fild-0067 [Skräckklassiker] Vem gjorde sin filmdebut i John Carpenters Halloween från 1978? → Jamie Lee Curtis
+* fild-0068 [Skräckklassiker] Vem Oscarsnominerades för bästa kvinnliga biroll som den besatta flickan i Exorcisten från 1973? → Linda Blair
+* fild-0152 [Skurken i centrum] Vad heter Joaquin Phoenix rollfigur i Joker från 2019? → Arthur Fleck
+* fild-0175 [Skurkens husdjur] Vilket djur är skurken Jafars följeslagare Jago i Disneys Aladdin från 1992? → En papegoja
+* fild-0167 [Små och ludna] Vilket litet björnlikt folk hjälper rebellerna i Jedins återkomst från 1983? → Ewokerna
+* fild-0195 [Snabbräknare] På vilken organisation arbetar de tre matematikerna i filmen Dolda tillgångar från 2016? → NASA
 filb-0248 [Snutar] Vem spelar Detroitpolisen Axel Foley i Snuten i Hollywood från 1984? → Eddie Murphy
+* fild-0078 [Snutar] Vem spelar den dödsföraktande polisen Martin Riggs i Dödligt vapen från 1987? → Mel Gibson
 filb-0037 [Soundtracket] Vem fick Oscar för bästa filmmusik vid galan 2019 för Black Panther? → Ludwig Göransson
 filb-0089 [Soundtracket] För vilken film fick Hans Zimmer sin första Oscar, vid galan 1995? → Lejonkungen
 filb-0092 [Soundtracket] Vem skrev Hedwig's Theme, det välkända temat ur Harry Potter-filmerna? → John Williams
@@ -536,9 +917,25 @@ fila-0021 [Sovjetisk film] Vem gjorde den experimentella filmen Mannen med filmk
 fila-0186 [Sovjetisk film] Vem regisserade krigsfilmen Ivans barndom från 1962? → Andrej Tarkovskij
 fila-0187 [Sovjetisk film] Vilket yrke hade huvudpersonen i Tarkovskijs film om Andrej Rubljov? → Ikonmålare
 fila-0188 [Sovjetisk film] I vilken stad föddes den sovjetiske regissören Sergej Eisenstein 1898? → Riga
+* filc-0137 [Sovjetisk film] Vem regisserade den sovjetiska Krig och fred, som fick Oscar för bästa utländska film 1969? → Sergej Bondartjuk
+* filc-0138 [Sovjetisk film] Kring vilken helg visas den sovjetiska komedin Ödets ironi traditionellt i rysk tv? → Nyår
+* filc-0140 [Sovjetisk film] Efter vilken sovjetisk filmskapare har montageteorins klassiska klippeffekt fått sitt namn? → Lev Kulesjov
+* filc-0241 [Sovjetisk film] Vilken rysk nationalhjälte skildrar Sergej Eisensteins film Storm över Ryssland? → Alexander Nevskij
+* filc-0201 [Sovjetisk stumfilm] Var utspelar sig den berömda trappscenen i Eisensteins Pansarkryssaren Potemkin? → Odessa
 fila-0118 [Spaghettivästern] Vilken film är den tredje delen i Sergio Leones dollartrilogi? → Den gode, den onde, den fule
+* filc-0082 [Spaghettiwestern] I vilken sport tävlade Bud Spencer för Italien vid OS 1952 och 1956? → Simning
+* filc-0083 [Spaghettiwestern] Vilken rollfigur är Terence Hill mest känd för i westernfilmerna med Bud Spencer? → Trinity
+* filc-0207 [Spaghettiwestern] Vilket land var, förutom Italien, vanligt som inspelningsplats för spaghettivästerns? → Spanien
 filb-0173 [Spansk film] Vem regisserade Allt om min mamma från 1999? → Pedro Almodóvar
+* filc-0129 [Spansk film] I vilken andalusisk stad föddes Antonio Banderas? → Málaga
+* filc-0130 [Spansk film] För vilken Woody Allen-film fick Penélope Cruz en Oscar för bästa kvinnliga biroll? → Vicky Cristina Barcelona
+* filc-0133 [Spansk film] Vilken amerikansk skräckfilm har flickan Ana sett i den spanska filmen Bikupans ande från 1973? → Frankenstein
 filb-0159 [Spansk saga] Under vilken period utspelar sig Guillermo del Toros Pans labyrint från 2006? → Efter spanska inbördeskriget
+* fild-0121 [Specialeffekter] Vilken effektmakare utvecklade stop motion-animationen, sedan han som ung fått se King Kong? → Ray Harryhausen
+* fild-0122 [Specialeffekter] Vem gjorde animationen av jätteapan i King Kong från 1933? → Willis O'Brien
+* fild-0123 [Specialeffekter] Vem grundade effektbolaget Industrial Light & Magic 1975? → George Lucas
+* fild-0124 [Specialeffekter] Vilken effektmakare skapade varelserna i bland annat Terminator, Aliens och Rovdjuret? → Stan Winston
+* fild-0236 [Specialeffekter] Vilken film från 1999 gjorde effekten bullet time berömd? → Matrix
 fila-0235 [Spielberg] Vad hette Steven Spielbergs första långfilm, en tv-film från 1971? → Duellen
 fila-0236 [Spielberg] Vem regisserade Närkontakt av tredje graden från 1977? → Steven Spielberg
 filb-0149 [Spielberg] Vem spelar kapten Krok i Steven Spielbergs Hook från 1991? → Dustin Hoffman
@@ -546,6 +943,7 @@ filb-0250 [Spielberg] Vem regisserade Jurassic Park från 1993? → Steven Spiel
 filb-0217 [Spindelmannen] Vilken Spider-Man har huvudrollen i den Oscarsbelönade Spider-Man: Into the Spider-Verse från 2018? → Miles Morales
 filb-0227 [Spindelmannen] Vem spelar Peter Parker i Sam Raimis Spider-Man från 2002? → Tobey Maguire
 filb-0228 [Spindelmannen] Vem spelar Spider-Man i Spider-Man: Homecoming från 2017? → Tom Holland
+* fild-0173 [Spinnande röst] Vilken rollfigur ger Antonio Banderas röst åt i Shrek 2 från 2004? → Mästerkatten i stövlar
 fil-0081 [Sport på film] Vem spelar Björn Borg i filmen Borg från 2017? → Sverrir Gudnason
 fila-0051 [Spänningens mästare] I ungefär hur många av sina filmer skymtade Alfred Hitchcock själv förbi i en cameoroll? → 35
 fila-0052 [Spänningens mästare] Vid vilket monument utspelar sig den berömda flyktscenen i Hitchcocks I sista minuten från 1959? → Mount Rushmore
@@ -559,6 +957,9 @@ filb-0057 [Statyetten] För vilken film fick Ang Lee sin första Oscar för bäs
 filb-0059 [Statyetten] Vilken regissör vann Oscar för bästa regi 2014 för rymdfilmen Gravity? → Alfonso Cuarón
 filb-0061 [Statyetten] För vilken film fick Leonardo DiCaprio Oscar för bästa manliga huvudroll? → The Revenant
 filb-0081 [Statyetten] Vem regisserade Den siste kejsaren, som vann nio Oscar vid galan 1988? → Bernardo Bertolucci
+* filc-0009 [Stjärnan Garbo] I vilken film från 1930 kunde publiken för första gången höra Greta Garbos röst? → Anna Christie
+* filc-0010 [Stjärnan Garbo] Vilken spion från första världskriget spelade Greta Garbo i en film från 1932? → Mata Hari
+* filc-0247 [Stjärnan Garbo] I vilken småländsk ort, där hennes mor föddes, finns ett museum tillägnat Greta Garbo? → Högsby
 fila-0059 [Stjärnor] Vilken dramatiker var Marilyn Monroe gift med när hon gjorde sin sista film, De missanpassade? → Arthur Miller
 fila-0085 [Stjärnor] I vilken engelsk stad föddes Cary Grant, då med namnet Archibald Leach? → Bristol
 fila-0086 [Stjärnor] På vilken ö föddes äventyrsstjärnan Errol Flynn, känd som Robin Hood? → Tasmanien
@@ -570,10 +971,18 @@ fila-0127 [Stjärnornas krig] I vilket land spelades ökenplaneten Tatooines sce
 fila-0128 [Stjärnornas krig] Vilken veteran spelar Obi-Wan Kenobi i Stjärnornas krig från 1977? → Alec Guinness
 fila-0244 [Stjärnornas krig] Vem spelar Luke Skywalker i Stjärnornas krig från 1977? → Mark Hamill
 fila-0245 [Stjärnornas krig] Vem spelar prinsessan Leia i Stjärnornas krig från 1977? → Carrie Fisher
+* fild-0128 [Stop motion] Vem regisserade The Nightmare Before Christmas från 1993, producerad av Tim Burton? → Henry Selick
 fila-0173 [Stora regissörer] Vilken svensk filmstjärna var gift med regissören Roberto Rossellini 1950–1957? → Ingrid Bergman
 fila-0237 [Stora regissörer] På vilken ö föddes regissören Frank Capra? → Sicilien
 filb-0006 [Stridspiloter] Vilket smeknamn har Tom Cruises stridspilot i Top Gun från 1986? → Maverick
 filb-0212 [Studio Ghibli] Vem grundade Studio Ghibli 1985 tillsammans med Hayao Miyazaki och förlaget Tokuma? → Isao Takahata
+* filc-0104 [Studio Ghibli] Vilket djur har den unga häxan Kiki med sig i Kikis expressbud från 1989? → En svart katt
+* filc-0105 [Studio Ghibli] Vad för slags djur är Ponyo i Hayao Miyazakis Ponyo på klippan vid havet? → En guldfisk
+* filc-0106 [Studio Ghibli] Vad har den italienske stridspiloten förvandlats till i Miyazakis Porco Rosso från 1992? → En gris
+* filc-0107 [Studio Ghibli] Under vilket krig utspelar sig den animerade filmen Eldflugornas grav från 1988? → Andra världskriget
+* filc-0208 [Studio Ghibli] Vilken film från 2023 av Hayao Miyazaki vann Oscar för bästa animerade film? → Pojken och hägern
+* filc-0053 [Stumfilm] Vem handlar Abel Gances fem och en halv timme långa stumfilm från 1927 om? → Napoleon I
+* filc-0095 [Stumfilm] Vilken rollfigur spelar Louise Brooks i G.W. Pabsts Pandoras ask från 1929? → Lulu
 noj-0062 [Stumfilm] I vilken film av Mauritz Stiller fick Greta Garbo en roll 1924? → Gösta Berlings saga
 noj-0076 [Stumfilm] Vem regisserade och spelade huvudrollen i Moderna tider från 1936? → Charlie Chaplin
 noj-0141 [Stumfilm] Vem regisserade den tyska science fiction-filmen Metropolis från 1927? → Fritz Lang
@@ -581,6 +990,10 @@ fila-0014 [Stumfilmens mästare] Vilken barnstjärna spelade mot Chaplin i Chapl
 fila-0001 [Stumfilmens skräck] Vem regisserade vampyrfilmen Nosferatu från 1922? → F.W. Murnau
 fila-0002 [Stumfilmens skräck] Vilken filmstil förknippas Dr. Caligaris kabinett från 1920 med? → Expressionism
 fila-0269 [Stumfilmens skräck] Vad heter vampyren i Nosferatu från 1922, eftersom namnet Dracula inte fick användas? → Greve Orlok
+* filc-0011 [Stumfilmsguld] Vilken norsk diktares långdikt filmatiserade Victor Sjöström i Terje Vigen från 1917? → Henrik Ibsen
+* filc-0012 [Stumfilmsguld] I vilken nationalpark spelade Victor Sjöström in Berg-Ejvind och hans hustru från 1918? → Abisko nationalpark
+* filc-0013 [Stumfilmsguld] Under vilken kväll utspelar sig Victor Sjöströms stumfilm Körkarlen från 1921? → Nyårsafton
+* filc-0248 [Stumfilmsguld] Vid vilket Hollywoodbolag arbetade Victor Sjöström som regissör 1923–1930? → Metro-Goldwyn-Mayer
 fil-0002 [Stumfilmsklassiker] Vem regisserade den sovjetiska stumfilmen Pansarkryssaren Potemkin från 1925? → Sergej Eisenstein
 fila-0005 [Stumfilmskomiker] Vilken stumfilmskomiker fick smeknamnet The Great Stone Face? → Buster Keaton
 fila-0006 [Stumfilmskomiker] Vilken stumfilmskomiker kändes igen på runda glasögon och platt stråhatt? → Harold Lloyd
@@ -594,12 +1007,27 @@ fila-0239 [Superhjältar] Vem spelar Stålmannen i filmen Superman från 1978? �
 fila-0240 [Superhjältar] Vilken veteran spelar Stålmannens far Jor-El i Superman från 1978? → Marlon Brando
 filb-0035 [Superhjältar] Vem spelar åskguden Thor i Marvels filmer från 2011 och framåt? → Chris Hemsworth
 filb-0239 [Superhjältar] Vem spelar Natasha Romanoff i Black Widow från 2021? → Scarlett Johansson
+* fild-0051 [Superhjältar] Vem spelar Doctor Strange i Marvelfilmen från 2016? → Benedict Cumberbatch
+* fild-0052 [Superhjältar] Vem spelar Bruce Banner, alias Hulken, i The Avengers från 2012? → Mark Ruffalo
+* fild-0053 [Superhjältar] Vem spelar Carol Danvers i Captain Marvel från 2019? → Brie Larson
+* fild-0054 [Superhjältar] Vem spelar Scott Lang i Marvelfilmen Ant-Man från 2015? → Paul Rudd
+* fild-0247 [Superhjältens svaghet] Vilket fiktivt ämne är farligt för Stålmannen? → Kryptonit
 filb-0038 [Superhjältinnor] Vem regisserade superhjältefilmen Wonder Woman från 2017? → Patty Jenkins
 filb-0039 [Superhjältinnor] Vem spelar Diana Prince i Wonder Woman från 2017? → Gal Gadot
+* fild-0024 [Superskurkar] Vem spelar Thanos i Avengers: Infinity War från 2018? → Josh Brolin
+* fild-0025 [Superskurkar] Vem spelar Thors adoptivbror Loke i Marvelfilmen Thor från 2011? → Tom Hiddleston
+* fild-0026 [Superskurkar] Vem spelar Erik Killmonger i Marvelfilmen Black Panther från 2018? → Michael B. Jordan
+* fild-0027 [Superskurkar] Vem spelar Green Goblin i Sam Raimis Spider-Man från 2002? → Willem Dafoe
+* fild-0028 [Superskurkar] Vem spelar Lex Luthor i Superman från 1978? → Gene Hackman
+* fild-0029 [Superskurkar] Vem spelar Catwoman i Tim Burtons Batman – återkomsten från 1992? → Michelle Pfeiffer
 fila-0020 [Surrealism på film] Vilken konstnär gjorde kortfilmen Den andalusiska hunden 1929 tillsammans med Luis Buñuel? → Salvador Dalí
 filb-0242 [Svartklädda män] Vem spelar Agent J i Men in Black från 1997? → Will Smith
 filb-0261 [Svartklädda män] Vad bekämpar agenterna i science fiction-komedin Men in Black från 1997? → Utomjordingar
-filb-0078 [Svartvitt] Vad bär den lilla flickan som Oskar Schindler lägger märke till i Schindler's List? → En röd jacka
+filb-0078 [Svartvitt] Vad bär den lilla flickan som Oskar Schindler lägger märke till i filmen om honom? → En röd jacka
+* filc-0017 [Svensk 60-talsfilm] Vilken färg hade Vilgot Sjömans uppföljare till Jag är nyfiken – gul, som kom året därpå? → Blå
+* fild-0141 [Svensk animation] Vilket Shakespearedrama bygger Per Åhlins animerade film Resan till Melonia från 1989 på? → Stormen
+* fild-0143 [Svensk animation] Om vilken figur gjorde animationspionjären Victor Bergdahl 13 kortfilmer? → Kapten Grogg
+* filc-0015 [Svensk deckarfilm] På vilket torg i Stockholm störtar en polishelikopter i Bo Widerbergs Mannen på taket från 1976? → Odenplan
 fila-0203 [Svensk film] Vilket Mozartstycke är ledmotiv i Bo Widerbergs Elvira Madigan från 1967? → Pianokonsert nr 21
 fila-0204 [Svensk film] Vem fick pris som bästa skådespelerska i Cannes 1967 för titelrollen i Elvira Madigan? → Pia Degermark
 fila-0205 [Svensk film] Vem skrev manus till Alf Sjöbergs Hets, som fick Grand Prix i Cannes 1946? → Ingmar Bergman
@@ -609,6 +1037,9 @@ filb-0178 [Svensk film] Vem regisserade Så som i himmelen från 2004, som nomin
 filb-0181 [Svensk film] Vems roman bygger filmen En man som heter Ove från 2015 på? → Fredrik Backman
 filb-0184 [Svensk film] Till vilket landskap flyttar polisen Erik Bäckström i thrillern Jägarna från 1996? → Norrbotten
 filb-0187 [Svensk film] Vem regisserade komedin Kopps från 2003 om poliserna i Högboträsk? → Josef Fares
+* filc-0024 [Svensk film] Till vilken sorts skola skickas samiska Elle-Marja i filmen Sameblod? → En nomadskola
+* filc-0025 [Svensk film] Vilken ovanlig förmåga har tullinspektören Tina i filmen Gräns från 2018? → Ett extraordinärt luktsinne
+* filc-0164 [Svensk film] Var träffas bonden Benny och bibliotekarien Desirée i Grabben i graven bredvid? → På kyrkogården
 noj-0015 [Svensk film] Vem skrev och regisserade Det sjunde inseglet från 1957? → Ingmar Bergman
 noj-0038 [Svensk film] I vilken stad utspelar sig Ingmar Bergmans Fanny och Alexander? → Uppsala
 noj-0058 [Svensk film] Vem spelar Karl Oskar i Jan Troells film Utvandrarna från 1971? → Max von Sydow
@@ -618,8 +1049,16 @@ filb-0195 [Svensk filmexport] Vem spelar Lara Croft i Tomb Raider från 2018? �
 filb-0200 [Svensk filmexport] I vilken film av bröderna Coen från 1996 spelar Peter Stormare en tyst och hänsynslös skurk? → Fargo
 fila-0026 [Svensk filmhistoria] Vilket år bildades Svensk Filmindustri genom en sammanslagning av två filmbolag? → 1919
 fila-0027 [Svensk filmhistoria] Vem regisserade stumfilmen Herr Arnes pengar från 1919? → Mauritz Stiller
+* filc-0225 [Svensk filmhistoria] Vad kallas de folkliga svenska komedifilmerna från främst 1930-talet? → Pilsnerfilmer
+* filc-0239 [Svensk filmhistoria] Vilken arkitekt ritade Filmhuset på Gärdet i Stockholm, byggt 1968–1970? → Peter Celsing
+* filc-0240 [Svensk filmhistoria] I vilken skånsk stad hade filmbolaget Svenska Biografteatern sitt säte? → Kristianstad
+* filc-0007 [Svensk filmklassiker] Vilken färg har nästan alla interiörer i Bergmans Viskningar och rop från 1972? → Röd
+* filc-0158 [Svensk filmklassiker] Vem spelar titelrollen i Alf Sjöbergs Fröken Julie, som vann stora priset i Cannes 1951? → Anita Björk
 fil-0073 [Svensk komedi] Vad heter rollfiguren som Lasse Åberg spelar i Sällskapsresan från 1980? → Stig-Helmer Olsson
+* filc-0173 [Svensk komedi] Vem regisserade komedin Sällskapsresan från 1980? → Lasse Åberg
+* filc-0174 [Svensk komedi] Vilken norsk komiker spelar Ole Bramserud i Sällskapsresan från 1980? → Jon Skolmen
 fil-0078 [Svensk skräck] Vem skrev romanen bakom filmen Låt den rätte komma in från 2008? → John Ajvide Lindqvist
+* filc-0165 [Svensk skräck] Vem regisserade den svenska filmen Låt den rätte komma in från 2008? → Tomas Alfredson
 fil-0075 [Svenska deckare] Vem spelar Martin Beck i den svenska filmserien om Beck som började 1997? → Peter Haber
 fil-0076 [Svenska deckare] Vem spelar Lisbeth Salander i den svenska filmatiseringen av Millennium från 2009? → Noomi Rapace
 fil-0063 [Svenska klassiker] Vem spelar Kristina i Jan Troells film Utvandrarna från 1971? → Liv Ullmann
@@ -627,6 +1066,16 @@ fil-0065 [Svenska klassiker] Vilken kassaskåpsfirma i Berlin är Sickan special
 noj-0037 [Svenska komedier] På vilken ö ligger charterorten Nueva Estocolmo i filmen Sällskapsresan från 1980? → Gran Canaria
 fil-0079 [Svenska regissörer] Vem regisserade filmen Hundraåringen som klev ut genom fönstret och försvann? → Felix Herngren
 fil-0080 [Svenska regissörer] Vem regisserade den Oscarsnominerade filmen Ingenjör Andrées luftfärd från 1982? → Jan Troell
+* filc-0003 [Svenska regissörer] Till vilken stad flyttade Ingmar Bergman 1976 efter att ha anklagats för skattebrott? → München
+* filc-0014 [Svenska regissörer] Vilken Bo Widerberg-film tilldelades juryns specialpris i Cannes 1971? → Joe Hill
+* filc-0019 [Svenska regissörer] Vilken ungdomsskildring från 1970 blev Roy Anderssons genombrott som långfilmsregissör? → En kärlekshistoria
+* filc-0162 [Svenska regissörer] Vem skrev och regisserade Jalla! Jalla! från 2000? → Josef Fares
+* filc-0159 [Svenska stjärnor] I vilket land blev Zarah Leander den största filmstjärnan före och under andra världskriget? → Tyskland
+* filc-0160 [Svenska stjärnor] Vilken sorts rollfigur spelade Edvard Persson i film efter film? → En godmodig skåning
+* filc-0163 [Svenska stjärnor] Vem spelar Sven i Hasse Alfredsons Den enfaldige mördaren, en roll som gav pris i Berlin? → Stellan Skarsgård
+* filc-0177 [Svenska stjärnor] I vilken stad föddes och växte Max von Sydow upp? → Lund
+* fild-0008 [Svenskar i Bond] Vilken svensk skådespelerska spelar Mary Goodnight i Mannen med den gyllene pistolen från 1974? → Britt Ekland
+* fild-0009 [Svenskar i Bond] Vilken svensk skådespelerska spelar titelrollen i Bondfilmen Octopussy från 1983? → Maud Adams
 fil-0064 [Svenskar i Hollywood] Vilken svensk drottning spelade Greta Garbo i en Hollywoodfilm från 1933? → Kristina
 fil-0134 [Svenskar i Hollywood] Vilken svensk skådespelare spelar den sovjetiske boxaren Ivan Drago i Rocky IV från 1985? → Dolph Lundgren
 fila-0028 [Svenskar i Hollywood] Vilken amerikansk stumfilmsstjärna spelade huvudrollen i Victor Sjöströms Hollywoodfilm Stormen från 1928? → Lillian Gish
@@ -634,6 +1083,8 @@ filb-0190 [Svenskar i Hollywood] Vem regisserade spionthrillern Tinker Tailor So
 filb-0192 [Svenskar i Hollywood] Vem spelar clownen Pennywise i skräckfilmen Det från 2017? → Bill Skarsgård
 filb-0194 [Svenskar i Hollywood] Vilken Ridley Scott-film från 2012, en del av Alien-serien, har Noomi Rapace i huvudrollen? → Prometheus
 filb-0196 [Svenskar i Hollywood] Vem spelar Lisbeth Salander i David Finchers The Girl with the Dragon Tattoo från 2011? → Rooney Mara
+* fild-0045 [Svenskar i Hollywood] Vilken svensk skådespelare spelar hamnskiftaren Beorn i Peter Jacksons filmer om Hobbiten? → Mikael Persbrandt
+* fild-0046 [Svenskar i Hollywood] Vilken svensk skådespelare gjorde sina första Hollywoodroller 2011, bland annat i Mission: Impossible – Ghost Protocol? → Michael Nyqvist
 fila-0032 [Svenskar i utlandet] Vilken svensk skådespelare spelade titelrollen i F.W. Murnaus Faust från 1926? → Gösta Ekman
 fila-0210 [Svenskar i utlandet] I vilken stad föddes filmstjärnan Anita Ekberg 1931? → Malmö
 fila-0211 [Svenskar i utlandet] Vad hette sångerskan och filmstjärnan Zarah Leander från födseln? → Sara Stina Hedberg
@@ -647,62 +1098,111 @@ fila-0250 [Sång och dans] I vilken stad utspelar sig musikalfilmen Cabaret frå
 fila-0271 [Sång och dans] Vad heter kaptenen vars sju barn Maria blir guvernant åt i Sound of Music? → Georg von Trapp
 filb-0119 [Tarantino] Vilken film från 1992 var Quentin Tarantinos första långfilm? → De hänsynslösa
 filb-0120 [Tarantino] Vem spelar torpeden Vincent Vega i Pulp Fiction från 1994? → John Travolta
+* filc-0004 [Teaterchefen] Vilken teater var Ingmar Bergman chef för åren 1963–1966? → Dramaten
 fil-0041 [Tecknade djur] Vilket djur har stått modell för Looney Tunes-figuren Taz? → Tasmansk djävul
 fil-0016 [Tecknat] I vilken kortfilm från 1928 gjorde Musse Pigg sin publika debut? → Steamboat Willie
 fil-0017 [Tecknat] Vem skapade Musse Pigg tillsammans med Walt Disney 1928? → Ub Iwerks
 noj-0066 [Tecknat] I vilken stad hamnar katten i den animerade filmen Pelle Svanslös från 1981? → Uppsala
+* fild-0129 [Tecknat möter verklighet] Vilken basketstjärna spelar mot Snurre Sprätt i Space Jam från 1996? → Michael Jordan
+* fild-0049 [Thrillerklassiker] Vem spelar FBI-agenten Clarice Starling i När lammen tystnar från 1991? → Jodie Foster
 fil-0110 [Tidsresor] Vilken bilmodell bygger Doc Brown om till en tidsmaskin i Tillbaka till framtiden? → DeLorean
 fil-0111 [Tidsresor] Till vilket år hamnar Marty McFly i Tillbaka till framtiden från 1985? → 1955
 filb-0011 [Tidsresor] Vem spelar Marty McFly i Tillbaka till framtiden från 1985? → Michael J. Fox
+* fild-0056 [Tidsresor] Vem spelar uppfinnaren Emmett "Doc" Brown i Tillbaka till framtiden från 1985? → Christopher Lloyd
+* fild-0222 [Tidsresor] Vilken miljö hamnar Doc Brown i av misstag i Tillbaka till framtiden del III? → Vilda västern
 filb-0126 [Tim Burton] Vad har Edward i stället för händer i Tim Burtons Edward Scissorhands från 1990? → Saxar
+* filc-0249 [Tokyo på film] Vilket arbete har Hirayama i Wim Wenders Perfect Days från 2023, som utspelar sig i Tokyo? → Toalettstädare
 filb-0143 [Tolv år av film] Under ungefär hur många år spelades Richard Linklaters Boyhood in? → Tolv
+* fild-0145 [Tom och Jerry] Hur många Oscar vann kortfilmerna om Tom och Jerry? → Sju
+* fild-0096 [Toner till film] Vilken fransk kompositör fick Oscar för både The Grand Budapest Hotel och The Shape of Water? → Alexandre Desplat
+* fild-0097 [Toner till film] Vilken indisk kompositör fick två Oscar 2009 för musiken till Slumdog Millionaire? → A.R. Rahman
+* fild-0098 [Toner till film] Vilken rockmusiker vann 2011 en Oscar med Atticus Ross för musiken till Social Network? → Trent Reznor
+* fild-0099 [Toner till film] Vilken kompositör har skrivit musiken till de flesta av Hayao Miyazakis filmer? → Joe Hisaishi
+* fild-0070 [Tonårskomedi] Vem spelar Cher Horowitz i Clueless från 1995? → Alicia Silverstone
 fil-0133 [Trollkarlar] Vem spelar Harry Potter i filmserien om trollkarlspojken? → Daniel Radcliffe
 filb-0026 [Trollkarlsskolan] Vem regisserade Harry Potter och de vises sten från 2001? → Chris Columbus
 filb-0028 [Trollkarlsskolan] Vilken skådespelare spelar Hermione i filmserien om Harry Potter? → Emma Watson
 filb-0238 [Trollkarlsskolan] Hur många filmer består den ursprungliga filmserien om Harry Potter av? → Åtta
 filb-0254 [Trollkarlsskolan] Vem spelar Rubeus Hagrid i filmerna om Harry Potter? → Robbie Coltrane
+* fild-0151 [Trotjänare] Vem spelar betjänten Alfred i Batman Begins från 2005? → Michael Caine
+* filc-0154 [Turkisk film] Från vilket land kommer Nuri Bilge Ceylan, som vann Guldpalmen 2014 med Vinterdvala? → Turkiet
 fila-0162 [Tysk film] I vilken film från 1930 slog Marlene Dietrich igenom som Lola-Lola? → Blå ängeln
 fila-0163 [Tysk film] Vilken skådespelare spelar titelrollen i Werner Herzogs Aguirre – Guds vrede från 1972? → Klaus Kinski
 fila-0164 [Tysk film] Vem regisserade Blecktrumman från 1979, som vann både Guldpalmen och en Oscar? → Volker Schlöndorff
 filb-0154 [Tysk film] Vad för slags fartyg utspelar sig den tyska krigsfilmen Das Boot från 1981 på? → En ubåt
 filb-0156 [Tysk film] I vilken stat växer huvudpersonen Alexander upp i Good Bye, Lenin! från 2003? → DDR
 filb-0158 [Tysk film] Vilken organisation tillhör Gerd Wiesler, som övervakar en författare i De andras liv från 2006? → Stasi
+* filc-0087 [Tysk film] Vilka strövar osynliga genom staden i Wim Wenders Himmel över Berlin från 1987? → Två änglar
+* filc-0091 [Tysk film] Vem spelar mördaren Hans Beckert i Fritz Langs M från 1931? → Peter Lorre
+* filc-0092 [Tysk film] Vilken film gjorde Leni Riefenstahl om nazistpartiets massmöte i Nürnberg 1934? → Viljans triumf
+* filc-0093 [Tysk film] Vem regisserade Maria Brauns äktenskap från 1979? → Rainer Werner Fassbinder
+* filc-0096 [Tysk film] Vilken tysk regissör gjorde både Das Boot och Den oändliga historien? → Wolfgang Petersen
+* filc-0183 [Tyska stjärnor] I vilken stad föddes Marlene Dietrich 1901? → Berlin
 filb-0076 [Tyst på bio] Vilken film i svartvitt stumfilmsformat vann Oscar för bästa film vid galan 2012? → The Artist
 filb-0260 [Ubåtar] Vem spelar den sovjetiske ubåtskaptenen Marko Ramius i Jakten på Röd Oktober från 1990? → Sean Connery
 fil-0025 [Under havet] Vilken sorts fisk är Nemo och hans pappa i Pixarfilmen Hitta Nemo? → Clownfisk
+* fild-0153 [Under ytan] Vilken superhjälte spelar Jason Momoa i en film från 2018? → Aquaman
 noj-0084 [Under ytan] I vilken stad hamnar Nemo i ett akvarium i filmen Hitta Nemo? → Sydney
 fila-0060 [Ung och rebellisk] Vilken skådespelare dog i en bilolycka 1955, efter bara tre stora filmroller? → James Dean
 fila-0110 [Ung och rebellisk] Vilken film från 1967 blev Dustin Hoffmans stora genombrott, med Simon & Garfunkel på soundtracket? → Mandomsprovet
-fila-0111 [Ung och rebellisk] Vem spelar Mrs. Robinson, som förför Benjamin Braddock i Mandomsprovet från 1967? → Anne Bancroft
+fila-0111 [Ung och rebellisk] Vem spelar Mrs. Robinson, som förför Benjamin Braddock, i filmen från 1967? → Anne Bancroft
 fila-0113 [Ung och rebellisk] Vem regisserade roadmoviefilmen Easy Rider från 1969? → Dennis Hopper
 filb-0050 [Ungdomsdystopier] Vem spelar Katniss Everdeen i The Hunger Games från 2012? → Jennifer Lawrence
+* fild-0225 [Uppföljare] Vem regisserade Aliens – Återkomsten från 1986? → James Cameron
+* fild-0226 [Uppföljare] Vem regisserade Alien³ från 1992? → David Fincher
+* fild-0227 [Uppföljare] Vem spelar titelrollen i Mary Poppins kommer tillbaka från 2018? → Emily Blunt
+* fild-0220 [Uppför floden] Vilken roman av Joseph Conrad inspirerade Francis Ford Coppolas Apocalypse Now? → Mörkrets hjärta
+* fild-0110 [Ur notstället] Vilken argentinsk musiker vann Oscar för filmmusik två år i rad, för Brokeback Mountain och Babel? → Gustavo Santaolalla
+* fild-0111 [Ur notstället] Vilken fransk kompositör skrev musiken till Paraplyerna i Cherbourg och vann tre Oscar? → Michel Legrand
+* fild-0119 [Ur notstället] Vem fick Oscar för filmmusiken till Pixarfilmen Upp från 2009? → Michael Giacchino
+* fild-0120 [Ur notstället] Vilken japansk musiker delade Oscar för musiken till Den siste kejsaren med David Byrne och Cong Su? → Ryuichi Sakamoto
 filb-0010 [Urtidsödlor] I vilket land utspelar sig dinosauriefilmen Jurassic Park från 1993? → Costa Rica
 filb-0258 [Utomjordingar] Vilken dag utspelar sig klimax i Independence Day från 1996? → Den 4 juli
 filb-0015 [Val i Matrix] Vilken färg har pillret som Neo väljer när Morpheus erbjuder honom två i Matrix från 1999? → Röd
 filb-0051 [Vampyrromantik] Vem spelar Bella Swan i vampyrfilmen Twilight från 2008? → Kristen Stewart
+* fild-0241 [Vassa änglar] Vilka två spelar änglar tillsammans med Cameron Diaz i Charlies änglar från 2000? → Drew Barrymore och Lucy Liu
+* filc-0018 [Venedig] Vem regisserade En duva satt på en gren och funderade på tillvaron, den första svenska filmen att vinna Guldlejonet? → Roy Andersson
+* filc-0141 [Venedig] Vilken rysk regissör vann Guldlejonet i Venedig 2003 med sin första långfilm Återkomsten? → Andrej Zvjagintsev
+* filc-0231 [Venedig] Vems namn bar föregångaren till Guldlejonet, som delades ut i Venedig 1934–1942? → Mussolini
 filb-0065 [Verkliga personer] Vilken vetenskapsman spelar Eddie Redmayne i The Theory of Everything från 2014? → Stephen Hawking
 filb-0067 [Verkliga personer] Vilken sångerska spelar Marion Cotillard i La vie en rose, som gav henne en Oscar 2008? → Édith Piaf
 filb-0232 [Verkliga personer] Vilken artist spelar Taron Egerton i filmen Rocketman från 2019? → Elton John
+* fild-0185 [Verkliga personer] Vilken diktator spelar Forest Whitaker i The Last King of Scotland från 2006? → Idi Amin
+* fild-0186 [Verkliga personer] Vilken författare spelar Philip Seymour Hoffman i rollen som gav honom en Oscar 2006? → Truman Capote
+* fild-0192 [Verkliga personer] Vilken flygpionjär och filmproducent spelar Leonardo DiCaprio i The Aviator från 2004? → Howard Hughes
+* fild-0064 [Verklighetens hjältar] Vem spelar titelrollen i Erin Brockovich från 2000? → Julia Roberts
 fila-0114 [Vilda västern] Vem spelar bankrånaren Butch Cassidy i Butch Cassidy och Sundance Kid från 1969? → Paul Newman
 fila-0119 [Vilda västern] Vem spelar sheriffen Will Kane i Sheriffen från 1952? → Gary Cooper
 fila-0270 [Vilda västern] Vilken filmgenre är John Wayne främst känd för? → Västern
 filb-0073 [Vilda västern] Vem regisserade och spelade huvudrollen i Dansar med vargar från 1990? → Kevin Costner
 filb-0075 [Vilda västern] Vem regisserade westernfilmen De skoningslösa från 1992, som fick Oscar för bästa film? → Clint Eastwood
+* filc-0079 [Visconti] Vilken svensk skådespelare spelar pojken Tadzio i Viscontis Döden i Venedig från 1971? → Björn Andrésen
+* filc-0080 [Visconti] Vilken tonsättares symfonier används som musik i Viscontis Döden i Venedig från 1971? → Gustav Mahler
 fila-0170 [Världens film] I vilken stad utspelar sig Orfeu Negro, som vann Guldpalmen 1959? → Rio de Janeiro
 fila-0171 [Världens film] Vem spelar titelrollen i filmen Zorba från 1964? → Anthony Quinn
 fila-0172 [Världens film] Vilken grekisk kompositör skrev musiken till filmen Zorba från 1964? → Mikis Theodorakis
+* filc-0124 [Världens filmer] Vilket lands filmindustri kallas Nollywood? → Nigeria
+* filc-0125 [Världens filmer] Från vilket land kommer Tsotsi, som fick Oscar för bästa utländska film? → Sydafrika
+* filc-0126 [Världens filmer] I vilken egyptisk stad föddes filmstjärnan Omar Sharif 1932? → Alexandria
+* filc-0235 [Världens filmer] Vilket lands filmindustri, baserad i Lahore, kallas Lollywood? → Pakistan
 fila-0067 [Västern] Vilken skådespelare fick sitt genombrott i John Fords Diligensen från 1939? → John Wayne
 fila-0068 [Västern] Vilket ökenlandskap i Arizona och Utah blev kulisser för många av John Fords västernfilmer? → Monument Valley
 fila-0069 [Västern] Vilken regissör har fått flest Oscar för bästa regi, fyra stycken? → John Ford
 fila-0070 [Västern] Vad hette John Wayne egentligen i förnamn? → Marion
+* filc-0088 [Werner Herzog] Vad vill huvudpersonen bygga i den peruanska djungeln i Werner Herzogs Fitzcarraldo? → Ett operahus
 fil-0105 [Westernklassiker] Vilken filmgenre räknas Sergio Leone som pionjär för? → Spaghettiwestern
 fil-0106 [Westernklassiker] Vilken skådespelare blev stjärna genom Sergio Leones För en handfull dollar från 1964? → Clint Eastwood
 fila-0136 [Woody Allen] Vem spelar titelrollen i Woody Allens Annie Hall från 1977? → Diane Keaton
 filb-0046 [Äventyr] Vem spelar Indiana Jones far Henry i Indiana Jones och det sista korståget från 1989? → Sean Connery
 filb-0047 [Äventyr] Vad jagar Indiana Jones och hans far i Indiana Jones och det sista korståget från 1989? → Den heliga graal
 fil-0151 [Äventyrsfilm] Vem spelar arkeologen Indiana Jones i Jakten på den försvunna skatten från 1981? → Harrison Ford
+* fild-0244 [Åklagarens jakt] Vilket mord utreder åklagaren Jim Garrison i Oliver Stones JFK från 1991? → Mordet på John F. Kennedy
+* fild-0055 [Åttiotalet] Vem spelar skolkaren Ferris Bueller i Fira med Ferris från 1986? → Matthew Broderick
 filb-0128 [Ökenplaneten] Vem spelar Paul Atreides i Denis Villeneuves Dune från 2021? → Timothée Chalamet
 filb-0129 [Ökenplaneten] Vilken svensk skådespelare spelar Lady Jessica i Dune från 2021? → Rebecca Ferguson
+* fild-0044 [Ökenplaneten] Vem satt över 100 timmar i sminkstolen för att bli baron Vladimir Harkonnen i Dune från 2021? → Stellan Skarsgård
+* fild-0228 [Ökenracet] Vem tog över titelrollen i Mad Max: Fury Road från 2015? → Tom Hardy
+* filc-0189 [Östberlin] Vad drabbas modern Christiane av strax innan Berlinmuren faller i Good Bye, Lenin! från 2003? → Hon hamnar i koma
 fila-0189 [Östeuropeisk film] Vem regisserade den polska klassikern Aska och diamanter från 1958? → Andrzej Wajda
 fila-0190 [Östeuropeisk film] Vilken regissör gjorde sin första långfilm Kniven i vattnet i Polen 1962? → Roman Polański
 fila-0191 [Östeuropeisk film] I vilket land föddes och verkade regissören Miloš Forman fram till 1968? → Tjeckoslovakien

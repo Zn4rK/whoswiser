@@ -1,0 +1,250 @@
+spod-0001 [Antikens arenor] Vilken antik tävlingsgren var en blandning av brottning och boxning? | 0) Diaulos / 1) Pankration / 2) Hoplitodromos / 3) Dolichos
+spod-0002 [Antikens spel] Till vilken guds ära hölls de pythiska spelen vid Delfi? | 0) Hermes / 1) Apollon / 2) Zeus / 3) Poseidon
+spod-0003 [Antikens spel] Nära vilken stad hölls de isthmiska spelen i antikens Grekland? | 0) Aten / 1) Thebe / 2) Korinth / 3) Sparta
+spod-0004 [Antikens spel] Vilken av dessa grenar ingick i antikens femkamp? | 0) Brottning / 1) Häcklöpning / 2) Stavhopp / 3) Kulstötning
+spod-0005 [Antikens spel] Hur tävlade idrottarna i de flesta grenarna vid antikens grekiska spel? | 0) Utan kläder / 1) I sin stadsstats färger / 2) I full rustning / 3) I vita tunikor
+spod-0006 [Antikens arenor] Ungefär hur lång var löpgrenen stadion vid antikens olympiska spel? | 0) 400 meter / 1) 100 meter / 2) 190 meter / 3) 800 meter
+spod-0007 [Antikens Rom] Hur många varv kördes i en kapplöpning på Circus Maximus i Rom? | 0) Tio / 1) Sju / 2) Tolv / 3) Tre
+spod-0008 [Antikens Rom] Vilka två supporterfraktioner dominerade kapplöpningarna i Konstantinopel på 500-talet? | 0) De röda och de gröna / 1) De blå och de gröna / 2) De gula och de svarta / 3) De röda och de vita
+spod-0009 [Antikens Rom] Vilken typ av gladiator kämpade med nät, treudd och dolk? | 0) Secutor / 1) Murmillo / 2) Retiarius / 3) Thraker
+spod-0010 [Förr i tiden] Med vilken kroppsdel stötte spelarna oftast bollen i det mesoamerikanska bollspelet? | 0) Fötterna / 1) Huvudet / 2) Höfterna / 3) Händerna
+spod-0011 [Förr i tiden] Med vad slog man bollen i den ursprungliga formen av jeu de paume, föregångaren till tennis? | 0) En läderhandske / 1) Händerna / 2) En träklubba / 3) En racket med tarmsträngar
+spod-0012 [Irländsk sport] I vilket land är hurling en traditionell lagsport? | 0) Skottland / 1) Irland / 2) Wales / 3) Island
+spod-0013 [Irländsk sport] Vad heter den läderklädda bollen i irländsk hurling? | 0) Camán / 1) Sliotar / 2) Bodhrán / 3) Shinty
+spod-0014 [Lagsporter] Från vilka kommer lagsporten lacrosse ursprungligen? | 0) Engelska skolpojkar / 1) Skotska herdar / 2) Nordamerikas urfolk / 3) Franska munkar
+spod-0015 [Ordets ursprung] Vad syftar det franska ordet i namnet lacrosse på? | 0) Det korsformade målet / 1) Spelarnas hjälmar / 2) Den runda bollen / 3) Den böjda klubban
+spod-0016 [Asiatisk sport] Vad får den anfallande spelaren i kabaddi inte göra under sitt anfall? | 0) Springa baklänges / 1) Röra bollen / 2) Röra marken med händerna / 3) Ta ett andetag
+spod-0017 [Bollkoll] Vilken korgsport spelas av lag med fyra män och fyra kvinnor? | 0) Lacrosse / 1) Netball / 2) Sepak takraw / 3) Korfball
+spod-0018 [Udda idrotter] I vilket land lärde sig korfballens skapare Nico Broekhuysen den lek han byggde sporten på, år 1902? | 0) Tyskland / 1) Sverige / 2) England / 3) Danmark
+spod-0019 [Lagspel] Vad saknas vid korgarna i netball, till skillnad från i basket? | 0) Nät / 1) Målbräda / 2) Ring / 3) Stolpe
+spod-0020 [Bollsport i världen] Från vilken region härstammar bollsporten jai alai? | 0) Galicien / 1) Andalusien / 2) Katalonien / 3) Baskien
+spod-0021 [Bollsport i världen] Vad kallas den flätade slunga som spelarna fångar och kastar bollen med i jai alai? | 0) Frontón / 1) Pala / 2) Cesta / 3) Bola
+spod-0022 [Brottning] I vilket land utövas brottningsformen schwingen framför allt? | 0) Nederländerna / 1) Schweiz / 2) Tyskland / 3) Österrike
+spod-0023 [Nordiska lekar] I vilket land har brottningsformen glima levt kvar i obruten tradition? | 0) Norge / 1) Island / 2) Danmark / 3) Färöarna
+spod-0024 [Nordiska lekar] Vilken amerikansk sport studerade Lauri Pihkala när han skapade den finländska bobollen? | 0) Baseboll / 1) Softboll / 2) Cricket / 3) Amerikansk fotboll
+spod-0025 [Nordiska lekar] I vilket land uppstod sporten kärringkånk, där männen springer med en kvinna på ryggen? | 0) Sverige / 1) Norge / 2) Finland / 3) Estland
+spod-0026 [På Gotland] Vilken gotländsk idrott går ut på att kasta iväg en drygt fyra meter lång granstock? | 0) Kubb / 1) Stångstörtning / 2) Varpa / 3) Pärk
+spod-0027 [Udda idrotter] Vad saknar sporten ultimate, som i stället bygger på principen spirit of the game? | 0) Målområden / 1) Lagkaptener / 2) Planlinjer / 3) Domare
+spod-0028 [Udda idrotter] Vad heter sporten mugglar-quidditch sedan namnbytet 2022? | 0) Quadball / 1) Snitchball / 2) Hoopball / 3) Broomball
+spod-0029 [Udda idrotter] Vad inspirerades sporten schackboxning av? | 0) En roman / 1) En film / 2) En tv-serie / 3) Ett seriealbum
+spod-0030 [Under vattnet] Var sitter målen i undervattensrugby? | 0) Vid vattenytan / 1) På kortsidornas väggar / 2) På bassängens botten / 3) Flytande mitt i bassängen
+spod-0031 [På isen] Vilken issport skapades i Kanada 1963 som ett alternativ till ishockey för flickor? | 0) Ringette / 1) Bandy / 2) Curling / 3) Broomball
+spod-0032 [Extremsport] Vad står bokstaven S för i BASE-hoppning? | 0) Spire (tornspira) / 1) Span (brospann) / 2) Summit (bergstopp) / 3) Skyscraper (skyskrapa)
+spod-0033 [Extremsport] I vilket land har bungyjump sina rötter i en gammal tradition? | 0) Samoa / 1) Vanuatu / 2) Tonga / 3) Fiji
+spod-0034 [Extremsport] I vilket land grundades träningsformen parkour? | 0) Belgien / 1) Schweiz / 2) Kanada / 3) Frankrike
+spod-0035 [Kända arenor] På vilken arena i Dublin avgörs de stora finalerna i gaelisk fotboll? | 0) Lansdowne Road / 1) Thomond Park / 2) Croke Park / 3) Dalymount Park
+spod-0036 [Bollsport i världen] Vilken form har planerna som australisk fotboll spelas på? | 0) Sexkantig / 1) Kvadratisk / 2) Rektangulär / 3) Oval
+spod-0037 [Bollsport i världen] Från vilket land kommer klubbsporten shinty? | 0) Skottland / 1) Irland / 2) Kanada / 3) Wales
+spod-0038 [Hästsport] Vad kallas perioderna som en polomatch delas in i? | 0) Innings / 1) Ends / 2) Frames / 3) Chukkas
+spod-0039 [I sadeln] Bland vilka uppstod hästpolon för omkring 2 500 år sedan? | 0) Iranska folk i Centralasien / 1) Mongoliska krigare / 2) Arabiska beduiner / 3) Brittiska officerare i Indien
+spod-0040 [Kända lopp] På vilket torg rids Sienas berömda hästkapplöpning Palio? | 0) Piazza San Marco / 1) Piazza della Signoria / 2) Piazza del Campo / 3) Piazza Navona
+spod-0041 [Kända lopp] Hur långt är det nederländska skridskoloppet Elfstedentocht? | 0) 90 kilometer / 1) 200 kilometer / 2) 300 kilometer / 3) 120 kilometer
+spod-0042 [Världens fester] Vilka tre tävlingar ingår i Mongoliets Naadam? | 0) Brottning, bågskytte och hästkapplöpning / 1) Bågskytte, polo och simning / 2) Brottning, löpning och spjutkast / 3) Hästkapplöpning, fäktning och tyngdlyftning
+spod-0043 [Hästsport] Vilket land har pato, ett bollspel till häst, som nationalsport? | 0) Argentina / 1) Chile / 2) Uruguay / 3) Mexiko
+spod-0044 [Kraftmätning] Hur långt ska ett lag dra motståndarna för att vinna ett drag i dragkamp? | 0) Fyra meter / 1) Två meter / 2) Tio meter / 3) En meter
+spod-0045 [OS-maskotar] Vilket djur var Amik, maskoten vid OS i Montréal 1976? | 0) Tvättbjörn / 1) Älg / 2) Lodjur / 3) Bäver
+spod-0046 [Maskotparaden] Vilket djur var Hodori, maskoten vid OS i Seoul 1988? | 0) Trana / 1) Tiger / 2) Panda / 3) Björn
+spod-0047 [OS-maskotar] Vad föreställde Cobi, maskoten vid OS i Barcelona 1992? | 0) En katt / 1) En hund / 2) En tjur / 3) En åsna
+spod-0048 [Maskotparaden] Vad föreställde Izzy, maskoten vid OS i Atlanta 1996? | 0) En örn / 1) En utomjording / 2) En robot / 3) En persika
+spod-0049 [OS-maskotar] Vilken fågel var Sam, maskoten vid OS i Los Angeles 1984? | 0) Kalkon / 1) Pelikan / 2) Vithövdad havsörn / 3) Kondor
+spod-0050 [Maskotparaden] Vilket av dessa djur var en av de tre maskotarna vid OS i Sydney 2000? | 0) Känguru / 1) Vombat / 2) Koala / 3) Näbbdjur
+spod-0051 [OS-maskotar] Vad bildar stavelserna i namnen på Fuwa, de fem maskotarna vid OS i Peking 2008? | 0) Välkommen till Peking / 1) Fred och lycka / 2) Snabbare, högre, starkare / 3) En värld, en dröm
+spod-0052 [Maskotparaden] Vad föreställde Wenlock och Mandeville, maskotarna vid OS i London 2012? | 0) Lejon / 1) Regndroppar / 2) Bulldoggar / 3) Ståldroppar
+spod-0053 [OS-maskotar] Vad hette maskotarna vid vinter-OS i Lillehammer 1994? | 0) Kristin och Håkon / 1) Ingrid och Harald / 2) Sigrid och Olav / 3) Astrid och Erling
+spod-0054 [Fotbollsregler] Vilken fotbollsregel avgör hur långt fram en anfallare får stå för att kunna ta emot en passning? | 0) Offside / 1) Bortamålsregeln / 2) Icing / 3) Fördelsregeln
+spod-0055 [På planen] Vad kallas det när en spelare råkar få in bollen i sitt eget lags mål? | 0) Returmål / 1) Bakmål / 2) Felmål / 3) Självmål
+spod-0056 [Fotbollstermer] Vad kallas sparken där spelaren ligger i luften och skjuter bollen bakåt över sitt eget huvud? | 0) Rabona / 1) Panenka / 2) Klackspark / 3) Cykelspark
+spod-0057 [Fotbollstermer] Vad kallas det i fotboll när man avsiktligt spelar bollen mellan motståndarens ben? | 0) Överstegsfint / 1) Rabona / 2) Tunnel / 3) Klack
+spod-0058 [Fotbollstermer] Vad kallas det när en fotbollsspelare slår bollen med fel fot bakom sitt stödjeben? | 0) Rabona / 1) Bicicleta / 2) Chilena / 3) Panenka
+spod-0059 [På läktaren] Vad kallas publikens stora dekorationer med banderoller och flaggor när laget springer in på planen? | 0) Tifo / 1) Klack / 2) Ultras / 3) Bengaler
+spod-0060 [Fotbollsregler] Vilken regel för att skilja lag åt i dubbelmöten avskaffade Uefa år 2021? | 0) Offsideregeln / 1) Bortamålsregeln / 2) Golden goal-regeln / 3) Tillbakapassningsregeln
+spod-0061 [Basketregler] Hur många sekunder har ett lag på sig att skjuta enligt skottklockan i NBA? | 0) 30 sekunder / 1) 35 sekunder / 2) 24 sekunder / 3) 20 sekunder
+spod-0062 [På golfbanan] Vad är en bunker på en golfbana? | 0) Ett vattenhinder / 1) En upphöjd utslagsplats / 2) Ett skjul för klubbor / 3) Ett hinder med sand
+spod-0063 [På golfbanan] Vad ropar en golfspelare för att varna om bollen kan träffa någon? | 0) Par / 1) Tee / 2) Bogey / 3) Fore
+spod-0064 [På golfbanan] Vad kallas medhjälparen som bär golfspelarens bag och kan ge råd om klubbval? | 0) Caddie / 1) Marker / 2) Starter / 3) Greenkeeper
+spod-0065 [Golfens fåglar] Vad kallas det i golf att gå ett hål på två slag under par? | 0) Eagle / 1) Birdie / 2) Albatross / 3) Kondor
+spod-0066 [På golfbanan] Vad kallas det i sällskapsgolf när man får slå om ett misslyckat slag utan att det räknas? | 0) Mulligan / 1) Duff / 2) Dormie / 3) Shank
+spod-0067 [På golfbanan] Vad kallas det i matchspel när en spelare leder med lika många hål som återstår? | 0) Bogey / 1) Mulligan / 2) Dormie / 3) Stymie
+spod-0068 [Friidrott] Vad kallas anordningen som sprinters sätter fötterna mot vid starten? | 0) Startramp / 1) Startblock / 2) Startbom / 3) Startplatta
+spod-0069 [Idrottsord] Vad kallas det att rangordna de bästa deltagarna så att de inte möts tidigt i en turnering? | 0) Lottning / 1) Gruppering / 2) Kvalificering / 3) Seedning
+spod-0070 [Idrottsord] Vad får en idrottare som tillåts delta i en tävling utan att ha kvalificerat sig? | 0) Ett wild card / 1) En bye / 2) Ett fribrev / 3) Ett frikort
+spod-0071 [Iskallt] Vad kallas utvisningsbåset i ishockey populärt? | 0) Kylskåp / 1) Skamvrå / 2) Syndabås / 3) Frysbox
+spod-0072 [Teknik i sporten] Vad heter datorsystemet som följer bollens bana och avgör tveksamma linjedomslut i tennis? | 0) Eagle Eye / 1) GoalControl / 2) Hawk-Eye / 3) Cyclops
+spod-0073 [I bassängen] Vilket simsätt inleder ett individuellt medleylopp? | 0) Frisim / 1) Fjärilsim / 2) Ryggsim / 3) Bröstsim
+spod-0074 [I ringen] Vad innebär teknisk knockout i boxning? | 0) Boxaren räknas ut till tio / 1) Domaren avbryter matchen / 2) Matchen avgörs på poäng / 3) Båda boxarna diskvalificeras
+spod-0075 [På friidrottsarenan] Vad kallas det när en längd- eller trestegshoppare trampar över avstampsbrädan? | 0) Överkliv / 1) Felsteg / 2) Övertramp / 3) Tjuvstart
+spod-0076 [Friidrott] I vilken friidrottsgren ströks världsrekorden 1986 sedan redskapets tyngdpunkt flyttats fram? | 0) Släggkastning / 1) Kulstötning / 2) Spjutkastning / 3) Diskuskastning
+spod-0077 [På friidrottsarenan] Vad förbinder klotet med handtaget i släggkastning? | 0) Ett rep / 1) En läderrem / 2) En vajer / 3) En kedja
+spod-0078 [Friidrott] Hur stark medvind får det högst vara för att ett längdhopp ska kunna räknas som rekord? | 0) 3 m/s / 1) 1 m/s / 2) 2 m/s / 3) 5 m/s
+spod-0079 [På friidrottsarenan] Vilket material slog igenom i stavhoppet 1961 och revolutionerade grenen? | 0) Titan / 1) Aluminium / 2) Glasfiber / 3) Bambu
+spod-0080 [Friidrott] Hur mycket väger en diskus för herrar? | 0) 5 kg / 1) 1 kg / 2) 2 kg / 3) 3 kg
+spod-0081 [På friidrottsarenan] Hur måste tävlingsgångarens främre ben vara när foten sätts i marken? | 0) Sträckt / 1) Lätt böjt / 2) Lyft på tå / 3) Utåtvridet
+spod-0082 [Parasport] Vad finns inuti bollen i goalball, så att synskadade spelare kan följa den? | 0) En lampa / 1) Ett batteri / 2) En pingla / 3) En magnet
+spod-0083 [Parasport] Vad sitter spelarna i paraishockey på? | 0) Skotrar / 1) Snowboards / 2) Rullstolar / 3) Kälkar
+spod-0084 [Parasport] Vad är inte tillåtet i rullstolscurling, till skillnad från i vanlig curling? | 0) Att sopa isen / 1) Att byta spelare / 2) Att spela mixat / 3) Att snurra stenen
+spod-0085 [Parasport] Vilken sport kallades ursprungligen mördarboll, murderball på engelska? | 0) Rullstolsrugby / 1) Goalball / 2) Rullstolsbasket / 3) Blindfotboll
+spod-0086 [Stora spel] Vilka tävlar i Universiaden? | 0) Universitetsstudenter / 1) Döva idrottare / 2) Yrkesmilitärer / 3) Veteraner över 50 år
+spod-0087 [Stora spel] Vem i familjen Kennedy grundade idrottsorganisationen Special Olympics 1968? | 0) Jean Kennedy Smith / 1) Patricia Kennedy Lawford / 2) Eunice Kennedy Shriver / 3) Rose Kennedy
+spod-0088 [Stora spel] Vad hette Samväldesspelen när de började hållas 1930? | 0) Dominionspelen / 1) Anglosaxiska spelen / 2) Brittiska imperiespelen / 3) Kungliga spelen
+spod-0089 [Stora spel] Vilken tv-kanal äger och producerar extremsportevenemanget X Games? | 0) Eurosport / 1) MTV / 2) ESPN / 3) CNN
+spod-0090 [Stora spel] Vad utmärker idrotterna i World Games? | 0) De har uppfunnits efter 1980 / 1) De ingår inte i de olympiska spelen / 2) De är bara för amatörer / 3) De utövas bara i vatten
+spod-0091 [Stora spel] Vilken ålder ska deltagarna ha i de olympiska spelen för ungdomar? | 0) 10–14 år / 1) 12–16 år / 2) 18–21 år / 3) 14–18 år
+spod-0092 [Med racket] Vilken av dessa sporter är en av de fyra grenarna i racketlon? | 0) Strandtennis / 1) Padel / 2) Pickleball / 3) Squash
+spod-0093 [Racketsport] Hur många fjädrar har en badmintonboll? | 0) 16 / 1) 24 / 2) 12 / 3) 8
+spod-0094 [Med racket] Hur många väggar omger en squashbana? | 0) En / 1) Tre / 2) Två / 3) Fyra
+spod-0095 [Racketsport] Vilken färg har de två prickarna på tävlingsspelarnas squashboll? | 0) Gul / 1) Röd / 2) Vit / 3) Blå
+spod-0096 [Med racket] Hur räknas poängen i padel? | 0) Som i volleyboll / 1) Som i bordtennis / 2) Som i squash / 3) Som i tennis
+spod-0097 [Racketsport] Hur måste serven slås i padel? | 0) Med backhand / 1) Via väggen / 2) Underifrån / 3) Överifrån
+spod-0098 [Med racket] Vad slår man på i pickleball? | 0) En läderboll / 1) En fjäderboll / 2) En skumgummiboll / 3) En perforerad plastboll
+spod-0099 [Racketsport] I vilken amerikansk delstat uppfanns pickleball på en ö 1965? | 0) Washington / 1) Florida / 2) Hawaii / 3) Maine
+spod-0100 [Med racket] Vid vilken ställning i ett set spelas normalt tiebreak i tennis? | 0) 6–6 / 1) 7–7 / 2) 4–4 / 3) 5–5
+spod-0101 [Pokaler] Efter vilken tidigare spelare är den stora lagtävlingen i tennis för damlandslag uppkallad? | 0) Billie Jean King / 1) Chris Evert / 2) Margaret Court / 3) Martina Navrátilová
+spod-0102 [Trofékollen] I vilken sport tävlar herrlandslag om Thomas Cup? | 0) Bordtennis / 1) Badminton / 2) Golf / 3) Squash
+spod-0103 [Pokaler] Vilken världsdels tennisspelare möter ett lag från övriga världen i Laver Cup? | 0) Nordamerika / 1) Europa / 2) Sydamerika / 3) Asien
+spod-0104 [Trofékollen] Vad är Karsten Solheim, som gett namn åt damgolfens Solheim Cup, känd för att ha designat? | 0) Golfbollar / 1) Golfbanor / 2) Golfklubbor / 3) Golfskor
+spod-0105 [Pokaler] Vad är seglingstävlingen America's Cup uppkallad efter? | 0) En ångbåt / 1) En skonare / 2) En världsdel / 3) En drottning
+spod-0106 [I roddbåten] Hur många åror har varje roddare i en sculler? | 0) Två / 1) Fyra / 2) Tre / 3) En
+spod-0107 [I roddbåten] Hur lång är tävlingssträckan vid de stora roddregattorna? | 0) 5 000 meter / 1) 1 000 meter / 2) 2 000 meter / 3) 500 meter
+spod-0108 [I forsen] Hur många sekunders tillägg får en kanotslalomåkare för att nudda en portkäpp? | 0) Fem / 1) Tio / 2) Två / 3) Trettio
+spod-0109 [I forsen] Hur ska portarna med rödvita stänger passeras i kanotslalom? | 0) Nedströms / 1) Uppströms / 2) Under vattnet / 3) Baklänges
+spod-0110 [På vågorna] Vad drar en kitesurfare fram över vattnet? | 0) En linbana / 1) En jetski / 2) En drake / 3) En motorbåt
+spod-0111 [På vågorna] Vad syftar ordet wake på i wakeboard? | 0) Åkarens lina / 1) Den tidiga morgonen / 2) Båtens svallvåg / 3) Brädans fart
+spod-0112 [På vågorna] Vad drar vanligen en vattenskidåkare? | 0) En drake / 1) En motorbåt / 2) En häst / 3) En segelbåt
+spod-0113 [I bassängen] Vad hoppar man från i svikthopp? | 0) En fjädrande bräda / 1) Ett rep / 2) En fast plattform / 3) En studsmatta
+spod-0114 [I bassängen] Vad satt spelarna på i den brittiska 1800-talsvarianten av vattenpolo? | 0) Små roddbåtar / 1) Levande hästar / 2) Flytande tunnor / 3) Uppblåsta säckar
+spod-0115 [I bassängen] Vilka fick delta i de första tävlingarna i konstsim, i Berlin 1891? | 0) Bara gifta par / 1) Bara kvinnor / 2) Bara män / 3) Bara barn
+spod-0116 [Under vattnet] Vad klarar sig en fridykare utan? | 0) Dykmask / 1) Våtdräkt / 2) Simfenor / 3) Lufttuber
+spod-0117 [Till sjöss] Vad kallas det stora, buktiga segel som används när vinden kommer bakifrån? | 0) Spinnaker / 1) Mesan / 2) Genua / 3) Fock
+spod-0118 [Till sjöss] Vilken liten, nästan fyrkantig enmansbåt lär sig många barn segla i? | 0) Finnjolle / 1) Snipa / 2) Optimistjolle / 3) Katamaran
+spod-0119 [Till sjöss] Hur många personer finns i varje båt i jordenruntseglingen Vendée Globe? | 0) Tio / 1) En / 2) Två / 3) Fyra
+spod-0120 [Till sjöss] Hur många båtar tävlar mot varandra i ett matchrace? | 0) Två / 1) Fem / 2) Åtta / 3) Tre
+spod-0121 [Till sjöss] Inför OS i vilken stad togs segelbåten finnjollen fram? | 0) Oslo / 1) London / 2) Helsingfors / 3) Melbourne
+spod-0122 [På isen] Vad driver en isjakt framåt? | 0) Vinden / 1) Trampor / 2) En motor / 3) Hundar
+spod-0123 [I backen] Vad ser snowboardbanan halfpipe ut som? | 0) Ett halvt rör / 1) En trappa / 2) En tratt / 3) Ett ägg
+spod-0124 [I backen] Vad hette snowboardens föregångare, som fick sitt namn av uppfinnarens fru? | 0) Snurfer / 1) Skiboard / 2) Snowbird / 3) Glider
+spod-0125 [I backen] Vad är fritt när man åker telemark i stället för vanlig utförsåkning? | 0) Smalbenet / 1) Knät / 2) Hälen / 3) Tårna
+spod-0126 [I backen] Vad hette skidgrenen speedski oftast tidigare? | 0) Raka vägen / 1) Flygande kilometern / 2) Fria fallet / 3) Kanonloppet
+spod-0127 [I hoppbacken] Vad kallas backhopparens klassiska landning med ena foten framför den andra? | 0) Tvåfotslandning / 1) Saxlandning / 2) Kristianialandning / 3) Telemarkslandning
+spod-0128 [I hoppbacken] Hur många domare sätter stilpoäng i backhoppning? | 0) Tre / 1) Nio / 2) Fem / 3) Sju
+spod-0129 [På skidor] Vad väntar en skidskytt som bommar i till exempel en sprinttävling? | 0) Straffrunda / 1) Utvisning / 2) Extra vikt / 3) Omstart
+spod-0130 [På skidor] Hur många måltavlor ska en skidskytt träffa vid varje skjutning? | 0) Fem / 1) Sju / 2) Tio / 3) Tre
+spod-0131 [Iskallt] Vad är förbjudet i isdans men självklart i paråkning? | 0) Lyft / 1) Musik / 2) Dräkter / 3) Kasthopp
+spod-0132 [På isen] I vilken sport kan man få se en lutz? | 0) Judo / 1) Curling / 2) Konståkning / 3) Fäktning
+spod-0133 [Iskallt] Vad heter målområdet med ringar som man siktar mot i curling? | 0) Kojan / 1) Korgen / 2) Ögat / 3) Boet
+spod-0134 [I isrännan] I vilken alport skapade engelska turister bobsporten i slutet av 1800-talet? | 0) Chamonix / 1) Cortina d'Ampezzo / 2) Sankt Moritz / 3) Innsbruck
+spod-0135 [På isen] Vad sitter det på motorcykeldäcken i isracing? | 0) Skridskoskenor / 1) Snökedjor / 2) Långa stålspikar / 3) Gummiskopor
+spod-0136 [Med hundspann] I vilken amerikansk delstat körs hundspannsloppet Iditarod? | 0) Minnesota / 1) Alaska / 2) Maine / 3) Montana
+spod-0137 [På racerbanan] Vad driver bilarna i racingserien Formel E? | 0) El / 1) Diesel / 2) Etanol / 3) Vätgas
+spod-0138 [Full gas] Vad betyder den svartvitrutiga flaggan i Formel 1? | 0) Loppet avbryts / 1) Loppet är över / 2) Fara på banan / 3) Släpp förbi en bil
+spod-0139 [På racerbanan] Vad får förarna inte göra i Formel 1 så länge säkerhetsbilen är ute på banan? | 0) Gå i depå / 1) Prata i radion / 2) Bromsa / 3) Köra om
+spod-0140 [Full gas] På vilken tidigare anläggning byggdes racerbanan Silverstone 1948? | 0) Ett flygfält / 1) En hamn / 2) Ett fängelse / 3) En kapplöpningsbana
+spod-0141 [På racerbanan] Vilken form har den japanska racerbanan Suzuka? | 0) En åtta / 1) En cirkel / 2) Ett hjärta / 3) En triangel
+spod-0142 [Full gas] I vilket land ligger Formel 1-banan Spa-Francorchamps? | 0) Nederländerna / 1) Belgien / 2) Luxemburg / 3) Frankrike
+spod-0143 [På racerbanan] I vilken stad ligger racerbanan Interlagos? | 0) Mexico City / 1) São Paulo / 2) Buenos Aires / 3) Rio de Janeiro
+spod-0144 [Full gas] På vilken racerbana ligger den drygt 20 kilometer långa Nordschleife? | 0) Nürburgring / 1) Sachsenring / 2) Hockenheimring / 3) Norisring
+spod-0145 [Motorsport] Vad drivs speedwaymotorcyklar med? | 0) Diesel / 1) Fotogen / 2) Metanol / 3) Gasol
+spod-0146 [Gasen i botten] Vilken viktig del saknar motorcyklarna i speedway? | 0) Koppling / 1) Ram / 2) Styre / 3) Broms
+spod-0147 [Motorsport] Hur lång är den klassiska sträckan i dragracing? | 0) En kvarts engelsk mil / 1) En engelsk mil / 2) Två engelska mil / 3) En halv engelsk mil
+spod-0148 [Gasen i botten] Vad betyder ordet som motorsporten enduro har fått sitt namn av? | 0) Uthållighet / 1) Mod / 2) Lera / 3) Terräng
+spod-0149 [Motorsport] Från vilket land kom folkrace till Sverige 1981? | 0) Danmark / 1) Norge / 2) Finland / 3) Estland
+spod-0150 [Gasen i botten] Vilka två underlag blandas på en rallycrossbana? | 0) Betong och trä / 1) Gräs och lera / 2) Sand och is / 3) Grus och asfalt
+spod-0151 [Motorsport] I vilket land växte biltävlingsformen drifting fram på slingriga bergsvägar? | 0) Japan / 1) Sydkorea / 2) Schweiz / 3) Italien
+spod-0152 [Gasen i botten] Vad gör en monstertruck gärna till publikens jubel? | 0) Bogserar flygplan / 1) Drar tåg / 2) Kör på två hjul i mål / 3) Kör över personbilar
+spod-0153 [På två hjul] Vad kallas den ovala banan med doserade kurvor där man tävlar i bancykling? | 0) Kosmodrom / 1) Autodrom / 2) Hippodrom / 3) Velodrom
+spod-0154 [På två hjul] Vad saknar en bancykel? | 0) Styre / 1) Pedaler / 2) Kedja / 3) Bromsar
+spod-0155 [På två hjul] Vad betyder det franska ordet peloton, som används om klungan i cykellopp? | 0) Pluton / 1) Boll / 2) Bisvärm / 3) Flod
+spod-0156 [På två hjul] Hur startar cyklisterna i ett individuellt tempolopp? | 0) Alla samtidigt / 1) Rullande bakom en bil / 2) En i taget / 3) Två och två
+spod-0157 [I sadeln] Vad kallas ryttarna i galoppsport? | 0) Husarer / 1) Jockeyer / 2) Kuskar / 3) Matadorer
+spod-0158 [Hästsport] Vad kallas dressyrrörelsen där hästen nästan travar på stället? | 0) Piruett / 1) Passage / 2) Piaff / 3) Levad
+spod-0159 [I sadeln] Vad ackompanjerar ryttarens egenkomponerade kürprogram i dressyr? | 0) Musik / 1) Poesi / 2) Trumvirvlar / 3) Publikens klappar
+spod-0160 [Hästsport] Vad gör utövarna i ridsporten voltige? | 0) Skjuter med pilbåge / 1) Rider över hinder / 2) Kör häst och vagn / 3) Gymnastik på hästryggen
+spod-0161 [I sadeln] Vilket löp ingår i USA:s Triple Crown tillsammans med Kentucky Derby och Belmont Stakes? | 0) Santa Anita Derby / 1) Travers Stakes / 2) Breeders' Cup Classic / 3) Preakness Stakes
+spod-0162 [Hästsport] Hur gamla är hästarna som springer i Epsom Derby? | 0) Fem år / 1) Två år / 2) Tre år / 3) Sju år
+spod-0163 [I sadeln] Ur vilken verksamhet sägs banhoppningen härstamma? | 0) Postbefordran / 1) Tjurfäktning / 2) Rävjakt / 3) Boskapsskötsel
+spod-0164 [Hästsport] Med vad fångar man in kalvar på en rodeo? | 0) Lasso / 1) Nät / 2) Herdestav / 3) Bola
+spod-0165 [Kampsport] Från vilket land kommer kampsporten savate, även kallad boxe française? | 0) Thailand / 1) Frankrike / 2) Belgien / 3) Kanada
+spod-0166 [Kampkonst] I vilket land har självförsvarssystemet krav maga sina rötter? | 0) Iran / 1) Turkiet / 2) Ryssland / 3) Israel
+spod-0167 [Kampsport] Vem grundade den japanska kampkonsten aikido? | 0) Morihei Ueshiba / 1) Jigoro Kano / 2) Miyamoto Musashi / 3) Gichin Funakoshi
+spod-0168 [Kampkonst] Vad ägnar man sig åt i den japanska konsten kyudo? | 0) Brottning / 1) Knivkastning / 2) Svärdsfäktning / 3) Bågskytte
+spod-0169 [Kampsport] Vad finns inte i professionell sumo, till skillnad från i judo och boxning? | 0) Rangordning / 1) Turneringar / 2) Viktklasser / 3) Domare
+spod-0170 [Kampkonst] Vad händer ceremoniellt när en sumobrottare avslutar karriären? | 0) Bältet bränns / 1) Hårknuten klipps av / 2) Namnet stryks / 3) Ringen rivs
+spod-0171 [På pisten] I vilken fäktgren får man poäng både för hugg och stötar? | 0) Rapir / 1) Florett / 2) Värja / 3) Sabel
+spod-0172 [På löparbanan] Vad måste löparna föra med sig runt banan i en stafett? | 0) En fackla / 1) En flagga / 2) En boll / 3) En pinne
+spod-0173 [På löparbanan] Vad kallas det när en löpare ger sig av innan startsignalen har gått? | 0) Tjuvstart / 1) Kallstart / 2) Falsklopp / 3) Rusning
+spod-0174 [På löparbanan] Vid vilken sorts tävling togs det första målfotot, i USA 1881? | 0) Rodd / 1) Hästkapplöpning / 2) Cykellopp / 3) Maratonlopp
+spod-0175 [På löparbanan] I vilket land springs ultraloppet Comrades Marathon? | 0) Kanada / 1) Sydafrika / 2) Australien / 3) Irland
+spod-0176 [Idrottsord] Vad betyder förkortningen w.o. i en resultatlista? | 0) World open / 1) Walkover / 2) Without opponent / 3) Winner's option
+spod-0177 [Uthållighet] Vilken gren kommer först i ett vanligt triathlon? | 0) Rodd / 1) Simning / 2) Cykling / 3) Löpning
+spod-0178 [Uthållighet] Vad har deltagarna i swimrun oftast på sig även när de simmar? | 0) Hjälmen / 1) Skorna / 2) Regnjackan / 3) Ryggsäcken
+spod-0179 [På läktaren] Vad heter den högljudda plasttutan som blev känd under fotbolls-VM i Sydafrika 2010? | 0) Djembe / 1) Didgeridoo / 2) Vuvuzela / 3) Kazoo
+spod-0180 [På läktaren] Vad låter många ishockeyspelare bli att raka under slutspelet? | 0) Hjässan / 1) Ögonbrynen / 2) Skägget / 3) Benen
+spod-0181 [På läktaren] Vilka var de första cheerleaders vid amerikansk fotboll på 1800-talet? | 0) Skolbarn / 1) Militärorkestrar / 2) Spelarnas fruar / 3) Män
+spod-0182 [Lagsporter] Med vilken del av kroppen får man inte ta bollen i den asiatiska nätsporten sepak takraw? | 0) Händerna / 1) Fötterna / 2) Knäna / 3) Bröstet
+spod-0183 [Bollkoll] Åt vilket håll är det förbjudet att kasta bollen till en medspelare i rugby union? | 0) Bakåt / 1) Åt höger / 2) Framåt / 3) Åt vänster
+spod-0184 [Lagspel] I vilken del av Storbritannien uppstod sjumannarugbyn 1883? | 0) Skottland / 1) Wales / 2) England / 3) Nordirland
+spod-0185 [Lagsporter] Vad kallas det i amerikansk fotboll när quarterbacken tacklas innan han hunnit passa? | 0) Sack / 1) Punt / 2) Fumble / 3) Snap
+spod-0186 [Bollkoll] Vad kallas det i amerikansk fotboll när en spelare tappar bollen, till exempel vid en tackling? | 0) Fumble / 1) Sack / 2) Blitz / 3) Snap
+spod-0187 [Lagspel] Vad kallas det i baseboll när slagmannen hinner runda alla baser på sitt eget slag? | 0) Homerun / 1) Triple play / 2) Slam dunk / 3) Touchdown
+spod-0188 [Lagsporter] I vilken sport finns positionen shortstop? | 0) Landhockey / 1) Basket / 2) Cricket / 3) Baseboll
+spod-0189 [Bollkoll] Hur måste bollen kastas till slagmannen i softboll? | 0) Med underarmskast / 1) Med båda händerna / 2) Med en studs / 3) Över axeln
+spod-0190 [Lagspel] Hur många hål har en innebandyboll? | 0) 40 / 1) 12 / 2) 26 / 3) 18
+spod-0191 [Lagsporter] På vilket underlag spelas landhockey på elitnivå numera nästan uteslutande? | 0) Asfalt / 1) Konstgräs / 2) Grus / 3) Parkett
+spod-0192 [Bollkoll] För vilka är den irländska sporten camogie avsedd? | 0) Barn / 1) Pensionärer / 2) Kvinnor / 3) Poliser
+spod-0193 [Lagspel] Vad hette rinkbandy i Sverige fram till 1971? | 0) Hockeybockey / 1) Småbandy / 2) Bandyhockey / 3) Isboll
+spod-0194 [Fotbollsregler] Vad kallades regeln i fotboll där första målet i förlängningen direkt avgjorde matchen? | 0) Golden goal / 1) Silver goal / 2) Magic goal / 3) Fast goal
+spod-0195 [Fotbollsregler] Hur ska inkastaren hålla bollen vid ett inkast i fotboll? | 0) Med båda händerna / 1) Med högerhanden / 2) Mot bröstet / 3) Med valfri hand
+spod-0196 [Fotbollstermer] Vilket tröjnummer förknippas traditionellt med lagets offensiva spelfördelare? | 0) 1 / 1) 3 / 2) 5 / 3) 10
+spod-0197 [Arenakoll] Vilket stort fotbollslag har Allianz Arena som hemmaplan? | 0) Borussia Dortmund / 1) Hamburger SV / 2) Bayern München / 3) Bayer Leverkusen
+spod-0198 [På hemmaplan] I vilken stad ligger fotbollsarenan Signal Iduna Park, tidigare Westfalenstadion? | 0) Frankfurt / 1) Köln / 2) Dortmund / 3) Stuttgart
+spod-0199 [Klassiska arenor] I vilken huvudstad ligger Aztekastadion? | 0) Lima / 1) Madrid / 2) Bogotá / 3) Mexico City
+spod-0200 [Kända arenor] Vad betyder arenanamnet Camp Nou på katalanska? | 0) Gröna dalen / 1) Nio torn / 2) Nya fältet / 3) Stora borgen
+spod-0201 [Arenakoll] Vilket godis har fått ge smeknamn åt Boca Juniors arena La Bombonera? | 0) Kola / 1) Marsipan / 2) Lakrits / 3) Choklad
+spod-0202 [På hemmaplan] Vad gestaltar formen på den stora fotbollsarenan Soccer City i Johannesburg? | 0) Ett lejon / 1) En afrikansk kruka / 2) En diamant / 3) En elefant
+spod-0203 [Klassiska arenor] Vilken sport är arenan Twickenham i London mest känd för? | 0) Cricket / 1) Tennis / 2) Rugby / 3) Hästkapplöpning
+spod-0204 [Kända arenor] I vilken stad ligger arenan Madison Square Garden? | 0) Boston / 1) New York / 2) Los Angeles / 3) Chicago
+spod-0205 [Arenakoll] Ovanpå vad är arenan Madison Square Garden byggd? | 0) En järnvägsstation / 1) Ett vattenverk / 2) En kyrkogård / 3) Ett parkeringshus
+spod-0206 [På hemmaplan] I vilken stad ligger den klassiska basebollarenan Fenway Park? | 0) Detroit / 1) Philadelphia / 2) Chicago / 3) Boston
+spod-0207 [Klassiska arenor] Vilken stads basebollag Cubs spelar på Wrigley Field? | 0) Seattle / 1) Cleveland / 2) Chicago / 3) Saint Louis
+spod-0208 [Kända arenor] Vilken uppfinning fick sitt namn efter inomhusarenan Astrodome i Houston? | 0) En luftkudde / 1) En läsk / 2) En resultattavla / 3) Ett konstgräs
+spod-0209 [Arenakoll] I vilken stad ligger den stora arenan Luzjniki, tidigare kallad Lenin-stadion? | 0) Kiev / 1) Sankt Petersburg / 2) Minsk / 3) Moskva
+spod-0210 [På hemmaplan] I vilken stad ligger Skottlands nationalarena för fotboll, Hampden Park? | 0) Dundee / 1) Aberdeen / 2) Edinburgh / 3) Glasgow
+spod-0211 [Klassiska arenor] Vilken klubb spelar på Estádio da Luz i Lissabon? | 0) Sporting / 1) Boavista / 2) Porto / 3) Benfica
+spod-0212 [Kända arenor] Vem är huvudarenan för tennisturneringen Australian Open uppkallad efter? | 0) Roy Emerson / 1) Ken Rosewall / 2) John Newcombe / 3) Rod Laver
+spod-0213 [Arenakoll] Vad betyder namnet på Paris Saint-Germains arena Parc des Princes? | 0) Prinsessans park / 1) Principernas park / 2) Prinsarnas park / 3) Pristagarnas park
+spod-0214 [På hemmaplan] Vilken klubb har Johan Cruijff Arena som hemmaplan? | 0) Ajax / 1) FC Barcelona / 2) Feyenoord / 3) PSV Eindhoven
+spod-0215 [Klassiska arenor] Vilket år var Melbourne Cricket Ground huvudarena för de olympiska sommarspelen? | 0) 1956 / 1) 1948 / 2) 2000 / 3) 1964
+spod-0216 [NHL-priser] Vilken sorts spelare belönas med James Norris Memorial Trophy i NHL? | 0) Bästa målvakt / 1) Bästa nykomling / 2) Bästa back / 3) Bästa tekare
+spod-0217 [NHL-priser] Vad belönas med Lady Byng Memorial Trophy i NHL? | 0) Sportsligt uppträdande / 1) Längsta karriären / 2) Snabbaste skottet / 3) Flest tacklingar
+spod-0218 [NHL-priser] Vem i ett NHL-lag kan få priset Jack Adams Award? | 0) Lagkaptenen / 1) Tränaren / 2) Målvakten / 3) Materialaren
+spod-0219 [Trofékollen] Vad heter segerpokalen i världsmästerskapet i rugby? | 0) Twickenhampokalen / 1) Calcuttapokalen / 2) Bledisloepokalen / 3) Webb Ellis-pokalen
+spod-0220 [Pokaler] I vilket land spelar klubblagen om Copa del Rey? | 0) Argentina / 1) Italien / 2) Portugal / 3) Spanien
+spod-0221 [Trofékollen] I vilken stad spelas finalen i den tyska fotbollscupen DFB-Pokal? | 0) Köln / 1) München / 2) Hamburg / 3) Berlin
+spod-0222 [VM-maskotar] Vilket djur var Zakumi, maskoten vid fotbolls-VM i Sydafrika 2010? | 0) Springbock / 1) Noshörning / 2) Zebra / 3) Leopard
+spod-0223 [VM-maskotar] Vilket djur var Fuleco, maskoten vid fotbolls-VM i Brasilien 2014? | 0) Bältdjur / 1) Jaguar / 2) Tukan / 3) Sengångare
+spod-0224 [VM-maskotar] Vilket djur var Zabivaka, maskoten vid fotbolls-VM i Ryssland 2018? | 0) Räv / 1) Varg / 2) Tiger / 3) Björn
+spod-0225 [Olympiska symboler] Vilken grekisk gudinnas altare i Olympia brann det en evig eld på? | 0) Afrodites / 1) Hestias / 2) Demeters / 3) Artemis
+spod-0226 [Olympiska symboler] Vad symboliserar de fem olympiska ringarna? | 0) Världsdelarna / 1) Fingrarna på en hand / 2) Grundarländerna / 3) De fem första grenarna
+spod-0227 [Teknik i sporten] Vad gör ismaskinen med isen innan den lägger på nytt vatten? | 0) Saltar den / 1) Hyvlar den / 2) Krossar den / 3) Smälter den helt
+spod-0228 [Teknik i sporten] Vad öppnades på en Formel 1-bil när föraren använde systemet DRS? | 0) Sidorutan / 1) Bränslelocket / 2) En del av bakvingen / 3) Motorhuven
+spod-0229 [Friluftsliv] Vilket vitt pulver har klättrare i en påse för att få bättre grepp? | 0) Krita / 1) Gips / 2) Talk / 3) Salt
+spod-0230 [Ut och lek] Vad balanserar man på i slackline? | 0) En planka / 1) Ett spänt band / 2) En boll / 3) En stock
+spod-0231 [Friluftsliv] Vad är paintballkulor fyllda med? | 0) Rök / 1) Sand / 2) Färg / 3) Gummi
+spod-0232 [Ut och lek] Vad användes den första paintballutrustningen till på 1950-talet? | 0) Att måla hus / 1) Att markera träd / 2) Att träna poliser / 3) Att skrämma fåglar
+spod-0233 [Friluftsliv] Vad försöker discgolfaren till slut träffa med sin skiva? | 0) En rund ring / 1) Ett hål i marken / 2) En träpåle / 3) En korg med kedjor
+spod-0234 [Ut och lek] Hur för man bollen framåt i footgolf? | 0) Med ett kast / 1) Med huvudet / 2) Med en spark / 3) Med en klubba
+spod-0235 [Friluftsliv] Hur många hål består en bangolfrunda normalt av? | 0) 10 / 1) 24 / 2) 14 / 3) 18
+spod-0236 [På gräsmattan] Med vad slår man klotet genom bågarna i krocket? | 0) En träklubba / 1) Ett racket / 2) Handflatan / 3) En käpp av järn
+spod-0237 [På gräsmattan] Vilket spel ska Francis Drake ha spelat när spanska armadan närmade sig 1588? | 0) Schack / 1) Tennis / 2) Krocket / 3) Bowls
+spod-0238 [På rullar] Vad har spelarna på fötterna i roller derby? | 0) Dämpade stövlar / 1) Löparskor / 2) Rullskridskor / 3) Skridskor
+spod-0239 [På rullar] Vad heter skateboardtricket där åkaren hoppar upp med brädan utan att ta i den med händerna? | 0) Ollie / 1) Grind / 2) Manual / 3) Handplant
+spod-0240 [I gymnastiksalen] Vilket av dessa redskap används i rytmisk gymnastik? | 0) Barr / 1) Ringar / 2) Bygelhäst / 3) Tunnband
+spod-0241 [I gymnastiksalen] Hur skiljer sig damernas barr från herrarnas i artistisk gymnastik? | 0) Holmarna är olika höga / 1) Den har tre holmar / 2) Den saknar mattor / 3) Den är dubbelt så lång
+spod-0242 [I gymnastiksalen] Vilken tysk gymnastikpionjär tog fram redskap som räck och barr? | 0) Johann Gutsmuths / 1) Adolf Dassler / 2) Adolf Spiess / 3) Friedrich Ludwig Jahn
+spod-0243 [I gymnastiksalen] Hur många övningar ingår i en tävlingsserie på trampolin? | 0) Fem / 1) Tjugo / 2) Tio / 3) Tolv
+spod-0244 [På kartan] Vilket hjälpmedel har orienteraren med sig utöver kartan? | 0) Kompass / 1) Kikare / 2) Lodlina / 3) Höjdmätare
+spod-0245 [Idrottsord] Vad får en ishockeyspelare en poäng för i poängligan, förutom mål? | 0) Vunnen tekning / 1) Blockerat skott / 2) Målgivande passning / 3) Tackling
+spod-0246 [Domarens ficka] Vilken färg har kortet som fotbollsdomaren visar vid en varning? | 0) Rött / 1) Vitt / 2) Gult / 3) Blått
+spod-0247 [Fotbollsregler] Vem får försöka stoppa skottet vid en straffspark i fotboll? | 0) Hela laget / 1) En mur av fem spelare / 2) Bara målvakten / 3) Lagkaptenen
+spod-0248 [I kanoten] Hur många blad har en kajakpaddel? | 0) Ett / 1) Tre / 2) Två / 3) Fyra
+spod-0249 [Idrottsord] Vad menas med det engelska uttrycket fair play inom idrotten? | 0) Snabbt spel / 1) Vackert väder / 2) Ärligt spel / 3) Jämn match
+spod-0250 [I isrännan] Hur många personer åker som mest tillsammans i en bob? | 0) Åtta / 1) Fyra / 2) Två / 3) Sex

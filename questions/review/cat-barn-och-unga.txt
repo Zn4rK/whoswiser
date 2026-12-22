@@ -1,3 +1,12 @@
+* bard-0080 [Alfons Åberg] Vad heter den allra första boken om Alfons Åberg, från 1972? → God natt, Alfons Åberg
+* bard-0081 [Alfons Åberg] Vem bor Alfons Åberg tillsammans med i böckerna? → Sin pappa
+* bard-0082 [Alfons Åberg] Vilka är Alfons Åbergs riktiga vänner, efter låtsaskompisen? → Milla och Viktor
+* bard-0083 [Alfons Åberg] Vilken bildteknik är typisk för Gunilla Bergströms illustrationer? → Collage
+* bard-0084 [Alfons Åberg] I vilken stad öppnades Alfons Åbergs kulturhus år 2012? → Göteborg
+* bard-0217 [Alfons Åberg] Hur gammal är Alfons Åberg i den första boken om honom? → Fyra år
+* barc-0085 [Alternativa skolor] I vilken stad grundades den första waldorfskolan år 1919? → Stuttgart
+* barc-0227 [Alternativa skolor] Vilken livsåskådning bygger waldorfpedagogiken på? → Antroposofin
+* barc-0243 [Alternativa skolor] Vad får eleverna på den engelska demokratiska skolan Summerhill själva välja? → Vilka lektioner de vill gå på
 bara-0115 [Andersens sagor] Vem utbrister att kejsaren inte har några kläder på sig i H.C. Andersens saga? → Ett litet barn
 bara-0117 [Andersens sagor] Vad är speciellt med den ståndaktige tennsoldaten i H.C. Andersens saga? → Han har bara ett ben
 bara-0118 [Andersens sagor] Vad sover Tummelisa i, enligt H.C. Andersens saga? → Ett valnötsskal
@@ -7,11 +16,11 @@ bara-0155 [Andra världar] Vad kallas människans själ, som tar formen av ett d
 bara-0156 [Andra världar] Vad heter den första boken i Philip Pullmans trilogi Den mörka materian på svenska? → Guldkompassen
 bara-0157 [Andra världar] Vad har den Andra mamman istället för ögon i Neil Gaimans Coraline? → Knappar
 barb-0350 [Anime] Vad heter den talande katten i Sailor Moon? → Luna
-barb-0402 [Ankeborg] Vem skapade Joakim von Anka år 1947? → Carl Barks
+barb-0402 [Ankeborg] Vem skapade Kalle Ankas rike farbror år 1947? → Carl Barks
 barb-0403 [Ankeborg] Vilken litterär figur har inspirerat Joakim von Anka? → Ebenezer Scrooge
 barb-0404 [Ankeborg] Vilken tecknare skrev på 1990-talet en episk berättelse om Joakim von Ankas liv? → Don Rosa
 barb-0405 [Ankeborg] Vad heter Knatte, Fnatte och Tjattes mamma? → Della Anka
-barb-0406 [Ankeborg] Vad heter Kajsa Ankas tre systerdöttrar på svenska? → Kicki, Pippi och Titti
+barb-0406 [Ankeborg] Vad heter de tre systerdöttrarna till Kalle Ankas flickvän på svenska? → Kicki, Pippi och Titti
 barb-0407 [Ankeborg] Vad är Kalle Ankas kusin Alexander Lukas mest känd för? → Osviklig tur
 kul-0145 [Ankeborg] Vad heter Kalle Ankas rike farbror på svenska? → Joakim von Anka
 barb-0410 [Ankornas ankor] På vilken vulkan bor häxan Magica de Hex? → Vesuvius
@@ -24,13 +33,31 @@ bara-0106 [Askungen] Vad betyder det franska ordet cendre, som gett Askungen hen
 bara-0186 [Astrid Lindgren] För vem hittade Astrid Lindgren på berättelserna om Pippi Långstrump? → Sin dotter Karin
 bara-0187 [Astrid Lindgren] Vilket förlag refuserade först manuset till Pippi Långstrump? → Bonniers
 bara-0188 [Astrid Lindgren] Vilket år föddes Astrid Lindgren? → 1907
+* bard-0010 [Astrid Lindgren] Vilket skrivsätt använde Astrid Lindgren alltid i sina manuskript? → Stenografi
+* bard-0012 [Astrid Lindgren] Vilken sorts lag fick Astrid Lindgren på sin 80-årsdag, kallad Lex Lindgren? → En djurskyddslag
+* bard-0014 [Astrid Lindgren] Vilket tal skrev Astrid Lindgren när hon fick tyska bokhandelns fredspris 1978? → Aldrig våld!
+* bard-0016 [Astrid Lindgren] Vilken bok var Astrid Lindgrens debutroman 1944? → Britt-Mari lättar sitt hjärta
 kul-0003 [Astrid Lindgren] Vad heter Emils lillasyster i Astrid Lindgrens böcker? → Ida
 kul-0004 [Astrid Lindgren] Vad heter Pippi Långstrumps häst? → Lilla Gubben
 kul-0033 [Astrid Lindgren] Vad heter landet dit Skorpan kommer efter döden i Bröderna Lejonhjärta? → Nangijala
 kul-0034 [Astrid Lindgren] Vad heter Ronja Rövardotters pappa? → Mattis
 kul-0063 [Astrid Lindgren] Vad heter Mio egentligen i Mio, min Mio? → Bo Vilhelm Olsson
+* bard-0017 [Astrid Lindgren på film] Vilken regissör är främst känd för sina filmatiseringar av Astrid Lindgrens verk? → Olle Hellbom
+* bard-0045 [Astrid Lindgren på film] Vem spelade Ronja i filmen Ronja Rövardotter från 1984? → Hanna Zetterberg
 fil-0066 [Astrid på film] Vem spelade Emil i de svenska filmerna om Emil i Lönneberga på 1970-talet? → Jan Ohlsson
 barb-0339 [Babbel] Vilken av dessa figurer hör till Babblarna? → Doddo
+* barc-0002 [Bakom pseudonymen] Vilket förnamn står K:et för i författarnamnet J.K. Rowling? → Kathleen
+* barc-0005 [Bakom pseudonymen] Under vilken pseudonym gav J.K. Rowling 2001 ut Fantastiska vidunder och var man hittar dem? → Newt Scamander
+* barc-0026 [Bakom pseudonymen] Under vilken kollektiv pseudonym gavs böckerna om Bröderna Hardy ut? → Franklin W. Dixon
+* bard-0086 [Bamse] Vilken av Bamses vänner har en mat-och-sov-klocka? → Skalman
+* bard-0089 [Bamse] Vem är den girige kapitalisten i serien om Bamse? → Krösus Sork
+* bard-0092 [Bamse] Vilken av Rune Andréassons tidigare serier hade underrubriken ”världens starkaste björn”? → Teddy
+* bard-0215 [Bamse] Vilken av Bamses gamla fiender blev snäll enbart genom snällhet? → Vargen
+* bard-0085 [Bamses värld] Vad heter berget där Bamses farmor bor? → Höga Berget
+* bard-0088 [Bamses värld] Vilka är trillingarna i Bamses familj? → Brum, Teddy och Nalle-Maja
+* bard-0091 [Bamses värld] Vad hette Bamses första långfilm på bio, med premiär 2014? → Bamse och tjuvstaden
+* bard-0094 [Bamses värld] Vad heter Lille Skutts son i Bamse? → Mini-Hopp
+* bard-0249 [Bamses värld] Vilket år skaffade Bamse familj i serien? → 1982
 barb-0342 [Bananer] Vad heter de två bananerna i Bananer i pyjamas? → B1 och B2
 barb-0301 [Barn-tv] Vilket år hade det amerikanska barnprogrammet Sesame Street premiär? → 1969
 barb-0303 [Barn-tv] Vad föreställer solen som glider över himlen i Teletubbies? → Ett bebisansikte
@@ -38,9 +65,18 @@ barb-0306 [Barn-tv] Vilken färg har Postis Pers postbil? → Röd
 barb-0307 [Barn-tv] I vilken fiktiv stad arbetar Brandman Sam? → Pontypandy
 barb-0341 [Barn-tv] Vilka skapade både Teletubbies och I drömmarnas trädgård? → Andrew Davenport och Anne Wood
 barb-0343 [Barn-tv] Från vilket land kommer den animerade serien Masha och björnen? → Ryssland
+* bard-0147 [Barn-tv] Vem var programledare för radioprogrammet Barnens brevlåda och kallades Farbror Sven? → Sven Jerring
+* bard-0150 [Barn-tv] Vem skrev och spelade huvudrollen i barnprogrammet Vilse i pannkakan från 1975? → Staffan Westerberg
+* bard-0153 [Barn-tv] Vilken färg har Plupps hår? → Blått
+* bard-0156 [Barn-tv] Vad lärde Anita och Televinken barnen från 1969, i samarbete med Barnens trafikklubb? → Hur man beter sig i trafiken
+* bard-0159 [Barn-tv] Vilken radiofigur hälsade barnen med ”Mossa mossa på er alla människobarn!”? → Nicke Lilltroll
 fil-0148 [Barn-tv] Hur många Teletubbies finns det? → Fyra
+* bard-0198 [Barnbiblioteket] Vem skrev och tecknade böckerna om Totte och Emma? → Gunilla Wolde
+* bard-0201 [Barnbiblioteket] Efter vad har Tsatsiki fått sitt namn? → Morsans favoriträtt
+* bard-0208 [Barnbiblioteket] Vem skrev romanen Barnen från Frostmofjället från 1907? → Laura Fitinghoff
+* bard-0235 [Barnbiblioteket] Vilken författare fick andra pris i samma tävling som Pippi Långstrump vann? → Hans Peterson
 bara-0175 [Barnboksprisen] Vilka två fick det första Astrid Lindgren Memorial Award år 2003? → Christine Nöstlinger och Maurice Sendak
-bara-0177 [Barnboksprisen] Vilken svensk författare fick H.C. Andersen-medaljen 1958? → Astrid Lindgren
+bara-0177 [Barnboksprisen] Vilken svensk författare fick ett internationellt barnlitteraturpris 1958? → Astrid Lindgren
 bara-0178 [Barnboksprisen] Vilket land delar ut Newberymedaljen, världens äldsta barnlitteraturpris? → USA
 bara-0179 [Barnboksprisen] Vem fick den allra första Carnegie Medal för barnböcker 1936? → Arthur Ransome
 bara-0180 [Barnboksprisen] På vilken dag delas Nils Holgersson-plaketten ut varje år? → Selma Lagerlöfs födelsedag
@@ -52,6 +88,10 @@ kul-0304 [Barnböcker] Vad heter Alfons Åbergs låtsaskompis? → Mållgan
 kul-0305 [Barnböcker] I vilken skog bor Nalle Puh och hans vänner? → Sjumilaskogen
 bara-0220 [Barndeckare] I vilken liten stad bor Lasse och Maja i Martin Widmarks LasseMajas detektivbyrå? → Valleby
 bara-0221 [Barndeckare] I vilken stad är Agaton Sax redaktör för den lokala tidningen? → Byköping
+* barc-0199 [Barnens dag] Vilket land firar barnens dag Kodomo no hi den 5 maj? → Japan
+* barc-0061 [Barnens rätt] Vilket år infördes det uttryckliga förbudet mot barnaga i den svenska föräldrabalken? → 1979
+* barc-0072 [Barnens rätt] Vilket år antog FN:s generalförsamling barnkonventionen? → 1989
+* barc-0073 [Barnens rätt] Upp till vilken ålder räknas en människa som barn enligt FN:s barnkonvention? → Under 18 år
 fil-0037 [Barnfilmsklassiker] Vad använder barnflickan Mary Poppins för att flyga? → Ett paraply
 barb-0507 [Barnkalas] Vilken lek går ut på att fånga någon med förbundna ögon? → Blindbock
 barb-0508 [Barnkalas] Vilken engelsk lek är snarlik den svenska leken Följa John? → Simon säger
@@ -61,14 +101,30 @@ kul-0096 [Barnklassiker] Vad heter fen som följer Peter Pan? → Tingeling
 kul-0097 [Barnklassiker] Vem skrev boken om träpojken Pinocchio? → Carlo Collodi
 kul-0134 [Barnklassiker] Från vilket land kommer björnen Paddington? → Peru
 kul-0135 [Barnklassiker] Vad heter chokladfabrikören i Roald Dahls Kalle och chokladfabriken? → Willy Wonka
+* bard-0148 [Barnprogram] Vilket brittiskt program var det allra första barnprogrammet i svensk tv? → Andy Pandy
+* bard-0151 [Barnprogram] Vad vill pojken inte göra i barnprogrammet Vilse i pannkakan? → Äta upp sin pannkaka
+* bard-0154 [Barnprogram] Vem ledde barnnyhetsprogrammet Barnjournalen 1972–1988? → Bengt Fahlström
+* bard-0157 [Barnprogram] Vem är Viktor i barnprogrammet Ville, Valle och Viktor? → En levande docka
+* bard-0160 [Barnprogram] Vilket yrke har Pompel och Pilt i den norska barnserien från 1969? → Reparatörer
 bara-0249 [Barnramsor] Vad brukar Humpty Dumpty i den engelska barnramsan föreställa? → Ett ägg
+* barc-0119 [Barnvisor] Vad heter Imse vimse spindel på engelska? → Itsy Bitsy Spider
+* barc-0120 [Barnvisor] Vilken barnvisa sjungs till samma melodi som Blinka lilla stjärna? → Bä, bä, vita lamm
+* barc-0129 [Barnvisor] Vad heter bonden i den svenska versionen av Old MacDonald Had a Farm? → Per Olsson
+* barc-0134 [Barnvisor] Vem skrev barnvisan Mors lilla Olle från 1895? → Alice Tegnér
+* barc-0240 [Barnvisor] Vilken äldre brittisk sång bygger The Wheels on the Bus på? → Here We Go Round the Mulberry Bush
 barb-0352 [Bebisar] Vad heter treåringen i Rugrats som förstår både vuxnas och bebisarnas språk? → Angelica
+* barc-0068 [Betygen] Vilket betyg är underkänt i den betygsskala som infördes med läroplanen Lgr 11? → F
 bara-0001 [Bilderboken] Vad heter pojken som seglar till vildingarnas land i Maurice Sendaks bilderbok? → Max
 bara-0002 [Bilderboken] Vem skrev och illustrerade bilderboken Till vildingarnas land? → Maurice Sendak
 bara-0003 [Bilderboken] Vad förvandlas den mycket hungriga larven till i slutet av Eric Carles bilderbok? → En fjäril
 bara-0004 [Bilderboken] Vem skapade bilderboken Den mycket hungriga larven från 1969? → Eric Carle
 bara-0005 [Bilderboken] Vem skrev bilderboken om Gruffalon, illustrerad av Axel Scheffler? → Julia Donaldson
 bara-0262 [Bilderboken] Vilket litet djur skrämmer bort räven, ugglan och ormen med historien om Gruffalon? → En mus
+* bard-0077 [Bilderboken] Vad utbildade sig Sven Nordqvist till innan han blev tecknare? → Arkitekt
+* bard-0079 [Bilderboken] Vilka skapade figurerna Mamma Mu och Kråkan? → Jujja och Tomas Wieslander
+* bard-0191 [Bilderboken] Vem träffar Olle i Elsa Beskows Olles skidfärd från 1907? → Kung Vinter
+* bard-0193 [Bilderboken] Vad är speciellt med texten i Elsa Beskows Hattstugan från 1930? → Barnen får fylla i rimorden själva
+* bard-0206 [Bilderboken] Hur är småbarnsboken Knacka på! uppbyggd? → Med dörrar i olika färger
 barb-0327 [Björnar på tv] I vilken park bor Yogi Björn? → Jellystone Park
 barb-0427 [Blå små figurer] Vad heter Gargamels katt i Smurfarna? → Azrael
 barb-0428 [Blå små figurer] I vilken serie dök Smurfarna först upp, innan de fick en egen? → Johan och Pellevin
@@ -76,17 +132,37 @@ barb-0601 [Blå små figurer] Vilken färg har smurfarna? → Blå
 barb-0707 [Blå små figurer] Vad heter den elake alkemisten som jagar smurfarna? → Gargamel
 bara-0211 [Blåbärsskogen] Vem träffar Putte i Elsa Beskows Puttes äventyr i blåbärsskogen? → Blåbärskungen
 bara-0212 [Blåbärsskogen] Vad liknar tomtebarnens röda mössor i Elsa Beskows Tomtebobarnen? → Flugsvampar
-bara-0172 [Bokbålen 1933] Vilken av Erich Kästners böcker undantogs när hans verk brändes på bokbålen 1933? → Emil och detektiverna
+bara-0172 [Bokbålen 1933] Vilken av dessa böcker undantogs när deras författares verk brändes på bokbålen 1933? → Emil och detektiverna
+* barc-0201 [Bokstavera] Vad tävlar barn i vid en amerikansk spelling bee? → Stavning
 bara-0173 [Bokälskare] Vad heter den bokälskande tolvåriga huvudpersonen i Cornelia Funkes Bläckhjärta? → Meggie
+* barc-0142 [Bollekar] Vilken sorts boll slår man vanligen iväg i brännboll? → En tennisboll
+* barc-0143 [Bollekar] Vilken spelare saknas i brännboll till skillnad från baseboll? → Kastaren
+* barc-0144 [Bollekar] Vad heter den amerikanska varianten av spökboll? → Dodgeball
+* barc-0212 [Brädspel för barn] Från vilket land kommer brädspelet ormar och stegar ursprungligen? → Indien
+* barc-0218 [Brädspel för barn] På vilken ruta måste man hamna för att vinna i ormar och stegar? → Ruta 100
 bara-0205 [Bråkmakargatan] Vilket djur är Lottas gosedjur Bamsen i Lotta på Bråkmakargatan? → En gris
+* bard-0056 [Bråkmakargatan] Vad heter Bråkmakargatan egentligen i berättelserna om Lotta? → Krukmakargatan
+* bard-0057 [Bråkmakargatan] Vad heter Lottas granne på Bråkmakargatan? → Tant Berg
+* bard-0241 [Bråkmakargatan] Vad heter Lottas två äldre syskon på Bråkmakargatan? → Jonas och Mia-Maria
+* bard-0031 [Bröderna Lejonhjärta] Vad heter bröderna Lejonhjärtas hästar? → Grim och Fjalar
+* bard-0033 [Bröderna Lejonhjärta] Vad heter Tengils land i Bröderna Lejonhjärta? → Karmanjaka
+* bard-0035 [Bröderna Lejonhjärta] Hur skickar Sofia hemliga meddelanden mellan dalarna i Bröderna Lejonhjärta? → Med vita brevduvor
+* bard-0037 [Bröderna Lejonhjärta] Vilken sjukdom har Karl Lejon när Bröderna Lejonhjärta börjar? → Tuberkulos
+* bard-0168 [Bröderna Lejonhjärta] Vilket år kom Astrid Lindgrens roman Bröderna Lejonhjärta ut? → 1973
 bara-0202 [Bullerbyn] Hur många gårdar ligger i Bullerbyn i Astrid Lindgrens böcker? → Tre
 bara-0203 [Bullerbyn] Vad heter den verkliga by som Bullerbyn bygger på? → Sevedstorp
+* bard-0050 [Bullerbyn] Vem berättar historierna i böckerna om Barnen i Bullerbyn? → Lisa
+* bard-0051 [Bullerbyn] Vilken av dessa gårdar ligger i Bullerbyn? → Mellangården
+* bard-0214 [Bullerbyn] Vad heter skomakarens hund som blir vän med Olle i Bullerbyn? → Svipp
+* bard-0245 [Bullerbyn] I vilken by går Bullerbybarnen i skolan? → Storbyn
 barb-0102 [Bygg och lek] Vilket plastmaterial har legoklossar tillverkats av sedan 1963? → ABS-plast
 barb-0103 [Bygg och lek] Vad heter Legos serie med klossar som är dubbelt så stora som vanliga legobitar? → Duplo
 barb-0104 [Bygg och lek] Vilken Lego-serie består av programmerbara robotar och började säljas 1998? → Mindstorms
 barb-0105 [Bygg och lek] Vilken Lego-serie föregicks av Expert Builder från 1977? → Technic
 barb-0121 [Bygg och lek] Vem uppfann metallbyggsatsen Meccano 1901? → Frank Hornby
 barb-0146 [Bygg och lek] Från vilket land kommer byggklossarna Kapla i trä? → Nederländerna
+* bard-0203 [Bygga och fixa] Vad använder Mulle Meck alla apparater, manicker och grunkor till? → Att bygga saker
+* bard-0204 [Bygga och fixa] Vad heter Mulle Mecks hund? → Buffa
 barb-0308 [Byggaren] Vilken färg har grävlastaren Skopis i Byggare Bob? → Gul
 barb-0624 [Byggsatser] Vilken färg har de klassiska Lego-gubbarna? → Gul
 bara-0038 [Chokladfabriken] Vad hittar Kalle i Kalle och chokladfabriken som ger honom tillträde till fabriken? → En gyllene biljett
@@ -94,11 +170,16 @@ bara-0039 [Chokladfabriken] Vad kallas de små arbetarna i Willy Wonkas chokladf
 bara-0260 [Chokladfabriken] Vem skrev Kalle och chokladfabriken från 1964? → Roald Dahl
 bara-0152 [Dagboken] Vem skrev bokserien Dagbok för alla mina fans om Greg Heffley? → Jeff Kinney
 bara-0224 [Dagboken] Vilka skrev Berts dagbok, som kom ut 1987? → Anders Jacobsson och Sören Olsson
-barb-0430 [Dagspresserier] Vilket år publicerades serien Peanuts, Snobben på svenska, för första gången? → 1950
+* barc-0044 [Dagboksromaner] Hur gammal är Adrian Mole i titeln på Sue Townsends första dagboksroman om honom? → 13 3/4 år
+* barc-0211 [Dagboksromaner] Vad heter Jeff Kinneys bokserie Dagbok för alla mina fans på engelska? → Diary of a Wimpy Kid
+* barc-0174 [Dagböcker] Vad kallade Anne Frank sin dagbok? → Kitty
+* barc-0238 [Dagböcker] Vad är originaltiteln på Anne Franks dagbok? → Het Achterhuis
+barb-0430 [Dagspresserier] Vilket år publicerades serien Peanuts för första gången? → 1950
 barb-0431 [Dagspresserier] Vilket yrke hade både Charles M. Schulz pappa och Karls pappa i Snobben? → Frisör
 barb-0432 [Dagspresserier] Vad är Hobbe i serien Kalle och Hobbe? → En tygtiger
 barb-0433 [Dagspresserier] Vem skapade serien Kalle och Hobbe? → Bill Watterson
 barb-0623 [Dagspresserier] Vad heter Garfields husse? → Jon Arbuckle
+* barc-0131 [Danslekar] Från vilken fransk revolutionsmarsch tros melodin till Små grodorna komma? → Löksången
 barb-0613 [Datoranimerat] Hur många ögon har Mike Wazowski i Monsters, Inc.? → Ett
 bara-0162 [Deckarbarn] Vad heter Georges hund i Enid Blytons Fem-böcker? → Tim
 bara-0163 [Deckarbarn] Vad heter George egentligen i Enid Blytons Fem-böcker? → Georgina
@@ -122,6 +203,7 @@ bara-0061 [Djungelboken] I vilket land utspelar sig berättelserna i Kiplings Dj
 bara-0062 [Djungelboken] Vilka djur adopterar människovalpen Mowgli i Djungelboken? → Vargar
 bara-0063 [Djungelboken] Vilket slags djur är Rikki-Tikki-Tavi i Kiplings Djungelboken? → En mungo
 bara-0258 [Djungelboken] Vem skrev Djungelboken om pojken Mowgli? → Rudyard Kipling
+* barc-0104 [Djungelboken] Vilken ledarvarg i Djungelboken har gett namn åt ledarna för vargungarna inom brittisk scouting? → Akela
 barb-0429 [Djungeldjur] Vem skapade det långsvansade djungeldjuret Marsupilami? → André Franquin
 barb-0439 [Djungelns hjälte] Vem skapade Fantomen år 1936? → Lee Falk
 barb-0440 [Djungelns hjälte] I vilket fiktivt land bor Fantomen i den svenska översättningen? → Bengali
@@ -129,22 +211,34 @@ barb-0224 [Djurens stad] Vilket djur är polisen Judy Hopps i Disneys Zootropoli
 barb-0703 [Djurens stad] Vad heter Disneyfilmen Zootropolis i USA? → Zootopia
 barb-0237 [Djurparken] I vilken park i New York har djuren i filmen Madagaskar levt hela sina liv? → Central Park
 barb-0608 [Djurparken] Vilket djur är Marty i den animerade filmen Madagaskar? → En zebra
+* bard-0179 [Dockfilm] Vilket djur är Ludvig i dockfilmen Flåklypa Grand Prix? → En igelkott
+* bard-0238 [Dockfilm] Vilken tecknares persongalleri bygger dockfilmen Flåklypa Grand Prix på? → Kjell Aukrust
 barb-0107 [Dockor] Vad heter Barbie i sitt fullständiga namn? → Barbara Millicent Roberts
 barb-0108 [Dockor] Vem fick idén till Barbiedockan? → Ruth Handler
 barb-0109 [Dockor] Efter vem är Barbiedockan uppkallad? → Skaparens dotter
 barb-0110 [Dockor] Vilken tysk docka var förebild när Barbie skapades? → Lilli
-barb-0111 [Dockor] Vad heter Barbies pojkvän i Mattels dockvärld? → Ken
+barb-0111 [Dockor] Vad heter Barbies pojkvän? → Ken
 barb-0133 [Dockor] Vad var det nya man kunde göra med dockorna Cabbage Patch Kids, Kålungar på svenska? → Adoptera dem
-barb-0136 [Dockvärlden] Från vilket land kom trädockorna som inspirerade den första ryska matrjosjkan? → Japan
+barb-0136 [Dockvärlden] Från vilket land kom förebilden till de första ryska nästlade dockorna i trä? → Japan
 bara-0006 [Dr. Seuss] Vad hette barnboksförfattaren Dr. Seuss egentligen? → Theodor Seuss Geisel
 bara-0007 [Dr. Seuss] Vilken figur av Dr. Seuss stjäl julen? → Grinchen
 bara-0008 [Dr. Seuss] Vilken bok av Dr. Seuss blev till på grund av ett vad med en kompis? → Green Eggs and Ham
 bara-0009 [Dr. Seuss] Vad gör katten i Dr. Seuss bok Katten i hatten? → Underhåller två barn som är ensamma hemma
+* barc-0141 [Dragkamp] Vad kallas den person som står längst bak i ett dragkampslag? → Ankare
+* barc-0207 [Dragkamp] Vad drar de två lagen i vid dragkamp? → Ett rep
 barb-0239 [Drakar] Under vilken tid utspelar sig filmen Draktränaren från 2010? → Vikingatiden
 bara-0158 [Drakryttaren] Vad heter draken i Christopher Paolinis Eragon? → Saphira
 bara-0159 [Drakryttaren] Hur gammal var Christopher Paolini när han började skriva Eragon? → 15 år
+* barc-0018 [Dystopier] I vilken stad utspelar sig Veronica Roths ungdomsroman Divergent? → Chicago
+* barc-0019 [Dystopier] I hur många falanger är samhället uppdelat i Veronica Roths Divergent? → Fem
+* barc-0020 [Dystopier] Vem skrev ungdomsromanen I dödens labyrint (The Maze Runner) från 2009? → James Dashner
 bara-0083 [Elefantkungen] Vad heter staden som elefanten Babar grundar och uppkallar efter sin älskade? → Celesteville
 bara-0084 [Elefantkungen] Från vilket land kommer bilderböckerna om elefanten Babar? → Frankrike
+* barc-0196 [Elevinflytande] Vad kallas elevernas egen förening på en grundskola, som driver elevernas frågor? → Elevråd
+* bard-0021 [Emil] Vem skriver ned alla Emils hyss i blå skrivböcker? → Hans mamma Alma
+* bard-0023 [Emil] Vart vill Lönnebergaborna skicka Emil, och samlar till och med in pengar för det? → Till Amerika
+* bard-0025 [Emil] Vilken skådespelare låg bakom det berömda ropet ”Eeemiiil!” i filmerna om Emil? → Allan Edwall
+* bard-0221 [Emil] Vad heter Emil i Lönneberga i efternamn? → Svensson
 barb-0328 [Eternias hjältar] Vem är He-Mans ärkefiende? → Skeletor
 barb-0329 [Eternias hjältar] Vad heter He-Mans tvillingsyster? → She-Ra
 barb-0532 [Fabeldjur] Vem skapade Kalle Stropp och Grodan Boll år 1949? → Thomas Funck
@@ -153,6 +247,7 @@ bara-0128 [Fabler] Varifrån kom fabeldiktaren Aisopos? → Grekland
 bara-0129 [Fabler] Vilken fransk författare från 1600-talet är mest känd för sina fabler? → Jean de La Fontaine
 bara-0130 [Fabler] Vad påstår räven om druvorna han inte når i Aisopos fabel? → Att de är sura
 bara-0250 [Fabler] Vad ropar fåraherden för att lura byborna i Aisopos fabel om pojken och vargen? → Vargen kommer
+* barc-0193 [Fans] Vad kallas berättelser som fans skriver i redan existerande fiktiva världar? → Fanfiction
 bara-0059 [Fantastiska Wilbur] Vilket djur räddar grisen Wilbur från att bli slaktad i E.B. Whites Fantastiska Wilbur? → En spindel
 bara-0060 [Fantastiska Wilbur] Vad är Stuart Little i E.B. Whites barnbok? → En pojke som ser ut som en mus
 kul-0091 [Fantasy] Vad heter Harry Potters uggla? → Hedwig
@@ -160,28 +255,68 @@ kul-0094 [Fantasy] Vad heter lejonet i C.S. Lewis böcker om Narnia? → Aslan
 barb-0345 [Feskolan] Från vilket land kommer den animerade serien Winx Club? → Italien
 barb-0347 [Fickmonster] Vem skapade Pokémon tillsammans med Game Freak? → Satoshi Tajiri
 barb-0251 [Filmhistoria] Från vilket land kom El Apóstol från 1917, världens första animerade långfilm? → Argentina
+* barc-0032 [Filosofiskt] Vad heter filosofen som skickar mystiska brev till Sofie i Jostein Gaarders Sofies värld? → Alberto Knox
+* barc-0030 [Flickböcker] Vem skrev bokserien om Kulla-Gulla? → Martha Sandwall-Bergström
+* barc-0202 [Flickscouter] Vad säljer amerikanska flickscouter varje år för att samla in pengar, en tradition sedan 1917? → Kakor
+* barc-0241 [Flickscouter] I vilken stad i Georgia höll Juliette Gordon Low det första mötet med amerikanska flickscouter 1912? → Savannah
+* barc-0107 [Flickscouting] Vem grundade 1910 en scoutrörelse för flickor efter sin brors modell? → Agnes Baden-Powell
+* barc-0118 [Flickscouting] Vad heter scoutrörelsens världsorganisation för flickor, bildad 1928? → WAGGGS
+* barc-0059 [Folkbildning] Vem brukar betraktas som folkhögskolans fader? → N.F.S. Grundtvig
 barb-0314 [Formbart] Vad betyder franska barbe à papa, som gett Barbapapa sitt namn? → Sockervadd
 barb-0326 [Framtidsfamiljen] Vilket år utspelar sig den tecknade tv-serien Jetsons? → 2062
 barb-0705 [Framtidsfamiljen] Vad heter familjen Jetsons hund? → Astro
+* barc-0021 [Framtidsromaner] Vem skrev framtidsromanen Den utvalde (The Giver) från 1993? → Lois Lowry
 kul-0098 [Franska klassiker] Vem skrev Lille prinsen? → Antoine de Saint-Exupéry
+* barc-0116 [Friluftsliv] Vilken organisation skapade sagofiguren Skogsmulle för barns friluftsverksamhet? → Friluftsfrämjandet
+* barc-0245 [Fritiden] Vad kallas en lokal för organiserad fritidsverksamhet för ungdomar, före 1970-talet även ungdomsgård? → Fritidsgård
 bara-0242 [Från Danmark] Vad heter pojken i den danska författaren Cecil Bødkers kända bokserie från 1967 och framåt? → Silas
 bara-0243 [Från Finland] Vad kännetecknar figurerna i finländaren Mauri Kunnas mest kända bilderböcker? → De är människoliknande hundar
 bara-0244 [Från Finland] Vilken finländsk författare inledde sin bana som sagofarbror i barntidningen Eos? → Zacharias Topelius
+* bard-0097 [Från Finland] Vem skrämde muminböckernas författare som ung med ”mumintroll” för att hon inte skulle smygäta? → Hennes morbror
+* bard-0099 [Från Finland] Vad gör muminfamiljen enligt gammal tradition på vintern? → Går i ide
+* bard-0107 [Från Finland] I vilken muminbok är själva muminfamiljen inte med? → Sent i november
+* bard-0170 [Från Finland] Vilken månad vaknar Mumintrollet ur vintersömnen i boken Trollvinter? → Januari
+* bard-0183 [Från Finland] Vilken amerikansk bilderboksskapare har finländaren Mauri Kunnas jämförts med? → Richard Scarry
+* bard-0233 [Från Finland] Under vilket krig skrevs muminboken Kometjakten, senare Kometen kommer? → Andra världskriget
 bara-0233 [Från Norge] Vilka bor i en pojkes mun i Thorbjørn Egners Karius och Baktus? → Två tandtroll
 bara-0234 [Från Norge] Vad heter de tre rövarna i Thorbjørn Egners Folk och rövare i Kamomilla stad? → Kasper, Jesper och Jonatan
 bara-0235 [Från Norge] Vilket husdjur har rövarna i Kamomilla stad? → Ett lejon
 bara-0236 [Från Norge] Vem skrev berättelserna om Teskedsgumman? → Alf Prøysen
 bara-0237 [Från Norge] På vilket språk kom den första boken om Teskedsgumman ut? → Svenska
+* bard-0175 [Från Norge] Vad kan Teskedsgumman göra när hon har krympt? → Tala med djur
+* bard-0176 [Från Norge] Vad bjuds alla passagerare på under den gratis spårvagnsresan i Kamomilla stad? → Kakor
+* bard-0177 [Från Norge] Vad heter Kamomilla stad i det norska originalet? → Kardemomme by
+* bard-0178 [Från Norge] Vilken norsk författare skrev Klas Klättermus och de andra djuren i Hackebackeskogen? → Thorbjørn Egner
+* bard-0180 [Från Norge] Vilken norsk författare spelade själv huvudrollen i filmer efter sina böcker om Mormor och de åtta ungarna? → Anne-Cath. Vestly
+* bard-0250 [Från Norge] Vem bor Teskedsgumman tillsammans med i stugan på landet? → Sin gubbe
 bara-0051 [Fyra systrar] Vem skrev romanen Unga kvinnor om systrarna March? → Louisa May Alcott
 bara-0052 [Fyra systrar] Vilken av systrarna March i Unga kvinnor är den yngsta? → Amy
 bara-0141 [Födelsedagar] Vilken dag fyller Harry Potter år? → 31 juli
+* barc-0162 [Födelsedagar] Vilken födelsedag firas med en quinceañera i Latinamerika? → 15-årsdagen
+* barc-0132 [Födelsedagen] Vilken sång sjungs vid födelsedagsuppvaktningar i Sverige? → Ja, må han leva
+* bard-0011 [Författarliv] Vad uppkallade Ryska vetenskapsakademin efter Astrid Lindgren år 1996? → En asteroid
+* bard-0013 [Författarliv] Hur hög marginalskatt upptäckte Astrid Lindgren att hon hade, vilket ledde till sagan Pomperipossa i Monismanien? → 102 procent
+* bard-0015 [Författarliv] På vilken lista sattes Astrid Lindgrens originalmanuskript år 2005? → Unescos världsminneslista
+* bard-0109 [Författarliv] I vilken stad föddes Tove Jansson 1914? → Helsingfors
+* bard-0110 [Författarliv] Vilket yrke hade Tove Janssons pappa Viktor Jansson? → Skulptör
+* barc-0003 [Förlagshistoria] Vilket litet förlag antog till slut manuset till den första Harry Potter-boken? → Bloomsbury
 barb-0150 [Förr i tiden] I vilken stad trycktes den första klippdockan år 1810? → London
+* barc-0209 [Förr i tiden] Vad kallades en kvinnlig privatlärare som undervisade barn i hemmet förr? → Guvernant
 barb-0519 [Förskolan] Vilket yrke hade pedagogen Maria Montessori? → Läkare
+* barc-0086 [Förskolans historia] Vilket år öppnades den första kindergarten, i Bad Blankenburg i Thüringen? → 1837
+* barc-0127 [Första inspelningen] Vilken barnramsa spelade Thomas Edison in år 1877? → Mary Had a Little Lamb
+* barc-0077 [Första skoldagen] Vad får tyska barn traditionellt när de börjar skolan? → En stor strut med godis
 barb-0420 [Gallerna] Vilka skapade Asterix år 1959? → René Goscinny och Albert Uderzo
 barb-0421 [Gallerna] Varför får Obelix aldrig dricka druidens trolldryck? → Han föll i grytan som liten
 barb-0422 [Gallerna] Vad levererar Obelix till kunder i Asterix? → Bautastenar
 barb-0423 [Gallerna] Vad heter byns druid i Asterix på svenska? → Miraculix
 barb-0611 [Gallerna] Vilket djur jagar och äter Obelix allra helst? → Vildsvin
+* barc-0066 [Gamla skolor] Föregångaren till vilken skola grundades år 1085 efter en donation från Knut den helige? → Katedralskolan i Lund
+* barc-0159 [Generationer] Vilken författares bok gav namn åt Generation X? → Douglas Coupland
+* barc-0160 [Generationer] Ungefär vilka år varade babyboomen i USA efter andra världskriget? → 1946–1964
+* barc-0219 [Generationer] Vilken generation kallas på engelska millennials? → Generation Y
+* barc-0239 [Generationer] Vad har Generation X också kallats i Sverige? → Ironiska generationen
+* barc-0248 [Generationer] Vilken generation följde efter Generation Y, millenniegenerationen? → Generation Z
 bara-0142 [Genom klädskåpet] Hur kommer syskonen Pevensie in i Narnia i Häxan och lejonet? → Genom ett klädskåp
 bara-0143 [Genom klädskåpet] Vilken förbannelse har Vita Häxan lagt över Narnia? → Det är alltid vinter men aldrig jul
 bara-0144 [Genom klädskåpet] Hur många syskon Pevensie reser till Narnia i Häxan och lejonet? → Fyra
@@ -203,13 +338,35 @@ barb-0310 [Grisfamiljen] Till vilket leksaksföretag såldes varumärket Peppa P
 bara-0053 [Grönkulla] På vilken kanadensisk ö utspelar sig Anne på Grönkulla? → Prince Edward Island
 bara-0054 [Grönkulla] Vad heter syskonen som tar hand om den föräldralösa Anne på Grönkulla? → Matthew och Marilla Cuthbert
 bara-0055 [Grönkulla] Vem skrev romanen Anne på Grönkulla? → L.M. Montgomery
+* barc-0076 [Gymnasiet] I vilken stad har stiftelsen bakom International Baccalaureate sitt säte? → Genève
+* barc-0220 [Gymnasiet] Hur många år är den svenska gymnasieskolan oftast? → Tre år
+* barc-0234 [Gymnasiet] På vilka språk sker undervisningen i International Baccalaureate Diploma Programme? → Engelska, spanska eller franska
+* barc-0025 [Gänget] Hur många barn ingår i gänget i Enid Blytons Fem-böcker? → Fyra
+* barc-0140 [Gårdslekar] Vad heter leken där man hoppar grensle över en kamrats framåtböjda rygg? → Hoppa bock
 bara-0113 [H.C. Andersen] I vilken dansk stad föddes H.C. Andersen? → Odense
 bara-0114 [H.C. Andersen] Vilket yrke hade H.C. Andersens far? → Skomakare
 bara-0151 [Halvgudar] Vilken grekisk gud är far till Percy Jackson i Rick Riordans böcker? → Poseidon
+* barc-0035 [Halvgudar] Vad heter sommarlägret för halvgudar i Rick Riordans böcker om Percy Jackson? → Halvblodslägret
+* barc-0215 [Halvgudar] Vilka två diagnoser har Percy Jackson i Rick Riordans böcker? → ADHD och dyslexi
+* barc-0137 [Handlekar] I vilket land har handleken sten, sax, påse sitt ursprung? → Kina
+* barc-0138 [Handlekar] Vad kallas påsen i sten, sax, påse på de flesta andra europeiska språk? → Papper
+* barc-0170 [Harry Potter] Vem är Harry Potters gudfar? → Sirius Black
+* barc-0171 [Harry Potter] Vad heter Hermione i efternamn i böckerna om Harry Potter? → Granger
+* barc-0172 [Harry Potter] Vem kommer och berättar för Harry Potter att han är trollkarl? → Rubeus Hagrid
+* barc-0217 [Harry Potter] Vem mördade Harry Potters föräldrar? → Lord Voldemort
+* barc-0188 [Hela havet stormar] Till vilken stad reser man i det tyska namnet på leken hela havet stormar? → Jerusalem
 bara-0056 [Hemliga trädgården] I vilket land har Mary Lennox vuxit upp innan hon kommer till England i Den hemliga trädgården? → Indien
 barb-0419 [Hergés hjälte] Vilket år kom första delen av Tintins Månen tur och retur? → 1953
+* barc-0192 [Hiphop] Under vilket årtionde uppstod breakdance som ett av hiphopkulturens element? → 1970-talet
+* barc-0237 [Hiphop] Vad kallas en kvinnlig breakdansare? → B-girl
+* barc-0190 [Hippieåren] Vilka använde slagordet flower power på 1960-talet? → Hippies
+* barc-0231 [Hippieåren] I vilken stad samlades över 100 000 människor i kvarteret Haight-Ashbury under Summer of Love 1967? → San Francisco
 barb-0351 [Hjälten Ben] Vad heter apparaten som låter Ben förvandlas till rymdvarelser i Ben 10? → Omnitrixen
-bara-0256 [Hogwarts] Vilka blir Harry Potters första vänner på Hogwarts? → Ron och Hermione
+bara-0256 [Hogwarts] Vilka blir Harry Potters första vänner när han börjar skolan? → Ron och Hermione
+* barc-0008 [Hogwarts] Hur gamla är barnen när de börjar på trollkarlsskolan Hogwarts? → Elva år
+* barc-0009 [Hogwarts] Vad avgör vilket elevhem en ny elev hamnar i på Hogwarts? → Sorteringshatten
+* barc-0010 [Hogwarts] Vilket djur finns på elevhemmet Gryffindors emblem? → Ett lejon
+* barc-0011 [Hogwarts] På vilket språk är Hogwarts skolmotto skrivet? → Latin
 barb-0205 [Hundar på film] Vilken hundras är Lady i Disneys Lady och Lufsen? → Cocker spaniel
 barb-0206 [Hundar på film] I vilken stad bor dalmatinern Pongo i Disneys film från 1961? → London
 bara-0057 [Hästboken] Vem berättar historien i Anna Sewells roman Black Beauty? → Hästen själv
@@ -222,29 +379,63 @@ bara-0068 [I Alperna] I vilket land växer Heidi upp hos sin farfar i Johanna Sp
 bara-0069 [I Alperna] Vem skrev böckerna om alpflickan Heidi? → Johanna Spyri
 kul-0053 [I Astrids värld] I vilken stadsdel i Stockholm bor Lillebror, som får besök av Karlsson på taket? → Vasastan
 kul-0310 [I Astrids värld] Vad heter Pippi Långstrumps pappa i förnamn? → Efraim
+* bard-0020 [I Lönneberga] Vad heter drängen som är Emil i Lönnebergas stora förebild? → Alfred
+* bard-0022 [I Lönneberga] Vad blir Emil i Lönneberga när han blir stor, enligt böckerna? → Ordförande i kommunalnämnden
+* bard-0024 [I Lönneberga] Vad heter torparkäringen som berättar om mylingar och spöken för Emil? → Krösa-Maja
+* bard-0165 [I Lönneberga] I vilket landskap ligger Emil i Lönnebergas hemsocken? → Småland
+* bard-0234 [I Lönneberga] Vad heter pigan i Emil i Lönnebergas familj? → Lina
 barb-0142 [I barnkammaren] Vilken sorts leksak är en Beyblade? → En snurra
 barb-0616 [I barnkammaren] Vilken rysk leksak består av trädockor som ligger inuti varandra? → Matrjosjka
+* bard-0195 [I bokhyllan] Till vilken Stockholmsförort, där han växte upp, återvänder Ulf Stark i många av sina böcker? → Stureby
+* bard-0200 [I bokhyllan] I vilken fiktiv stad bor Bert Ljung? → Öreskoga
+* bard-0207 [I bokhyllan] Vad heter geten som följer med barnen i Barnen från Frostmofjället? → Gullspira
+* bard-0225 [I bokhyllan] Vad heter Barbro Lindgrens bok från 1991, kallad den första pekboken för vuxna? → Titta Max grav!
+* bard-0243 [I bokhyllan] I vilket land blev Tsatsiki till, enligt böckerna? → Grekland
 barb-0208 [I djungeln] Vilken sorts björn är Baloo i Disneys Djungelboken från 1967? → Läppbjörn
 barb-0209 [I djungeln] Vem hittar spädbarnet Mowgli i djungeln i Disneys Djungelboken? → Pantern Bagheera
 barb-0615 [I djungeln] Vilket djur är Kaa i Disneys Djungelboken? → En pytonorm
 barb-0512 [I klassrummet] Av vilket material gjordes griffeltavlor ursprungligen? → Skiffer
 barb-0513 [I klassrummet] Vad kallas den japanska kulramen? → Soroban
+* barc-0185 [I klassrummet] Vilken färg har tavlan i uttrycket svarta tavlan ofta haft i verkligheten? → Mörkgrön
+* barc-0053 [I matsalen] Vad kallas skolmatsalen i folkmun runt Göteborg och Kiruna? → Bamba
 barb-0516 [I pennfacket] Vad kallas i folkmun radergummin med dofter, populära att samla på 1980-talet? → Luktsudd
 barb-0517 [I pennfacket] Vad är märket Crayola mest känt för att tillverka? → Färgkritor
 bara-0096 [I sagoskogen] Vad strör Hans och Greta på stigen första gången de lämnas i skogen? → Vita stenar
 bara-0097 [I sagoskogen] Hur blir Hans och Greta av med häxan i bröderna Grimms saga? → Greta knuffar in henne i ugnen
 bara-0099 [I tornet] Vad ropar häxan för att få komma upp i Rapunzels torn? → Att Rapunzel ska släppa ner sitt hår
 bara-0207 [Illustratörer] I vilket land föddes illustratören Ilon Wikland, känd för bilderna till Ronja och Bullerbyn? → Estland
+* barc-0031 [Internatskolan] Vad heter internatskolan där Erik Ponti hamnar i Jan Guillous roman Ondskan? → Stjärnsberg
+* barc-0082 [Internatskolor] Vilken kung grundade den engelska internatskolan Eton College år 1440? → Henrik VI
+* barc-0083 [Internatskolor] Vid vilken engelsk internatskola gick både Lord Byron och Winston Churchill? → Harrow School
+* barc-0233 [Internatskolor] Vilka åldrar har pojkarna som går på Eton College? → 13–18 år
 bara-0119 [Is och snö] Vad heter flickan som räddar sin vän Kaj från Snödrottningen? → Gerda
 barb-0258 [Isande vinter] Vad heter kungariket där Disneys Frost utspelar sig? → Arendal
 barb-0605 [Isande vinter] Vad heter systern med iskrafter i Disneys Frost? → Elsa
+* barc-0093 [Jamboree] I vilken stad hölls den första världsscoutjamboreen år 1920? → London
+* barc-0094 [Jamboree] Hur ofta anordnas världsscoutjamboreen normalt? → Vart fjärde år
+* barc-0095 [Jamboree] Nära vilken stad hölls världsscoutjamboreen när Sverige var värd år 2011? → Kristianstad
 barb-0240 [Japansk animation] Vilken studio gjorde Min granne Totoro från 1988? → Studio Ghibli
 barb-0241 [Japansk animation] Vad heter flickan som hamnar i andarnas värld i Spirited Away? → Chihiro
+* bard-0131 [Jul i rutan] Vem låg tillsammans med Håkan Wennberg bakom Kurt Olssons julkalender 1990? → Lasse Brandeby
+* bard-0134 [Jul i rutan] Vilken familj hamnar av misstag på ett ensligt slott i SVT:s julkalender 1996? → Familjen Olsson
+* bard-0137 [Jul i rutan] I vilket land spelades SVT:s julkalender Piratskattens hemlighet in? → Kroatien
+* bard-0140 [Jul i rutan] Vilken julkalender från 1987 tog upp julberättelsen om Jesus efter krav på mer kristet innehåll? → Marias barn
 barb-0531 [Julafton] Vem skrev berättelsen om Karl-Bertil Jonssons julafton? → Tage Danielsson
+* bard-0066 [Julberättelser] Vad säljer Kajsa Kavats mormor på torget? → Polkagrisar
+* bard-0211 [Julbilder] Vilken svensk konstnär är mest känd för sina illustrationer av julkort? → Jenny Nyström
 barb-0247 [Julfilm] Vart reser familjen McCallister på jul i filmen Ensam hemma från 1990? → Paris
 barb-0533 [Julkalendern] Vilken julkalender vann SVT:s omröstning om den bästa julkalendern år 2016? → Sunes jul
 barb-0534 [Julkalendern] Vilken av SVT:s julkalendrar var den första med en egen hemsida? → Mysteriet på Greveholm
+* bard-0129 [Julkalendern] Vilket datum har SVT:s julkalender i regel premiär? → 1 december
+* bard-0132 [Julkalendern] Vem spelade huvudrollen som Julskötaren i SVT:s julkalender 1978? → Björn Skifs
+* bard-0135 [Julkalendern] På vilket nöjesfält spelades julkalendern När karusellerna sover in? → Liseberg
+* bard-0138 [Julkalendern] Vilka ledde julkalendern Tusen år till julafton 2015? → Erik Haag och Lotta Lundgren
+* bard-0141 [Julkalendern] I vilken stad utspelar sig julkalendern Håll huvet kallt från 1994? → Lysekil
 bara-0204 [Junibacken] Vad heter huset där Madicken bor i Astrid Lindgrens böcker? → Junibacken
+* barc-0146 [Kalaslekar] Hur försöker deltagarna komma åt godiset i en piñata? → De slår sönder den med en käpp
+* barc-0147 [Kalaslekar] Hur många spetsar har den traditionella stjärnformade piñatan i Mexiko? → Sju
+* barc-0178 [Kalaslekar] I vilken tävlingslöpning ska den tävlande inte tappa ägget? → Ägg på sked
+* barc-0179 [Kalaslekar] Vad har deltagarna runt benen när de tävlar i säcklöpning? → En säck
 bara-0160 [Kalla kårar] Vem skapade skräckserien Goosebumps, på svenska Kalla kårar? → R.L. Stine
 barb-0408 [Kalle Ankas värld] Vad heter Oppfinnar-Jockes lilla robot? → Medhjälparen
 barb-0411 [Kalle Ankas värld] Vad försöker Magica de Hex hela tiden stjäla från Joakim von Anka? → Hans första krona
@@ -258,15 +449,21 @@ bara-0191 [Katthult] Vem är Emils stora förebild på Katthult? → Drängen Al
 bara-0192 [Katthult] Vem illustrerade Astrid Lindgrens böcker om Emil i Lönneberga? → Björn Berg
 bara-0222 [Kattliv] Vad heter katten som jämt lurar och mobbar Pelle Svanslös? → Elaka Måns
 bara-0064 [Kiplings tiger] Vilket slags tiger är Shere Khan i Djungelboken? → En bengalisk tiger
+* barc-0126 [Klassiskt citat] Vilken tonsättare lät Broder Jakob återkomma som tema i sin första symfoni? → Gustav Mahler
+* barc-0045 [Klassrumsexperiment] Vad hette det klassrumsexperiment från 1960-talets Kalifornien som filmen Die Welle bygger på? → The Third Wave
+* barc-0070 [Klimatstrejken] Utanför vilken byggnad började Greta Thunberg skolstrejka för klimatet i augusti 2018? → Riksdagshuset
+* barc-0071 [Klimatstrejken] Under vilket engelskt namn spreds skolstrejkerna för klimatet över världen? → Fridays for Future
 barb-0147 [Klossar] Vems son uppfann byggleksaken Lincoln Logs? → Frank Lloyd Wright
 barb-0238 [Kung fu] Var arbetar pandan Po i början av Kung Fu Panda? → På sin pappas nudelrestaurang
 barb-0701 [Kung fu] Vad heter pandan Pos kung fu-mästare i Kung Fu Panda? → Shifu
 bara-0116 [Kungar och prinsessor] Hur många madrasser ligger prinsessan på ovanpå ärten i H.C. Andersens saga? → Tjugo
+* barc-0074 [Kunskapsmätning] Vilken organisation driver den internationella kunskapsmätningen Pisa? → OECD
+* barc-0075 [Kunskapsmätning] Hur gamla är eleverna som testas i den internationella Pisa-undersökningen? → 15 år
 barb-0332 [Kända figurer] Vem skapade den tecknade figuren Hacke Hackspett? → Walter Lantz
 barb-0333 [Kända figurer] Vem skapade sjömannen Karl-Alfred, Popeye på engelska? → E.C. Segar
 barb-0334 [Kända figurer] Vem skapade Betty Boop år 1930? → Max Fleischer
 barb-0234 [Känslor] Hur många känslor styr i flickans huvud i Pixars Insidan ut från 2015? → Fem
-barb-0254 [Landet Ingenstans] Vad heter familjen Darlings hund i Disneys Peter Pan? → Nana
+barb-0254 [Landet Ingenstans] Vad heter barnens hund i Disneys Peter Pan? → Nana
 barb-0255 [Landet Ingenstans] Vad heter Wendy i den svenska versionen av Disneys Peter Pan från 1953? → Lena
 bara-0044 [Landet Oz] Vilken delstat blåser Dorothy bort ifrån i Trollkarlen från Oz? → Kansas
 bara-0045 [Landet Oz] Vad är Dorothys magiska skor gjorda av i L. Frank Baums originalbok om Oz? → Silver
@@ -275,33 +472,61 @@ bara-0047 [Landet Oz] Vem skrev barnboken Trollkarlen från Oz från år 1900? �
 bara-0048 [Landet Oz] Vilken väg följer Dorothy till Smaragdstaden? → Den gula tegelvägen
 bara-0200 [Landet i fjärran] Vad heter den onde riddaren som Mio ska besegra i Mio, min Mio? → Riddar Kato
 bara-0201 [Landet i fjärran] Vad heter Mios häst i Mio, min Mio? → Miramis
+* bard-0046 [Landet i fjärran] Vad heter Mios bäste vän i Landet i fjärran? → Jum-Jum
+* bard-0047 [Landet i fjärran] Vad är den onde riddarens hjärta gjort av i Mio, min Mio? → Sten
+* bard-0048 [Landet i fjärran] I vilken Stockholmspark fick Astrid Lindgren idén till Mio, min Mio när hon såg en ensam pojke på en bänk? → Tegnérlunden
+* bard-0049 [Landet i fjärran] Vad får Mio som gör honom osynlig? → En mantel
+* bard-0167 [Landet i fjärran] Vem visar sig Mios far vara i Landet i fjärran? → Landets kung
+* bard-0247 [Landet i fjärran] Hos vilka bor Mio i Stockholm innan han kommer till Landet i fjärran? → Tant Edla och farbror Sixten
 bara-0019 [Landet ingenstans] Vem skapade Peter Pan, pojken som vägrar bli vuxen? → J.M. Barrie
 bara-0020 [Landet ingenstans] Vad heter piraten som är Peter Pans ärkefiende? → Kapten Krok
 bara-0021 [Landet ingenstans] Vad heter de tre syskonen som Peter Pan tar med sig till Landet ingenstans i efternamn? → Darling
 bara-0022 [Landet ingenstans] Vem har på scen traditionellt spelat rollen som Peter Pan? → En ung kvinna
 barb-0434 [Lat katt] Vilken maträtt älskar katten Garfield? → Lasagne
 barb-0435 [Lat katt] Efter vem fick katten Garfield sitt engelska namn? → Skaparen Jim Davis farfar
+* barc-0089 [Learning by doing] Vilken amerikansk filosof och pedagog förknippas med devisen learning by doing? → John Dewey
 barb-0106 [Lego på bio] Vilket år hade The Lego Movie biopremiär? → 2014
+* bard-0032 [Lejonhjärta] Vem visar sig vara förrädaren som hjälper Tengil i Bröderna Lejonhjärta? → Jossi
+* bard-0034 [Lejonhjärta] Vad heter landet dit bröderna Lejonhjärta hoppar i slutet av boken? → Nangilima
+* bard-0036 [Lejonhjärta] Med vilket föremål styr Tengil sin eldsprutande drake i Bröderna Lejonhjärta? → En lur
+* bard-0038 [Lejonhjärta] Vad heter den stora gröna lindormen i Bröderna Lejonhjärta? → Karm
 barb-0218 [Lejonriket] Vilket djur är den vise Rafiki i Disneys Lejonkungen? → En mandrill
 barb-0220 [Lejonriket] På vilket språk betyder hakuna matata ungefär inga bekymmer? → Swahili
 barb-0606 [Lejonriket] Vad heter lejoninnan som blir Simbas drottning i Lejonkungen? → Nala
 barb-0607 [Lejonriket] Vilket djur är Pumbaa i Lejonkungen? → Ett vårtsvin
 barb-0621 [Lekar] Vad heter barnleken där en deltagare letar efter de andra som har gömt sig? → Kurragömma
 barb-0506 [Lekplatsen] Vilken mekanisk princip bygger en gungbräda på? → Hävstången
+* barc-0152 [Lekplatsen] I vilken stad patenterades den första klätterställningen år 1920? → Chicago
+* barc-0213 [Lekplatsen] Vilka tränade ursprungligen i de första mekaniska karusellerna? → Kavallerister
+* barc-0244 [Lekplatsen] Vilken sorts rörelse gör man när man gungar fram och tillbaka på en gunga? → En pendelrörelse
+* bard-0118 [Lekrummet] Vilket år grundade Ole Kirk Christiansen företaget Lego? → 1932
+* bard-0120 [Lekrummet] Vilket brittiskt företags klossar stod förebild för Legos första plastklossar? → Kiddicraft
+* bard-0122 [Lekrummet] Vilket tyskt företag köpte leksakstillverkaren Brio år 2015? → Ravensburger
+* bard-0124 [Lekrummet] Vilket spel blev en storsäljare för Brio i slutet av 1940-talet? → Labyrintspelet
+* bard-0126 [Lekrummet] Vilket djur formgav den danske formgivaren Kay Bojesen år 1951? → En apa
+* bard-0128 [Lekrummet] Vilken språkträningsmodell inspirerade figurerna Babblarna? → Karlstadmodellen
+* bard-0119 [Leksaker] Vilket djur föreställde leksaken som Legos grundare gjorde till sina barn och som blev en succé? → En anka
+* bard-0121 [Leksaker] Vilken arkitekt ritade aktivitetshuset Lego House, som invigdes 2017? → Bjarke Ingels
+* bard-0123 [Leksaker] Vilken av Brios mest kända träleksaker lanserades på 1950-talet? → Träjärnvägen
+* bard-0125 [Leksaker] Vad tillverkade och sålde Brios grundare Ivar Bengtsson i början? → Korgar
+* bard-0127 [Leksaker] Vad var dalahästen från början? → En leksak
+* bard-0240 [Leksaker] Från vilket land kommer leksaksföretaget Brio? → Sverige
 barb-0145 [Leksaksaffären] Vad är tyska Märklin mest känt för att tillverka? → Modelltåg
 barb-0617 [Leksaksaffären] Vilken leksak rullas upp och ned längs ett snöre som man håller i handen? → Jojo
 barb-0125 [Leksaksbilar] Vilken serie leksaksbilar startade Mattel 1968? → Hot Wheels
+* barc-0164 [Leksaksfluga] Vad sitter i mitten av en fidget spinner och får den att snurra länge? → Ett kullager
+* barc-0182 [Leksaksfluga] Runt vilken kroppsdel snurrar man vanligen en rockring? → Midjan
 barb-0117 [Leksakshistoria] Vad kastade studenterna vid Yale, enligt historien om frisbeens ursprung? → Pajformar i metall
 barb-0118 [Leksakshistoria] Under vilket namn sålde Wham-O först den plastdisk som blev frisbee? → Pluto Platter
 barb-0119 [Leksakshistoria] Vilken leksak uppfanns av misstag 1943 av ingenjören Richard T. James? → Slinky
 barb-0120 [Leksakshistoria] Vad användes modelleran Play-Doh ursprungligen till? → Att rengöra tapeter
-barb-0139 [Leksakshistoria] Vem uppfann kalejdoskopet 1816? → David Brewster
+barb-0139 [Leksakshistoria] Vem uppfann 1816 leksaken med skiftande, färgglada mönster som man tittar på genom en tub? → David Brewster
 barb-0143 [Leksakshistoria] Vilket leksaksbegrepp uppstod i samband med G.I. Joe? → Actionfigur
 barb-0112 [Leksaksjättar] Vilket företag tillverkar Barbiedockan? → Mattel
 barb-0101 [Leksakslådan] Vilket år introducerade Lego sina första byggklossar i plast? → 1949
 barb-0122 [Leksakslådan] I vilket land började Playmobil tillverkas 1974? → Västtyskland
 barb-0123 [Leksakslådan] Vilken kris 1973 bidrog till att Playmobil-figurerna gjordes små? → Oljekrisen
-barb-0126 [Leksakslådan] Vad betyder japanska tamago, som ingår i namnet Tamagotchi? → Ägg
+barb-0126 [Leksakslådan] Vad betyder tamago, som ingår i namnet Tamagotchi? → Ägg
 barb-0127 [Leksakslådan] Från vilket land kommer det elektroniska husdjuret Tamagotchi? → Japan
 barb-0138 [Leksakslådan] Vilken leksak visar tredimensionella bilder från runda bildskivor? → View-Master
 barb-0148 [Leksaksminnen] Vilken biljardboll efterliknar spådomsleksaken från 1946 som svarar på ja- och nejfrågor? → Nummer 8
@@ -315,19 +540,36 @@ bara-0086 [Lilla kaninen] Vem skapade den lilla kaninen Miffy? → Dick Bruna
 bara-0176 [Lilla nobelpriset] Vilket barnlitteraturpris brukar kallas lilla nobelpriset? → H.C. Andersen-medaljen
 bara-0075 [Lille prinsen] Vad heter den lilla planet som Lille prinsen kommer ifrån? → B612
 bara-0076 [Lille prinsen] Var möter berättaren Lille prinsen efter en nödlandning? → I öknen
-bara-0077 [Lille prinsen] Vilket yrke hade Antoine de Saint-Exupéry vid sidan av författandet? → Pilot
+bara-0077 [Lille prinsen] Vilket yrke hade författaren till Lille prinsen vid sidan av författandet? → Pilot
 bara-0078 [Lille prinsen] Vilken barnbok har översatts till över 360 språk? → Lille prinsen
 barb-0321 [Looney Tunes] Vilket djur är Snurre Sprätt, trots att hans engelska efternamn betyder kanin? → En hare
 barb-0322 [Looney Tunes] Vem gjorde rösten till Snurre Sprätt, Bugs Bunny, fram till 1989? → Mel Blanc
+* bard-0130 [Luckan öppnas] Vilken av SVT:s julkalendrar sändes direkt 1992? → Klasses julkalender
+* bard-0133 [Luckan öppnas] Vilka skrev manus till julkalendern Trolltider från 1979? → Maria och Camilla Gripe
+* bard-0136 [Luckan öppnas] Vilken komikerduo medverkade i julkalendern Skägget i brevlådan 2008? → Anders och Måns
+* bard-0139 [Luckan öppnas] Var bor tomtefamiljen i julkalendern Panik i tomteverkstan? → På Nordpolen
+* barc-0092 [Lägerliv] Vad kallas ett stort internationellt scoutläger? → Jamboree
 bara-0079 [Läkaren och djuren] Vad är speciellt med doktor Dolittle i Hugh Loftings böcker? → Han kan tala med djuren
 bara-0080 [Läkaren och djuren] Vilket djur lär doktor Dolittle att tala djurens språk? → Papegojan Polynesia
+* barc-0065 [Lärarutbildning] I vilken stad grundades Sveriges första folkskoleseminarium år 1839? → Lund
+* barc-0087 [Läroböcker förr] Vilken tjeckisk pedagog skrev Orbis Pictus, som ibland räknas som världens första bilderbok? → Comenius
+* barc-0058 [Läsa och skriva] Vem skrev den första svenska ABC-boken år 1611? → Johannes Bureus
+* barc-0246 [Läsa och skriva] Vad skyddade texten på en hornbook, medeltidens alfabetstavla för barn? → Ett genomskinligt skikt av horn
 bara-0167 [Läsande barn] Vad heter pojken som läser Den oändliga historien i Michael Endes roman? → Bastian
 bara-0168 [Läsande barn] Vad heter landet som är hotat i Michael Endes Den oändliga historien? → Fantásien
 bara-0169 [Läsande barn] Vilka stjäl människornas tid i Michael Endes bok Momo? → De grå herrarna
 bara-0170 [Läsande barn] Vem skrev barndeckaren Emil och detektiverna från 1929? → Erich Kästner
 bara-0171 [Läsande barn] Till vilken stad reser Emil när han blir bestulen i Emil och detektiverna? → Berlin
+* barc-0055 [Läseboken] Vem gjorde störst insats i redigeringsarbetet med Läsebok för folkskolan från 1868? → Artur Hazelius
 bara-0135 [Lögnbaronen] På vad flyger baron Münchhausen över slagfältet i en känd skröna? → En kanonkula
 bara-0136 [Lögnbaronen] Vem gav ut baron Münchhausens skrönor i bokform i London 1785? → Rudolf Erich Raspe
+* bard-0052 [Madicken] Vad heter Madicken egentligen? → Margareta Engström
+* bard-0053 [Madicken] Vad heter Madickens lillasyster? → Lisabet
+* bard-0054 [Madicken] Vilket klädesplagg har fått sitt namn efter Madicken? → Ett förkläde
+* bard-0055 [Madicken] Vem var verklighetens förebild till Madicken? → Anne-Marie Ingeström
+* bard-0242 [Madicken] Vem är Madicken lite förälskad i, enligt böckerna? → Grannpojken Abbe
+* bard-0244 [Madicken] Vad heter tjänsteflickan som bor hos Madickens familj? → Alva
+* bard-0248 [Madicken] Vilket yrke har Madickens pappa? → Tidningsredaktör
 barb-0348 [Manga] Hur många drakkulor ska man samla i Dragon Ball för att kalla fram draken? → Sju
 barb-0349 [Manga] Vilken kinesisk klassiker bygger Dragon Ball löst på i början? → Färden till Västern
 barb-0447 [Manga] Vem skapade den japanska robotpojken Astro Boy? → Osamu Tezuka
@@ -338,29 +580,63 @@ bara-0041 [Matildas klassrum] Vad heter den snälla lärarinnan som Matilda flyt
 bara-0208 [Med vildgässen] Vad heter ledargåsen i Selma Lagerlöfs Nils Holgerssons underbara resa? → Akka
 bara-0209 [Med vildgässen] Varför förvandlas Nils Holgersson till pyssling av tomten? → Han var lat och elak mot djuren
 bara-0210 [Med vildgässen] I vilket skolämne skulle Nils Holgerssons underbara resa från början vara en läsebok? → Geografi
-bara-0226 [Mumindalen] På vilket språk skrev Tove Jansson ursprungligen sina böcker om Mumintrollen? → Svenska
+* barc-0130 [Midsommardans] Vid vilken högtid dansar man i Sverige främst Små grodorna kring en stång? → Midsommar
+* barc-0110 [Minnesträning] Från vilken författares roman har scouternas minnesövning Kims lek fått sitt namn? → Rudyard Kipling
+* barc-0250 [Minnesträning] Hur länge får huvudpersonen studera föremålen i den roman som gett namn åt minnesleken Kims lek? → En minut
+* barc-0121 [Mozart i barnkammaren] Vilken kompositör skrev tolv pianovariationer på melodin till Blinka lilla stjärna? → Mozart
+bara-0226 [Mumindalen] På vilket språk skrevs böckerna om Mumintrollen ursprungligen? → Svenska
 bara-0227 [Mumindalen] Vad heter den första boken om Mumintrollen från 1945? → Småtrollen och den stora översvämningen
 bara-0228 [Mumindalen] Vilken hatt bär Muminpappan? → En svart cylinderhatt
 bara-0231 [Mumindalen] Vad har Tofslan och Vifslan i sin kappsäck i Trollkarlens hatt? → Kungsrubinen
 barb-0353 [Mumindalen] I vilken finländsk stad ligger temaparken Muminvärlden? → Nådendal
+* bard-0096 [Mumindalen] Vilket djurs nos liknar Mumintrollets? → Flodhästens
+* bard-0098 [Mumindalen] Vilken färg har det höga, cylinderformade Muminhuset? → Blått
+* bard-0100 [Mumindalen] Vilket instrument spelar Mumintrollets bäste vän, vagabonden med slokhatten, på bron? → Munharmonika
+* bard-0111 [Mumindalen] I vilken finländsk stad visas originalillustrationerna till muminböckerna på museet Mumindalen? → Tammerfors
+* bard-0222 [Mumindalen] Vem får knyttet en flaskpost från i bilderboken Vem ska trösta knyttet? → Skruttet
 kul-0035 [Mumindalen] Vem skapade Mumintrollen? → Tove Jansson
 kul-0036 [Mumindalen] Vilken figur i Mumindalen vandrar söderut när vintern kommer? → Snusmumriken
 bara-0229 [Muminfigurer] Vad händer med allt som Mårran vidrör? → Det fryser till is
 bara-0230 [Muminfigurer] Vad händer med hattifnattarna i Mumintrollens värld vid åskväder? → De blir elektriska
 bara-0232 [Muminfigurer] Vad skiljer en snork som Snorkfröken från ett mumintroll? → Den byter färg efter humöret
+* bard-0101 [Muminfigurer] Vilken muminfigur är ett porträtt av författarens livskamrat Tuulikki Pietilä? → Too-ticki
+* bard-0103 [Muminfigurer] Vad bär Muminmamman alltid på ena armen? → En svart handväska
+* bard-0105 [Muminfigurer] Vilket uttryck brukar Muminpappan ta till, ungefär i betydelsen ”herregud”? → Vid min svans
+* bard-0108 [Muminfigurer] Vad bär Snorkfröken runt ena benet? → Ett guldband
+* bard-0223 [Muminfigurer] I hurdana grupper uppträder hattifnattarna alltid? → I udda antal
+* bard-0230 [Muminfigurer] Vilken färg har mumintrollen i böckerna? → Vita
+* bard-0102 [Mumintrollen] Vad förvandlas ett äggskal till när Mumintrollet lägger det i den magiska hatten han hittat? → Moln
+* bard-0104 [Mumintrollen] Vad samlade Hemulen på innan han blev botaniker? → Frimärken
+* bard-0106 [Mumintrollen] Hur stor är Lilla My i muminböckerna? → Hon får plats i en ficka
+* bard-0171 [Mumintrollen] I vilken bok gjorde Lilla My sitt första framträdande 1950? → Muminpappans memoarer
+* bard-0224 [Mumintrollen] Var hittas Muminpappan som liten, enligt Muminpappans memoarer? → I en korg utanför ett barnhem
+* bard-0232 [Mumintrollen] Åt vem bygger Mumintrollet och vännerna en snöhäst i boken Trollvinter? → Isfrun
 barb-0450 [Musen och vännerna] Vilket namn ville Walt Disney först ge Musse Pigg? → Mortimer Mouse
 barb-0451 [Musen och vännerna] Vilket djur är Disneys Långben? → En hund
 barb-0452 [Musen och vännerna] Vad hette Pluto från början, när han var Mimmis hund? → Rover
 barb-0602 [Musen och vännerna] Vad heter Musse Piggs flickvän? → Mimmi Pigg
+* barc-0198 [Musik i fickan] Vilket japanskt företag lanserade den bärbara kassettspelaren Walkman år 1979? → Sony
+* barc-0067 [Myndigheter] Vilken myndighet ersattes av Skolverket när det bildades 1991? → Skolöverstyrelsen
 barb-0319 [Mysteriegänget] Vilken hundras är Scooby-Doo? → Grand danois
 barb-0706 [Mysteriegänget] Vad heter Scooby-Doos kompanjon i mysteriegänget? → Shaggy
 bara-0206 [Mästerdetektiven] Vilka är Kalle Blomkvists bästa vänner i Mästerdetektiven Blomkvist? → Anders och Eva-Lotta
+* bard-0058 [Mästerdetektiven] Vad heter Kalle Blomkvists gäng i kriget mot Röda Rosen? → Vita Rosen
+* bard-0059 [Mästerdetektiven] Vems sekreterare var Astrid Lindgren, något som inspirerade henne till böckerna om Kalle Blomkvist? → Kriminologen Harry Söderman
+* bard-0188 [Mästerdetektiven] Vad har privatdetektiven i Åke Holmbergs böcker köpt av sin vän herr Omar? → En flygande matta
+* bard-0189 [Mästerdetektiven] Vem skrev böckerna om detektiven Agaton Sax? → Nils-Olof Franzén
+* bard-0190 [Mästerdetektiven] Vilket fiktivt land på Balkan, med mycket långa ord, förekommer i böckerna om Agaton Sax? → Brosnien
+* bard-0209 [Mästerdetektiven] Vad heter monsteragenten Nelly Rapps bassethund? → London
 kul-0052 [Mästerdetektiver] Vilken privatdetektiv i svensk barnlitteratur säger temlor i stället för semlor? → Ture Sventon
 bara-0197 [Nangijala] Varför kallas Karl Lejon för Skorpan i Bröderna Lejonhjärta? → Hans bror tycker om skorpor
 bara-0198 [Nangijala] Vad heter draken som tjänar tyrannen Tengil i Bröderna Lejonhjärta? → Katla
-bara-0199 [Nangijala] I vilken dal i Nangijala bor bröderna Lejonhjärta i Ryttargården? → Körsbärsdalen
+bara-0199 [Nangijala] I vilken dal bor bröderna Lejonhjärta i Ryttargården? → Körsbärsdalen
 bara-0092 [Nonsensvers] Vilken diktform är Edward Lear mest känd för? → Limerick
 barb-0530 [Nordisk animation] Vilken film är den mest sedda norska filmen genom tiderna? → Flåklypa Grand Prix
+* bard-0142 [Nordisk jul] Vilka två tomtefolk grälar om Månetoppen i den norska julkalendern Jul på Månetoppen? → Rödtomtarna och blåtomtarna
+* bard-0143 [Nordisk jul] Vad har jultomten förlorat i julkalendern Nissebanden från 1984? → Sitt goda humör
+* bard-0144 [Nordisk jul] Vilken dansk julkalender från 1986 spelades in på Rosenholms slott? → Jul på Slottet
+* bard-0145 [Nordisk jul] Vilken mytologi bygger den danska julkalendern Jul i Valhalla på? → Nordisk mytologi
+* bard-0146 [Nordisk jul] Varför hade den norska julkalendern Jul i Skomakergata 1979 inslaget ”dagens rättighet”? → 1979 var FN:s internationella barnår
 barb-0449 [Nordiska serier] Från vilket land kommer serien om Rasmus Nalle? → Danmark
 bara-0238 [Norska folksagor] Vem bor under bron i sagan om de tre bockarna Bruse? → Ett troll
 bara-0239 [Norska folksagor] Vilka nedtecknade sagan om de tre bockarna Bruse i Norske folkeeventyr? → Asbjørnsen och Moe
@@ -370,18 +646,59 @@ bara-0082 [Nyfikna apan] Hur flydde Nicke Nyfikens skapare H.A. och Margret Rey 
 geo-0075 [Nöjesparker] I vilken stad i Småland ligger Astrid Lindgrens Värld? → Vimmerby
 bara-0153 [Olycksbarnen] Vad heter den elake greve som jagar syskonen Baudelaire i Lemony Snickets böcker? → Greve Olaf
 bara-0154 [Olycksbarnen] Vem döljer sig bakom pseudonymen Lemony Snicket? → Daniel Handler
+* barc-0176 [Ordets ursprung] Vad betyder det engelska ordet scout, som gett scoutrörelsen dess namn? → Spejare
 bara-0030 [Paddington] Vilken art är björnen Paddington? → Glasögonbjörn
 bara-0031 [Paddington] Vad har björnen Paddington alltid under sin hatt? → Smörgåsar med marmelad
 bara-0032 [Paddington] Efter vad har björnen Paddington fått sitt namn? → En järnvägsstation i London
 bara-0033 [Paddington] Vilket yrke hade Michael Bond när han skrev den första boken om Paddington? → Kameraman på BBC
+* barc-0012 [Panem] Vem skrev romanen Hungerspelen från 2008? → Suzanne Collins
+* barc-0013 [Panem] Mellan vilka åldrar lottas deltagarna ut till Hungerspelen i Suzanne Collins roman? → 12 och 18 år
+* barc-0014 [Panem] Vilket av Panems distrikt blev utplånat efter upproret i Hungerspelen? → Distrikt 13
+* barc-0153 [Papper och penna] Vad ritar spelledaren bit för bit i hänga gubbe när någon gissar på en bokstav som inte finns? → En hängd streckgubbe
+* barc-0249 [Pappersvikning] Hur många dolda flikar med meddelanden finns på insidan av den vikta pappersleken fortune teller? → Åtta
+* barc-0029 [Parallella världar] Vad heter flickan som är huvudperson i Philip Pullmans trilogi Den mörka materian? → Lyra
+* barc-0084 [Pedagogiker] Vem grundade den pedagogik som tillämpas vid waldorfskolor? → Rudolf Steiner
+* barc-0088 [Pedagogiker] Från vilket land kom pedagogen Johann Heinrich Pestalozzi? → Schweiz
+* barc-0090 [Pedagogiker] I vilken stad öppnade Maria Montessori sitt daghem Casa dei Bambini år 1907? → Rom
+* barc-0225 [Pedagogiker] Vilken filosofs idéer brukar Pestalozzis pedagogik beskrivas som en praktisk tillämpning av? → Jean-Jacques Rousseau
+* barc-0226 [Pedagogiker] Vid vilken pedagogs skola i Yverdon arbetade Friedrich Fröbel som informator? → Pestalozzi
+* bard-0184 [Pelle Svanslös] Vad heter katten som Pelle Svanslös blir kär i? → Maja Gräddnos
+* bard-0185 [Pelle Svanslös] Vad heter de två katter som är eftersägare till Pelle Svanslös värste plågoande? → Bill och Bull
+* bard-0186 [Pelle Svanslös] I vilket medium debuterade katten Pelle Svanslös 1937? → I barnradion
+* bard-0187 [Pelle Svanslös] Vad lanserade Pelle Svanslös skapare Gösta Knutsson i svensk radio 1938? → Frågesporten
+* bard-0218 [Pelle Svanslös] På vilken gränd bor Pelle Svanslös i de första böckerna? → Åsgränd
 bara-0043 [Penna och pensel] Vilken brittisk illustratör har illustrerat 18 av Roald Dahls böcker? → Quentin Blake
 bara-0105 [Perraults sagor] Vad är Askungens sko gjord av i Charles Perraults version? → Glas
 bara-0107 [Perraults sagor] Vad hette Charles Perraults berömda sagosamling från 1697 på svenska? → Gåsmors sagor
 bara-0111 [Perraults sagor] Vilket adelsnamn hittar katten på åt sin husbonde i Mästerkatten i stövlar? → Markisen av Carabas
 bara-0213 [Pettson och Findus] Vad kallas de små varelserna som bara Findus kan se i Sven Nordqvists böcker? → Mucklor
 bara-0214 [Pettson och Findus] Vem illustrerade böckerna om Mamma Mu och Kråkan? → Sven Nordqvist
+* bard-0067 [Pettson och Findus] Efter vad har katten Findus fått sitt namn? → Lådan med gröna ärtor som han kom i
+* bard-0069 [Pettson och Findus] Vilken färg har den höga hatt som Pettson alltid bär? → Gul
+* bard-0071 [Pettson och Findus] Vad heter gubben Pettson egentligen? → Pettersson
+* bard-0073 [Pettson och Findus] Vem gav katten Findus till Pettson för att han behövde sällskap? → Grannen fru Andersson
+* bard-0075 [Pettson och Findus] Vilket land är den största marknaden för böckerna om Pettson och Findus? → Tyskland
+* bard-0216 [Pettson och Findus] Vad har katten Findus en stark förkärlek för att äta? → Pannkakor
+* bard-0068 [Pettsons gård] Vad har katten Findus för sorts byxor? → Grönrandiga
+* bard-0070 [Pettsons gård] Vad heter Pettsons närmaste granne, som gärna lånar verktyg? → Gustavsson
+* bard-0072 [Pettsons gård] Vad heter den första boken om Pettson och Findus, från 1984? → Pannkakstårtan
+* bard-0074 [Pettsons gård] Vad heter det högsta hönset bland Pettsons hönor? → Prillan
+* bard-0076 [Pettsons gård] Var har man byggt upp Pettson och Findus gård efter bilderna i böckerna? → Julita gård
 barb-0312 [Pingvinen] Vilket språk talar pingvinen Pingu? → Inget, det är ett påhittat pladder
 barb-0313 [Pingvinen] Vilket land har tillsammans med Storbritannien gjort leranimerade Pingu? → Schweiz
+* bard-0001 [Pippi Långstrump] Vad hade Astrid Lindgren råkat ut för när hon 1944 skrev ned berättelserna om Pippi? → Hon hade stukat foten
+* bard-0004 [Pippi Långstrump] Vad heter poliserna som förgäves försöker få Pippi till ett barnhem i filmerna? → Kling och Klang
+* bard-0008 [Pippi Långstrump] Vilket förlag gav ut den första boken om Pippi Långstrump? → Rabén & Sjögren
+* bard-0019 [Pippi Långstrump] Vart flyttades Pippi Långstrumps filmhus efter inspelningarna av tv-serien? → Kneippbyn
+* bard-0163 [Pippi Långstrump] Vilket djur är Pippi Långstrump så stark att hon kan lyfta? → Sin häst
+* bard-0220 [Pippi Långstrump] Vilket av dessa ord myntades i böckerna om Pippi Långstrump? → Spunk
+* bard-0239 [Pippi Långstrump] Hur ser Pippi Långstrumps häst ut? → Vit med stora svarta prickar
+* bard-0007 [Pippi på franska] Vilket förnamn fick Pippi Långstrump i den franska översättningen? → Fifi
+* bard-0003 [Pippis värld] Vad heter fartyget där Pippi Långstrumps pappa är sjökapten? → Hoppetossa
+* bard-0006 [Pippis värld] Vilken svensk sjöman antas ha varit förebild till Pippi Långstrumps pappa? → Carl Emil Pettersson
+* bard-0018 [Pippis värld] Från vilket land kom Ingrid Vang Nyman, som illustrerade böckerna om Pippi Långstrump? → Danmark
+* bard-0162 [Pippis värld] Vilken färg har Pippi Långstrumps flätor? → Röda
+* bard-0219 [Pippis värld] Vad kallar Pippi Långstrump multiplikation? → Pluttifikation
 barb-0223 [Pixar] I vilket land utspelar sig Pixarfilmen Coco från 2017? → Mexiko
 barb-0225 [Pixar] Vad producerar monstren genom att skrämma barn i Monsters, Inc.? → Ström
 barb-0226 [Pixar] Vad heter det lilla barnet som Sulley råkar släppa in i Monstropolis? → Bu
@@ -389,11 +706,16 @@ barb-0229 [Pixar] Vad heter den kaxiga racerbilen som kraschar in i Kylarköping
 barb-0232 [Pixar] Vad knyter Carl fast vid sitt hus för att flyga iväg i Pixars Upp? → Ballonger
 barb-0233 [Pixar] I vilket land ligger Paradisfallen dit Carl vill resa i Pixars Upp? → Venezuela
 barb-0131 [Ponnyernas värld] Vad kallas symbolen på flanken hos My Little Pony-ponnyerna? → Cutie mark
+* barc-0041 [Prisade böcker] Vilken bok av Neil Gaiman fick både Newberymedaljen och Carnegie Medal? → The Graveyard Book
 bara-0225 [Prisade svenskar] Vilken svensk barnboksförfattare fick Astrid Lindgren Memorial Award 2014? → Barbro Lindgren
 barb-0141 [Pyssel] Vem var pärlplattan ursprungligen tänkt för när den uppfanns på 1960-talet? → Äldre, som terapimaterial
+* barc-0125 [På franska] Vad heter barnvisan Broder Jakob på franska? → Frère Jacques
 barb-0317 [På havets botten] I vad för slags frukt bor Svampbob Fyrkant på havets botten? → En ananas
 barb-0318 [På havets botten] Vilket yrke hade Stephen Hillenburg, som skapade Svampbob Fyrkant? → Marinbiolog
-barb-0501 [På skolgården] Var har man hittat det äldsta kända spåret av leken hoppa hage? → På Forum Romanum i Rom
+* barc-0197 [På hjul] Vad kallas rullskridskor där alla hjul sitter på rad? → Inlines
+* bard-0060 [På luffen] Vad heter luffaren som Rasmus slår följe med i Rasmus på luffen? → Paradis-Oskar
+* bard-0061 [På luffen] Vilka barn väljer besökarna hellre än Rasmus på barnhemmet i Rasmus på luffen? → Lockiga flickor
+barb-0501 [På skolgården] Var har man hittat det äldsta kända spåret av leken där man hoppar på rutor ritade på marken? → På Forum Romanum i Rom
 barb-0502 [På skolgården] Varför ansågs hopprep olämpligt för flickor i Europa på 1600-talet? → De skulle visa sina vrister
 barb-0504 [På skolgården] Vad hoppar man i när man hoppar twist? → Ett resårband
 barb-0510 [På skolgården] Vad frågar deltagarna höken i leken Under hökens vingar? → Vilken färg?
@@ -401,9 +723,23 @@ barb-0511 [På skolgården] Vilken lek är burken en utvecklad variant av? → K
 barb-0620 [På skolgården] Vilken lek går ut på att hoppa på numrerade rutor ritade på marken? → Hoppa hage
 bara-0193 [På taket] Hur kan Karlsson på taket flyga? → Han har en propeller på ryggen
 bara-0194 [På taket] Vad heter Lillebror egentligen i böckerna om Karlsson på taket? → Svante Svantesson
+* bard-0026 [På taket] Hur beskriver Karlsson på taket sig själv? → Lagom tjock man i sina bästa år
+* bard-0027 [På taket] I vilket land konkurrerade böckerna om Karlsson på taket med Bibeln i popularitet, enligt landets Sverigeambassadör? → Sovjetunionen
+* bard-0028 [På taket] Vad kallar Lillebror och Karlsson husföreståndarinnan fröken Bock? → Husbocken
+* bard-0029 [På taket] Vad heter de två inbrottstjuvarna i böckerna om Karlsson på taket? → Fille och Rulle
+* bard-0030 [På taket] Hur många böcker skrev Astrid Lindgren om Karlsson på taket? → Tre
+* bard-0169 [På taket] Hur gammal är Lillebror, som får besök av Karlsson på taket? → Sju år
+* bard-0246 [På taket] Vad heter Lillebrors storasyster i böckerna om Karlsson på taket? → Bettan
+* barc-0006 [Quidditch] Hur många spelare har ett lag i quidditch? → Sju
+* barc-0007 [Quidditch] Hur många poäng får laget vars sökare fångar den gyllene kvicken i quidditch? → 150
+* barc-0181 [Ramsor] Vad kallas en ramsa som barn använder för att räkna ut vem som ska vara den i en lek? → Räkneramsa
+* barc-0122 [Ramsor och rim] Vilka publicerade 1806 dikten The Star, som blev texten till Twinkle, Twinkle, Little Star? → Systrarna Ann och Jane Taylor
+* barc-0135 [Ramsor och rim] Vilken svensk författare översatte 1872 barnramsan Baa, Baa, Black Sheep till svenska? → August Strindberg
 barb-0252 [Regnbågens land] Vad heter Dorothys hund i Trollkarlen från Oz från 1939? → Toto
 barb-0612 [Reportern] Vad heter sjökaptenen som är Tintins bäste vän? → Haddock
+* barc-0189 [Resa i Europa] För vilka infördes Interrailkortet när det lanserades 1972? → Ungdomar under 21 år
 bara-0217 [Rim och ramsor] Vem köper en klubba tillsammans med Krakel Spektakel i Lennart Hellsings Nyfiken i en strut? → Kusin Vitamin
+* barc-0223 [Ringlekar] Vilket ord ropar den som går runt i ringen för att välja jagare i leken Duck, duck, goose? → Goose
 barb-0134 [Rita och lek] I vilket land uppfanns ritleksaken Etch A Sketch? → Frankrike
 bara-0034 [Roald Dahl] Efter vilken polarforskare fick Roald Dahl sitt förnamn? → Roald Amundsen
 bara-0035 [Roald Dahl] I vilket land föddes Roald Dahl? → Wales
@@ -411,13 +747,34 @@ bara-0036 [Roald Dahl] Vad var Roald Dahl under andra världskriget? → Jaktfly
 barb-0129 [Robotar i förklädnad] Vad heter Autoboternas ledare i Transformers? → Optimus Prime
 barb-0130 [Robotar i förklädnad] Från vilken fiktiv planet kommer Transformers-robotarna? → Cybertron
 barb-0231 [Robotar på film] Vad heter robotflickan som WALL-E blir kär i? → EVA
+* bard-0039 [Ronja Rövardotter] Vad heter Ronja Rövardotters mamma? → Lovis
+* bard-0041 [Ronja Rövardotter] Vad säger rumpnissarna allra oftast i Ronja Rövardotter? → Voffor gör di på detta viset?
+* bard-0043 [Ronja Rövardotter] Vem är den äldste rövaren i Ronja Rövardotters pappas rövarband? → Skalle-Per
+* bard-0166 [Ronja Rövardotter] Vart rymmer Ronja och Birk när de gör uppror mot sina fäder? → Till en grotta i skogen
 barb-0323 [Rosa diamanten] Vad är Rosa pantern i den första filmen med kommissarie Clouseau från 1963? → En diamant
 barb-0526 [Rullbrädan] Vilka började åka skateboard på 1950-talet? → Surfare som ville åka på land
-bara-0195 [Rövarbarn] Vad heter Birks pappa, Mattis ärkefiende, i Ronja Rövardotter? → Borka
+* barc-0210 [Räddade barn] Till vilket land kom de flesta av de judiska barn som räddades med Kindertransport 1938–1940? → Storbritannien
+* barc-0078 [Rätt till skola] Från vilket land kommer utbildningsaktivisten Malala Yousafzai? → Pakistan
+* barc-0079 [Rätt till skola] Med vem delade Malala Yousafzai Nobels fredspris år 2014? → Kailash Satyarthi
+bara-0195 [Rövarbarn] Vad heter Birks pappa, ärkefiende till Ronjas far, i Ronja Rövardotter? → Borka
 bara-0196 [Rövarbarn] Vad händer med Mattisborgen natten då Ronja föds? → Den klyvs mitt itu av en blixt
+* bard-0040 [Rövarliv] Vad kallas klyftan som Ronja och Birk utmanar varandra att hoppa över? → Helvetesgapet
+* bard-0042 [Rövarliv] Vilka sagoväsen i Ronja Rövardotter är talande rovfåglar som älskar åskväder? → Vildvittror
+* bard-0044 [Rövarliv] Var hittade Astrid Lindgren många av namnen i Ronja Rövardotter? → I en bilatlas
 bara-0010 [Sagan om Pelle Kanin] Vilken brittisk författare skapade Pelle Kanin? → Beatrix Potter
 bara-0011 [Sagan om Pelle Kanin] Vilket slags plagg bär Pelle Kanin i Beatrix Potters sagor? → En blå jacka
 bara-0012 [Sagan om Pelle Kanin] Inom vilken vetenskap blev Beatrix Potter respekterad för sina akvareller? → Mykologi, läran om svampar
+* bard-0064 [Sagobyn] Vad hette Astrid Lindgrens Värld när parken grundades 1981? → Sagobyn
+* bard-0065 [Sagobyn] På vilken ö i Stockholm ligger barnkulturhuset Junibacken? → Djurgården
+* bard-0115 [Sagodags] Vilket år föddes H.C. Andersen? → 1805
+* bard-0116 [Sagodags] Under vilken pseudonym gav H.C. Andersen ut sin första bok 1822? → Villiam Christian Walter
+* bard-0117 [Sagodags] Vilken av dessa sagor skrev H.C. Andersen? → De vilda svanarna
+* bard-0174 [Sagodags] På vilken kyrkogård i Köpenhamn är H.C. Andersen begravd? → Assistens Kirkegård
+* bard-0112 [Sagoland] Vad heter räven som förföljer gåsflocken i Nils Holgerssons underbara resa? → Smirre
+* bard-0113 [Sagoland] Vart är vildgässen på väg i Nils Holgerssons underbara resa? → Till Lappland
+* bard-0114 [Sagoland] Från vilken by kommer Nils Holgersson? → Västra Vemmenhög
+* bard-0172 [Sagoland] Vad heter örnen i Selma Lagerlöfs Nils Holgerssons underbara resa? → Gorgo
+* bard-0226 [Sagoland] I vilket landskap bor Nils Holgersson när han förvandlas till pyssling? → Skåne
 barb-0256 [Sagomusik] Vilken kompositörs balettmusik används i Disneys Törnrosa från 1959? → Tjajkovskijs
 barb-0257 [Sagoprinsessor] Vilket namn får prinsessan Törnrosa i Disneys film från 1959? → Aurora
 kul-0010 [Sagor] Vem skrev sagan Den fula ankungen? → H.C. Andersen
@@ -431,10 +788,39 @@ barb-0629 [Sagor från öst] Vad heter sultanens dotter i Disneys Aladdin? → J
 bara-0101 [Sagoslottet] Varför bjöds bara tolv feer till Törnrosas dop i bröderna Grimms version? → Kungen hade bara tolv guldtallrikar
 bara-0102 [Sagoslottet] Hur länge sover Törnrosa i sagan? → Hundra år
 bara-0254 [Sagoslottet] På vad sticker sig Törnrosa så att hon somnar? → En slända
+* bard-0078 [Sagostund] För vilken bilderbok fick Sven Nordqvist Augustpriset 2007? → Var är min syster?
+* bard-0173 [Sagostund] Vilken konstnärs trädgård besöker Linnea i Linnea i målarens trädgård? → Claude Monet
+* bard-0192 [Sagostund] Vilka stod förebild till tant Grön, tant Brun och tant Gredelin? → Författarens ogifta mostrar
+* bard-0205 [Sagostund] Vem skrev småbarnsboken Knacka på! från 1992? → Anna-Clara Tidholm
+* bard-0237 [Sagostund] Vilka två djur är Plupps närmaste vänner? → En lämmel och en hermelin
 bara-0245 [Sagostunden] Vilka bor i huset i skogen som Guldlock smyger in i? → Tre björnar
 bara-0246 [Sagostunden] Vilken poet gjorde sagan om Guldlock och de tre björnarna känd år 1837? → Robert Southey
 bara-0247 [Sagostunden] Vad bygger den tredje grisen sitt hus av i sagan om de tre små grisarna? → Sten
 bara-0248 [Sagostunden] Hur försöker vargen ta sig in i den tredje grisens hus? → Genom skorstenen
+* bard-0062 [Saltkråkan] Vad heter familjen som hyr Snickargården på Saltkråkan? → Melkersson
+* barc-0163 [Samlarmani] Vad var POG ursprungligen innan ordet blev namn på 1990-talets samlarbrickor? → Ett juicemärke från Hawaii
+* barc-0203 [Samlarmani] Vad är Silly Bandz, som blev en trend bland barn på 2000-talet? → Formade gummiband att bära som armband
+* barc-0105 [Scouter i USA] Vad kallas den mest prestigefyllda rangen inom Boy Scouts of America? → Eagle Scout
+* barc-0096 [Scoutgrundaren] I vilket afrikanskt land ligger scoutrörelsens grundare Robert Baden-Powell begravd? → Kenya
+* barc-0097 [Scoutgrundaren] Vilket spårtecken finns graverat på Robert Baden-Powells gravsten? → En cirkel med en prick i mitten
+* barc-0098 [Scoutgrundaren] Vad hade Robert Baden-Powell och hans hustru Olave gemensamt, trots 32 års åldersskillnad? → Samma födelsedag
+* barc-0099 [Scoutgrundaren] Vilken bok av Robert Baden-Powell kom ut 1908 och blev scoutrörelsens grund? → Scouting for Boys
+* barc-0100 [Scoutgrundaren] Vilken belägrad stad under andra boerkriget gjorde Robert Baden-Powell till nationalhjälte? → Mafeking
+* barc-0091 [Scouting] Vad lyder scoutrörelsens motto på svenska? → Var redo
+* barc-0101 [Scouting] Vilken heraldisk blomma är scoutrörelsens internationella symbol? → Liljan
+* barc-0102 [Scouting] Vilket plagg bärs traditionellt runt halsen till scoutdräkten? → En halsduk
+* barc-0103 [Scouting] Hur många fingrar hålls rakt upp i den svenska scouthälsningen? → Tre
+* barc-0235 [Scouting] I vilket land ligger världsscoutcentret Kandersteg International Scout Centre? → Schweiz
+* barc-0109 [Scouting i Sverige] I vilken stad grundade gymnastikläraren Ebbe Lieberath scoutkåren Riddarpojkarna år 1910? → Göteborg
+* barc-0177 [Scouting i Sverige] Vad kallas en lokal scoutförening i Sverige? → Scoutkår
+* barc-0106 [Scoutledare] Vad kallas den internationella scoutledarutbildning där deltagarna får två träpärlor i ett lädersnöre? → Wood Badge
+* barc-0108 [Scoutpionjärer] Vilken författare av berömda djurberättelser var med och grundade Boy Scouts of America? → Ernest Thompson Seton
+* bard-0095 [Seriefigurer] Vilken färg har Rune Andréassons leksakselefant Pellefant? → Blå
+* bard-0181 [Seriefigurer] Vad heter båten som Rasmus Nalle och hans vänner bygger? → Mary
+* bard-0182 [Seriefigurer] Vilket djur är Pelle, som har allt man behöver i sin påse, i serien om Rasmus Nalle? → En pelikan
+* bard-0212 [Seriefigurer] Vad heter roboten i berättelserna om Kalle Stropp och Grodan Boll? → Plåt-Niklas
+* bard-0227 [Seriefigurer] Vilket djur är Pingo, Rasmus Nalles bästa kompis? → En pingvin
+* bard-0228 [Seriefigurer] Vilket par skapade serien om Rasmus Nalle? → Carla och Vilhelm Hansen
 kul-0047 [Seriefigurer] Vad äter Bamse för att bli stark? → Dunderhonung
 kul-0146 [Seriefigurer] Vad heter Fantomens hem i djungeln? → Dödskallegrottan
 kul-0147 [Seriefigurer] Vad heter katten Garfield på svenska? → Gustaf
@@ -458,14 +844,47 @@ bara-0065 [Skattkammarön] Vad heter pojken som berättar historien i Skattkamma
 bara-0066 [Skattkammarön] Vilken roll har Long John Silver ombord på skeppet i Skattkammarön? → Skeppskock
 bara-0067 [Skattkammarön] Vem skrev äventyrsromanen Skattkammarön från 1883? → Robert Louis Stevenson
 bara-0040 [Skolans värsta rektor] I vilken idrottsgren var den elaka rektorn Trunchbull i Matilda olympisk mästare? → Släggkastning
+* barc-0054 [Skolavslutning] Vilken sommarpsalm sjungs traditionellt på svenska skolavslutningar? → Den blomstertid nu kommer
+* barc-0208 [Skolavslutning] I vilken sorts byggnad hålls svenska skolavslutningar ofta? → En kyrka
+* barc-0039 [Skolböcker förr] Vilken italiensk författare skrev pojkboken Cuore från 1886? → Edmondo De Amicis
+* barc-0040 [Skolböcker förr] Vilken engelsk skola skildras i Thomas Hughes klassiker Tom Brown's School Days från 1857? → Rugby School
+* barc-0166 [Skolformer] Vad kallas en skola där eleverna bor vid skolan under terminerna? → Internatskola
+* barc-0167 [Skolformer] Vad kallas utbildningsformen där föräldrarna själva tar ansvar för barnens undervisning? → Hemundervisning
+* barc-0148 [Skolgården] Under vilken årstid spelas det traditionellt kula på svenska skolgårdar? → Våren
+* barc-0149 [Skolgården] Vad kallas kulor av rostfritt stål i svenskt kulspel? → Dankar
+* barc-0047 [Skolhistoria] Vilket år blev folkskolan lagstadgad i Sverige? → 1842
+* barc-0048 [Skolhistoria] Sedan vilket år är grundskolan obligatorisk för alla barn i Sverige? → 1962
+* barc-0057 [Skolhistoria] Vad kallades kyrkans årliga kontroll av församlingsbornas läskunnighet och katekeskunskaper? → Husförhör
+* barc-0062 [Skolhistoria] Vilken examen ledde den svenska realskolan fram till? → Realexamen
+* barc-0063 [Skolhistoria] Vilken skola i Stockholm blev 1876 först i Sverige med samundervisning för båda könen på alla stadier? → Palmgrenska samskolan
+* barc-0064 [Skolhistoria] Vad kallades klasserna 1–2 i den svenska folkskolan mellan 1858 och 1972? → Småskola
+* barc-0200 [Skolkläder] Vilket land har en lång tradition av skoluniformer som tagits över av många samväldesländer? → Storbritannien
+* barc-0051 [Skollov] Vad skulle man spara på när föregångaren till det svenska sportlovet infördes 1940? → Uppvärmningen av skolorna
+* barc-0052 [Skollov] Vad kallades höstlovet förr i bland annat Sverige, Danmark och Norge? → Potatislov
+* barc-0221 [Skollov] Vilket är det längsta lovet under ett svenskt skolår? → Sommarlovet
+* barc-0173 [Skolresan] Vad heter skoltåget som tar Harry Potter och de andra eleverna till Hogwarts? → Hogwartsexpressen
+* barc-0206 [Skolryggsäcken] I vilket land bär lågstadiebarn traditionellt den fasta skolryggsäcken randoseru? → Japan
+* barc-0080 [Skolsegregation] I vilken amerikansk delstat blev sexåriga Ruby Bridges 1960 första svarta barn i en vit grundskola? → Louisiana
+* barc-0081 [Skolsegregation] Vilket år förbjöd USA:s högsta domstol separata skolor för svarta och vita i målet Brown mot skolstyrelsen? → 1954
+* barc-0228 [Skolsegregation] Vilken amerikansk president skickade soldater till skolan i Little Rock 1957 för att skydda de svarta eleverna? → Dwight D. Eisenhower
+* barc-0242 [Skolsegregation] Vilken NAACP-advokat följde målet Brown mot skolstyrelsen genom hela överklagandeprocessen? → Thurgood Marshall
+* barc-0187 [Skolstadier] Vilka årskurser omfattar högstadiet i den svenska grundskolan? → 7–9
+* barc-0222 [Skolstart] Sedan 2018 har alla svenska sexåringar obligatorisk skolgång i vilken skolform? → Förskoleklass
+* barc-0247 [Skolsystem] I vilket land finns skolformen Realschule fortfarande kvar? → Tyskland
+* barc-0214 [Skolvägen] Vilken färg infördes 1939 som standard för skolbussar i Nordamerika? → Gul
+* barc-0186 [Skolämnen] Vilket år infördes slöjd som skolämne i Sverige? → 1878
 barb-0330 [Sköldpaddor] Efter vilka har Ninja Turtles fått sina namn? → Renässanskonstnärer
 barb-0331 [Sköldpaddor] Vad för slags varelse är Ninja Turtles lärare Splinter? → En muterad råtta
+* barc-0060 [Slöjd] Vilket slott i Lerums kommun var känt för sin slöjdlärarutbildning mellan 1872 och 1960? → Nääs
+* bard-0063 [Småfolk] Vilket ord säger Bertil för att bli lika liten som Nils Karlsson Pyssling? → Killevippen
 barb-0346 [Sommarlov] Vad försöker styvbröderna Phineas och Ferb göra något av i tv-serien? → Sommarlovet
 bara-0108 [Spegel, spegel] Vilket föremål ger drottningen Snövit för att förgifta henne i den mest kända scenen? → Ett äpple
 bara-0109 [Spegel, spegel] Vad försöker drottningen döda Snövit med innan äpplet i bröderna Grimms version? → En kam och en livrem
 bara-0252 [Spegel, spegel] Hur många dvärgar träffar Snövit i bröderna Grimms saga? → Sju
 bara-0251 [Spegellandet] Vilket spel bygger världen på i Lewis Carrolls Alice i Spegellandet? → Schack
 barb-0249 [Spel på film] Vad är Jumanji i filmen från 1995? → Ett spel
+* bard-0196 [Spökdags] Vad heter Lilla spöket Labans lillasyster? → Labolina
+* bard-0197 [Spökdags] Varför hittade författarparet på figuren Lilla spöket Laban? → För att sonen inte skulle vara rädd för spöken
 bara-0215 [Spökslottet] Var bor Lilla spöket Laban? → I källaren på ett slott
 bara-0216 [Spökslottet] Vilket författarpar skapade både Lilla spöket Laban och Lilla Anna och Långa farbrorn? → Inger och Lasse Sandberg
 barb-0436 [Starkaste björnen] Vilket djur är Skalman i serien Bamse? → En sköldpadda
@@ -475,6 +894,11 @@ barb-0625 [Starkaste björnen] Vilket djur är Bamses vän Lille Skutt? → En k
 bara-0223 [Stenåldern] Under vilken tid utspelar sig berättelserna om Barna Hedenhös? → Stenåldern
 barb-0324 [Stenåldersfamiljen] Vad var Familjen Flinta först med bland amerikanska tecknade tv-serier? → Att sändas på kvällstid
 barb-0325 [Stenåldersfamiljen] Vad heter Fred Flintas fru? → Wilma
+* barc-0232 [Studentexamen] I vilket land skriver gymnasieelever den stora antagningsexamen gaokao? → Kina
+* barc-0155 [Subkulturer] Vilket ord är namnet på 1960-talets brittiska mods en förkortning av? → Modernist
+* barc-0156 [Subkulturer] Vilka fordon förknippas med den brittiska modkulturen på 1960-talet? → Italienska skotrar
+* barc-0157 [Subkulturer] Vilken sorts bilar förknippas framför allt med de svenska raggarna? → Amerikanska bilar
+* barc-0158 [Subkulturer] Vad kallades unga män i 1940-talets Sverige som bar överstora kavajer och lyssnade på swing? → Swingpjattar
 barb-0344 [Superhjältar] I vilken stad utspelar sig serien Miraculous om Ladybug och Cat Noir? → Paris
 barb-0441 [Superhjältar] Vad heter Stålmannen i det vanliga livet? → Clark Kent
 barb-0442 [Superhjältar] Vilka skapade Stålmannen, som publicerades första gången 1938? → Jerry Siegel och Joe Shuster
@@ -486,42 +910,73 @@ barb-0336 [Svensk barn-tv] Vad heter inramningen för barnprogrammen på tidig k
 barb-0355 [Svensk barn-tv] Vilket djur liknar tygdockan Skurt från TV3:s barnprogram? → En groda
 barb-0529 [Svensk familjefilm] Vem skrev den delvis animerade filmen Dunderklumpen! från 1974? → Beppe Wolgers
 fil-0131 [Svensk tv-historia] Var gjorde Bamse sin debut som titelfigur 1966? → I tecknade filmer i tv
+* bard-0194 [Svenska barnböcker] Vem illustrerade de flesta av Maria Gripes böcker? → Hennes make Harald Gripe
+* bard-0199 [Svenska barnböcker] Vilket släktskap har de två Karlskogaförfattarna bakom böckerna om Sune och Bert? → De är kusiner
+* bard-0202 [Svenska barnböcker] Vem skrev böckerna om Tsatsiki och Morsan? → Moni Nilsson
+* bard-0210 [Svenska barnböcker] Vilken barnrättsorganisation var författaren Gunnel Linde med och grundade? → Bris
+* bard-0236 [Svenska barnböcker] Vem har kallats den svenska barnbokens upphovskvinna? → Ottilia Adelborg
+* bard-0213 [Svenska barnfilmer] Under vilken högtid utspelar sig filmen Dunderklumpen! från 1974? → Midsommar
 bara-0218 [Svenska klassiker] Vem skrev böckerna om Hugo och Josefin? → Maria Gripe
 bara-0219 [Svenska klassiker] Vad letar Ulf och Berra efter på ålderdomshemmet i Ulf Starks Kan du vissla Johanna? → En morfar
 kul-0031 [Svenska klassiker] Vad heter tamgåsen som Nils Holgersson färdas på? → Mårten
 barb-0124 [Svenska leksaker] Vad står leksaksföretaget Brios namn för? → Bröderna Ivarsson Osby
 kul-0149 [Svenska serier] Vem skapade serien 91:an Karlsson? → Rudolf Petersson
+* barc-0229 [Swinging London] Vilka drabbade samman med mods i kravaller i engelska badorter 1964? → Rockers
+* barc-0230 [Swinging London] Vilken gata i London var ett av modkulturens modecentra på 1960-talet? → Carnaby Street
 bara-0110 [Sägnen om Hameln] I vilken flod drunknar råttorna i sägnen om Råttfångaren från Hameln? → Weser
+* barc-0154 [Sällskapslekar] Vad går spelet plockepinn ut på? → Att ta en pinne i taget utan att rubba de andra
+* barc-0136 [Sånglekar] Vilken svensk sånglek påminner om leken till London Bridge Is Falling Down? → Bro bro breja
+* barc-0183 [Sånglekar] Vad gör björnen när sången tar slut i sångleken Björnen sover? → Vaknar och jagar de andra
+* barc-0184 [Sånglekar] Vilken Bellmanvisa har gett melodin till sångleken Björnen sover? → Gubben Noak
+* barc-0195 [Sånglekar] Vad kallas en lek som leks till en sång, till exempel en ringlek eller fingerlek? → Sånglek
 barb-0525 [Såpbubblor] Vad kallas färgspelet som syns i en såpbubbla? → Irisering
 barb-0222 [Söderhavet] Vilken halvgud söker Vaiana upp i Disneyfilmen från 2016? → Maui
 barb-0446 [Söta figurer] Vilket japanskt företag skapade Hello Kitty år 1974? → Sanrio
+* barc-0049 [Ta studenten] Vilket år avskaffades den gamla studentexamen i Sverige? → 1968
+* barc-0050 [Ta studenten] Vad kallades den svenska studentexamen mellan 1878 och 1905? → Mogenhetsexamen
+* barc-0056 [Ta studenten] Vilken dag har studenter i Sverige tradition att samlas till gemensam mösspåtagning? → Valborgsmässoafton
+* barc-0069 [Ta studenten] Vad kallas det när studenterna rusar ut ur skolan på studentdagen? → Utspring
+* barc-0150 [Tafatt] Vad kallas den fristad i tafatt där de jagade inte får tas? → Pax
 barb-0335 [Tecknad historia] Vilket år dök Katten Felix upp för första gången? → 1919
 barb-0614 [Tecknat på bio] Vad förvandlas slottets tjänare till i Skönheten och odjuret? → Hushållssaker
 barb-0708 [Tecknat på bio] Vilket år hade Disneys Snövit och de sju dvärgarna premiär? → 1937
 bara-0090 [Tiger på besök] Vem skrev den självbiografiska barnboken När Hitler stal den skära kaninen? → Judith Kerr
 barb-0413 [Tintins värld] Vilket yrke har Tintin? → Reporter
 barb-0414 [Tintins värld] Vilket år skapades seriefiguren Tintin? → 1929
-barb-0415 [Tintins värld] Vad heter slottet där kapten Haddock bor? → Moulinsart
+barb-0415 [Tintins värld] Vad heter slottet där Tintins vän, sjökaptenen, bor? → Moulinsart
 barb-0416 [Tintins värld] Vilket problem har professor Kalkyl i Tintin? → Han är lomhörd
 barb-0417 [Tintins värld] Hur skiljer man detektiverna Dupond och Dupont åt i Tintin? → På mustaschen
 barb-0418 [Tintins värld] Vilket var det första albumet om Tintin? → Tintin i Sovjet
+* barc-0151 [Tipspromenaden] Med vilka tecken märks svarsalternativen i en vanlig tipspromenad? → 1, X och 2
+* barc-0161 [Tonåren] Vilka åldrar omfattar tonåren? → 13–19 år
+* barc-0027 [Tonårsdeckare] Vad heter bröderna i den amerikanska ungdomsbokserien Bröderna Hardy? → Frank och Joe
+* barc-0033 [Tonårsspion] För vilken brittisk underrättelsetjänst arbetar tonårsspionen Alex Rider? → MI6
+* barc-0205 [Tonårsspion] Vem skrev ungdomsböckerna om spionen Alex Rider? → Anthony Horowitz
 bara-0137 [Trollkarlspojken] Var fick J.K. Rowling idén till böckerna om Harry Potter? → På ett försenat tåg
 bara-0138 [Trollkarlspojken] I vilket land ligger trollkarlsskolan Hogwarts i Harry Potter-böckerna? → Skottland
 bara-0139 [Trollkarlspojken] Vilket djur finns på vapenskölden för Hogwarts elevhem Hufflepuff? → En grävling
 bara-0140 [Trollkarlspojken] Vilket år kom den första boken om Harry Potter ut? → 1997
+* barc-0001 [Trollkarlsvärlden] Vad kallas icke-magiska människor i böckerna om Harry Potter? → Mugglare
+* barc-0004 [Trollkarlsvärlden] I vilken stad skrev J.K. Rowling stora delar av den första Harry Potter-boken på kaféer? → Edinburgh
+* barc-0168 [Trollkarlsvärlden] Vem är den vise rektorn på Hogwarts i böckerna om Harry Potter? → Albus Dumbledore
+* barc-0169 [Trollkarlsvärlden] Hur många böcker ingår i huvudserien om Harry Potter? → Sju
 bara-0070 [Trädockan] Vad händer med Pinocchios näsa när han ljuger? → Den blir längre
 bara-0071 [Trädockan] Vad heter dockmakaren som snidar Pinocchio? → Geppetto
 bara-0072 [Trädockan] Vilket djur är Pinocchios samvete i Carlo Collodis saga? → En syrsa
 bara-0073 [Trädockan] Vad hette Pinocchio-författaren Carlo Collodi egentligen? → Carlo Lorenzini
 bara-0074 [Trädockan] I vilken stad föddes och dog Carlo Collodi, som skrev Pinocchio? → Florens
 barb-0235 [Träsktroll] Vilken prinsessa ska Shrek rädda från en drake i den första filmen? → Fiona
-barb-0702 [Träsktroll] Vem skickar Shrek på uppdraget att rädda prinsessan Fiona? → Lord Farquaad
+barb-0702 [Träsktroll] Vem skickar Shrek på uppdraget att rädda prinsessan? → Lord Farquaad
 bara-0161 [Tröstande tårar] Vem skrev ungdomsromanen Förr eller senare exploderar jag (The Fault in Our Stars)? → John Green
 bara-0112 [Tummeliten] Vad släpper Tummeliten efter sig för att hitta hem i Perraults saga? → Vita stenar
 bara-0131 [Tusen och en natt] Vilka ord öppnar rövarnas grotta i sagan om Ali Baba? → Sesam, öppna dig
 bara-0132 [Tusen och en natt] Hur många rövare har Ali Baba att göra med i den kända sagan? → 40
 bara-0133 [Tusen och en natt] I vilket land bor Aladdin i den ursprungliga sagan i Tusen och en natt? → Kina
 bara-0134 [Tusen och en natt] Vad ska Aladdin hämta åt trollkarlen i den magiska grottan? → En oljelampa
+* bard-0149 [Tv för de små] Vad tycker nallebjörnen Björne i Björnes magasin mycket om att äta? → Pepparkakor
+* bard-0152 [Tv för de små] Vem skapade barnboksfiguren Plupp år 1955? → Inga Borg
+* bard-0155 [Tv för de små] Från vilket land kommer det animerade barnprogrammet Fablernas värld? → Nederländerna
+* bard-0158 [Tv för de små] Vilken superhjälte, spelad av Anders Linder, dök upp i SVT 1976? → Kapten Zoom
 bara-0174 [Tysk bilderbok] Vilket yrke hade Heinrich Hoffmann, som skrev bilderboken Der Struwwelpeter? → Läkare
 barb-0304 [Tåg på tv] Vilken färg har tankloket Thomas i Thomas och vännerna? → Blå
 barb-0305 [Tåg på tv] Vilken sjukdom hade W.V. Awdrys son när berättelserna om loken skrevs för att muntra upp honom? → Mässlingen
@@ -535,13 +990,42 @@ bara-0024 [Underlandet] Vilket år gavs Alice i Underlandet ut? → 1865
 bara-0025 [Underlandet] Vilket djur följer Alice ned i kaninhålet i Alice i Underlandet? → En vit kanin
 bara-0026 [Underlandet] Vilken figur i Alice i Underlandet är känd för sitt breda grin? → Cheshirekatten
 bara-0027 [Underlandet] Vad hette flickan som var verklighetens förlaga till Alice i Underlandet? → Alice Liddell
+* barc-0204 [Ungdomsböcker] Vilket yrke har W.E. Johns bokhjälte Biggles? → Pilot
+* barc-0034 [Ungdomsfantasy] Från vilket land kommer Eoin Colfer, författare till böckerna om Artemis Fowl? → Irland
+* barc-0022 [Ungdomsklassiker] I vilken stad utspelar sig S.E. Hintons ungdomsroman Outsiders från 1967? → Tulsa
+* barc-0023 [Ungdomsklassiker] Vilket år kom J.D. Salingers roman Räddaren i nöden (The Catcher in the Rye)? → 1951
+* barc-0024 [Ungdomsklassiker] Vem röstas fram som ledare för pojkarna på ön i Flugornas herre? → Ralph
+* barc-0036 [Ungdomsklassiker] Vem skrev Bron till Terabitia från 1977? → Katherine Paterson
+* barc-0037 [Ungdomsklassiker] Vem skrev ungdomsklassikern A Wrinkle in Time från 1962? → Madeleine L'Engle
+* barc-0216 [Ungdomsklassiker] I vilket hav ligger den öde ö där skolpojkarna strandar i Flugornas herre? → Stilla havet
+* barc-0191 [Ungdomskultur] Ur vilken musikkultur sprang gothkulturen fram i 1970-talets England? → Punken
+* barc-0236 [Ungdomskultur] Vad står emo för, namnet på musik- och livsstilen från 1980-talets Washington? → Emotional hardcore
+* barc-0028 [Ungdomsromaner] Vilken var John Greens debutroman från 2005? → Var är Alaska?
+* barc-0038 [Ungdomsromaner] Vilken bokserie är den amerikanska författaren Meg Cabot mest känd för? → En prinsessas dagbok
+* barc-0042 [Ungdomsromaner] Vilken engelsk författare skrev böckerna om Tracy Beaker? → Jacqueline Wilson
+* barc-0043 [Ungdomsromaner] Från vilket land kommer Markus Zusak, som skrev Boktjuven? → Australien
+* barc-0046 [Ungdomsromaner] Vad heter den tyske pojken som är huvudperson i John Boynes Pojken i randig pyjamas? → Bruno
+* barc-0111 [Ungdomsrörelser] I vilken stad grundades YMCA, på svenska KFUM, år 1844? → London
+* barc-0112 [Ungdomsrörelser] Vad står den röda triangeln i KFUK-KFUM:s symbol för? → Kropp, själ och ande
+* barc-0113 [Ungdomsrörelser] Vilka fyra ord står de fyra H:na för i ungdomsorganisationen 4H? → Huvud, hjärta, hand, hälsa
+* barc-0114 [Ungdomsrörelser] Vad hette Sovjetunionens kommunistiska ungdomsförbund för 14–28-åringar? → Komsomol
+* barc-0115 [Ungdomsrörelser] Vad betyder namnet på den tyska ungdomsrörelsen Wandervogel från kring 1900? → Flyttfågel
+* barc-0117 [Ungdomsrörelser] Vilken brittisk kristen pojkrörelse från 1880-talet var en av förebilderna för scoutrörelsen? → Boys' Brigade
 barb-0152 [Uppfinningar för barn] I vilken tysk stad tillverkades tennsoldater i stor skala på 1800-talet? → Nürnberg
 barb-0315 [Upptäcktsresande] Vilket djur är Dora utforskarens bästa vän Boots? → En apa
 barb-0316 [Upptäcktsresande] Vilket språk lär Dora utforskaren ut i den amerikanska originalversionen? → Spanska
+* barc-0165 [Utbyte] Vad heter EU:s program för utbyte inom utbildning, ungdom och idrott? → Erasmus
 barb-0221 [Utomjordiskt] Vilket experimentnummer har den blå utomjordingen Stitch i Disneys filmer? → 626
 barb-0246 [Utomjordiskt] Vad heter pojken som blir vän med utomjordingen i E.T. från 1982? → Elliott
+* barc-0123 [Vaggvisor] Vilken tonsättare skrev 1868 den kända vaggvisan Wiegenlied? → Johannes Brahms
+* barc-0133 [Vaggvisor] Vem skrev vaggvisan Byssan lull? → Evert Taube
+* barc-0194 [Vaggvisor] Vad kallas en visa som sjungs för att små barn lättare ska somna? → Vaggvisa
 barb-0311 [Valpar på uppdrag] Vilket land står tillsammans med USA bakom den animerade serien Paw Patrol? → Kanada
 bara-0150 [Vampyrromantik] Till vilken regnig småstad flyttar Bella Swan i Om jag kunde drömma (Twilight)? → Forks
+* barc-0015 [Vampyrromantik] Vem skrev ungdomsromanen Twilight om Bella och Edward? → Stephenie Meyer
+* barc-0016 [Vampyrromantik] Vad visar sig Edward Cullen och hans familj vara i Twilight? → Vampyrer
+* barc-0017 [Vampyrromantik] Från vilken solig stad flyttar Bella Swan i början av Twilight? → Phoenix
+* barc-0175 [Var redo] Vad kallas de yngre scouterna i sektionen Cub Scouts traditionellt på svenska? → Vargungar
 bara-0103 [Vargen i sagan] Vad räddar Rödluvan och mormodern ur vargens mage i bröderna Grimms version? → En jägare
 bara-0104 [Vargen i sagan] Vem nedtecknade sagan om Rödluvan först, år 1697? → Charles Perrault
 bara-0253 [Vargen i sagan] Vem har gett Rödluvan hennes röda mössa? → Hennes mormor
@@ -561,4 +1045,20 @@ barb-0522 [Vinterlek] Av hur många snöklot byggs en traditionell snögubbe? �
 barb-0523 [Vinterlek] Vad kallas kälken med ratt som många barn åker på i snöbackar? → Snowracer
 barb-0524 [Vinterlek] Vad bygger man en snölykta av? → Snöbollar
 barb-0619 [Vinterlek] Vad använder man traditionellt som näsa på en snögubbe? → En morot
+* barc-0145 [Vinterlekar] Vad heter snöbollskrig som organiserad sport, med ett japanskt namn? → Yukigassen
+* barc-0180 [Vinterlekar] Varför har många svenska skolor förbjudit snöbollskrig? → Skaderisken för ögonen
+* barc-0124 [Viral barnsång] Från vilket land kommer företaget Pinkfong, som gjorde Baby Shark till ett Youtube-fenomen 2018? → Sydkorea
+* barc-0139 [Viskleken] Vad heter viskleken på brittisk engelska? → Chinese whispers
+* barc-0128 [Visor i världen] Var dansade man egentligen enligt historien bakom den franska visan Sur le pont d'Avignon? → Under bron
+* barc-0224 [Visor i världen] Från vilken världsdel kommer folkvisan Old MacDonald Had a Farm? → Nordamerika
+* bard-0002 [Världens starkaste] Vad heter Pippi Långstrumps grannar Tommy och Annika i efternamn? → Settergren
+* bard-0005 [Världens starkaste] Vilka två inbrottstjuvar är ute efter Pippis kappsäck med guldpengar? → Dunder-Karlsson och Blom
+* bard-0009 [Världens starkaste] Vad heter den tredje romanen om Pippi Långstrump, från 1948? → Pippi Långstrump i Söderhavet
+* bard-0161 [Världens starkaste] Vad heter huset där Pippi Långstrump bor? → Villa Villekulla
+* bard-0164 [Världens starkaste] Hur sover Pippi Långstrump enligt böckerna? → Med fötterna på kudden
+* bard-0231 [Världens starkaste] Vilket år kom den första boken om Pippi Långstrump ut? → 1945
+* bard-0087 [Världens starkaste björn] Vilket yrke har Lille Skutt i Bamse? → Brevbärare
+* bard-0090 [Världens starkaste björn] Vilket år fick Bamse sin egen serietidning? → 1973
+* bard-0093 [Världens starkaste björn] I vilken veckotidning gick Bamse som tecknad serie 1966–1970? → Allers
+* bard-0229 [Världens starkaste björn] Vilken sorts björn är Bamse? → En brunbjörn
 barb-0128 [Årets julklapp] Vilken leksak utsågs till årets julklapp i Sverige 1997? → Tamagotchi

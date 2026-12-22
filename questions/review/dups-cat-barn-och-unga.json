@@ -1,97 +1,86 @@
-[
- {
-  "reword": "bara-0199",
-  "because_of": "kul-0033",
-  "note": "names Nangijala, the answer of kul-0033"
- },
- {
-  "reword": "barb-0111",
-  "because_of": "barb-0112",
-  "note": "'Mattels dockvärld' gives away Mattel"
- },
- {
-  "reword": "barb-0126",
-  "because_of": "barb-0127",
-  "note": "'japanska tamago' hints at Japan"
- },
- {
-  "reword": "barb-0136",
-  "because_of": "barb-0616",
-  "note": "'ryska matrjosjkan' gives away Matrjosjka"
- },
- {
-  "reword": "barb-0139",
-  "because_of": "barb-0618",
-  "note": "'kalejdoskopet' is the answer of barb-0618"
- },
- {
-  "reword": "barb-0406",
-  "because_of": "barb-0603",
-  "note": "'Kajsa Ankas' gives away Kajsa Anka"
- },
- {
-  "reword": "barb-0402",
-  "because_of": "kul-0145",
-  "note": "'Joakim von Anka' is the answer of kul-0145"
- },
- {
-  "reword": "bara-0077",
-  "because_of": "kul-0098",
-  "note": "'Antoine de Saint-Exupéry' is the answer of kul-0098"
- },
- {
-  "reword": "bara-0177",
-  "because_of": "bara-0176",
-  "note": "'H.C. Andersen-medaljen' is the answer of bara-0176"
- },
- {
-  "reword": "bara-0256",
-  "because_of": "bara-0257",
-  "note": "'på Hogwarts' gives away the school name"
- },
- {
-  "reword": "bara-0172",
-  "because_of": "bara-0170",
-  "note": "'Erich Kästner' is the answer of bara-0170"
- },
- {
-  "reword": "barb-0254",
-  "because_of": "bara-0021",
-  "note": "'familjen Darlings' gives away Darling"
- },
- {
-  "reword": "bara-0226",
-  "because_of": "kul-0035",
-  "note": "'Tove Jansson' is the answer of kul-0035"
- },
- {
-  "reword": "bara-0195",
-  "because_of": "kul-0034",
-  "note": "'Mattis' is the answer of kul-0034"
- },
- {
-  "reword": "barb-0415",
-  "because_of": "barb-0612",
-  "note": "'kapten Haddock' is the answer of barb-0612"
- },
- {
-  "reword": "barb-0702",
-  "because_of": "barb-0235",
-  "note": "'prinsessan Fiona' is the answer of barb-0235"
- },
- {
-  "reword": "barb-0511",
-  "because_of": "barb-0621",
-  "note": "'Kurragömma' answer of barb-0621 is the answer here too (variant of it)"
- },
- {
-  "reword": "barb-0501",
-  "because_of": "barb-0620",
-  "note": "'leken hoppa hage' is the answer of barb-0620"
- },
- {
-  "reword": "barb-0430",
-  "because_of": "kul-0148",
-  "note": "'Snobben på svenska' is the answer of kul-0148"
- }
-]
+{
+ "duplicates": [
+  {
+   "keep": "bara-0191",
+   "drop": "bard-0020",
+   "note": "Emils förebild är drängen Alfred"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "bard-0170",
+   "because_of": "bard-0099",
+   "note": "'vaknar ur vintersömnen' avslöjar att mumintrollen går i ide"
+  },
+  {
+   "reword": "bard-0239",
+   "because_of": "bard-0163",
+   "note": "nämner Pippis häst"
+  },
+  {
+   "reword": "barc-0008",
+   "because_of": "bara-0257",
+   "note": "nämner trollkarlsskolan Hogwarts; fler frågor nämner Hogwarts"
+  },
+  {
+   "reword": "barc-0014",
+   "because_of": "bara-0148",
+   "note": "nämner Panem"
+  },
+  {
+   "reword": "barc-0211",
+   "because_of": "bara-0152",
+   "note": "nämner Jeff Kinney"
+  },
+  {
+   "reword": "barc-0093",
+   "because_of": "barc-0092",
+   "note": "nämner världsscoutjamboreen"
+  },
+  {
+   "reword": "barc-0094",
+   "because_of": "barc-0092",
+   "note": "nämner världsscoutjamboreen"
+  },
+  {
+   "reword": "barc-0095",
+   "because_of": "barc-0092",
+   "note": "nämner världsscoutjamboreen"
+  },
+  {
+   "reword": "barc-0104",
+   "because_of": "barc-0175",
+   "note": "nämner vargungarna"
+  },
+  {
+   "reword": "barc-0248",
+   "because_of": "barc-0219",
+   "note": "säger att Generation Y är millenniegenerationen"
+  },
+  {
+   "reword": "barc-0123",
+   "because_of": "barc-0194",
+   "note": "nämner ordet vaggvisa"
+  },
+  {
+   "reword": "barc-0133",
+   "because_of": "barc-0194",
+   "note": "nämner ordet vaggvisa"
+  },
+  {
+   "reword": "barc-0136",
+   "because_of": "barc-0195",
+   "note": "nämner ordet sånglek"
+  },
+  {
+   "reword": "barc-0183",
+   "because_of": "barc-0195",
+   "note": "nämner ordet sånglek"
+  },
+  {
+   "reword": "barc-0031",
+   "because_of": "barc-0166",
+   "note": "nämner ordet internatskola"
+  }
+ ]
+}

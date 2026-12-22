@@ -1,13 +1,25 @@
 djua-0220 [Afrikas djur] Vilket rovdjur har fått sitt engelska smeknamn "laughing" efter ett läte som låter som skratt? → Hyena
+* djuc-0179 [Akvariet] Vilken populär akvariefisk förväxlas ofta med den större kardinaltetran? → Neontetra
+* djud-0136 [Alpin långsovare] Ungefär hur länge varar alpmurmeldjurets vinterdvala? → Sex till nio månader
 nat-0061 [Antarktis] Vilken är den största nu levande pingvinarten? → Kejsarpingvin
+* djud-0140 [Antennen upp] Vad gör vårtsvinet med svansen när det känner sig hotat? → Riktar den rakt upp
 djua-0148 [Antiloper] Vilken antilop med snabelliknande nos lever i dag på stäpperna i Kazakstan och sydöstra Ryssland? → Saigaantilop
 nat-0072 [Apor] Vilka är de största primaterna? → Gorillor
+* djuc-0160 [Arbetande hundar] Vad kallas en hund som är tränad att leda människor med synnedsättning? → Ledarhund
+* djuc-0161 [Arbetande hundar] Vad kallas en hund som hjälper till att hålla ihop och styra får och kor på bete? → Vallhund
+* djud-0160 [Arbetare i jorden] Vilka maskar gör odlare en tjänst genom att bryta ned växtrester i jorden? → Daggmaskar
+* djud-0249 [Arkens passagerare] Vad är Nordens Ark i Bohuslän känd för? → Avel av hotade djur
+* djuc-0226 [Arktis] Vilket rovdjur gör att den som vandrar utanför Longyearbyen rekommenderas att vara beväpnad? → Isbjörn
 nat-0070 [Arktis] Vilken färg har isbjörnens hud under pälsen? → Svart
 nat-0080 [Arktis] Vilken tandval har en lång, spiralvriden huggtand? → Narval
 djua-0087 [Australiens djur] Ungefär hur många timmar per dygn sover en koala? → 20 timmar
 djua-0088 [Australiens djur] Vilket av dessa djur är ett pungdjur? → Koala
 djua-0143 [Australiens djur] Vilken vildhund är endemisk för Australien? → Dingo
 djub-0109 [Australiens djur] Den australiska taggagamen kan äta upp till 2 500 av vilka djur under en måltid? → Myror
+* djuc-0185 [Avel] Vad kallas fortplantning där föräldrarna är nära besläktade med varandra? → Inavel
+* djuc-0201 [Avelns historia] Vilken engelsk 1700-talsbonde insåg att det lönade sig att avla fram snabbvuxna köttdjur? → Robert Bakewell
+* djud-0226 [Badkatten] Vilket stort randigt kattdjur är en god simmare och badar ofta? → Tiger
+* djud-0111 [Benknäckaren] Hur kommer lammgamen ofta åt den näringsrika märgen i stora ben? → Den släpper benen från hög höjd
 djub-0172 [Benkriget] Vilka två paleontologer var rivaler i det så kallade benkriget i slutet av 1800-talet? → Marsh och Cope
 djub-0173 [Benkriget] Vilket misstag hade Cope gjort i sin rekonstruktion av havsödlan Elasmosaurus? → Huvudet satt i fel ände
 djua-0145 [Bergsdjur] I vilket område lever jaken? → Tibetanska högplatån
@@ -16,15 +28,21 @@ djua-0128 [Bevingat] Vilken fågel har fått sitt tyska namn Wendehals av förm�
 djua-0195 [Bevingat] Vad livnär sig gamar främst på? → As
 djub-0062 [Biets kropp] Var sitter honungsbiets vaxkörtlar? → På undersidan av bakkroppen
 djub-0243 [Bisamhället] Ungefär hur många arbetsbin kan som mest finnas i ett bisamhälle? → Uppåt 90 000
+* djud-0198 [Bitter besvikelse] Hur försvarar sig nyckelpigan när den blir tagen? → Den avger en gul, besk vätska
 djua-0048 [Björnar] Vilken är den enda björnart som lever i Sydamerika? → Glasögonbjörn
 djua-0049 [Björnar] Hur många nu levande björnarter brukar man räkna med? → Åtta
 djua-0050 [Björnar] Vilken djurfamilj tillhör jättepandan? → Björnar
-djua-0051 [Björnar] Vilket förstorat ben fungerar som en extra tumme när jättepandan greppar bambu? → Handlovsbenet
+djua-0051 [Björnar] Vilket förstorat ben fungerar som en extra tumme när jättepandan greppar sin föda? → Handlovsbenet
 djua-0092 [Björnar] I vilket land lever jättepandan vilt i dag? → Kina
 djua-0153 [Björnar] Vilken är den största underarten av brunbjörn? → Kodiakbjörn
+* djud-0044 [Björnarnas vinter] Vilken björn går, till skillnad från brunbjörnen, normalt inte i ide? → Isbjörn
+* djud-0071 [Björnens meny] Vilken föda utgör enligt svensk forskning nästan hälften av brunbjörnens kost under ett år? → Bär
+* djud-0242 [Blodtörstig fripassagerare] Vad lever fästingar av? → Blod
+* djud-0201 [Bluff i trädgården] Vilka ofarliga insekter efterliknar ofta getingar i sitt utseende? → Blomflugor
 djub-0022 [Bläckfiskar] Vilken färg har bläckfiskarnas blod? → Blått
 djub-0023 [Bläckfiskar] Till vilken djurgrupp hör bläckfiskarna? → Blötdjur
 djub-0026 [Bläckfiskar] Vilka bläckfiskar har ett yttre, spiralformat skal med luftfyllda kammare? → Pärlbåtar
+* djud-0196 [Blå på våren] Vilken färg får hanen hos många åkergrodor under lektiden? → Blå
 djua-0105 [Bondgårdsdjur] Vad kallas hanen hos tamhöns? → Tupp
 djua-0099 [Bondgårdsord] Vad kallas hanen hos svin? → Galt
 djua-0100 [Bondgårdsord] Vad kallas en nötkreaturshona som ännu inte har kalvat? → Kviga
@@ -35,7 +53,20 @@ djua-0223 [Bondgårdsord] Vad kallas det när kor och andra idisslare tuggar sin
 djua-0077 [Borta för alltid] I vilket land levde de utdöda moafåglarna? → Nya Zeeland
 djua-0079 [Borta för alltid] Vilket var det första kända däggdjurstaxon som dog ut under 2000-talet? → Pyreneisk stenbock
 djua-0084 [Borta för alltid] Ungefär hur breda kunde hornen på den utdöda jättehjorten bli? → 3,65 meter
+* djud-0194 [Brölande groda] Varifrån har oxgrodan fått sitt namn? → Från sitt brölande läte
+* djuc-0121 [Burfåglar] Vilken ögrupp är, förutom Kanarieöarna och Madeira, hem för kanariefågelns vilda förfader? → Azorerna
+* djuc-0122 [Burfåglar] Till vilken papegojfamilj hör nymfparakiten? → Kakaduor
+* djuc-0123 [Burfåglar] Från vilken världsdel kommer dvärgpapegojorna, som ofta hålls som burfåglar? → Afrika
+* djuc-0124 [Burfåglar] Vad kan man avgöra hos en vuxen undulat genom färgen på vaxhuden ovanför näbben? → Könet
+* djuc-0247 [Burfåglar] Vilken färg hade den första framavlade färgvarianten av undulat? → Gul
+* djud-0227 [Bygglov behövs inte] I vilket land hittades 2007 en bäverdamm som var 850 meter lång? → Kanada
 djub-0073 [Bönsyrsor] Vad har hos bönsyrsor omvandlats till kloförsedda fångstredskap? → Det främre benparet
+* djud-0235 [Dagens bad] Var tillbringar flodhästen större delen av sin tid? → I vatten
+* djud-0236 [Dammsugaren] Vilken björn suger upp termiter ungefär som en dammsugare? → Läppbjörn
+* djud-0120 [Dansspråk] Vilken form har honungsbiets dans när födan finns långt från kupan? → En åtta
+* djud-0231 [Dela med sig?] Vad kallas det när ett djur äter andra av sin egen art? → Kannibalism
+* djud-0148 [Delfinens handske] Vad sätter vissa öresvin i Shark Bay på nosen som skydd när de gräver i bottnen? → Ett svampdjur
+* djud-0024 [Delfinens panna] Vad kallas den rundade bulan i pannan hos delfiner? → Melon
 djub-0198 [Det bränns] Vad kallas de celler som maneter och koraller fångar byten och bränns med? → Nässelceller
 djub-0223 [Dinosauriefärger] Vilka färger hade den befjädrade dinosaurien Sinosauropteryx enligt bevarade färgämnen? → Vit och orange
 djub-0170 [Dinosauriegrupper] Till vilken av dinosauriernas två huvudgrupper hörde de långhalsade sauropoderna? → Ödlehöftade dinosaurier
@@ -59,14 +90,23 @@ djub-0145 [Dinosauriernamn] Vilken fågelliknande dinosaurie har ett namn som be
 djub-0233 [Dinosauriernas slut] För ungefär hur länge sedan dog de flesta dinosaurierna ut? → Cirka 65 miljoner år sedan
 djub-0176 [Dinosauriernas tid] Från slutet av vilken period dominerade dinosaurierna landlivet på alla kontinenter? → Trias
 djub-0246 [Dinosauriers föda] Vilken av dessa dinosaurier var växtätare? → Diplodocus
+* djud-0025 [Djungelns vrål] Vilket förstorat ben i halsen hjälper vrålaporna att låta så högt att det hörs flera kilometer? → Tungbenet
+* djud-0151 [Djupaste sköldpaddan] Hur djupt kan havslädersköldpaddan dyka? → 1 200 meter
+* djud-0020 [Djupdykare] Vilken val kan dyka djupare än alla andra marina däggdjur, till och med kaskeloten? → Cuviers näbbval
 djub-0217 [Djupfryst] Vilken nordamerikansk groda överlever att frysa på vintern tack vare mycket glukos i vävnaderna? → Skogsgroda
+* djud-0074 [Djuphavets äktenskap] Vad gör hanen hos vissa djuphavsmarulkar när han har hittat en hona? → Växer samman med henne
 nat-0065 [Djur i Australien] Vilket australiskt däggdjur lägger ägg? → Näbbdjur
 nat-0066 [Djur i Australien] Bladen från vilket slags träd äter koalan nästan enbart? → Eukalyptus
+* djud-0097 [Djurbegrepp] Vad kallas djur vars aktiviteter, som att äta, sker under dygnets mörka timmar medan de vilar på dagen? → Nattaktiva
+* djud-0098 [Djurbegrepp] Vad kallas tekniken med vars hjälp djur döljer sig genom att smälta in i omgivningen? → Kamouflage
+* djud-0099 [Djurbegrepp] Vad kallas ett område som ett djur försvarar mot andra djur, särskilt av den egna arten? → Revir
 dju-0041 [Djurens anatomi] Vilket ämne består noshörningens horn av? → Keratin
 djua-0029 [Djurens bon] Vad kallas grävlingens underjordiska bo? → Gryt
+* djud-0005 [Djurens dvala] Vad kallas det när djur går i ett dvalliknande tillstånd för att klara perioder av torka och hetta? → Estivation
 dju-0037 [Djurens sinnen] Vad kallas fladdermössens förmåga att orientera sig med hjälp av ekon från sina egna läten? → Ekolokalisering
 dju-0038 [Djurens språk] Vilken forskare visade att honungsbin med en dans berättar för varandra var födan finns? → Karl von Frisch
 dju-0031 [Djurens verktyg] Vilket havsdjur knäcker skal genom att slå på bytet med en sten som det har på bröstet? → Havsutter
+* djud-0117 [Djurisk självinsikt] Vad har tester visat att elefanter kan känna igen, vilket tyder på självmedvetande? → Sin egen spegelbild
 djub-0238 [Djurklasser] Till vilken djurklass hör ormar och ödlor? → Kräldjur
 djub-0239 [Djurklasser] Till vilken djurklass hör salamandrar? → Groddjur
 dju-0015 [Djurkunskap] Vad äter jättepandan främst? → Bambu
@@ -84,6 +124,8 @@ djua-0095 [Djurnamn] Vad kallas hästens ungar? → Föl
 djua-0096 [Djurnamn] Vad kallas en fårhona? → Tacka
 djua-0097 [Djurnamn] Vad kallas en kastrerad bagge? → Hammel
 djua-0098 [Djurnamn] Vad kallas getens unge? → Killing
+* djuc-0031 [Djurord] Vad kallas en hund av honkön? → Tik
+* djuc-0246 [Djurord] Vad betydde ordet gris ursprungligen? → Svinets ungar
 dju-0001 [Djurrekord] Vilket är världens största landdjur? → Savannelefant
 dju-0002 [Djurrekord] Vilket är världens högsta nu levande landdjur? → Giraff
 dju-0035 [Djurrekord] Vilket är Europas största och tyngsta landlevande däggdjur? → Visent
@@ -97,6 +139,7 @@ nat-0006 [Djurrekord] Vilken är världens största nu levande fågel? → Strut
 nat-0007 [Djurrekord] Vilket är världens snabbaste landdjur? → Gepard
 nat-0038 [Djurrekord] Vilken är världens största fisk? → Valhaj
 nat-0059 [Djurrekord] Vilken fågel har störst vingspann av alla nu levande fåglar? → Vandringsalbatross
+* djud-0017 [Djursamhällen] Vilken afrikansk gnagare lever i kolonier där bara en enda hona fortplantar sig, ungefär som en bidrottning? → Kalråtta
 djub-0031 [Djurstammar] Till vilken djurstam hör både maneter och koraller? → Nässeldjur
 djub-0034 [Djurstammar] Till vilken djurstam hör sjöborrar? → Tagghudingar
 djua-0218 [Djurungar] Vad kallas giraffens unge? → Kalv
@@ -104,24 +147,48 @@ djua-0219 [Djurungar] Vad kallas hundens ungar? → Valpar
 nat-0004 [Djurungar] Vad kallas en sälunge? → Kut
 nat-0018 [Djurungar] Vad kallas rådjurets unge under sitt första år? → Kid
 nat-0081 [Djurungar] Vad kallas grodornas larvstadium? → Grodyngel
+* djud-0223 [Dold entré] Var placerar uttern gärna ingången till sin lya? → Under vatten
+* djuc-0076 [Domesticering] Från vilket vilt djur härstammar tamåsnan? → Afrikansk vildåsna
+* djuc-0158 [Domesticering] Vilket djur blev det första som människan domesticerade? → Hund
+* djuc-0170 [Domesticering] Vilket är det enda hjortdjur som i större utsträckning har domesticerats? → Ren
+* djuc-0176 [Domesticering] Vilka djur domesticerade den sovjetiske zoologen Dmitrij Beljajev i ett 40-årigt avelsförsök? → Rödrävar
+* djuc-0221 [Domesticering] Vilken art är tamhästen en domesticerad underart av? → Vildhäst
+* djuc-0222 [Domesticering] Vilken vild art räknas tamgeten i dag oftast som en underart till? → Vildget
 dju-0006 [Down under] Vilket köttätande pungdjur förekommer i dag bara på Tasmanien? → Pungdjävul
+* djud-0145 [Drake med segel] Vad spänner upp flygdrakens hudsegel när den glider mellan träden? → Förlängda revben
+* djud-0143 [Dricka med skinnet] Hur får taggagamen vatten till munnen? → Det rinner i små rännor på kroppen
+* djuc-0116 [Duvor] Från vilken vild fågelart härstammar tamduvan och stadsduvan? → Klippduva
+* djuc-0203 [Duvor] Vilken tam fågel har avlats och tränats för att flyga hem med meddelanden? → Brevduva
+* djud-0150 [Dykpuls] Hur många slag i minuten kan knubbsälens hjärta sakta ned till under långa dyk? → 20
 djua-0031 [Däggdjur] Vad kallas den ordning av däggdjur som lägger ägg? → Kloakdjur
 djua-0032 [Däggdjur] Vilket taggigt däggdjur lägger ägg, precis som näbbdjuret? → Myrpiggsvin
 djua-0033 [Däggdjur] Vilket däggdjur har hanar med en giftsporre på vardera bakbenet? → Näbbdjur
 djua-0198 [Däggdjur] Vilket av dessa havsdjur är ett däggdjur? → Delfin
 nat-0064 [Däggdjur] Vilken däggdjursgrupp är den artrikaste efter gnagarna? → Fladdermöss
-djua-0130 [Elefanter] Vilka tänder är det som bildar elefantens betar? → Framtänder
+* djud-0014 [Ekolod i grottan] Vilken nattaktiv fågel i Sydamerika navigerar i mörka grottor med hjälp av ekolokalisering? → Oljefågel
+djua-0130 [Elefanter] Vilka av elefantens tänder är de som sticker ut på sidorna om snabeln? → Framtänder
 djua-0190 [Elefanter] Hur många nu levande arter av elefanter finns det? → Tre
 djua-0201 [Elefanter] Vad kallas elefantens långa tänder av elfenben? → Betar
+* djud-0018 [Elefantflocken] Vem leder en flock elefanter? → Den äldsta honan
 djub-0265 [Elektriska fiskar] Vilka rockor kan alstra elstötar för försvar och för att fånga föda? → Darrockor
 djub-0035 [Enkla djur] Vilken djurstam räknas som den mest primitiva typen av flercelliga djur? → Svampdjur
+* djud-0062 [Ensam klippa] På vilken liten klippö har den sällsynta vandrande pinnen Dryococelus australis överlevt? → Ball's Pyramid
+* djud-0221 [Europas skyddsnät] Vad heter EU:s nätverk av skyddade naturområden? → Natura 2000
 djub-0126 [Evig larv] Vad är speciellt med den vuxna axolotln jämfört med de flesta andra salamandrar? → Den behåller larvformen hela livet
+* djud-0214 [Evig sommar] Vilken fågel får uppleva flest soltimmar per år tack vare sina långa flyttningar? → Silvertärna
 djub-0171 [Expeditioner] I vilken öken hittade Roy Chapman Andrews i början av 1900-talet ett bo med dinosaurieägg? → Gobiöknen
+* djud-0141 [Extra kotor] Vilket däggdjur har åtta eller nio halskotor i stället för de vanliga sju? → Tretåig sengångare
+* djud-0213 [Farligt godis] Vad gör biätaren med ett bi innan den äter upp det? → Slår bort gadden
+* djud-0220 [Fartfyllda valar] Hur fort kan delfiner simma som mest? → Omkring 55 km/h
 djub-0004 [Fartfyllt] Vilken fisk med en stor seglande ryggfena kan enligt uppgift simma i 109 km/h? → Segelfisk
 djub-0038 [Fastsittande] Till vilken djurgrupp hör havstulpanerna som sitter fast på klippor och båtskrov? → Kräftdjur
 djub-0139 [Fel om dinosaurien] Vilken dinosaurie fick ett namn som betyder äggtjuv, fast äggen den låg vid visade sig vara dess egna? → Oviraptor
+* djud-0209 [Fin i kragen] Vilken vadarfågel har hanar med en stor fjäderkrage under spelet? → Brushane
+* djud-0155 [Fingeravtryck i pälsen] Vad är unikt hos varje enskild tiger, ungefär som ett fingeravtryck? → Mönstret av ränder
 dju-0122 [Finsk natur] Vilket slags djur är saimenvikaren, som bara finns i sjön Saimen i Finland? → Säl
 djub-0229 [Fisk eller inte] Vilket av dessa havsdjur är en fisk? → Haj
+* djud-0087 [Fisk med lungor] Vilka fiskar kan andas luft och därför leva i syrefattiga vatten? → Lungfiskar
+* djud-0016 [Fisk på land] Vilka fiskar i tidvattenzonen tillbringar en del av dygnet uppe på land? → Slamkrypare
 dju-0012 [Fiskar] Vilken sydamerikansk fisk kan ge elektriska stötar på flera hundra volt? → Darrål
 dju-0013 [Fiskar] I vilken världsdel lever pirayor vilt? → Sydamerika
 dju-0121 [Fiskar] Vilken giftig fisk ligger ofta nergrävd i sandiga bottnar och lurar på småfisk och räkor? → Fjärsing
@@ -132,7 +199,9 @@ djub-0251 [Fiskens kropp] Vad kallas benplattorna som skyddar fiskarnas gälar? 
 djub-0259 [Fiskens kropp] Vilken av dessa fiskar har en kraftig skäggtöm på hakan? → Torsk
 djub-0042 [Fiskens sinnen] Vilket sinnesorgan längs kroppen hjälper fiskar att känna rörelser och tryckförändringar i vattnet? → Sidolinjeorganet
 nat-0075 [Fiskeord] Vad kallas en lax som har lekt klart och är utmärglad? → Besa
+* djud-0030 [Fiskföräldrar] Vad kallas fiskar som bär sina ägg, och ofta ynglen, i munnen? → Munruvare
 djub-0003 [Fiskrekord] Vilken fisk är världens längsta benfisk? → Sillkung
+* djuc-0114 [Fjäderfä] Från vilken världsdel kommer pärlhönan ursprungligen? → Afrika
 djua-0212 [Fjäderprakt] Vilken fågelhane har de längsta stjärttäckarna av alla fåglar? → Påfågel
 nat-0019 [Fjällvärlden] Vilket hjortdjur är det enda där både hanar och honor har horn? → Ren
 nat-0021 [Fjällvärlden] Vilket djur kallas också polarräv? → Fjällräv
@@ -142,6 +211,8 @@ djub-0066 [Fjärilar] Vad betyder fjärilarnas vetenskapliga namn Lepidoptera? �
 djub-0068 [Fjärilar] Vilken stor fjäril är känd för att ta honung från bikupor? → Dödskallesvärmare
 djub-0253 [Fjärilar] Vilken fjäril känns igen på tydliga blå ögonfläckar mot rödbrun botten? → Påfågelöga
 nat-0101 [Fjärilar] Vilken fjäril kan om hösten flyga från Kanada till Mexiko för att övervintra? → Monark
+* djud-0028 [Fjärilsflytt] Varifrån vandrar tistelfjärilarna norrut i Europa på våren? → Medelhavsområdet
+* djud-0104 [Fladdermusljud] Vilken sorts ljud använder fladdermöss för att orientera sig? → Ultraljud
 djua-0085 [Fladdermöss] Vilken är den enda däggdjursgrupp som kan flyga aktivt? → Fladdermöss
 djua-0232 [Fladdermöss] Vad lever vampyrfladdermössen av? → Blod
 djub-0087 [Flugor] Vad har flugornas bakre vingpar omvandlats till? → Svängkolvar
@@ -153,6 +224,8 @@ djua-0066 [Flyttfåglar] Vilken fågel kan vara i luften i två till tre år, fr
 djua-0067 [Flyttfåglar] Vilken vadarfågel kan flyga över 11 000 kilometer nonstop från Alaska till Nya Zeeland? → Myrspov
 djua-0184 [Flyttfåglar] Vilket är den vuxna vita storkens enda "läte"? → Klapprar med näbben
 djua-0185 [Flyttfåglar] Vilken svala känns igen på sin långa, djupt kluvna stjärt? → Ladusvala
+* djud-0034 [Flyttfåglar] Vilka fåglar flyger ofta i V-formade plogar under flyttningen? → Gäss
+* djud-0036 [Flyttfåglar] Vad kallas flyttfåglarnas rastlösa beteende under perioden innan flyttningen? → Flyttningsoro
 djub-0085 [Folktro] Vad ansågs tordyveln vara i svensk folktro? → En lyckobringare
 djub-0187 [Folktro] Enligt en folksägen fick abborren sina ränder när den vägrade hämta vems nycklar? → Sankte Pers
 djub-0084 [Forntida Egypten] Vilken skalbagge hölls helig av de gamla egyptierna? → Pillerbagge
@@ -164,11 +237,22 @@ djub-0162 [Fossilforskning] Vad är en koprolit? → Fossiliserad avföring
 djub-0131 [Fossilfynd] Vilken dinosaurie ligger fossiliserad i strid med en Velociraptor i ett berömt fynd från Mongoliet? → Protoceratops
 djub-0147 [Fossiljägare] Vilken brittisk fossilsamlare, född 1799 i Lyme Regis, gjorde berömda fynd av fisködlor? → Mary Anning
 djub-0166 [Fossilplatser] I vilket land ligger Burgesskiffern med sina välbevarade fossil från kambrium? → Kanada
+* djud-0095 [Fridlyst] Vilket år fridlystes fjällräven i Sverige? → 1928
+* djud-0222 [Fripassagerare] Hur kan små vattendjur från ett hav av misstag spridas till ett annat? → Med fartygs barlastvatten
 djub-0155 [Från vatten till land] Vilket djur från devon för 375 miljoner år sedan räknas som en länk mellan fiskar och fyrfota landdjur? → Tiktaalik
+* djud-0230 [Från vilt till tamt] Vad kallas det när människan genom avel förändrar vilda djur till tamdjur? → Domesticering
 djub-0076 [Fällor i sanden] Vad gör myrlejonet, larven till en myrlejonslända, för att fånga myror? → Gräver trattformiga gropar i sand
+* djud-0008 [Färgbyte] Vad kallas de pigmentceller som ger bland annat bläckfiskar, fiskar och kräldjur deras färger? → Kromatoforer
 djub-0121 [Färgglada grodor] Var är pilgiftsgrodorna inhemska? → Centralamerika och Sydamerika
+* djud-0144 [Färgglada signaler] Vad är det främsta syftet med kameleonternas färgbyten? → Att kommunicera
 djub-0194 [Färgnamn] Vilket djur har gett namn åt färgtonen sepia? → Bläckfisk
+* djud-0123 [Färgseende] Vilket kräftdjur har så avancerat färgseende att det kan se upp till 12 färgkanaler? → Mantisräka
+* djud-0185 [Fågel i dansskorna] Vilken fågelfamilj i Amerika är känd för hanar som dansar likt en moonwalk? → Manakiner
+* djud-0076 [Fågelboet] Hur bygger skräddarfågeln sitt bo? → Den syr ihop löv
 djua-0214 [Fågelbon] Vad bygger hussvalan sitt bo av? → Lera
+* djuc-0173 [Fågelbordet] Vilken liten mes känns lätt igen på sin blågula fjäderdräkt? → Blåmes
+* djuc-0174 [Fågelbordet] Vilken mes känns igen på svart huvud, vita kinder och gul undersida? → Talgoxe
+* djud-0077 [Fågelinredning] Vilken färg har föremålen som satänglövsalsfågelns hane dekorerar sin lövsal med? → Blå
 dju-0009 [Fågelkunskap] I vilket land lever världens minsta fågel, bikolibrin? → Kuba
 dju-0010 [Fågelkunskap] Vilken flygoförmögen fågel är en symbol för Nya Zeeland? → Kivi
 dju-0019 [Fågelkunskap] Vilken flygoförmögen papegoja lever bara på Nya Zeeland? → Kakapo
@@ -178,57 +262,104 @@ djua-0116 [Fågelkunskap] Hos vilka fåglar murar hanen in honan i boet med ägg
 djua-0125 [Fågelkunskap] Ungefär hur stor andel av världens fågelarter är tättingar? → Hälften
 djua-0182 [Fågelkunskap] Vad har pelikanen i sin undernäbb för att fånga byten? → Säck
 djua-0243 [Fågelkunskap] Vad har de flesta änder mellan tårna som hjälper dem att simma? → Simhud
+* djuc-0152 [Fågelkunskap] Vilken kråkfågel har svartvit fjäderdräkt och påfallande lång stjärt? → Skata
+* djuc-0175 [Fågelkunskap] Vilken liten, slank svartvit fågel vickar ofta på sin långa stjärt? → Sädesärla
+* djuc-0195 [Fågelkunskap] Vilken fågel jagar fisk genom att stå blickstilla i vattnet? → Gråhäger
+* djuc-0211 [Fågelkunskap] Vilken tofsförsedd fågel lever på vintern mest av bär, till exempel rönnbär? → Sidensvans
 nat-0025 [Fågelliv] Vilken fågel lägger sina ägg i andra fåglars bon? → Gök
 nat-0029 [Fågelliv] Vilken fågel sägs i gamla berättelser komma med de nyfödda barnen? → Stork
 nat-0060 [Fågelliv] Vilka fåglar är de enda som kan flyga baklänges? → Kolibrier
+* djud-0088 [Fågelläten] Vilken fågels lockläte återges ofta som ko-ko? → Gök
+* djud-0107 [Fågelmyter] Vilken fågel har det felaktiga ryktet att stjäla allt blänkande den kommer åt? → Skata
+* djuc-0154 [Fågelnamn] Vilken fink har fått sitt svenska namn för att dess svarta huvud och röda färg liknar katolska kanikers dräkter? → Domherre
 djua-0221 [Fågelord] Vad kallas en fågelart som inte flyttar utan stannar kvar året om? → Stannfågel
 djua-0227 [Fågelord] Vad kallas det när fåglar byter ut sina gamla fjädrar mot nya? → Ruggning
 djua-0237 [Fågelord] Vad kallas hanen hos ankor? → Andrake
+* djud-0153 [Fågelpappa] Vem ruvar emuns ägg? → Hanen
+* djuc-0155 [Fågelskådning] Vad använder hackspettar för att fiska ut bytet ur hålen de hackat? → Sin långa, taggiga tunga
+* djuc-0194 [Fågelskådning] Vilken mås har mörkt huvud och röd näbb i sommardräkt? → Skrattmås
+* djuc-0210 [Fågelskådning] Vilken fågel kan röra sig med huvudet före nedför trädstammar? → Nötväcka
+* djuc-0213 [Fågelskådning] Vilken stor vadarfågel har långa ben och en lång, nedåtböjd näbb? → Storspov
 nat-0096 [Fågelskådning] Vid vilken fyr på Skånes sydvästspets finns en välkänd fågellokal med fågelstation? → Falsterbo fyr
+* djud-0040 [Fågelsverige] Ungefär hur många fåglar beräknas lämna Sverige varje år för att övervintra i mildare trakter? → 450 miljoner
+* djuc-0149 [Fågelsång] Vilken fågel är känd för att hanen ofta sjunger sin karakteristiska sång nattetid? → Näktergal
+* djuc-0150 [Fågelsång] Vilken fågel framför sin drillande sång högt uppe i luften under spelflykten? → Sånglärka
+* djud-0013 [Fågelverktyg] Vilken fågel är känd för att tillverka egna verktyg av kvistar för att fånga larver i trädstammar? → Nyakaledonienkråka
 djua-0122 [Fågelvärlden] Vilka fåglar på Nya Guinea är mest kända för hanarnas spektakulära och färggranna fjäderdräkter? → Paradisfåglar
 djua-0181 [Fågelvärlden] Vad kallas det vetenskapliga studiet av fåglar? → Ornitologi
 djua-0240 [Fågelvärlden] Vad sväljer många fåglar för att muskelmagen ska kunna mala födan? → Små stenar
+* djuc-0139 [Fågelöar] Vilken alkfågel häckar i tusentals par på Stora och Lilla Karlsö? → Sillgrissla
 djua-0030 [Fåglar] Vilket kännetecken har alla fåglar men inga andra nu levande djur? → Fjädrar
 djua-0070 [Fåglar] På vilka öar förekommer darwinfinkarna nästan enbart? → Galápagosöarna
 djua-0071 [Fåglar] Vilken afrikansk fågel leder människor till vilda bins bon? → Honungsvisare
 djua-0090 [Fåglar] Vilken ugglart är Harry Potters uggla Hedwig? → Fjälluggla
 djua-0110 [Fåglar] Vad plockar oxhackarna från pälsen på Afrikas stora däggdjur? → Fästingar
 djua-0115 [Fåglar] Vilka australiska fåglar är mest kända för att härma både naturliga och konstgjorda läten? → Lyrfåglar
+* djuc-0153 [Fåglar] Vilken liten tätting har orangerött bröst och ansikte? → Rödhake
+* djuc-0193 [Fåglar] Vilken kråkfågel har svart fjäderdräkt, grå nacke och blekgrå ögon? → Kaja
+* djuc-0196 [Fåglar] Vilken svan hör med en vikt på omkring tolv kilo för hanarna till de tyngsta fåglar som kan flyga? → Knölsvan
+* djuc-0212 [Fåglar] Vilken fink har röd panna och strupe och ett brett gult band på svarta vingar? → Steglits
 nat-0026 [Fåglar] Vilken är Europas största hackspett? → Spillkråka
 nat-0027 [Fåglar] Vilken är Europas största uggla? → Berguv
 nat-0062 [Fåglar] Vad ger flamingor deras rosa färg? → Karotenoider i födan
 nat-0024 [Fåglar i Sverige] Vilken är den största vilda hönsfågeln i Sverige? → Tjäder
+* djud-0075 [Fåglar och kor] Vilken häger följer ofta betande boskap för att fånga insekterna som djuren skrämmer upp? → Kohäger
 djub-0174 [Fåglarnas förfäder] Vilken paleontolog visade på 1960-talet att dinosaurier mer liknar fåglar än ödlor? → John Ostrom
+* djud-0039 [Fåglarnas kompass] Vad använder flyttfåglar bland annat för att navigera under flyttningen? → Jordens magnetfält
 djub-0163 [Fångad i tiden] I vilken fossil kåda kan man hitta inneslutna insekter från urtiden? → Bärnsten
 djua-0175 [Får och ull] I vilket land har merinofåret sitt ursprung? → Spanien
 djua-0216 [Får och ull] Från vilket djur kommer kashmirull? → Get
+* djuc-0096 [Får och ull] Vilken fårras ger de lockiga lammskinn som kallas persianer? → Karakulfår
+* djuc-0098 [Får och ull] Från vilken ögrupp väster om Yttre Hebriderna kommer den primitiva fårrasen soay? → St Kilda
+* djuc-0100 [Får och ull] Vilket fett finns naturligt i fårull och kan utvinnas när ullen tvättas? → Lanolin
+* djuc-0101 [Får och ull] Från vilket djur kommer den allra mesta ullen? → Får
+* djuc-0102 [Får och ull] Vad kallas fårets unge? → Lamm
+* djuc-0224 [Får och ull] Ungefär hur länge är ett får dräktigt? → Knappt fem månader
+* djud-0180 [Följa näsan] Vilket sinne hjälper kalkonkondoren att hitta döda djur? → Luktsinnet
 djua-0078 [Försvunna arter] På vilken ö levde de jättelika elefantfåglarna? → Madagaskar
 djua-0083 [Försvunna arter] På vilken ö i Norra ishavet levde ullhåriga mammutar kvar till omkring 1700 f.Kr.? → Wrangels ö
+* djud-0064 [Försvunnen padda] Vilket år sågs den gyllene paddan i Costa Rica för sista gången? → 1989
+* djuc-0065 [Förvildade hästar] Vad kallas Australiens förvildade hästar? → Brumby
+* djud-0241 [Förväxlingsrisk] Vad liknar vandrande pinnar till förväxling? → Torra kvistar
 djub-0105 [Galápagos] På vilka öar lever havsleguanen, den enda nutida ödla som hämtar sin föda i havet? → Galápagosöarna
 djub-0218 [Gamla namn] Vad kallades strandpaddan förr på grund av sitt illaluktande sekret? → Stinkpadda
+* djuc-0097 [Gamla svenska raser] Vilken svensk fårras kallades tidigare pälsfår? → Gotlandsfår
+* djuc-0110 [Gamla svenska raser] Vilken är den största svenska hönslantrasen? → Skånsk blommehöna
+* djuc-0204 [Gamla svenska raser] Hos vilken gotländsk fårras bär både honor och hanar horn? → Gutefår
+* djuc-0206 [Gamla svenska raser] Vilken svensk kaninras har, liksom gotlandskaninen, utvecklats ur den svenska lantraskaninen? → Mellerudskanin
 djub-0123 [Genomskinligt] Vad kan man se genom glasgrodornas genomskinliga bukhud? → Hjärtat, tarmen och äggen
 djub-0060 [Getingar] Varför kan en geting sticka flera gånger? → Gadden saknar hullingar
 djub-0064 [Getingar] Vilken är den största samhällsbyggande getingen i Europa? → Bålgeting
 djub-0206 [Getingar] Av vad bygger getingar oftast sina bon? → Tuggat trä blandat med saliv
 djub-0237 [Getingar] Hur många vingar har en geting? → Fyra
+* djud-0204 [Giftig delikatess] Vad kan hända den som äter färskt, obehandlat kött från håkäring? → Man får symptom som liknar berusning
 djub-0015 [Giftiga djur] Vilken kamouflerad fisk med giftiga taggar anses vara världens giftigaste fisk? → Stenfisk
 djub-0027 [Giftiga djur] Vid vilken kontinents kuster lever de mycket giftiga blåringade bläckfiskarna? → Australien
 djub-0051 [Giftiga djur] Vilken form har den röda fläcken på undersidan av svarta änkans bakkropp? → Timglas
 djub-0122 [Giftiga djur] Vilken liten colombiansk groda räknas allmänt som världens giftigaste ryggradsdjur? → Gyllene kokoigiftgroda
+* djud-0050 [Giftiga däggdjur] Vilket litet europeiskt däggdjur har giftkörtlar under tungan och är ett av få giftiga däggdjur i Europa? → Vattennäbbmus
+* djud-0053 [Giftiga primater] Vilka primater i Sydostasien är giftiga och producerar giftet med körtlar på armarna? → Tröglorier
 djub-0108 [Giftiga ödlor] Vilken giftig ödla lever i sydvästra USA och nordvästra Mexiko? → Gilaödla
 djub-0095 [Giftormar] Vilken är världens största giftorm? → Kungskobra
 djub-0097 [Giftormar] Vad har den svarta mamban fått sitt namn efter? → Den svarta färgen på insidan av munnen
+* djud-0066 [Glidflygare] Hur tar sig flygekorren mellan träden? → Den glidflyger med ett hudveck
 djua-0094 [Gnagare] Vilket ämne finns i bäverns tandemalj och förstärker framtänderna? → Järn
 djua-0107 [Gnagare] Kaniner räknas inte som gnagare. Vilken ordning hör de i stället till? → Hardjur
 djua-0108 [Gnagare] Vad är speciellt med de flesta gnagares framtänder? → De växer hela livet
 djua-0138 [Gnagare] Vilket ord används ibland om präriehundarnas stora kolonier? → Städer
 djua-0217 [Gnagare] Vad är ekorrens huvudföda? → Barrträdsfrön
+* djud-0113 [Gott minne] Ungefär hur många olika matförråd kan en lavskrika hålla reda på? → 5 000
+* djuc-0106 [Grisraser] Vilken färg har det iberiska svinet, som ger den spanska skinkan jamón ibérico? → Svart
 dju-0011 [Groddjur] I vilket land lever salamandern axolotl vilt? → Mexiko
 dju-0014 [Groddjur] Vilken är världens största grodart? → Goliatgroda
 djub-0118 [Groddjur] Vad betyder ordet amfibie ungefär? → Dubbelt levande
 djub-0119 [Groddjur] Hur kan groddjur ta upp syre förutom med lungorna? → Genom hudandning
 djub-0124 [Groddjursrekord] Vilket djur anses vara världens största groddjur? → Kinesisk jättesalamander
+* djud-0033 [Grodpappa] Vilken europeisk groda har fått sitt namn av att hanen bär omkring på äggen? → Barnmorskegroda
+* djud-0011 [Grön päls] Vad växer i sengångarnas päls och ger dem ett grönaktigt utseende? → Alger
 djub-0107 [Gå på vatten] Vilka ödlor är kända för att kunna springa på bakbenen över vattenytor? → Basilisker
+* djud-0102 [Gökungar] Vad kallas det när en fågelhona lägger sina ägg i en annan fågels bo och låter den sköta ruvningen? → Häckningsparasitism
+* djud-0086 [Hackspettens hem] Var bor hackspettar när de häckar? → I en håla de hackat i ett träd
 djub-0001 [Hajar] Vilken haj är världens största nu levande rovfisk? → Vithaj
 djub-0183 [Hajar] Vad har tigerhajen fått sitt namn efter? → Mörka streck som den har som ung
 djub-0184 [Hajar] Vad har pigghajen framför båda ryggfenorna? → En giftig tagg
@@ -240,6 +371,7 @@ nat-0039 [Hajar] Vilken haj har den längsta kända livslängden av alla ryggrad
 nat-0078 [Hajar] Till vilken grupp av fiskar hör hajar och rockor? → Broskfiskar
 djub-0191 [Hajens sinnen] Vad kallas de små porer som hajar känner av elektriska fält med? → Lorenzinska ampuller
 djua-0244 [Halvbjörnar] Vilket djur känns igen på sin mörka ansiktsmask och sin svans med kontrastrika ringar? → Tvättbjörn
+* djud-0023 [Halvvaken] Hur kan delfiner sova utan att sluta andas? → De håller ena hjärnhalvan vaken
 dju-0081 [Havets djur] Hur många armar har en sjöstjärna vanligtvis? → Fem
 dju-0082 [Havets djur] Var sitter sjöstjärnans ögon? → Ytterst på armarna
 dju-0123 [Havets djur] Vilken manet kan bli över två meter i diameter och ha bränntrådar som är 40 meter långa? → Röd brännmanet
@@ -249,57 +381,137 @@ djub-0033 [Havets igelkottar] Vilket landdjur har gett sjöborrarna smeknamnet h
 djub-0002 [Havets jättar] Vilken fisk räknas som den största nu levande benfisken, med en genomsnittsvikt på över ett ton? → Klumpfisk
 djub-0006 [Havets jättar] Vilken rocka kan som fullvuxen mäta mer än sju meter mellan vingspetsarna? → Jättemanta
 djub-0025 [Havets jättar] Vilka djur är de största kända ryggradslösa djuren? → Jättebläckfiskar
+* djud-0108 [Havets jätte] Vad lever valhajen av? → Plankton
 djub-0148 [Havsreptiler] Efter vilken flod har den utdöda havsödlan Mosasaurus fått sitt namn? → Meuse
 djub-0219 [Havsreptiler] Vilka nu levande djur liknade fisködlorna mest till utseendet? → Delfiner
 djub-0220 [Havsreptiler] Hur fick fisködlorna sina ungar? → Födde levande ungar
 djub-0214 [Havssköldpaddor] Vart återvänder många havssköldpaddor för att lägga sina ägg? → Till stranden där de kläcktes
 djub-0215 [Havssköldpaddor] Vad kan havssköldpaddor, till skillnad från landsköldpaddor, inte göra? → Dra in huvudet i skalet
 djub-0216 [Havssköldpaddor] Vad äter vuxna gröna havssköldpaddor huvudsakligen? → Sjögräs
+* djud-0248 [Hel i vinterdräkt] Vilken färg får vesslan på vintern i norra Sverige? → Vit
+* djud-0159 [Hemma i skalet] Vilket ämne består snäckskal nästan uteslutande av? → Kalk
 djua-0103 [Hjortdjur] Vad kallas kronhjortens hona? → Hind
 djua-0149 [Hjortdjur] Vad gör kronhjortarna under brunsten när de kämpar om hindarna? → Brölar
 djua-0152 [Hjortdjur] Vad kallas en vuxen rådjurshane? → Bock
 djua-0156 [Hjortdjur] Vilka är världens minsta hjortar? → Puduhjortar
+* djuc-0200 [Hjortdjur] Vad kallas den blodkärlsrika hud som skyddar älgens horn medan de växer? → Basthud
+* djuc-0209 [Hjortdjur] Vad kallas den nordamerikanska vildrenen? → Caribou
+* djud-0042 [Hjärtat i flykten] Hur högt kan starens hjärtfrekvens stiga när den flyger i 40 km/h? → 700 slag i minuten
+* djud-0126 [Hon och han] Vad kallas det när hanar och honor av samma art ser olika ut? → Könsdimorfism
+* djud-0181 [Hopp mot havet] Hur kommer sillgrisslans unge ofta ned från fågelberget innan den kan flyga ordentligt? → Den hoppar
+* djud-0080 [Hopp och lek] Vilka fötter använder kängurur när de vill nå hög hastighet? → Bara bakfötterna
+* djud-0092 [Hotad gås] Vilken hotad gås har man i Sverige försökt ge en säkrare flyttväg, bort från jakten i Östeuropa? → Fjällgås
+* djud-0131 [Hotad liten val] Utanför vilket land lever den akut hotade kaliforniatumlaren, även kallad vaquita? → Mexiko
+* djud-0059 [Hotade arter] Vad reglerar det internationella avtalet CITES från 1973? → Handeln med vilda djur och växter
 djua-0080 [Hotade djur] Vilken antilop utrotades i det vilda 1972 men har sedan återinförts? → Arabisk oryx
 djua-0081 [Hotade djur] Hur många vilda kalifornienkondorer fanns kvar när alla fångades in 1987? → 22
 djua-0082 [Hotade djur] Vilken papegojart handlar den animerade filmen Rio från 2011 om? → Azurara
 djua-0146 [Hotade djur] Ungefär hur många bisonoxar fanns kvar i Nordamerika 1894 efter massjakten? → 800
+* djud-0065 [Hotat pungdjur] Vilken typ av sjukdom har bidragit till att den tasmanska pungdjävulen minskat kraftigt? → En cancersjukdom
 djub-0113 [Huggormen] Vilket mönster har huggormen oftast längs ryggen? → Ett mörkt sicksackband
+* djud-0161 [Humleåret] Vem i humlesamhället överlever vintern och startar en ny koloni på våren? → Drottningen
 djub-0065 [Humlor] Hur varm måste humlans mellankropp vara för att den ska kunna flyga? → Över 30 °C
 djub-0254 [Humlor] Var samlar humlehonorna det pollen de bär hem? → I en pollenkorg på bakbenet
 djua-0024 [Hundar] Vilket djur är tamhunden en domesticerad underart av? → Varg
+* djuc-0002 [Hundar] Efter vilket område vid Östersjön har hundrasen pomeranian fått sitt namn? → Pommern
+* djuc-0014 [Hundar] Vilket stort djur användes hundrasen rhodesian ridgeback ursprungligen till att jaga? → Lejon
+* djuc-0021 [Hundar] Vilken hundras har traditionellt varit maskot för brandkårer, bland annat i New York? → Dalmatiner
+* djuc-0216 [Hundar] I hur många hårlag finns taxen? → Tre
 djua-0046 [Hunddjur] Vilken liten räv med mycket stora öron lever i Sahara? → Fennek
 djua-0052 [Hunddjur] Vilket är det enda hunddjuret som går i ide? → Mårdhund
 djua-0144 [Hunddjur] I vilken världsdel lever den långbenta manvargen? → Sydamerika
+* djuc-0022 [Hundhistoria] Till vilka kamper användes bulldoggens förfäder innan de förbjöds 1835? → Tjurkamper
+* djuc-0026 [Hundkorsningar] I vilken stad avlades den första labradoodlen fram 1989, tänkt som ledarhund för allergiker? → Melbourne
 djua-0188 [Hundkunskap] Vilken hundras räknas som en av världens minsta? → Chihuahua
+* djuc-0005 [Hundkunskap] Vilken färg ska pälsen ha på en weimaraner? → Grå
+* djuc-0015 [Hundkunskap] Vilken hundras är till storleken den största av vinthundarna? → Irländsk varghund
+* djuc-0163 [Hundkunskap] Vilken hundras finns i fyra storlekar, från toy till stor? → Pudel
+* djuc-0229 [Hundkunskap] Varifrån kommer hundrasen shih tzu? → Tibet
+* djuc-0030 [Hundliv] Ungefär hur länge är en tik dräktig? → 63 dagar
+* djuc-0159 [Hundliv] Vilket djur brukar kallas människans bästa vän? → Hund
+* djuc-0234 [Hundliv] Hur många gånger om året löper de flesta tikar? → Två
+* djuc-0235 [Hundliv] Vid ungefär vilken ålder kan hundvalpar klara sig utan tikens mjölk? → Sex veckor
+* djuc-0003 [Hundnamn] Vilken hundras är uppkallad efter en skatteindrivare och hundfångare i Thüringen? → Dobermann
+* djuc-0004 [Hundnamn] Vilken hundras avlades fram för att likna lejonet i en tysk stads stadsvapen? → Leonberger
+* djuc-0013 [Hundnamn] Efter vad har hundrasen alaskan malamute fått sitt namn? → En inuitisk folkgrupp
+* djuc-0240 [Hundnamn] Vilken hundras har fått sitt namn efter en stad i Württemberg med en gammal boskapsmarknad? → Rottweiler
+* djuc-0006 [Hundord] Vad betyder ordet apso i hundrasnamnet lhasa apso? → Den hårige
+* djuc-0020 [Hundord] Vad betyder namnet på den kinesiska hundrasen shar pei? → Sandskinn
 djua-0001 [Hundraser] Vilken hundras skäller inte utan gör i stället ett joddlande läte? → Basenji
 djua-0002 [Hundraser] Från vilket land kommer hundrasen grand danois, trots namnet? → Tyskland
 djua-0003 [Hundraser] Vilket land är dalmatinerns officiella hemland? → Kroatien
 djua-0004 [Hundraser] I vilket land har hundrasen chow chow sitt ursprung? → Kina
 djua-0005 [Hundraser] Vilket land kommer hundrasen sankt bernhardshund från? → Schweiz
 djua-0006 [Hundraser] Vilken hundras tillhörde den trogna hunden Hachikō, som väntade vid en station i Tokyo? → Akita
+* djuc-0001 [Hundraser] I vilket land ligger halvön som har gett labradorretrievern dess namn? → Kanada
+* djuc-0012 [Hundraser] Vilken vit slädhundsras kallas ibland den leende hunden? → Samojedhund
+* djuc-0019 [Hundraser] Vilken är den minsta av de traditionella japanska spetshundraserna? → Shiba
+* djuc-0202 [Hundraser] Vilken stor hundras är känd för sin instinkt att rädda människor och djur ur vattnet? → Newfoundlandshund
 nat-0010 [Hundraser] Från vilket land kommer hundrasen chihuahua? → Mexiko
 nat-0052 [Hundraser] Vilken svensk hundras används främst vid älgjakt? → Jämthund
+* djuc-0162 [Hundsport] Vad kallas hundsporten där hunden ska ta sig genom en hinderbana på tid? → Agility
 djua-0109 [Hundvärlden] Vilken hundras är den snabbaste? → Greyhound
 djua-0210 [Hundvärlden] Vilken hundras kommer från gränsområdet mellan England och Skottland och används till fårvallning? → Border collie
+* djuc-0027 [Hundvärlden] I vilket land har den internationella kennelfederationen FCI sitt säte? → Belgien
+* djuc-0028 [Hundvärlden] I vilket land arrangeras den stora hundutställningen Crufts? → England
+* djuc-0029 [Hundvärlden] Vilket år grundades Svenska Kennelklubben? → 1889
+* djuc-0182 [Hundvärlden] Vilket sötningsmedel, även kallat björksocker, är starkt giftigt för hundar? → Xylitol
+* djuc-0183 [Hundvärlden] Vad kallas en hund som korsats med fler än en känd ras? → Blandrashund
+* djuc-0184 [Hundvärlden] Vad kallas dokumentet som visar en registrerad rashunds ursprung? → Stamtavla
 djua-0013 [Husdjur] I vilken bergskedja härstammar marsvinet från? → Anderna
 djua-0014 [Husdjur] I vilket land fann man den kull som nästan alla tama guldhamstrar härstammar från? → Syrien
 djua-0015 [Husdjur] Var hör undulaten ursprungligen hemma? → Australien
 djua-0016 [Husdjur] Vilken burfågel användes länge i brittiska kolgruvor för att varna för farlig gas? → Kanariefågel
 djua-0027 [Husdjur] Från vilket land anses den europeiska kaninen härstamma? → Spanien
 djua-0197 [Husdjur] Vilket vilt djur är fretten den domesticerade formen av? → Iller
+* djuc-0190 [Husdjur genom tiderna] Vad kallas hållandet av honungsbin för att få honung och vax? → Biodling
+* djuc-0191 [Husdjur genom tiderna] Vilka blad lever silkesfjärilens larv, silkesmasken, enbart på? → Mullbärsblad
+* djud-0197 [Husmaskar] Vad bygger många nattsländelarver åt sig och släpar med sig på bottnen? → Ett fodral
+* djud-0006 [Härmare] Vad kallas mimikry där en ofarlig art härmar utseendet hos en giftig eller farlig art? → Bates mimikry
 djua-0023 [Hästar] Ungefär hur länge varar en hästs dräktighet? → 11 månader
 djua-0104 [Hästar] Vad kallas en kastrerad hingst? → Valack
 djua-0106 [Hästar] Hur många tår har hästdjur på varje fot? → En
 djua-0173 [Hästar] Vilken hästras är mest känd från Spanska ridskolan i Wien? → Lipizzaner
 djua-0174 [Hästar] Utanför vilket land ligger öarna som shetlandsponnyn kommer från? → Skottland
 djua-0215 [Hästar] Vilken hästras räknas som världens snabbaste? → Engelskt fullblod
+* djuc-0066 [Hästar] Från vilket land kommer världens minsta hästras, falabella? → Argentina
+* djuc-0078 [Hästar] Vilka är hästens tre grundgångarter? → Skritt, trav och galopp
+* djuc-0079 [Hästar] Vad kallas hästar som är framavlade för tunga och långsamma arbetsuppgifter? → Kallblod
+* djuc-0219 [Hästar] Vilken indisk hästras känns igen på sina inåtböjda så kallade tulpanöron? → Marwarihäst
+* djuc-0245 [Hästar] I vilket nuvarande land ligger Lipica, som har gett lipizzanern dess namn? → Slovenien
 nat-0094 [Hästar] Vilken häst kallas också mongolisk vildhäst? → Przewalskis häst
+* djuc-0074 [Hästfolk] Vad kallas den som har till yrke att sko hästar? → Hovslagare
+* djuc-0072 [Hästfärger] Vad kallas en rödbrun häst med man och svans i samma eller ljusare nyans? → Fux
+* djuc-0073 [Hästfärger] Vad kallas hästteckningen med stora vita och färgade fält över hela kroppen? → Skäck
+* djuc-0075 [Hästkorsningar] Vad kallas korsningen mellan en hästhingst och ett åsnesto? → Mulåsna
+* djuc-0077 [Hästkorsningar] Vad kallas en korsning mellan zebra och häst eller åsna? → Zebroid
 djua-0226 [Hästkunskap] Vilket husdjur sover ofta stående för att snabbt kunna fly undan rovdjur? → Häst
 djua-0247 [Hästkunskap] Vilken är hästens snabbaste gångart? → Galopp
+* djuc-0058 [Hästkunskap] Vilken engelsk kallblodsras räknas som världens största hästras? → Shirehäst
+* djuc-0061 [Hästkunskap] Vilket land har gett namn åt hästrasen lusitano genom sitt gamla namn? → Portugal
+* djuc-0068 [Hästkunskap] Vilken färg får camarguehästarna i Rhônedeltat när de blir äldre? → Vita
+* djuc-0220 [Hästkunskap] Från vilket land kommer den stora kallblodsrasen clydesdale? → Skottland
+* djuc-0208 [Hästliv] Ungefär hur långa är hästens sömnperioder när inget stör den? → Runt 15 minuter
+* djuc-0249 [Hästliv] Vid ungefär vilken ålder bör de flesta hästar ridas in? → 2–3 år
+* djuc-0064 [Hästord] Från vilket språk kommer ordet mustang? → Spanska
+* djuc-0057 [Hästraser] Vilken färg har en renrasig frieserhäst alltid? → Svart
+* djuc-0060 [Hästraser] Vilken hästras från Sydtyrolen är alltid fux med ljus man och svans? → Haflinger
+* djuc-0063 [Hästraser] Vilket urfolk avlade fram den prickiga hästrasen appaloosa? → Nez Perce
+* djuc-0081 [Hästraser] Från hur många orientaliska stamhingstar räknas det engelska fullblodet främst härstamma? → Tre
+* djuc-0244 [Hästraser] Från vilket land kommer orlovtravaren? → Ryssland
+* djuc-0069 [Hästutrustning] Vad är det hästskor främst ska skydda? → Hovarna
+* djuc-0080 [Hästutrustning] Vad kallas remtyget och bettet som används för att styra en häst? → Betsel
+* djuc-0186 [Hästvärlden] Vad kallas en anläggning för hästavel? → Stuteri
 djub-0141 [Hårda huvuden] Vilken dinosaurie hade en skalle av mycket tjockt ben? → Pachycephalosaurus
 djub-0056 [Håriga spindlar] Vad kan många fågelspindlar slunga iväg mot en angripare? → Brännhår
 djub-0041 [Högljutt] Vilket litet kräftdjur kan med sin förstorade klo skapa en smäll på upp till 218 decibel? → Pistolräka
+* djud-0019 [Högsta ljudet] Vilket djur kan ge ifrån sig klickljud på över 230 decibel, det starkaste ljud något djur skapar? → Kaskelot
+* djud-0001 [Höjdrekord] Vilken fågel kolliderade 1973 med ett trafikflygplan på 11 277 meters höjd över Elfenbenskusten? → Fläckgam
+* djuc-0115 [Hönsfåglar] Vilken liten hönsfågel är, till skillnad från de flesta hönsfåglar, en flyttfågel? → Vaktel
 djua-0225 [Hönsgården] Vad kallas utväxten ovanpå huvudet som kännetecknar de flesta tuppar? → Kam
+* djuc-0107 [Hönsraser] Efter vilken italiensk stad har hönsrasen leghorn fått sitt namn? → Livorno
+* djuc-0108 [Hönsraser] Vilken tung hönsras är uppkallad efter en amerikansk delstat och sin mörkröda färg? → Rhode Island red
+* djuc-0109 [Hönsraser] Från vilken hönsras framavlades australorp i Australien? → Orpington
 djub-0010 [I akvariet] I vilket land domesticerades guldfisken först? → Kina
 djub-0012 [I akvariet] Vad bygger hanen hos den siamesiska kampfisken i vattenytan inför leken? → En matta av skum
 djub-0020 [I akvariet] Hur får guppyn sina ungar? → Den föder levande ungar
@@ -309,57 +521,87 @@ djub-0202 [I bikupan] Vilket kittliknande ämne gör bin av kåda för att täta
 djub-0241 [I bikupan] Vad gör honungsbin av blommornas nektar? → Honung
 djub-0242 [I bikupan] Vad kallas den enda fullmogna honan som lägger ägg i ett bisamhälle? → Drottning
 nat-0083 [I bikupan] Vad kallas hanarna hos bin? → Drönare
+* djud-0154 [I bläckmolnet] Vad sprutar många bläckfiskar ut när de blir hotade? → Bläck
+* djud-0134 [I dammen] Hur simmar insekten ryggsimmare? → Med buken uppåt
 djua-0121 [I fågelboken] Var i världen lever tukanerna? → Syd- och Centralamerika
 djua-0158 [I fågelboken] Vad kallas utvidgningen av matstrupen där fåglar kan lagra föda? → Kräva
 djua-0199 [I fågelboken] Vilket av dessa djur är en fågel? → Pingvin
+* djuc-0104 [I grisstian] Vad kallas en hona hos svin? → Sugga
+* djuc-0105 [I grisstian] Vad kallas grisens ungar? → Kultingar
+* djuc-0168 [I grisstian] Varför vältrar sig grisar gärna i lera när det är varmt? → För att svalka sig
+* djuc-0187 [I grisstian] Vad kallas en ung sugga som fött ungar högst en gång? → Gylta
 djub-0125 [I grottans mörker] I vilket land lever den blinda grottsalamandern olm framför allt? → Slovenien
 djub-0201 [I grönsakslandet] Vad kallas kålfjärilens larv? → Kålmask
 nat-0076 [I havet] Hos vilket havsdjur är det hanen som bär äggen i en ficka på magen? → Sjöhäst
 nat-0077 [I havet] Hur många hjärtan har en bläckfisk? → Tre
 nat-0079 [I havet] Vilken är den största arten i delfinfamiljen? → Späckhuggare
+* djuc-0117 [I hönsgården] Vad kallas rangordningen i en flock, som först beskrevs hos höns? → Hackordning
+* djuc-0118 [I hönsgården] Ungefär hur länge ruvar en höna innan äggen kläcks? → Tre veckor
+* djuc-0119 [I hönsgården] Vad kallas hönans unge? → Kyckling
+* djuc-0120 [I hönsgården] Vad kallas de hängande hudflikarna under tuppens haka? → Slör
+* djuc-0241 [I hönsgården] Vad kallas kycklingar som föds upp för köttets skull? → Slaktkycklingar
 djub-0090 [I labbet] Vilken liten fluga är en av de mest använda modellorganismerna inom biologin? → Bananfluga
 djua-0224 [I ladugården] Vad kallas grisens nos? → Tryne
 nat-0073 [I regnskogen] Vilket trädlevande däggdjur är känt för att röra sig mycket långsamt? → Sengångare
 djub-0247 [I sidled] Vilket havsdjur är känt för att gå i sidled? → Krabba
 djua-0236 [I stallet] Vid vilken mankhöjd går gränsen mellan ponny och stor häst i tävlingssammanhang? → 148 cm
+* djuc-0059 [I stallet] Från vilket land kommer den tunga hästrasen percheron? → Frankrike
+* djuc-0062 [I stallet] Från vilket land kommer hästrasen achaltekeer, känd för pälsens metalliska glans? → Turkmenistan
+* djuc-0071 [I stallet] Vilket folk avlade fram det arabiska fullblodet? → Beduinerna
+* djuc-0228 [I stallet] Från vilket land kommer hästrasen andalusier? → Spanien
 djua-0229 [I trädgården] Vilket djur lever i underjordiska gångar och lämnar jordhögar efter sig? → Mullvad
 djua-0235 [I trädgården] Vad livnär sig igelkotten huvudsakligen på? → Insekter
 nat-0034 [I trädgården] Vad hette mördarsnigeln tidigare på svenska? → Spansk skogssnigel
 nat-0069 [I öknen] Hur många pucklar har en dromedar? → En
+* djud-0135 [Ide i tropikerna] På vilken tropisk ö lever tjocksvansmakin, som går i ide i sju månader om året? → Madagaskar
 djua-0091 [Igelkottar] Ungefär hur många taggar har en fullvuxen igelkott? → 5 000
+* djud-0089 [Insekternas förvandling] Vad kallas insektsutvecklingen där larven omvandlas till vuxen insekt under ett särskilt vilostadium? → Fullständig metamorfos
 djub-0048 [Insektskroppen] På vilken kroppsdel sitter en fullbildad insekts ben? → Mellankroppen
 djub-0203 [Insektskroppen] Vad kallas kroppsvätskan hos insekter och andra leddjur med öppet blodomlopp? → Hemolymfa
 djub-0204 [Insektskroppen] Vad kallas insekternas sammansatta ögon som består av många små linser? → Fasettögon
 djub-0205 [Insektskroppen] Vad kallas de förgrenade luftrör som insekter andas med? → Trakéer
 djub-0200 [Insektsord] Vad kallas en fullbildad, vuxen insekt? → Imago
 djub-0209 [Insektsordningar] Till vilken insektsordning hör honungsbiet? → Steklar
+* djud-0229 [Inspunnen] Vad spinner många insektslarver runt sig innan de blir puppor? → En kokong
 djub-0154 [Inte en dinosaurie] Vad var den segelryggade Dimetrodon, som ofta misstas för en dinosaurie? → Ett däggdjurslikt kräldjur
 djub-0030 [Inte en manet] Vilket manetliknande havsdjur är egentligen en koloni av många sammanlänkade individer? → Portugisisk örlogsman
 djub-0055 [Inte spindlar] Vilka åttabenta spindeldjur kan varken producera gift eller silke? → Lockespindlar
 djua-0126 [Invandrade arter] Vilken fågel släpptes 1890 ut i Central Park i New York av en Shakespearebeundrare? → Stare
 djua-0127 [Invandrade arter] Vilken liten fågel har människan spridit till Amerika, Afrika och Australien, så att den blivit en av världens mest spridda? → Gråsparv
 djub-0120 [Invasiva arter] Varför infördes agapaddan till Australien 1935? → För att bekämpa skadedjur i sockerrörsodlingar
+* djud-0073 [Isfiskarnas blod] Vad saknar isfiskarna vid Antarktis i sitt blod? → Röda blodkroppar
 dju-0129 [Isländsk natur] Vilket var det enda inhemska landdäggdjuret på Island när människorna kom dit? → Fjällräv
 dju-0130 [Isländsk natur] Vilket hjortdjur planterades in på Island i slutet av 1700-talet? → Ren
+* djud-0121 [Isolerande päls] Vad är speciellt med isbjörnens pälshår? → De är ihåliga
 djub-0158 [Istidens djur] Vilket nu levande djur påminde den utdöda jätten Glyptodon om? → Bältdjur
 djub-0159 [Istidens djur] Vilket slags djur var den sex meter långa Megatherium i Sydamerika? → Jättesengångare
+* djuc-0172 [Jakt] Vad kallas jakt med tämjda och tränade rovfåglar? → Falkenering
+* djud-0212 [Jakt i mörker] Vilket sinne räcker för att tornugglan ska kunna jaga när det är helt mörkt? → Hörseln
+* djuc-0217 [Jakthundar] Vad kännetecknar en stående fågelhund? → Den står stilla för fågeln
+* djuc-0218 [Jakthundar] Vad har apporterande hundar avlats fram för att göra? → Hämta dödat och skadskjutet vilt
 djub-0011 [Japanska dammar] Vilken fisk är de färgglada koi-fiskarna i japanska dammar en variant av? → Karp
 djub-0149 [Jordens historia] Vilka tre perioder omfattar mesozoikum, dinosauriernas tid? → Trias, jura och krita
+* djud-0101 [Jägare och byte] Vad kallas det inom ekologin när en organism dödar och äter en bytesorganism? → Predation
 djub-0082 [Jättebaggar] Vilka afrikanska skalbaggar hör till de största insekterna räknat i storlek, volym och vikt? → Goliatbaggar
 djub-0083 [Jättebaggar] Vad får herkulesbaggens skal att skifta mellan grönt och svart? → Luftfuktigheten
 djub-0067 [Jättefjärilar] Vilken sydostasiatisk fjäril är en av världens största med en vingbredd på omkring 25 centimeter? → Atlasspinnare
 djub-0167 [Jätteinsekter] Vilka nu levande insekter liknade och var släkt med jätteinsekten Meganeura från karbon? → Trollsländor
 djub-0168 [Jätteinsekter] Vilket slags djur var den jättelika Arthropleura från karbon? → Mångfoting
+* djud-0175 [Jättens lilla unge] Ungefär hur mycket väger en nyfödd jättepanda? → 100–160 gram
 djub-0157 [Jätteormen] I vilket land hittades fossil av jätteormen Titanoboa? → Colombia
 djub-0017 [Kalla vatten] Vilken fisk är världens nordligaste sötvattensfisk? → Fjällröding
 djub-0225 [Kambrium] Vilket köttätande leddjur på upp till 60 cm var det största djuret under kambrium? → Anomalocaris
 djua-0176 [Kameldjur] Från vilket vilt kameldjur härstammar laman? → Guanaco
 djua-0177 [Kameldjur] Vad är laman mest känd för att göra när den känner sig hotad? → Spottar
+* djuc-0099 [Kameldjur] Vilket vilt kameldjur är anfader till den tama alpackan? → Vikunja
+* djuc-0169 [Kameldjur] Hur många pucklar har den baktriska kamelen? → Två
+* djuc-0199 [Kameldjur] Vilket var det enda djur i Sydamerika som domesticerades som lastdjur? → Lama
 djub-0111 [Kameleonter] Vad är speciellt med kameleontens ögon? → De rör sig oberoende av varandra
 djub-0112 [Kameleonter] Var finns nästan hälften av världens kameleontarter? → Madagaskar
 djub-0257 [Kameleonter] Hur långt kan en kameleont skjuta ut sin tunga? → Lika långt som sin kroppslängd
 djub-0140 [Kammar och horn] Vad hade Parasaurolophus på huvudet? → En lång rörformad kam
 djub-0078 [Kamouflage] Hur förökar sig många arter av vandrande pinnar som nästan bara består av honor? → Jungfrufödsel
+* djud-0009 [Kamouflage] Vad kallas kamouflaget när ett djurs undersida är ljusare än ovansidan? → Motskuggning
 dju-0004 [Kattdjur] Vilket kattdjur är det enda som lever i flock? → Lejon
 dju-0005 [Kattdjur] Vilket är världens största nu levande kattdjur? → Tiger
 dju-0070 [Kattdjur] Vilket är Amerikas största kattdjur? → Jaguar
@@ -370,23 +612,54 @@ djua-0041 [Kattdjur] I vilket land bedömdes den asiatiska geparden 1996 bara fi
 djua-0042 [Kattdjur] Vilken underart har beskrivits som världens mest hotade kattdjur? → Amurleopard
 djua-0043 [Kattdjur] Vilket stort kattdjur dödar ofta sitt byte genom att bita det i skallen? → Jaguar
 nat-0014 [Kattdjur] Vilket är Europas största kattdjur? → Lodjur
+* djud-0171 [Kattens språng] Hur högt upp i ett träd kan en puma hoppa från marken? → 5,5 meter
+* djuc-0054 [Kattens vardag] Ungefär hur lång är en tamkatts genomsnittliga livslängd? → 15 år
+* djuc-0166 [Kattens vardag] Vad kallas en katt som inte är registrerad i någon kattorganisation? → Huskatt
+* djuc-0231 [Kattens vardag] Vad brukar kattungar göra med tassarna medan de diar? → Trampa
+* djuc-0233 [Kattens vardag] Hur ställer en nyfiken katt oftast sina morrhår? → Framåt
 djua-0020 [Katter] Från vilken vildkatt härstammar tamkatten? → Falbkatt
 djua-0021 [Katter] Ungefär hur länge är en katt dräktig i genomsnitt? → 65 dygn
 djua-0213 [Katter] Vad gör katten när den avger ett kurrande läte, ofta för att den trivs? → Spinner
+* djuc-0039 [Katter] Vilken kattras är känd för sina framåtvikta öron? → Scottish fold
+* djuc-0043 [Katter] Vilken kattras är känd för sina mycket korta ben? → Munchkin
+* djuc-0047 [Katter] Vilken långhårig kattras är känd för sin korta, trubbiga nos? → Perser
+* djuc-0051 [Katter] Vilken färg har tassarna hos kattrasen helig birma? → Vita
 djua-0044 [Kattfamiljen] Vilket kattdjur är en svart panter i själva verket? → Leopard
 djua-0047 [Kattfamiljen] Vilket hotat kattdjur är endemiskt för Iberiska halvön? → Panterlo
 djua-0187 [Kattfamiljen] Vilket djur har i många kulturer ställningen som "djurens kung"? → Lejon
+* djuc-0056 [Kattgenetik] Varför är sköldpaddsfärgade katter nästan alltid honor? → Färgen kräver två X-kromosomer
+* djuc-0052 [Katthistoria] På vilken ö hittades 2004 en cirka 9 500 år gammal kattgrav, den äldsta kända? → Cypern
 djua-0045 [Kattkunskap] Vilket kattdjur i Afrika och Asien har långa pälstofsar på öronen som sitt främsta kännetecken? → Ökenlo
 djua-0154 [Kattkunskap] Var finns tigerns randmönster förutom i pälsen? → I huden
 djua-0241 [Kattkunskap] I vilken världsdel lever tigern vilt? → Asien
+* djuc-0040 [Kattkunskap] Vilken kattras från östra Turkiet sägs vara orädd för vatten och gärna simma? → Turkisk van
+* djuc-0044 [Kattkunskap] Vilken kattras har utvecklats ur långhåriga ungar som föddes i abessinieraveln? → Somali
+* djuc-0048 [Kattkunskap] Vilken kattras är känd för att bli alldeles slapp i kroppen när man lyfter upp den? → Ragdoll
+* djuc-0223 [Kattkunskap] Vilken färg förknippas oftast med kattrasen turkisk angora? → Vit
+* djuc-0053 [Kattliv] Ungefär hur många gånger bättre än en människa ser en katt i mörker? → Sex gånger
+* djuc-0055 [Kattliv] Ungefär hur stor andel av tamkatterna reagerar inte alls på kattmynta? → En tredjedel
+* djuc-0167 [Kattliv] Hur många ungar brukar det oftast vara i en kattkull? → 2–5
+* djuc-0232 [Kattliv] Vad betyder det oftast när en katts svans piskar häftigt fram och tillbaka? → Den är arg eller spänd
+* djuc-0250 [Kattliv] Hur många kattår motsvarar ett människoår enligt en gammal tumregel? → 7
 djua-0017 [Kattraser] Vilket land har kattrasen siames fått sitt namn efter? → Thailand
 djua-0018 [Kattraser] Vilken kattras är Nordamerikas enda inhemska långhåriga tamkattsras? → Maine coon
 djua-0019 [Kattraser] I vilket land började den nästan hårlösa kattrasen sphynx födas upp på 1960-talet? → Kanada
 djua-0189 [Kattraser] Vilken brittisk kattras saknar oftast svans? → Manx
+* djuc-0038 [Kattraser] Vilket vilt kattdjur korsades med tamkatt för att skapa kattrasen savannah? → Serval
+* djuc-0042 [Kattraser] Vilken silvergrå kattras härstammar från Thailand sedan 1300-talet? → Korat
+* djuc-0046 [Kattraser] Vilka munkar sägs ha fött upp den blågrå kattrasen chartreux i sina franska kloster? → Kartusianska munkar
+* djuc-0050 [Kattraser] Vad kännetecknar pälsen hos kattrasen cornish rex? → Den är lockig
+* djud-0055 [Kemiskt försvar] Vilken skalbagge försvarar sig genom att spruta en het vätska mot fienden? → Bombarderbagge
 djub-0211 [Kobror] Vad gör en kobra när den blir skrämd eller uppretad? → Breder ut halsen till en sköld
-djub-0212 [Kobror] Vad spänner kobran ut när den bildar sin halssköld? → Förlängda revben
+djub-0212 [Kobror] Vad är det som kobran spänner ut för att se större och farligare ut? → Förlängda revben
 djua-0119 [Kolibrier] Vilken sydamerikansk kolibri har längst näbb av alla fåglar i förhållande till kroppen? → Svärdnäbb
 djua-0120 [Kolibrier] I vilken världsdel finns kolibrier vilt? → Amerika
+* djud-0125 [Konsten att likna] Vad kallas det när obesläktade arter oberoende av varandra utvecklar liknande egenskaper? → Konvergent evolution
+* djuc-0084 [Kor och tjurar] Från vilket land kommer den långhåriga nötkreatursrasen highland cattle? → Skottland
+* djuc-0086 [Kor och tjurar] Vilken färg har pälsen hos den franska köttrasen charolais? → Vit eller crèmefärgad
+* djuc-0088 [Kor och tjurar] Vilken sydasiatisk nötboskap är känd för att vara mycket värmetålig? → Zebu
+* djuc-0090 [Kor och tjurar] Vilken liten, ljusbrun mjölkkoras från en kanalö ger mjölk med mycket hög fetthalt? → Jerseyko
+* djuc-0095 [Kor och tjurar] Vad kallas det när en ko föder en kalv? → Kalvning
 djub-0032 [Korallrev] Vilket är världens största system av korallrev? → Stora barriärrevet
 djub-0039 [Korallrev] Vilka musslor på korallrev kan bli över 1,2 meter långa och väga över 200 kilo? → Jättemusslor
 djub-0180 [Korallrev] Vad händer när koraller drabbas av korallblekning? → De förlorar sina symbiotiska alger
@@ -394,14 +667,21 @@ djub-0263 [Korallrev] Av vilket ämne bygger många koralldjur sitt gemensamma s
 djub-0046 [Korallrevets fiskar] Vad kan den största hanen hos clownfiskar göra om den dominanta honan dör? → Byta kön
 djub-0177 [Korallrevets fiskar] Vad täcker papegojfiskar sig med på natten som skydd mot rovdjur? → Ett lager slem
 djub-0178 [Korallrevets fiskar] Varför har kirurgfiskarna fått sitt namn? → En skalpellik tagg vid stjärtfenan
+* djud-0218 [Korslagd näbb] Vad är korsnäbbarnas korslagda näbb särskilt bra till? → Att plocka frön ur kottar
 djua-0007 [Korsningar] Vad kallas korsningen mellan en åsnehingst och ett häststo? → Mula
 djua-0155 [Korsningar] Vad kallas korsningen mellan en lejonhane och en tigerhona? → Liger
 djub-0069 [Kort liv] Vilka insekter har så förkrympta mundelar att de inte äter alls som vuxna? → Dagsländor
+* djud-0078 [Krabbspråk] Vilka krabbor har fått sitt namn av att hanarna viftar med en jätteklo för att locka honor? → Vinkarkrabbor
+* djud-0002 [Krabbvandring] På vilken ö i Indiska oceanen vandrar miljontals röda landkrabbor varje år från skogen till havet? → Julön
+* djud-0026 [Krigsduvor] Vilken fransk utmärkelse fick brevduvan Cher Ami för sina insatser under första världskriget? → Croix de Guerre
+* djud-0142 [Krokfingrad] Vad använder fingerdjuret på Madagaskar sitt tunna långfinger till? → Att fiska ut larver ur träd
 djub-0099 [Krokodildjur] Vilket krokodildjur med mycket smal nos lever främst i floden Ganges? → Gavial
 djub-0100 [Krokodildjur] Hur skiljer sig alligatorernas huvud från krokodilernas? → Bredare och kortare
 djub-0101 [Krokodildjur] I vilket asiatiskt land lever en av världens bara två alligatorarter? → Kina
 djub-0232 [Krokodiler] I vilken världsdel lever nilkrokodilen? → Afrika
+* djud-0082 [Krokodilmamma] Hur bär krokodilhonan sina nykläckta ungar till vattnet? → I munnen
 djub-0240 [Kroppsvärme] Vad kallas djur som ormar och ödlor, vars kroppstemperatur följer omgivningens? → Växelvarma
+* djud-0096 [Kräftpesten] Från vilket land kom kräftpesten första gången till Sverige? → Finland
 dju-0024 [Kräldjur] Vilka ödlor kan tack vare sina speciella fötter klättra på lodräta glasrutor? → Geckoödlor
 dju-0025 [Kräldjur] I vilket land lever de ödlelika bryggödlorna vilt? → Nya Zeeland
 nat-0008 [Kräldjur] Vilket ödleliknande djur är känt för att kunna byta färg? → Kameleont
@@ -410,39 +690,76 @@ nat-0032 [Kräldjur] Vilken orm känns igen på gula eller vita fläckar i nacke
 nat-0088 [Kräldjur] Vilken är världens största nu levande ödla? → Komodovaran
 nat-0100 [Kräldjur] Vilket är världens tyngsta kräldjur? → Saltvattenskrokodil
 djua-0124 [Kråkfåglar] Vilken fågel är troligen den tyngsta av alla tättingar? → Korp
+* djud-0109 [Kungen jagar] Ungefär hur stor andel av lejonens jaktförsök lyckas? → Vart femte
+* djuc-0171 [Kungliga hästar] Vad hette Karl XII:s häst? → Brandklipparen
+* djud-0166 [Kungligt ljud] Hur låter ett lejon när det hörs över långa avstånd? → Det ryter
+* djud-0176 [Kvinnostyre] Vilken människoapa lever i grupper där honorna har störst inflytande? → Bonobo
+* djud-0118 [Kvällsbestyr] Vad bygger orangutangen åt sig före natten? → En sovplats av grenar och blad
 djua-0172 [Kända djur] Vad hette Alexander den stores häst? → Bukefalos
 djua-0178 [Kända djur] Vilket djur var Koko, som enligt sin tränare förstod över 1 000 tecken i amerikanskt teckenspråk? → Gorilla
 djua-0179 [Kända djur] På vilken djurpark föddes den världsberömda isbjörnsungen Knut 2006? → Berlins zoo
 djua-0180 [Kända djur] Från vilket språk kommer namnet på den berömda elefanten Jumbo? → Swahili
 djua-0211 [Kända djur] Vilken hundras blev känd som drottning Elizabeth II:s favorithund? → Welsh corgi
+* djuc-0023 [Kända hundar] Vad hette den berömda räddningshunden av rasen sankt bernhardshund som levde 1800–1814? → Barry
+* djuc-0024 [Kända hundar] Till vilken stad i Alaska kördes livsviktigt serum med hundspann i januari 1925? → Nome
+* djuc-0025 [Kända hundar] I vilket land hittades valpen Rin Tin Tin i en sönderbombad kennel 1918? → Frankrike
+* djuc-0227 [Kända hundar] I vilken stad sägs hunden Greyfriars Bobby ha vakat vid sin husses grav i 14 år? → Edinburgh
+* djuc-0237 [Kända hundar] I vilket krig tjänstgjorde hunden Sergeant Stubby med ett amerikanskt regemente? → Första världskriget
+* djuc-0082 [Kända hästar] Vilken fältherre red hästen Copenhagen under Napoleonkrigen? → Hertigen av Wellington
+* djuc-0236 [Kända katter] I vilket land blev katten Tama stationsföreståndare på en järnvägsstation? → Japan
+* djud-0146 [Köldtålig räv] Ned till ungefär hur många minusgrader klarar fjällräven? → 70
 djua-0250 [Landskapsdjur] Vilket djur röstades fram som landskapsdjur i både Dalarna och Härjedalen? → Björn
+* djuc-0145 [Landskapsdjur] Vilken fisk röstades fram som landskapsdjur i både Ångermanland och Halland? → Lax
 djub-0188 [Landskapsfiskar] Vilken fisk är Bohusläns landskapsfisk? → Makrill
+* djuc-0189 [Lantbruk] Vad kallas tillfället på våren då mjölkkorna släpps ut på bete efter vintern? → Kosläpp
 djua-0196 [Lantbruksdjur] Från vilken vild gås härstammar de europeiska tamgässen? → Grågås
+* djuc-0091 [Lantbruksord] Vad betyder det att en ko är kullig? → Den saknar horn
 djub-0024 [Latinska namn] Vad betyder bläckfiskarnas vetenskapliga namn Cephalopoda? → Huvudfoting
 djub-0019 [Laxens liv] Vad kallas unga laxar som bleknar till silverfärg och vandrar ut i havet? → Smolt
 djub-0016 [Laxfiskar] Var finns regnbågens ursprungliga utbredningsområde? → Norra Stilla havet
+* djud-0195 [Lekdräkt] Vad utvecklar hanen hos den större vattensalamandern under lekperioden? → En ryggkam
 dju-0056 [Levande fossil] Vilken fisk, ofta kallad levande fossil, hittades vid Sydafrikas kust 1938? → Tofsstjärtfisk
 djub-0040 [Levande fossil] Vilka havslevande leddjur med blått blod är avlägset släkt med spindlar? → Dolksvansar
 djub-0228 [Levande fossil] Vad kallas arter som dolksvansar, som knappt har förändrats på hundratals miljoner år? → Levande fossil
 djub-0043 [Levande ljus] Vad kallas det när levande organismer själva alstrar ljus? → Bioluminiscens
+* djud-0225 [Levande mjölkkor] Vad får bladlössen i gengäld när myrorna äter deras honungsdagg? → Skydd mot fiender
+* djud-0035 [Linnés misstag] Var trodde Carl von Linné att svalorna tillbringade vintern? → Nergrävda i sjöbottnar
+* djud-0157 [Livet uppochned] Hur bor sengångaren oftast i trädet? → Hängande upp och ned
 djub-0165 [Livets explosion] För ungefär hur länge sedan inträffade den kambriska explosionen av komplext djurliv? → Cirka 540 miljoner år sedan
+* djud-0124 [Livslång kärlek] Hur länge håller albatrosser normalt ihop med sin partner? → Hela livet
+* djud-0245 [Luft med på dyket] Var bär skalbaggen gulbrämad dykare sitt luftförråd under vattnet? → Under täckvingarna
 djub-0264 [Luftandare] Vad kallas organet vid gälarna som låter vissa akvariefiskar andas luft från ytan? → Labyrintorganet
+* djud-0207 [Luftens rekord] Hur långt kan flygfiskar glida genom luften? → Lite över 100 meter
 djub-0007 [Lurig jägare] Vilken fisk lockar till sig byten med ett fiskespöliknande utskott ovanför ögonen? → Marulk
 djub-0081 [Lysande djur] Vad för slags djur är en lysmask? → Skalbagge
+* djud-0070 [Lysande jägare] Vad äter lysmaskar i huvudsak? → Sniglar
+* djud-0247 [Lyssna noga] Vad har sjölejon som många andra sälar saknar? → Yttre öron
 djub-0021 [Lyxig rom] Från vilken fiskfamilj kommer rommen i äkta kaviar? → Störar
+* djud-0114 [Lämmelår] Ungefär hur ofta når fjällämmelns bestånd en topp? → Vart 3–5 år
+* djud-0052 [Lånat gift] Varifrån får monarkfjärilen det gift som gör den osmaklig för fåglar? → Från växter som larven äter
 djub-0077 [Lång väntan] Hur lång tid kan utvecklingen till vuxen insekt som längst ta hos vissa cikador? → 17 år
-djub-0134 [Långhalsar] Ungefär hur lång kunde den växtätande dinosaurien Diplodocus bli? → Upp till 30 meter
+* djud-0172 [Långa skutt] Hur kan springbocken skaka av sig ett rovdjur som jagar den? → Med 15 meter långa skutt
+djub-0134 [Långhalsar] Ungefär hur lång kunde dinosaurien Diplodocus bli? → Upp till 30 meter
 djub-0227 [Långhalsar] Vilken dinosaurie var länge den största kända, innan bland annat Argentinosaurus hittades? → Brachiosaurus
+* djud-0081 [Långhoppare] Hur långt har en grå jättekänguru uppmätts hoppa i ett enda hopp? → Över 13,5 meter
 djub-0037 [Långt liv] Vilken mussla från Nordatlanten har hittats i exemplar som var över 400 år gamla? → Islandsmussla
 djua-0141 [Madagaskar] Vilket kattliknande rovdjur är det största på Madagaskar? → Fossa
+* djud-0165 [Majoriteten] Vad saknar de allra flesta djurarter på jorden? → Ryggrad
 djub-0028 [Maneter] Vilka nässeldjur, däribland havsgeting och irukandji, räknas till världens giftigaste djur? → Kubmaneter
 djub-0029 [Maneter] Hur många ögon har en kubmanet sammanlagt? → 24
 djub-0196 [Maneter] Vad kallas manetens fastsittande utvecklingsstadium? → Polyp
+* djud-0192 [Maskbete] Vad liknar utväxten i alligatorsköldpaddans mun, som kan locka till sig fiskar? → En mask
 djub-0164 [Massutdöenden] Vilket är det största massutdöendet i jordens historia? → Perm–trias-utdöendet
+* djuc-0207 [Mat och djur] Under vilket namn äts marsvin som mat i Anderna, till exempel i Peru? → Cuy
+* djud-0103 [Matstöld] Vad kallas det när ett djur stjäl byte från ett annat djur som har fångat det? → Kleptoparasitism
+* djud-0132 [Minst i familjen] Vilken är den minsta av alla noshörningsarter? → Sumatranoshörning
+* djud-0210 [Musik med stjärten] Vad skapar det brummande ljudet när enkelbeckasinen störtdyker? → Stjärtfjädrarna
 djub-0260 [Myggor] Vad lever stickmyggornas hanar av? → Nektar
+* djud-0199 [Myrans vapen] Hur försvarar sig den röda skogsmyran, som saknar gadd? → Den sprutar myrsyra
 djub-0207 [Myror] Vad bygger vandringsmyror sitt tillfälliga bo av? → Sina egna kroppar
 djub-0266 [Myror] Vad kallas de doftämnen som myror främst kommunicerar med? → Feromoner
 djub-0059 [Myrornas trädgård] Vad använder bladskärarmyror de insamlade bladbitarna till? → Att odla svamp som de äter
+* djud-0084 [Myrsamhället] Vilket kön har arbetarna i ett myrsamhälle? → De är honor
 djua-0133 [Myrätare] Hur långt kan jättemyrslokens tunga sträckas ut? → 60 cm
 djua-0231 [Myrätare] Vad äter jättemyrsloken? → Termiter och myror
 dju-0026 [Människoapor] Vilken människoapa är schimpansens närmaste släkting? → Bonobo
@@ -450,9 +767,13 @@ dju-0027 [Människoapor] På vilka två öar lever orangutanger vilt? → Borneo
 djua-0205 [Människoapor] Vilken djurordning tillhör människan? → Primater
 djua-0206 [Människoapor] Vilket av dessa djur är en människoapa? → Orangutang
 djub-0197 [Märkligt försvar] Vad kan sjögurkor göra när de utsätts för stark retning? → Kasta ut sina inälvor
+* djud-0232 [Märkta vingar] Var sätter man oftast ringen när en fågel ringmärks? → Runt benet
+* djud-0012 [Mästerlig förklädnad] Vilka insekter i Asien och Australien ser ut som löv och kan smälta in i växtligheten? → Vandrande blad
+* djud-0177 [Målad i ansiktet] Vilken apa har en hane med klarröd näsrygg och blåviolett bak? → Mandrill
 djub-0252 [Mångfotingar] Hur många benpar per kroppssegment har dubbelfotingar? → Två par
 djua-0203 [Mårddjur] Vad lever uttern främst av? → Fisk
 djua-0204 [Mårddjur] Vilket är världens minsta rovdäggdjur? → Dvärgvessla
+* djud-0206 [Mörk ljusshow] Vad täcker nästan hela kroppen på vampyrbläckfisken i djuphavet? → Ljusproducerande organ
 djub-0186 [Nationalfiskar] Vilken fisk är Finlands nationalfisk? → Abborre
 dju-0106 [Nationalfåglar] Vilken fågel är Finlands nationalfågel och finns på det finska 1-euromyntet? → Sångsvan
 dju-0107 [Nationalfåglar] Vilken fågel är Danmarks nationalfågel? → Knölsvan
@@ -460,7 +781,17 @@ dju-0110 [Nationalfåglar] Vilken fågel är Norges nationalfågel? → Strömst
 djua-0093 [Nationalfåglar] Vilket land har påfågeln som nationalfågel sedan 1963? → Indien
 djua-0111 [Nationalfåglar] Vilken fågel är Guatemalas nationalfågel och avbildas på landets mynt? → Praktquetzal
 djua-0169 [Nationalfåglar] Vilken fågel är Färöarnas nationalfågel? → Strandskata
+* djud-0162 [Nattens djur] När på dygnet är grävlingen mest aktiv? → På natten
+* djud-0037 [Nattflyttare] När på dygnet flyttar de flesta mindre fåglar? → På natten
+* djud-0240 [Nattlig duett] Vilken fågels välkända hoande är egentligen en duett mellan hona och hane? → Kattuggla
+* djud-0205 [Nattöppet] När sträcker de flesta korallpolyper ut sina tentakler för att fånga föda? → På natten
+* djud-0032 [Naturens kompost] Vilka fåglar ruvar inte sina ägg utan gräver ner dem i högar av ruttnande växter? → Storfotshöns
+* djud-0163 [Naturens städpatrull] Vad kallas djur som äter kadaver de inte själva har dödat? → Asätare
+* djud-0007 [Naturligt urval] Vilken nattfjäril används ofta som exempel på naturligt urval, eftersom en svart form blev vanlig i sotiga industriområden? → Björkmätare
+* djuc-0143 [Naturskydd] Vilken ornitologs bok De sista örnarna bidrog till att örnarna fridlystes i Sverige? → Bengt Berg
+* djud-0058 [Naturvårdens historia] Vilken brittisk biolog tog som Unescos generalsekreterare initiativet till naturvårdsunionen IUCN 1948? → Julian Huxley
 djub-0151 [Nedslaget] Hur stor diameter tros meteoriten som skapade Chicxulubkratern ha haft? → 10 km
+* djud-0051 [Nervgift] Vilket starkt nervgift utan känt motgift finns bland annat i blåsfiskar? → Tetrodotoxin
 djua-0140 [Nordens djur] I vilka två EU-länder förekommer flygekorren? → Finland och Estland
 djua-0162 [Nordens djur] Från vilket land kommer de vargar som spontant invandrar till Sverige och Norge? → Finland
 djua-0171 [Nordens djur] Ungefär hur många gråsälar fanns i Östersjön i början av 1980-talet, när beståndet var som minst? → 2 000–3 000
@@ -471,53 +802,84 @@ djua-0186 [Nordens fåglar] Vilken vadarfågel kommer som en av de tidigaste fly
 djua-0249 [Nordens rovdjur] Vilket av dessa djur räknas till de fyra stora rovdjuren i Skandinavien? → Järv
 djua-0165 [Nordiska hundar] Vilken fågel användes den norska lundehunden förr till att fånga? → Lunnefågel
 djua-0166 [Nordiska hundar] Hundrasen hamiltonstövare är uppkallad efter grundaren av vilken organisation? → Svenska Kennelklubben
+* djuc-0036 [Nordiska hundraser] Med vilka kom de första hundarna av rasen isländsk fårhund till Island? → Norska vikingar
+* djuc-0037 [Nordiska hundraser] Vilken dansk hundras sägs härstamma från mastiffer som kungarna Fredrik II och Kristian IV fick i gåva? → Broholmer
+* djuc-0215 [Nordiska hundraser] Vilken finsk hundras hör till de skällande fågelhundarna? → Finsk spets
 djua-0163 [Nordiska hästar] Vilka två extra gångarter är islandshästen känd för? → Tölt och passgång
 djua-0164 [Nordiska hästar] Från vilket land kommer fjordhästen? → Norge
 djua-0167 [Nordiska hästar] Vilken norsk hästras är den nordsvenska brukshästen nära släkt med? → Dölehäst
+* djuc-0067 [Nordiska hästar] Vilken hästras från Danmark är känd för sin prickiga, tigrerade färg? → Knabstrupper
+* djuc-0198 [Nordiska hästar] Vad gäller för en islandshäst som en gång har lämnat Island? → Den får aldrig återvända dit
 djub-0115 [Nordliga ödlor] Vad gör skogsödlan i större delen av sitt utbredningsområde, till skillnad från de flesta ödlor? → Föder levande ungar
+* djud-0186 [Nosgrävaren] Vad gör vildsvin när de bökar? → Gräver upp jorden med trynet
 djua-0055 [Noshörningar] Vad syftade det boerord som gett den vita noshörningen dess namn egentligen på? → Bred mule
 djua-0056 [Noshörningar] I vilken nationalpark på Java lever javanoshörningen främst? → Ujung Kulon
 djua-0242 [Noshörningar] Hur många horn har den indiska pansarnoshörningen? → Ett
 djua-0246 [Nya Zeelands fåglar] Vad har kivin kring näbben som hjälper den att hitta mat i mörker? → Morrhår
+* djuc-0133 [Nya arter i Norden] Vilket nordamerikanskt hjortdjur planterades in i Finland på 1930-talet? → Vitsvanshjort
+* djuc-0134 [Nya arter i Norden] Vilken gås planterades in i Norge första gången 1936, som jaktvilt? → Kanadagås
+* djuc-0135 [Nya arter i Norden] Vilket nordamerikanskt mårddjur fördes till Skandinavien för pälsdjursuppfödning? → Mink
+* djuc-0225 [Nya arter i Norden] Vilken asiatisk hönsfågel har introducerats i Sverige och på många håll förvildats? → Fasan
 djub-0080 [Nyckelpigor] Hur många svarta prickar har varje täckvinge hos en sjuprickig nyckelpiga? → Tre
 djub-0086 [Nyckelpigor] Vilket är det vanligaste bytet för större arter av nyckelpigor? → Bladlöss
 djub-0248 [Nyckelpigor] Vilken färg har den sjuprickiga nyckelpigans täckvingar? → Röda
+* djud-0119 [Näbb med extra sinne] Vad kan näbbdjuret uppfatta med sin näbb när det söker byten under vatten? → Elektriska fält
+* djud-0164 [Objudna gäster] Vad kallas en organism som tar sin näring från ett värddjur och skadar det? → Parasit
+* djud-0216 [Oljig överraskning] Hur försvarar sig stormfågeln mot den som kommer för nära boet? → Den sprutar illaluktande magolja
+* djuc-0010 [Om hundar] Vilken tysk ryttmästare räknas tillsammans med Arthur Meyer som schäferrasens grundare? → Max von Stephanitz
+* djuc-0018 [Om hundar] Vilken hundras från Mexiko kan helt sakna päls? → Xoloitzcuintle
+* djuc-0181 [Om hundar] Vilken liten drivande hundras från Storbritannien står nära foxhound och harrier? → Beagle
 djua-0034 [Ordets ursprung] Vad betyder det gamla svenska ordet dägga, som gett däggdjuren deras namn? → Ge di
 djub-0049 [Ordets ursprung] Vad betyder insekternas latinska namn insecta? → Uppdelat
+* djud-0190 [Orm med omsorg] Vilken orm sägs vara den enda som bygger ett bo åt sina ägg? → Kungskobra
 dju-0003 [Ormar] Vilken orm är världens tyngsta? → Grön anakonda
 dju-0044 [Ormar] Vilken australisk orm anses ha det dödligaste giftet av alla ormar? → Inlandstaipan
 djub-0093 [Ormar] Vad har ormar, i motsats till de flesta ödlor, över ögonen? → Sammanvuxna och genomskinliga ögonlock
 djub-0213 [Ormar] Hur dödar boaormar sina byten? → Kramar ihjäl sina byten
 djub-0231 [Ormar] Vilken orm varnar med ett skramlande organ längst ut på svansen? → Skallerorm
+* djuc-0157 [Ormar] I vilket av dessa länder saknas huggormen? → Irland
+* djud-0133 [Ormdödare] Vilka små, snabba rovdjur är kända för att angripa giftormar? → Manguster
+* djud-0083 [Ormens måltid] Hur äter de flesta ormar sina byten? → De sväljer dem hela
 djub-0096 [Ormrekord] Vilken orm är världens längsta? → Nätpyton
 djub-0094 [Ormskelettet] Vilket av dessa ben saknar ormar? → Bröstben
 djub-0114 [Ormungar] Vad kallas huggormens ungar? → Äspingar
+* djud-0138 [Oväntad släkting] Vilka stora djur är de små, murmeldjurslika hyraxarna släkt med? → Elefanter
+* djuc-0093 [Oxdjur] Vilket långhårigt oxdjur kallas också grymtoxe? → Jak
 djub-0249 [Paddor] Vilket groddjur känns igen på sin påtagligt vårtiga hud? → Padda
+* djud-0128 [Pandans pappa] Vilken brittisk naturvårdare färdigställde den kända pandasymbolen för WWF? → Peter Scott
 djub-0135 [Pansardinosaurier] Vilken bepansrad växtätare hade en tydligt klubbformad svans? → Ankylosaurus
 djua-0112 [Papegojor] Vilken papegojart anses vara bäst på att lära sig härma ljud? → Gråjako
 djua-0113 [Papegojor] Vilken papegoja är världens längsta, med en längd på omkring en meter? → Hyacintara
 djua-0114 [Papegojor] Vilken papegoja är den enda som kan leva i alpina områden? → Kea
+* djud-0029 [Pappa bygger] Hos vilken fisk bygger hanen ett näste av vattenväxter på botten och vaktar äggen? → Storspigg
+* djud-0187 [Paus i magen] Hos vilket hjortdjur gör fostrets utveckling en lång paus, så kallad fördröjd implantation? → Rådjur
 dju-0029 [Pingviner] Vilken pingvinart är den enda som lever norr om ekvatorn? → Galápagospingvin
 dju-0140 [Pingviner] Vilken pingvin är den enda som häckar under vintern i Antarktis? → Kejsarpingvin
 djua-0064 [Pingviner] Vilken är den näst största pingvinarten? → Kungspingvin
 djua-0065 [Pingviner] Vilken pingvin är den snabbaste simmaren och kan nå 35 kilometer i timmen? → Åsnepingvin
 djua-0086 [Pingviner] På vilket halvklot lever nästan alla pingviner? → Södra halvklotet
+* djud-0031 [Pingvinpappa] Vem ruvar kejsarpingvinens enda ägg? → Hanen
 djub-0009 [Platt och listig] Vad händer med det ena ögat hos en plattfisk under uppväxten? → Det flyttar över till samma sida som det andra
 djub-0258 [Platt och listig] På vilken sida av kroppen sitter piggvarens ögon? → Vänstra sidan
 djub-0179 [Platta jättar] Vilken är den största plattfisken i Atlanten? → Hälleflundra
 djua-0089 [Polardjur] Var på jorden lever isbjörnar vilt? → Arktis
-djua-0161 [Polardjur] Vad kallas fjällrävens ljusgrå eller stålblå färgvariant? → Blåräv
+djua-0161 [Polardjur] Vad kallas den ljusgrå eller stålblå färgvarianten hos polarräven? → Blåräv
 djua-0230 [Polardjur] Vad är isbjörnens huvudföda? → Säl
 djua-0036 [Primater] Vilken apa har lärt sig att värma sig i varma källor under vintern? → Japansk makak
 djua-0037 [Primater] På vilken ö lever näsapan, vars hanar har en stor hängande näsa? → Borneo
 djua-0233 [Primater] Vad äter gorillor huvudsakligen? → Växter
 djua-0238 [Primater] Vilka apor i Sydostasien har så långa armar att fingrarna når marken när de står upprätt? → Gibboner
+* djud-0243 [Propplösare] Vad hindrar blodigelns ämnen blodet från att göra när den har bitit sig fast? → Koagulera
 djua-0035 [Pungdjur] Vilket är det enda pungdjuret i Nordamerika? → Nordamerikansk opossum
 djua-0137 [Pungdjur] Vilket är det största nu levande pungdjuret? → Röd jättekänguru
 djua-0200 [Pungdjur] Var utvecklas pungdjurens ungar efter födseln? → I en pung på moderns mage
 djua-0207 [Pungdjur] Förutom i Australien, på vilken stor ö lever några arter av kängurudjur? → Nya Guinea
 djua-0239 [Pungdjur] Ungefär hur lång är en nyfödd unge hos röd jättekänguru? → 2,5 cm
 djub-0044 [Pärlor] Vilka djur skapar pärlor? → Musslor
+* djuc-0085 [På betet] Vilken färg har den skotska köttrasen aberdeen angus oftast? → Svart
+* djuc-0087 [På betet] Vilken boskapsras är känd för horn som kan spänna nästan två meter? → Texas longhorn
+* djuc-0089 [På betet] Vilken nötkreatursras är framavlad för högsta möjliga köttproduktion och har en extremt kraftig muskulatur? → Belgisk blå
+* djuc-0094 [På betet] Vad kallas en kalv av hankön? → Tjurkalv
 djua-0008 [På bondgården] Från vilket utdött vilddjur härstammar våra tamkor? → Uroxe
 djua-0010 [På bondgården] Från vilken vild fågel härstammar tamhönsen i första hand? → Röd djungelhöna
 djua-0011 [På bondgården] Vilket vilt djur är tamgrisen en domesticerad form av? → Vildsvin
@@ -528,33 +890,72 @@ nat-0093 [På bondgården] Vilken magavdelning hos idisslare kommer efter våm, 
 djua-0245 [På safari] Vilken färg har zebrornas hud under pälsen? → Mörk
 nat-0068 [På savannen] Hur många halskotor har en giraff? → Sju
 djub-0036 [På stranden] Vad bär eremitkräftan runt sin mjuka bakkropp som skydd? → Ett skal från en död snäcka
+* djuc-0009 [På tyska] Vad betyder det tyska ordet Schäfer, som gett schäferhunden dess namn? → Fåraherde
+* djuc-0164 [På tyska] Vilket djur betyder tyskans Dachs, som gett hundrasen tax dess namn? → Grävling
+* djud-0116 [På vakt] Vad gör ofta en av surikaterna medan resten av flocken letar mat? → Håller utkik efter fiender
 djub-0092 [På vattenytan] Vad gör att skräddarna kan gå på vattenytan? → Vattnets ytspänning
+* djuc-0008 [Rashundar] Vilken typ av hund är afghanhunden? → Vinthund
+* djuc-0017 [Rashundar] Vilket land är jack russell terrierns officiella hemland? → Australien
+* djuc-0180 [Rashundar] Från vilket land kommer hundrasen boxer? → Tyskland
+* djuc-0239 [Rashundar] Vilken av dessa hundraser är en spetshund? → Pomeranian
+* djuc-0041 [Raskatter] Vilken kattras räknas som den enda naturligt prickiga? → Egyptisk mau
+* djuc-0045 [Raskatter] Vilken svart kattras avlades fram för att likna en miniatyrpanter? → Bombay
+* djuc-0049 [Raskatter] Vad kallas abessinierkattens päls, där varje hårstrå har flera färgband? → Tickad
+* djuc-0230 [Raskatter] Vilken storvuxen rysk kattras påminner om maine coon och norsk skogkatt? → Sibirisk katt
+* djud-0106 [Rekordnäbb] Hur lång kan den australiska pelikanens näbb bli – den största i hela fågelvärlden? → En halv meter
 djua-0028 [Renskötsel] Vad kallas en kastrerad renhane? → Härk
 djua-0168 [Ringmärkning] Vilka fåglar började dansken Hans Christian Mortensen ringmärka 1899? → Starar
 djub-0133 [Rovdinosaurier] Vilken dinosaurie är den längsta kända theropoden, alltså köttätande tvåbent dinosaurie? → Spinosaurus
 djub-0144 [Rovdinosaurier] På vilken kontinent levde den enorma rovdinosaurien Giganotosaurus? → Sydamerika
+* djuc-0214 [Rovdjur] Vad kallas en grupp vargar som lever tillsammans? → Flock
 djua-0068 [Rovfåglar] Vilken kondor har störst vingspann? → Andinsk kondor
 djua-0117 [Rovfåglar] Vilken afrikansk rovfågel med långa ben stampar ofta på sina byten för att döda dem? → Sekreterarfågel
 djua-0170 [Rovfåglar] Vilken är världens största falk? → Jaktfalk
+* djuc-0147 [Rovfåglar] Vilken falk ses ofta ryttla, alltså hänga stilla i luften, över fält och hyggen? → Tornfalk
+* djuc-0148 [Rovfåglar] Vilken rovfågel lever uteslutande av fisk som den tar i vattenytan? → Fiskgjuse
+* djuc-0192 [Rovfåglar] Vilken örn har en guldbrun hjässa och nacke? → Kungsörn
 nat-0016 [Rovfåglar] Vilken är den största rovfågeln som regelbundet förekommer i Nordeuropa? → Havsörn
 nat-0058 [Rovfåglar] Vilken fågel kan komma upp i över 300 km/h när den störtdyker? → Pilgrimsfalk
+* djud-0178 [Rullad bepansring] Vilka är de enda bältdjuren som kan rulla ihop sig till ett helt klot? → Trebandade bältor
+* djud-0130 [Räddad av en hertig] I vilket land överlevde den kinesiska davidshjorten tack vare hertigen av Bedfords hjord? → England
+* djud-0091 [Räddad falk] Vilken falk räddades i Sverige med hjälp av avel och utsättning av uppfödda ungar? → Pilgrimsfalk
+* djud-0129 [Räddad i hägn] Vad räddade Przewalskis häst när den vilda populationen dog ut på 1960-talet? → Avel i djurparker
+* djud-0215 [Röda pricken] Vad gör gråtrutens ungar för att tigga mat av sina föräldrar? → Pickar på näbbens röda fläck
+* djud-0056 [Rödlistan] Före vilket år utdöda arter tar IUCN:s rödlista inte med? → 1500
 djub-0160 [Sabeltänder] Till vilken djurfamilj hörde den sabeltandade Smilodon? → Kattdjur
 djua-0248 [Safari] Vilket av dessa djur räknas till Afrikas "big five"? → Afrikansk buffel
 djub-0106 [Salt i maten] Hur gör sig havsleguanen av med överflödigt salt från födan? → Från körtlar vid nosen
+* djuc-0144 [Samiska ord] Vilket lånord från samiskan används på svenska om en renhona? → Vaja
 djua-0053 [Savannens djur] Vilken färg har giraffens upp till 45 centimeter långa tunga? → Blåsvart
 djua-0054 [Savannens djur] Vilket djur sades förr "svettas blod" på grund av ett rödaktigt sekret från huden? → Flodhäst
 djua-0057 [Savannens djur] I vilket land lever okapin vilt? → Kongo-Kinshasa
 djua-0059 [Savannens djur] Hur många arter av zebror finns det? → Tre
 djua-0142 [Savannens djur] I vilken öken lever bland annat surikaten? → Kalahariöknen
 djua-0147 [Savannens djur] Vilka djur bildar i Serengeti den största ansamlingen av stora vilda däggdjur på jorden? → Strimmiga gnuer
+* djud-0147 [Sil i munnen] Vad har bardvalar i munnen i stället för tänder? → Barder
+* djud-0173 [Simfötter] Hur länge kan den stora gnagaren kapybara hålla sig under vattnet? → Fem minuter
+* djud-0079 [Simmande fåglar] Vad använder pingvinerna i första hand sina vingar till? → Att simma
+* djud-0228 [Sist på jorden] När anses en djurart vara utdöd? → När den sista individen har dött
 djub-0104 [Sista i sitt slag] Vad kallades den jättesköldpadda från ön Pinta som var den sista av sin art och dog 2012? → Ensamme George
+* djud-0041 [Sista vårtecknet] Vilken rovfågel hör till de allra sista flyttfåglarna som kommer tillbaka till Sverige på våren? → Bivråk
 dju-0111 [Sjöfåglar] Vilken alkfågel med färgglad näbb har sin kärnförekomst på Island och i Norge? → Lunnefågel
+* djuc-0151 [Sjöfåglar] Vilken fågel är känd för sitt klagande och ödsligt klingande läte över nordliga sjöar om våren? → Storlom
 djub-0047 [Sjöhästar] I vilken ställning simmar sjöhästar? → Upprätt
 djub-0045 [Sjöstjärnor] Hur äter en sjöstjärna en mussla som den har bänt upp? → Den spottar in sin mage i musslan
 djub-0256 [Sjöstjärnor] Vad händer om en sjöstjärna förlorar en arm? → En ny arm växer ut
+* djud-0168 [Skafferi av grodor] Hur ser illern till att ha färska byten på lager i sin håla? → Den förlamar dem med ett bett
+* djud-0112 [Skafferi på taggar] Hur lagrar törnskatan insekter och andra byten till sämre tider? → Den spetsar dem på taggar
 djub-0079 [Skalbaggar] Vilken insektsordning är den artrikaste i hela djurriket? → Skalbaggar
+* djud-0069 [Skallande hjort] Vilket hjortdjur har ett varningsläte som liknar en hunds skall? → Rådjur
 djub-0098 [Skallror] Vad händer med skallerormens skallra vid varje skinnömsning? → Den får ett nytt segment
+* djud-0183 [Sked i näbben] Hur söker skedstorken föda med sin platta näbb? → Den svänger den från sida till sida
+* djuc-0156 [Skogens djur] Hur många ungar får en rådjurshona oftast? → Ett till två
+* djuc-0243 [Skogens djur] Vad bygger ekorren oftast sitt bo av? → Ris och kvistar
+* djuc-0146 [Skogens fåglar] Vilken hönsfågel samlas tidigt på våren på särskilda spelplatser och har en hane med lyrformad stjärt? → Orre
+* djuc-0197 [Skogens fåglar] Vilken är den minsta arten av skogshöna i Sverige? → Järpe
 djub-0057 [Skorpioner] Hur skyddar skorpionhonan sina nyfödda ungar? → Hon bär dem på ryggen
+* djud-0224 [Skuggad ensamjägare] Hur jagar lodjuret? → Ensamt
+* djud-0137 [Skällande gnagare] Varför har präriehunden fått ett namn som slutar på hund? → Varningslätet låter som skall
 djub-0102 [Sköldpaddor] Vad kallas den undre, ganska platta delen av sköldpaddans skal? → Buksköld
 djub-0103 [Sköldpaddor] Hur många tänder har en sköldpadda? → Inga
 djub-0014 [Slemmigt] Vilka ålliknande havsdjur har upp till 200 slemkörtlar längs kroppens sidor? → Pirålar
@@ -563,11 +964,21 @@ dju-0008 [Släkt och skild] Vilka djur är enligt genetiska studier flodhästens
 djub-0074 [Släktband] Vilka insekter är termiterna närmast besläktade med? → Kackerlackor
 djua-0131 [Släktskap] Vilka djur står sjökorna (sirendjuren) närmast? → Elefantdjur
 djua-0135 [Släktskap] Vilka djur är tapirernas närmaste släktingar? → Noshörningar
+* djud-0021 [Smart jakt] Vilka valar strandar frivilligt vid Sydamerikas sydkust för att komma åt sjölejonungar? → Späckhuggare
 djub-0088 [Smittspridare] Vilket myggsläkte sprider malaria? → Anopheles
 djub-0089 [Smittspridare] Vilken sjukdom sprids av tsetseflugor i Afrika? → Sömnsjuka
 djub-0091 [Smittspridare] Vilken sjukdom kan råttloppor och pestloppor föra över till människor? → Böldpest
 djub-0142 [Små dinosaurier] Vilken liten köttätande dinosaurie från Tyskland och Frankrike har blivit känd som en av de minsta dinosaurierna? → Compsognathus
+* djuc-0126 [Små husdjur] Vad äter kaniner för att få i sig näring som bildats i blindtarmen? → Sin egen avföring
+* djuc-0128 [Små husdjur] Vilken sorts jakt har fretten traditionellt använts till? → Kaninjakt
+* djuc-0177 [Små husdjur] Vilket av dessa husdjur är en gnagare? → Marsvin
+* djuc-0188 [Små husdjur] Vilken vild art är tammusen, eller dansmusen, en domesticerad variant av? → Husmus
 djub-0210 [Små parasiter] Vad lever huvudlöss av? → Blod
+* djuc-0125 [Smådjur] Vad har hamstrar som de samlar och bär föda i? → Kindpåsar
+* djuc-0127 [Smådjur] Från vilken vild art härstammar tamråttan? → Brunråtta
+* djuc-0129 [Smådjur] Ungefär hur många hårstrån växer ur varje hårsäck hos en chinchilla? → Cirka 60
+* djuc-0178 [Smådjur] Vilken kaninras har mycket lång och snabbväxande päls? → Angorakanin
+* djuc-0242 [Smådjur] Vilket foder bör utgöra omkring 80 procent av ett marsvins kost? → Hö
 dju-0042 [Småkryp] Vad kallas skalbaggarnas styva främre vingpar? → Täckvingar
 dju-0128 [Småkryp] Vilken är Europas största skalbaggeart? → Ekoxe
 dju-0134 [Småkryp] Vilken spindel är världens största räknat i vikt och kroppslängd? → Goliatfågelspindel
@@ -577,47 +988,101 @@ nat-0002 [Småkryp] Hur många ben har en spindel? → Åtta
 nat-0003 [Småkryp] Hur många ben har en insekt? → Sex
 nat-0082 [Småkryp] Vad kallas stadiet mellan larv och fullbildad insekt hos till exempel fjärilar? → Puppa
 nat-0086 [Småkryp] Vilken djurgrupp hör fästingar till? → Spindeldjur
+* djud-0246 [Snabb på prärien] Hur fort kan gaffelantilopen springa i en sprint? → Nära 100 km/h
+* djud-0046 [Snabba vingar] Vilka fåglar kan slå med vingarna upp till 80 gånger i sekunden? → Kolibrier
+* djud-0105 [Snabbspringare] Hur fort kan en struts springa? → Upp till 70 km/h
+* djud-0169 [Snabbt hjärta] Hur många slag i minuten slår näbbmössens hjärta normalt? → 800 till 1 000
+* djud-0049 [Snäckgift] Vad heter giftet som kägelsnäckor producerar för att fånga sina byten? → Conotoxin
+* djud-0239 [Snål med vingslag] Vad hjälper den andinska kondoren att hålla sig flygande nästan utan vingslag? → Varma uppåtvindar
+* djud-0244 [Sommarens ljud] Varför för cikadahanarna ett sådant oväsen? → För att locka till sig honor
 djub-0072 [Sommarkväll] Hur frambringar syrsan sitt sjungande ljud? → Gnider täckvingarna mot varandra
 djub-0208 [Sommarljud] Hur frambringar gräshoppor sitt läte? → Gnider bakbenen mot vingarna
 nat-0085 [Sommarplågor] Vilka stickmyggor suger blod? → Bara honorna
+* djud-0156 [Sov gott] Var sover koalor? → I trädklykor
+* djud-0068 [Spela död] Vad gör den nordamerikanska opossumen när den blir angripen och sårad? → Låtsas vara död
+* djud-0200 [Spindelns fiende] Vad gör vägsteklar med spindlarna som ska bli mat åt deras larver? → De förlamar dem med ett stick
 djub-0050 [Spindlar] Var på spindelns kropp sitter spinnvårtorna som tillverkar silke? → Bak på bakkroppen
 djub-0054 [Spindlar] Vilken spindelfamilj har bäst syn av alla spindlar? → Hoppspindlar
+* djud-0054 [Spottande ormar] Vilken giftorm kan spotta ut ett giftigt sekret och träffa ett mål på några meters håll? → Spottkobra
+* djud-0250 [Späckat försvar] Vad skyddar valar mot kylan i havet? → Ett tjockt späcklager
 djub-0222 [Stegosaurus] Vad trodde forskare en gång att Stegosaurus hade i kroppen på grund av sin lilla hjärna? → En andra hjärna
+* djud-0238 [Stenrik byggare] Vad bygger adeliepingvinen sitt bo av? → Stenar
+* djud-0167 [Stort hjärta] Varför har giraffen ett så kraftigt hjärta? → Blodet ska pumpas upp till hjärnan
 djua-0061 [Strutsfåglar] Vilken flygoförmögen fågel är Australiens nationalfågel? → Emu
-djua-0062 [Strutsfåglar] Vilken fågel är den näst tyngsta i världen efter strutsen? → Hjälmkasuar
+djua-0062 [Strutsfåglar] Vilken fågel är den näst tyngsta nu levande fågeln i världen? → Hjälmkasuar
 djua-0063 [Strutsfåglar] Vilka strutsliknande fåglar är endemiska för Sydamerika? → Nanduer
 djua-0183 [Strutsfåglar] Hur många tår har strutsen på varje fot? → Två
 dju-0016 [Störst i världen] Vilket är världens största nu levande hjortdjur? → Älg
 dju-0017 [Störst i världen] Vilket är världens största gnagare? → Kapybara
 dju-0018 [Störst i världen] Vilken är världens största sköldpadda? → Havslädersköldpadda
 dju-0020 [Störst i världen] Vilket havsdjur räknas med sitt enorma benspann som världens största nu levande leddjur? → Japansk spindelkrabba
+* djud-0158 [Sugrör] Vad använder de flesta vuxna fjärilar för att äta nektar? → En lång snabel
+* djud-0067 [Supernäsa] På ungefär hur långt avstånd kan en isbjörn känna lukten av ett byte? → 32 kilometer
+* djuc-0136 [Svensk natur] Vilken hare är inte ursprunglig i Sverige men har fått stor spridning där? → Fälthare
 nat-0030 [Svensk natur] Vilka fåglar är Hornborgasjön mest känd för på våren? → Tranor
+* djud-0057 [Svensk naturvård] Vilken organisation vid Sveriges lantbruksuniversitet tar fram Sveriges nationella rödlistor? → Artdatabanken
+* djud-0090 [Svensk naturvård] Vilken fågel gällde Sveriges första artprojekt, som Naturskyddsföreningen startade 1971? → Havsörn
 dju-0112 [Svenska djur] Vilken ponnyras, som också kallas skogsbagge, har funnits på sin hemö sedan järnåldern? → Gotlandsruss
 dju-0127 [Svenska djur] Vilket hjortdjur fördes sannolikt in till Sverige på 1500-talet och hölls först i hägn? → Dovhjort
 dju-0142 [Svenska djur] Vilket djur har i Sverige kallats för gråben? → Varg
 nat-0015 [Svenska djur] Vilken är den enda giftorm som förekommer vilt i Norden? → Huggorm
 nat-0017 [Svenska djur] Vilket djur kallas ibland skogens konung i Sverige och Finland? → Älg
 nat-0097 [Svenska djur] Vilka djur sattes 1922 ut i Bjurälven i Jämtland med djur från Norge? → Bävrar
+* djuc-0140 [Svenska fåglar] I vilket svenskt landskap häckar den vita storken? → Skåne
+* djuc-0141 [Svenska fåglar] Vilken rovfågel är jämte sparvhöken en av Sveriges vanligaste? → Ormvråk
+* djuc-0142 [Svenska fåglar] Vilken uggla är tillsammans med pärlugglan den vanligaste i Sverige? → Kattuggla
+* djuc-0032 [Svenska hundraser] Vilken svensk hundras har traditionellt varit samernas renvallare? → Svensk lapphund
+* djuc-0033 [Svenska hundraser] Vilken svensk hundras registrerades första gången 1913 under namnet dachsbracke? → Drever
+* djuc-0034 [Svenska hundraser] Vilken brittisk hundras liknar den svenska västgötaspetsen i typ? → Welsh corgi
+* djuc-0035 [Svenska hundraser] Vilken hundras härstammar från en ljus valp som föddes i en jämthundskull 1942? → Svensk vit älghund
+* djuc-0083 [Svenska hästar] För vilket ändamål utvecklades rasen svenskt varmblod främst? → Militärt bruk
+* djuc-0092 [Svenska lantraser] Vilken hornlös svensk nötkreatursras var fram till mitten av 1900-talet vanlig i Norrland? → Fjällko
+* djuc-0103 [Svenska lantraser] Vilken är Sveriges enda oförädlade lantras av tamsvin? → Linderödssvin
+* djuc-0111 [Svenska lantraser] Vad är speciellt med köttet hos Bohuslän-Dals svarthöna? → Det är mörkfärgat
+* djuc-0205 [Svenska lantraser] Vilken svensk lantrashöna från Dalarna är mycket härdig tack vare sin täta, dunrika fjäderdräkt? → Hedemorahöna
+* djuc-0130 [Svenska rovdjur] Vilket år fridlystes vargen i Sverige? → 1966
+* djuc-0131 [Svenska rovdjur] I vilket landskap fick ett vargpar sina första valpar 1983, sedan vargen återvänt till Mellansverige? → Värmland
 nat-0013 [Svenska rovdjur] Vilket rovdjur blev 1913 det första som fridlystes i Sverige? → Brunbjörn
 nat-0020 [Svenska rovdjur] Vilket rovdjur kallades förr även filfras? → Järv
 djub-0053 [Svenska spindlar] Vilken är Sveriges största spindelart sett till bakkroppen? → Korsspindel
 nat-0005 [Svenska symboler] Vilken fågel röstades 1962 fram som Sveriges nationalfågel? → Koltrast
 dju-0120 [Svenska vatten] Vilken stor sötvattensfisk, som kan bli nära fem meter lång, finns i Sverige bara i tre vattensystem? → Mal
+* djuc-0137 [Svenska vatten] Vilken sälart drabbades hårt av virusepidemier längs den svenska kusten 1988 och 2002? → Knubbsäl
+* djuc-0138 [Svenska vatten] Vilken val är den enda som regelbundet förekommer i svenska vatten? → Tumlare
+* djud-0027 [Svärmar] Vad utlöser svärmbeteendet hos ökengräshoppor? → Att de ofta kommer i beröring med varandra
 djua-0194 [Symboler] Vad symboliserar duvan ofta? → Fred
 djua-0129 [Sälar] Vilka tänder har förlängts till valrossens långa betar? → Hörntänderna
+* djud-0203 [Såg till frukost] Vad använder sågfisken sin sågliknande nos till? → Att bedöva eller såra byten
+* djud-0233 [Sång med syfte] Varför sjunger fåglar framför allt under häckningstiden? → För att locka partner och hävda revir
 djub-0075 [Söt belöning] Vad kallas den söta vätska som bladlöss utsöndrar och som myror gärna äter? → Honungsdagg
 djub-0189 [Sötvattensfiskar] På vilka kontinenter förekommer gäddan naturligt? → Europa, Asien och Nordamerika
 djub-0245 [Sötvattensfiskar] Vilken av dessa fiskar lever i sötvatten? → Gädda
 djub-0195 [Sötvattensmusslor] Vilka fiskar är flodpärlmusslan beroende av för sin fortplantning? → Lax och öring
 djub-0127 [T. rex] Hur många brukbara fingrar hade Tyrannosaurus på sina små framben? → Två
 djub-0129 [T. rex] På vilken kontinent har fossil av Tyrannosaurus rex påträffats? → Nordamerika
+* djud-0047 [Taggigt försvar] Vilket djur är känt för att rulla ihop sig till ett taggigt klot? → Igelkott
+* djuc-0248 [Tamdjurens ursprung] Redan under vilken epok hade man börjat hålla kaniner som husdjur? → Romartiden
+* djuc-0112 [Tamänder] Vilken vild and är stamform till de flesta tamankor? → Gräsand
+* djuc-0113 [Tamänder] Vilken tamand härstammar från en vild and i Mexiko, Central- och Sydamerika? → Myskand
+* djud-0189 [Teaterdöden] Hur kan en snok försöka lura en angripare? → Den spelar död
+* djud-0202 [Tiofotad klättrare] Vad är kokoskrabban ovanligt bra på för att vara ett kräftdjur? → Att klättra i träd
+* djud-0219 [Topprovdjur i isen] Vilka fåglar står på sjöleopardens meny? → Pingviner
 djub-0185 [Torskfiskar] Vilken är den enda torskfisken som lever i sötvatten? → Lake
+* djud-0193 [Tredje ögat] Vilket kräldjur på Nya Zeeland har ett så kallat tredje öga ovanpå huvudet? → Bryggödla
 djub-0070 [Trollsländor] Vad kallas trollsländenymfens ombildade underläpp som den griper byten med? → Fångstmask
 djub-0071 [Trollsländor] Var lever trollsländornas nymfer? → I vatten
+* djuc-0011 [Trots namnet] I vilket land avlades hundrasen siberian husky fram? → USA
+* djud-0085 [Trädätare] Vad hjälper termiterna att bryta ned cellulosan i trä som de äter? → Bakterier i magen
+* djud-0043 [Tvättbjörnen] Tvättbjörnen ser ut att tvätta maten i vatten – vad gör den egentligen? → Letar efter föda
+* djud-0149 [Tätaste pälsen] Ungefär hur många hårstrån har havsuttern på en enda kvadratcentimeter? → 100 000
+* djud-0237 [Tätt ihop] Hur håller pingviner värmen i hård kyla? → De står tätt ihop i klungor
 djua-0134 [Udda däggdjur] Vilket afrikanskt däggdjur är den enda nu levande arten i ordningen rörtandade? → Jordsvin
 djua-0136 [Udda däggdjur] Vilket däggdjur föder regelmässigt enäggsfyrlingar? → Niobandad bälta
 djua-0234 [Udda däggdjur] Vilket amerikanskt däggdjur skyddas av ett pansar av ben- och hornplattor? → Bältdjur
 djua-0157 [Ugglor] Vad kallas de klumpar av ben, fjädrar och hår som ugglor stöter upp? → Spybollar
+* djud-0122 [Under Antarktis is] Ungefär hur djupt kan kejsarpingvinen dyka? → 535 meter
+* djud-0179 [Under hot] Hur skyddar sig en myrkott mot fiender? → Den rullar ihop sig
+* djud-0127 [Under paraplyet] Vad kallas en art vars skydd samtidigt hjälper många andra arter i samma miljö? → Paraplyart
 dju-0034 [Under ytan] Med vilka djur lever clownfiskar i symbios? → Havsanemoner
 dju-0036 [Under ytan] Vilken giftig fisk serveras i Japan som delikatessen fugu? → Blåsfisk
 djub-0005 [Under ytan] Vad använder svärdfisken sitt långa svärd till? → Slå och bedöva bytesfisk
@@ -626,6 +1091,7 @@ nat-0035 [Under ytan] Vad kallas sill som fångas i Östersjön norr om Kristian
 nat-0036 [Under ytan] I vilket hav leker den europeiska ålen? → Sargassohavet
 nat-0074 [Under ytan] Vilken fisk vandrar från havet tillbaka till sitt födelsevatten för att leka? → Lax
 djub-0182 [Uppblåst] Vad gör blåsfiskar när de hotas? → Blåser upp sig
+* djud-0182 [Uppåt i näbben] Vilken svartvit vadarfågel har en tydligt uppåtböjd näbb? → Skärfläcka
 djub-0058 [Urgamla djur] Ungefär hur länge har skorpioner funnits på jorden? → Över 400 miljoner år
 djub-0013 [Urtida fiskar] Vilka ålliknande djur har en tandförsedd, trattlik sugmun? → Nejonögon
 dju-0048 [Urtiden] Vem myntade namnet Dinosauria år 1842? → Richard Owen
@@ -644,23 +1110,56 @@ djua-0074 [Utdöda djur] Vilket köttätande pungdjur dog ut när den sista kän
 djua-0075 [Utdöda djur] Vilket havsdäggdjur utrotades 1768, bara 27 år efter att européer upptäckt det? → Stellers sjöko
 djua-0076 [Utdöda djur] Vilket djur var den utdöda kvaggan en underart till? → Stäppzebra
 nat-0063 [Utdöda djur] På vilken ö levde den utdöda dronten? → Mauritius
+* djuc-0070 [Utdöda hästar] Vilken vild hästtyp i Östeuropa dog ut när det sista kända stoet dog 1880? → Tarpan
 dju-0032 [Valar] Vilken val är välkänd för sina språng över vattenytan och för sin sång? → Knölval
-dju-0033 [Valar] Vad lever blåvalen främst av? → Krill
+dju-0033 [Valar] Vad lever världens största val främst av? → Krill
 dju-0157 [Valar] Hur andas valar? → Genom blåshål ovanpå huvudet
 djua-0132 [Valar och delfiner] Vilken färg får amazondelfinen som vuxen? → Rosa
+* djud-0060 [Valarnas väktare] Vilket år skapades Internationella valfångstkommissionen IWC? → 1946
+* djud-0022 [Valjakt] Vad kallas knölvalens jaktteknik där bytet omringas med luftbubblor och styrs upp mot ytan? → Bubbelnät
+* djud-0004 [Valvandring] Mellan Alaska och vilket område vandrar det stora beståndet av gråvalar i Stilla havet? → Baja California
 djub-0116 [Varaner] I vilket land lever komodovaranen? → Indonesien
 djub-0117 [Varaner] I vilka fåglars övergivna bon lägger komodovaranen sina ägg? → Storfothöns
+* djud-0170 [Varm svans] Vad använder snöleoparden sin långa, yviga svans till i extrem kyla? → Skydd för nos och mun
+* djud-0010 [Varningsfärger] Vad kallas det när ett djur med bjärta färger eller tydliga signaler visar att det är giftigt eller farligt? → Aposematism
+* djud-0211 [Vass bland vass] Hur gömmer sig rördrommen när den blir hotad i vassen? → Den står stilla med näbben rakt upp
+* djud-0208 [Vattenbalett] Vilken fågel har en parningslek där paret reser sig bröst mot bröst på vattnet? → Skäggdopping
 djub-0181 [Vattenrenare] Ungefär hur mycket vatten filtrerar en blåmussla per timme? → 3 liter
+* djud-0015 [Vattenskytt] Hur fångar sprutfisken sina byten, främst insekter? → Den sprutar en vattenstråle på dem
+* djud-0115 [Vem bestämmer?] Vilka står högst i rang i den fläckiga hyenans klaner? → Honorna
+* djud-0100 [Vetenskapen om djur] Vad kallas läran om djurs beteenden och orsakerna till dem? → Etologi
+* djud-0110 [Vid forsen] Vilken liten fågel springer på botten av strömmande vattendrag när den letar insektslarver? → Strömstare
 nat-0028 [Vid kusten] Vilken fågels dun säljs som det finaste dunet på marknaden? → Ejder
 nat-0033 [Vid vattnet] Vilken kräfta planterades ut i Sverige från 1960 som ersättning för den pestdrabbade flodkräftan? → Signalkräfta
+* djud-0217 [Vinterfest] Vilken föda gör att miljontals bergfinkar vissa vintrar stannar kvar i Sverige? → Bokollon
+* djud-0094 [Vinterjägare] Vilken fördel har järven när den jagar ren i djup snö? → Den sjunker inte ner i snön
+* djud-0093 [Vintermeny] Vad lever tjädern huvudsakligen av under vintern? → Tallbarr
 djua-0191 [Vinterpäls] Vilken färg får skogsharen på vintern? → Vit
 djua-0192 [Vinterpäls] Vilket djurs vita vinterpäls användes länge för att kanta mantlar? → Hermelin
 djua-0193 [Vinterpäls] Vilken hönsfågel är helvit på vintern förutom den svarta stjärten? → Fjällripa
 djua-0139 [Vintersömn] Hur många gånger per minut andas ett murmeldjur under vinterdvalan? → Två
+* djud-0048 [Vintersömn] Ungefär hur länge sover igelkotten i sitt vinterbo norr om ekvatorn? → Fem till sex månader
+* djuc-0007 [Vovvar] Vilken hundras fick förr enligt traditionen bara ägas av den kinesiska kejsarfamiljen? → Pekingese
+* djuc-0016 [Vovvar] Efter vilket helgon har blodhunden fått sitt franska namn? → Sankt Hubertus
+* djuc-0165 [Vovvar] Från vilket land kommer hundrasen golden retriever? → Storbritannien
+* djuc-0238 [Vovvar] Vilken av dessa hundraser är en vinthund? → Whippet
+* djud-0191 [Värmande muskler] Hur ruvar många pytonhonor sina ägg? → De ringlar sig runt dem
+* djud-0152 [Värmen avgör] Vad avgör om den gröna havssköldpaddans ägg blir hanar eller honor? → Temperaturen
+* djud-0184 [Vävarens verk] Vad är de flesta vävarfåglars bon gjorda av? → Flätade grässtrån och kvistar
+* djud-0174 [Växtätare med snabel] Vad använder tapiren sin korta snabel till? → Att plocka löv
 djub-0199 [Vårtecken] I vilket stadium övervintrar citronfjärilen, så att den kan ses tidigt på våren? → Som fullbildad fjäril
+* djud-0045 [Ylande] Vilket rovdjur ylar för att samla flocken före och efter jakten? → Varg
 djua-0150 [Älgen] I vilken del av Sverige är älgtjurar med skovelhorn vanligast? → Norra Sverige
 djua-0151 [Älgen] Hur ofta fäller älgtjuren sina horn? → Varje år
+* djud-0188 [Älgfart] Hur fort kan en älg springa när den känner sig hotad? → 56 km/h
 djub-0018 [Ålens liv] Vad kallas de genomskinliga ålungarna som når Europas kuster? → Glasålar
+* djud-0061 [Återfunnen] Vilken flygoförmögen blågrön rall på Nya Zeeland ansågs utdöd men återupptäcktes 1948? → Takahe
+* djud-0063 [Återfunnen] Vilket nordamerikanskt mårddjur ansågs utdött men återupptäcktes i Wyoming 1981? → Svartfotad iller
+* djuc-0132 [Återkomster] Vilket djur rymde 1976 från ett hägn vid Åda gods i Sörmland och har sedan spridits i Sverige? → Vildsvin
 djub-0110 [Ödlor] Vad kallas ödlors förmåga att släppa svansen för att komma undan fiender? → Autotomi
 djub-0261 [Ödlor] Vad känns sandödlehanen lätt igen på under parningstiden? → Den gröna färgen
 djua-0058 [Ökendjur] Vad lagrar kameler i sina pucklar? → Fett
+* djud-0072 [Ökenskeppet] Hur mycket vatten kan en kamel dricka vid ett enda tillfälle? → Över 100 liter
+* djud-0139 [Ökenutrustning] Vilken kroppsdel kan kameler stänga till skydd mot extremt väder? → Näsborrarna
+* djud-0234 [Öronkoll] Hur skiljer man lättast en asiatisk elefant från en afrikansk? → Den har mindre öron
+* djud-0003 [Över Himalaya] Vilken gås har påträffats flyga över berget Makalu, på nästan 8 500 meters höjd? → Stripgås

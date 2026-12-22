@@ -1,37 +1,125 @@
-[
- {
-  "reword": "djua-0130",
-  "because_of": "djua-0201",
-  "note": "Question text uses 'betar' (tusks), which is the answer to djua-0201"
- },
- {
-  "reword": "djub-0212",
-  "because_of": "djub-0211",
-  "note": "Question says 'halssköld', which is the answer to djub-0211"
- },
- {
-  "reword": "djua-0062",
-  "because_of": "nat-0006",
-  "note": "Question names 'strutsen' as largest, giving away nat-0006's answer"
- },
- {
-  "reword": "dju-0033",
-  "because_of": "nat-0001",
-  "note": "Question names 'blåvalen', the answer to nat-0001"
- },
- {
-  "reword": "djub-0134",
-  "because_of": "djub-0246",
-  "note": "Question says 'växtätande ... Diplodocus', giving away djub-0246's answer"
- },
- {
-  "reword": "djua-0051",
-  "because_of": "dju-0015",
-  "note": "Question mentions 'bambu', the answer to dju-0015"
- },
- {
-  "reword": "djua-0161",
-  "because_of": "nat-0021",
-  "note": "Question says 'fjällrävens', the answer to nat-0021"
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "djuc-0030",
+   "because_of": "djuc-0031",
+   "note": "säger att en hundhona kallas tik"
+  },
+  {
+   "reword": "djuc-0234",
+   "because_of": "djuc-0031",
+   "note": "nämner tikar"
+  },
+  {
+   "reword": "djuc-0235",
+   "because_of": "djuc-0031",
+   "note": "nämner tiken"
+  },
+  {
+   "reword": "djuc-0187",
+   "because_of": "djuc-0104",
+   "note": "nämner sugga"
+  },
+  {
+   "reword": "djud-0026",
+   "because_of": "djuc-0203",
+   "note": "nämner brevduvan"
+  },
+  {
+   "reword": "djuc-0100",
+   "because_of": "djuc-0101",
+   "note": "nämner fårull"
+  },
+  {
+   "reword": "djuc-0096",
+   "because_of": "djuc-0102",
+   "note": "nämner lammskinn från en fårras"
+  },
+  {
+   "reword": "djuc-0241",
+   "because_of": "djuc-0119",
+   "note": "nämner kycklingar"
+  },
+  {
+   "reword": "djuc-0058",
+   "because_of": "djuc-0079",
+   "note": "nämner kallblodsras"
+  },
+  {
+   "reword": "djuc-0220",
+   "because_of": "djuc-0079",
+   "note": "nämner kallblodsrasen"
+  },
+  {
+   "reword": "djuc-0060",
+   "because_of": "djuc-0072",
+   "note": "nämner fux med ljus man"
+  },
+  {
+   "reword": "djuc-0029",
+   "because_of": "djua-0166",
+   "note": "nämner Svenska Kennelklubben"
+  },
+  {
+   "reword": "djua-0154",
+   "because_of": "djud-0155",
+   "note": "nämner tigerns randmönster"
+  },
+  {
+   "reword": "djud-0014",
+   "because_of": "dju-0037",
+   "note": "nämner ekolokalisering"
+  },
+  {
+   "reword": "djuc-0158",
+   "because_of": "djud-0230",
+   "note": "ordet domesticerade ger svaret; flera andra frågor nämner det också"
+  },
+  {
+   "reword": "djud-0144",
+   "because_of": "nat-0008",
+   "note": "nämner kameleonternas färgbyten"
+  },
+  {
+   "reword": "djud-0009",
+   "because_of": "djud-0098",
+   "note": "nämner kamouflage"
+  },
+  {
+   "reword": "djud-0114",
+   "because_of": "nat-0022",
+   "note": "säger att fjällämmeln har toppår"
+  },
+  {
+   "reword": "djud-0129",
+   "because_of": "nat-0094",
+   "note": "nämner Przewalskis häst och dess vilda population"
+  },
+  {
+   "reword": "djud-0173",
+   "because_of": "dju-0017",
+   "note": "kallar kapybaran en stor gnagare"
+  },
+  {
+   "reword": "djua-0091",
+   "because_of": "djud-0047",
+   "note": "säger att igelkotten har taggar"
+  },
+  {
+   "reword": "djud-0193",
+   "because_of": "dju-0025",
+   "note": "placerar bryggödlan på Nya Zeeland"
+  },
+  {
+   "reword": "djud-0225",
+   "because_of": "djub-0075",
+   "note": "nämner honungsdagg"
+  },
+  {
+   "reword": "djud-0246",
+   "because_of": "djua-0060",
+   "note": "säger att gaffelantilopen är snabb"
+  }
+ ]
+}

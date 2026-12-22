@@ -1,9 +1,1 @@
-[
- {
-  "keep": "his-0046",
-  "drop": [
-   "var-0130"
-  ],
-  "why": "Both ask in which year Swedish women first voted in a Riksdag election (1921)."
- }
-]
+{"duplicates":[{"keep":"sped-0241","drop":"spod-0235","note":"Båda frågar att en minigolf-/bangolfrunda har 18 hål."}],"giveaways":[]}

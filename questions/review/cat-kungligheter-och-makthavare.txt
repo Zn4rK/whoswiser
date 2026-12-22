@@ -1,66 +1,146 @@
 kuna-0237 [1066] Vem var Englands siste saxiske kung, dödad vid Hastings 1066? → Harald Godwinsson
+* kunc-0119 [1809] Vilken svensk kung avsattes i en statskupp 1809? → Gustav IV Adolf
 kuna-0017 [Abdikationen] Vem ville Edvard VIII gifta sig med, vilket ledde till hans abdikation 1936? → Wallis Simpson
+* kund-0084 [Abdikationer] Vilken titel fick Edvard VIII efter sin abdikation? → Hertig av Windsor
+* kund-0167 [Abdikationer] Vem var Nederländernas regerande drottning från 1980 till 2013? → Beatrix
+* kund-0213 [Abdikationer] Ungefär hur länge var Edvard VIII kung innan han abdikerade 1936? → 327 dagar
+* kund-0245 [Abdikationer] Vilken belgisk kung abdikerade 2013? → Albert II
+* kunc-0027 [Adelstitlar] Vilka adelstitlar införde Erik XIV i Sverige vid sin kröning 1561? → Greve och friherre
+* kund-0074 [Adelstitlar] Vad avsåg titeln markgreve ursprungligen? → En greve över ett gränsområde
+* kund-0177 [Afrikanska troner] Vilket folks kungar har den gyllene pallen som sin heliga tron? → Ashanti
+* kund-0032 [Afrikas drottningar] I vilket nuvarande land regerade drottning Nzinga över Ndongo och Matamba på 1600-talet? → Angola
+* kund-0033 [Afrikas drottningar] Mot vilket land ledde drottningmodern Yaa Asantewaa ett väpnat uppror 1900–1901? → Storbritannien
+* kund-0149 [Afrikas ledare] Vem var Elfenbenskustens förste president, 1960–1993? → Félix Houphouët-Boigny
+* kund-0150 [Afrikas ledare] Vem blev det självständiga Namibias förste president 1990? → Sam Nujoma
+* kund-0151 [Afrikas ledare] Vilket land styrdes av militärdiktatorn Siad Barre från 1969 till 1991? → Somalia
+* kund-0197 [Afrikas ledare] Vilket land styrdes av Mengistu Haile Mariam mellan 1977 och 1991? → Etiopien
+* kund-0203 [Afrikas ledare] Vilket land leddes av flygofficeren och politikern Jerry Rawlings? → Ghana
+* kund-0248 [Afrikas ledare] Vilken sydafrikansk general var premiärminister 1919–1924 och 1939–1948? → Jan Smuts
 kunb-0114 [Afrikas riken] Vilken härskare över Maliriket blev berömd för sin påkostade pilgrimsfärd till Mecka 1324? → Mansa Musa
 kunb-0115 [Afrikas riken] Vilken härskare var mansa i Maliriket från cirka 1235 till 1255? → Sundiata Keita
 kunb-0116 [Afrikas riken] Vilket västafrikanskt rike leddes av Askia Muhammad den store kring år 1500? → Songhairiket
 kunb-0028 [Alexanders motståndare] Vilken persisk storkung besegrades av Alexander den store i slaget vid Issos? → Dareios III
+* kund-0091 [Amerikanska ledare] Vilken sjukdom har man länge ansett gjorde Franklin D. Roosevelt förlamad 1921? → Polio
+* kund-0096 [Amerikanska ledare] I vilken delstat var Bill Clinton guvernör innan han blev president? → Arkansas
+* kund-0209 [Amerikanska ledare] Vem blev USA:s president när hans företrädare avgick i augusti 1974? → Gerald Ford
 kunb-0236 [Amiralen] Vilken svensk statsminister var sjöofficer och omtalades ofta som amiralen? → Arvid Lindman
-kuna-0067 [Andra kejsardömet] Vilket år utropades Napoleon III till fransmännens kejsare? → 1852
+kuna-0067 [Andra kejsardömet] Vilket år utropades Napoleon III till kejsare? → 1852
 kunb-0087 [Andra världskriget] Vem var Japans premiärminister 1941–1944? → Hideki Tōjō
 kunb-0201 [Andra världskriget] Vilken brittisk premiärminister förknippas med eftergiftspolitiken mot Hitler före andra världskriget? → Neville Chamberlain
 kunb-0248 [Andra världskriget] Vilket år utnämndes Adolf Hitler till Tysklands rikskansler? → 1933
 kuna-0027 [Anglosaxare] Vilket anglosaxiskt kungarike styrde Alfred den store? → Wessex
+* kunc-0191 [Antika skatter] Från vilket land köpte Gustav III mycket av den antika skulptur som i dag visas i hans antikmuseum? → Italien
 his-0047 [Antikens Grekland] Vilken spartansk kung ledde grekerna vid Thermopyle 480 f.Kr.? → Leonidas
 his-0050 [Antikens Rom] Vilken romersk kejsare lät bygga en mur tvärs över norra England? → Hadrianus
 his-0052 [Antikens Rom] Vilken kejsare regerade när Rom drabbades av den stora branden år 64? → Nero
+* kund-0001 [Antikens drottningar] Vem var mor till Alexander den store? → Olympias
+* kund-0034 [Antikens titlar] Vilket forntida afrikanskt rike hade drottningar och regenter med titeln kandake? → Kush
+* kund-0077 [Antikens titlar] Vad kallades provinsståthållarna i det forntida Persien? → Satraper
+* kund-0134 [Arabvärlden] Vilken iransk premiärminister genomförde nationaliseringen av landets olja på 1950-talet? → Mohammad Mosaddegh
+* kund-0137 [Arabvärlden] Vilket lands kung var Mohammed Zahir Shah från 1933 till 1973? → Afghanistan
+* kund-0141 [Arabvärlden] Vilken kemist blev staten Israels förste president 1949? → Chaim Weizmann
+* kunc-0025 [Arvriket] Vad infördes i Sverige genom Västerås arvförening 1544? → Ärftlig kungamakt
 kunb-0105 [Arvtagare] Vilken av Djingis khans söner efterträdde honom som khan över Mongolväldet? → Ögödei
-kunb-0155 [Attentat] Vilken skådespelare mördade Abraham Lincoln år 1865? → John Wilkes Booth
+* kund-0142 [Asiens ledare] I vilken stad dog Indiens premiärminister Lal Bahadur Shastri 1966, under en fredskonferens? → Tasjkent
+* kund-0143 [Asiens ledare] Vilken vietnamesisk ledare tog sig ett namn som betyder ungefär strävar mot upplysning? → Ho Chi Minh
+kunb-0155 [Attentat] Vilken skådespelare mördade USA:s president år 1865? → John Wilkes Booth
 kunb-0160 [Attentat] Vilken amerikansk president mördades i Buffalo 1901? → William McKinley
 kunb-0161 [Attentat] Vilken president satt bara från mars till september 1881 innan han dog efter ett attentat? → James Garfield
 kunb-0170 [Attentat] I vilken stad mördades John F. Kennedy 1963? → Dallas
+* kund-0163 [Australiens ledare] Vilken australisk premiärminister entledigades av generalguvernören John Kerr 1975? → Gough Whitlam
+* kunc-0033 [Avgörande slag] Vilket slag 1598 avgjorde striden mellan kung Sigismund och hertig Karl? → Slaget vid Stångebro
+* kund-0085 [Avsagda troner] Vid vilken revolution tvingades Rysslands tsar Nikolaj II att abdikera? → Februarirevolutionen
+* kund-0196 [Avsagda troner] Vilken kambodjansk kung abdikerade 1955 men blev kung igen 1993? → Norodom Sihanouk
+* kund-0240 [Avsagda troner] Vilken rumänsk kung regerade två gånger, 1927–1930 och 1940–1947? → Mikael I
 kuna-0011 [Avsatt kung] Vilken engelsk kung avrättades i Westminster i januari 1649? → Karl I
+* kunc-0007 [Avsatt kung] Till vilken ö drog sig Erik av Pommern tillbaka efter att ha avsatts som unionskung? → Gotland
 kunb-0144 [Aztekerna] Vem var aztekernas siste härskare och regerade 1520–1521? → Cuauhtémoc
 kunb-0022 [Babylon] Vilken stad erövrade den babyloniske kungen Nebukadnessar II år 597 f.Kr.? → Jerusalem
 kuna-0153 [Balkankungar] Vilket land styrde kung Zog I 1928–1939? → Albanien
 kuna-0154 [Balkankungar] Vilket lands kung blev Carol I av Hohenzollern 1881? → Rumänien
+* kunc-0081 [Barfota kung] På vilken ö stupade Norges kung Magnus Barfot år 1103? → Irland
+* kunc-0041 [Barndrottningen] Hur gammal var Kristina när hon blev drottning efter faderns död 1632? → Fem år
+* kunc-0134 [Barnens palats] För vilken kung uppfördes Haga slott i Solna 1802–1805? → Gustav IV Adolf
 kunb-0183 [Barnkejsaren] Hur gammal var Pedro II när han blev kejsare av Brasilien 1831? → 5 år
 kunb-0007 [Barnkungen] Hur gammal var Tutankhamon när han blev farao? → 9 år
 kunb-0177 [Befriare] Vilken stat, med bland annat Colombia och Venezuela, valde Simón Bolívar till president 1819? → Storcolombia
 kunb-0178 [Befriare] Vilken sydamerikansk självständighetsledare hade ärvt sitt efternamn från en irländsk far? → Bernardo O'Higgins
+* kunc-0125 [Befrielsekriget] Över vilket landskap utsågs Gustav Vasa till hövitsman i Mora år 1521? → Dalarna
 kuna-0145 [Belgiska kungar] Vem blev belgarnas kung 1831? → Leopold I
 kuna-0146 [Belgiska kungar] Vilken belgisk kung styrde Kongostaten som sitt eget territorium? → Leopold II
+* kunc-0060 [Bernadottes titel] Vilket furstendöme var Bernadotte furste av när han kom till Sverige 1810? → Ponte Corvo
 kunb-0042 [Bibliska kungar] Vilken romersk lydkung i Judeen påbörjade en stor ombyggnad av templet i Jerusalem? → Herodes den store
+* kunc-0016 [Birger jarls söner] Vilken av Birger jarls söner blev kung av Sverige redan 1250? → Valdemar
 kuna-0074 [Blodbad] Vilken drottning har historiskt fått skulden för Bartolomeinattens blodbad 1572? → Katarina av Medici
+* kunc-0202 [Blodbadet] Vad hette Gustav Vasas far, som avrättades i Stockholms blodbad? → Erik Johansson
+* kunc-0078 [Blomsterön] Vilken ö i Bodensjön ägde och förvaltade den förre svenske prinsen Lennart Bernadotte? → Mainau
 kuna-0100 [Botgöring] Till vilken borg i Italien gjorde kejsar Henrik IV en berömd botvandring 1077? → Canossa
-kuna-0199 [Byggarkungen] Vad miste Kristian IV i ett sjöslag mot svenskarna 1644? → Synen på ena ögat
+* kund-0099 [Brittisk politik] Vem blev 1924 den förste brittiske premiärministern från Labourpartiet? → Ramsay MacDonald
+* kund-0102 [Brittisk politik] Vem var Storbritanniens premiärminister 1990–1997? → John Major
+* kund-0200 [Brittisk politik] Vad heter den brittiske premiärministerns lantställe sedan 1921? → Chequers
+* kund-0247 [Brittisk politik] Vem var Storbritanniens premiärminister 1908–1916? → H.H. Asquith
+* kund-0014 [Brittisk tronföljd] Från vilken tysk furstinnas ättlingar utgår den brittiska tronföljden sedan 1701? → Sofia av Hannover
+* kund-0042 [Brittiska drottningar] Vilken dansk prinsessa blev brittisk drottning och indisk kejsarinna 1901? → Alexandra
+* kund-0206 [Brittiska kungar] Vilken brittisk kung var far till både Edvard VIII och Georg VI? → Georg V
+* kund-0231 [Brittiska kungar] Vilken brittisk kung stannade med sin hustru kvar i London under hela andra världskriget? → Georg VI
+* kund-0098 [Brittiska premiärministrar] Vilken brittisk premiärminister var född i Kanada? → Andrew Bonar Law
+* kund-0101 [Brittiska premiärministrar] Vilken brittisk premiärminister var även seglare, musiker och författare? → Edward Heath
+* kund-0186 [Brittiska premiärministrar] Vem blev Storbritanniens första kvinnliga premiärminister? → Margaret Thatcher
+* kund-0224 [Brittiska premiärministrar] Vilken brittisk premiärminister ledde landet under Falklandskriget 1982? → Margaret Thatcher
+* kunc-0244 [Bröllopssalen] Vilken norsk kung lät uppföra Håkonshallen till sin sons bröllop? → Håkon Håkonsson
+kuna-0199 [Byggarkungen] Vad miste den danske kungen i ett sjöslag mot svenskarna 1644? → Synen på ena ögat
 kuna-0231 [Byggarkungen] Vilken dansk kung lät bygga Rundetårn i Köpenhamn? → Kristian IV
 kunb-0020 [Byggherrar] Vilken farao lät uppföra Memnons stoder i Thebe? → Amenhotep III
 his-0127 [Bysans] Vilken bysantinsk kejsare lät uppföra Hagia Sofia på 500-talet? → Justinianus I
 kuna-0159 [Bysans] Vem var den siste bysantinske kejsaren, död vid Konstantinopels fall 1453? → Konstantin XI
 kuna-0160 [Bysans] Vilken kejsare var gift med den bysantinska kejsarinnan Theodora? → Justinianus I
+* kund-0005 [Bysantinska riket] Vilken bysantinsk kejsarinna avsatte sin son och regerade själv 797–802? → Irene
 kunb-0173 [Bytte namn] Vilken amerikansk president hette ursprungligen Leslie Lynch King Jr.? → Gerald Ford
+* kunc-0062 [Dagmar i Ryssland] Vilken rysk tsar gifte sig med den danska prinsessan Dagmar? → Alexander III
+* kunc-0050 [Dansk brud] Vilken prinsessa gifte sig Karl XI med 1680? → Ulrika Eleonora av Danmark
+* kunc-0075 [Dansk drottning] Vilken brittisk kungs syster var Danmarks drottning Caroline Mathilde? → Georg III
+* kunc-0151 [Dansk drottning] Vilket lands drottning blev Gustaf VI Adolfs dotter Ingrid? → Danmarks
+* kunc-0190 [Dansk prinsessa] Från vilket land kom Gustav III:s drottning Sofia Magdalena? → Danmark
+* kunc-0104 [Dansk reformation] Efter vilket inbördeskrig blev Kristian III Danmarks kung 1536? → Grevefejden
 kuna-0213 [Danska helgon] I vilken stad dödades den danske kungen Knut den helige 1086? → Odense
 his-0093 [Danska kungar] Vilken dansk kung lät resa den stora Jellingestenen? → Harald Blåtand
-kuna-0197 [Danska kungar] Vem var far till den danske kungen Harald Blåtand? → Gorm den gamle
+kuna-0197 [Danska kungar] Vem var far till den danske kung som var far till Sven Tveskägg? → Gorm den gamle
+* kunc-0133 [Danska kungar] I vilken stad dog Danmarks kung Fredrik VIII oväntat under en promenad 1912? → Hamburg
+* kunc-0222 [Danska kungar] Vilken dansk kung regerade från 1947 till sin död 1972? → Fredrik IX
 kuna-0204 [Danska regalier] På vilket slott i Köpenhamn visas de danska riksregalierna? → Rosenborg
 kuna-0201 [Danska slott] Vilket slott i Köpenhamn hyser både Folketinget och Danmarks högsta domstol? → Christiansborg
 kuna-0202 [Danska slott] Av hur många separata palats består Amalienborg i Köpenhamn? → Fyra
 kuna-0203 [Danska slott] I vilken stad ligger Frederiksborgs slott, Skandinaviens största renässansslott? → Hillerød
 kuna-0246 [Danska slott] Vilken dansk kung lade 1574 grundstenen till Kronborg i Helsingør? → Fredrik II
+* kunc-0101 [Danska slott] Efter vilken drottning har Amalienborg fått sitt namn? → Sofia Amalia
 kunb-0242 [Danska statsministrar] Vem blev 1924 Danmarks första socialdemokratiska statsminister? → Thorvald Stauning
+* kunc-0211 [Danskt envälde] Vilket år infördes enväldet i Danmark? → 1660
+* kunc-0208 [Danskt sommarslott] Vilket danskt slott används som kungafamiljens sommarresidens och liknas vid svenska Solliden? → Marselisborg
 kunb-0070 [Den siste kejsaren] Vem var Kinas siste kejsare? → Puyi
-kunb-0071 [Den siste kejsaren] Över vilken japansk marionettstat utropades Puyi till kejsare 1934? → Manchukuo
+kunb-0071 [Den siste kejsaren] Vilken japansk marionettstat blev ett kejsardöme 1934? → Manchukuo
 kunb-0165 [Depressionen] Vilken president styrde USA 1929–1933, i början av den stora depressionen? → Herbert Hoover
 kunb-0167 [Depressionen] Vad kallades Franklin D. Roosevelts reformprogram mot den stora depressionen? → New Deal
+* kund-0049 [Diamanter] Hur skickades den riktiga Cullinandiamanten till England 1907? → I ett vanligt postpaket
+* kund-0052 [Diamanter] Vilken rysk kejsarinna lät infatta Orlovdiamanten i sin spira? → Katarina den stora
+* kund-0053 [Diamanter] Vilken fransk kung köpte den blå diamant som i dag kallas Hope-diamanten? → Ludvig XIV
 kunb-0099 [Diktatorer] Vem var Filippinernas president 1965–1986? → Ferdinand Marcos
 kunb-0102 [Diktatorer] Vilken kambodjansk ledare för Röda khmererna hette egentligen Saloth Sar? → Pol Pot
 kunb-0187 [Diktatorer] Vem tog makten i Chile genom militärkuppen 1973 och styrde landet till 1990? → Augusto Pinochet
 kunb-0191 [Diktatorer] Vem var Dominikanska republikens diktator från 1930 till 1961? → Rafael Trujillo
 kunb-0211 [Diktatorer] Vilket år genomförde Mussolinis fascister den så kallade marschen mot Rom? → 1922
 kunb-0163 [Domare och president] Vilken amerikansk president blev senare chefsdomare i USA:s högsta domstol? → William Howard Taft
+* kund-0097 [Downing Street] Vilken brittisk premiärminister var av walesisk härkomst och talade walesiska? → David Lloyd George
+* kund-0100 [Downing Street] Vilken brittisk premiärminister förknippas med misslyckandet i Suezkrisen 1956? → Anthony Eden
+* kund-0103 [Downing Street] Vilken Labourpolitiker var Storbritanniens premiärminister 1997–2007? → Tony Blair
+* kund-0218 [Downing Street] I vilket palats föddes Winston Churchill? → Blenheim Palace
+* kunc-0100 [Draktornet] Vad föreställer den karaktäristiska spiran på Børsen i Köpenhamn? → Fyra tvinnade draksvansar
 kuna-0177 [Drottning Kristina] I vilken kyrka i Rom ligger drottning Kristina begravd? → Peterskyrkan
 kuna-0178 [Drottning Kristina] Med vilken titel kröntes Kristina 1650? → Kung
+* kund-0044 [Drottning Viktoria] Hur många barn fick drottning Viktoria? → Nio
+* kund-0193 [Drottning Viktoria] Vilken brittisk monark blev den sista av huset Hannover? → Viktoria
+* kund-0194 [Drottning Viktoria] Hur gammal var drottning Viktoria när hon besteg tronen? → 18 år
 kunb-0004 [Drottning eller farao?] Vilken kvinna regerade Egypten som farao 1479–1457 f.Kr.? → Hatshepsut
+* kunc-0150 [Drottning i Dresden] Vilket rikes drottning blev Carola av Wasa 1873? → Sachsen
 his-0021 [Drottningar] Vilken svensk drottning abdikerade 1654 och flyttade till Rom? → Kristina
 his-0100 [Drottningar] Vilken brittisk monark regerade 1837–1901? → Viktoria
 his-0142 [Drottningar] Vilken engelsk drottning kallades jungfrudrottningen? → Elizabeth I
@@ -68,6 +148,16 @@ kunb-0030 [Drottningar] Vilken ökenstad var Zenobia drottning av på 200-talet?
 kunb-0091 [Drottningar] Vilket koreanskt rike styrdes av drottning Seondeok på 600-talet? → Silla
 kunb-0132 [Drottningar] Vilken ö styrdes av drottning Ranavalona I från 1828 till 1861? → Madagaskar
 kunb-0196 [Drottningar] Vem var den sista regenten i kungariket Hawaii? → Liliʻuokalani
+* kunc-0216 [Drottningens akademi] Vilken akademi instiftade drottning Lovisa Ulrika år 1753? → Vitterhetsakademien
+* kunc-0220 [Drottningens förebild] Vilken brittisk sjuksköterskepionjär inspirerade drottning Sophia när hon grundade Sophiahemmet? → Florence Nightingale
+* kunc-0086 [Drottningens gemål] Vilken dansk prins var gemål till Storbritanniens drottning Anna? → Georg av Danmark
+* kunc-0246 [Drottningens hus] Från vilket hertighus kom Karl X Gustavs drottning Hedvig Eleonora? → Holstein-Gottorp
+* kunc-0242 [Drottningens krets] Vilken berömd botaniker hörde till de lärda som drottning Lovisa Ulrika samlade i sitt bibliotek på Drottningholm? → Carl von Linné
+* kunc-0192 [Drottningens kupp] Vilken drottning planerade på 1750-talet en statskupp för att införa kungligt envälde? → Lovisa Ulrika
+* kunc-0184 [Drottningens sista vinter] I vilken stad dog Sveriges drottning Victoria av Baden år 1930? → Rom
+* kunc-0141 [Drottningens sjukhus] Vilken drottning grundade sjukhuset Sophiahemmet 1889 tillsammans med Oscar II? → Sofia av Nassau
+* kunc-0045 [Drottningholm] På vilken drottnings initiativ byggdes dagens Drottningholms slott från 1662? → Hedvig Eleonora
+* kund-0232 [Drottningmodern] Vad hette Elizabeth II:s mor som ogift? → Elizabeth Bowes-Lyon
 kuna-0087 [Dubbelmonarkin] Vilket år bildades dubbelmonarkin Österrike-Ungern? → 1867
 kuna-0139 [Dynastier] Vilken dynasti regerade både Portugal och Brasilien under 1800-talet? → Bragança
 kuna-0041 [Dynastinamn] Efter vilken växt har den engelska dynastin Plantagenet fått sitt namn? → Ginst
@@ -76,20 +166,38 @@ kunb-0018 [Efter Alexander] Vilken av Alexander den stores generaler tog makten 
 kunb-0203 [Efterkrigstiden] Vilken Labourledare var brittisk premiärminister 1945–1951? → Clement Attlee
 kunb-0168 [Efterträdare] Vem efterträdde Franklin D. Roosevelt som USA:s president 1945? → Harry S. Truman
 kunb-0171 [Efterträdare] Vem blev USA:s president efter mordet på John F. Kennedy 1963? → Lyndon B. Johnson
+* kund-0015 [Egyptens drottning] Med vilken romersk triumvir fick Kleopatra tre barn? → Marcus Antonius
+* kund-0166 [Egyptens drottning] Vilket djur ska Kleopatra enligt en av legenderna om hennes död ha låtit bita sig? → En giftorm
 kunb-0019 [Egyptens enare] Vilken kung ses traditionellt som den som enade Övre och Nedre Egypten? → Menes
 kunb-0251 [Egyptens presidenter] Vem var Egyptens president från 1981 till 2011? → Hosni Mubarak
+* kund-0238 [Elisabet I] Vilket kungahus var Elisabet I den sista monarken av? → Tudor
+* kund-0239 [Elisabet I] Under vilken engelsk monarks regeringstid besegrades den spanska armadan? → Elisabet I
+* kund-0043 [Elizabeth II] I vilket land befann sig prinsessan Elizabeth när hennes far dog och hon blev drottning 1952? → Kenya
+* kund-0204 [Elizabeth II] Vem var Storbritanniens premiärminister när Elizabeth II blev drottning 1952? → Winston Churchill
+* kund-0250 [Elizabeth II] Vilken brittisk monark har regerat längst tid? → Elizabeth II
+* kunc-0135 [Engelsk park] Vilken kung tog initiativ till Hagaparken i Solna? → Gustav III
+* kunc-0079 [Engelsk prinsessa] Vilken engelsk kung var far till Filippa, drottning av Sverige, Danmark och Norge på 1400-talet? → Henrik IV
+* kund-0009 [Engelska drottningar] Vilken engelsk drottning kallades Varginnan från Frankrike? → Isabella av Frankrike
+* kund-0012 [Engelska drottningar] Vilken engelsk drottning regerade tillsammans med sin make och kusin från 1689 till sin död 1694? → Maria II
+* kund-0211 [Engelska drottningar] Till minne av vilken drottning lät Edvard I resa de så kallade Eleanorkorsen? → Eleonora av Kastilien
 kunb-0128 [Envåldshärskare] Vem var Ugandas president och diktator 1971–1979? → Idi Amin
 kunb-0213 [Envåldshärskare] Vem var Portugals regeringschef och diktator 1932–1968? → António de Oliveira Salazar
 kunb-0111 [Erövrare] Vilken stad gjorde Timur Lenk till sin praktfulla huvudstad? → Samarkand
 kunb-0120 [Etiopien] Vem övertog Etiopiens kejsartron när Yohannes IV dödades i ett slag 1889? → Menelik II
 kunb-0121 [Etiopien] Vilken etiopisk kejsare hette Ras Tafari innan han kröntes 1930? → Haile Selassie
+* kund-0078 [Etiopien] I vilket land var negus negesti härskarens titel? → Etiopien
+* kunc-0058 [Ett namn från Ossian] Vem valde namnet Oscar åt den blivande svenske kungen Oscar I? → Napoleon Bonaparte
+* kund-0195 [Europas ledare] Vilken före detta FN-generalsekreterare var Österrikes förbundspresident 1986–1992? → Kurt Waldheim
 kuna-0040 [Europas mormor] Vilken brittisk monark kallades Europas mormor på grund av sina släktband? → Viktoria
+* kunc-0061 [Europas svärfar] Vilken dansk kung kallades Europas svärfar eftersom hans barn gifte in sig i många furstehus? → Kristian IX
 kuna-0088 [Exil] På vilken ö dog Österrikes siste kejsare Karl I i exil 1922? → Madeira
+* kunc-0077 [FN:s medlare] I vilket område medlade Folke Bernadotte på FN:s uppdrag 1948? → Palestina
+* kunc-0117 [Fader och son] Vilken kung var far till Gustav II Adolf? → Karl IX
 kunb-0149 [Far och son] Vilken amerikansk president var äldste son till presidenten John Adams? → John Quincy Adams
 kunb-0001 [Faraonernas Egypten] Vilken farao lät bygga den stora pyramiden i Giza, ett av världens sju underverk? → Cheops
 kunb-0003 [Faraonernas Egypten] Vilken arkitekt ledde bygget av farao Djosers trappstegspyramid? → Imhotep
 kunb-0005 [Faraonernas Egypten] Vilken farao förbjöd de gamla gudarna och lät dyrka solskivan Aton som ende gud? → Akhenaton
-kunb-0006 [Faraonernas Egypten] Vilken plats var Akhenatons nyanlagda huvudstad, som han kallade Atons horisont? → Amarna
+kunb-0006 [Faraonernas Egypten] Vilken plats var den nyanlagda huvudstad som en farao döpte till Atons horisont? → Amarna
 kunb-0008 [Faraonernas Egypten] Vem var enligt ett DNA-test från 2010 troligen Tutankhamons far? → Akhenaton
 vrl-0044 [Faraonernas land] Vilken farao lät uppföra templen i Abu Simbel? → Ramses II
 vrl-0045 [Faraonernas land] Vem var drottning och hustru till farao Akhenaton? → Nefertiti
@@ -102,24 +210,41 @@ kuna-0176 [Filosof vid hovet] Vilken fransk filosof bjöd drottning Kristina in 
 kuna-0156 [Filosofkejsaren] Vilken filosofi tog kejsar Marcus Aurelius intryck av redan i ungdomen? → Stoicismen
 kunb-0237 [Finlands presidenter] Vilken finsk president satt vid makten 1956–1981? → Urho Kekkonen
 kunb-0238 [Finlands presidenter] Vem var republiken Finlands förste president 1919–1925? → Kaarlo Juho Ståhlberg
+* kunc-0143 [Flygolyckan] På vilken flygplats omkom arvprins Gustaf Adolf i en flygolycka 1947? → Kastrup
 kuna-0022 [Folkets prinsessa] I vilken stad omkom prinsessan Diana i en bilolycka 1997? → Paris
 kunb-0231 [Folkhemmet] Vilken svensk statsminister förknippas med begreppet folkhemmet? → Per Albin Hansson
+* kunc-0154 [Folkkungen] Vilket färdmedel tog Norges kung Olav V enligt en känd anekdot till skidspåren under oljekrisens bilförbud? → Spårvagnen
 kunb-0075 [Folkrepubliken] Vilket år inledde Mao Zedong den så kallade kulturrevolutionen? → 1966
 kunb-0076 [Folkrepubliken] Vem blev Folkrepubliken Kinas förste premiärminister 1949? → Zhou Enlai
 kunb-0077 [Folkrepubliken] Vem var Kinas högste ledare från 1978 fram till sin död 1997? → Deng Xiaoping
 vrl-0092 [Forntida Indien] Vilken kung i Mauryariket antog buddhismen och spred den i sitt rike? → Ashoka
 his-0030 [Forntiden] Vilken babylonisk kung är känd för en av världens äldsta lagsamlingar? → Hammurabi
 kuna-0044 [Frankerkungar] Vilken frankisk kung lät döpa sig i Reims, enligt traditionen år 496? → Klodvig I
+* kund-0104 [Frankrikes ledare] Vem var statschef i Vichyregimen i Frankrike 1940–1944? → Philippe Pétain
+* kund-0105 [Frankrikes ledare] Vem var Frankrikes president 1969–1974? → Georges Pompidou
+* kund-0106 [Frankrikes ledare] Vem var Frankrikes president 1974–1981? → Valéry Giscard d'Estaing
+* kund-0107 [Frankrikes ledare] Vilken blivande fransk president blev 1977 förste borgmästare i Paris sedan Pariskommunen? → Jacques Chirac
+* kund-0017 [Franska drottningar] Vem var mor till Ludvig XIV? → Anna av Österrike
+* kund-0018 [Franska drottningar] Vilken flamländsk mästare var hovmålare åt Frankrikes drottning Maria av Medici? → Peter Paul Rubens
+* kund-0214 [Franska drottningar] I vilken stad föddes Marie-Antoinette? → Wien
 kuna-0046 [Franska kungar] Vilket år kröntes Hugo Capet, stamfader för den capetingiska ätten? → 987
 kunb-0252 [Franska presidenter] Vem var Frankrikes president 1981–1995? → François Mitterrand
 his-0092 [Franska revolutionen] Vilken fransk drottning avrättades i oktober 1793? → Marie-Antoinette
 kunb-0204 [Franska revolutionen] Vilken revolutionär var en av de ledande gestalterna under skräckväldet i Frankrike 1793–1794? → Maximilien de Robespierre
 kuna-0089 [Fredrik den store] Vid vilket slott i Potsdam begravdes Fredrik den store till slut 1991? → Sanssouci
 kunb-0174 [Fredsavtal] Vilken amerikansk president låg bakom Camp David-avtalen 1978 mellan Egypten och Israel? → Jimmy Carter
+* kunc-0018 [Fredsbrud] Vilket tillnamn fick Inge den äldres dotter Margareta, som 1101 giftes bort med Norges kung Magnus Barfot? → Fredkulla
 kunb-0127 [Fredspris] Tillsammans med vilken israelisk premiärminister fick Anwar Sadat Nobels fredspris 1978? → Menachem Begin
 kunb-0162 [Fredspris] Vilken amerikansk president fick Nobels fredspris 1906 för sin medling i rysk-japanska kriget? → Theodore Roosevelt
 kunb-0208 [Fredspris] Vilken västtysk förbundskansler fick Nobels fredspris 1971 för sin östpolitik? → Willy Brandt
 kunb-0218 [Fredspris] Vilken sovjetisk ledare fick Nobels fredspris 1990? → Michail Gorbatjov
+* kund-0110 [Fredspristagare] Vilken tysk politiker delade Nobels fredspris 1926 med fransmannen Aristide Briand? → Gustav Stresemann
+* kund-0126 [Fredspristagare] Vilken före detta finländsk president fick Nobels fredspris 2008? → Martti Ahtisaari
+* kund-0131 [Fredspristagare] Vilken svensk statsminister delade Nobels fredspris 1921 med norrmannen Christian Lange? → Hjalmar Branting
+* kund-0140 [Fredspristagare] Vilka två israeler delade Nobels fredspris 1994 med Yassir Arafat? → Yitzhak Rabin och Shimon Peres
+* kund-0145 [Fredspristagare] Vilken japansk premiärminister fick Nobels fredspris 1974? → Eisaku Sato
+* kund-0146 [Fredspristagare] Vilken sydkoreansk president fick Nobels fredspris 2000 för sin solskenspolitik mot Nordkorea? → Kim Dae-jung
+* kunc-0237 [Frihamnen] Vilken stad i Bohuslän gjorde Gustav III till frihamn? → Marstrand
 kunb-0061 [Frihetskämpar] I vilket land levde Mahatma Gandhi en tid innan han återvände till Indien 1914? → Sydafrika
 kuna-0142 [Frihetskämpe] Vilket tillnamn har Vilhelm I av Oranien, ledare för det nederländska upproret? → Den tyste
 kuna-0143 [Frihetskämpe] I vilken stad mördades Vilhelm av Oranien 1584? → Delft
@@ -132,13 +257,22 @@ kunb-0221 [Från scen till slott] Vilken dramatiker blev Tjeckoslovakiens presid
 kuna-0072 [Från slott till museum] Vilket berömt museum i Paris var tidigare ett kungligt palats? → Louvren
 kunb-0053 [Furstar i Indien] Vilket indiskt furstendöme styrde Tipu Sultan 1782–1799? → Mysore
 kunb-0054 [Furstar i Indien] Vilken sikhisk maharaja erövrade Lahore 1799 och gjorde staden till sin huvudstad? → Ranjit Singh
+* kunc-0186 [Furstbiskopen] Vilket furstbiskopsdöme styrde Adolf Fredrik innan han blev Sveriges kung? → Lübeck
+* kund-0220 [Furstendömen] Vilka tre furstendömen finns i dag i Europa? → Andorra, Liechtenstein och Monaco
 kunb-0166 [Fyra val] Vilken amerikansk president vann fyra presidentval? → Franklin D. Roosevelt
+* kunc-0017 [Fyrisvallarna] Vem besegrade Erik Segersäll i slaget vid Fyrisvallarna enligt sagorna? → Styrbjörn
 his-0096 [Fältslag] Vilken norsk kung stupade vid Stamford Bridge 1066? → Harald Hårdråde
 kunb-0031 [Fångad kejsare] Vilken romersk kejsare tillfångatogs av den persiske kungen Shapur I år 260? → Valerianus
+* kunc-0181 [Fångenskap] På vilket danskt slott dog den avsatte Kristian II år 1559? → Kalundborgs slott
+* kunc-0073 [Född i England] I vilket land föddes Norges kung Olav V år 1903? → England
+* kunc-0250 [Född i Italien] I vilken stad föddes Oscar I:s drottning Josefina år 1807? → Milano
 kunb-0228 [Född i New York] Vilken irländsk premiärminister och president var född i New York? → Éamon de Valera
+* kunc-0176 [Född i Paris] I vilken stad föddes den svenske kungen Oscar I år 1799? → Paris
 kunb-0164 [Född på nationaldagen] Vilken amerikansk president, i tjänst 1923–1929, föddes den 4 juli? → Calvin Coolidge
 kunb-0207 [Förbundskanslern] Vem blev Västtysklands förste förbundskansler 1949? → Konrad Adenauer
 kuna-0121 [Före Romanov] Vilken dynasti styrde i Ryssland fram till 1598? → Rurikdynastin
+* kunc-0124 [Före kungatiden] Vad hette Gustav Vasa ursprungligen? → Gustav Eriksson
+* kunc-0232 [Förmyndarregent] Vem var regent som förmyndare för den unge Karl XI från 1660? → Hedvig Eleonora
 kunb-0100 [Första kvinnan] Vem blev 1986 Filippinernas första kvinnliga president? → Corazon Aquino
 kunb-0241 [Första kvinnan] Vem blev 1980 världens första demokratiskt valda kvinnliga statsöverhuvud? → Vigdís Finnbogadóttir
 kunb-0226 [Förste premiärministern] Vem var Kanadas förste premiärminister från 1867? → John A. Macdonald
@@ -146,148 +280,290 @@ kunb-0227 [Förste premiärministern] Vem blev Australiens förste premiärminis
 kunb-0137 [Förste presidenten] Vilket land fick Kenneth Kaunda som sin förste president 1964? → Zambia
 kuna-0161 [Galna kejsare] Vilken romersk kejsare ska enligt anekdoter ha velat göra sin häst till konsul? → Caligula
 kunb-0129 [Gamla landsnamn] Vad hette Kongo-Kinshasa under Mobutu Sese Sekos styre? → Zaire
+* kunc-0180 [Gatunamn] Vilken drottning hyllades med namnet Drottninggatan i Stockholm på 1630-talet? → Kristina
 kunb-0158 [Generaler som presidenter] Vilken general från amerikanska inbördeskriget blev USA:s 18:e president? → Ulysses S. Grant
 kunb-0169 [Generaler som presidenter] Vilken amerikansk president hade varit de allierades överbefälhavare i Europa under andra världskriget? → Dwight D. Eisenhower
 kuna-0103 [Giftermål] Vilket område fick Maximilian I genom giftermålet med Maria av Burgund 1477? → Nederländerna
+* kunc-0236 [Gisslan] Vart fördes den unge Gustav Eriksson (Vasa) som gisslan av Kristian II? → Till Danmark
 kunb-0012 [Gizaplatån] Vilken farao förknippas med den näst största pyramiden i Giza och sfinxen? → Chefren
 kunb-0013 [Gizaplatån] Vilken farao lät uppföra den minsta av de tre stora pyramiderna i Giza? → Mykerinos
 his-0135 [Gotland] Vilken dansk kung brandskattade Visby 1361? → Valdemar Atterdag
+* kunc-0241 [Gravgåtan] Vad meddelades 2011 efter undersökningen av skeletten i den förmodade graven efter Magnus Ladulås? → Att det inte var hans familj
 kuna-0151 [Grekisk kung] Från vilket tyskt furstehus kom Greklands förste kung i modern tid, Otto? → Wittelsbach
 kuna-0152 [Grekisk kung] Vilket år avskaffade militärjuntan officiellt den grekiska monarkin? → 1973
 kuna-0250 [Grekisk kung] Från vilket lands kungahus kom Greklands kung Georg I? → Danmark
+* kunc-0152 [Grevlig titel] Vilket land stod bakom titeln greve af Wisborg, som Folke Bernadotte bar? → Luxemburg
+* kunc-0035 [Gripsholm] Vems släktvapen, ett griphuvud, har gett namn åt Gripsholms slott? → Bo Jonsson Grip
+* kunc-0189 [Gripsholm] Vilken kung började bygga dagens Gripsholms slott 1537? → Gustav Vasa
 kunb-0034 [Grundade städer] Vilken stad grundade kalifen al-Mansur år 762? → Bagdad
 kuna-0200 [Grundlagen] Vilken dansk kung undertecknade Danmarks grundlag 1849? → Fredrik VII
+* kunc-0194 [Grundlagen] Vilken grundlag avskaffade begreppet Kunglig Majestät som beteckning för regeringsmakten? → 1974 års regeringsform
 kunb-0150 [Grundlagsfäder] Vilken av USA:s presidenter brukar räknas som en av konstitutionens fäder och författade Federalist Papers? → James Madison
 kunb-0108 [Gudavinden] Vems flotta skingrades 1281 av den storm som japanerna kallade kamikaze? → Kublai khan
-kuna-0184 [Gustavianska tiden] Vilket år genomförde Gustav III sin statskupp? → 1772
+* kunc-0022 [Gustav Vasas hustrur] Hur många drottningar hade Gustav Vasa under sitt liv? → Tre
+kuna-0184 [Gustavianska tiden] Vilket år gjorde den svenske kungen sin statskupp som avslutade frihetstiden? → 1772
 kuna-0081 [Habsburgarna] I vilket nuvarande land ligger borgen Habsburg, som gett dynastin dess namn? → Schweiz
 kuna-0082 [Habsburgarna] Vilken habsburgare var tysk-romersk kung 1273–1291? → Rudolf I
+* kund-0022 [Habsburgarna] I vilket krig tvingades Maria Teresia 1748 avstå Schlesien till Preussen? → Österrikiska tronföljdskriget
+* kund-0207 [Habsburgarna] Vem var Maria Teresia gift med? → Frans I Stefan
 kuna-0058 [Habsburgsk dotter] Vem var Marie-Antoinettes mor? → Maria Teresia
-kunb-0040 [Haremet] Vilken inflytelserik hustru till Süleyman I kom ursprungligen från Ukraina? → Roxelana
-kunb-0223 [Hedersnamn] Vad betyder hedersnamnet Atatürk, som Mustafa Kemal fick 1933? → Turkarnas fader
+* kunc-0231 [Halvbröder] Vilken norsk kung var halvbror till Harald Hårdråde? → Olav den helige
+kunb-0040 [Haremet] Vilken inflytelserik hustru till en osmansk sultan kom ursprungligen från Ukraina? → Roxelana
+* kund-0031 [Hawaii] Vilken känd sång komponerade den hawaiiska drottningen Liliʻuokalani? → Aloha ʻOe
+kunb-0223 [Hedersnamn] Vad betyder hedersnamnet Atatürk, som en turkisk ledare fick 1933? → Turkarnas fader
 kuna-0047 [Helgonkungen] Vilken fransk kung dog under ett korståg vid Tunis 1270 och vördas som helgon? → Ludvig IX
 kuna-0167 [Helgonkungen] Vilken kung är Stockholms skyddshelgon? → Erik den helige
+* kunc-0013 [Helgonkungen] I vilken nuvarande stad dödades Erik den helige 1160 enligt legenden? → Uppsala
+* kunc-0153 [Helsingfors] Vilken rysk kejsares staty står mitt på Senatstorget i Helsingfors? → Alexander II
 kuna-0006 [Henrik VIII:s fruar] Vilken av Henrik VIII:s hustrur var mor till Elisabet I? → Anne Boleyn
 kuna-0222 [Henrik VIII:s fruar] Vilken av Henrik VIII:s hustrur födde honom sonen Edvard? → Jane Seymour
 kuna-0223 [Henrik VIII:s fruar] Vem var mor till Englands drottning Maria I? → Katarina av Aragonien
+* kund-0010 [Henrik VIII:s hustrur] Vilken av Henrik VIII:s hustrur var hertigdotter från Rhenlandet och drottning bara under år 1540? → Anna av Kleve
+* kund-0011 [Henrik VIII:s hustrur] Vem var Henrik VIII:s sista hustru? → Katarina Parr
+* kund-0165 [Henrik VIII:s hustrur] Vilken av Henrik VIII:s hustrur avrättades 1536? → Anne Boleyn
+* kund-0217 [Henrik VIII:s hustrur] Vem var Katarina av Aragonien gift med innan hon gifte sig med Henrik VIII? → Hans äldre bror Arthur
+* kunc-0030 [Hertigdömen] Vilket hertigdöme fick Johan III av sin far Gustav Vasa? → Finland
+* kunc-0245 [Hertiginnan] Vilket landskap var prinsessan Lilian hertiginna av? → Halland
+* kunc-0223 [Hertigtitel] Vilket landskap var Gustaf VI Adolf hertig av? → Skåne
+* kunc-0185 [Hessisk kung] Vilket tyskt lantgrevskap regerade Sveriges kung Fredrik I över från 1730? → Hessen-Kassel
+* kunc-0164 [Holländsk drottning] Från vilket land kom Karl XV:s drottning Lovisa? → Nederländerna
+* kunc-0107 [Hovets chef] Vilken titel har chefen för det svenska kungliga hovet? → Riksmarskalk
+* kunc-0140 [Hovets dagbok] Vilken svensk drottning är berömd för sin dagbok om livet vid hovet 1775–1817? → Hedvig Elisabet Charlotta
+* kunc-0193 [Hovets musiker] Vilken orkester har sitt ursprung i hovmusikerna hos Gustav Vasa 1526? → Kungliga Hovkapellet
+* kund-0065 [Hovets titlar] Vilken titel bär Spaniens tronföljare sedan 1388? → Prins av Asturien
+* kund-0067 [Hovets titlar] I vilket nuvarande land låg furstendömet Oranien, som gett namn åt titeln prins av Oranien? → Frankrike
+* kund-0069 [Hovets titlar] Vilken titel fick Henrik VIII av påven 1521 för en skrift mot Martin Luther? → Trons försvarare
+* kund-0249 [Hovets titlar] Vilken formell titel bär Belgiens monark? → Belgarnas kung
 kunb-0176 [Huggna i sten] Vilken av presidenterna på Mount Rushmore var president på 1900-talet? → Theodore Roosevelt
 kunb-0259 [Härskartitlar] Vilken titel bar Persiens och senare Irans monarker? → Shah
 kunb-0261 [Härskartitlar] Vilken titel bar inkarikets härskare? → Sapa Inka
+* kund-0060 [Härskartitlar] Vad betyder den indiska härskartiteln maharadja? → Stor konung
+* kund-0062 [Härskartitlar] Vilken titel bar statschefen i republiken Venedig? → Doge
+* kund-0072 [Härskartitlar] Vad betyder härskartiteln emir egentligen? → Befälhavare
+* kund-0076 [Härskartitlar] Vilket ord användes i dagligt tal om den brittiska kronans främste representant i Indien? → Vicekung
 his-0098 [Imperier] Vem blev den turkiska republikens förste president 1923? → Mustafa Kemal Atatürk
 his-0131 [Imperier] Vilken mogulkejsare lät bygga Taj Mahal? → Shah Jahan
 kunb-0153 [Inbördeskriget] Vilket parti tillhörde Abraham Lincoln? → Republikanerna
 kunb-0156 [Inbördeskriget] Vem var president i Amerikas konfedererade stater? → Jefferson Davis
 kunb-0258 [Inbördeskriget] Vem var USA:s president under amerikanska inbördeskriget? → Abraham Lincoln
+* kund-0182 [Indiens drottningar] Vilken indisk drottning blev en av de ledande gestalterna i upproret 1857? → Lakshmibai av Jhansi
+* kund-0212 [Indiens drottningar] Vilket sultanat styrdes av Razia Sultan 1236–1240? → Delhisultanatet
 kunb-0057 [Indiens ledare] Vem var Indiens förste premiärminister? → Jawaharlal Nehru
+* kund-0225 [Indiens ledare] Vilket efternamn hade Indira Gandhi när hon föddes? → Nehru
 kunb-0048 [Indiska riken] Vem grundade det indiska Mauryariket? → Chandragupta Maurya
 kunb-0052 [Indiska riken] Vem grundade det indiska marathaväldet? → Shivaji
 kunb-0139 [Inkariket] Vilken inka lät bygga Machu Picchu omkring 1440? → Pachacútec
 kunb-0141 [Inkariket] Mot vilken halvbror utkämpade Atahualpa ett inbördeskrig om inkariket? → Huáscar
 kunb-0143 [Inkariket] Vem var den siste ledaren av inkastaten i Vilcabamba och avrättades av spanjorerna 1572? → Túpac Amaru
 kunb-0045 [Irans siste shah] Vilket år lämnade Irans siste shah, Mohammad Reza Pahlavi, landet? → 1979
+* kund-0164 [Irlands ledare] Vem var Irlands första kvinnliga president, 1990–1997? → Mary Robinson
 kuna-0211 [Islands kung] Vilken dansk kung var även kung av Island från 1918 till 1944? → Kristian X
+* kund-0236 [Israels ledare] I vilken amerikansk stad bosatte sig Golda Meirs familj när hon var barn? → Milwaukee
 kuna-0140 [Italiens enande] Vem blev det enade Italiens förste kung 1861? → Viktor Emanuel II
 kunb-0210 [Italiens enande] Vem var det enade Italiens förste premiärminister 1861? → Camillo di Cavour
 kuna-0141 [Italiens kungar] Hur länge var Umberto II kung av Italien 1946? → En månad
+* kund-0116 [Italiens ledare] Vilken fotbollsklubb ägde Italiens förre premiärminister Silvio Berlusconi i många år? → AC Milan
 kunb-0083 [Japans kejsare] Vilken japansk kejsare har gett namn åt restaurationen då kejsarmakten återinfördes på 1860-talet? → Meiji
 kunb-0084 [Japans kejsare] Vilken japansk kejsare regerade från 1926 till sin död 1989? → Hirohito
+* kund-0168 [Japans kejsare] Vilken japansk kejsare regerade från 1989 till 2019? → Akihito
+* kund-0035 [Japans kejsarinnor] Vilket land styrdes kring år 600 av Suiko, den första kända kvinnan på tronen? → Japan
+* kund-0175 [Japans regalier] Vilket av dessa föremål hör till Japans tre heliga kejserliga regalier? → En spegel
+* kund-0075 [Japanska titlar] Vad betyder den japanska titeln sei'i taishōgun, förkortad shogun? → Fältherre som kväser barbarer
+* kund-0079 [Japanska titlar] Vad kallades Japans länsherrar under medeltiden? → Daimyo
+* kunc-0031 [Johan III] Vad kallades den katolskt färgade gudstjänstordning som Johan III lät utarbeta? → Röda boken
+* kunc-0198 [Johans drottning] Vilken adelsdam blev Johan III:s andra drottning 1585? → Gunilla Bielke
+* kund-0187 [Jubileer] Vad kallades Elizabeth II:s firande av 60 år på tronen 2012? → Diamantjubileet
 kunb-0219 [Jugoslavien] Vilken ledare styrde Jugoslavien från 1945 till sin död 1980? → Josip Broz Tito
 kuna-0068 [Julimonarkin] Vem valdes 1830 till fransmännens konung efter Karl X? → Ludvig Filip I
-kuna-0049 [Jungfrun av Orléans] Vilken fransk kung kunde krönas i Reims tack vare Jeanne d'Arc? → Karl VII
+kuna-0049 [Jungfrun av Orléans] Vilken fransk kung kunde krönas tack vare Jeanne d'Arc? → Karl VII
 kunb-0041 [Kalifer] Vem blev den förste kalifen efter Muhammeds död år 632? → Abu Bakr
 his-0144 [Kalla kriget] Vilken amerikansk president avgick 1974 efter Watergateaffären? → Richard Nixon
 kunb-0243 [Kalla kriget] Vilken rumänsk diktator avrättades på juldagen 1989? → Nicolae Ceaușescu
 kunb-0253 [Kalla kriget] Vilket land utropades till världens första ateistiska stat 1967 under Enver Hoxha? → Albanien
+* kund-0092 [Kalla kriget] Vilken amerikansk president lade 1947 fram en doktrin om stöd till Grekland och Turkiet mot kommunismen? → Harry S. Truman
+* kund-0226 [Kalla kriget] Vilken amerikansk president var i ämbetet under både Grisbuktsinvasionen och Kubakrisen? → John F. Kennedy
+* kund-0152 [Kanadas ledare] Vilken kanadensare fick Nobels fredspris 1957 för sin roll i Suezkrisen? → Lester B. Pearson
+* kund-0153 [Kanadas ledare] Vem var Kanadas första kvinnliga premiärminister, år 1993? → Kim Campbell
+* kund-0201 [Kanadas ledare] Vem var Kanadas premiärminister 1968–1979 och 1980–1984? → Pierre Trudeau
 kuna-0076 [Kardinalen] Vilken kardinal fick 1624 styra Frankrike åt Ludvig XIII? → Richelieu
 kuna-0243 [Kardinalen] Vilken italienskfödd kardinal var Frankrikes försteminister från 1642 till 1661? → Jules Mazarin
+* kunc-0136 [Karl Johans slott] Vilken kungs lustslott var Rosendal på Djurgården? → Karl XIV Johan
 kuna-0101 [Karl V] Vid vilket kloster i Spanien dog kejsar Karl V 1558? → Yuste
 kuna-0102 [Karl V] I vilken stad i nuvarande Belgien föddes kejsar Karl V år 1500? → Gent
 kuna-0180 [Karl XII] Nära vilken stad i Osmanska riket låg Karl XII:s läger när kalabaliken utbröt 1713? → Bender
 kuna-0232 [Karl XII] Vem var Karl XII:s far? → Karl XI
+* kunc-0051 [Karl XII:s högkvarter] I vilken stad hade Karl XII sitt högkvarter från hösten 1716? → Lund
+* kunc-0205 [Karl XII:s ritt] Till vilken stad i Svenska Pommern kom Karl XII i november 1714, förklädd till kurir? → Stralsund
 kuna-0105 [Karl den store] Från vilken stad styrde Karl den store sitt frankiska rike? → Aachen
+* kunc-0043 [Karolinerna] Från vilket tyskt furstehus kom Karl X Gustavs far? → Pfalz-Zweibrücken
 kuna-0240 [Karolingerna] Vem var far till Karl den store? → Pippin den lille
+* kunc-0233 [Karolinsk armé] Vilket system för arméns försörjning införde Karl XI i sin yngre form 1682? → Indelningsverket
 kuna-0110 [Katarina den stora] Vilken rysk härskarinna föddes som den tyska prinsessan Sophie av Anhalt-Zerbst? → Katarina den stora
+* kunc-0082 [Katarinas morbror] Vilken svensk kung var morbror till Rysslands kejsarinna Katarina den stora? → Adolf Fredrik
+* kunc-0203 [Katolsk drottning] Vilken tro behöll Oscar I:s drottning Josefina? → Den katolska
+* kund-0007 [Kaukasus] Vilket land styrdes av drottning Tamar, vars regeringstid räknas som en guldålder? → Georgien
 kunb-0181 [Kejsare i Amerika] Vilken österrikisk ärkehertig var kejsare av Mexiko 1864–1867? → Maximilian
 kunb-0182 [Kejsare i Amerika] Vem förklarade Brasilien självständigt 1822 och blev landets förste kejsare? → Pedro I
 kuna-0165 [Kejsare på film] Vilken romersk kejsares regeringstid skildras fritt i filmen Gladiator från år 2000? → Commodus
 kuna-0092 [Kejsarens exil] Till vilket land gick den tyske kejsaren Vilhelm II i exil 1918? → Nederländerna
+* kund-0227 [Kejsarens garde] Vad kallades de romerska kejsarnas livvaktsstyrka? → Praetoriangardet
+* kunc-0169 [Kejsarens syster] Vilken tysk-romersk kejsare var bror till Kristian II:s drottning Elisabet? → Karl V
 kuna-0163 [Kejsarens ö] Till vilken ö drog sig kejsar Tiberius tillbaka år 27? → Capri
 kuna-0066 [Kejsarfamiljen] Hur var kejsar Napoleon III släkt med Napoleon I? → Brorson
+* kund-0002 [Kejsarhustrur] Vad hette kejsar Augustus hustru, som han var gift med i 52 år? → Livia
 kuna-0085 [Kejsarinnan Sisi] I vilken stad mördades den österrikiska kejsarinnan Elisabeth, kallad Sisi, 1898? → Genève
+* kund-0023 [Kejsarinnan Sisi] I vilken stad föddes kejsarinnan Elisabeth av Österrike, kallad Sisi? → München
 kuna-0064 [Kejsarinnor] Vad hette Napoleons första hustru? → Joséphine de Beauharnais
 kuna-0114 [Kejsarinnor] Vilken rysk kejsarinna var dotter till Peter den store? → Elisabet
 kuna-0225 [Kejsarinnor] Vilken österrikisk ärkehertiginna gifte sig Napoleon med 1810? → Marie Louise
 kunb-0064 [Kejsarinnor] Vem var Kinas enda kvinnliga kejsare? → Wu Zetian
+* kund-0004 [Kejsarinnor] I vilken italiensk stad finns kejsarinnan Galla Placidias mausoleum? → Ravenna
+* kund-0024 [Kejsarinnor] På vilken ö i Västindien föddes Napoleons kejsarinna Joséphine? → Martinique
+* kund-0025 [Kejsarinnor] Från vilket land kom kejsarinnan Eugénie, gift med Napoleon III? → Spanien
+* kund-0027 [Kejsarinnor] Vilken belgisk prinsessa var kejsarinna av Mexiko 1864–1867? → Charlotte
 kuna-0077 [Kejsarkröningar] Vilken tysk kung lät kröna sig till kejsare i Rom år 962? → Otto I
 kuna-0060 [Kejsarkröningen] Vem satte kejsarkronan på Napoleons huvud vid kröningen 1804? → Napoleon själv
 kuna-0061 [Kejsarkröningen] I vilken kyrka kröntes Napoleon till kejsare 1804? → Notre-Dame de Paris
+* kund-0003 [Kejsarmödrar] Vilken romersk kejsare var son till Agrippina den yngre? → Nero
+* kund-0026 [Kejsarmödrar] Vem var mor till kejsar Napoleon III? → Hortense de Beauharnais
 kuna-0157 [Kejsarpalats] I vilken nuvarande kroatisk stad byggde kejsar Diocletianus sitt stora palats? → Split
-kuna-0245 [Kejsarpalats] Vad kallades det palatskomplex som Nero lät bygga i Rom efter den stora branden? → Domus Aurea
+kuna-0245 [Kejsarpalats] Vad kallades det palatskomplex som en romersk kejsare lät bygga efter den stora branden i Rom? → Domus Aurea
 kuna-0227 [Kejsarstaden] I vilken stad ligger det före detta kejserliga residenset Hofburg? → Wien
+* kunc-0131 [Kejserlig släkt] Vilken tysk kejsare var morfar till Sveriges drottning Victoria av Baden? → Vilhelm I
+* kunc-0059 [Kejserligt blod] Vilken svensk drottning var sondotter till kejsarinnan Joséphine? → Josefina av Leuchtenberg
 kunb-0255 [Kennedy] Vem var USA:s förste katolske president? → John F. Kennedy
+* kunc-0088 [Kiev och Sverige] Vilken storfurste av Kiev var gift med Olof Skötkonungs dotter Ingegerd? → Jaroslav I
+* kunc-0046 [Kina slott] Vilken drottning fick det första Kina slott på Drottningholm i födelsedagsgåva 1753? → Lovisa Ulrika
 vrl-0072 [Kinas dynastier] Vem var Kinas förste kejsare? → Qin Shi Huangdi
 vrl-0073 [Kinas dynastier] Under vilka två dynastier användes Förbjudna staden av det kejserliga hovet? → Ming och Qing
+* kund-0040 [Kinas härskarinna] Vilket palats renoverade änkekejsarinnan Cixi, delvis med pengar ur flottans budget? → Sommarpalatset
 kunb-0062 [Kinas kejsare] Vilken kejsares mausoleum vaktas av Terrakottaarmén? → Qin Shi Huangdi
 kunb-0065 [Kinas kejsare] Vilken Mingkejsare flyttade rikets huvudstad till Peking? → Yongle
 kunb-0067 [Kinas kejsare] Vilken Qingkejsare regerade över Kina från 1661 till 1722? → Kangxi
 kunb-0078 [Kinas kejsare] Vilken kinesisk kejsare tog makten år 626 vid incidenten vid Xuanwuporten? → Tang Taizong
+* kund-0071 [Kinas kejsare] Vilken kinesisk doktrin innebar att en kejsare som handlade orätt kunde avsättas? → Himlens mandat
+* kund-0144 [Kinas ledare] Vem utsåg Mao Zedong 1976 till sin tänkbare efterträdare? → Hua Guofeng
 kunb-0063 [Kinesiska dynastier] Vem var den förste kejsaren av Handynastin? → Liu Bang
 kunb-0068 [Kinesiska dynastier] Vilket folk tillhörde kejsarna under Kinas Qingdynasti? → Manchuer
 kunb-0016 [Kleopatra] Vad kallades den son som Kleopatra fick med Julius Caesar? → Caesarion
 kunb-0017 [Kleopatra] Vilken drottning räknas som Egyptens sista farao? → Kleopatra VII
 kuna-0033 [Klosterkyrkan] Vilken kung grundade Westminster Abbey på 1000-talet? → Edvard Bekännaren
+* kunc-0168 [Klostret i Vadstena] Vilken kung gav tillsammans med drottning Blanka en stor donation till ett nytt kloster i Vadstena? → Magnus Eriksson
+* kunc-0066 [Knuts drottning] Vem gifte sig Knut den store med år 1017? → Emma av Normandie
+* kunc-0128 [Knuts far] Vem var far till Knut den store? → Sven Tveskägg
+* kunc-0065 [Knuts söner] Vilken son till Knut den store var kung av Danmark och, från 1040, även av England? → Hardeknut
 kuna-0111 [Konstskatter] Vilket berömt museum i Sankt Petersburg lät Katarina den stora bygga? → Eremitaget
 kunb-0089 [Koreanska halvön] Vem var Nordkoreas ledare från 1948 fram till sin död 1994? → Kim Il-sung
 kunb-0090 [Koreanska halvön] Vem var Sydkoreas förste president? → Syngman Rhee
 kunb-0092 [Koreanska halvön] Vilken general var Sydkoreas ledare från 1961 fram till sin död 1979? → Park Chung-hee
 kunb-0088 [Koreanska kungar] Vem var den förste monarken av Joseondynastin i Korea? → Taejo
+* kund-0036 [Koreas drottningar] Vilket land styrdes de facto av drottning Min under perioden 1866–1895? → Korea
+* kund-0147 [Koreas ledare] Vem var Nordkoreas ledare mellan 1994 och 2011? → Kim Jong-il
 kuna-0079 [Korsfararkejsaren] Vilken tysk-romersk kejsare drunknade i en flod under tredje korståget 1190? → Fredrik I Barbarossa
 kunb-0035 [Korstågen] Vilken dynasti grundade sultanen Saladin? → Ayyubiderna
 kunb-0152 [Kort sejour] Vilken amerikansk president, vald 1840, dog redan i april 1841? → William Henry Harrison
 kuna-0009 [Kortast på tronen] Vilken engelsk regent kallas niodagarsdrottningen? → Jane Grey
+* kunc-0159 [Krig i öster] Mot vilket land inledde Karl X Gustav krig sommaren 1655? → Polen
+* kund-0006 [Krigardrottningar] Vilken drottning förde befäl över egna skepp på perserkungens sida vid Salamis 480 f.Kr.? → Artemisia
+* kunc-0121 [Krigsårens kung] Vem var Sveriges kung under hela andra världskriget? → Gustaf V
+* kunc-0042 [Kristinas tro] I vilken stad avlade drottning Kristina offentligt sin katolska trosbekännelse 1655? → Innsbruck
 kuna-0025 [Kronjuvelerna] I vilken byggnad i London förvaras de brittiska kronjuvelerna? → Tower of London
+* kunc-0112 [Kronjuvelerna] Vad heter museet under Stockholms slott där Sveriges riksregalier visas? → Skattkammaren
+* kund-0047 [Kronjuvelerna] Vilken brittisk krona används numera enbart vid själva kröningsceremonin? → Sankt Edvards krona
+* kund-0048 [Kronjuvelerna] Vid vilket årligen återkommande tillfälle bär den brittiska monarken Imperial State Crown? → Parlamentets öppning
+* kund-0188 [Kronjuvelerna] I vilket brittiskt regalium sitter diamanten Cullinan I, kallad Stora Afrikastjärnan? → Spiran
+* kund-0244 [Kronjuvelerna] Vilken ädelsten är egentligen den så kallade Svarte prinsens rubin i Imperial State Crown? → Spinell
+* kund-0051 [Kronor] I vilken stads katedral förvaras den langobardiska Järnkronan? → Monza
+* kund-0176 [Kronor] Vilket pälsverk kantar den ryska kronan Monomachs mössa? → Sobel
+* kund-0178 [Kronor] Vad är speciellt med korset överst på Ungerns heliga krona? → Det sitter snett
+* kund-0179 [Kronor] Vilken form har den tysk-romerska rikskronan? → Åttkantig
+* kunc-0087 [Kronprinsessan] Vilken brittisk prinsessa blev Gustaf VI Adolfs första hustru 1905? → Margareta av Connaught
+* kunc-0239 [Kronprinsessans klubb] Vilken sport spelade damklubben Kronprinsessans Hockeyklubb, som kronprinsessan Margareta drev? → Bandy
 kuna-0010 [Krutkonspirationen] Vilken kung skulle mördas i krutkonspirationen 1605? → Jakob I
-kuna-0001 [Kröningar] Vilken dag 1066 kröntes Vilhelm Erövraren till kung i Westminster Abbey? → Juldagen
-kuna-0019 [Kröningar] Vilket år kröntes Elizabeth II i Westminster Abbey? → 1953
+kuna-0001 [Kröningar] Vilken dag 1066 kröntes Vilhelm Erövraren till engelsk kung? → Juldagen
+kuna-0019 [Kröningar] Vilket år kröntes Elizabeth II? → 1953
 kuna-0124 [Kröningar] Vilken anläggning i Moskva hyser tsarernas gamla kröningskyrka? → Kreml
+* kund-0087 [Kröningar] Vilken av Europas konstitutionella monarkier har behållit kröningsakten? → Storbritannien
+* kund-0228 [Kröningar] Vilken påve krönte Karl den store till kejsare? → Leo III
+* kund-0039 [Kröningsgäster] Vilket land regerade drottning Sālote, som vägrade regnskydd vid Elizabeth II:s kröning 1953? → Tonga
 kuna-0209 [Kröningskyrka] Vilken katedral är Norges traditionella kröningskyrka? → Nidarosdomen
 kuna-0002 [Kröningskyrkan] I vilken kyrka har engelska och brittiska monarker krönts sedan 1066? → Westminster Abbey
+* kunc-0113 [Kröningskyrkan] Vilken kyrka i Stockholm har sedan 1300-talet använts för kungliga kröningar? → Storkyrkan
+* kund-0055 [Kröningsriter] Vilken rit med helig olja ingår i många europeiska monarkers kröningsceremonier? → Smörjelse
 kuna-0070 [Kröningsstaden] I vilken stads katedral kröntes de franska kungarna? → Reims
 kuna-0026 [Kröningsstenen] Till vilket land återlämnades kröningsstenen Sconestenen 1996? → Skottland
+* kund-0054 [Kröningsstolen] Vilken brittisk monark kröntes inte på den traditionella kröningsstolen utan på en stol från påven? → Maria I
+* kund-0008 [Kröningsstrid] Vem tillskansade sig Englands tron när kejsarinnan Matilda väntade sig att ärva sin far? → Stefan av Blois
+* kund-0086 [Kröningsstäder] I vilken stads domkyrka kröntes 30 tysk-romerska kungar mellan 936 och 1531? → Aachen
 kunb-0217 [Kubakrisen] Vem var Sovjetunionens ledare under Kubakrisen 1962? → Nikita Chrusjtjov
+* kunc-0096 [Kung 1814] Vilken dansk prins valdes till Norges kung den 17 maj 1814? → Kristian Fredrik
+* kunc-0019 [Kung Karl] Vem var den förste historiskt belagde svenske kungen med namnet Karl? → Karl Sverkersson
 kuna-0210 [Kung av Finland] Vilken tysk prins valdes 1918 till kung av Finland men tillträdde aldrig? → Fredrik Karl av Hessen
 kuna-0136 [Kung i exil] Vilket år lämnade Alfons XIII Spanien när republiken utropades? → 1931
+* kunc-0072 [Kung i exil] I vilket land levde Norges kung Haakon VII i exil under andra världskriget? → Storbritannien
 kunb-0094 [Kungabesök] Vilken kung av Siam besökte Stockholmsutställningen 1897? → Chulalongkorn
+* kunc-0130 [Kungabiografi] Vilken fransk författare gav 1731 ut en berömd historia om Karl XII? → Voltaire
+* kunc-0098 [Kungabröder] Vilken dansk kung var bror till Norges kung Haakon VII? → Kristian X
+* kunc-0200 [Kungabröder] Vilken av Gustav III:s bröder blev själv kung 1809? → Karl XIII
+* kunc-0116 [Kungadotter] Vem var far till drottning Kristina? → Gustav II Adolf
+* kunc-0199 [Kungafäder] Vilken kung var far till Gustav III? → Adolf Fredrik
 kuna-0071 [Kungagravar] Vilken kyrka norr om Paris var de franska kungarnas gravkyrka? → Saint-Denis
 kuna-0189 [Kungagravar] Vilken kyrka i Stockholm är svenska kungars traditionella begravningskyrka? → Riddarholmskyrkan
 kuna-0229 [Kungagravar] Var ligger Spaniens monarker sedan Karl V begravda? → El Escorial
 kuna-0244 [Kungagravar] I vilken stads domkyrka ligger Sigismund, kung av Polen och Sverige, begravd? → Kraków
 kuna-0007 [Kungahus] Vilket kungahus grundades när Henrik VII tog Englands tron 1485? → Tudor
 kuna-0052 [Kungahus] Vilket franskt kungahus grundades av Henrik IV? → Bourbon
-kuna-0233 [Kungahus] Vilket kungahus efterträdde Tudor på Englands tron 1603? → Stuart
+kuna-0233 [Kungahus] Vilket kungahus tog över Englands tron 1603? → Stuart
+* kund-0202 [Kungahus] Vilken ätt är Nederländernas regerande dynasti sedan 1815? → Oranien-Nassau
 his-0024 [Kungahuset] Vilket år blev Carl XVI Gustaf kung? → 1973
 his-0043 [Kungahuset] Vilken svensk kung hade tidigare varit fransk marskalk under Napoleon? → Karl XIV Johan
 his-0132 [Kungahuset] Vilken kung höll det omtalade borggårdstalet 1914? → Gustaf V
+* kunc-0160 [Kungamakare] Vem lät Karl XII kröna till Polens kung i Warszawa 1705? → Stanisław Leszczyński
+* kunc-0225 [Kungamoder] Vem var mor till Danmarks kung Fredrik VI? → Caroline Mathilde
+* kunc-0195 [Kungamodern] Vem var mor till Gustav II Adolf? → Kristina av Holstein-Gottorp
 kunb-0117 [Kungar i Afrika] Vilken kung enade på 1800-talet flera ngunifolk till kungadömet Zululand? → Shaka
 kunb-0118 [Kungar i Afrika] Vilken zulukung besegrades av britterna i anglo-zulukriget 1879? → Cetshwayo
 kunb-0119 [Kungar i Afrika] Vilket nuvarande land var Moshoeshoe I kung över? → Lesotho
 kunb-0190 [Kungar i Amerika] Vilken haitisk ledare styrde som kung Henri I och lät bygga det berömda Citadellet? → Henri Christophe
 kunb-0095 [Kungar i Asien] Vilken kung av Siam fick smeknamnet Fadern av vetenskap och teknologi? → Mongkut
 kunb-0195 [Kungar i Stilla havet] Vem enade Hawaiiöarna och blev konungadömet Hawaiis förste kung 1810? → Kamehameha I
+* kunc-0212 [Kungaskeppet] Vilken brittisk flygplanstillverkare ägde lustjakten som blev Norges kungaskepp Norge? → Thomas Sopwith
 kuna-0188 [Kungaval] Vid vilken plats i Uppland hyllades nyvalda svenska kungar under medeltiden? → Mora sten
-kuna-0018 [Kungens tal] Vilket talfel kämpade den brittiske kungen Georg VI med? → Stamning
+* kunc-0011 [Kungaätter] Vilket namn föredrar historiker i dag framför Folkungaätten för Birger jarls släkt? → Bjälboätten
+* kunc-0012 [Kungaätter] Vilken ätt kämpade om Sveriges kungamakt mot den sverkerska ätten från 1150-talet till 1220-talet? → Erikska ätten
+* kunc-0146 [Kungaätter] Vilken tysk furstesläkt satt på Sveriges tron 1751–1818 och på Rysslands tron från 1762? → Holstein-Gottorp
+* kunc-0226 [Kungen och fängelserna] Inom vilket område gav Oscar I år 1840 ut en uppmärksammad skrift? → Kriminalvård
+* kunc-0044 [Kungens död] I vilken stad dog Karl X Gustav 1660? → Göteborg
+* kunc-0080 [Kungens fosterfar] Vid vilken engelsk kungs hov ska Norges kung Håkon den gode ha vuxit upp? → Æthelstan
+* kunc-0248 [Kungens födelse] På vilket slott föddes Karl X Gustav 1622? → Nyköpingshus
+* kunc-0037 [Kungens kansler] Vem utsåg Gustav II Adolf till Sveriges rikskansler? → Axel Oxenstierna
+* kunc-0038 [Kungens kärlek] Vilken adelsdam var den unge Gustav II Adolfs stora kärlek? → Ebba Brahe
+* kunc-0227 [Kungens man] Vilken av Erik XIV:s närmaste män dömdes till döden av rådet under kungens sjukdom? → Jöran Persson
+* kunc-0105 [Kungens resa] Vad kallades den resa genom landskapen som nyvalda medeltida svenska kungar måste göra? → Eriksgata
+kuna-0018 [Kungens tal] Vilket talfel hade kungen i filmen Kungens tal? → Stamning
+* kunc-0215 [Kungens tal] Vad kallas ett tal som en monark läser upp vid öppnandet av en lagstiftande församling? → Trontal
+* kunc-0243 [Kunglig donation] Vilket universitet fick 1624 en stor donation av gårdar från Gustav II Adolf? → Uppsala universitet
 kuna-0215 [Kunglig familj] Vem var drottning Elizabeth II:s far? → Georg VI
+* kund-0242 [Kunglig färg] Vilken färg fick enbart den romerske kejsaren bära på en hel mantel? → Purpur
 kuna-0005 [Kunglig grav] Under vad hittades Rikard III:s grav i Leicester 2012? → En parkeringsplats
+* kunc-0103 [Kunglig grav] I vilken domkyrka begravdes unionsdrottningen Margareta 1413? → Roskilde domkyrka
 kuna-0241 [Kunglig hemlighet] Vilken fransk hovdam var Ludvig XIV:s morganatiska hustru från 1684? → Madame de Maintenon
-kuna-0194 [Kunglig hobby] Vilket vetenskapligt intresse var kung Gustaf VI Adolf känd för? → Arkeologi
+kuna-0194 [Kunglig hobby] Vilket vetenskapligt intresse var den svenske kungen, Carl XVI Gustafs farfar, känd för? → Arkeologi
 kuna-0208 [Kunglig idrott] I vilken sport vann Norges blivande kung Olav V OS-guld 1928? → Segling
+* kunc-0206 [Kunglig sarkofag] Av vilken bergart är Karl XIV Johans sarkofag gjord? → Porfyr
 kuna-0183 [Kunglig syskonskara] Vilken preussisk kung var bror till Sveriges drottning Lovisa Ulrika? → Fredrik II
+* kunc-0207 [Kunglig titel] Vad betyder det latinska ord som titeln majestät kommer av? → Storhet
 kuna-0193 [Kunglig trädgård] Vilken kung hade en plantskola på Sofiero fram till sin död 1973? → Gustaf VI Adolf
+* kunc-0214 [Kunglig änka] Vad kallas en avliden kungs efterlevande drottning? → Änkedrottning
 his-0072 [Kungliga affärer] Hur många gånger var den engelske kungen Henrik VIII gift? → Sex
 his-0094 [Kungliga affärer] Vilken fransk kung kallades Solkungen? → Ludvig XIV
+* kunc-0021 [Kungliga bruk] Vilket mässingsbruk i Västmanland grundades av Karl IX år 1607? → Skultuna
 kunb-0025 [Kungliga fynd] Vilken persisk kung lät inskriva den lercylinder som ibland kallas den första deklarationen om mänskliga rättigheter? → Kyros II
+* kunc-0024 [Kungliga gravar] I vilken kyrka ligger Gustav Vasa begravd? → Uppsala domkyrka
+* kunc-0029 [Kungliga gravar] I vilken domkyrka vilar Erik XIV? → Västerås domkyrka
 kunb-0055 [Kungliga juveler] Vilken diamant från Indien finns i dag infattad i en av det brittiska kungahusets kronor? → Koh-i-noor
 kuna-0056 [Kungliga mätresser] Vilken mätress fick från 1745 stort politiskt inflytande över Ludvig XV? → Madame de Pompadour
+* kunc-0182 [Kungliga namn] Vilken kung var farfar till Gustav II Adolf? → Gustav Vasa
 kuna-0216 [Kungliga ord] Vad kallas det när en monark formellt avsäger sig tronen? → Abdikation
 kuna-0217 [Kungliga ord] Vad kallas en monarks äkta make eller maka? → Gemål
 kuna-0218 [Kungliga ord] Vad kallas en union mellan självständiga stater med gemensam statschef? → Personalunion
@@ -301,13 +577,27 @@ kuna-0024 [Kungliga slott] Vilket slott brukar räknas som världens största be
 kuna-0035 [Kungliga slott] Vilken lordkansler lät 1515 bygga om en herrgård till Hampton Court? → Thomas Wolsey
 kuna-0036 [Kungliga slott] Vilket kungligt palats i Edinburgh har ett namn som betyder heliga korsets palats? → Palace of Holyroodhouse
 kuna-0039 [Kungliga slott] På vilket palats i London föddes drottning Viktoria 1819? → Kensington Palace
+* kunc-0034 [Kungliga stadsnamn] Vilken kung gav Karlstad stadsrättigheter och dess namn år 1584? → Karl IX
+* kunc-0049 [Kungliga stadsnamn] Efter vilken kung har örlogsstaden Karlskrona, grundad 1680, fått sitt namn? → Karl XI
+* kunc-0054 [Kungliga stadsnamn] Efter vilken drottning bytte staden Bogesund namn till Ulricehamn 1741? → Ulrika Eleonora
+* kund-0174 [Kungliga syskon] Vad hette drottning Elizabeth II:s yngre syster? → Margaret
+* kunc-0001 [Kungliga tillnamn] Vilken medeltida svensk kung har i eftervärlden kallats läspe och halte? → Erik Eriksson
+* kunc-0003 [Kungliga tillnamn] Vad ska Magnus Ladulås enligt traditionen ha satt lås för, vilket gav honom hans tillnamn? → Böndernas lador
+* kund-0064 [Kungliga titlar] Vilken titel bär spanska och portugisiska kungabarn som inte är tronföljare? → Infant
+* kund-0066 [Kungliga titlar] Vilken hertigtitel har traditionellt burits av Skottlands tronföljare? → Hertig av Rothesay
+* kund-0068 [Kungliga titlar] Vilken brittisk hederstitel ges ofta till monarkens äldsta dotter? → Princess Royal
+* kund-0241 [Kungliga titlar] Vilken var den formella titeln för Greklands kung Konstantin II? → Hellenernas konung
 kunb-0044 [Kungliga troner] Vilken persisk härskare tog påfågelstronen som byte när han erövrade Delhi 1739? → Nadir Shah
 kuna-0132 [Kungliga äktenskap] Vilken engelsk drottning var gift med Spaniens kung Filip II? → Maria I
+* kunc-0004 [Kungliga öknamn] Vilket öknamn fick 1300-talskungen Magnus Eriksson? → Smek
 spo-0057 [Kungligt] Vilken svensk kung var en ivrig tennisspelare och grundade som kronprins en tennisklubb 1896? → Gustaf V
 var-0144 [Kungligt] Sedan vilket år är ätten Bernadotte Sveriges kungahus? → 1818
 kuna-0021 [Kungligt bröllop] I vilken kyrka gifte sig prins Charles och Diana Spencer 1981? → Sankt Pauls-katedralen
+* kunc-0026 [Kungligt frieri] Vilken drottning friade Sveriges kung Erik XIV förgäves till? → Elisabet I av England
+* kunc-0155 [Kungligt valspråk] Vilket valspråk tog Haakon VII när han blev Norges kung 1905? → Allt för Norge
 kuna-0098 [Kurfurstarna] Vilken kejsare utfärdade 1356 den gyllene bulla som reglerade kejsarvalet? → Karl IV
 kuna-0242 [Kvinnlig tronföljd] Vad kallas dokumentet från 1713 där Karl VI säkrade kvinnlig tronföljd i det habsburgska riket? → Pragmatiska sanktionen
+* kund-0210 [Kvinnliga faraoner] Vilket manligt kungligt attribut bar Hatshepsut på avbildningar? → Lösskägg
 kunb-0058 [Kvinnor vid makten] Vem blev 1966 Indiens första kvinnliga premiärminister? → Indira Gandhi
 kunb-0059 [Kvinnor vid makten] Vem blev 1988 den första kvinnliga regeringschefen i ett muslimskt land? → Benazir Bhutto
 kunb-0060 [Kvinnor vid makten] Vem blev 1960 världens första kvinnliga regeringschef? → Sirimavo Bandaranaike
@@ -317,57 +607,123 @@ kunb-0015 [Kända stenar] Vilken kung utfärdade dekretet som står inristat på
 kunb-0154 [Kända tal] Efter vilket slag höll Abraham Lincoln sitt berömda tal 1863? → Gettysburg
 kunb-0246 [Kända tal] Vilken brittisk premiärminister lovade sina landsmän blod, möda, tårar och svett? → Winston Churchill
 kuna-0171 [Kärlek vid hovet] Vilken svensk kung gifte sig med knektdottern Karin Månsdotter? → Erik XIV
+* kunc-0092 [Lagstiftare] Vad betyder tillnamnet Lagaböter, som Norges kung Magnus bar på 1200-talet? → Lagförbättraren
 kunb-0101 [Landsfäder] Vem betraktas som landsfader och grundare av det moderna Burma? → Aung San
 kunb-0123 [Landsfäder] Vem betraktas som Kenyas landsfader och var landets förste president? → Jomo Kenyatta
 kunb-0179 [Landsfäder] Vilken katolsk präst hyllas som Mexikos fader och startade befrielsekriget mot Spanien? → Miguel Hidalgo
 kunb-0240 [Landsfäder] Vilken norsk statsminister blir ihågkommen som landsfadern? → Einar Gerhardsen
+* kund-0157 [Latinamerika] Vilken haitisk president kallades Papa Doc? → François Duvalier
+* kund-0159 [Latinamerika] Vilken argentinsk juntaledare lät besätta Falklandsöarna i april 1982? → Leopoldo Galtieri
+* kund-0161 [Latinamerika] Vem var Perus president mellan 1990 och 2000? → Alberto Fujimori
+* kund-0156 [Latinamerikas ledare] Vem var Panamas starke man 1983–1989? → Manuel Noriega
+* kund-0158 [Latinamerikas ledare] Vem var Argentinas president från 1974 till 1976? → Isabel Perón
+* kund-0160 [Latinamerikas ledare] Vem var Brasiliens president 1956–1961? → Juscelino Kubitschek
+* kund-0162 [Latinamerikas ledare] Vem var Venezuelas president från 1999 fram till sin död 2013? → Hugo Chávez
+* kund-0233 [Ledares födelseorter] I vilken nuvarande grekisk stad föddes Mustafa Kemal Atatürk? → Thessaloniki
+* kund-0234 [Ledares födelseorter] I vilket nuvarande land föddes Josip Broz Tito? → Kroatien
 kunb-0085 [Legendariska kungar] Vem var enligt legenden Japans förste kejsare? → Jimmu
 kunb-0142 [Legender] I vilken sjö steg inkarikets grundare Manco Cápac enligt legenden ned från himlen? → Titicacasjön
 kuna-0230 [Lejonet från Norden] Vilken svensk kung framställdes som Lejonet från Norden i tyska flygblad? → Gustav II Adolf
 kuna-0003 [Lejonhjärtat] I vilket korståg deltog den engelske kungen Rikard Lejonhjärta? → Det tredje korståget
 kunb-0023 [Lertavlor] Vilken assyrisk kung lät anlägga ett stort bibliotek av lertavlor i Nineve? → Assurbanipal
+* kunc-0076 [Livläkaren] Vilken tysk läkare fick makten i Danmark under den sinnessjuke Kristian VII? → Johann Friedrich Struensee
 kuna-0051 [Loireslott] Vilket renässansslott i Loiredalen lät Frans I påbörja? → Chambord
 kunb-0136 [Långa maktinnehav] Vem ledde Zimbabwe från självständigheten 1980 till 2017? → Robert Mugabe
 kuna-0084 [Långa regeringar] Vilken kejsare regerade i Österrike från 1848 till 1916? → Frans Josef I
+* kunc-0040 [Lützen] I vilket museum står Gustav II Adolfs uppstoppade häst Streiff? → Livrustkammaren
+* kunc-0084 [Marie-Antoinettes vän] Vilken svensk greve blev internationellt känd för sin nära relation till Marie-Antoinette? → Axel von Fersen
 his-0061 [Medeltiden] Vilket år kröntes Karl den store till kejsare i Rom? → 800
 his-0064 [Medeltiden] Vilken engelsk kung tvingades godkänna Magna Carta 1215? → Johan utan land
 kunb-0249 [Mellanöstern] Vilket år störtades Saddam Husseins regim i Irak? → 2003
 kunb-0257 [Mellanöstern] Vem var PLO:s ordförande från 1969 till 2004? → Yassir Arafat
+* kund-0132 [Mellanöstern] Vem var Egyptens president 1970–1981? → Anwar Sadat
+* kund-0135 [Mellanöstern] Vem var Jordaniens kung från 1952 till 1999? → Hussein
+* kund-0138 [Mellanöstern] Vem var Syriens president 1971–2000? → Hafez al-Assad
+* kund-0133 [Mellanösterns ledare] Vilken egyptisk kung abdikerade i juli 1952 på order av general Muhammad Naguib? → Faruq I
+* kund-0136 [Mellanösterns ledare] Vem grundade kungadömet Saudiarabien och var dess kung 1932–1953? → Ibn Saud
+* kund-0139 [Mellanösterns ledare] Vad hette Muammar al-Gaddafis politiska programskrift? → Den gröna boken
+* kund-0154 [Mexikos ledare] Vilken mexikansk president strukturerade partiet PRI och nationaliserade oljan? → Lázaro Cárdenas
+* kund-0155 [Mexikos ledare] Vem var Mexikos president och envåldshärskare 1876–1880 och 1884–1911? → Porfirio Díaz
 kunb-0047 [Moderna Egypten] Vilken osmansk pascha brukar ibland kallas grundaren av det moderna Egypten? → Muhammed Ali
-kunb-0260 [Mogulriket] Vilken titel antog Babur 1526 som härskare över det indiska Mogulriket? → Stormogul
+kunb-0260 [Mogulriket] Vilken titel hade härskarna över det indiska Mogulriket? → Stormogul
+* kund-0037 [Mogulriket] Vilken stormogul var gift med den inflytelserika Nur Jahan? → Jahangir
+* kund-0059 [Mogulriket] Under vilken stormoguls regeringstid tillverkades påfågelstronen? → Shah Jahan
 kunb-0106 [Mongoler i Kina] Vilken mongolhärskare flyttade 1264 rikets huvudstad till dagens Peking? → Kublai khan
 kunb-0107 [Mongoler i Kina] Vad hette Yuandynastins sommarhuvudstad, även kallad Shangdu? → Xanadu
 kunb-0103 [Mongolväldet] Vad hette Djingis khan egentligen? → Temüdjin
 kunb-0104 [Mongolväldet] Vilket år lät sig Djingis khan utropas till khanernas khan vid en riksförsamling? → 1206
 kunb-0109 [Mongolväldet] Vilken mongolledare, sonson till Djingis khan, ledde invasionen av Östeuropa på 1200-talet? → Batu khan
 kunb-0110 [Mongolväldet] Vilken mongolisk härskare plundrade Bagdad år 1258? → Hülegü
-kuna-0172 [Mordgåtor] Med vilken maträtt ska Erik XIV enligt traditionen ha förgiftats? → Ärtsoppa
+kuna-0172 [Mordgåtor] Med vilken maträtt ska den avsatte svenske kungen enligt traditionen ha förgiftats? → Ärtsoppa
+* kund-0170 [Moskva] På vilket torg i Moskva ligger Leninmausoleet? → Röda torget
+* kunc-0071 [Mountbatten] Vilken svensk drottning var syster till Indiens siste vicekung Louis Mountbatten? → Louise
 kuna-0090 [Musikalisk kung] Vilket instrument spelade Fredrik den store, till sin fars förtret? → Flöjt
 kuna-0034 [Mysterier] Vilken engelsk kung var en av de så kallade prinsarna i Towern? → Edvard V
 kuna-0119 [Mysterier] Vilken av tsarens döttrar påstod Anna Anderson att hon var? → Anastasia
+* kunc-0229 [Mälarens kungsgård] På vilken ö i Mälaren ligger ruinen av kungsgården Alsnö hus? → Adelsö
 kunb-0036 [Namngivare] Vilken hövding grundade Osmanska riket, som också fick sitt namn efter honom? → Osman I
 kuna-0062 [Napoleon] På vilken ö föddes Napoleon Bonaparte? → Korsika
 kuna-0063 [Napoleon] På vilken ö i Atlanten dog Napoleon 1821? → Sankt Helena
 kuna-0226 [Napoleon] Vilken titel tog Napoleon Bonaparte i maj 1804? → Fransmännens kejsare
+* kunc-0175 [Napoleons bror] Vem var gift med Désirée Clarys syster Julie och blev senare kung av Neapel och Spanien? → Joseph Bonaparte
 kuna-0065 [Napoleons comeback] Vad kallas Napoleons återkomst till makten 1815, efter flykten från Elba? → De hundra dagarna
-var-0115 [Nationaldagen] Vilken kung valdes den 6 juni 1523, ett av skälen till nationaldagens datum? → Gustav Vasa
+* kunc-0057 [Napoleons fästmö] Vilken blivande svensk drottning var en tid förlovad med Napoleon Bonaparte? → Désirée Clary
+* kund-0185 [Napoleons son] Vilken titel fick Napoleons son vid sin födelse 1811? → Kung av Rom
 kuna-0144 [Nederländska drottningar] Vilken drottning regerade Nederländerna från 1890 till 1948? → Vilhelmina
+* kund-0028 [Nederländska drottningar] Vilken nederländsk drottning regerade från 1948 till 1980, då hon abdikerade? → Juliana
+* kund-0216 [Nederländska drottningar] Vem var regent för Nederländernas unga drottning Vilhelmina fram till 1898? → Hennes mor Emma
+* kunc-0083 [Nobelstiftelsen] Vilken svensk kung utfärdade Nobelstiftelsens stadgar år 1900? → Oscar II
 kunb-0138 [Nordafrika] Vem var det självständiga Tunisiens förste president 1957–1987? → Habib Bourguiba
+* kund-0088 [Nordens kröningar] Vilken monark kröntes 1906 vid Nordens hittills sista kröning? → Haakon VII
+* kund-0122 [Nordens ledare] Vem var Norges statsminister 1981, 1986–1989 och 1990–1996? → Gro Harlem Brundtland
+* kund-0124 [Nordens ledare] Vem utsågs av riksdagen till Finlands president 1944, efter att Risto Ryti avgått? → Gustaf Mannerheim
+* kund-0125 [Nordens ledare] Vem var Finlands president 1946–1956? → Juho Kusti Paasikivi
+* kund-0127 [Nordens ledare] Vem var Finlands president 2000–2012? → Tarja Halonen
+* kunc-0144 [Nordens statsskick] Vilka två nordiska länder är republiker och inte monarkier? → Finland och Island
 kuna-0032 [Nordsjöväldet] Vilken kung styrde både England, Danmark och Norge på 1000-talet? → Knut den store
+* kunc-0247 [Norge förloras] Vilken dansk kung var också Norges kung fram till 1814? → Fredrik VI
 kuna-0205 [Norges enande] Vilket slag är Harald Hårfagers mest kända seger? → Slaget i Hafrsfjord
+* kunc-0090 [Norges enare] Vem var den förste kungen som styrde över hela Norge? → Harald Hårfager
+* kunc-0089 [Norges helgon] Vilket lands nationalhelgon är Olav den helige? → Norges
 kuna-0207 [Norges kung 1905] Vad hette Norges kung Haakon VII innan han valdes till kung 1905? → Prins Carl av Danmark
+* kunc-0093 [Norgesväldet] Vilka två öar blev Håkon Håkonsson kung över, utöver Norge? → Island och Grönland
+* kunc-0209 [Norsk orden] Vilken unionskung instiftade den norska Sankt Olavs orden 1847? → Oscar I
+* kunc-0210 [Norska kronjuveler] I vilken stad visas Norges riksregalier? → Trondheim
 kuna-0045 [Ny dynasti] Vem blev den förste karolingiske kungen när den siste merovingern sattes i kloster? → Pippin den lille
 kuna-0185 [Ny kungaätt] Efter vem fick Karl XIV Johan namnet Karl? → Karl XIII
 kuna-0186 [Ny kungaätt] I vilken fransk stad föddes Karl XIV Johan? → Pau
 kuna-0247 [Ny kungaätt] Under vilket namn blev Karl XIV Johans hustru Désirée Clary drottning? → Desideria
+* kunc-0249 [Ny tro] Vilken religion vann stor mark i Norge under Olav Tryggvasons regeringstid? → Kristendomen
+* kunc-0166 [Nya slottet] Vilket kungapar flyttade 1754 som första in i det nya Stockholms slott? → Adolf Fredrik och Lovisa Ulrika
 kunb-0096 [Nya stater] Vem var det självständiga Indonesiens förste president? → Sukarno
-kunb-0097 [Nya stater] Vem efterträdde Sukarno och var Indonesiens president 1967–1998? → Suharto
+kunb-0097 [Nya stater] Vem var Indonesiens president 1967–1998? → Suharto
 kunb-0224 [Nya stater] Vem utropade den självständiga staten Israel i Tel Aviv den 14 maj 1948? → David Ben-Gurion
 kuna-0016 [Nytt husnamn] Vilket namn bytte det brittiska kungahuset bort 1917 när det började kallas Windsor? → Saxe-Coburg-Gotha
+* kunc-0174 [Ockupationen] Vem var Danmarks kung under den tyska ockupationen 1940–1945? → Kristian X
+* kunc-0165 [Officiellt residens] Vilket slott är den svenske monarkens officiella residens? → Stockholms slott
+* kunc-0177 [Oldenburgarna] Vilken dansk kung räknas som stamfader för det oldenburgska kungahuset? → Kristian I
+* kunc-0183 [Omyndig kung] Vad kallas en regering som styr när monarken ännu är för ung för att regera själv? → Förmyndarregering
+* kunc-0055 [Opera och mord] Vilken tonsättare skrev operan Maskeradbalen, som bygger på ett svenskt kungamord? → Giuseppe Verdi
+* kunc-0056 [Operamaskeraden] Vem sköt kungen på maskeradbalen på Operan i Stockholm 1792? → Jacob Johan Anckarström
+* kund-0123 [Ord från politiken] Vilken norsk politikers efternamn har blivit ett ord för landsförrädare? → Vidkun Quisling
+* kund-0061 [Ord för härskare] Vilken titel bar Egyptens i stort sett självständiga vicekungar mellan 1867 och 1914? → Khediv
+* kund-0070 [Ord för härskare] Vad betyder den persiska härskartiteln shahanshah? → Konungarnas konung
+* kund-0073 [Ord för härskare] Vad betyder titeln kalif? → Ställföreträdare
+* kund-0192 [Ord för härskare] Vilket lands statschef är i dag den ende regerande storhertigen? → Luxemburg
+* kunc-0109 [Ordensväsen] Vilken kung instiftade Serafimerorden, Sveriges högsta orden, år 1748? → Fredrik I
+* kunc-0110 [Ordensväsen] Vilken kung instiftade Vasaorden vid sin kröning 1772? → Gustav III
 kuna-0107 [Ordets ursprung] Från vilken romersk titel härstammar ordet tsar? → Caesar
 kuna-0029 [Ordnar] Vilken engelsk kung instiftade Strumpebandsorden 1348? → Edvard III
+* kunc-0094 [Oslo] Vilken fästning i Oslo lät Norges kung Håkon V Magnusson uppföra? → Akershus fästning
+* kunc-0069 [Oslos grundare] Vilken norsk kung uppges i den senare sagalitteraturen ha grundat Oslo? → Harald Hårdråde
+* kund-0038 [Osmanska riket] Vilken titel bar mödrarna till Osmanska rikets regerande sultaner? → Valide sultan
+* kund-0223 [Osmanska riket] Vilken osmansk ämbetsman var den ungefärliga motsvarigheten till en premiärminister? → Storvesiren
+* kund-0229 [Osmanska riket] Vad kallades kvinnornas avdelning i den osmanske sultanens palats? → Harem
 kunb-0038 [Palats] Vilket palats i Istanbul var de osmanska sultanernas residens från 1465 till 1853? → Topkapıpalatset
 kuna-0129 [Palatsnamn] Vad betyder palatsnamnet Alhambra på arabiska? → Den röda
+* kunc-0224 [Pandemin 1918] Vilken epidemi drabbade drottning Victorias yngste son prins Erik, som dog 1918? → Spanska sjukan
+* kunc-0068 [Pantsatta öar] Vilka ögrupper fick Kristian I pantsätta till Skottland när han inte kunde betala sin dotters hemgift? → Orkneyöarna och Shetlandsöarna
+* kunc-0095 [Paradgatan] Vilken gata i Oslo leder fram till Kungliga slottet? → Karl Johans gate
 kunb-0151 [Partigrundare] Vilken amerikansk president brukar ses som grundaren av Demokratiska partiet? → Andrew Jackson
 kunb-0027 [Perserkrigen] Vilken persisk kung ledde sin flotta i nederlaget vid Salamis 480 f.Kr.? → Xerxes I
 kunb-0024 [Perserriket] Vem räknas som den förste verklige kungen i den persiska akemeniddynastin? → Kyros II
@@ -375,33 +731,55 @@ kunb-0026 [Perserriket] Vilken persisk storkung lät börja bygga staden Persepo
 kunb-0029 [Perserriket] Vilken persisk kung erövrade Egypten år 525 f.Kr.? → Kambyses II
 kunb-0043 [Persiska dynastier] Vilken dynasti tillhörde Shah Abbas den store? → Safaviderna
 kunb-0046 [Persiska dynastier] Vilken shah brukar betraktas som det moderna Irans grundare? → Reza Shah Pahlavi
+* kund-0083 [Personalunioner] Vem besteg Hannovers tron 1837, så att personalunionen med Storbritannien upphörde? → Ernst August
 kuna-0108 [Peter den store] Vilket år anlade Peter den store staden Sankt Petersburg? → 1703
 kuna-0109 [Peter den store] Vad tvingade Peter den store ryska män att göra med sina skägg? → Raka av dem
+* kunc-0091 [Pilgrimskung] Till vilken stad gick det korståg som gav Norges kung Sigurd tillnamnet Jorsalafare? → Jerusalem
+* kunc-0187 [Plogskatten] Vad ska den danske kungen Erik Plogpenning ha fått sitt tillnamn av? → En skatt på plogar
 kunb-0133 [Poeter vid makten] Vilket land fick poeten Léopold Sédar Senghor som sin förste president 1960? → Senegal
 kunb-0146 [Poeter vid makten] Vilken stadsstat styrdes av härskaren och poeten Nezahualcóyotl på 1400-talet? → Texcoco
+* kunc-0085 [Polens huvudstad] Vilken Vasakung gjorde Warszawa till huvudstad år 1596? → Sigismund
 kuna-0149 [Polens krona] Vilken titel fick Hedvig när hon kröntes 1384, trots att hon var kvinna? → Polens kung
+* kunc-0235 [Polsk prinsessa] Vilken polsk kung var bror till Johan III:s drottning Katarina Jagellonica? → Sigismund II August
+* kund-0181 [Polska regalier] Vad heter det polska kröningssvärdet som visas på Wawel i Kraków? → Szczerbiec
+* kunc-0173 [Pommerns son] I vilket nuvarande land föddes och dog unionskungen Erik av Pommern? → Polen
 kuna-0191 [Porträttsamlingen] Vilket slott inrymmer Statens porträttsamling? → Gripsholms slott
+* kund-0020 [Portugisisk prinsessa] Vilken indisk stad ingick i Katarina av Braganzas hemgift när hon gifte sig med Karl II av England? → Bombay
 kuna-0099 [Prag] Under vilken kejsares regeringstid byggdes Karlsbron i Prag? → Karl IV
 kuna-0104 [Prag] I vilken stad residerade kejsar Rudolf II helst? → Prag
 kunb-0197 [Premiärministrar] Vem räknas som Storbritanniens förste premiärminister? → Robert Walpole
-kunb-0199 [Premiärministrar] Vilken brittisk premiärminister hade en varm vänskap med drottning Victoria, som avskydde hans rival Gladstone? → Benjamin Disraeli
+kunb-0199 [Premiärministrar] Vilken brittisk premiärminister hade en varm vänskap med drottning Victoria, som däremot avskydde hans liberala rival? → Benjamin Disraeli
 kunb-0200 [Premiärministrar] Vilken liberal brittisk premiärminister innehade posten i fyra omgångar på 1800-talet? → William Ewart Gladstone
 kunb-0180 [Presidenter i Mexiko] Vem var Latinamerikas första indianska president? → Benito Juárez
 kunb-0194 [Presidenter i Mexiko] Vilken mexikansk general var landets president vid 11 tillfällen? → Antonio López de Santa Anna
+* kund-0093 [Presidentfrågor] Var svor Lyndon B. Johnson presidenteden den 22 november 1963? → Ombord på Air Force One
+* kund-0171 [Presidentfrågor] I vilken delstat var Ronald Reagan guvernör innan han blev president? → Kalifornien
+* kund-0219 [Presidentfrågor] Vad hette Franklin D. Roosevelts hustru, som själv blev en känd politisk gestalt? → Eleanor
 kunb-0184 [Presidentpar] Vilken argentinsk president var gift med Eva Perón, kallad Evita? → Juan Perón
 kuna-0238 [Preussen] Vem blev den förste kungen i Preussen 1701? → Fredrik I
+* kunc-0070 [Prins Philip] Vilka två länders prins var prins Philip, hertig av Edinburgh, vid födseln? → Grekland och Danmark
+* kunc-0156 [Prinsens kärlek] Vilken svensk prins träffade sin blivande hustru Lilian i London 1943? → Prins Bertil
+* kunc-0219 [Prinsens rörelse] Vilken rörelse var arvprins Gustaf Adolf (1906–1947) förste ordförande för i Sverige? → Scoutrörelsen
+* kunc-0221 [Prinsessan från Wales] I vilket land föddes prinsessan Lilian, hertiginna av Halland? → Wales
+* kunc-0148 [Prinsgemålen] I vilket land föddes prins Henrik, gift med Danmarks drottning Margrethe II? → Frankrike
 kunb-0002 [Pyramidbyggare] Vilken farao lät bygga Egyptens första pyramid, trappstegspyramiden i Sakkara? → Djoser
 kunb-0014 [Pyramidbyggare] Vilken farao lät bygga den så kallade böjda pyramiden? → Snofru
 kunb-0011 [På museum] I vilken stad finns den berömda bysten av drottning Nefertiti? → Berlin
+* kunc-0020 [Påhittade kungar] Vilken historikers fantasifulla kungalängder gav Karl IX hans höga ordningsnummer? → Johannes Magnus
 kuna-0130 [Påvens gåva] Vilken påve gav Ferdinand och Isabella titeln de katolska monarkerna? → Alexander VI
+* kund-0180 [Påvens krona] Vad kallas påvens tredelade krona, som senast användes 1963? → Tiara
+* kunc-0179 [Reformationen] Under vilken kung inleddes reformationen i Sverige? → Gustav Vasa
 kuna-0120 [Reformer] Vilken tsar avskaffade livegenskapen i Ryssland 1861? → Alexander II
 kuna-0219 [Regalier] Vad kallas det klotformade regalium som är prytt med ett kors? → Riksäpple
+* kund-0056 [Regalier] Vad kallas den stav, ofta av guld, som en regent håller för att visa sin makt? → Spira
+* kund-0057 [Regalier] Från vilka härskares glober härstammar riksäpplet? → De romerska kejsarnas
+* kund-0058 [Regalier] Vilket föremål räknas i Sverige till riksregalierna vid sidan av krona, spira, äpple och svärd? → Nyckel
 kunb-0234 [Regeringsskifte] Vem blev 1976 Sveriges första borgerliga statsminister sedan 1936? → Thorbjörn Fälldin
 kunb-0188 [Regimer] Vad kallades Getúlio Vargas auktoritära regim i Brasilien 1937–1945? → Estado Novo
 kuna-0053 [Rekord på tronen] Vilken fransk kung satt på tronen i 72 år, längst i Europas historia? → Ludvig XIV
 kuna-0050 [Renässanskung] För vilken fransk kung arbetade Leonardo da Vinci från 1516? → Frans I
 kunb-0072 [Republiken Kina] Vem grundade det kinesiska partiet Kuomintang? → Sun Yat-sen
-kunb-0073 [Republiken Kina] Vem blev 1912, efter Sun Yat-sen, den nya Republiken Kinas andra president? → Yuan Shikai
+kunb-0073 [Republiken Kina] Vem blev 1912 den nya Republiken Kinas andra president? → Yuan Shikai
 kunb-0074 [Republiken Kina] Till vilken ö flyttade Chiang Kai-shek Republiken Kinas regering 1949? → Taiwan
 kuna-0012 [Restaurationen] Vilket år återupprättades monarkin i England under Karl II? → 1660
 kuna-0057 [Revolutionen] På vilket nuvarande torg i Paris avrättades Ludvig XVI 1793? → Place de la Concorde
@@ -410,28 +788,48 @@ kunb-0185 [Revolutioner] Vilken diktator störtade Fidel Castro när han tog mak
 kunb-0189 [Revolutioner] Vem ledde slavupproret i den franska kolonin Saint-Domingue, dagens Haiti, på 1790-talet? → Toussaint l'Ouverture
 kunb-0192 [Revolutioner] Vilken mexikansk revolutionär ledde indianböndernas kamp i Morelos på 1910-talet? → Emiliano Zapata
 kunb-0250 [Revolutioner] Vilken ayatolla återvände till Iran från sin exil i Frankrike den 1 februari 1979? → Ruhollah Khomeini
+* kund-0235 [Revolutionärer] Vilket yrke hade Fidel Castro? → Advokat
+* kunc-0138 [Ridande kungar] På vilket slott i Västmanland lärde sig både Karl XI och Karl XII att rida? → Strömsholm
 his-0112 [Riddartid] Vilken kung utfärdade Alsnö stadga, som lade grunden för frälset? → Magnus Ladulås
-kunb-0032 [Rik som ...] Vilken sagolikt rik kung av Lydien förlorade sitt rike till perserkungen Kyros II? → Krösus
+kunb-0032 [Rik som ...] Vilken sagolikt rik kung av Lydien förlorade sitt rike till perserna? → Krösus
+* kunc-0218 [Rikets domstol] Vilken domstol inrättades 1614 på initiativ av Axel Oxenstierna? → Svea hovrätt
 kuna-0078 [Rikets slut] Vilken kejsare avsade sig den tysk-romerska kejsarvärdigheten 1806? → Frans II
+* kunc-0028 [Rikskronan] För vilken kungs kröning 1561 tillverkades den krona som oftast använts som svensk kungakrona? → Erik XIV
+* kunc-0127 [Riksmötet] Vem förklarar formellt riksmötet öppnat i Sverige? → Statschefen
 kunb-0157 [Riksrätt] Vilken president efterträdde Lincoln och frikändes i riksrätt med en rösts marginal? → Andrew Johnson
-kuna-0122 [Romanovs början] Vem var den förste Romanov på den ryska tronen, från 1613? → Michail Romanov
+* kunc-0111 [Rikssalen] Vilken svensk regent fick i gåva den silvertron som fortfarande används vid högtidliga ceremonier? → Drottning Kristina
+kuna-0122 [Romanovs början] Vem blev Rysslands tsar år 1613? → Michail Romanov
 his-0041 [Romarriket] Vem var romarrikets förste kejsare? → Augustus
 kuna-0164 [Romersk erövring] Under vilken kejsare inleddes den romerska erövringen av Britannien år 43? → Claudius
 kuna-0155 [Romerska kejsare] Vilken romersk kejsare sammankallade konciliet i Nicaea 325? → Konstantin den store
+* kund-0082 [Romerska kejsare] Vem av fyrkejsarårets kejsare grundade en ny dynasti efter sin seger i december 69? → Vespasianus
+* kund-0222 [Romerska republiken] Hur länge kunde en diktator i romerska republiken som längst inneha sin oinskränkta makt? → Sex månader
+* kund-0128 [Rosenbad] Vem var Sveriges statsminister 1986–1991 och 1994–1996? → Ingvar Carlsson
+* kund-0129 [Rosenbad] Vilken moderat partiledare var Sveriges statsminister 1991–1994? → Carl Bildt
+* kund-0130 [Rosenbad] Vem var Sveriges statsminister mellan 1996 och 2006? → Göran Persson
+* kund-0173 [Rosenbad] Vilken svensk statsminister ledde landet under andra världskriget? → Per Albin Hansson
+* kund-0198 [Rosenbad] Vad heter Sveriges statsministers rekreationsbostad i Södermanland? → Harpsund
 kuna-0004 [Rosornas krig] Vilken engelsk kung var den siste att stupa i strid, vid Bosworth 1485? → Rikard III
+* kunc-0171 [Rysk storfurstinna] Vilken rysk storfurstinna gifte sig med Sveriges prins Wilhelm 1908? → Maria Pavlovna
+* kund-0021 [Ryska kejsarinnor] Vilken halvö annekterade Ryssland 1783 under Katarina den stora? → Krim
+* kund-0041 [Ryska kejsarinnor] Under vilket namn blev den danska prinsessan Dagmar Rysslands kejsarinna? → Maria Fjodorovna
+* kund-0237 [Ryska kejsarinnor] Vilken fransk filosof bjöd Katarina den stora in för att fortsätta sin encyklopedi i Sankt Petersburg? → Denis Diderot
 kuna-0125 [Ryska palats] Vilket tsarpalats vid Finska viken kallas Rysslands Versailles? → Peterhof
 kuna-0126 [Ryska palats] I vilket palats i Tsarskoje Selo finns Bärnstensrummet i dag? → Katarinapalatset
+* kund-0113 [Ryska revolutionen] Vem var som krigskommissarie ansvarig för grundandet av Röda armén? → Lev Trotskij
+* kund-0114 [Ryska revolutionen] Vem blev regeringschef i Rysslands provisoriska regering i juli 1917? → Aleksandr Kerenskij
+* kund-0243 [Ryska titlar] Vad kallades en rysk tsars son? → Tsarevitj
 his-0130 [Ryssland] Vilken ätt styrde Ryssland från 1613 till 1917? → Romanov
 kuna-0147 [Sagobröllop] Vilken Hollywoodstjärna gifte sig med furst Rainier III av Monaco 1956? → Grace Kelly
-kuna-0095 [Sagokungen] I vilken sjö dog Bayerns kung Ludvig II under oklara omständigheter 1886? → Starnbergsjön
+kuna-0095 [Sagokungen] I vilken sjö dog Bayerns kung under oklara omständigheter 1886? → Starnbergsjön
 kuna-0228 [Sagokungen] Vilken bayersk kung lät bygga slotten Neuschwanstein, Linderhof och Herrenchiemsee? → Ludvig II
-kunb-0080 [Samurajernas Japan] Vem räknas med Toyotomi Hideyoshi och Tokugawa Ieyasu som de tre krigsherrar som enade Japan? → Oda Nobunaga
+kunb-0080 [Samurajernas Japan] Vem räknas, vid sidan av Tokugawa Ieyasu, som en av de tre krigsherrar som enade Japan? → Oda Nobunaga
 kunb-0081 [Samurajernas Japan] Vilken japansk krigsherre av bondehärkomst styrde landet med titeln kampaku på 1580-talet? → Toyotomi Hideyoshi
 kuna-0162 [Segermonument] Vilken kejsares fälttåg mot dakerna skildras på en berömd kolonn i Rom? → Trajanus
 kunb-0079 [Shogunatet] Vilket år blev Tokugawa Ieyasu utnämnd till shogun? → 1603
 kunb-0082 [Shogunatet] Vem var Japans siste shogun? → Tokugawa Yoshinobu
 kuna-0236 [Sista kejsarinnan] Vad hette Rysslands sista kejsarinna, gift med Nikolaj II? → Alexandra
-kuna-0069 [Sista kröningen] Vilken fransk kung var den siste som kröntes i katedralen i Reims, 1825? → Karl X
+kuna-0069 [Sista kröningen] Vilken fransk kung var den siste som kröntes i Frankrike, år 1825? → Karl X
 kuna-0187 [Sista kröningen] Vem var den siste kungen som kröntes i Sverige? → Oscar II
 kuna-0137 [Sista kungen] Vem var Portugals siste kung, avsatt 1910? → Manuel II
 kuna-0116 [Sista tsaren] Vem var Rysslands siste tsar? → Nikolaj II
@@ -441,73 +839,129 @@ kunb-0125 [Självständighet] Vem blev Kongos förste premiärminister vid själ
 kunb-0130 [Självutnämnda kejsare] Vilken centralafrikansk ledare lät utropa sig till kejsare 1976? → Jean-Bédel Bokassa
 kuna-0138 [Sjöfarare] Vilken portugisisk prins är känd för att ha stött upptäcktsfärder längs Afrikas västkust? → Henrik Sjöfararen
 kuna-0206 [Sjöslag] I vilket sjöslag stupade den norske kungen Olav Tryggvason år 1000? → Svolder
+* kunc-0067 [Skotsk bröllop] Vilken kung av Skottland gifte sig med Anna, dotter till Fredrik II av Danmark? → Jakob VI
+* kunc-0234 [Skotsk drottning] Vilken skotsk kung gifte sig 1469 med Kristian I:s dotter Margareta? → Jakob III
 kuna-0030 [Skotska drottningar] Vilken drottning avrättades på Fotheringhay Castle 1587? → Maria Stuart
-kuna-0249 [Skotska drottningar] Vem var mor till Jakob I av England, tidigare Jakob VI av Skottland? → Maria Stuart
+kuna-0249 [Skotska drottningar] Vem var mor till Englands kung Jakob I? → Maria Stuart
 kuna-0031 [Skotska kungar] Vilken skotsk kung, känd från en Shakespearepjäs, regerade 1040–1057? → Macbeth
 kuna-0042 [Skottarnas hammare] Vilken engelsk kung kallades Longshanks och Skottarnas hammare? → Edvard I
+* kund-0050 [Skottland] Var visas Skottlands riksregalier sedan 1818? → Edinburgh Castle
+* kund-0215 [Skottlands drottning] Hur gammal var Maria Stuart när hon blev drottning av Skottland? → Några dagar
+* kund-0030 [Skrivande drottning] Under vilken pseudonym skrev Rumäniens drottning Elisabet dikter och sagor? → Carmen Sylva
 kuna-0179 [Skånska kriget] Vilken svensk kung ledde armén i slaget vid Lund 1676? → Karl XI
+* kunc-0129 [Slaget vid Assandum] Vem besegrade Knut den store i slaget vid Assandum 1016? → Edmund Järnsida
+* kunc-0032 [Slott på Öland] Vilket slott, numera en ruin, var Johan III:s största nybygge? → Borgholms slott
 kuna-0190 [Slottsbranden] Vilket slott i Stockholm förstördes i en brand 1697? → Tre Kronor
 kuna-0173 [Slottsnamn] Efter vilken drottning fick Drottningholm sitt namn 1579? → Katarina Jagellonica
+* kunc-0137 [Slottsnamn] Efter vem har Ulriksdals slott i Solna fått sitt namn? → Prins Ulrik, son till Karl XI
 kuna-0086 [Slottsparker] Vad anlades 1752 i Schönbrunns slottspark och räknas som världens första i sitt slag? → Ett zoo
+* kunc-0197 [Slottsplatsen] Vilken dansk kungs ryttarstaty står på gården mellan palatsen på Amalienborg? → Fredrik V
+* kunc-0114 [Slottsskolan] Vad inrättade Gustav III på Karlbergs slott 1792? → En krigsakademi
+* kunc-0108 [Slottsvakten] Vad kallas den vakt som står vid Stockholms slott? → Högvakten
 kuna-0235 [Släktband] Vem var mormor till den tyske kejsaren Vilhelm II? → Drottning Viktoria
-kuna-0080 [Smeknamn] Vad betyder kejsar Fredrik I:s smeknamn Barbarossa? → Rödskägg
+kuna-0080 [Smeknamn] Vad betyder smeknamnet Barbarossa, som en medeltida kejsare bar? → Rödskägg
 kunb-0009 [Smeknamn] Vilken erövrande farao har kallats Egyptens Napoleon? → Thutmosis III
 kunb-0112 [Smeknamn] Vilken hunnerkung kallades av samtiden Guds gissel? → Attila
 kunb-0134 [Smeknamn] Vilken president i Burkina Faso kallas ofta Afrikas Che Guevara? → Thomas Sankara
 kunb-0202 [Smeknamn] Vilken brittisk premiärminister fick av en sovjetisk journalist smeknamnet Järnladyn? → Margaret Thatcher
 kunb-0206 [Smeknamn] Vilken tysk statsman kallades järnkanslern? → Otto von Bismarck
+* kund-0172 [Smeknamn] Vilken amerikansk president hade smeknamnet Ike? → Dwight D. Eisenhower
+* kund-0208 [Smeknamn] Vilket hedersnamn, egentligen en klantitel, var Nelson Mandela känd under i Sydafrika? → Madiba
 kuna-0091 [Soldatkungen] Vilken preussisk kung kallades Soldatkungen? → Fredrik Vilhelm I
 kunb-0262 [Solidaritet] Vilken fackföreningsledare från varvet i Gdańsk blev Polens president 1990? → Lech Wałęsa
 kuna-0192 [Sommarslott] Vilken drottning tog initiativ till slottet Solliden på Öland? → Victoria
+* kunc-0102 [Sommarslott] På vilket danskt slott samlade Kristian IX och hans drottning om somrarna sina barn och barnbarn från Europas kungahus? → Fredensborg
+* kunc-0139 [Sommarslott] Vilket slott i Södermanland blev Gustaf V:s och drottning Victorias sommarslott? → Tullgarn
+* kund-0115 [Sovjetiska ledare] Vilken sovjetisk partiledare hade dessförinnan varit chef för KGB i femton år? → Jurij Andropov
 kunb-0215 [Sovjetunionen] I vilket nuvarande land föddes Josef Stalin? → Georgien
 kunb-0216 [Sovjetunionen] Vem var Sovjetunionens ledare från 1964 till sin död 1982? → Leonid Brezjnev
 kunb-0254 [Sovjetunionen] Vem tog över makten i Sovjetunionen efter Lenins död 1924? → Josef Stalin
+* kund-0169 [Sovjetunionen] Vem var Sovjetunionens förste och ende verkställande president? → Michail Gorbatjov
 kunb-0256 [Sovjetunionens fall] Vem valdes till Rysslands president i juni 1991? → Boris Jeltsin
-kuna-0135 [Spanska dynastier] Vem blev Spaniens förste kung av huset Bourbon, år 1700? → Filip V
+* kund-0117 [Spaniens demokrati] Vem efterträdde Francisco Franco som Spaniens statsöverhuvud i november 1975? → Juan Carlos
+* kund-0118 [Spaniens demokrati] Vem var Spaniens premiärminister 1976–1981, under övergången till demokrati? → Adolfo Suárez
+kuna-0135 [Spanska dynastier] Vem blev Spaniens förste kung av ett nytt kungahus år 1700? → Filip V
 kuna-0131 [Spanska slott] Vilken spansk kung lät uppföra slottet och klostret El Escorial? → Filip II
 kuna-0093 [Spegelsalen] Vem utropades till förste kejsare av Tyska riket i Versailles 1871? → Vilhelm I
 kuna-0175 [Stadsgrundare] Vilken kung tog initiativ till Göteborg, som fick stadsprivilegier 1621? → Gustav II Adolf
 kuna-0212 [Stadsgrundare] Vilken svensk kung grundade Helsingfors 1550? → Gustav Vasa
+* kunc-0188 [Stadsgrundare] Vilken norsk stad ska Olav Kyrre enligt Snorre ha grundat? → Bergen
 kunb-0098 [Stadsstaten] Vem var Singapores förste premiärminister, från 1959 till 1990? → Lee Kuan Yew
 kunb-0172 [Statsbesök] Vilken amerikansk president blev 1972 den förste att besöka Kina? → Richard Nixon
+* kund-0221 [Statsformer] Vad kallas en monarki där monarkens befogenheter är begränsade av en grundlag? → Konstitutionell monarki
 kunb-0220 [Statsgrundare] Vem var Tjeckoslovakiens förste president 1918–1935? → Tomáš Masaryk
 kunb-0222 [Statsgrundare] Vem var det självständiga Polens första statschef 1918? → Józef Piłsudski
 kunb-0131 [Statskupper] Vilken libysk kung störtades av Muammar al-Gaddafi 1969? → Idris I
 kunb-0186 [Statskupper] Vilken chilensk president dog under militärkuppen 1973? → Salvador Allende
+* kunc-0052 [Statyer] Åt vilket väderstreck pekar Karl XII:s staty i Kungsträdgården? → Öster
 his-0057 [Stockholm] Vem brukar räknas som Stockholms grundare? → Birger jarl
-kuna-0083 [Stor familj] Hur många barn födde den österrikiska härskarinnan Maria Teresia? → 16
+* kunc-0010 [Stockholms försvar] Vem ledde försvaret av Stockholm mot Kristian II efter Sten Sture den yngres död 1520? → Kristina Gyllenstierna
+kuna-0083 [Stor familj] Hur många barn födde den österrikiska härskarinnan som styrde Habsburgarnas länder 1740–1780? → 16
 kuna-0014 [Storbritannien föds] Vem blev Storbritanniens första regent när England och Skottland enades 1707? → Anna
 kuna-0248 [Storfurstendömet] Vilken titel bar Nikolaj II som härskare över Finland? → Storfurste
-kuna-0196 [Stormaktstiden] Vilken prinsessa av ätten Hohenzollern gifte sig Gustav II Adolf med? → Maria Eleonora
+* kunc-0126 [Stormaktens soldater] Vad kallades soldaterna i Karl XI:s och Karl XII:s armé? → Karoliner
+kuna-0196 [Stormaktstiden] Vilken tysk prinsessa blev Gustav II Adolfs drottning? → Maria Eleonora
+* kunc-0048 [Stormaktstiden] Vad kallas Karl XI:s indragning av adelns gods till kronan? → Reduktionen
 kunb-0049 [Stormoguler] Vem grundade Mogulriket i Indien? → Babur
 kunb-0050 [Stormoguler] Vilken stormogul lät bygga staden Fatehpur Sikri på 1500-talet? → Akbar den store
 kunb-0051 [Stormoguler] Vilken stormogul tog makten 1658 genom att spärra in sin far i fortet i Agra? → Aurangzeb
 kunb-0056 [Stormoguler] Till vilken stad förvisades stormogulen Bahadur Shah II 1859? → Rangoon
+* kunc-0009 [Sturetiden] På vilken sjös is stod slaget vid Bogesund 1520, där Sten Sture den yngre sårades? → Åsunden
 kunb-0113 [Stäppens folk] Vad kallades mongolernas stamråd där de viktigaste besluten fattades? → Kurultai
 kunb-0263 [Stäppens herrar] Vilken härskartitel av turkiskt eller mongoliskt ursprung betyder furste eller härskare? → Khan
+* kunc-0158 [Största segern] Var vann Gustav II Adolf sin största militära seger, i september 1631? → Breitenfeld
 kunb-0126 [Suezkanalen] Vilken egyptisk ledare nationaliserade Suezkanalen 1956? → Gamal Abdel Nasser
 kunb-0037 [Sultaner] Vilken osmansk sultan erövrade Konstantinopel och gjorde slut på Bysantinska riket? → Mehmet II
 kunb-0039 [Sultaner] Vilken osmansk sultan kallas ofta den magnifike? → Süleyman I
+* kunc-0142 [Svarvande kung] Vad tillverkade Adolf Fredrik helst vid sin svarvstol? → Snusdosor
+* kunc-0099 [Svensk prinsessa] Vilken svensk kungs dotter var Danmarks drottning Lovisa, mor till Kristian X? → Karl XV
+* kunc-0149 [Svensk prinsessa] Från vilket tyskt hertighus kom Sveriges prinsessa Sibylla (1908–1972)? → Sachsen-Coburg-Gotha
+* kund-0029 [Svensk prinsessa] I vilket land omkom Belgiens drottning Astrid, född svensk prinsessa, i en bilolycka 1935? → Schweiz
+* kund-0189 [Svenska kröningar] Vem utförde kröningsceremonin när Sverige fortfarande hade kröningar? → Ärkebiskopen
 his-0004 [Svenska kungar] Vilket år valdes Gustav Vasa till kung? → 1523
 his-0049 [Svenska kungar] Vilken svensk kung sköts på en maskeradbal på Operan 1792? → Gustav III
 kuna-0166 [Svenska kungar] Vilken kung var först med att prägla mynt i Sverige? → Olof Skötkonung
+* kunc-0002 [Svenska kungar] På vilken ö dog kung Magnus Ladulås år 1290? → Visingsö
+* kunc-0228 [Svenska kungar] Vilken svensk kung regerade 1859–1872? → Karl XV
 kunb-0229 [Svenska statsministrar] Vem blev Sveriges förste statsminister 1876? → Louis De Geer
 kunb-0230 [Svenska statsministrar] Vem blev 1920 Sveriges första socialdemokratiska statsminister? → Hjalmar Branting
 kunb-0232 [Svenska statsministrar] Vem var Sveriges statsminister 1946–1969? → Tage Erlander
 kunb-0235 [Svenska statsministrar] Vilket år blev Olof Palme statsminister för första gången? → 1969
 kunb-0135 [Sydafrika] Vem efterträdde Nelson Mandela som Sydafrikas president 1999? → Thabo Mbeki
+* kunc-0217 [Teaterkungen] Vilken teater grundade Gustav III år 1788? → Dramaten
 kunb-0093 [Tempelbyggare] Vilken khmerkung lät uppföra templet Angkor Wat? → Suryavarman II
 kuna-0048 [Tempelherrarna] Vilken fransk kung inledde förföljelsen av Tempelherreorden i början av 1300-talet? → Filip IV
+* kund-0148 [Thailands kung] I vilket land föddes Thailands kung Bhumibol Adulyadej 1927? → USA
 kunb-0010 [Titlar] Vad betyder titeln farao ursprungligen? → Det stora huset
 kunb-0086 [Titlar] Vad är den japanska titeln för landets kejsare? → Tennō
 kunb-0145 [Titlar] Vad kallades härskaren i aztekernas stadsstater, med en titel som betyder talare? → Tlatoani
 kunb-0212 [Titlar] Vilken titel bar Francisco Franco som Spaniens diktator? → El Caudillo
 kunb-0247 [Titlar] Vilken titel, som betyder ledaren, antog Benito Mussolini? → Il Duce
 kuna-0170 [Tre gånger kung] Vilken svensk kung satt på tronen vid tre olika tillfällen under 1400-talet? → Karl Knutsson
+* kunc-0005 [Tre kronor på en gång] Över vilket område var Magnus Eriksson kung 1332–1360, vid sidan av Sverige? → Skåne
 kuna-0094 [Trekejsaråret] Hur länge regerade den tyske kejsaren Fredrik III under trekejsaråret 1888? → 99 dagar
 his-0013 [Trettioåriga kriget] Vilken svensk kung stupade vid Lützen 1632? → Gustav II Adolf
+* kunc-0157 [Trettioåriga kriget] Vilket år ledde Gustav II Adolf in Sverige i trettioåriga kriget? → 1630
+* kunc-0170 [Trettioåriga kriget] Vilken dansk kung led ett stort nederlag mot Tilly vid Lutter am Barenberge 1626? → Kristian IV
+* kunc-0167 [Tronens sal] I vilken sal på Stockholms slott står den silvertron som används vid trontillträden? → Rikssalen
 kuna-0028 [Tronföljare] Vilken engelsk kung erövrade Wales och lät titeln prins av Wales börja användas 1301? → Edvard I
 kuna-0075 [Tronföljare] Vad betyder dauphin, titeln för den franske tronföljaren? → Delfin
+* kunc-0172 [Tronföljare] Vilken titel bär ofta en monarks barn som är tronföljare? → Kronprins eller kronprinsessa
+* kunc-0053 [Tronföljd] Vem efterträdde den ogifte och barnlöse Karl XII på tronen? → Hans syster Ulrika Eleonora
+* kunc-0115 [Tronföljd] Vem efterträdde drottning Kristina som Sveriges regent? → Karl X Gustav
+* kunc-0118 [Tronföljd] Vem blev Sveriges kung när Gustav Vasa dog 1560? → Erik XIV
+* kunc-0122 [Tronföljd] Vem efterträdde Karl XIV Johan som kung av Sverige och Norge 1844? → Oscar I
+* kunc-0123 [Tronföljd] Vilken kung efterträdde Gustaf V år 1950? → Gustaf VI Adolf
+* kund-0080 [Tronföljd] Vilken frankisk lag åberopades av franska jurister för att utesluta kvinnor från Frankrikes krona? → Saliska lagen
+* kund-0081 [Tronföljd] Vilket år infördes full kognatisk tronföljd, där äldsta barnet ärver oavsett kön, i Sverige? → 1980
+* kund-0190 [Tronföljd] Vad kallas principen att det förstfödda barnet ärver, så att riket inte delas? → Primogenitur
+* kund-0191 [Tronföljd] Vad kallas tronföljd där endast manliga ättlingar kan ärva kronan? → Agnatisk tronföljd
+* kund-0246 [Tronföljd] Vilket nordiskt land införde kognatisk tronföljd 1953? → Danmark
+* kund-0045 [Tronföljdskrig] Vilket tronföljdskrig utkämpades 1701–1714? → Spanska tronföljdskriget
+* kund-0046 [Tronföljdskrig] Vad kallades bayerska tronföljdskriget 1778–1779 hånfullt av soldaterna? → Potatiskriget
+* kunc-0162 [Tronkandidat] Vilken blivande rysk kejsare var 1743 en av kandidaterna till Sveriges tron? → Peter III
+* kund-0184 [Tsar och premiärminister] Vilken före detta tsar av Bulgarien blev landets premiärminister 2001? → Simeon II
+* kunc-0132 [Tsarens svägerska] Vilken rysk tsar var svåger till Gustav IV Adolfs drottning Fredrika av Baden? → Alexander I
 kuna-0106 [Tsarer] Vem blev 1547 den förste härskaren i Moskva att officiellt ta titeln tsar? → Ivan den förskräcklige
 kuna-0113 [Tsarer] Vilken tsar var gift med Katarina den stora? → Peter III
 kuna-0123 [Tsarer] Vem var rysk tsar 1598–1605? → Boris Godunov
@@ -518,35 +972,79 @@ kunb-0033 [Tusen och en natt] Vilken kalif i Bagdad förekommer i flera av sagor
 kuna-0037 [Två kronor] Under vilket namn var Englands kung Jakob I redan kung av Skottland? → Jakob VI
 kuna-0043 [Två kronor] Vilken kvinna var drottning av både Frankrike och England på 1100-talet? → Eleonora av Akvitanien
 kuna-0174 [Två kronor] Vilken svensk kung var samtidigt kung av Polen? → Sigismund
+* kunc-0230 [Två kronor] Vilken norsk kung var även kung av Danmark 1042–1047? → Magnus den gode
+* kunc-0097 [Två kungar] Vilken svensk kung blev 1814 även kung av Norge? → Karl XIII
 kunb-0159 [Två omgångar] Vilken amerikansk president var både landets 22:a och 24:e president? → Grover Cleveland
+* kunc-0196 [Två unionskungar] Vilken drottning var gift med två unionskungar i rad, Kristofer av Bayern och Kristian I? → Dorotea av Brandenburg
 kuna-0015 [Tysk på tronen] Vilket språk föredrog Georg I, som aldrig lärde sig tala engelska ordentligt? → Tyska
+* kund-0063 [Tysk-romerska riket] Vad kallades de furstar som hade rösträtt vid valet av tysk-romersk kejsare? → Kurfurstar
 kuna-0096 [Tyska dynastier] Vilken ätt var Bayerns kungahus? → Wittelsbach
 kuna-0097 [Tyska dynastier] Vilken ätt fick kurfurstendömet Brandenburg på 1400-talet och blev senare tyskt kejsarhus? → Hohenzollern
+* kund-0108 [Tysklands ledare] Vem var Weimarrepublikens förste president, 1919–1925? → Friedrich Ebert
+* kund-0109 [Tysklands ledare] Vilken generalfältmarskalk var Weimarrepublikens rikspresident 1925–1934? → Paul von Hindenburg
+* kund-0111 [Tysklands ledare] Vilken västtysk politiker kallas mannen bakom det ekonomiska undret efter kriget? → Ludwig Erhard
+* kund-0112 [Tysklands ledare] Vem efterträdde Willy Brandt som västtysk förbundskansler 1974? → Helmut Schmidt
 kunb-0214 [Täcknamn] Vilket efternamn hade Lenin egentligen? → Uljanov
 kunb-0147 [USA:s presidenter] Vem var USA:s förste president? → George Washington
+* kund-0090 [USA:s presidenter] Vilken amerikansk presidents administration skakades av Teapot Dome-skandalen? → Warren G. Harding
+* kund-0095 [USA:s presidenter] Vilken amerikansk president hade tidigare varit chef för CIA? → George H.W. Bush
+* kund-0205 [USA:s presidenter] Vilken amerikansk president låg bakom reformprogrammet Great Society? → Lyndon B. Johnson
+* kunc-0036 [Ung kung] Hur gammal var Gustav II Adolf när han blev Sveriges fullmyndige kung 1611? → 17 år
 kunb-0198 [Unga ledare] Hur gammal var William Pitt den yngre när han blev brittisk premiärminister? → 24 år
 kuna-0150 [Ungerns kungar] Vem blev Ungerns förste kung, år 1000? → Stefan I
+* kunc-0014 [Unionsdrottningen] Vilken kung var unionsdrottningen Margareta gift med? → Håkan Magnusson
+* kunc-0015 [Unionsdrottningen] Vad hette drottning Margaretas enda barn, som valdes till kung av Danmark 1376? → Olof
+* kunc-0178 [Unionsdrottningen] Hur titulerades unionsdrottningen Margareta som regent? → Rikets fullmäktiga fru och rätta husbonde
+* kunc-0204 [Unionsdrottningen] Vem var far till unionsdrottningen Margareta? → Valdemar Atterdag
+* kunc-0006 [Unionskungar] Vilken unionskung införde Öresundstullen 1429? → Erik av Pommern
+* kunc-0008 [Unionskungar] Vilket öknamn gav krönikan unionskungen Kristofer av Bayern? → Barkekonung
 kuna-0169 [Unionskungen] Vilket namn hade unionskungen Erik av Pommern från början? → Bogislav
 his-0026 [Unionstiden] Vilken dansk kung kröntes till svensk kung strax före Stockholms blodbad 1520? → Kristian II
 his-0029 [Unionstiden] Vilken drottning var samregent när Kalmarunionen grundades 1397? → Margareta
 kuna-0168 [Unionstiden] Vilken kung besegrades och tillfångatogs av drottning Margaretas trupper vid Åsle 1389? → Albrekt av Mecklenburg
 kunb-0239 [Unionsupplösningen] Vilken norsk statsminister ledde unionsupplösningen med Sverige 1905? → Christian Michelsen
+* kunc-0120 [Unionsupplösningen] Vilken svensk kung regerade när unionen med Norge upplöstes? → Oscar II
+* kunc-0039 [Universitet] I vilken stad i nuvarande Estland grundade Gustav II Adolf ett universitet 1632? → Tartu
 kuna-0127 [Upproret] Efter vilken månad har dekabristupproret i Ryssland 1825 fått sitt namn? → December
 kuna-0128 [Upptäcktsresor] Vilken drottning stödde Christofer Columbus och slutförde reconquistan tillsammans med sin make? → Isabella I av Kastilien
+* kunc-0213 [Vald kung] Vad kallas en monarki där monarken väljs i stället för att ärva tronen? → Valmonarki
+* kund-0183 [Valda monarker] I vilket asiatiskt land väljs monarken för en femårsperiod? → Malaysia
+* kunc-0161 [Vasa i Polen] Vilken av Sigismunds söner var rysk tsar 1610–1613 och blev Polens kung 1632? → Vladislav IV
+* kunc-0201 [Vasakröning] Vilket år kröntes Gustav Vasa i Uppsala domkyrka? → 1528
+* kunc-0240 [Vasas födelse] Vilket år föddes Gustav Vasa troligen? → 1496
+* kunc-0023 [Vasatiden] Vilken av Gustav Vasas drottningar födde honom tio barn? → Margareta Leijonhufvud
+* kunc-0145 [Vasaätten] Vilken kungaätt satt på Sveriges tron från 1523 till 1654? → Vasaätten
 kuna-0054 [Versailles] Från vilket år var Versailles hovets och maktens centrum under Ludvig XIV? → 1682
 kuna-0055 [Versailles] Vilken kung lät 1623 uppföra jaktslottet som blev Versailles? → Ludvig XIII
 kuna-0059 [Versailles] Vad heter den lantliga by som Marie-Antoinette lät bygga vid Petit Trianon 1787? → Hameau de la Reine
+* kunc-0106 [Vid hovet] Vad kallas hederstiteln för företag som levererar varor eller tjänster till ett kungligt hov? → Hovleverantör
+* kunc-0064 [Vikingakung i England] I vilken engelsk stad var den norske kungen Erik Blodyx kung på 900-talet? → York
 kuna-0198 [Vikingakungar] Vilken dansk kung var även kung av England 1013–1014? → Sven Tveskägg
 kuna-0038 [Viktoriansk tid] Vilken ny titel fick drottning Viktoria 1876? → Kejsarinna av Indien
+* kund-0013 [Vinterdrottningen] Vilket land var Elisabet Stuart, kallad vinterdrottningen, drottning av under en enda vinter? → Böhmen
 kunb-0148 [Vita huset] Vilken president blev den förste att flytta in i Vita huset år 1800? → John Adams
+* kund-0089 [Vita huset] Hur många punkter hade Woodrow Wilsons berömda fredsprogram efter första världskriget? → 14
+* kund-0094 [Vita huset] Vad odlade Jimmy Carters familj på sin gård i Georgia? → Jordnötter
+* kund-0199 [Vita huset] För vilket parti var Ronald Reagan kandidat när han vann presidentvalet 1980? → Republikanerna
+* kund-0230 [Vita huset] Vad kallas den amerikanske presidentens ceremoniella arbetsrum? → Ovala rummet
+* kunc-0074 [Vänskap i krig] Vilken amerikansk president blev vän med Norges kronprinsessa Märtha under andra världskriget? → Franklin D. Roosevelt
+* kunc-0063 [Väringar] I vilken stad tjänade den blivande norske kungen Harald Hårdråde den bysantinske kejsaren? → Konstantinopel
 kunb-0021 [Världens underverk] Vilken kung lät enligt legenden anlägga de hängande trädgårdarna som gåva till sin hustru? → Nebukadnessar II
+* kunc-0047 [Världsarv] Vilken svensk plats blev 1991 Sveriges första objekt på Unescos världsarvslista? → Drottningholm
+* kunc-0163 [Västindien] Vilken dansk kungs drottning har gett namn åt Charlotte Amalie, huvudstad på Amerikanska Jungfruöarna? → Kristian V
 kuna-0158 [Västroms fall] Vem räknas oftast som den siste kejsaren i Västrom? → Romulus Augustulus
 kuna-0148 [Wiens befriare] Vilken polsk kung ledde undsättningen av Wien 1683? → Johan III Sobieski
 kuna-0013 [Ärorika revolutionen] Vilken nederländsk ståthållare tog Englands tron vid ärorika revolutionen 1688? → Vilhelm III av Oranien
 kunb-0209 [Återföreningen] Vem blev det återförenade Tysklands förste förbundskansler 1990? → Helmut Kohl
+* kunc-0147 [Återföreningen] Vilken färg hade hästen som Kristian X red på över den gamla dansk-tyska gränsen 1920? → Vit
+* kund-0016 [Ökendrottningen] Vilken romersk kejsare besegrade Palmyras drottning Zenobia? → Aurelianus
 kuna-0008 [Öknamn] Vilken engelsk drottning fick öknamnet Bloody Mary? → Maria I
 kuna-0133 [Öknamn] Vilket öknamn fick Karl V:s mor, drottning Johanna av Kastilien? → Den vansinniga
 kuna-0134 [Öknamn] Vilket öknamn hade Karl II, den siste spanske habsburgaren? → Den förhäxade
 kuna-0195 [Öknamn] Vilket tillnamn fick danske Kristian II i Sverige efter Stockholms blodbad? → Tyrann
+* kunc-0238 [Ölands slott] Vilken villa på Capri var förebild för slottet Solliden på Öland? → San Michele
+* kund-0119 [Östblocket] Vem införde undantagstillstånd i Polen den 13 december 1981? → Wojciech Jaruzelski
+* kund-0120 [Östblocket] Vem bildade en nationell regering under Ungernrevolten i oktober 1956? → Imre Nagy
+* kund-0121 [Östblocket] Vem ledde reformförsöken under Pragvåren 1968? → Alexander Dubček
 kunb-0244 [Östtyskland] Vem var Östtysklands politiske ledare 1971–1989? → Erich Honecker
 kunb-0245 [Östtyskland] Vilken östtysk ledare anses vara upphovsman till Berlinmuren? → Walter Ulbricht

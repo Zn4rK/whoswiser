@@ -1,0 +1,250 @@
+fdnc-0001 [Antikens underverk] I vilken nutida turkisk stad stod Mausoleet i Halikarnassos? | 0) Bodrum / 1) Antalya / 2) Marmaris / 3) Izmir
+fdnc-0002 [Antikens underverk] Vem byggde fyrtornet på Faros utanför Alexandria omkring 280 f.Kr.? | 0) Fidias / 1) Sostratos från Knidos / 2) Chares från Lindos / 3) Iktinos
+fdnc-0003 [Antikens underverk] Vilken grekisk bildhuggare gjorde ritningarna till Kolossen på Rhodos? | 0) Praxiteles / 1) Polykleitos / 2) Myron / 3) Chares
+fdnc-0004 [Nya underverk] I vilken stad presenterades världens sju nya underverk på en gala 2007? | 0) Lissabon / 1) Zürich / 2) Paris / 3) Rom
+fdnc-0005 [Nya underverk] Vilket byggnadsverk fick hedersstatus i stället för att vara med i omröstningen om världens sju nya underverk? | 0) Eiffeltornet / 1) Pyramiderna i Giza / 2) Stonehenge / 3) Akropolis
+fdnc-0006 [Nya underverk] Vilket av dessa byggnadsverk utsågs 2007 till ett av världens sju nya underverk? | 0) Colosseum / 1) Eiffeltornet / 2) Akropolis / 3) Stonehenge
+fdnc-0007 [Roms sevärdheter] Vad har Colosseum i Rom fått sitt namn efter? | 0) Kullen Colosseo / 1) Ett grekiskt ord för arena / 2) En jättestaty av kejsar Nero / 3) Kejsar Vespasianus släkt
+fdnc-0008 [Kinesiska muren] Under vilken dynasti byggdes den största delen av den kinesiska mur som står kvar i dag? | 0) Qingdynastin / 1) Handynastin / 2) Mingdynastin / 3) Tangdynastin
+fdnc-0009 [Mayafolkets skuggspel] När kan man se en ormliknande skugga krypa längs pyramiden i Chichén Itzá? | 0) Vid vår- och höstdagjämningen / 1) Vid sommar- och vintersolståndet / 2) Vid varje solförmörkelse / 3) Vid varje fullmåne
+fdnc-0010 [Klippstaden] Vilket folk byggde upp klippstaden Petra i nuvarande Jordanien? | 0) Nabatéerna / 1) Fenicierna / 2) Hettiterna / 3) Assyrierna
+fdnc-0011 [Klippstaden] Vad kallas den mest kända byggnaden i Petra, den första man ser när man kommer ut ur klippgången Al-Siq? | 0) Kungagraven / 1) Skattkammaren / 2) Obeliskkammaren / 3) Kolonnaden
+fdnc-0012 [Över Rio] Vilket år invigdes Kristusstatyn på berget Corcovado i Rio de Janeiro? | 0) 1950 / 1) 1931 / 2) 1908 / 3) 1922
+fdnc-0013 [Inkastaden] Vad betyder namnet Machu Picchu på quechua? | 0) Den gyllene dalen / 1) Kondorns näste / 2) Gamla bergstoppen / 3) Solens stad
+fdnc-0014 [Järnladyn i Paris] Vilken byggnad passerade Eiffeltornet som världens högsta konstruktion 1930? | 0) Washingtonmonumentet / 1) Woolworth Building / 2) Empire State Building / 3) Chrysler Building
+fdnc-0015 [Järnladyn i Paris] Hur länge lovade utställarna att Eiffeltornet skulle få stå innan det revs? | 0) Fem år / 1) Femtio år / 2) Ett år / 3) Tjugo år
+fdnc-0016 [Paris sevärdheter] Hur många avenyer strålar ut från platsen kring Triumfbågen i Paris? | 0) Tio / 1) Tolv / 2) Sex / 3) Åtta
+fdnc-0017 [Paris sevärdheter] Vad finns sedan 1920 under Triumfbågen i Paris? | 0) Den okände soldatens grav / 1) Paris nollpunkt för vägar / 2) Napoleons grav / 3) Ingången till katakomberna
+fdnc-0018 [Paris sevärdheter] I vilket byggnadskomplex i Paris ligger Napoleon I begravd? | 0) Père-Lachaise / 1) Hôtel des Invalides / 2) Panthéon / 3) Sainte-Chapelle
+fdnc-0019 [Londons torn] Vilket officiellt namn fick klocktornet vid Westminsterpalatset i London 2012? | 0) Jubilee Tower / 1) Elizabeth Tower / 2) St Stephen's Tower / 3) Victoria Tower
+fdnc-0020 [Londons torn] Enligt legenden faller riket om vilka fåglar lämnar Towern i London? | 0) Kajorna / 1) Korparna / 2) Duvorna / 3) Svanarna
+fdnc-0021 [Londons torn] Vad kallas vaktstyrkan vid Towern i London i folkmun? | 0) Beefeaters / 1) Bobbies / 2) Grenadiers / 3) Redcoats
+fdnc-0022 [Vid Themsen] Vad restes pariserhjulet London Eye för att fira? | 0) Drottningens 50 år på tronen / 1) Tunnelns öppnande under kanalen / 2) OS i London / 3) Tusenårsskiftet
+fdnc-0023 [På Trafalgar Square] Vem skulpterade de fyra bronslejonen kring Nelsonkolonnen på Trafalgar Square? | 0) Edwin Landseer / 1) Antonio Canova / 2) Henry Moore / 3) Auguste Rodin
+fdnc-0024 [Stenarnas gåta] Från vilken del av Storbritannien fraktades Stonehenges så kallade blåstenar? | 0) Yorkshire / 1) Cornwall / 2) Kent / 3) Wales
+fdnc-0025 [I Rom] Vad ska man enligt legenden göra vid Fontana di Trevi för att få komma tillbaka till Rom? | 0) Kasta i ett mynt / 1) Gå tre varv runt fontänen / 2) Röra vid Neptunus fot / 3) Dricka av vattnet
+fdnc-0026 [Venedig] Vilka sägs enligt myten ha suckat på Suckarnas bro i Venedig? | 0) Olyckligt kära par / 1) Trötta gondoljärer / 2) Pilgrimer på väg hem / 3) Dömda fångar
+fdnc-0027 [Venedig] Vilken är den äldsta av broarna över Canal Grande i Venedig? | 0) Accademiabron / 1) Rialtobron / 2) Suckarnas bro / 3) Scalzibron
+fdnc-0028 [Kalla krigets Berlin] Vad står ordet Charlie för i gränsövergången Checkpoint Charlie? | 0) Bokstaven C / 1) Charlie Chaplin / 2) En amerikansk general / 3) En brittisk spion
+fdnc-0029 [Krigsbyte] Vem förde kvadrigan från Brandenburger Tor till Paris som krigsbyte 1806? | 0) Napoleon / 1) Ludvig XVIII / 2) Joachim Murat / 3) Talleyrand
+fdnc-0030 [Turkiska sevärdheter] Vad betyder namnet på den turkiska turistorten Pamukkale? | 0) Saltberget / 1) Det vita vattnet / 2) Bomullsfästningen / 3) Kalkslottet
+fdnc-0031 [Turkiska sevärdheter] Varifrån har Blå moskén i Istanbul fått sitt smeknamn? | 0) Den blå kupolen av koppar / 1) Bosporens blå vatten / 2) Kakelplattor med blå detaljer / 3) De blå mattorna på golvet
+fdnc-0032 [Turkiska sevärdheter] Vilket år gjordes Hagia Sofia i Istanbul om till museum? | 0) 1953 / 1) 1934 / 2) 1881 / 3) 1923
+fdnc-0033 [Modelltåg] I vilken stad ligger modelljärnvägen Miniatur Wunderland? | 0) Berlin / 1) Hamburg / 2) Nürnberg / 3) München
+fdnc-0034 [Domkyrkor] Vilka bibliska gestalters reliker förvaras enligt traditionen i Kölnerdomen? | 0) Josef och Maria / 1) De tolv apostlarna / 2) Johannes döparen / 3) De tre vise männen
+fdnc-0035 [Fängelseön] Vilken fängelseö i San Franciscobukten var i drift som fängelse 1934–1963? | 0) Angel Island / 1) Rikers Island / 2) Robben Island / 3) Alcatraz
+fdnc-0036 [Presidenter i sten] Vad var syftet med idén att hugga ut presidentansikten i Mount Rushmore? | 0) Att fira USA:s 150-årsdag / 1) Att främja turismen / 2) Att markera en delstatsgräns / 3) Att hedra stupade soldater
+fdnc-0037 [Presidenter i sten] Hur många presidenter föreställer granitbysterna på Mount Rushmore? | 0) Fyra / 1) Sex / 2) Tre / 3) Fem
+fdnc-0038 [New York] Efter vad har Times Square i New York fått sitt namn? | 0) Tidskriften Time / 1) Tidszonerna i USA / 2) Ett stort tornur / 3) Tidningen New York Times
+fdnc-0039 [Parker i storstan] Vilka vann tävlingen om att utforma Central Park i New York? | 0) Carrère och Hastings / 1) McKim och White / 2) Olmsted och Vaux / 3) Burnham och Root
+fdnc-0040 [Över East River] Vem blev först att passera över Brooklyn Bridge när bron invigdes 1883? | 0) John Augustus Roebling / 1) President Chester A. Arthur / 2) Emily Warren Roebling / 3) Thomas Edison
+fdnc-0041 [Manhattan] Vilken form har tomten som skyskrapan Flatiron Building i New York står på? | 0) Triangulär / 1) Cirkelrund / 2) Sexkantig / 3) L-formad
+fdnc-0042 [New York] Vad symboliserar höjden 1 776 fot på skyskrapan One World Trade Center? | 0) De gamla tvillingtornens höjd / 1) USA:s självständighetsförklaring / 2) Manhattans grundande / 3) Konstitutionens antagande
+fdnc-0043 [Manhattan] Vad var parken High Line på Manhattan innan den blev park? | 0) En upphöjd järnväg / 1) En hamnpir / 2) En militär mur / 3) En motorvägsbro
+fdnc-0044 [Musse Piggs rike] I vilken delstat ligger nöjesanläggningen Walt Disney World? | 0) Florida / 1) Texas / 2) Nevada / 3) Kalifornien
+fdnc-0045 [Musse Piggs rike] Vad hette Disneyland Paris när nöjesparken öppnade 1992? | 0) Disney Europa / 1) Disney France / 2) Paris Magic Kingdom / 3) Euro Disney
+fdnc-0046 [Musse Piggs rike] Vilken var den första Disneyparken som öppnade utanför USA? | 0) Disneyland Paris / 1) Hong Kong Disneyland / 2) Tokyo Disneyland / 3) Shanghai Disneyland
+fdnc-0047 [Hotell med historia] Vilket bolag lät bygga hotellet Château Frontenac i Québec för att locka turister? | 0) Cunard Line / 1) Hudson's Bay Company / 2) Canadian Pacific Railway / 3) Hilton Hotels
+fdnc-0048 [Rio de Janeiro] Hur tar sig turister upp på Sockertoppen i Rio de Janeiro? | 0) Med rulltrappor / 1) Med kuggstångsbana / 2) Med hiss inuti berget / 3) Med linbana
+fdnc-0049 [Mexikos pyramider] Vilken är den största pyramiden i den forntida staden Teotihuacán i Mexiko? | 0) Stora pyramiden i Cholula / 1) Månpyramiden / 2) Solpyramiden / 3) Kukulkanpyramiden
+fdnc-0050 [Dubai] Vad kallades Burj Khalifa under byggtiden? | 0) Burj Dubai / 1) Burj Zayed / 2) Burj Al Arab / 3) Burj Emirates
+fdnc-0051 [Tvillingtorn] I vilken stad står skyskrapan Petronas Twin Towers? | 0) Kuala Lumpur / 1) Bangkok / 2) Singapore / 3) Jakarta
+fdnc-0052 [Hotell med utsikt] Vad finns ovanpå de tre hotelltornen i Marina Bay Sands i Singapore? | 0) En golfbana / 1) Ett skeppsformat däck med pooler / 2) Ett pariserhjul / 3) En helikopterplatta
+fdnc-0053 [Vietnam] Vad betyder namnet Ha Long-bukten? | 0) Månskenets bukt / 1) Den nedstigande drakens bukt / 2) De tusen öarnas bukt / 3) Den gröna sköldpaddans bukt
+fdnc-0054 [Kejsarens armé] Vilka hittade Terrakottaarmén i Kina 1974? | 0) Arkeologer från Peking / 1) Barn som lekte i en grotta / 2) Vägarbetare som byggde en motorväg / 3) Bönder som grävde en brunn
+fdnc-0055 [Japans torn] Varför valdes höjden 634 meter för tv-tornet Tokyo Skytree? | 0) Den högsta höjd jordbävningsreglerna tillät / 1) Siffrorna kan uttalas som traktens gamla namn / 2) Det var den högsta höjd flygtrafiken tillät / 3) Bygget tog 634 dagar
+fdnc-0056 [Guldpaviljongen] Vad kröns Guldpaviljongen Kinkaku-ji i Kyoto av? | 0) En lotusblomma i jade / 1) En tiger i brons / 2) En fågel Fenix i brons / 3) En drake i guld
+fdnc-0057 [Konstnärshotellet] Vilken poet avled på Hotel Chelsea i New York 1953? | 0) Allen Ginsberg / 1) Hart Crane / 2) Dylan Thomas / 3) Jack Kerouac
+fdnc-0058 [Hotell med historia] På vilken holme i centrala Stockholm ligger Grand Hôtel? | 0) Blasieholmen / 1) Skeppsholmen / 2) Riddarholmen / 3) Kastellholmen
+fdnc-0059 [Is och snö] Vid vilken älv byggs Icehotel utanför Kiruna upp varje vinter? | 0) Kalix älv / 1) Lule älv / 2) Torne älv / 3) Pite älv
+fdnc-0060 [Hotellkungar] I vilken delstat grundade Conrad Hilton sin hotellkedja 1919? | 0) Illinois / 1) Texas / 2) New York / 3) Kalifornien
+fdnc-0061 [Hotellkungar] Vad öppnade John Willard Marriott 1927, långt innan namnet blev en hotellkedja? | 0) Ett pensionat / 1) En biograf / 2) En bensinstation / 3) En root beer-servering
+fdnc-0062 [Sova i en låda] I vilken stad öppnade världens första kapselhotell 1979? | 0) Tokyo / 1) Osaka / 2) Seoul / 3) Hongkong
+fdnc-0063 [Lyxhotell i New York] Vilken skyskrapa står i dag där hotellet Waldorf-Astoria ursprungligen låg? | 0) Chrysler Building / 1) Rockefeller Center / 2) Flatiron Building / 3) Empire State Building
+fdnc-0064 [Lyxhotell i Berlin] Vid vilken gata i Berlin ligger lyxhotellet Hotel Adlon? | 0) Unter den Linden / 1) Karl-Marx-Allee / 2) Kurfürstendamm / 3) Friedrichstraße
+fdnc-0065 [Sova i ett jumbojet] Vad var vandrarhemmet Jumbo Stay vid Arlanda inrymt i? | 0) En pensionerad flygbuss / 1) Ett gammalt kontrolltorn / 2) En ombyggd hangar / 3) Ett Boeing 747-flygplan
+fdnc-0066 [Hotell med historia] I vilket land ligger det hotell som enligt Guinness rekordbok är världens äldsta i drift? | 0) Kina / 1) Italien / 2) Japan / 3) Österrike
+fdnc-0067 [Hotell med historia] Från vilket folk kom bröderna Sarkies, som byggde Raffles Hotel i Singapore? | 0) Armenier / 1) Libaneser / 2) Perser / 3) Greker
+fdnc-0068 [Vid vägkanten] I vilken amerikansk delstat byggdes det första motellet? | 0) Texas / 1) Kalifornien / 2) Arizona / 3) Florida
+fdnc-0069 [Nöjesfält] Vem grundade Gröna Lund i Stockholm 1883? | 0) Artur Hazelius / 1) Jacob Schultheis / 2) Georg Carstensen / 3) Carl Larsson
+fdnc-0070 [Nöjesfält] Inför vilken stor händelse invigdes Liseberg i Göteborg 1923? | 0) Kungens 65-årsdag / 1) Olympiska spelen / 2) Jubileumsutställningen / 3) Världsutställningen
+fdnc-0071 [Nöjesfält] Vilket år grundades Tivoli i Köpenhamn? | 0) 1883 / 1) 1801 / 2) 1843 / 3) 1912
+fdnc-0072 [Nöjesfält] Vilket år invigdes nöjesparken Dyrehavsbakken, Bakken, norr om Köpenhamn? | 0) 1583 / 1) 1783 / 2) 1883 / 3) 1683
+fdnc-0073 [Temaparker] I vilket land ligger sagoparken Efteling? | 0) Danmark / 1) Belgien / 2) Nederländerna / 3) Tyskland
+fdnc-0074 [Temaparker] Vilket företag står familjen bakom temaparken Europa-Park i Tyskland för? | 0) Märklin / 1) Playmobil / 2) Mack Rides / 3) Lego
+fdnc-0075 [Åkattraktioner] I vilket land fanns de isbanor som räknas som föregångare till berg- och dalbanan? | 0) Nederländerna / 1) Norge / 2) Schweiz / 3) Ryssland
+fdnc-0076 [Kändisar i London] Av vilket material är figurerna hos Madame Tussauds i London? | 0) Vax / 1) Gips / 2) Porslin / 3) Lera
+fdnc-0077 [Badorter] Vilket torn var förebild för Blackpool Tower i engelska Blackpool? | 0) Eiffeltornet / 1) CN Tower / 2) Big Ben / 3) Lutande tornet i Pisa
+fdnc-0078 [Längs rälsen] Ungefär hur lång är Transsibiriska järnvägen? | 0) Över 14 000 km / 1) Nästan 9 300 km / 2) Drygt 4 000 km / 3) Omkring 6 500 km
+fdnc-0079 [Bergsvägar] Vilka två historiska landskap förbinder den rumänska bergsvägen Transfăgărășan? | 0) Bukovina och Maramureș / 1) Valakiet och Transsylvanien / 2) Banatet och Oltenien / 3) Moldavien och Dobrudzja
+fdnc-0080 [På vandring] Mellan vilka två delstater går vandringsleden Appalachian Trail? | 0) Tennessee och Massachusetts / 1) Florida och New York / 2) Alabama och Vermont / 3) Georgia och Maine
+fdnc-0081 [Alptåg] I vilket land går Semmeringbanan, en av världens första bergsjärnvägar? | 0) Slovenien / 1) Österrike / 2) Italien / 3) Schweiz
+fdnc-0082 [Tågluffa] Vilket år började europeiska järnvägsbolag sälja interrailkort till ungdomar? | 0) 1959 / 1) 1968 / 2) 1972 / 3) 1985
+fdnc-0083 [Lyxtåg] Varför fick lyxtåget mellan Calais och Rivieran smeknamnet Train Bleu? | 0) Det gick bara nattetid / 1) Det gick till det blå Medelhavet / 2) Sovvagnarna var blåmålade / 3) Personalen hade blå uniformer
+fdnc-0084 [På kryssning] Från vilket land kom de tre rederier som grundade Royal Caribbean 1968? | 0) Norge / 1) Storbritannien / 2) Grekland / 3) USA
+fdnc-0085 [På kryssning] Vad döptes oceanångaren SS France om till när ett kryssningsrederi köpte henne 1979? | 0) SS Norway / 1) SS Viking / 2) SS Oslo / 3) SS Atlantic Star
+fdnc-0086 [På kryssning] I vilken finländsk stad byggdes jättekryssningsfartyget Oasis of the Seas? | 0) Helsingfors / 1) Uleåborg / 2) Åbo / 3) Vasa
+fdnc-0087 [Taxfree] Vilket år försvann taxfreeförsäljningen vid resor mellan EU-länder? | 0) 1995 / 1) 2004 / 2) 1992 / 3) 1999
+fdnc-0088 [Taxfree] Vilken ögrupp undantogs från EU:s skatteunion, så att Finlandsbåtarna fortfarande kan sälja taxfree? | 0) Åland / 1) Gotland / 2) Dagö / 3) Bornholm
+fdnc-0089 [Passkontroll] Vilken händelse ledde till att det moderna passtvånget infördes i Europa? | 0) Spanska sjukan / 1) Första världskrigets utbrott / 2) Franska revolutionen / 3) Andra världskrigets slut
+fdnc-0090 [Passkontroll] Vad kallas pass med ett chip som kan lagra innehavarens foto och fingeravtryck? | 0) Diplomatpass / 1) Biometriska pass / 2) Främlingspass / 3) Nödpass
+fdnc-0091 [Passkontroll] Vilket år fick nordiska medborgare åter rätt att resa mellan de nordiska länderna utan pass? | 0) 1945 / 1) 1952 / 2) 1995 / 3) 1965
+fdnc-0092 [Gränslöst] Hur många länder undertecknade det första Schengenavtalet 1985? | 0) Sju / 1) Fem / 2) Tolv / 3) Tre
+fdnc-0093 [Resans pengar] Vem utgav de första resecheckarna? | 0) Karl Baedeker / 1) American Express / 2) Henry Wells / 3) Thomas Cook
+fdnc-0094 [Reseguider] I vilket land har reseguideförlaget Lonely Planet sitt högkvarter? | 0) Nya Zeeland / 1) USA / 2) Australien / 3) Storbritannien
+fdnc-0095 [Reseguider] Vad hette Lonely Planets allra första reseguide från 1973? | 0) Europe on Five Dollars a Day / 1) Let's Go Europe / 2) The Rough Guide to Greece / 3) Across Asia on the Cheap
+fdnc-0096 [Taxfree] På vilken flygplats öppnade världens första taxfreebutik 1947? | 0) Kastrup / 1) Shannon / 2) Heathrow / 3) Schiphol
+fdnc-0097 [Resväskor] I vilken tysk stad grundades resväsketillverkaren Rimowa 1898? | 0) Köln / 1) Stuttgart / 2) Hamburg / 3) München
+fdnc-0098 [Charterns pionjärer] Från vilket land kom chartermagnaten Simon Spies? | 0) Sverige / 1) Danmark / 2) Norge / 3) Nederländerna
+fdnc-0099 [Charterns pionjärer] Vad hette researrangören TUI Sverige fram till 2016? | 0) Vingresor / 1) Apollo / 2) Solresor / 3) Fritidsresor
+fdnc-0100 [Turismens värld] I vilken stad har FN:s världsturismorganisation UNWTO sitt högkvarter? | 0) Paris / 1) Madrid / 2) Wien / 3) Genève
+fdnc-0101 [Turismens värld] Vilket datum infaller Världsturismdagen varje år? | 0) 21 juni / 1) 1 maj / 2) 15 augusti / 3) 27 september
+fdnc-0102 [Turismens värld] Vilket år antogs Unescos världsarvskonvention? | 0) 1945 / 1) 1960 / 2) 1989 / 3) 1972
+fdnc-0103 [Minnen från resan] Vad betyder ordet souvenir på franska? | 0) Minnas / 1) Resa / 2) Present / 3) Fynd
+fdnc-0104 [Vintersemester] I vilken alpby började vinterturismen 1864, efter ett vad mellan en hotellägare och brittiska gäster? | 0) Kitzbühel / 1) Zermatt / 2) Sankt Moritz / 3) Chamonix
+fdnc-0105 [Badorter] Vilken var Sveriges första havsbadort, anlagd 1774 utanför Uddevalla? | 0) Marstrand / 1) Gustafsberg / 2) Mölle / 3) Varberg
+fdnc-0106 [Resebyråer] Vilket år gick det brittiska reseföretaget Thomas Cook i konkurs? | 0) 2008 / 1) 2019 / 2) 2001 / 3) 2014
+fdnc-0107 [Ombord] Vad kallas ett passagerarfartyg som tar resenärer som reser för nöjes skull? | 0) Kryssningsfartyg / 1) Lastfartyg / 2) Bogserbåt / 3) Isbrytare
+fdnc-0108 [Bränd katedral] Vilken berömd katedral i Paris skadades svårt av en brand i april 2019? | 0) Notre-Dame / 1) Saint-Sulpice / 2) Sacré-Cœur / 3) Sainte-Chapelle
+fdnc-0109 [Resa på budget] Vad kallas självständigt lågbudgetresande med ryggsäck? | 0) Glamping / 1) Backpacking / 2) Couchsurfing / 3) Charterresa
+fdnc-0110 [Vård på resan] Vilket kort styrker rätten till nödvändig vård vid tillfälliga vistelser i andra EU-länder? | 0) Europeiska sjukförsäkringskortet / 1) Gröna kortet / 2) Europass / 3) Schengenkortet
+fdnc-0111 [Bryssels pojke] Vad föreställer den berömda bronsfontänen Manneken Pis? | 0) En pojke som kissar / 1) En hund som dricker / 2) En fiskare med nät / 3) En flicka med en ballong
+fdnc-0112 [Snett i Pisa] Varför lutar det lutande tornet i Pisa? | 0) Bombskador under andra världskriget / 1) Marken är vattenrik och lerig / 2) Det byggdes snett med flit / 3) En jordbävning 1348
+fdnc-0113 [Hotellspråk] Hur många måltider om dagen ingår vid halvpension? | 0) Fyra / 1) Tre / 2) En / 3) Två
+fdnc-0114 [Lyxcamping] Vad är ordet glamping en kortform för? | 0) Global camping / 1) Glass camping / 2) Glacier camping / 3) Glamorous camping
+fdnc-0115 [I Venedig] Vad kallas de stadsfärjor som är kollektivtrafiken i Venedig? | 0) Sandolo / 1) Motoscafo / 2) Gondolino / 3) Vaporetto
+fdnc-0116 [Kaninens park] Vilket djur blev symbol för Liseberg i samband med 60-årsjubileet 1983? | 0) En ekorre / 1) En björn / 2) En säl / 3) En kanin
+fdnc-0117 [Medeltid] På vilken ö anordnas Medeltidsveckan varje sommar sedan 1984? | 0) Öland / 1) Gotland / 2) Tjörn / 3) Orust
+fdnc-0118 [Köpenhamns hamn] Vilka grävde ut kanalen Nyhavn i Köpenhamn på 1670-talet? | 0) Svenska krigsfångar / 1) Holländska ingenjörer / 2) Tyska gruvarbetare / 3) Danska soldater
+fdnc-0119 [Snö i öknen] Vad för slags anläggning är Ski Dubai i köpcentret Mall of the Emirates? | 0) En isbana för skridskor / 1) En vågpool för surfing / 2) En skidanläggning inomhus / 3) Ett akvarium
+fdnc-0120 [Kvarnen i Montmartre] Vad betyder namnet på nöjesetablissemanget Moulin Rouge i Paris? | 0) Röda huset / 1) Röda rosen / 2) Röda kvarn / 3) Röda ridån
+fdnc-0121 [Talarnas hörna] I vilken park i London ligger den berömda talarplatsen Speakers' Corner? | 0) Hyde Park / 1) Green Park / 2) St James's Park / 3) Regent's Park
+fdnc-0122 [Under Paris] Vad bröt romarna i de gångar som senare blev Paris katakomber? | 0) Kalksten / 1) Kol / 2) Salt / 3) Silver
+fdnc-0123 [Järnladyn i Paris] Hur ofta målas Eiffeltornet om, enligt tornets officiella webbplats? | 0) Vart tjugonde år / 1) Varje år / 2) Vart sjunde år / 3) Vart femtionde år
+fdnc-0124 [Las Vegas] Vilken form har hotellet Luxor i Las Vegas? | 0) En obelisk / 1) Ett slott / 2) En sfinx / 3) En pyramid
+fdnc-0125 [Las Vegas] Vilket lyxhotell i Las Vegas är känt för sina musiksatta fontänshower i en stor bassäng? | 0) Caesars Palace / 1) The Mirage / 2) MGM Grand / 3) Bellagio
+fdnc-0126 [Författarhem] Vilka djur vimlar det av vid Ernest Hemingways gamla hus på Key West? | 0) Flamingor / 1) Sextåiga katter / 2) Påfåglar / 3) Leguaner
+fdnc-0127 [Hongkongs topp] Hur fördes besökare upp på Victoria Peak i Hongkong innan bergbanan öppnade 1888? | 0) Med linbana / 1) I bärstolar / 2) Med ångspårvagn / 3) På åsnor
+fdnc-0128 [Sri Lanka] Vad betyder namnet på klippfästningen Sigiriya på Sri Lanka? | 0) Lejonets berg / 1) Den gyllene grottan / 2) Elefantens klippa / 3) Himmelens borg
+fdnc-0129 [Nya Zeeland] Vilken stad på Nya Zeeland är känd för sina gejsrar och heta svavelhaltiga lerkällor? | 0) Rotorua / 1) Christchurch / 2) Napier / 3) Queenstown
+fdnc-0130 [Filmstranden] Vilken film med Leonardo DiCaprio spelades in på thailändska Koh Phi Phi Leh? | 0) Titanic / 1) Blood Diamond / 2) Inception / 3) Beach
+fdnc-0131 [Basarer] I vilken stad ligger den stora basaren Khan el-Khalili? | 0) Marrakech / 1) Istanbul / 2) Damaskus / 3) Kairo
+fdnc-0132 [Indiska tempel] I vilken stad ligger Lotustemplet, byggt i form av en lotusblomma? | 0) Bangalore / 1) Delhi / 2) Mumbai / 3) Kolkata
+fdnc-0133 [Indiska palats] Vad betyder namnet Hawa Mahal på palatset i Jaipur? | 0) Det rosa palatset / 1) Vindarnas palats / 2) Spegelpalatset / 3) Månens palats
+fdnc-0134 [Gamla stan] Ungefär hur bred är Mårten Trotzigs gränd, Stockholms smalaste gränd? | 0) 2 meter / 1) 90 centimeter / 2) 1,5 meter / 3) 50 centimeter
+fdnc-0135 [Fjällturism] I vilken svensk fjällort går Bergbanan, byggd 1908–1910? | 0) Sälen / 1) Åre / 2) Riksgränsen / 3) Storlien
+fdnc-0136 [Norska vyer] I vilken norsk stad går bergbanan Fløibanen upp på fjället Fløyen? | 0) Tromsø / 1) Bergen / 2) Ålesund / 3) Stavanger
+fdnc-0137 [Köpenhamn] Vad har tornet Rundetårn i Köpenhamn i stället för trappor? | 0) En hiss driven av hästar / 1) En spiralformad sluttande bana / 2) En ränna för slädar / 3) Stegar mellan våningarna
+fdnc-0138 [Köpenhamn] Vad heter Köpenhamns berömda gågata, som ofta kallas världens längsta? | 0) Strøget / 1) Nyhavn / 2) Bredgade / 3) Vesterbro
+fdnc-0139 [Köpenhamn] Vilket år grundades fristaden Christiania i Köpenhamn? | 0) 1956 / 1) 1980 / 2) 1968 / 3) 1971
+fdnc-0140 [Dansk historia] I vilken dansk stad ligger friluftsmuseet Den Gamle By? | 0) Århus / 1) Odense / 2) Esbjerg / 3) Aalborg
+fdnc-0141 [Norska kyrkor] I vilken norsk stad ligger Ishavskatedralen? | 0) Narvik / 1) Hammerfest / 2) Tromsø / 3) Bodø
+fdnc-0142 [Isländska is] Söder om vilken glaciär ligger issjön Jökulsárlón på Island? | 0) Langjökull / 1) Mýrdalsjökull / 2) Hofsjökull / 3) Vatnajökull
+fdnc-0143 [På flygplatsen] Vilket dokument ger flygpassageraren rätt att gå igenom säkerhetskontrollen och ombord på planet? | 0) Resecheck / 1) Visum / 2) Bagagetagg / 3) Boardingkort
+fdnc-0144 [På flygplatsen] Vad kallas bagage som passageraren får ta med sig in i flygplanets kabin? | 0) Lastrumsbagage / 1) Handbagage / 2) Specialbagage / 3) Transferbagage
+fdnc-0145 [Resetermer] Vad kallas den tid på året då turistsäsongen är som mest intensiv? | 0) Lågsäsong / 1) Eftersäsong / 2) Högsäsong / 3) Mellansäsong
+fdnc-0146 [Turismens baksida] Vad kallas de negativa effekter som alltför många turister kan ha på ett resmål? | 0) Ekoturism / 1) Turistfälla / 2) Överturism / 3) Gentrifiering
+fdnc-0147 [Grönt resande] Vad kallas turism som ska skydda naturen genom att ta hänsyn till resmålets ekologiska begränsningar? | 0) Äventyrsturism / 1) Kulturturism / 2) Ekoturism / 3) Agriturism
+fdnc-0148 [Turismens baksida] Vad kallas vardagligt ett ställe som utnyttjar turister för att tjäna pengar? | 0) Souvenirbod / 1) Turistbyrå / 2) Resebyrå / 3) Turistfälla
+fdnc-0149 [Mörka resmål] Vad kallas det när turister frivilligt besöker platser som förknippas med tragedi och död? | 0) Mörk turism / 1) Äventyrsturism / 2) Kulturturism / 3) Ekoturism
+fdnc-0150 [Vandrarhem och fjäll] Vilken förening bildades i Uppsala 1885 för att främja turism i Sverige? | 0) Svenska Kryssarklubben / 1) Naturskyddsföreningen / 2) Svenska Turistföreningen / 3) Friluftsfrämjandet
+fdnc-0151 [Slott vid sjön] Vid vilken sjö ligger det medeltida slottet Chillon i Schweiz? | 0) Genèvesjön / 1) Neuchâtelsjön / 2) Bodensjön / 3) Vierwaldstättersjön
+fdnc-0152 [Alptåg] Vad heter Europas högsta järnvägsstation, på 3 454 meters höjd i Schweiz? | 0) Pilatus Kulm / 1) Kleine Scheidegg / 2) Jungfraujoch / 3) Gornergrat
+fdnc-0153 [Blomsterprakt] Vilka blommor är blomsterparken Keukenhof i Nederländerna mest känd för? | 0) Tulpaner / 1) Solrosor / 2) Rosor / 3) Orkidéer
+fdnc-0154 [Klippkyrkor] I vilket land ligger orten Lalibela med sina klippkyrkor från medeltiden? | 0) Egypten / 1) Etiopien / 2) Eritrea / 3) Sudan
+fdnc-0155 [På kryssning] Vad kallas den mindre båt som fraktar passagerare mellan ett stort fartyg och land? | 0) Pråm / 1) Bogserbåt / 2) Tenderbåt / 3) Lotsbåt
+fdnc-0156 [Hotell vid havet] Vilken popartist är sedan 1990-talet delägare i Hotel Tylösand utanför Halmstad? | 0) Benny Andersson / 1) Per Gessle / 2) Tomas Ledin / 3) Björn Ulvaeus
+fdnc-0157 [Irländska vägar] I vilket land går den kända turistvägen Ring of Kerry? | 0) Wales / 1) England / 2) Skottland / 3) Irland
+fdnc-0158 [Boka resan] Vilket teknikföretag låg bakom resebokningstjänsten Expedia när den lanserades 1996? | 0) Microsoft / 1) Yahoo / 2) Apple / 3) IBM
+fdnc-0159 [Vattenland] Vem grundade nöjesparken Skara Sommarland 1984? | 0) Ian Wachtmeister / 1) Bengt Erlandsson / 2) Ingvar Kamprad / 3) Bert Karlsson
+fdnc-0160 [Vetenskap på riktigt] I vilken stad ligger vetenskapscentret Tom Tits Experiment? | 0) Södertälje / 1) Norrköping / 2) Eskilstuna / 3) Uppsala
+fdnc-0161 [Temaparker] Vilket tema har nöjesparken High Chaparral i Småland? | 0) Rymden / 1) Sagor / 2) Vilda västern / 3) Vikingatiden
+fdnc-0162 [Italienska rederier] I vilken italiensk hamnstad har kryssningsrederiet Costa Cruises sitt säte? | 0) Genua / 1) Neapel / 2) Livorno / 3) Venedig
+fdnc-0163 [Hiss i Lissabon] Vems lärling ritade den berömda hissen Elevador de Santa Justa i Lissabon? | 0) Antoni Gaudí / 1) Elisha Otis / 2) Le Corbusier / 3) Gustave Eiffel
+fdnc-0164 [Jättestatyer] Vem föreställer den 182 meter höga Statue of Unity i Indien? | 0) B.R. Ambedkar / 1) Mahatma Gandhi / 2) Vallabhbhai Patel / 3) Jawaharlal Nehru
+fdnc-0165 [Norska nöjen] Nära vilken huvudstad ligger nöjesparken Tusenfryd? | 0) Helsingfors / 1) Köpenhamn / 2) Oslo / 3) Reykjavik
+fdnc-0166 [Piccadilly Circus] Vilken grekisk gud föreställer statyn vid Piccadilly Circus, fast den allmänt kallas Eros? | 0) Anteros / 1) Hermes / 2) Apollon / 3) Dionysos
+fdnc-0167 [Shoppa i storstan] Vilken aveny på Manhattan är känd för exklusiva butiker som Saks och Bloomingdales? | 0) Wall Street / 1) Fifth Avenue / 2) Park Avenue / 3) Bowery
+fdnc-0168 [Perrong 9¾] Vid vilken Londonstation har en skylt för Harry Potters perrong 9¾ satts upp? | 0) Victoria / 1) King's Cross / 2) Waterloo / 3) Paddington
+fdnc-0169 [Shoppa i storstan] I vilken stadsdel i London ligger det berömda varuhuset Harrods? | 0) Camden / 1) Covent Garden / 2) Knightsbridge / 3) Soho
+fdnc-0170 [Australiska vägar] Vad gjorde upptäcktsresanden John McDouall Stuart, som gett namn åt Stuart Highway, år 1862? | 0) Seglade runt Tasmanien / 1) Korsade Australien från söder till norr / 2) Grundade staden Darwin / 3) Besteg Australiens högsta berg
+fdnc-0171 [Kustvägar] I vilket land går den natursköna kustvägen Garden Route? | 0) Australien / 1) Nya Zeeland / 2) Sydafrika / 3) Chile
+fdnc-0172 [Fjällvandring] Vilka tre fjällstationer förbinder vandringsleden Jämtlandstriangeln? | 0) Abisko, Kebnekaise och Sälka / 1) Grövelsjön, Fulufjället och Idre / 2) Kvikkjokk, Saltoluokta och Ritsem / 3) Storulvån, Sylarna och Blåhammaren
+fdnc-0173 [Danska slott] På vilken dansk ö ligger renässansslottet Egeskov? | 0) Fyn / 1) Själland / 2) Bornholm / 3) Lolland
+fdnc-0174 [Danska klippor] Vad är Møns Klint i Danmark känt för? | 0) Nordens högsta vattenfall / 1) En utslocknad vulkan / 2) Vita kritklippor / 3) Höga sanddyner
+fdnc-0175 [Termalbad] I vilken stad ligger termalbadet Gellértbadet? | 0) Budapest / 1) Wien / 2) Prag / 3) Bratislava
+fdnc-0176 [Resehandlingar] Vilken organisation utfärdar bland annat resedokumentet laissez-passer? | 0) Röda korset / 1) Interpol / 2) Europarådet / 3) Förenta nationerna
+fdnc-0177 [Arktiska valv] Vad förvaras i det globala valvet inne i berget vid Longyearbyen på Svalbard? | 0) Fröer / 1) Kärnavfall / 2) Arkivfilm / 3) Guldreserver
+fdnc-0178 [Klosterhalvön] Vilka får bo på den grekiska klosterhalvön Athos? | 0) Endast munkar / 1) Endast pilgrimer / 2) Endast grekiska präster / 3) Endast nunnor
+fdnc-0179 [Klostren i luften] Vad betyder namnet på klosterområdet Meteora i Grekland? | 0) Stjärnfall / 1) Sväva i luften / 2) Stilla bön / 3) Gudarnas klippor
+fdnc-0180 [Venedigs öar] Vad är ön Burano i Venedigs lagun framför allt känd för? | 0) Långa badstränder / 1) Glasblåsning / 2) Färgglada hus / 3) Ett gammalt kasino
+fdnc-0181 [Venedigs öar] Varför fick glasblåsarna inte längre arbeta i Venedig efter 1291, utan flyttades till Murano? | 0) För att glaset förorenade kanalerna / 1) På grund av brandrisken / 2) På grund av pesten / 3) För att skydda yrkeshemligheter
+fdnc-0182 [Romerska arenor] Vad heter den välbevarade romerska amfiteatern i Verona? | 0) Arena Garibaldi / 1) Arena di Verona / 2) Anfiteatro Flavio / 3) Teatro Olimpico
+fdnc-0183 [Tangons kvarter] I vilken stad ligger det färgglada hamnkvarteret La Boca med gatan Caminito? | 0) Lima / 1) Montevideo / 2) Santiago de Chile / 3) Buenos Aires
+fdnc-0184 [Jazzstaden] Vad kallas den äldsta stadsdelen i New Orleans? | 0) Harlem / 1) Little Havana / 2) Franska kvarteren / 3) Garden District
+fdnc-0185 [Saltsjön] Vad betyder Döda havets hebreiska namn, Yam ha-Melah? | 0) Det bittra havet / 1) Det heliga havet / 2) Salthavet / 3) Ödehavet
+fdnc-0186 [Norska fiskelägen] Vad kallas de små fiskarstugorna på Lofoten som i dag ofta hyrs ut till turister? | 0) Stabbur / 1) Seter / 2) Rorbuer / 3) Naust
+fdnc-0187 [Skidor i norr] Vilken är Sveriges nordligaste vintersportort? | 0) Riksgränsen / 1) Björkliden / 2) Idre / 3) Hemavan
+fdnc-0188 [Frihetens symbol] Vad har Frihetsgudinnan under fötterna? | 0) Ett ankare / 1) En orm / 2) En krossad krona / 3) Kedjor
+fdnc-0189 [Semesterboende] Vad kallas det i Sverige att köpa nyttjanderätt till en lägenhet i en semesteranläggning, ofta en viss vecka per år? | 0) Bostadsrätt / 1) Kooperativ hyresrätt / 2) Ägarlägenhet / 3) Andelsboende
+fdnc-0190 [Indiens stränder] Vilket europeiskt land styrde den indiska turistdelstaten Goa fram till 1961? | 0) Storbritannien / 1) Portugal / 2) Frankrike / 3) Nederländerna
+fdnc-0191 [Solresor] I vilket land ligger Ayia Napa, den största turistorten på sin ö? | 0) Cypern / 1) Grekland / 2) Malta / 3) Turkiet
+fdnc-0192 [Solresor] Vid vilket hav ligger den italienska badorten Rimini? | 0) Tyrrenska havet / 1) Joniska havet / 2) Adriatiska havet / 3) Liguriska havet
+fdnc-0193 [Charterklassiker] På vilken ö ligger charterorten Playa del Inglés? | 0) Teneriffa / 1) Lanzarote / 2) Mallorca / 3) Gran Canaria
+fdnc-0194 [Höga torn] Vilket byggnadsverk gjorde att Kölnerdomen bara var världens högsta byggnad i fyra år? | 0) Washingtonmonumentet / 1) Peterskyrkan / 2) Big Ben / 3) Chrysler Building
+fdnc-0195 [Klippstaden] Vilken upptäcktsresande gjorde klippstaden Petra känd i västvärlden 1812? | 0) Howard Carter / 1) Richard Burton / 2) Johann Ludwig Burckhardt / 3) Heinrich Schliemann
+fdnc-0196 [Is och snö] Vilka besökte Jukkasjärvi 1989 och gav idén till det som blev Icehotel? | 0) Japanska iskonstnärer / 1) Kanadensiska igloobyggare / 2) Samiska renskötare / 3) Ryska arkitekter
+fdnc-0197 [Soffsurfare] Vilket år grundades gästfrihetsnätverket Couchsurfing? | 0) 2012 / 1) 1998 / 2) 2004 / 3) 2008
+fdnc-0198 [Tyska landmärken] I vilken stad står Brandenburger Tor? | 0) Hamburg / 1) München / 2) Potsdam / 3) Berlin
+fdnc-0199 [I Rom] Vem fullbordade Fontana di Trevi i Rom 1762? | 0) Nicola Salvi / 1) Francesco Borromini / 2) Gian Lorenzo Bernini / 3) Carlo Maderno
+fdnc-0200 [Alptåg] Mellan vilka orter går Glaciärexpressen? | 0) Sankt Moritz och Zermatt / 1) Interlaken och Luzern / 2) Chur och Lugano / 3) Genève och Montreux
+fdnc-0201 [Lyxtåg] Vilken amerikansk entreprenör grundade lyxtåget Venice Simplon-Orient-Express? | 0) Conrad Hilton / 1) Malcolm Forbes / 2) Howard Hughes / 3) James Sherwood
+fdnc-0202 [Flodkryssningar] Vilken norsk affärsman grundade Viking River Cruises 1997? | 0) Kjell Inge Røkke / 1) John Fredriksen / 2) Torstein Hagen / 3) Petter Stordalen
+fdnc-0203 [Ordet hotell] Vad betyder det franska ordet hôte, som ordet hotell ytterst kommer från? | 0) Gäst / 1) Hus / 2) Värme / 3) Säng
+fdnc-0204 [Solresor] På vilken grekisk ö ligger semesterorten Faliraki? | 0) Korfu / 1) Kreta / 2) Rhodos / 3) Kos
+fdnc-0205 [Sol och bad] I vilket land ligger turistorten Alanya? | 0) Cypern / 1) Egypten / 2) Grekland / 3) Turkiet
+fdnc-0206 [Solresor] Vad förstörde den marockanska badorten Agadir 1960? | 0) En tsunami / 1) En stadsbrand / 2) En jordbävning / 3) En översvämning
+fdnc-0207 [Semesterparadis] I vilket land ligger turistorten Pattaya? | 0) Malaysia / 1) Thailand / 2) Filippinerna / 3) Vietnam
+fdnc-0208 [Spanska kuster] Vid vilken spansk kust ligger turistorten Lloret de Mar? | 0) Costa del Sol / 1) Costa Brava / 2) Costa Dorada / 3) Costa Blanca
+fdnc-0209 [Kanarieöarna] På vilken kanarieö växte konstnären och arkitekten César Manrique upp? | 0) Teneriffa / 1) La Palma / 2) Lanzarote / 3) Gran Canaria
+fdnc-0210 [Kanarieöarna] På vilken kanarieö ligger turistorten Playa de las Américas? | 0) Gran Canaria / 1) Teneriffa / 2) Lanzarote / 3) Fuerteventura
+fdnc-0211 [Sol och bad] I vilket land ligger turistorten Sunny Beach vid Svarta havet? | 0) Turkiet / 1) Rumänien / 2) Georgien / 3) Bulgarien
+fdnc-0212 [Charterklassiker] På vilken ö ligger partyorten Magaluf? | 0) Ibiza / 1) Menorca / 2) Mallorca / 3) Gran Canaria
+fdnc-0213 [Rivieran] Vilken badort, från början ett stillsamt fiskeläge, är Franska rivierans västligaste utpost? | 0) Nice / 1) Cannes / 2) Menton / 3) Saint-Tropez
+fdnc-0214 [Grekiska öar] Vilken grekisk ö är känd för sina väderkvarnar och stadsdelen Little Venice? | 0) Naxos / 1) Paros / 2) Santorini / 3) Mykonos
+fdnc-0215 [Resetermer] Vad kallas en turistisk tur för att titta på sevärdheter, med ett lånord från engelskan? | 0) Sightseeing / 1) Backpacking / 2) Roadtrip / 3) Stopover
+fdnc-0216 [Sol och bad] I vilket land ligger badorten Hammamet? | 0) Algeriet / 1) Marocko / 2) Egypten / 3) Tunisien
+fdnc-0217 [Semesterparadis] I vilket land ligger kuststaden Nha Trang? | 0) Thailand / 1) Filippinerna / 2) Vietnam / 3) Kambodja
+fdnc-0218 [Vetenskap på riktigt] I vilken stad ligger vetenskapscentret Universeum? | 0) Malmö / 1) Linköping / 2) Göteborg / 3) Uppsala
+fdnc-0219 [Djurparker] I vilken kommun ligger Kolmårdens djurpark? | 0) Linköping / 1) Katrineholm / 2) Nyköping / 3) Norrköping
+fdnc-0220 [Temaparker] Nära vilken stad ligger nöjesparken Parc Astérix? | 0) Lille / 1) Bryssel / 2) Paris / 3) Lyon
+fdnc-0221 [Temaparker] I vilket land ligger nöjesanläggningen PortAventura? | 0) Italien / 1) Spanien / 2) Frankrike / 3) Portugal
+fdnc-0222 [Temaparker] I vilket land ligger nöjesparken Phantasialand? | 0) Österrike / 1) Tyskland / 2) Schweiz / 3) Nederländerna
+fdnc-0223 [Hotellspråk] Vad betyder all inclusive, ett vanligt begrepp på semesterhotell? | 0) Allt inkluderat / 1) Allt i samma rum / 2) Alla är välkomna / 3) Endast frukost ingår
+fdnc-0224 [Kinesiska muren] Vad kallas Kinesiska muren också, efter dess längd? | 0) Den himmelska muren / 1) Drakens ryggrad / 2) Den tiotusen li långa muren / 3) Den tusen mils muren
+fdnc-0225 [Hotell med historia] Vilket år tog Grand Hôtel i Stockholm emot sina första gäster? | 0) 1897 / 1) 1874 / 2) 1912 / 3) 1866
+fdnc-0226 [Nöjesfält] Vem grundade nöjesparken Tivoli i Köpenhamn? | 0) H.C. Andersen / 1) Kristian VIII / 2) Carl Jacobsen / 3) Georg Carstensen
+fdnc-0227 [Fjällvandring] Vilket år grundades Den Norske Turistforening? | 0) 1905 / 1) 1885 / 2) 1923 / 3) 1868
+fdnc-0228 [Över Rio] Med vilken typ av bana kommer man upp till Kristusstatyn på Corcovado? | 0) Linbana / 1) Bergbana med vajer / 2) Gondolbana / 3) Kuggstångsbana
+fdnc-0229 [Grekiska öar] På vilken grekisk ö ligger staden Chania? | 0) Kos / 1) Rhodos / 2) Kreta / 3) Korfu
+fdnc-0230 [Grekiska öar] På vilken grekisk ö ligger stranden Navagio, som bara kan nås med båt? | 0) Korfu / 1) Zakynthos / 2) Santorini / 3) Kefalonia
+fdnc-0231 [Friluftsmuseer] I vilken stad ligger friluftsmuseet Jamtli? | 0) Sundsvall / 1) Falun / 2) Östersund / 3) Umeå
+fdnc-0232 [Spanska torn] Vad var den nedre delen av klocktornet Giralda i Sevilla ursprungligen? | 0) Ett torn i stadsmuren / 1) Ett fyrtorn / 2) En minaret / 3) Ett romerskt vakttorn
+fdnc-0233 [Katalanska berg] Vad betyder namnet på berget Montserrat nära Barcelona? | 0) Det heliga berget / 1) Det svarta berget / 2) Det sågtandade berget / 3) Jungfruns berg
+fdnc-0234 [Shoppa i storstan] I vilken stad ligger den glastäckta gallerian Galleria Vittorio Emanuele II? | 0) Milano / 1) Neapel / 2) Turin / 3) Rom
+fdnc-0235 [Shoppa i storstan] På vilken boulevard i Paris ligger varuhuset Galeries Lafayettes flaggskepp? | 0) Boulevard Saint-Germain / 1) Boulevard Haussmann / 2) Boulevard Saint-Michel / 3) Boulevard de Clichy
+fdnc-0236 [På egen hand] Vad kallas det att få skjuts av förbipasserande bilar för att ta sig fram? | 0) Samåkning / 1) Pendling / 2) Bilpool / 3) Liftning
+fdnc-0237 [Hemma på hjul] Vad kallas ett motorfordon som är inrett för att kunna användas som tillfälligt boende på semesterresor? | 0) Minibuss / 1) Pickup / 2) Skåpbil / 3) Husbil
+fdnc-0238 [Tågluffa] Vad kallas det på svenska att turista med tåg som transportmedel, ofta med ett interrailkort? | 0) Backpacking / 1) Kryssning / 2) Liftning / 3) Tågluffning
+fdnc-0239 [Kryssningens historia] För vilket rederi byggdes Prinzessin Victoria Luise, världens första fartyg byggt för kryssningar, år 1900? | 0) White Star Line / 1) Norddeutscher Lloyd / 2) Cunard Line / 3) Hamburg-Amerika-linjen
+fdnc-0240 [Hongkongs färjor] Mellan Victoria Harbour och vilken halvö går färjorna Star Ferry i Hongkong? | 0) Kowloon / 1) Stanley / 2) Lantau / 3) Sai Kung
+fdnc-0241 [Bryggor och hamnar] I vilket landskap ligger Smögenbryggan, sommartid landskapets mest besökta turistattraktion? | 0) Skåne / 1) Bohuslän / 2) Halland / 3) Blekinge
+fdnc-0242 [Hotellspråk] Vad kallas ett hotell av enklare slag i turistområden, som ofta erbjuder helpension? | 0) Vandrarhem / 1) Motell / 2) Pensionat / 3) Herrgård
+fdnc-0243 [Resetermer] Vad kallas inrättningen som hjälper besökare på en ort med information om sevärdheter, evenemang och boende? | 0) Resebyrå / 1) Konsulat / 2) Turistbyrå / 3) Tullkontor
+fdnc-0244 [Hotellkungar] Efter vem har hotellkedjan Radisson fått sitt namn? | 0) Grundarens hustru / 1) En brittisk general / 2) En indianhövding / 3) En fransk upptäcktsresande
+fdnc-0245 [Boka resan] I vilken tysk stad har hotellsöksajten Trivago sin bas? | 0) Hamburg / 1) Berlin / 2) München / 3) Düsseldorf
+fdnc-0246 [Boka resan] Vad gör resesökmotorn Skyscanner när användaren vill boka en resa? | 0) Bokar via en egen resebyrå / 1) Ringer upp kunden / 2) Säljer resan själv / 3) Skickar vidare till säljarens webbplats
+fdnc-0247 [Gränslöst] Hur länge får medborgare i viseringsfria länder som längst vistas i EU under en 180-dagarsperiod? | 0) 30 dagar / 1) 60 dagar / 2) 120 dagar / 3) 90 dagar
+fdnc-0248 [Turismens värld] Enligt definitionen är turism vistelser utanför den vanliga omgivningen under kortare tid än vad? | 0) Ett år / 1) Tre månader / 2) Sex månader / 3) En månad
+fdnc-0249 [Recensioner] Vad består innehållet på resesajten Tripadvisor till stor del av? | 0) Annonser från hotellen / 1) Material som användarna själva skapat / 2) Artiklar av anställda journalister / 3) Texter ur tryckta guideböcker
+fdnc-0250 [Hotellspråk] Vilken försvenskning förekommer ibland för bed and breakfast? | 0) Rum och frukost / 1) Natt och morgon / 2) Bädd och bord / 3) Säng och bröd

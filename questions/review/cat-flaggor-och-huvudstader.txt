@@ -29,9 +29,29 @@ vrl-0029 [Afrikas huvudstäder] Vad heter Senegals huvudstad? → Dakar
 vrl-0030 [Afrikas huvudstäder] Vad heter Ugandas huvudstad? → Kampala
 vrl-0032 [Afrikas huvudstäder] Vad heter Zimbabwes huvudstad? → Harare
 vrl-0033 [Afrikas huvudstäder] Vilket land har Ouagadougou som huvudstad? → Burkina Faso
+* flac-0001 [Amerikanska delstater] Vilken stad är huvudstad i delstaten Illinois? → Springfield
+* flac-0012 [Amerikanska delstater] Vilken stad är huvudstad i Louisiana? → Baton Rouge
+* flac-0022 [Amerikanska delstater] Vilken stad är huvudstad i Maine? → Augusta
+* flac-0031 [Amerikanska delstater] Vilken stad är huvudstad i Rhode Island? → Providence
+* flac-0041 [Amerikanska delstater] Vilken stad är huvudstad i South Carolina? → Columbia
+* flac-0010 [Amerikanska städer] Vilken stad är huvudstad i Colorado? → Denver
+* flac-0021 [Amerikanska städer] Vilken stad är huvudstad i Montana? → Helena
+* flac-0030 [Amerikanska städer] Vilken stad är huvudstad i Connecticut? → Hartford
+* flac-0039 [Amerikanska städer] Vilken stad är huvudstad i Alabama? → Montgomery
+* flad-0009 [Andernas fåglar] Vilken orangeröd fågel är Perus nationalfågel? → Andinsk klippfågel
+* flad-0010 [Andernas fåglar] Vilken fågel är nationalfågel i Bolivia, Chile, Colombia och Ecuador? → Andinsk kondor
+* flac-0074 [Andra namn] Vilken delstat kallas Centennial State, eftersom den blev delstat hundra år efter självständigheten? → Colorado
+* flac-0078 [Andra namn] Vilket smeknamn har Idaho, eftersom nästan alla kända ädelstenar har hittats där? → Gem State
+* flac-0082 [Andra namn] Vilken delstat kallar sig Equality State, efter tidig kvinnlig rösträtt? → Wyoming
+* flac-0086 [Andra namn] Vilket smeknamn har Rhode Island, där havet aldrig är långt borta? → The Ocean State
+* flac-0009 [Andra sidan Atlanten] Vilken stad är huvudstad i Arizona? → Phoenix
+* flac-0019 [Andra sidan Atlanten] Vilken stad är huvudstad i South Dakota? → Pierre
+* flac-0029 [Andra sidan Atlanten] Vilken stad är huvudstad i Delaware? → Dover
+* flac-0038 [Andra sidan Atlanten] Vilken stad är huvudstad i delstaten Mississippi? → Jackson
+* flac-0222 [Andra sidan Atlanten] Vilken stad är huvudstad i Hawaii? → Honolulu
 flab-0177 [Arabiska pengar] Vilken valuta används i Iran, Oman och Jemen? → Rial
 flab-0178 [Arabiska pengar] Vilken valuta används i bland annat Irak, Jordanien och Kuwait? → Dinar
-flab-0179 [Arabiska pengar] Vilket nordafrikanskt land har, liksom Förenade arabemiraten, valutan dirham? → Marocko
+flab-0179 [Arabiska pengar] Vilket nordafrikanskt land har samma valutanamn som Förenade arabemiraten? → Marocko
 flab-0032 [Arabvärldens flaggor] Hur många gånger upprepas orden allahu akbar längs fälten på Irans flagga? → 22
 flab-0033 [Arabvärldens flaggor] Vilket föremål finns under trosbekännelsen på Saudiarabiens gröna flagga? → Ett svärd
 flab-0034 [Arabvärldens flaggor] Vilket land har en vinröd flagga med ett vitt fält och en sågtandad kant med nio spetsar? → Qatar
@@ -54,11 +74,40 @@ vrl-0002 [Asiens huvudstäder] Vad heter Filippinernas huvudstad? → Manila
 vrl-0003 [Asiens huvudstäder] Vad heter Mongoliets huvudstad? → Ulan Bator
 vrl-0004 [Asiens huvudstäder] Vad heter Laos huvudstad? → Vientiane
 vrl-0006 [Asiens huvudstäder] Vad heter Indiens huvudstad? → New Delhi
+* flac-0102 [Australiens delstater] Vilken stad är huvudstad i Queensland? → Brisbane
+* flac-0103 [Australiens delstater] Vilken stad är huvudstad i Western Australia? → Perth
+* flac-0105 [Australiens territorier] Vilken stad är huvudstad i Northern Territory? → Darwin
+* flac-0210 [Australiska flaggor] Vilken konstnär skapade den australiska aboriginska flaggan 1971? → Harold Thomas
+* flac-0211 [Australiska flaggor] Vad representerar den gula cirkeln på den australiska aboriginska flaggan? → Solen
+* flad-0090 [Bakom namnet] Vad betyder namnet Burkina Faso, som antogs 1984? → De oförgängliga människornas land
+* flad-0096 [Bakom namnet] Vad betyder namnet Malawi på språket chichewa? → Flammor
+* flad-0102 [Bakom namnet] Från vilket forntida rike härleds namnet Syrien? → Assyrien
+* flad-0110 [Bakom namnet] Vad betyder det spanska ordet trinidad, som ön Trinidad fått sitt namn efter? → Treenighet
+* flad-0118 [Bakom namnet] Från vilken kinesisk dynasti tros namnet Kina komma? → Qin
+* flad-0128 [Bakom namnet] Vilken antik folkstam i Illyrien har gett namn åt Albanien? → Albanoi
 vrl-0005 [Bergsriken] Vad heter Nepals huvudstad? → Katmandu
+* flad-0003 [Bevingade symboler] Vilken falk är Belgiens nationalfågel? → Tornfalk
+* flad-0006 [Bevingade symboler] Vilken fågel med karaktäristisk fjädertofs räknas som Israels nationalfågel? → Härfågel
+* flad-0023 [Bevingade symboler] Vilken mytologisk rovfågel räknas som Ungerns nationalfågel? → Turul
+* flad-0032 [Bevingade symboler] Vilken uggla, som avbildades på Athenas hjälm, räknas som Greklands nationalfågel? → Minervauggla
+* flad-0057 [Blommande symboler] Vilken näckros är nationalblomma i Bangladesh och, i en ljusblå varietet, i Sri Lanka? → Stjärnlotus
+* flad-0058 [Blommande symboler] Vilken blomma är Sydkoreas nationalblomma och omger symbolen i riksvapnet? → Frilandshibiskus
+* flad-0062 [Blommande symboler] Vilken jättelik näckros är Guyanas nationalblomma och finns i statsvapnet? → Jättenäckros
+* flad-0063 [Blommande symboler] Vilken doftande tropisk blomma är nationalblomma i bland annat Nicaragua och Laos? → Frangipani
+* flad-0241 [Blommande symboler] Vilken blomma brukar räknas som Kinas nationalblomma? → Pion
+* flad-0156 [Bokstav på bilen] Vilket land har bokstaven H som nationalitetsbeteckning för motorfordon? → Ungern
+* flad-0158 [Bokstav på bilen] Vilken stat har bokstaven V som nationalitetsbeteckning för motorfordon? → Vatikanstaten
+* flad-0160 [Bokstav på bilen] Vilken stat har nationalitetsbeteckningen RSM på motorfordon? → San Marino
+* flad-0162 [Bokstav på bilen] Vilket land har bokstaven M som nationalitetsbeteckning för motorfordon? → Malta
+* flac-0236 [Brasilianska delstater] Vilken stad är huvudstad i den brasilianska delstaten Pernambuco? → Recife
 flaa-0032 [Brittiska öarna] Vad heter Skottlands huvudstad? → Edinburgh
 flaa-0033 [Brittiska öarna] Vad heter Nordirlands huvudstad? → Belfast
 flaa-0040 [Brittiska öarna] Vad heter huvudstaden på Isle of Man? → Douglas
 flaa-0041 [Brittiska öarna] Vad heter huvudstaden på Kanalön Jersey? → Saint Helier
+* flac-0112 [Bundesland] Vilken stad är huvudstad i Nordrhein-Westfalen? → Düsseldorf
+* flac-0115 [Bundesland] Vilken stad är huvudstad i Schleswig-Holstein? → Kiel
+* flac-0118 [Bundesland] Vilken stad är huvudstad i Sachsen-Anhalt? → Magdeburg
+* flac-0233 [Bundesland] Vilken stad är huvudstad i Saarland? → Saarbrücken
 flaa-0046 [Centralamerika] Vad heter Honduras huvudstad? → Tegucigalpa
 flaa-0047 [Centralamerika] Vad heter El Salvadors huvudstad? → San Salvador
 flaa-0048 [Centralamerika] Vad heter Nicaraguas huvudstad? → Managua
@@ -67,9 +116,34 @@ flaa-0135 [Centralamerika] Vad representerar de fem stjärnorna på Honduras fla
 flab-0028 [Centralasien] Vad har inspirerat mönstret vid stångsidan på Turkmenistans flagga? → Vävda mattor
 flab-0030 [Centralasien] Vad föreställer symbolen mitt i solen på Kirgizistans flagga? → Taket till en jurta
 geo-0253 [Delstater] Vad heter Alaskas huvudstad? → Juneau
+* flac-0241 [Delstater och län] Vad kallas de 26 delstater som Schweiz är indelat i? → Kantoner
+* flac-0243 [Delstater och län] Hur många delstater består Australien av? → Sex delstater
+* flac-0245 [Delstater och län] Vad kallas Frankrikes administrativa enheter, ungefär motsvarande svenska län? → Departement
+* flac-0247 [Delstater och län] Hur många förbundsländer har Österrike? → Nio förbundsländer
+* flac-0072 [Delstaternas smeknamn] Vilken amerikansk delstat har smeknamnet solskensstaten, Sunshine State? → Florida
+* flac-0076 [Delstaternas smeknamn] Vilken delstat kallas Bluegrass State? → Kentucky
+* flac-0080 [Delstaternas smeknamn] Vilken delstat kallas Volunteer State sedan kriget 1812? → Tennessee
+* flac-0084 [Delstaternas smeknamn] Vilken delstat är känd för smeknamnet The Sooner State? → Oklahoma
+* flac-0109 [Delstaternas smeknamn] Vilken australisk delstat kallas the Sunshine State? → Queensland
 flaa-0158 [Delstatsflaggor] Vilket djur har gett namn åt Kaliforniens flagga? → Björn
 flaa-0159 [Delstatsflaggor] Vad kallas Texas flagga? → The Lone Star Flag
 flaa-0160 [Delstatsflaggor] Vilken symbol finns i fyra exemplar på den kanadensiska provinsen Québecs flagga? → Fransk lilja
+* flac-0049 [Delstatsflaggor] Vilken stjärnbild bildar sju av de åtta stjärnorna på Alaskas flagga? → Karlavagnen
+* flac-0054 [Delstatsflaggor] Vilken form har Ohios flagga, som enda delstatsflagga i USA? → Vimpelform
+* flac-0059 [Delstatsflaggor] Efter vilken blomma kallas Mississippis flagga från 2020? → Magnolia
+* flac-0064 [Delstatsflaggor] Vilken blomma finns på Kansas flagga? → Solros
+* flac-0125 [Delstatsflaggor] Med vilket annat förbundslands flagga och vapen har Thüringens stora likheter? → Hessens
+* flac-0004 [Delstatshuvudstäder] Vilken stad är huvudstad i Michigan? → Lansing
+* flac-0088 [Delstatshuvudstäder] Vilken delstatshuvudstad i USA går inte att nå med bil från resten av delstaten? → Juneau
+* flac-0066 [Delstatsmotton] Vad betyder Maines motto Dirigo, som står på delstatsflaggan? → Jag leder
+* flac-0069 [Delstatsmotton] Vilket latinskt motto står på Virginias flagga? → Sic semper tyrannis
+* flac-0123 [Delstatsvapen] Vilket djur pryder Niedersachsens vapen och flagga? → En vit häst
+* flac-0124 [Delstatsvapen] Vilken växt har inspirerat den taggiga skölden från Holstein i Schleswig-Holsteins vapen? → Brännässla
+* flac-0013 [Det var en gång] Vilken stad var Louisianas huvudstad fram till 1849? → New Orleans
+* flac-0139 [Det var en gång] Vilken stad var huvudstad i kolonin Nya Zeeland från 1841 till 1865? → Auckland
+* flac-0146 [Det var en gång] I vilken stad, Montenegros tidigare huvudstad, ligger presidentens residens? → Cetinje
+* flac-0153 [Det var en gång] Vilken stad var huvudstad i Sydjemen från självständigheten 1967? → Aden
+* flac-0160 [Det var en gång] Vilken stad var Egyptens huvudstad under nästan tusen år? → Alexandria
 flab-0022 [Djur på flaggan] Vilket djur håller ett svärd på Sri Lankas flagga? → Ett lejon
 flab-0024 [Djur på flaggan] Vilket djur finns mitt på Bhutans flagga? → En drake
 flab-0027 [Djur på flaggan] Vilken fågel finns under solen på Kazakstans ljusblå flagga? → En örn
@@ -99,7 +173,12 @@ flaa-0166 [Farväl till valutan] Vilken valuta ersattes i Kroatien av euron 2023
 flaa-0185 [Farväl till valutan] Vilket år ersatte euron den estniska kroonen? → 2011
 flaa-0186 [Farväl till valutan] Vad hette Lettlands valuta före euron? → Lats
 flaa-0187 [Farväl till valutan] Vilken valuta använde Slovenien fram till 2007? → Tolar
-flaa-0109 [Flaggans form] Vilken stat har, liksom Schweiz, en kvadratisk nationsflagga? → Vatikanstaten
+* flac-0006 [Femtio stjärnor] Vilken stad är huvudstad i Ohio? → Columbus
+* flac-0016 [Femtio stjärnor] Vilken stad är huvudstad i Missouri? → Jefferson City
+* flac-0025 [Femtio stjärnor] Vilken stad är huvudstad i Utah? → Salt Lake City
+* flac-0035 [Femtio stjärnor] Vilken stad är huvudstad i New Mexico? → Santa Fe
+* flac-0045 [Femtio stjärnor] Vilken stad är huvudstad i Kansas? → Topeka
+flaa-0109 [Flaggans form] Vilken av dessa små stater har en kvadratisk nationsflagga? → Vatikanstaten
 flaa-0093 [Flaggans historia] Vilken färg fanns i Nederländernas tidiga flagga, ”prinsens flagga”, där det i dag är rött? → Orange
 flaa-0106 [Flaggans historia] Vilken färg ingick i den spanska republikens flagga från 1931, tillsammans med gult och rött? → Lila
 flaa-0161 [Flaggans historia] Varifrån hämtades det röda bandet i Costa Ricas flagga? → Den franska trikoloren
@@ -108,7 +187,7 @@ flab-0057 [Flaggans historia] Vilket år antogs Sydafrikas nuvarande flagga? →
 flab-0254 [Flaggans historia] Vilket land var först i Afrika med att avbilda ett traditionellt föremål i sin flagga? → Kenya
 flab-0255 [Flaggans historia] Hur togs Nigerias flagga fram inför självständigheten? → Genom en tävling
 flaa-0099 [Flaggans legender] Enligt legenden om Österrikes flagga – vad skyddade mitten av hertig Leopold V:s tunika från blodet? → Hans bälte
-flaa-0121 [Flaggans legender] I vilket nuvarande land föll Dannebrog enligt legenden från himlen under ett slag 1219? → Estland
+flaa-0121 [Flaggans legender] I vilket nuvarande land föll Danmarks flagga enligt legenden från himlen under ett slag 1219? → Estland
 flaa-0153 [Flaggans legender] Enligt traditionen inspirerades färgerna i Perus flagga av en flock av vilka fåglar? → Flamingor
 flaa-0107 [Flaggans motiv] Vilket gammalt navigationsinstrument finns i emblemet på Portugals flagga? → Armillarsfär
 flaa-0112 [Flaggans motiv] Vilket lands flagga visar en svart dubbelhövdad örn på röd botten? → Albanien
@@ -126,6 +205,11 @@ flab-0016 [Flaggkoll] Hur många strålar har solen på Filippinernas flagga? �
 flab-0026 [Flaggkoll] Vad finns i den gröna rektangeln på Maldivernas röda flagga? → En vit halvmåne
 flab-0031 [Flaggkoll] Vilka symboler finns i vitt på Turkiets röda flagga? → En månskära och en stjärna
 flab-0041 [Flaggkoll] Vad finns mitt på Kenyas flagga? → En massajsköld och spjut
+* flac-0052 [Flaggkunskap] Vilket lands flagga sitter i övre hörnet av Hawaiis delstatsflagga? → Storbritanniens
+* flac-0057 [Flaggkunskap] Vilken fågel finns på Louisianas flagga? → Pelikan
+* flac-0062 [Flaggkunskap] Vad symboliserar den vita romben mitt på Arkansas flagga? → Diamanter
+* flac-0068 [Flaggkunskap] Vilka två ord står på bandet i Nevadas flagga? → Battle Born
+* flac-0214 [Flaggkunskap] Vilka två färger har Bayerns rutiga och randiga flaggor? → Vitt och blått
 sam-0008 [Flaggkunskap] Hur många stjärnor finns på EU-flaggan? → Tolv
 sam-0128 [Flaggkunskap] Vad omger världskartan i FN:s emblem? → Olivkvistar
 flaa-0156 [Flaggnamn] Vad kallas Guyanas flagga? → Den gyllene pilspetsen
@@ -159,10 +243,34 @@ flab-0013 [Flaggornas namn] Vilket land har en flagga som kallas Jalur Gemilang?
 flab-0015 [Flaggornas namn] Vad kallas Indonesiens röd-vita flagga på indonesiska? → Sang Merah Putih
 flab-0040 [Flaggornas namn] Vad kallas Georgiens vita flagga med fem röda kors? → Femkorsflaggan
 flab-0245 [Flaggornas namn] Vad kallas Japans flagga i dagligt tal, ett namn som betyder solens skiva? → Hinomaru
+* flac-0048 [Flyttade huvudstäder] Vilken stad var Alaskas huvudstad före 1906? → Sitka
+* flac-0141 [Flyttade huvudstäder] Vilken stad, grundad av Olav Tryggvason, var Norges huvudstad fram till 1217? → Trondheim
+* flac-0148 [Flyttade huvudstäder] Vilken stad var huvudstad i Ukrainska SSR under 1920-talet? → Charkiv
+* flac-0155 [Flyttade huvudstäder] Vilken stad var huvudstad i protektoratet Betjuanaland, trots att den låg utanför dess gränser? → Mafeking
+* flac-0162 [Flyttade huvudstäder] Vilken marockansk stad var på medeltiden landets huvudstad och känd för sina skolor? → Fès
+* flad-0198 [Folkets idrott] Vilket spel, där man kastar metallskivor mot ett mål, är Colombias nationalsport? → Tejo
+* flad-0201 [Folkets idrott] Vilken sport blev 1991 Sri Lankas officiella nationalsport? → Volleyboll
+* flad-0205 [Folkets idrott] Vilken sport, där man sparkar en fjäderboll, är en nationalsport i Vietnam? → Jian zi
+* flad-0208 [Folkets idrott] Vilka två idrotter räknas som Naurus nationalsporter? → Australisk fotboll och tyngdlyftning
+* flad-0211 [Folkets idrott] I vilket land anses rugby league vara nationalsport? → Papua Nya Guinea
 flaa-0010 [Forna huvudstäder] Vilken stad fungerade som Litauens huvudstad under mellankrigstiden? → Kaunas
 flaa-0021 [Forna huvudstäder] Vilken stad, i dag huvudstad i ett annat land, blev Ungerns huvudstad 1536? → Bratislava
 flaa-0027 [Forna huvudstäder] Vilken stad var Västtysklands huvudstad 1949–1990? → Bonn
 flaa-0034 [Forna huvudstäder] Vilken stad var Finlands huvudstad innan Helsingfors tog över 1812? → Åbo
+* flac-0011 [Forna huvudstäder] Vilken stad på Maui var tidigare Hawaiis huvudstad? → Lahaina
+* flac-0138 [Forna huvudstäder] Vilken hamnstad var Belizes huvudstad innan Belmopan byggdes? → Belize City
+* flac-0145 [Forna huvudstäder] Vilken stad blev Italiens huvudstad 1865? → Florens
+* flac-0152 [Forna huvudstäder] Vilken stad var Filippinernas huvudstad mellan 1948 och 1976? → Quezon City
+* flac-0159 [Forna huvudstäder] Vilken nuvarande kinesisk stad hette Chang'an när den var Handynastins huvudstad? → Xi'an
+* flac-0229 [Franska regioner] Vilken stad är huvudort i regionen Provence-Alpes-Côte d'Azur? → Marseille
+* flac-0230 [Franska regioner] Vilken stad är huvudstad i den franska regionen Auvergne-Rhône-Alpes? → Lyon
+* flac-0231 [Franska regioner] Vilken stad är huvudstad i Nouvelle-Aquitaine, Frankrikes till ytan största region? → Bordeaux
+* flac-0232 [Franska regioner] Vilken stad är huvudstad i den nordfranska regionen Hauts-de-France? → Lille
+* flac-0007 [Från kust till kust] Vilken stad är huvudstad i delstaten Georgia? → Atlanta
+* flac-0017 [Från kust till kust] Vilken stad är huvudstad i Kentucky? → Frankfort
+* flac-0026 [Från kust till kust] Vilken stad är huvudstad i Minnesota? → Saint Paul
+* flac-0036 [Från kust till kust] Vilken stad är huvudstad i Oklahoma? → Oklahoma City
+* flac-0046 [Från kust till kust] Vilken stad är huvudstad i Indiana? → Indianapolis
 flab-0010 [Färg och form] Vilken färg har den breda mittranden i Thailands flagga? → Blå
 flab-0017 [Färg och form] Vilken färg har bakgrunden i Bruneis flagga? → Gul
 flab-0021 [Färg och form] Vilket land har en röd skiva på grön botten i sin flagga? → Bangladesh
@@ -176,11 +284,23 @@ flaa-0137 [Färgernas betydelse] Vad symboliserar de tre blå ränderna på Kuba
 flaa-0101 [Färgsymbolik] Vilken furstesläkts färger är rött och vitt i Monacos flagga? → Grimaldi
 flaa-0129 [Färgsymbolik] Vad står den vita färgen i San Marinos flagga för? → Snön på Monte Titano
 flaa-0149 [Färgsymbolik] Vad står det vita fältet i Chiles flagga för? → De snöklädda Anderna
+* flad-0011 [Fågelsymboler] Vilken fågel, vars sång sägs förebåda regntiden, valdes 1977 till Costa Ricas nationalfågel? → Lerfärgad trast
+* flad-0022 [Fågelsymboler] Vilken fågel är Argentinas nationalfågel? → Haciendahornero
+* flad-0025 [Fågelsymboler] Vilken hönsfågel är nationalfågel i både Irak och Pakistan? → Berghöna
+* flad-0029 [Fågelsymboler] Vilken fågel röstades 2016 fram som Kanadas nationalfågel, dock utan regeringens godkännande? → Grå lavskrika
+* flad-0013 [Fåglar för fosterlandet] Vilken akut hotad fågel är Kambodjas nationalfågel? → Jätteibis
+* flad-0024 [Fåglar för fosterlandet] Vilken fågel är Botswanas nationalfågel? → Koritrapp
+* flad-0028 [Fåglar för fosterlandet] Vilken fågel är nationalfågel i både Nicaragua och El Salvador? → Turkosbrynad motmot
 flab-0042 [Fåglar på flaggan] Vilken fågel finns i mitten av Ugandas flagga? → Krontrana
 flab-0043 [Fåglar på flaggan] Vilken fågel svävar på Zambias gröna flagga? → Skrikfiskörn
 flab-0052 [Fåglar på flaggan] Vilken fågel finns mitt på Egyptens flagga? → Saladins örn
 flab-0070 [Fåglar på flaggan] Vilken fågel finns på Papua Nya Guineas flagga? → Paradisfågel
 flab-0071 [Fåglar på flaggan] Vilken fågel flyger över en uppgående sol på Kiribatis flagga? → Fregattfågel
+* flac-0044 [Före detta huvudstad] Vilken stad var den ursprungliga huvudstaden i territoriet Nebraska? → Omaha
+* flac-0140 [Före detta huvudstad] Vilken stad fungerade som Pakistans huvudstad medan Islamabad byggdes på 1960-talet? → Rawalpindi
+* flac-0147 [Före detta huvudstad] Vilken stad var huvudstad i det andra bulgariska riket, då under namnet Tărnovgrad? → Veliko Tarnovo
+* flac-0154 [Före detta huvudstad] Vilken stad var Kinas huvudstad åren 1928–1949? → Nanjing
+* flac-0161 [Före detta huvudstad] Vilken dansk stad var konunga- och biskopsresidens sedan 900-talet? → Roskilde
 flab-0090 [Före detta huvudstäder] Vilken stad var Indiens huvudstad under Brittiska Indien fram till 1911? → Calcutta
 flab-0091 [Före detta huvudstäder] Vilken stad valdes till Pakistans huvudstad när landet bildades 1947? → Karachi
 flab-0092 [Före detta huvudstäder] Vilken stad var Myanmars huvudstad fram till 2005? → Rangoon
@@ -192,35 +312,76 @@ flaa-0180 [Före euron] Vilken valuta bytte Portugal ut mot euron? → Escudo
 flaa-0181 [Före euron] Vilken valuta hade Grekland innan euron? → Drachma
 flaa-0182 [Före euron] Vad hette Nederländernas valuta före euron? → Gulden
 flaa-0183 [Före euron] Vilken valuta ersattes av euron i Italien? → Lira
+* flad-0175 [Före euron] Vilken valuta hade Österrike fram till euron 2002? → Schilling
+* flad-0177 [Före euron] Vilken valuta övergav Slovakien när landet införde euron 2009? → Slovakisk krona
+* flad-0179 [Före euron] Vilken valuta använde Cypern fram till 2008? → Cypriotiskt pund
+* flad-0181 [Före euron] Vilken valuta hade Luxemburg före euron? → Luxemburgsk franc
+* flad-0183 [Före euron] Vilken valuta hade Belgien före euron? → Belgisk franc
+* flac-0005 [Gamla huvudstäder] Från vilken stad flyttades Michigans huvudstad år 1847? → Detroit
+* flac-0133 [Gamla huvudstäder] Vilken schweizisk stad utropades 1798 till landets huvudstad, men bara i fem månader? → Aarau
+* flac-0144 [Gamla huvudstäder] Vilken stad var Spaniens huvudstad under en kort period 1601–1606? → Valladolid
+* flac-0151 [Gamla huvudstäder] Vilken sydkoreansk stad var huvudstad i det forntida kungariket Silla? → Gyeongju
+* flac-0158 [Gamla huvudstäder] Från vilken stad flyttade Elfenbenskustens president landets huvudstad 1983? → Abidjan
 flaa-0016 [Gamla maktcentrum] Vilken stad blev säte för det portugisiska hovet efter flykten undan Napoleon 1808? → Rio de Janeiro
 flaa-0026 [Gamla maktcentrum] Från vilken stad flyttades det spanska kungliga residenset till Madrid 1561? → Toledo
 flaa-0029 [Gamla maktcentrum] Vilken stad var det enade Italiens första huvudstad 1861–1865? → Turin
 flaa-0045 [Gamla maktcentrum] Vilken kolonial huvudstad förstördes av en jordbävning, varpå huvudstaden flyttades till Guatemala City? → Antigua Guatemala
 flaa-0074 [Gamla maktcentrum] Vilken stad var USA:s huvudstad mellan 1785 och 1790? → New York
 flaa-0081 [Gamla maktcentrum] Vilken stad var Kanadas huvudstad 1859–1865, innan Ottawa tog över? → Québec
+* flad-0192 [Gamla mynt] I vilken stad slogs guldmyntet dukat för första gången? → Venedig
 flab-0095 [Gamla namn] Vilket namn hade Kazakstans huvudstad mellan 2019 och 2022? → Nur-Sultan
 flab-0098 [Gamla namn] Vilken huvudstad hette tidigare Frunze? → Bisjkek
-flab-0127 [Gamla namn] Vad hette Kinshasa före 1966? → Léopoldville
-flab-0128 [Grannstäder] Vilken huvudstad ligger mitt emot Kinshasa på andra sidan Kongofloden? → Brazzaville
+flab-0127 [Gamla namn] Vad hette Demokratiska republiken Kongos huvudstad före 1966? → Léopoldville
+* flad-0184 [Gamla valutor] Vad kallades den räknemyntsenhet som användes i Frankrike ända fram till 1795? → Livre
+* flad-0186 [Gamla valutor] Vad kallas i efterhand den tyska valuta som drabbades av hyperinflationen 1923? → Papiermark
+* flad-0188 [Gamla valutor] Vilken valuta införde Brasilien 1942? → Cruzeiro
+* flad-0190 [Gamla valutor] I hur många anna delades Indiens valutaenhet före övergången till decimalsystemet 1957? → 16
+* flad-0193 [Gamla valutor] Vilket år ersatte Australien det australiska pundet med sin nuvarande valuta? → 1966
+flab-0128 [Grannstäder] Vilken huvudstad ligger mitt emot Demokratiska republiken Kongos huvudstad på andra sidan Kongofloden? → Brazzaville
 flaa-0145 [Gult och grönt] Vilken geometrisk figur i gult finns på Brasiliens flagga? → Romb
 flaa-0146 [Gult och grönt] Vad visar den blå cirkeln på Brasiliens flagga? → Stjärnhimlen över Rio de Janeiro
 flaa-0150 [Gult och grönt] Vilken färg har det största fältet på Colombias flagga? → Gult
+* flad-0132 [Hemma heter det] Vilket land heter Sakartvelo på det egna språket? → Georgien
+* flad-0135 [Hemma heter det] Vilket land heter Lietuva på det egna språket? → Litauen
+* flad-0138 [Hemma heter det] Vilket land heter Misr på arabiska? → Egypten
+* flad-0141 [Hemma heter det] Vad heter Skottland på skotsk gaeliska? → Alba
 flab-0205 [Heraldik] Vilken blomma utgör Japans riksvapen? → Krysantemum
 flab-0207 [Heraldik] Vad visar Israels riksvapen? → En menora
 flab-0209 [Heraldik] Vilka djur håller skölden i Kenyas riksvapen? → Två lejon
 flab-0211 [Heraldik] Vad betyder harambee, valspråket i Kenyas riksvapen? → Låt oss arbeta tillsammans
+* flad-0017 [Himalayas symboler] Vilken färgsprakande fasanfågel, kallad danfe, är Nepals nationalfågel? → Himalayamonal
+* flad-0019 [Himalayas symboler] Vilken fågel är Bhutans nationalfågel? → Korp
+* flad-0059 [Himalayas symboler] Vilken nationalblomma har inspirerat den röda färgen i Nepals flagga? → Rhododendron
+* flad-0067 [Himalayas symboler] Vilken blomma är Bhutans nationalblomma? → Blå bergvallmo
 flaa-0025 [Historiska huvudstäder] Vilken stad var Greklands huvudstad 1824–1834, innan Aten tog över? → Nafplion
 flaa-0028 [Historiska huvudstäder] Vilken stad var Rysslands huvudstad, med ett kort avbrott, från 1712 till 1918? → Sankt Petersburg
 flaa-0030 [Historiska huvudstäder] Vilken stad var Polens huvudstad fram till 1596? → Kraków
 flaa-0073 [Historiska huvudstäder] Vilken stad var USA:s huvudstad under 1790-talet, innan Washington, D.C. tog över? → Philadelphia
 flaa-0086 [Historiska huvudstäder] Vilken stad var Brasiliens huvudstad fram till 1763? → Salvador
 flaa-0007 [Historiska landskap] Brno är huvudstad i vilket historiskt landskap i Tjeckien? → Mähren
+* flac-0096 [Historiska säten] Vilken guldrushort var Yukons huvudstad fram till 1952? → Dawson City
+* flac-0142 [Historiska säten] Vilken norsk stad var residensstad för Norges kungar fram till och med 1200-talet? → Bergen
+* flac-0149 [Historiska säten] Vilken stad var Etiopiens huvudstad från omkring 1635 till 1855? → Gonder
+* flac-0156 [Historiska säten] Vilken stad vid Victoriasjön var administrativ huvudstad i Ugandaprotektoratet? → Entebbe
+* flac-0223 [Historiska säten] Vilken stad var huvudstad i Östtyskland 1949–1990? → Östberlin
 geo-0252 [Huvudorter] Vad heter Madeiras huvudstad? → Funchal
+* flac-0106 [Huvudstad förr] Vilken stad var Australiens huvudstad från federationen 1901 till 1927? → Melbourne
+* flac-0143 [Huvudstad förr] Vilken stad var Portugals huvudstad under medeltiden, innan Lissabon? → Coimbra
+* flac-0150 [Huvudstad förr] Vilken stad gjordes av kung Pandukabhaya till huvudstad i det första kungariket på Sri Lanka? → Anuradhapura
+* flac-0157 [Huvudstad förr] Mellan vilka två rivaliserande städer blev Managua Nicaraguas huvudstad som en kompromiss? → León och Granada
+* flac-0224 [Huvudstad förr] Vad hette huvudstaden i Rhodesia, anlagd 1890? → Salisbury
 flab-0117 [Huvudstad i Afrika] Vad heter Sudans huvudstad? → Khartoum
 flab-0124 [Huvudstad i Afrika] Vad heter Rwandas huvudstad? → Kigali
 flab-0136 [Huvudstad i Afrika] Vad heter Tchads huvudstad? → N'Djamena
 flab-0142 [Huvudstad i Afrika] Vad heter Zambias huvudstad? → Lusaka
 flab-0146 [Huvudstad i Afrika] Vad heter Namibias huvudstad? → Windhoek
+* flac-0002 [Huvudstad sökes] Vilken stad är huvudstad i Pennsylvania? → Harrisburg
+* flac-0014 [Huvudstad sökes] Vilken stad är huvudstad i Tennessee? → Nashville
+* flac-0023 [Huvudstad sökes] Vilken stad är huvudstad i New Jersey? → Trenton
+* flac-0032 [Huvudstad sökes] Vilken stad är huvudstad i New Hampshire? → Concord
+* flac-0042 [Huvudstad sökes] Vilken stad är huvudstad i Iowa? → Des Moines
+* flac-0099 [Huvudstadens historia] Vad hette Kanadas huvudstad Ottawa ursprungligen? → Bytown
+* flac-0100 [Huvudstadens historia] Vilken monark bestämde 1857 att Ottawa skulle bli Kanadas huvudstad? → Drottning Viktoria
 flab-0125 [Huvudstadsflyttar] Vilken stad blev Burundis huvudstad 2019 i stället för Bujumbura? → Gitega
 flaa-0012 [Huvudstadsjakt] Vilken huvudstad är den minsta i EU? → Valletta
 flaa-0024 [Huvudstadsjakt] Vad heter Irlands huvudstad? → Dublin
@@ -244,7 +405,12 @@ flab-0082 [Huvudstäder i Asien] Vad heter Malaysias huvudstad? → Kuala Lumpur
 flab-0088 [Huvudstäder i Asien] Vad heter Maldivernas huvudstad? → Malé
 flab-0093 [Huvudstäder i Asien] Vad heter Kazakstans huvudstad? → Astana
 flab-0101 [Huvudstäder i Asien] Vad heter Azerbajdzjans huvudstad? → Baku
-flaa-0216 [Hymner] Vem skrev texten till USA:s nationalsång The Star-Spangled Banner? → Francis Scott Key
+* flac-0108 [Huvudstäders smeknamn] Vilken huvudstad har smeknamnet bush capital för sin naturliga växtlighet? → Canberra
+* flac-0165 [Huvudstäders smeknamn] Vilken huvudstad kallas Stadi på slang, efter det svenska ordet stad? → Helsingfors
+* flac-0168 [Huvudstäders smeknamn] Vilken huvudstad kallas Krung Thep på det egna språket? → Bangkok
+* flac-0171 [Huvudstäders smeknamn] Vilken huvudstad har kallats Litauens Jerusalem? → Vilnius
+* flac-0221 [Huvudstäders smeknamn] Vilken huvudstad kallas Ljusets stad, främst för sin roll under upplysningstiden? → Paris
+flaa-0216 [Hymner] Vem skrev texten till USA:s nationalsång? → Francis Scott Key
 flaa-0218 [Hymner] Vilket lands nationalsång, Wilhelmus, räknas som världens äldsta? → Nederländerna
 flaa-0220 [Hymner] Vilken nationalsång har samma melodi som Sovjetunionens gamla hymn? → Rysslands
 flaa-0222 [Hymner] Vilken polsk nationalsång börjar med orden ”Än är Polen ej förlorat”? → Mazurek Dąbrowskiego
@@ -260,6 +426,10 @@ flaa-0061 [I Anderna] Vilken stad är Bolivias konstitutionella huvudstad? → S
 flaa-0062 [I Anderna] I vilken stad har Bolivias regering sitt säte? → La Paz
 flaa-0031 [I EU] Vilken stad är Nederländernas officiella huvudstad? → Amsterdam
 flaa-0259 [I EU] Vad heter Belgiens huvudstad? → Bryssel
+* flac-0111 [I Tyskland] Vilken stad är huvudstad i förbundslandet Hessen? → Wiesbaden
+* flac-0114 [I Tyskland] Vilken stad är huvudstad i Rheinland-Pfalz? → Mainz
+* flac-0117 [I Tyskland] Vilken stad är huvudstad i Brandenburg? → Potsdam
+* flac-0120 [I Tyskland] Vilken hamnstad bildar tillsammans med Bremen förbundslandet Bremen? → Bremerhaven
 flaa-0051 [I Västindien] Vad heter Jamaicas huvudstad? → Kingston
 flaa-0053 [I Västindien] Vad heter Dominikanska republikens huvudstad? → Santo Domingo
 flaa-0055 [I Västindien] Vad heter Barbados huvudstad? → Bridgetown
@@ -267,35 +437,107 @@ flaa-0069 [I Västindien] Vad heter Puerto Ricos huvudstad? → San Juan
 flaa-0201 [I almanackan] Vilket datum är Tysklands nationaldag? → 3 oktober
 flaa-0204 [I almanackan] Vad minns Italien på sin nationaldag den 2 juni? → Folkomröstningen om republik 1946
 flaa-0207 [I almanackan] Vad minns Grekland på nationaldagen den 25 mars? → Självständighetsförklaringen från Osmanska riket
+* flad-0248 [I läskbacken] Vilken läsk har kallats Norrlands nationaldryck? → Trocadero
 flab-0161 [I plånboken] Vad heter Folkrepubliken Kinas valuta? → Renminbi
 flab-0167 [I plånboken] Vad heter Indonesiens valuta? → Rupiah
 flab-0174 [I plånboken] Vilken valuta används i Turkiet? → Lira
 flab-0180 [I plånboken] Vad heter Egyptens valuta? → Pund
 flab-0185 [I plånboken] Vad heter Ghanas valuta? → Cedi
+* flad-0039 [I riksvapnet] Vilken antilop står på ena sidan av skölden i Ugandas riksvapen? → Kob
+* flad-0040 [I riksvapnet] Vilka djur är sköldhållare i Malaysias riksvapen? → Tigrar
+* flad-0041 [I riksvapnet] Vilka två djur är sköldhållare i Chiles riksvapen? → Huemul och kondor
+* flad-0031 [I våra grannländer] Vilken fågel hade danska Undervisningsministeriet utsett till nationalfågel före tv-omröstningen 1984? → Sånglärka
+* flad-0060 [I våra grannländer] Vad betyder niviarsiaq, grönländska namnet på Grönlands nationalblomma praktmjölke? → Liten flicka
+* flac-0242 [Indelningar] Hur många provinser är Kanada indelat i? → 10 provinser
+* flac-0244 [Indelningar] Vad kallas Japans 47 administrativa områden? → Prefekturer
+* flac-0246 [Indelningar] Vad kallas de 17 självstyrande regioner som Spanien är indelat i? → Autonoma regioner
+* flac-0239 [Indiska delstater] Vilken storstad är huvudstad i den indiska delstaten Maharashtra? → Mumbai
+* flad-0176 [Innan euron kom] Vilken valuta hade Irland före euron? → Irländskt pund
+* flad-0178 [Innan euron kom] Vilken valuta hade Malta före euron? → Maltesisk lira
+* flad-0180 [Innan euron kom] Vilken valuta använde Litauen till och med 2014? → Litas
+* flad-0182 [Innan euron kom] Vilken valuta hade Frankrike före euron? → Franc
+* flac-0225 [Italienska regioner] Vilken stad är huvudort i den italienska regionen Ligurien? → Genua
+* flac-0226 [Italienska regioner] Vilken stad är huvudort i den italienska regionen Emilia-Romagna? → Bologna
+* flac-0227 [Italienska regioner] Vilken stad är huvudort i den italienska regionen Apulien? → Bari
+* flac-0228 [Italienska regioner] Vilken stad är huvudort i den italienska regionen Piemonte? → Turin
 flaa-0082 [Kanadas provinser] Vilken stad är huvudstad i den kanadensiska provinsen British Columbia? → Victoria
 flaa-0083 [Kanadas provinser] Vilken stad är huvudstad i den kanadensiska provinsen Alberta? → Edmonton
 flaa-0084 [Kanadas provinser] Vilken stad är huvudstad i den kanadensiska provinsen Ontario? → Toronto
+* flac-0089 [Kanadas provinser] Vilken stad är huvudstad i provinsen Manitoba? → Winnipeg
+* flac-0090 [Kanadas provinser] Vilken stad är huvudstad i provinsen Saskatchewan? → Regina
+* flac-0091 [Kanadas provinser] Vilken stad är huvudstad i Nova Scotia? → Halifax
+* flac-0092 [Kanadas provinser] Vilken stad är huvudstad i New Brunswick? → Fredericton
+* flac-0094 [Kanadas provinser] Vilken stad är huvudstad i Newfoundland och Labrador? → St. John's
+* flac-0095 [Kanadas territorier] Vilken stad är huvudstad i det kanadensiska territoriet Yukon? → Whitehorse
+* flac-0097 [Kanadas territorier] Vilken stad är huvudstad i Northwest Territories? → Yellowknife
+* flac-0098 [Kanadas territorier] Vilken ort är huvudstad i Nunavut? → Iqaluit
+* flac-0130 [Kantonsflaggor] Vilket helgon finns på kantonen Glarus flagga och vapen? → Sankt Fridolin
 vrl-0056 [Karibien] Vad heter Kubas huvudstad? → Havanna
 flaa-0052 [Karibiska huvudstäder] Vad heter Haitis huvudstad? → Port-au-Prince
 flaa-0054 [Karibiska huvudstäder] Vad heter Bahamas huvudstad? → Nassau
 flaa-0056 [Karibiska huvudstäder] Vad heter Trinidad och Tobagos huvudstad? → Port of Spain
 flaa-0085 [Karibiska huvudstäder] Vad heter Saint Lucias huvudstad? → Castries
+* flad-0015 [Karibiska symboler] Vilken fågel är Trinidads nationalfågel och finns i Trinidad och Tobagos statsvapen? → Röd ibis
+* flad-0027 [Karibiska symboler] Vilken rosa fågel är Bahamas nationalfågel? → Karibflamingo
+* flac-0237 [Kinesiska provinser] Vilken stad är huvudstad i den kinesiska provinsen Hubei? → Wuhan
+* flac-0238 [Kinesiska provinser] Vilken stad är huvudstad i den nordkinesiska provinsen Heilongjiang? → Harbin
 flaa-0243 [Koder och prefix] Vilket land har nationalitetsmärket CDN på bilar? → Kanada
 flaa-0245 [Koder och prefix] Vilket av dessa länder delar landsnummer 1 med USA? → Kanada
 flaa-0248 [Koder och prefix] Vilken nationell toppdomän används för Storbritannien? → .uk
 flaa-0250 [Koder och prefix] Vilket land har toppdomänen .ee? → Estland
 flab-0200 [Känn igen flaggan] Vilket land har en vit flagga med två blå band och en davidsstjärna? → Israel
 flab-0201 [Känn igen flaggan] Vilket land har en flagga i saffran, vitt och grönt med ett blått hjul i mitten? → Indien
-flab-0202 [Känn igen flaggan] Vilket land har en blå flagga med unionsflaggan och fyra röda stjärnor med vita kanter? → Nya Zeeland
+flab-0202 [Känn igen flaggan] Vilket land har en blå flagga med unionsflaggan och fyra stjärnor? → Nya Zeeland
 flab-0203 [Känn igen flaggan] Vilken färg har Saudiarabiens flagga? → Grön
-flab-0252 [Känn igen flaggan] Vilket land har en blå flagga med unionsflaggan, en stor sjuuddig stjärna och fem mindre vita stjärnor? → Australien
+flab-0252 [Känn igen flaggan] Vilket land har en blå flagga med unionsflaggan, en stor stjärna och fem mindre vita stjärnor? → Australien
+* flac-0164 [Kärt barn har många namn] Vilken huvudstad har smeknamnet Tigerstaden, belagt redan i en dikt av Bjørnson 1870? → Oslo
+* flac-0167 [Kärt barn har många namn] Vilken huvudstad med över 500 moskéer kallas ibland minareternas stad? → Kairo
+* flac-0170 [Kärt barn har många namn] Vilken huvudstad har fått namnet Ciudad de los palacios, palatsens stad? → Mexico City
+* flac-0173 [Kärt barn har många namn] Vilken sydamerikansk huvudstad kallas Städernas moder? → Asunción
+* flad-0133 [Landet inifrån] Vilket land heter Hajastan på det egna språket? → Armenien
+* flad-0136 [Landet inifrån] Vilket land kallas Česko på det egna språket? → Tjeckien
+* flad-0139 [Landet inifrån] Vilket land heter al-Maghrib på arabiska? → Marocko
+* flad-0143 [Landet inifrån] Vilket land heter Lëtzebuerg på det egna språket? → Luxemburg
+* flad-0232 [Landet som person] Vilken kvinnogestalt användes som personifikation av USA innan Onkel Sam blev vanligare? → Columbia
+* flad-0233 [Landet som person] Vilken kvinnogestalt med hjälm, treudd och sköld personifierar Storbritannien? → Britannia
+* flad-0234 [Landet som person] Vad kallas den blonda unga kvinna i blåvit klänning som personifierar Finland? → Finlands mö
+* flad-0056 [Landets blomma] Vilket land har orkidén spädcattleya som nationalblomma? → Colombia
+* flad-0064 [Landets blomma] Vilken blomma är Vietnams nationalblomma? → Lotus
+* flad-0066 [Landets blomma] Vilken blomma är Ukrainas nationalblomma? → Solros
+* flad-0071 [Landets devis] Vilket land i Kaukasus har valspråket ”Styrkan ligger i enigheten”? → Georgien
+* flad-0079 [Landets devis] Till vilken språkgrupp hör språket i Sydafrikas valspråk !ke e: ǀxarra ǁke? → Khoisan
+* flad-0083 [Landets devis] Vilket land har det inofficiella valspråket Unus pro omnibus, omnes pro uno? → Schweiz
+* flad-0087 [Landets devis] Vilket valspråk hade det tyska kejsardömet? → Gott mit uns
+* flad-0002 [Landets fågel] Vilken fågel är Lettlands nationalfågel? → Sädesärla
+* flad-0007 [Landets fågel] Vilken fågel är nationalfågel i Belize? → Svaveltukan
+* flad-0026 [Landets fågel] Vilken sångfågel är nationalfågel i Iran? → Sydnäktergal
+* flad-0034 [Landets fågel] Vilken liten fågel räknas som Luxemburgs nationalfågel? → Kungsfågel
+* flad-0197 [Landets sport] Vilken sport blev 1962 Chiles officiella nationalsport? → Rodeo
+* flad-0200 [Landets sport] Vilken rodeoliknande sport är Mexikos nationalsport sedan 1933? → Charrería
+* flad-0204 [Landets sport] Vilken sport har varit Turkiets traditionella nationalsport sedan osmansk tid? → Oljebrottning
+* flad-0207 [Landets sport] Vilken kampsport är Sydkoreas nationalsport? → Taekwondo
+* flad-0210 [Landets sport] Vilken sport kallade The New York Times 1870 för USA:s ”nationalsport”? → Baseboll
+* flac-0192 [Landskapsflaggor] Hur ser Skånska flaggan ut? → Gult kors på röd botten
+* flac-0193 [Landskapsvapen] Vilket djur finns i Gotlands landskapsvapen? → En vädur
+* flac-0194 [Landskapsvapen] Vilka föremål korsas i Dalarnas landskapsvapen? → Två dalpilar
+* flac-0195 [Landskapsvapen] Vilket föremål finns i Upplands landskapsvapen? → Ett riksäpple
+* flac-0196 [Landskapsvapen] Vilket djur finns i Ölands landskapsvapen? → En hjort
+* flac-0197 [Landskapsvapen] Vilket djur springer i Västerbottens landskapsvapen? → En ren
 flaa-0242 [Landskoder] Vad står bokstäverna CH för i Schweiz landskod? → Confoederatio Helvetica
 flaa-0244 [Landskoder] Vilket land har ES som nationalitetsbeteckning för motorfordon? → El Salvador
 flaa-0246 [Landskoder] Vilket av dessa länder har landsnummer 7? → Ryssland
 flaa-0249 [Landskoder] Vilket självstyrande område har den nationella toppdomänen .ax? → Åland
 flab-0239 [Landskoder] Från vilket språks namn på Sydafrika kommer landskoden ZA? → Nederländska
+* flad-0163 [Landskoder] Vilket land hade tvåbokstavskoden YU, bland annat på motorfordon? → Jugoslavien
+* flad-0165 [Landskoder] Vilken internationell standard fastställer de landskoder som bland annat används för toppdomäner? → ISO 3166
 flab-0025 [Landsnamn] Vad betyder Bhutans namn på språket dzongkha? → Åskdrakens land
 flab-0247 [Landsnamn] Vad betyder de tecken som utgör Japans namn Nihon eller Nippon? → Solens ursprung
+* flad-0089 [Landsnamn] Vad syftar namnet Honduras på? → Djupa vatten
+* flad-0095 [Landsnamn] Efter vilken flod har Zambia fått sitt namn? → Zambezi
+* flad-0101 [Landsnamn] Vilken färg betyder det semitiska ord som gett Libanon dess namn? → Vit
+* flad-0109 [Landsnamn] Vad betyder Xaymaca, ursprungsbefolkningens namn på Jamaica? → Landet av skog och vatten
+* flad-0115 [Landsnamn] Vad betyder det arabiska ord som gett Komorerna deras namn? → Måne
+* flad-0126 [Landsnamn] Från vilken stads romerska namn, Portus Cale, kommer landsnamnet Portugal? → Porto
 flaa-0044 [Latinamerika] Vad heter Mexikos huvudstad? → Mexico City
 flaa-0050 [Latinamerika] Vad heter Panamas huvudstad? → Panama City
 flab-0066 [Lika flaggor] Vilket västafrikanskt land har en trikolor i orange, vitt och grönt utan symboler? → Elfenbenskusten
@@ -311,6 +553,11 @@ flaa-0020 [Maktens säte] Vad heter Slovakiens huvudstad? → Bratislava
 flaa-0066 [Maktens säte] Vad heter Guyanas huvudstad? → Georgetown
 flaa-0068 [Maktens säte] Vilken stad är huvudort i Franska Guyana? → Cayenne
 flaa-0257 [Maktens säte] Vad heter Spaniens huvudstad? → Madrid
+* flac-0075 [Med andra ord] Vilken delstat kallas The First State, som den första att ratificera USA:s konstitution? → Delaware
+* flac-0079 [Med andra ord] Vilket djur har gett Michigan smeknamnet Wolverine State? → Järv
+* flac-0083 [Med andra ord] Vilken delstat har smeknamnet Yellowhammer State, efter sin delstatsfågel? → Alabama
+* flac-0087 [Med andra ord] Vilket smeknamn har Ohio, enligt den röda rundeln på delstatsflaggan? → The Buckeye State
+* flad-0021 [Medelhavets symboler] Vilken fågel är Maltas nationalfågel? → Blåtrast
 flab-0036 [Mellanöstern] Vilket plagg har inspirerat de två blå banden på Israels flagga? → Bönemanteln tallit
 flab-0103 [Mellanöstern] Vad heter Iraks huvudstad? → Bagdad
 flab-0105 [Mellanöstern] Vilken stad är huvudstad i Förenade arabemiraten? → Abu Dhabi
@@ -323,6 +570,8 @@ flab-0106 [Mellanösterns huvudstäder] Vad heter Qatars huvudstad? → Doha
 flab-0109 [Mellanösterns huvudstäder] Vad heter Jemens huvudstad? → Sanaa
 flab-0111 [Mellanösterns huvudstäder] Vad heter Syriens huvudstad? → Damaskus
 flab-0113 [Mellanösterns huvudstäder] Vad heter Kuwaits huvudstad? → Kuwait
+* flac-0234 [Mexikanska delstater] Vilken stad är huvudort i den mexikanska delstaten Jalisco? → Guadalajara
+* flac-0235 [Mexikanska delstater] Vilken stad är huvudort i den mexikanska delstaten Yucatán? → Mérida
 flaa-0002 [Mikrostater] Vad heter Andorras huvudstad? → Andorra la Vella
 flaa-0011 [Mikrostater] Vad heter Liechtensteins huvudstad? → Vaduz
 flaa-0018 [Mikrostater] Vad heter San Marinos huvudstad? → San Marino
@@ -333,6 +582,11 @@ flaa-0238 [Motton] Vilket lands officiella valspråk är Plus ultra? → Spanien
 flaa-0239 [Motton] Vilket är Europeiska unionens motto? → Förenade i mångfalden
 flaa-0240 [Motton] Vilket motto antog den amerikanska kongressen som USA:s nationella motto 1956? → In God We Trust
 flaa-0241 [Motton] Vad betyder Kanadas latinska motto A Mari Usque Ad Mare? → Från hav till hav
+* flad-0074 [Mottot] Vad betyder Indonesiens nationella motto Bhinneka Tunggal Ika? → Enighet i mångfald
+* flad-0076 [Mottot] Vad betyder Dieu et mon droit, de brittiska monarkernas motto? → Gud och min rätt
+* flad-0078 [Mottot] Vilket latinskt ord, som betyder frihet, är San Marinos motto? → Libertas
+* flad-0086 [Mottot] Vad betyder Seychellernas latinska valspråk Finis coronat opus? → Resultatet kröner verket
+* flad-0244 [Mottot] Vad betyder Québecs franska valspråk Je me souviens? → Jag minns
 flab-0164 [Mynt och sedlar] Vilket land har valutan tögrög? → Mongoliet
 flab-0169 [Mynt och sedlar] Vilket land har valutan taka? → Bangladesh
 flab-0173 [Mynt och sedlar] Vilken valuta används i både Kirgizistan och Uzbekistan, i var sin variant? → Som
@@ -343,6 +597,23 @@ flaa-0188 [Myntets namn] Från vilket ord, ursprungligen namnet på ett silvermy
 flaa-0192 [Myntets namn] Efter vem har Honduras valuta lempira fått sitt namn? → En lencahövding
 flaa-0194 [Myntets namn] Efter vem är Venezuelas valuta bolívar uppkallad? → Simón Bolívar
 sam-0013 [Mänskliga rättigheter] Vad föreställer Amnesty Internationals symbol? → Ett tänt ljus omlindat av taggtråd
+* flac-0020 [Namn på huvudstäder] Efter vem har North Dakotas huvudstad fått sitt namn? → Otto von Bismarck
+* flac-0040 [Namn på huvudstäder] Efter vilken engelsman är North Carolinas huvudstad uppkallad? → Walter Raleigh
+* flad-0091 [Namn på kartan] Vad betyder ordet ghana, som landet Ghana fått sitt namn från? → Krigarkonung
+* flad-0097 [Namn på kartan] Vilka djur har Kamerun fått sitt namn efter? → Räkor
+* flad-0105 [Namn på kartan] Efter vilken romersk provins har Belgien fått sitt namn? → Gallia Belgica
+* flad-0111 [Namn på kartan] Vad betyder namnet Guyana? → Vattnens land
+* flad-0119 [Namn på kartan] Vad betyder latinets australis, som gett Australien dess namn? → Sydlig
+* flad-0129 [Namn på kartan] Vilket folk har Botswana fått sitt namn efter? → Tswanafolket
+* flad-0088 [Namnets ursprung] Vad betyder namnet Puerto Rico? → Rik hamn
+* flad-0094 [Namnets ursprung] Vad var Libu, som gett Libyen dess namn, enligt fornegyptiska texter? → En berbisk stam
+* flad-0100 [Namnets ursprung] Vad betyder grekiskans nesos, som ingår i namnet Indonesien? → Ö
+* flad-0108 [Namnets ursprung] Vad betyder Ayiti, ursprungsbefolkningens namn som Haiti fått sitt namn från? → Landet med höga berg
+* flad-0114 [Namnets ursprung] Vad har Tchad fått sitt namn efter? → Tchadsjön
+* flad-0125 [Namnets ursprung] Vilket medeltida kungarike har gett namn åt Korea? → Koryo
+* flad-0055 [Nationalblommor] Vilken blomma är Kroatiens nationalblomma? → Iris
+* flad-0061 [Nationalblommor] Vilken växt är Skottlands nationalblomma? → Tistel
+* flad-0065 [Nationalblommor] Vilken blomma är Malaysias nationalblomma? → Hibiskus
 flaa-0199 [Nationaldagar] Vilket datum firar USA sin självständighetsdag? → 4 juli
 flaa-0202 [Nationaldagar] Vilket datum firar Schweiz sin nationaldag? → 1 augusti
 flaa-0205 [Nationaldagar] Vems död år 1580 minns Portugal på nationaldagen den 10 juni? → Luís de Camões
@@ -351,6 +622,40 @@ flab-0225 [Nationaldagar] Vilket datum firas Folkrepubliken Kinas nationaldag? �
 flab-0227 [Nationaldagar] Vilket fördrags undertecknande 1840 firas på Nya Zeelands nationaldag den 6 februari? → Waitangifördraget
 flab-0229 [Nationaldagar] Vilket datum blev Singapore suveränt 1965, i dag landets nationaldag? → 9 augusti
 flab-0231 [Nationaldagar] Vilken dag firas Japans nationaldag, dagen för nationens grundande? → 11 februari
+* flad-0228 [Nationaldanser] Vilken dans är Chiles nationaldans? → Cueca
+* flad-0229 [Nationaldanser] Vilken dans betraktas som Spaniens nationaldans? → Pasodoble
+* flad-0035 [Nationaldjur] Vilket getliknande hovdjur är Bhutans nationaldjur? → Takin
+* flad-0036 [Nationaldjur] Vilket vildget är Pakistans nationaldjur? → Skruvhornsget
+* flad-0037 [Nationaldjur] Vilken antilop är Sydafrikas nationaldjur och finns på guldmyntet Krugerrand? → Springbock
+* flad-0038 [Nationaldjur] Vilket kattdjur är Indiens nationaldjur? → Tiger
+* flad-0226 [Nationaldrycker] Vilken druvbaserad spritdryck ses som en nationaldryck i Peru? → Pisco
+* flad-0227 [Nationaldrycker] Vilken teliknande dryck är Argentinas nationaldryck? → Mate
+* flad-0230 [Nationaldräkter] I vilka två länder används den vita, veckade kjolen fustanella som nationaldräkt? → Albanien och Grekland
+* flad-0231 [Nationaldräkter] Vilken huvudbonad är en del av Vietnams nationaldräkt? → Rishatt
+* flad-0054 [Nationalfärger] Vilken färg användes länge som Storbritanniens nationalfärg inom bilsporten? → Grön
+* flad-0001 [Nationalfåglar] Vilken fågel har varit Estlands nationalfågel sedan 1960? → Ladusvala
+* flad-0005 [Nationalfåglar] Vilken fågel räknas som Japans nationalfågel? → Grön fasan
+* flad-0014 [Nationalfåglar] Vilken fågel är Kubas nationalfågel? → Kubatrogon
+* flad-0033 [Nationalfåglar] Vilken fågel räknas som Sydkoreas nationalfågel? → Skata
+* flad-0246 [Nationalfåglar] Vilken trana är Sydafrikas nationalfågel? → Paradistrana
+* flad-0222 [Nationalinstrument] Vilket stränginstrument har blivit ett nationalinstrument i Ryssland? → Balalajka
+* flad-0223 [Nationalinstrument] Vilket instrument anses vara Gambias nationalinstrument? → Kora
+* flad-0224 [Nationalinstrument] Vilket slagverksinstrument är Guatemalas nationalinstrument? → Marimba
+* flad-0225 [Nationalinstrument] Vilket stränginstrument räknas som nationalinstrument i Afghanistan? → Rabab
+* flad-0237 [Nationalraser] Vilken hundras utnämndes 1979 officiellt till Finlands nationalras? → Finsk spets
+* flad-0238 [Nationalraser] Vilken hundras är Maltas nationalras? → Faraohund
+* flad-0239 [Nationalraser] Vilken hundras utnämnde Otto von Bismarck till Tysklands nationalras? → Grand danois
+* flad-0212 [Nationalrätter] Vilken risrätt valdes 2014 till Indonesiens officiella nationalrätt? → Tumpeng
+* flad-0214 [Nationalrätter] Vilken bönrätt anses vara Nordmakedoniens nationalrätt? → Tavče gravče
+* flad-0218 [Nationalrätter] Vilken rätt räknas som nationalrätt i Tunisien, Marocko, Algeriet och Libyen? → Couscous
+* flad-0220 [Nationalrätter] Vilken rätt av majsgröt räknas som Rumäniens nationalrätt? → Mamaliga
+* flad-0247 [Nationalrätter] Vilken fisk, som främst serveras till jul, är Tjeckiens nationalfisk? → Karp
+* flad-0196 [Nationalsporter] Vilken sport blev 1972 Bangladeshs officiella nationalsport? → Kabaddi
+* flad-0199 [Nationalsporter] Vilka två sporter blev 1994 Kanadas officiella nationalsporter, för sommar respektive vinter? → Lacrosse och ishockey
+* flad-0203 [Nationalsporter] Vilken sport är Bhutans nationalsport? → Bågskytte
+* flad-0206 [Nationalsporter] Vilken sport är Japans nationalsport? → Sumo
+* flad-0209 [Nationalsporter] Vilket biljardliknande spel räknas som nationalsport i Estland och Lettland? → Novuss
+* flad-0245 [Nationalsporter] Vilken racketsport räknas som Kinas nationalsport? → Bordtennis
 flaa-0224 [Nationalsymboler] Vad heter kvinnofiguren som symboliserar den franska republiken? → Marianne
 flaa-0225 [Nationalsymboler] Vilken figur, klädd i stjärnbanerets färger, personifierar USA:s statsmakt? → Onkel Sam
 flaa-0226 [Nationalsymboler] Vilken figur är en manlig nationspersonifikation för England och Storbritannien? → John Bull
@@ -360,6 +665,11 @@ flaa-0233 [Nationalsymboler] Vilken grönsak är en heraldisk symbol för Wales?
 flab-0212 [Nationalsymboler] Vilka fåglar är Nya Zeelands nationalfåglar? → Kivier
 flab-0213 [Nationalsymboler] Vad har statyn Merlion i Singapore för kropp, förutom ett lejonhuvud? → En fiskkropp
 flab-0214 [Nationalsymboler] Var hittades de täljstensskulpturer som Zimbabwefågeln, landets nationalsymbol, kommer ifrån? → I ruinstaden Stora Zimbabwe
+* flad-0042 [Nationalsymboler] Vilket berg är Armeniens nationalsymbol och finns avbildat i riksvapnet? → Ararat
+* flad-0044 [Nationalsymboler] Vilken gyllene stupa i Vientiane räknas som Laos nationalsymbol? → Pha That Luang
+* flad-0046 [Nationalsymboler] Vilka vattentorn, ritade av svensken Sune Lindström, har blivit något av en nationalsymbol för Kuwait? → Kuwait Towers
+* flad-0048 [Nationalsymboler] Vilken medeltida hjältes hjälm är en viktig nationalsymbol i Albanien? → Skanderbeg
+* flad-0050 [Nationalsymboler] Vilken borg i Thüringen blev under 1800-talet en känd tysk nationalsymbol? → Wartburg
 flaa-0215 [Nationalsånger] Efter vilken stads frivilliga soldater har Frankrikes nationalsång fått sitt namn? → Marseille
 flaa-0217 [Nationalsånger] Vilket europeiskt lands nationalsång, Marcha Real, saknar sångtext? → Spanien
 flaa-0219 [Nationalsånger] Vilket lands nationalsång har samma melodi som den brittiska God Save the King? → Liechtenstein
@@ -371,6 +681,7 @@ flab-0219 [Nationalsånger] Vilken hymn av Enoch Sontonga är Tanzanias national
 flab-0221 [Nationalsånger] På vilket språk skrevs texten till Filippinernas nationalsång Lupang Hinirang ursprungligen? → Spanska
 flab-0223 [Nationalsånger] Vad heter Indonesiens nationalsång? → Indonesia Raya
 flab-0248 [Nationalsånger] Vad heter Folkrepubliken Kinas nationalsång? → De frivilligas marsch
+* flad-0068 [Nationalträd] Vilket fikonträd är Indiens nationalträd? → Banjan
 flab-0049 [Nordafrika] Vad finns mitt på Marockos röda flagga? → Ett grönt pentagram
 flab-0050 [Nordafrika] Vilka två färger delar Algeriets flagga på mitten? → Grönt och vitt
 flab-0051 [Nordafrika] Vilket nordafrikanskt land har en röd flagga med en vit cirkel kring en halvmåne och en stjärna? → Tunisien
@@ -393,13 +704,34 @@ flaa-0211 [Nordiska högtidsdagar] Vilket datum är Islands nationaldag? → 17 
 flaa-0212 [Nordiska högtidsdagar] Vilket datum firas samernas nationaldag? → 6 februari
 flaa-0213 [Nordiska högtidsdagar] Vilken helgonkung firas på Färöarnas nationaldag Ólavsøka? → Olav den helige
 flaa-0214 [Nordiska högtidsdagar] Vad firar danskarna på grundlovsdagen den 5 juni? → Landets första grundlag från 1849
+* flad-0149 [Nordiska koder] Vilket område har fått toppdomänen .sj, som i praktiken inte används? → Svalbard och Jan Mayen
+* flad-0103 [Nordiska namn] Vad betyder Norges fornnordiska namn Norðrvegr? → Vägen mot norr
+* flad-0104 [Nordiska namn] Vad betecknar efterleden mark i namnet Danmark? → Gränsområde
+* flad-0142 [Nordiska namn] Vad heter Åland på finska? → Ahvenanmaa
+* flad-0216 [Nordiska rätter] Vilken rätt valdes 2014 till Danmarks nationalrätt? → Stekt fläsk med potatis och persiljesås
+* flad-0202 [Nordiska sporter] Vilken sport brukar räknas som Finlands nationalsport? → Boboll
+* flad-0004 [Nordiska symboler] Vilken rovfågel är Islands nationalfågel? → Jaktfalk
+* flad-0051 [Nordiska symboler] Vilken havsklippa används ofta som en nationalsymbol för Färöarna? → Beinisvørð
+* flad-0240 [Nordiska symboler] Vilken äppelsort utsågs 2005 till Danmarks officiella nationalfrukt? → Gravensteiner
+* flad-0195 [Nordiska valutor] Hur många gamla kronor motsvarade en ny isländsk krona vid valutareformen 1981? → 100
+* flad-0121 [Nya namn] Vilken kung meddelade 2018 att Swaziland skulle heta Eswatini? → Mswati III
+* flad-0122 [Nya namn] Med vilket land löste Nordmakedonien 2019 en lång tvist om landets namn? → Grekland
 flab-0069 [Oceaniens flaggor] Vilken färg har stjärnorna på Nya Zeelands flagga? → Röda med vita kanter
 flab-0073 [Oceaniens flaggor] Vad symboliserar den gula randen på Naurus flagga? → Ekvatorn
 flab-0075 [Oceaniens flaggor] Vad finns i den vita kantonen på Tongas röda flagga? → Ett rött kors
-flab-0118 [Ortnamn] Vad betyder namnet Khartoum på arabiska? → Elefantsnabel
+* flad-0070 [Ord att leva efter] Vilket lands valspråk är Je maintiendrai, ungefär ”jag skall stå fast”? → Nederländerna
+* flad-0073 [Ord att leva efter] Vilken önation i Stilla havet har valspråket God's Will First? → Nauru
+* flad-0081 [Ord att leva efter] Vilket karibiskt land har valspråket ”Enighet ger styrka” i sitt riksvapen, under ett palmträd? → Haiti
+* flad-0085 [Ord att leva efter] Vilket östafrikanskt land har valspråket For God and My Country? → Uganda
+flab-0118 [Ortnamn] Vad betyder namnet på Sudans huvudstad på arabiska? → Elefantsnabel
 flab-0130 [Ortnamn] Vilken huvudstads namn är franska och betyder fristad? → Libreville
-flab-0250 [Ortnamn] Vad betyder stadsnamnet Addis Abeba? → Ny blomma
+flab-0250 [Ortnamn] Vad betyder namnet på Etiopiens huvudstad? → Ny blomma
 flab-0048 [Panafrikanska färger] Vilket lands flaggfärger grönt, gult och rött blev förebild för de panafrikanska färgerna? → Etiopien
+* flad-0185 [Pengar förr] Vilken valuta användes i Tyskland från 1924 till 1948? → Riksmark
+* flad-0187 [Pengar förr] Vilken valuta användes i Finland innan finska marken tog över på 1860-talet? → Rysk rubel
+* flad-0189 [Pengar förr] Vilken valuta använde El Salvador innan landet gick över till amerikansk dollar 2001? → Colón
+* flad-0191 [Pengar förr] I samband med vilken historisk omvälvning infördes Japans nuvarande valuta officiellt 1871? → Meijirestaurationen
+* flad-0194 [Pengar förr] Vilken valuta använde Nigeria fram till 1973? → Nigerianskt pund
 flab-0166 [Pengar i världen] Vad heter Malaysias valuta? → Ringgit
 flab-0171 [Pengar i världen] Vad heter Afghanistans valuta? → Afghani
 flab-0176 [Pengar i världen] Vad heter Israels valuta? → Shekel
@@ -408,23 +740,56 @@ flab-0196 [Pengar i världen] Vilken valuta används i Nya Zeeland? → Dollar
 geo-0239 [Pengar i världen] Vad heter Indiens valuta? → Rupie
 geo-0240 [Pengar i världen] Vad heter Sydafrikas valuta? → Rand
 geo-0242 [Pengar i världen] Vad heter Thailands valuta? → Baht
+* flac-0107 [Planerade huvudstäder] Vilken arkitekt vann tillsammans med sin fru tävlingen om stadsplanen för Canberra? → Walter Burley Griffin
 flaa-0162 [Plånboken] Vilken valuta ersatte den ungerska pengőn 1946? → Forint
 flaa-0169 [Plånboken] Vad heter Ukrainas valuta? → Hryvnia
 flaa-0171 [Plånboken] Vad heter Albaniens valuta? → Lek
 flaa-0173 [Plånboken] Vad heter Belarus valuta? → Rubel
 flaa-0195 [Plånboken] Vad heter Perus valuta? → Sol
+* flac-0176 [Provinsernas städer] Vilken stad är huvudstad i den indiska delstaten Tamil Nadu? → Chennai
+* flac-0180 [Provinsernas städer] Vilken stad är huvudstad i den kinesiska provinsen Guangdong? → Guangzhou
+* flac-0184 [Provinsernas städer] Vilken stad är huvudstad i Brasiliens sydligaste delstat Rio Grande do Sul? → Porto Alegre
+* flac-0188 [Provinsernas städer] Vilken stad är huvudort i den italienska regionen Kampanien? → Neapel
+* flac-0101 [Provinsflaggor] Vilket inuitiskt stenmonument finns i rött mitt på Nunavuts flagga? → En inuksuk
+* flad-0146 [Punkt och land] Vad står den kyrilliska toppdomänen .рф för? → Ryska federationen
+* flad-0148 [Punkt och land] Vilket land har toppdomänen .me? → Montenegro
+* flad-0151 [Punkt och land] Vilket område har toppdomänen .mo? → Macao
+* flad-0153 [Punkt och land] Vilket lands toppdomän är .nl, en av världens största nationella toppdomäner? → Nederländerna
 flaa-0004 [På Balkan] Vad heter Bosnien och Hercegovinas huvudstad? → Sarajevo
 flaa-0005 [På Balkan] Vad heter Bulgariens huvudstad? → Sofia
 flaa-0006 [På Balkan] Vad heter Kroatiens huvudstad? → Zagreb
 flaa-0014 [På Balkan] Vad heter Montenegros huvudstad? → Podgorica
 flaa-0015 [På Balkan] Vad heter Nordmakedoniens huvudstad? → Skopje
 flaa-0019 [På Balkan] Vad heter Serbiens huvudstad? → Belgrad
+* flad-0155 [På bilens skylt] Vilket land har bokstaven D som nationalitetsbeteckning för motorfordon? → Tyskland
+* flad-0157 [På bilens skylt] Vilket land har bokstaven E som nationalitetsbeteckning för motorfordon? → Spanien
+* flad-0159 [På bilens skylt] Vilket land har bokstaven C som nationalitetsbeteckning för motorfordon? → Kuba
+* flad-0161 [På bilens skylt] Vilket land har bokstaven I som nationalitetsbeteckning för motorfordon? → Italien
+* flad-0075 [På devisbandet] Vad betyder Deo juvante, mottot under Monacos riksvapen? → Med Guds hjälp
+* flad-0077 [På devisbandet] Vad betyder Andorras latinska valspråk Virtus unita fortior? → Förenade är vi starka
+* flad-0082 [På devisbandet] Vilket valspråk står på kanten av de tyska 2-euromynten? → Einigkeit und Recht und Freiheit
+* flad-0242 [På devisbandet] Vilken ös valspråk betyder ”varthelst du kastar det, kommer det att stå”? → Isle of Man
+* flad-0249 [På devisbandet] Vad betyder Kongo-Kinshasas franska valspråk Justice, Paix, Travail? → Rättvisa, fred, arbete
+* flad-0131 [På eget språk] Vilket land heter Hrvatska på det egna språket? → Kroatien
+* flad-0134 [På eget språk] Vilket land heter Eesti på det egna språket? → Estland
+* flad-0137 [På eget språk] Vilket land heter Slovensko på det egna språket? → Slovakien
+* flad-0140 [På eget språk] Vad heter Grönland på grönländska? → Kalaallit Nunaat
+* flad-0144 [På eget språk] Vilket land heter Österreich på det egna språket? → Österrike
 flaa-0110 [På flaggstången] Vilka föremål, förknippade med en apostel, finns på Vatikanstatens flagga? → Petrus nycklar
 flaa-0113 [På flaggstången] Vilken geometrisk figur i gult finns på Bosnien och Hercegovinas flagga? → Triangel
 flaa-0120 [På flaggstången] Vad föreställer triskelen på Isle of Mans flagga? → Tre böjda ben
 flaa-0139 [På flaggstången] Vilket slags kors finns i gult på Jamaicas flagga? → Andreaskors
 flaa-0143 [På flaggstången] Vad representerar triangeln på Saint Lucias flagga? → Två bergstoppar
 flaa-0157 [På flaggstången] Vad finns mitt på Surinams flagga? → En gul stjärna
+* flac-0050 [På flaggstången] Vilken metall symboliserar stjärnan på Arizonas flagga? → Koppar
+* flac-0055 [På flaggstången] Vilket djur syns som en vit siluett på Wyomings flagga? → Bison
+* flac-0060 [På flaggstången] Vad symboliserar den åttauddiga stjärnan på Minnesotas flagga? → Polstjärnan
+* flac-0065 [På flaggstången] Vilket djur vilar under en gran i Maines vapen på delstatsflaggan? → Älg
+* flac-0212 [På flaggstången] Vilken fågel finns på Western Australias delstatsflagga? → En svart svan
+* flad-0213 [På landets tallrik] Vilken rätt är Sri Lankas nationalrätt? → Ris och curry
+* flad-0215 [På landets tallrik] Vilken rätt erkändes 2018 som Isle of Mans nationalrätt? → Queenies
+* flad-0219 [På landets tallrik] Vilken soppa är Liberias nationalrätt och serveras vid större högtider? → Getsoppa
+* flad-0221 [På landets tallrik] Vilken buljongbaserad rätt med kyckling eller fisk räknas som en av Belgiens nationalrätter? → Waterzooi
 flab-0240 [På nätet] Vilket land har internetadresser som slutar på .jp? → Japan
 flab-0241 [På nätet] Vilket lands nationella toppdomän är .cn? → Kina
 flab-0242 [På nätet] Vilket land använder toppdomänen .au? → Australien
@@ -432,27 +797,105 @@ flab-0243 [På nätet] Vilken stat har fått toppdomänen .in? → Indien
 flab-0244 [På nätet] Vilket land hör toppdomänen .kr till? → Sydkorea
 geo-0028 [Regeringsstäder] Vilken stad är Schweiz förbundsstad och säte för regeringen? → Bern
 geo-0117 [Regeringsstäder] I vilken nederländsk stad har parlamentet sitt säte? → Haag
+* flac-0201 [Regionala flaggor] Vilka små heraldiska figurer finns i kantonen på Bretagnes svartvita flagga? → Hermeliner
+* flac-0203 [Regionala flaggor] Vad heter Baskiens flagga? → Ikurriña
+* flac-0205 [Regionala flaggor] Vilken blomma finns på Hongkongs röda flagga? → Bauhinia
+* flac-0207 [Regionala flaggor] Vad finns mitt på den kurdiska trikoloren i rött, vitt och grönt? → En gul sol
+* flac-0218 [Regionala flaggor] Vad kallas Sardiniens flagga med ett rött kors och ett huvud i varje fält? → De fyra morerna
+* flac-0220 [Regionala flaggor] Vilket djur har gett Flanderns flagga namnet Vlaamse Leeuw? → Lejonet
+* flac-0178 [Regionernas säten] Vilken stad är huvudstad i den kinesiska regionen Xinjiang? → Ürümqi
+* flac-0182 [Regionernas säten] Vilken stad är huvudstad i den brasilianska delstaten Amazonas? → Manaus
+* flac-0186 [Regionernas säten] Vilken stad är huvudstad i Normandie? → Rouen
+* flac-0190 [Regionernas säten] Vilken stad är huvudstad i den självstyrande regionen Kurdistan i norra Irak? → Erbil
+* flac-0200 [Regionflaggor] Vilken färg har korset i Bornholms röda regionflagga? → Grönt
+* flac-0202 [Regionflaggor] Hur ser Kataloniens flagga Senyera ut? → Fyra röda ränder på gul botten
+* flac-0204 [Regionflaggor] Vems huvud sitter i mitten av triskelen på Siciliens flagga? → Medusas
+* flac-0206 [Regionflaggor] Vilken blomma finns på Macaos flagga under fem stjärnor? → En lotusblomma
+* flac-0217 [Regionflaggor] Hur ser Cornwalls flagga, Sankt Pirans flagga, ut? → Vitt kors på svart botten
+* flac-0219 [Regionflaggor] Vad bär morhuvudet på Korsikas flagga ovanför ögonen? → En vit bandana
+* flac-0175 [Regionhuvudstäder] Vilken stad är huvudstad för både Punjab och Haryana i Indien? → Chandigarh
+* flac-0179 [Regionhuvudstäder] Vilken stad är huvudstad i den kinesiska provinsen Sichuan? → Chengdu
+* flac-0183 [Regionhuvudstäder] Vilken stad är huvudstad i den brasilianska delstaten Minas Gerais? → Belo Horizonte
+* flac-0187 [Regionhuvudstäder] Vilken stad är huvudstad i den italienska regionen Lombardiet? → Milano
+* flac-0191 [Regionhuvudstäder] Vad heter huvudorten på Svalbard? → Longyearbyen
 flab-0204 [Riksvapen] Vilka två djur håller Australiens riksvapen? → Emu och känguru
 flab-0206 [Riksvapen] Vilken mytisk fågel finns på både Indonesiens och Thailands riksvapen? → Garuda
 flab-0208 [Riksvapen] Vilken byggnad avbildas på Folkrepubliken Kinas riksvapen? → Himmelska fridens port
 flab-0210 [Riksvapen] Vilken utdöd fågel är en av sköldhållarna i Mauritius riksvapen? → Dodo
+* flad-0169 [Ring utomlands] Vilket land har landsnummer 34? → Spanien
+* flad-0170 [Ring utomlands] Vilket land har landsnummer 31? → Nederländerna
+* flad-0171 [Ring utomlands] Vilket land har landsnummer 20? → Egypten
+* flad-0172 [Ring utomlands] Vilket land har landsnummer 30? → Grekland
+* flad-0173 [Ring utomlands] Vilket land har landsnummer 40? → Rumänien
+* flad-0174 [Ring utomlands] Vilka två länder fortsatte använda Tjeckoslovakiens landsnummer +42 fram till 1997? → Tjeckien och Slovakien
+* flac-0174 [Rosa staden] I vilken färg lät maharadjan Ram Singh II måla Jaipurs gamla stadskärna år 1876? → Rosa
+* flad-0008 [Rovfåglar] Vilken stor rovfågel är Panamas nationalfågel och finns på statsvapnet? → Harpyja
+* flad-0012 [Rovfåglar] Vilken stor rovfågel är Filippinernas nationalfågel? → Apörn
+* flad-0016 [Rovfåglar] Vilken örn är nationalfågel i både Namibia och Zimbabwe? → Skrikfiskörn
+* flad-0018 [Rovfåglar] Vilken örn är nationalfågel i både Albanien och Mexiko? → Kungsörn
+* flad-0020 [Rovfåglar] Vilken rovfågel är Indonesiens nationalfågel? → Javaörn
+* flac-0177 [Runt jorden] Vilken stad är huvudstad i den ryska delrepubliken Tatarstan? → Kazan
+* flac-0181 [Runt jorden] Vilken stad är huvudort på den japanska ön Hokkaido? → Sapporo
+* flac-0185 [Runt jorden] Vilken stad är i dag huvudort i den franska regionen Bretagne? → Rennes
+* flac-0189 [Runt jorden] Vilken stad är huvudort på Azorerna? → Ponta Delgada
 flab-0012 [Ränder och fält] Hur många röda och vita ränder har Malaysias flagga? → 14
 flab-0060 [Ränder och fält] Hur många röda och vita ränder har Liberias flagga? → Elva
 flab-0062 [Ränder och fält] Hur många vågräta färgfält har Mauritius flagga? → Fyra
+* flac-0126 [Schweiziska kantoner] Vilken stad är huvudstad i kantonen Ticino? → Bellinzona
+* flac-0127 [Schweiziska kantoner] Vilken stad är huvudort i kantonen Vaud? → Lausanne
+* flac-0128 [Schweiziska kantoner] Vilken kanton var enligt legenden Wilhelm Tells hembygd? → Uri
+* flac-0129 [Schweiziska kantoner] Vilken kanton har gett hela Schweiz dess namn? → Schwyz
+* flac-0131 [Schweiziska kantoner] Från vilken kanton bröts Jura ut för att bli en egen kanton 1979? → Bern
+* flac-0132 [Schweiziska kantoner] Vilken kanton blev 1990 den sista i Schweiz att införa kvinnlig rösträtt? → Appenzell Innerrhoden
+* flac-0163 [Smeknamn] Vilken huvudstad kallas bland annat Eken och Mälardrottningen? → Stockholm
+* flac-0166 [Smeknamn] Vilken huvudstad fick mellan världskrigen epitetet Lilla Paris? → Bukarest
+* flac-0169 [Smeknamn] Vilken huvudstad kallas ibland The Smoke, troligen efter sin berömda dimma? → London
+* flac-0172 [Smeknamn] Vilken huvudstad fick smeknamnet Centralasiens Paris och lockade turister före 1978? → Kabul
+* flac-0073 [Smeknamn i USA] Vilken delstat har smeknamnet Garden State? → New Jersey
+* flac-0077 [Smeknamn i USA] Vilken delstat kallas ofta Big Sky Country? → Montana
+* flac-0081 [Smeknamn i USA] Vilken delstat kallas Quaker State efter de kväkare som slog sig ned där? → Pennsylvania
+* flac-0085 [Smeknamn i USA] Vilken delstat har smeknamnet Granite State? → New Hampshire
 flaa-0168 [Småmynt] Vad heter hundradelen av en rysk rubel? → Kopek
 flaa-0147 [Solen på flaggan] Vad kallas solsymbolen på Argentinas och Uruguays flaggor? → Majsolen
+* flac-0070 [Stadsflaggor] Vad finns mellan de två blå ränderna på Chicagos vita stadsflagga? → Fyra röda stjärnor
+* flac-0071 [Stadsflaggor] Vilka odlingar står de gröna, gyllene och röda fälten för på Los Angeles flagga? → Oliver, apelsiner och vin
+* flac-0208 [Stadsflaggor] Vad korsas mitt på Sankt Petersburgs röda stadsflagga, tillsammans med en spira? → Två ankare
+* flac-0209 [Stadsflaggor] Vad föreställer den åttaliknande figuren mellan NO och DO i Sevillas stadssymbol? → En garndocka
+* flac-0215 [Stadsflaggor] Vilka symboler finns på Amsterdams stadsflagga? → Tre andreaskors
+* flac-0216 [Stadsflaggor] Vems släktvapen ligger till grund för flaggan med tre stjärnor och två ränder i Washington, D.C.? → Familjen Washingtons
+* flac-0250 [Stadsstater] Vilka tre tyska städer är också egna förbundsländer? → Berlin, Hamburg och Bremen
+* flac-0122 [Stadsvapen] Vilket djur finns i Berlins stadsvapen? → Björn
+* flac-0198 [Stadsvapen] Vilket djur finns i Göteborgs stadsvapen? → Lejon
+* flac-0199 [Stadsvapen] Vad finns i Malmös stadsvapen? → Ett rött griphuvud
+* flac-0240 [Stadsvapen] Vilket djur har funnits på den schweiziska förbundsstaden Berns sigill sedan 1224? → Björnen
+* flac-0008 [Statens säte] Vilken stad är huvudstad i Massachusetts? → Boston
+* flac-0018 [Statens säte] Vilken stad är huvudstad i Vermont? → Montpelier
+* flac-0028 [Statens säte] Vilken stad är huvudstad i Wisconsin? → Madison
+* flac-0037 [Statens säte] Vilken stad är huvudstad i Arkansas? → Little Rock
+* flac-0047 [Statens säte] Vilken stad är huvudstad i West Virginia? → Charleston
 flaa-0130 [Stjärnor och ränder] Hur många stjärnor fick USA:s flagga när den antogs i sin nuvarande form 1960? → 50
 flaa-0131 [Stjärnor och ränder] Vilket smeknamn på USA:s flagga gav även namn åt landets nationalsång? → The Star-Spangled Banner
 flaa-0148 [Stjärnor och ränder] Hur många vågräta ränder har Uruguays flagga? → Nio
 flaa-0152 [Stjärnor och ränder] Hur många stjärnor finns i bågen på Venezuelas flagga? → Åtta
+* flac-0051 [Stjärnor och ränder] Vilken bokstav dominerar Colorados flagga? → C
+* flac-0056 [Stjärnor och ränder] Vilket djur pryder baksidan av Oregons flagga? → En bäver
+* flac-0061 [Stjärnor och ränder] Vad kallas Utahs flagga från 2024? → The Beehive Flag
+* flac-0067 [Stjärnor och ränder] Vilket ord står under ankaret på Rhode Islands flagga? → Hope
+* flac-0213 [Stjärnor och ränder] Vilket djur finns på Tasmaniens delstatsflagga? → Ett rött lejon
 flab-0003 [Stjärnor på duken] Vad står de fem uddarna i stjärnan på Vietnams flagga för? → Fem samhällsklasser
 flab-0014 [Stjärnor på duken] Hur många vita stjärnor finns bredvid halvmånen på Singapores flagga? → Fem
 flab-0046 [Stjärnor på duken] Vilken färg har stjärnan mitt på Ghanas flagga? → Svart
 flab-0054 [Stjärnor på duken] Vilket land har en ljusblå flagga med en vit femuddig stjärna i mitten? → Somalia
 flab-0064 [Stjärnor på duken] Vilken färg har stjärnan i mitten av Senegals flagga? → Grön
+* flad-0243 [Städers valspråk] Vilken stad har valspråket Fluctuat nec mergitur, ”kränger men sjunker ej”? → Paris
 flaa-0247 [Svenska koder] Vilket landsnummer har Sverige? → 46
+* flad-0164 [Svenska koder] Vilka två bokstäver används som nationalitetsbeteckning på svenskregistrerade flygplan? → SE
 flaa-0228 [Svenska symboler] Vad heter Sveriges kvinnliga nationspersonifikation, ofta avbildad med lejon? → Moder Svea
 flaa-0236 [Svenska symboler] Vilket motiv representerar Sverige i det svenska riksvapnet? → Tre kronor
+* flad-0030 [Svenska symboler] Vilken fågel kom på andra plats när Sverige röstade fram nationalfågel 2015? → Skata
+* flad-0053 [Svenska symboler] Vilken sorts hus blev något av en nationalsymbol för Sverige i början av 1900-talet? → Röd stuga med vita knutar
+* flad-0235 [Svenska symboler] Vilken fjäril utsågs 2022 till Sveriges nationalfjäril? → Citronfjäril
+* flad-0250 [Svenska symboler] Vilket djur räknas som Sveriges nationaldjur? → Älg
 flab-0147 [Sydafrikas huvudstäder] Vilken stad är Sydafrikas administrativa huvudstad och säte för regeringen? → Pretoria
 flab-0148 [Sydafrikas huvudstäder] I vilken sydafrikansk stad har parlamentet sitt säte? → Kapstaden
 flab-0149 [Sydafrikas huvudstäder] I vilken av Sydafrikas tre huvudstäder ligger de juridiska institutionerna? → Bloemfontein
@@ -461,8 +904,18 @@ flaa-0059 [Sydamerika] Vad heter Ecuadors huvudstad? → Quito
 flaa-0063 [Sydamerika] Vad heter Chiles huvudstad? → Santiago
 flaa-0065 [Sydamerika] Vad heter Uruguays huvudstad? → Montevideo
 geo-0119 [Sydamerika] Vad heter Paraguays huvudstad? → Asunción
+* flad-0043 [Symbol för landet] Vilken typ av kors har Litauen, Slovakien och Ungern som nationalsymbol? → Patriarkalkors
+* flad-0045 [Symbol för landet] Vilket slottstorn i Tallinn, där flaggan hissas dagligen, är en av Estlands nationalsymboler? → Långe Hermann
+* flad-0047 [Symbol för landet] Vilket långt träblåsinstrument är en nationalsymbol i Schweiz och Österrike? → Alphorn
+* flad-0049 [Symbol för landet] Vilket djur är en traditionell nationalsymbol för Thailand och fanns på landets flagga från 1855? → Vit elefant
 flab-0246 [Symboler på flaggor] Vilken religion symboliseras traditionellt av halvmånen och stjärnan på till exempel Pakistans flagga? → Islam
 flab-0258 [Symboler på flaggor] Vilken religion är davidsstjärnan på Israels flagga en symbol för? → Judendomen
+* flad-0092 [Så fick landet namn] Vem myntade namnet Nigeria i slutet av 1800-talet? → Flora Shaw
+* flad-0098 [Så fick landet namn] Vad betyder vanua, förleden i namnet Vanuatu, i flera austronesiska språk? → Land
+* flad-0106 [Så fick landet namn] Under vilket äldre namn nämns Österrike i ett dokument från år 996? → Ostarrichi
+* flad-0112 [Så fick landet namn] Från vilket mäktigt östafrikanskt kungarike kommer namnet Uganda? → Buganda
+* flad-0123 [Så fick landet namn] Vad betyder namnet Bangladesh bokstavligen? → Bengalens land
+* flad-0130 [Så fick landet namn] Vad betyder det forngermanska ord som Deutschland, Tysklands eget namn, härstammar från? → Av folket
 flab-0068 [Söderhavets flaggor] Hur många uddar har den stora ensamma stjärnan under unionsflaggan på Australiens flagga? → Sju
 flab-0072 [Söderhavets flaggor] Hur många gula stjärnor finns på Tuvalus flagga? → Nio
 flab-0074 [Söderhavets flaggor] Vad föreställer den gula skivan på Palaus ljusblå flagga? → Fullmånen
@@ -482,6 +935,25 @@ flab-0234 [Toppdomäner] Vilket land har .eg som nationell toppdomän? → Egypt
 flab-0236 [Toppdomäner] Vilket land har den nationella toppdomänen .ly? → Libyen
 flab-0237 [Toppdomäner] Vilket land har toppdomänen .fm, som blivit populär bland radiostationer? → Mikronesiska federationen
 flab-0238 [Toppdomäner] Vilket område är toppdomänen .io, populär bland teknikföretag, formellt tilldelad? → Brittiska territoriet i Indiska oceanen
+* flad-0145 [Toppdomäner] Vilken toppdomän hade Tjeckoslovakien innan landet delades 1993? → .cs
+* flad-0147 [Toppdomäner] Vilket brittiskt ö-territorium i Karibien äger toppdomänen .ai, som blivit populär under 2020-talet? → Anguilla
+* flad-0150 [Toppdomäner] Vilket land har toppdomänen .ge? → Georgien
+* flad-0152 [Toppdomäner] Vilket land har toppdomänen .am? → Armenien
+* flad-0154 [Toppdomäner] Vilket land har toppdomänen .tr? → Turkiet
+* flac-0027 [Tvillingstäder] Vad kallas området som Minneapolis och Saint Paul bildar tillsammans? → Twin Cities
+* flad-0052 [Typiskt svenskt] Vilket föremål blev en internationellt känd svensk symbol när en jättelik variant ställdes vid Sveriges paviljong i New York 1939? → Dalahäst
+* flad-0217 [Typiskt svenskt] Vilken rätt korades inofficiellt till Sveriges nationalrätt i radioprogrammet Morgonpasset i P3 2017? → Sill och potatis
+* flad-0236 [Typiskt svenskt] Vilken hundras räknas som Sveriges nationalras? → Hamiltonstövare
+* flac-0110 [Tyska förbundsländer] Vilken stad är huvudstad i Baden-Württemberg? → Stuttgart
+* flac-0113 [Tyska förbundsländer] Vilken stad är huvudstad i Niedersachsen? → Hannover
+* flac-0116 [Tyska förbundsländer] Vilken stad är huvudstad i Mecklenburg-Vorpommern? → Schwerin
+* flac-0119 [Tyska förbundsländer] Vilken stad är huvudstad i Thüringen? → Erfurt
+* flac-0249 [Tyska förbundsländer] Vilket förbundsland omger helt Tysklands huvudstad Berlin? → Brandenburg
+* flac-0003 [USA runt] Vilken stad är huvudstad i delstaten Washington? → Olympia
+* flac-0015 [USA runt] Vilken stad är huvudstad i Oregon? → Salem
+* flac-0024 [USA runt] Vilken stad är huvudstad i Maryland? → Annapolis
+* flac-0034 [USA runt] Vilken stad är huvudstad i Wyoming? → Cheyenne
+* flac-0043 [USA runt] Vilken stad är huvudstad i Nebraska? → Lincoln
 flaa-0076 [USA:s delstater] Vilken stad är huvudstad i delstaten Kalifornien? → Sacramento
 flaa-0077 [USA:s delstater] Vilken stad är huvudstad i delstaten New York? → Albany
 flaa-0078 [USA:s delstater] Vilken stad är huvudstad i delstaten Texas? → Austin
@@ -500,19 +972,34 @@ flaa-0117 [Union Jack] Vilken del av Storbritannien är inte representerad i uni
 flaa-0118 [Union Jack] Vilket helgons kors finns på Englands flagga? → Sankt Georg
 flaa-0119 [Union Jack] Vad kallas det vita diagonalkorset på Skottlands blå flagga? → Andreaskors
 flaa-0256 [Union Jack] Vilket lands flagga kallas ofta Union Jack? → Storbritannien
-flab-0129 [Uppkallade städer] Efter vem fick Brazzaville sitt namn? → Pierre Savorgnan de Brazza
+* flad-0116 [Uppkallade länder] Efter vem fick Mauritius sitt namn av holländarna? → Moritz av Nassau
+* flad-0117 [Uppkallade länder] Efter vem namngav Frankrike Seychellerna på 1700-talet? → Jean Moreau de Séchelles
+* flad-0120 [Uppkallade länder] Efter vem är Marshallöarna uppkallade? → John Marshall
+* flad-0127 [Uppkallade länder] Vilket yrke hade Marinus, som San Marino enligt traditionen är uppkallat efter? → Stenhuggare
+flab-0129 [Uppkallade städer] Efter vem fick Republiken Kongos huvudstad sitt namn? → Pierre Savorgnan de Brazza
 flab-0152 [Uppkallade städer] Efter vilken fransk kung är Mauritius huvudstad Port Louis uppkallad? → Ludvig XV
-flab-0257 [Uppkallade städer] Efter vem har staden Wellington på Nya Zeeland fått sitt namn? → Hertigen av Wellington
+flab-0257 [Uppkallade städer] Efter vem har Nya Zeelands huvudstad fått sitt namn? → Hertigen av Wellington
 flab-0055 [Vad betyder färgen?] Vad symboliserar den ljusblå färgen i Botswanas flagga? → Regn
 flab-0063 [Vad betyder färgen?] Vad symboliserar det blå bandet i Gabons flagga? → Atlanten
 flab-0067 [Vad betyder färgen?] Vad symboliserar det blå bandet i Gambias flagga? → Floden Gambia
-flab-0083 [Vad betyder namnet?] Vad betyder namnet Kuala Lumpur? → Det grumliga sammanflödet
+flab-0083 [Vad betyder namnet?] Vad betyder namnet på Malaysias huvudstad? → Det grumliga sammanflödet
 flab-0123 [Vad betyder namnet?] Vad betyder namnet Dar es-Salaam på arabiska? → Fridens boning
 flab-0140 [Vad betyder namnet?] Vilken huvudstad har ett namn som betyder strand på portugisiska? → Praia
-flab-0251 [Vad betyder namnet?] Vad betyder stadsnamnet Ulan Bator? → Röde hjälten
-flab-0235 [Valutakoder] Vilken valuta har valutakoden ZAR? → Rand
+flab-0251 [Vad betyder namnet?] Vad betyder namnet på Mongoliets huvudstad? → Röde hjälten
+* flad-0093 [Vad namnet säger] Efter vilket folk, som romarna kallade det, har Mauretanien fått sitt namn? → Maurer
+* flad-0099 [Vad namnet säger] Vad betyder namnet Tuvalu? → Grupp om åtta
+* flad-0107 [Vad namnet säger] Vilket spanskt ord, som betyder vatten, utgör slutet av namnet Nicaragua? → Agua
+* flad-0113 [Vad namnet säger] Vilket medeltida rike har landet Mali fått sitt namn från? → Maliriket
+* flad-0124 [Vad namnet säger] Efter vilken stad har Venezuela fått sitt namn? → Venedig
+* flad-0069 [Valspråk] Vilket land har valspråket L'Union fait la force, på nederländska Eendracht maakt macht? → Belgien
+* flad-0072 [Valspråk] Vilket lands valspråk är Bóg, Honor, Ojczyzna – ”Gud, ära, fosterland”? → Polen
+* flad-0080 [Valspråk] Vilket land har samma valspråk som Senegal: ”Ett folk, ett mål, en tro”? → Mali
+* flad-0084 [Valspråk] Vilket land har valspråket Sub umbra floreo – ”jag blommar i skuggan”? → Belize
+* flad-0166 [Valutakoder] Vilken ädelmetall betecknas med koden XAG i valutastandarden ISO 4217? → Silver
+* flad-0167 [Valutakoder] Vilken valutakod är korrekt för norska kronor enligt ISO 4217? → NOK
+* flad-0168 [Valutakoder] Med vilken förkortning betecknades den finska marken ofta, i stället för FIM enligt ISO-standard? → FMK
 flab-0165 [Valutakoll] Vilket land har valutan dong? → Vietnam
-flab-0170 [Valutakoll] Vilken valuta har en fast växelkurs på ett till ett mot den indiska rupien? → Ngultrum
+flab-0170 [Valutakoll] Vilken valuta har en fast växelkurs på ett till ett mot Indiens valuta? → Ngultrum
 flab-0181 [Valutakoll] Vilket land har valutan birr? → Etiopien
 flab-0187 [Valutakoll] Vilket land har valutan leone? → Sierra Leone
 flab-0193 [Valutakoll] Vilken valuta används i Mauritius och Seychellerna, i var sin variant? → Rupie
@@ -521,16 +1008,16 @@ flaa-0167 [Valutanamn] Vilken metall syftar ”sterling” i pund sterling på? 
 flaa-0191 [Valutanamn] Vad heter Guatemalas valuta? → Quetzal
 flaa-0193 [Valutanamn] Efter vilken upptäcktsresande har Panamas valuta fått sitt namn? → Vasco Núñez de Balboa
 flaa-0196 [Valutanamn] Vilken valuta, uppkallad efter ett ursprungsfolk, används i Paraguay? → Guarani
-flab-0162 [Valutans namn] Vad betyder namnet på Kinas valuta renminbi ordagrant? → Folkets valuta
+flab-0162 [Valutans namn] Vad betyder namnet på Kinas valuta ordagrant? → Folkets valuta
 flab-0172 [Valutans namn] Vad betyder ordet som Kazakstans valuta tenge fått sitt namn efter? → Jämvikt
 flab-0188 [Valutans namn] Vad betyder ordet kwacha, namnet på Zambias och Malawis valutor? → Gryning
-flab-0190 [Valutans namn] Efter vilket område har Sydafrikas valuta rand fått sitt namn? → Witwatersrand
+flab-0190 [Valutans namn] Efter vilket område har Sydafrikas valuta fått sitt namn? → Witwatersrand
 flab-0186 [Valutaunioner] Vilken valuta används i bland annat Senegal, Mali, Kamerun och Tchad? → CFA-franc
 flab-0163 [Valutor] Vilken valuta används i Sydkorea? → Won
 flab-0168 [Valutor] Vilken valuta används i Filippinerna? → Peso
 flab-0175 [Valutor] Vilken valuta används i Förenade arabemiraten? → Dirham
 flab-0183 [Valutor] Vilken valuta används i Kenya? → Shilling
-flab-0189 [Valutor] Vad heter Botswanas valuta, vars namn betyder regn? → Pula
+flab-0189 [Valutor] Vad heter Botswanas valuta? → Pula
 geo-0031 [Valutor] Vad heter valutan i Japan? → Yen
 geo-0032 [Valutor] Vilken valuta använder man i Schweiz? → Franc
 geo-0095 [Valutor] Vilket nordiskt land har euro som valuta? → Finland
@@ -539,11 +1026,18 @@ flaa-0231 [Vapen och sköldar] Vilket musikinstrument finns i Irlands riksvapen?
 flaa-0235 [Vapen och sköldar] Vad håller lejonet i Norges riksvapen mellan framtassarna? → Yxa
 flab-0044 [Vapen på flaggan] Vilket skjutvapen finns avbildat på Moçambiques flagga? → En AK-47
 flab-0045 [Vapen på flaggan] Vad finns tillsammans med en stjärna i emblemet på Angolas flagga? → Ett kugghjul och en machete
+* flac-0033 [Vems huvudstad?] Vilken amerikansk delstat har Boise som huvudstad? → Idaho
+* flac-0093 [Vems huvudstad?] Vilken kanadensisk provins har Charlottetown som huvudstad? → Prince Edward Island
+* flac-0104 [Vems huvudstad?] Vilken australisk delstat har Adelaide som huvudstad? → South Australia
 flaa-0111 [Vexillologi] Vilken utmärkelse från andra världskriget finns avbildad på Maltas flagga? → Georgskorset
 flaa-0114 [Vexillologi] Vad föreställer den gula symbolen på Nordmakedoniens röda flagga? → Sol
-flaa-0134 [Vexillologi] Vad håller örnen i Mexikos flaggvapen i näbben? → En orm
+flaa-0134 [Vexillologi] Vad håller fågeln i Mexikos flaggvapen i näbben? → En orm
 flaa-0140 [Vexillologi] Vilket motto står på Dominikanska republikens flagga? → Dios, patria, libertad
 flaa-0144 [Vexillologi] Vilken krydda finns avbildad på Grenadas flagga? → Muskot
+* flac-0053 [Vexillologi] I vilket lands flaggfärger är New Mexicos flagga med den indianska solsymbolen utformad? → Spaniens
+* flac-0058 [Vexillologi] Vad står de tre stjärnorna på Tennessees flagga för? → Delstatens tre distrikt
+* flac-0063 [Vexillologi] Vilket föremål finns i mitten av Indianas flagga, omgivet av stjärnor? → En fackla
+* flac-0121 [Vexillologi] Vilket matnamn har Bremens rödvitrandiga flagga skämtsamt fått? → Speckflagge
 flaa-0008 [Vid Östersjön] Vad heter Estlands huvudstad? → Tallinn
 flaa-0009 [Vid Östersjön] Vad heter Lettlands huvudstad? → Riga
 flab-0084 [Vilket land?] Vilket land har Bandar Seri Begawan som huvudstad? → Brunei
@@ -569,6 +1063,11 @@ flaa-0071 [Öar och huvudorter] Vad heter huvudstaden på Curaçao? → Willemst
 flab-0153 [Önationer] Vad heter Seychellernas huvudstad? → Victoria
 flab-0154 [Önationer] Vilket land har Moroni som huvudstad? → Komorerna
 flab-0249 [Östafrika] Vad heter Djiboutis huvudstad? → Djibouti
+* flac-0134 [Österrikes förbundsländer] Vilken stad är huvudstad i Steiermark? → Graz
+* flac-0135 [Österrikes förbundsländer] Vilken stad är huvudstad i Oberösterreich? → Linz
+* flac-0136 [Österrikes förbundsländer] Vilken stad är huvudstad i Kärnten? → Klagenfurt
+* flac-0137 [Österrikes förbundsländer] Vilken stad blev 1986 huvudstad i Niederösterreich? → Sankt Pölten
+* flac-0248 [Österrikes förbundsländer] Vilket österrikiskt förbundsland omsluter helt huvudstaden Wien? → Niederösterreich
 flaa-0003 [Östeuropa] Vad heter Belarus huvudstad? → Minsk
 flaa-0017 [Östeuropa] Vad heter Rumäniens huvudstad? → Bukarest
 flaa-0022 [Östeuropa] Vad heter Ukrainas huvudstad? → Kiev

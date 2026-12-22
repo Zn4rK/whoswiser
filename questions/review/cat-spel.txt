@@ -1,25 +1,59 @@
 spo-0051 [64 rutor] Hur många bönder har varje spelare när ett schackparti börjar? → Åtta
+* spec-0200 [Ace Attorney] Vilket yrke har Phoenix Wright i spelserien Ace Attorney? → Försvarsadvokat
+* spec-0167 [Alan Wake] Vilket yrke har huvudpersonen i Remedys spel Alan Wake? → Författare
+* spec-0168 [Alan Wake] Vad gör fienderna i Alan Wake synliga och sårbara? → Ljus
+* spec-0140 [Among Us] Vad kallas förrädarna i Among Us, som försöker sabotera för besättningen? → Impostors
+* spec-0226 [Among Us] Hur bestämmer besättningen i Among Us vem som ska kastas ut? → Genom omröstning
+* spec-0239 [Angry Birds] Vad händer om spelaren nuddar fågeln medan den flyger i Angry Birds? → Den gör en specialattack
+* spec-0018 [Apornas fiende] Vilket slags djur är Donkey Kongs ärkefiende King K. Rool? → En krokodil
+* spec-0126 [Arga fåglar] Vilket år släpptes Angry Birds första gången, till Apples iOS? → 2009
 speb-0032 [Arkadhallen] Vem skapade arkadspelet Pac-Man 1980? → Toru Iwatani
-speb-0035 [Arkadhallen] Vilken ingenjör skapade Pong 1972 som ett internt övningsprojekt på Atari? → Allan Alcorn
+speb-0035 [Arkadhallen] Vilken ingenjör skapade Pong 1972 som ett internt övningsprojekt åt sin arbetsgivare? → Allan Alcorn
 speb-0040 [Arkadhallen] Vilket företag gav ut arkadspelet Asteroids 1979? → Atari
 speb-0198 [Arkadhallen] Vad händer med spökena när Pac-Man äter ett av de stora pillren? → De blir blå och kan ätas upp
 speb-0034 [Arkadklassiker] Vem programmerade arkadspelet Space Invaders 1978? → Tomohiro Nishikado
 speb-0039 [Arkadklassiker] Vilket företag utvecklade arkadspelet Frogger från 1981? → Konami
 speb-0197 [Arkadklassiker] Vilken färg har Pac-Man? → Gul
 speb-0255 [Arkadklassiker] Vilken sport simulerar arkadspelet Pong från 1972? → Bordtennis
+* spec-0016 [Arkadklassiker] Vad kastar Donkey Kong mot hjälten på första banan i arkadspelet Donkey Kong från 1981? → Tunnor
 spo-0208 [Arkadklassiker] Vilket japanskt företag gav ut arkadspelet Space Invaders 1978? → Taito
+* spec-0212 [Arkadmusik] Hur spelar man Dance Dance Revolution? → Med fötterna på en dansmatta
 spea-0147 [Asiatiska spel] Vad heter brädspelet go på koreanska? → Baduk
 spea-0148 [Asiatiska spel] I vilket land uppfanns brädspelet go? → Kina
 speb-0162 [Atari-eran] Vilket Atari-spel från 1982 har kallats historiens sämsta tv-spel? → E.T. the Extra-Terrestrial
 speb-0163 [Atari-eran] I vilken ort i New Mexico grävde Atari 1983 ner tusentals osålda spelkassetter? → Alamogordo
 speb-0164 [Atari-eran] Vilket år drabbades Nordamerika av den stora tv-spelskraschen? → 1983
 speb-0258 [Atari-eran] Vilken sorts handkontroller följde med spelkonsolen Atari 2600? → Joysticks
+* spec-0005 [Bakom kulisserna] Vilket japanskt spel gjordes om till det västerländska Super Mario Bros. 2? → Doki Doki Panic
+* spec-0106 [Balansering] Vad kallas det när en uppdatering försvagar ett vapen eller en figur för att balansera spelet? → Nerf
+* sped-0161 [Barnens kortspel] Vad avbildar det udda kortet i en Svarte Petter-kortlek ofta? → En sotare
+* sped-0162 [Barnens kortspel] Vad får den som lägger ut en åtta bestämma i vändåtta? → Vilken färg som ska gälla
 speb-0118 [Battle royale] Hur många spelare kan som mest mötas i en match i Fortnite Battle Royale? → 100
 speb-0248 [Battle royale] Vilket företag utvecklade Fortnite? → Epic Games
+* spec-0245 [Battle royale] Vilket år släpptes onlinespelet Fortnite? → 2017
 spea-0089 [Berömda partier] Vem förde de vita pjäserna i det berömda "odödliga partiet" i London 1851? → Adolf Anderssen
+* sped-0018 [Biljardbollar] Vilket material, som ibland fick bollarna att explodera, ersatte elfenben i biljardbollar på 1800-talet? → Celluloid
+* spec-0233 [Bilrally] Vilket spelbolag, senare känt för Max Payne, utvecklade bilspelet Death Rally från 1996? → Remedy Entertainment
+* spec-0184 [Bioshock Infinite] Vad är speciellt med staden Columbia i Bioshock Infinite? → Den svävar i luften
+* sped-0202 [Bit för bit] Från vilket land kommer det gamla pusslet tangram? → Kina
+* sped-0203 [Bit för bit] Vilken form har de flesta bitarna i ett tangram? → Triangel
+* sped-0204 [Bit för bit] Vad föreställde det första kända pusslet, som en brittisk kartritare tillverkade 1766? → En karta
+* sped-0205 [Bit för bit] Vad betyder det engelska verbet puzzle, som gett svenskan ordet pussel? → Förbrylla
+* sped-0206 [Bit för bit] Av hur många kvadrater består en pentomino? → Fem
 speb-0094 [Blizzard] Vilka två sidor står mot varandra i World of Warcraft? → The Alliance och The Horde
 speb-0095 [Blizzard] Vilket år släpptes onlinerollspelet World of Warcraft i USA? → 2004
 speb-0096 [Blizzard] Vilket folk kan man spela som i Starcraft, förutom Terran och Protoss? → Zerg
+* spec-0145 [Blockvärlden] Vilken drake är det stora målet att besegra i Minecraft? → Enderdraken
+* spec-0146 [Blockvärlden] Vilket material bygger man en portal till Nether av i Minecraft? → Obsidian
+* spec-0147 [Blockvärlden] Vad kan man bära på huvudet i Minecraft för att skydda sig mot endermän? → En pumpa
+* spec-0148 [Blockvärlden] I vilket spelläge i Minecraft är spelaren odödlig och kan flyga? → Kreativt läge
+* sped-0215 [Bluff på gång] Vad är straffet för den som avslöjas med en bluff i kortspelet bluffstopp? → Att ta upp fler kort
+* sped-0072 [Bokstavsbrickor] Hur många blanka brickor finns det i ett vanligt Scrabblespel? → Två
+* sped-0073 [Bokstavsbrickor] Hur stor är spelplanen i det nya Alfapet som Alga tog fram? → 17 gånger 17 rutor
+* sped-0074 [Bokstavsbrickor] Vilket svenskt spelföretag tillverkar korsordsspelet Alfapet? → Alga
+* sped-0141 [Bond vid spelbordet] Vilket kortspel har en central roll i Ian Flemings roman Casino Royale? → Baccarat
+* sped-0040 [Bowlingens historia] Hur stod käglorna i den äldre amerikanska bowlingen med nio käglor? → I en fyrkant
+* spec-0003 [Bowsers barn] Efter vilka har de flesta av Bowsers Koopalings fått sina namn? → Kända musiker
 spea-0152 [Brickor och klossar] Hur många brickor har en vanlig dominouppsättning? → 28
 spea-0153 [Brickor och klossar] Vad har dominospelet troligen fått sitt namn efter? → Ett klädesplagg
 spea-0154 [Brickor och klossar] Från vilket språk kommer namnet på klosspelet Jenga? → Swahili
@@ -30,83 +64,208 @@ spea-0169 [Bridge] Vad kallas spelförarens partner, vars kort läggs synliga p�
 spea-0170 [Bridge] Vem uppfann den moderna kontraktsbridgen 1925? → Harold Stirling Vanderbilt
 spea-0171 [Bridge] Vilken färg rankas lägst i budgivningen i bridge? → Klöver
 spea-0172 [Bridge] Ur vilket äldre kortspel har bridge utvecklats? → Whist
+* sped-0117 [Bridge] Vad kallas det i bridge att spela utan trumf? → Sang
+* sped-0118 [Bridge] Vad kallas de fyra spelarna vid ett bridgebord? → Nord, öst, syd och väst
+* sped-0119 [Bridge] Hur många stick ska spelföraren ta om slutbudet i bridge är fyra spader? → 10
 spea-0101 [Brädspel] Hur många tärningar slår man med i backgammon? → Två
 spea-0102 [Brädspel] Hur många spetsar, eller rutor, har spelplanen i backgammon? → 24
 var-0034 [Brädspel] Vilken adress är dyrast i den klassiska svenska versionen av Monopol? → Norrmalmstorg
 var-0068 [Brädspel] Vilket indiskt spel är Fia med knuff en förenkling av? → Pachisi
+* spec-0116 [Bråkstakar] Vad kallas en spelare som med flit trakasserar och förstör för andra i flerspelarspel? → Griefer
+* spec-0061 [Bullfrog-klassiker] Vilken roll har spelaren i Populous från 1989? → En gudomlighet
+* spec-0141 [Bygg ditt spel] Vad hette Roblox när det började utvecklas 2004? → Dynablocks
 speb-0012 [Bärbart] Vad var speciellt med den övre skärmen på Nintendo 3DS? → Den visade 3D utan glasögon
 speb-0019 [Bärbart] Vad står DS för i namnet Nintendo DS? → Dual Screen
 speb-0024 [Bärbart] Vilken bärbar spelkonsol från 1989 var den första med färgskärm? → Atari Lynx
 speb-0240 [Bärbart] Vilken var Sonys första bärbara spelkonsol? → Playstation Portable
+* spec-0100 [Börja om härifrån] Vad kallas en punkt på en bana där spelaren börjar om efter att ha dött? → Checkpoint
 speb-0138 [Capcom] Vad heter den blå roboten Mega Man i Japan? → Rockman
+* spec-0229 [Celeste] Vad försöker Madeline göra i plattformsspelet Celeste från 2018? → Bestiga ett berg
+* spec-0092 [Chattspråk] Vad står förkortningen AFK för i onlinespel? → Away from keyboard
+* spec-0093 [Chattspråk] Vad betyder GG, som spelare ofta skriver när en match är slut? → Good game
+* spec-0094 [Chattspråk] Vad kallas en spelare som gör misstag som en erfaren spelare borde undvika? → Noob
+* spec-0162 [Coffee Stain] Vad bygger spelaren på en främmande planet i Coffee Stains Satisfactory? → Fabriker
+* sped-0068 [Dagens ord] Hur många försök har man på sig att gissa dagens ord i Wordle? → Sex
+* sped-0069 [Dagens ord] Vilken färg får en bokstav i Wordle som finns i ordet men står på fel plats? → Gul
+* sped-0070 [Dagens ord] Vem skapade det webbläsarbaserade ordspelet Wordle? → Josh Wardle
+* sped-0071 [Dagens ord] Vilket brädspel från 1970 liknar Wordle i sin uppbyggnad? → Mastermind
 spea-0103 [Dam och kvarn] På vilka rutor flyttar man brickorna i damspel? → Bara de mörka
 spea-0104 [Dam och kvarn] Hur många pjäser har varje spelare i kvarnspel? → Nio
 spea-0105 [Dam och kvarn] Från vilken tid kommer de äldsta säkra beläggen för kvarnspel? → Romarriket
+* spec-0017 [Damen i nöd] Vad heter kvinnan som ska räddas i arkadspelet Donkey Kong från 1981? → Pauline
 spea-0085 [Damschack] Vilken ungersk schackspelare blev stormästare 1991, 15 år och 4 månader gammal? → Judit Polgár
 spea-0086 [Damschack] Från vilket land kommer Hou Yifan, den yngsta kvinna som blivit världsmästare i schack? → Kina
+* spec-0169 [Dansk skräck] Vilken dansk spelstudio gjorde Limbo och Inside? → Playdead
+* sped-0030 [Dartens hem] I vilken byggnad i London avgörs PDC:s världsmästerskap i dart sedan 2008? → Alexandra Palace
+* sped-0031 [Dartens hem] På vilken klubb i Frimley Green spelades BDO:s VM i dart från mitten av 1980-talet? → Lakeside Country Club
+* sped-0028 [Dartens historia] Vad ska krogägaren Anakin ha bevisat inför domstolen i Leeds 1908? → Att dart är ett skicklighetsspel
+* sped-0032 [Dartens historia] Vilket år hölls det första världsmästerskapet i dart? → 1978
+* sped-0026 [Dartens ord] Vad kallas det i dart när en pil fastnar i en annan pil som redan sitter i tavlan? → En Robin Hood
+* sped-0027 [Dartens ord] Vad kallas kastlinjen i dart på engelska? → Oche
+* sped-0034 [Dartens stjärnor] Vilken engelsman, kallad The Nuke, blev 2025 den yngste världsmästaren i dart genom tiderna? → Luke Littler
+* sped-0035 [Dartens stjärnor] Från vilket land kommer Michael van Gerwen, världsmästare i dart 2014, 2017 och 2019? → Nederländerna
 var-0012 [Datorspel] Vilket spel såldes tillsammans med sin svenska utvecklare till Microsoft 2014? → Minecraft
 var-0013 [Datorspel] I vilket land skapades datorspelet Tetris? → Sovjetunionen
 var-0040 [Datorspel] Vilken spelserie är svenska spelstudion DICE mest känd för? → Battlefield
 var-0065 [Datorspel] Vad heter Marios bror i Nintendos spel? → Luigi
 var-0213 [Datorspel] Vad heter pojken som spelaren styr i The Legend of Zelda? → Link
+* spec-0021 [Den heliga reliken] Vilka tre egenskaper står den heliga relikens tre delar för i Zelda-spelen? → Visdom, styrka och mod
+* spec-0080 [Diablo 1996] Var tar sig spelaren ner våning efter våning för att hitta Diablo i det första spelet från 1996? → I en katedral
+* spec-0223 [Dinosaurievän] Vilken färg har den Yoshi som oftast är spelbar i Nintendos spel? → Grön
+* spec-0241 [Disneymagi] Vad heter den fjortonårige pojke som är huvudperson i Kingdom Hearts? → Sora
+* spec-0048 [Djurbyn] Vad kallas det pratljud som djurfigurerna talar i Animal Crossing? → Animalese
+* spec-0049 [Djurbyn] Vilket år släpptes Animal Crossing: New Horizons till Nintendo Switch? → 2020
 spo-0041 [Drag för drag] Vad kallas det när en bonde når sista raden och byts mot en annan pjäs? → Promovering
 spo-0133 [Drag för drag] Vilken spelare gör det första draget i ett schackparti? → Den med vita pjäser
+* sped-0173 [Drakar och tärningar] Vilket år gavs rollspelet Dungeons & Dragons ut för första gången? → 1974
+* sped-0174 [Drakar och tärningar] Hur många sidor har tärningen som avgör om man lyckas i Dungeons & Dragons? → 20
+* sped-0175 [Drakar och tärningar] Vad visar en rollfigurs hit points i Dungeons & Dragons? → Hur mycket skada den tål
+* sped-0176 [Drakar och tärningar] Vilken fantasyförfattares bok Den döende jorden inspirerade magin i Dungeons & Dragons? → Jack Vance
+* spec-0187 [Drakfödd] Vad kallas spelarfiguren, född med en draksjäl, i The Elder Scrolls V: Skyrim? → Dovahkiin
+* sped-0156 [Där lyckan avgör] Vilket kasinohotell på Las Vegas Strip har en kopia av Eiffeltornet? → Paris Las Vegas
+* sped-0157 [Där lyckan avgör] Vilken norrländsk stad fick ett av Sveriges två första statliga kasinon 2001? → Sundsvall
+* sped-0237 [Där lyckan avgör] Hur många tärningar används i det kinesiska kasinospelet sic bo? → Tre
+* spec-0022 [Döpt efter spel] Efter vilken spelfigur döpte skådespelaren Robin Williams sin dotter? → Prinsessan Zelda
 speb-0191 [E-sport] Vilket spel avgörs i e-sportturneringen The International? → Dota 2
 speb-0195 [E-sport] Till vilket spel var Defense of the Ancients, föregångaren till Dota 2, ursprungligen en karta? → Warcraft III
 speb-0196 [E-sport] Vilket företag utvecklade League of Legends från 2009? → Riot Games
+* spec-0173 [E-sport på tv] Vilket svenskt tv-bolag direktsände 2012 finaler i Dota 2 och Starcraft II från Dreamhack? → SVT
 speb-0188 [E-sportens historia] Vad vann segraren i världens tidigaste kända spelturnering 1972? → En prenumeration på Rolling Stone
 speb-0189 [E-sportens historia] Vad var förstapriset när Dennis Fong vann en Quake-turnering 1997? → En Ferrari
 speb-0190 [E-sportens historia] I vilket land myntades begreppet e-sport i slutet av 1990-talet? → Sydkorea
+* spec-0082 [Efter bomben] Varifrån kommer huvudpersonen i det första Fallout från 1997? → En underjordisk bunker
+* spec-0083 [Efter bomben] Vilket år släpptes atombomberna över Nordamerika i Fallout-spelens historia? → 2077
+* spec-0036 [Elmusen] Vilken pokémon utvecklas Pikachu till med hjälp av en åsksten? → Raichu
+* sped-0104 [Ensam vid brädet] Var satt enligt sägnen adelsmannen som uppfann brädspelet solitär? → I Bastiljen
+* sped-0105 [Ensam vid brädet] Var ska den sista pjäsen helst hamna när man klarar brädspelet solitär? → I mitten av brädet
 spea-0163 [Ensamspel] Vad betyder ordet patiens på franska? → Tålamod
 spea-0240 [Ensamspel] För hur många personer är en patiens avsedd? → En
+* spec-0064 [Evig utveckling] Vilket spel tog över 14 år att utveckla innan det till slut släpptes? → Duke Nukem Forever
+* spec-0091 [Extra liv] Vad kallas ett föremål som ger spelaren ett extra liv? → 1-up
+* spec-0142 [Fall Guys] Vad liknar figurerna som tävlar i Fall Guys? → Bönor
+* spec-0143 [Fall Guys] Hur många spelare börjar en match i Fall Guys? → 60
+* spec-0215 [Fallande block] Vad händer när en vågrät rad är helt fylld i Tetris? → Raden försvinner
+* spec-0216 [Fallande block] Hur många olika blockformer finns det i Tetris? → Sju
+* spec-0217 [Fallande block] Vem skapade det klassiska pusselspelet Tetris? → Aleksej Pazjitnov
+* spec-0085 [Fantasyvärldar] Vad heter världen där Warcraft-spelen utspelar sig? → Azeroth
+* spec-0181 [Far och son] Vad heter Kratos son i God of War från 2018? → Atreus
 spo-0148 [Fia med knuff] Hur många pjäser har varje spelare i Fia med knuff? → Fyra
 spea-0106 [Fia och släktingar] Från vilket latinskt ord tros spelet fia ha fått sitt svenska namn? → Fiat
 spea-0107 [Fia och släktingar] Vad betyder namnet på det indiska brädspelet pachisi? → Tjugofem
 spea-0108 [Fia och släktingar] Vad kastar man traditionellt i stället för tärningar i det indiska spelet pachisi? → Kaurisnäckor
+* spec-0009 [Fiender i luften] Vad flyger Mario-fienden Lakitu omkring i? → Ett moln
+* sped-0190 [Figurer i krig] Vilket brittiskt företag ger ut figurspelen Warhammer? → Games Workshop
+* sped-0191 [Figurer i krig] Vad får spelarna i Warhammer ofta göra själva med sina figurer? → Limma ihop och måla dem
+* sped-0192 [Figurer i krig] Vad syftar talet på i figurspelet Warhammer 40,000? → Året då spelet utspelar sig
 speb-0228 [Filmspel] Vilken film hade premiär i samband med Lego Star Wars: The Video Game 2005? → Mörkrets hämnd
 speb-0126 [Final Fantasy] Varför fick spelet Final Fantasy från 1987 sitt namn? → Skaparen trodde att det blev hans sista spel
 speb-0127 [Final Fantasy] Vem skapade det första Final Fantasy? → Hironobu Sakaguchi
 speb-0257 [Final Fantasy] Vilken spelgenre tillhör det första Final Fantasy från 1987? → Rollspel
+* spec-0190 [Final Fantasy] Vad är en chocobo i Final Fantasy-spelen? → En ridbar fågel
+* sped-0061 [Finsk sommarlek] Från vilket land kommer kastspelet mölkky? → Finland
+* sped-0062 [Finsk sommarlek] Hur många poäng ska man nå exakt för att vinna i mölkky? → 50
+* sped-0063 [Finsk sommarlek] Vad händer i mölkky om en spelare får fler poäng än 50? → Poängen sjunker till 25
+* sped-0093 [Fornnordiska gåtor] Vilken gud framför gåtorna i stället för Gestumblinde inför kung Heidrek i Hervarar saga? → Oden
+* spec-0069 [Fransk kultklassiker] Vad var ovanligt med hur actionäventyret Another World från 1991 gjordes? → Det skapades av en enda person
+* spec-0129 [Fruktsallad] Vad måste spelaren undvika att skära i mobilspelet Fruit Ninja? → Bomber
+* spec-0227 [Fruktsallad] Hur skär man frukterna i Fruit Ninja? → Genom att dra fingret över skärmen
 spea-0129 [Frågesport] Vilket yrke hade Chris Haney och Scott Abbott, som uppfann Trivial Pursuit 1979? → Journalister
 spea-0130 [Frågesport] Vilket spel spelade uppfinnarna av Trivial Pursuit när de fick idén? → Scrabble
 spea-0131 [Frågesport] I hur många breda kategorier delades frågorna in i det ursprungliga Trivial Pursuit? → Sex
 speb-0140 [Fusk och koder] Hur börjar den klassiska Konamikoden? → Upp, upp, ner, ner
 speb-0141 [Fusk och koder] I vilket spel användes Konamikoden för första gången, 1986? → Gradius
+* spec-0090 [Fuskkoder] Vad kallas ett fusk som gör spelarens figur odödlig? → God mode
+* spec-0125 [Fyra X] Vilka fyra ord står X:en för i strategigenren 4X? → Explore, expand, exploit, exterminate
+* spec-0028 [Fånga dem alla] Vilken barndomshobby hos Pokémons skapare blev en viktig inspiration till spelen? → Att samla insekter
+* spec-0029 [Fånga dem alla] Vilket Game Boy-tillbehör gav idén att spelare skulle kunna byta pokémon med varandra? → Länkkabeln
+* spec-0030 [Fånga dem alla] Hur många pokémon får en spelare som mest ha i sitt aktiva lag i huvudspelen? → Sex pokémon
+* spec-0224 [Fånga dem alla] Vad fångar man normalt vilda pokémon med i huvudspelen? → Pokébollar
+* spec-0155 [Fångade i fiktionen] Vilket yrke har Zoe och Mio i Hazelights spel Split Fiction från 2025? → Författare
 speb-0145 [Förkortningar] Vad står första M:et i spelförkortningen MMORPG för? → Massively
 speb-0146 [Förkortningar] Vad står förkortningen NPC för i datorspel? → Non-player character
 speb-0210 [Förkortningar] Vad står förkortningen FPS för som spelgenre? → First-person shooter
 speb-0211 [Förkortningar] Vilken spelgenre förkortas RTS? → Realtidsstrategi
 speb-0214 [Förkortningar] Vad står LAN för i LAN-party? → Local Area Network
+* spec-0013 [Första banan] Vilken fiende möter Mario allra först i bana 1-1 i Super Mario Bros.? → En Goomba
 spea-0053 [Första dragen] Vilken schacköppning inleds med dragen 1.e4 c6? → Caro-Kann
 spea-0054 [Första dragen] Vilken schacköppning inleds med dragen 1.e4 d5? → Skandinaviskt parti
 spea-0056 [Första dragen] Vilket drag gör vit som sitt andra drag i kungsgambit, efter 1.e4 e5? → 2.f4
 spea-0057 [Första dragen] Med vilket drag inleder vit engelskt parti? → 1.c4
+* spec-0225 [Första valet] Av vilka tre typer kan man vanligen välja sin första pokémon? → Eld, vatten och gräs
+* spec-0042 [Första zonen] Vad heter den första banan i Sonic the Hedgehog från 1991? → Green Hill Zone
+* spec-0203 [GTA-musik] Hur får spelaren höra musik i Grand Theft Auto III? → Via radiostationer i bilarna
+* spec-0202 [Galenhuset] Vem tar kontroll över mentalsjukhuset i Batman: Arkham Asylum från 2009? → Jokern
 speb-0212 [Gamerspråk] Vad kallas den extra starka fiende man ofta möter i slutet av en bana? → Boss
 speb-0242 [Gamerspråk] Vad kallas extramaterial till ett spel som laddas ner via internet efter utgivningen? → DLC
 speb-0244 [Gamerspråk] Vad kallas speldesign där spelaren fritt kan ströva omkring i en stor virtuell värld? → Öppen värld
+* spec-0220 [Gamla grottor] Vilket spel från omkring 1980 har gett namn åt genren roguelike? → Rogue
+* sped-0086 [Gamla gåtor] Vad är svaret på folkgåtan om trädet med tolv grenar, fyra reden per gren och sju ungar i varje rede? → Året
+* sped-0087 [Gamla gåtor] Vilket djur är svaret på gåtan om mannen vid väggen med lädersporrar och läderskägg? → Tuppen
+* sped-0088 [Gamla gåtor] Vad kan man kasta över gården och ner i brunnen men ändå behålla, enligt den gamla gåtan? → Blicken
+* sped-0089 [Gamla gåtor] Vad är det som alla vill bli men ingen vill vara, enligt den gamla gåtan? → Gammal
+* sped-0090 [Gamla gåtor] Vart flyger alla fåglar enligt den gamla skämtgåtan? → Dit näbben pekar
+* sped-0091 [Gamla gåtor] Vilket är det tyngsta trädet i världen enligt den gamla svenska gåtan? → Tiggarstaven
+* spec-0188 [Gatuslagsmål] Vilket land representerar brottaren Zangief i Street Fighter II? → Sovjetunionen
+* spec-0189 [Gatuslagsmål] Vilken boxare är Street Fighter II-figuren Balrog baserad på? → Mike Tyson
 speb-0133 [Genrer] Vilken spelgenre myntades av spelserien Resident Evil? → Survival horror
 speb-0143 [Genrer] Vilken spelserie har tillsammans med Castlevania gett namn åt genren metroidvania? → Metroid
 speb-0144 [Genrer] Vad kännetecknar traditionellt spel i genren roguelike? → Permanent död för spelarfiguren
 speb-0148 [Genrer] Efter vad har spelgenren battle royale, med spel som Fortnite, fått sitt namn? → En film
 spea-0202 [Geometri och tärningar] Vilken geometrisk kropp har formen av en vanlig sexsidig tärning? → Kub
 spea-0203 [Geometri och tärningar] Vilken geometrisk kropp har formen av en tjugosidig tärning? → Ikosaeder
+* sped-0092 [Gissa gåtan] Vad syftar gåtan på, om en far med oräkneliga pengar, en duk ingen kan vika och ett äpple ingen kan äta? → Stjärnhimlen
+* sped-0207 [Gissa rätt] Hur visar man ledtrådarna i sällskapsleken charader? → Med gester, helt tyst
+* sped-0208 [Gissa rätt] Vad visar de tomma strecken som ritas först i ordleken hänga gubbe? → Antalet bokstäver i ordet
+* sped-0209 [Gissa rätt] Vilka svar kan man få i sällskapsleken Tjugo frågor? → Ja eller nej
+* spec-0242 [God of War] Vilken mytologi bygger God of War från 2018 på? → Nordisk
+* spec-0127 [Godisregn] Vad är det man flyttar och matchar i Candy Crush Saga? → Karameller
+* spec-0128 [Godisregn] På vilken plattform släpptes Candy Crush Saga i april 2012, innan mobilversionerna kom? → Facebook
+* sped-0064 [Gotländska kast] Vad kastar man mot en pinne i det gotländska spelet varpa? → Flata stenar
+* spec-0208 [Grammyvinnare] Vilket ledmotiv till Civilization IV blev 2011 den första spelmusik som vann en Grammy? → Baba Yetu
+* spec-0209 [Grammyvinnare] Vilket år delades Grammypriset för bästa datorspelsmusik ut för första gången? → 2023
 speb-0099 [Grand Theft Auto] Vilken verklig stad är Liberty City i GTA III baserad på? → New York
 speb-0100 [Grand Theft Auto] Vilken verklig stad är Vice City i GTA baserad på? → Miami
 speb-0101 [Grand Theft Auto] Vilken verklig stad är San Fierro i GTA: San Andreas baserad på? → San Francisco
 speb-0102 [Grand Theft Auto] Hur mycket drog GTA V in under sina tre första dagar 2013? → 1 miljard dollar
+* spec-0218 [Grodhopp] Vad ska grodan ta sig över i arkadspelet Frogger från 1981? → En väg och en flod
+* spec-0211 [Guitar Hero] Vad för slags handkontroll spelar man med i det ursprungliga Guitar Hero? → En plastgitarr
+* spec-0178 [Gängliv] Vad heter huvudpersonen, kallad CJ, i Grand Theft Auto: San Andreas? → Carl Johnson
+* sped-0094 [Gåtornas historia] Vilken fornengelsk handskrift innehåller över 90 gåtor? → Exeterboken
+* spec-0175 [Habbo] Vilket år stängde den svenska versionen av nätcommunityn Habbo? → 2015
 speb-0087 [Half-Life och Portal] Vilket vapen är mest förknippat med Gordon Freeman i Half-Life? → Kofoten
 speb-0089 [Half-Life och Portal] Vilket var Valves första spel, släppt 1998? → Half-Life
 speb-0091 [Half-Life och Portal] Vilket år lanserade Valve spelplattformen Steam? → 2003
+* spec-0185 [Halo] Vad heter alliansen av utomjordingar som anfaller mänskligheten i Halo-spelen? → Covenant
+* spec-0246 [Halo] Vad är en Halo i spelserien med samma namn? → Ett uråldrigt ringformat vapen
 speb-0029 [Hemdatorer] Vem låg bakom hemdatorn ZX Spectrum och blev adlad för den? → Clive Sinclair
 speb-0112 [Historiska spel] Under vilket korståg utspelar sig det första Assassin's Creed? → Det tredje
 speb-0113 [Historiska spel] Vad heter maskinen som låter Desmond Miles återuppleva sina förfäders minnen i Assassin's Creed? → Animus
+* spec-0087 [Hjältar och magi] Vilken sorts spel är serien Heroes of Might and Magic? → Turordningsbaserade strategispel
+* spec-0025 [Hjältens häst] Vad heter hjältens häst i Zelda-spelen? → Epona
+* spec-0230 [Hollow Knight] Vilka slags varelser befolkar det fallna kungariket Hallownest i Hollow Knight? → Insekter
 spea-0137 [Hoppa och flytta] Vad betyder ordet halma på grekiska? → Hopp
 spea-0138 [Hoppa och flytta] Vilket äldre brädspel bygger kinaschack på? → Halma
 spea-0139 [Hoppa och flytta] Vilken form har brädet i kinaschack? → En sexuddig stjärna
 spea-0250 [Hoppa och flytta] Hur många spelare kan som mest delta i ett parti kinaschack? → Sex
+* spec-0131 [Hoppa uppåt] Hur styr man figuren i mobilspelet Doodle Jump? → Genom att luta telefonen
+* spec-0056 [Hundliv] Vilken del av Nintendo DS använder man bland annat för att ge kommandon till hunden i Nintendogs? → Mikrofonen
+* spec-0120 [Hänga i luften] Vilken tecknad figur har gett namn åt mekaniken som låter en spelfigur hoppa strax efter att den lämnat en kant? → Wile E. Coyote
+* sped-0223 [I bokhyllan] Vad handlar statsvetaren Robert Putnams bok Den ensamme bowlaren om? → Förlorat socialt kapital
+* sped-0036 [I bowlinghallen] Vad kallas det i bowling när två käglor med mellanrum står kvar efter första klotet? → Split
+* sped-0037 [I bowlinghallen] Av vilket träslag är kärnan i en vanlig bowlingkägla? → Lönn
+* sped-0038 [I bowlinghallen] Vilken färg har de två ränderna på en vanlig bowlingkägla? → Röda
+* sped-0039 [I bowlinghallen] Ungefär hur långt är det från övertrampslinjen till den första käglan i bowling? → 18,2 meter
 speb-0018 [I fickformat] Vem designade Nintendos första Game Boy? → Gunpei Yokoi
 speb-0022 [I fickformat] Vilket år kom Game Boy Color, den första Game Boy med färgskärm? → 1998
-speb-0235 [I fickformat] Vilken färg hade den ursprungliga Game Boy från 1989? → Grå
+speb-0235 [I fickformat] Vilken färg hade den ursprungliga Game Boy? → Grå
+* sped-0075 [I mobilen] Hur många brickor har varje spelare på sitt ställ i Wordfeud? → Sju
+* sped-0076 [I mobilen] Hur många extrapoäng får man i Wordfeud om man lägger alla sju brickor i samma drag? → 40
+* sped-0077 [I mobilen] Vilken ordlista använder Wordfeud när man spelar på svenska? → SAOL
+* sped-0084 [I radion] Vilken veckodag sänds Melodikrysset i Sveriges Radio? → Lördag
+* sped-0085 [I radion] Vem var programledare och korsordskonstruktör för Melodikrysset 1996–2022? → Anders Eldeman
+* spec-0062 [I skidbacken] Vad börjar jaga spelaren efter 2 000 meter i Microsofts skidspel SkiFree? → Ett monster
+* spec-0237 [Igelkotten] Vilken förmåga är Sonic the Hedgehog mest känd för? → Sin snabbhet
+* spec-0095 [Ilsket avhopp] Vad kallas det att lämna ett spel mitt i av ren frustration? → Rage quit
 speb-0182 [Indiespel] Vad letar pojken efter i spelet Limbo från 2010? → Sin syster
 speb-0220 [Indiespel] Var utspelar sig flerspelarspelet Among Us? → På ett rymdskepp
 speb-0221 [Indiespel] Vad tar spelaren över efter sin farfar eller morfar i Stardew Valley? → En bondgård
@@ -115,25 +274,66 @@ speb-0223 [Indiespel] Vilket årtiondes tecknade filmer har inspirerat grafiken 
 speb-0224 [Indiespel] Vilket byggspel från 2011 liknar Minecraft men utspelar sig i 2D? → Terraria
 spea-0012 [Indiskt ursprung] Vilken schackpjäs hette elefanten i det indiska chaturanga? → Löparen
 spea-0013 [Indiskt ursprung] Vad betyder ordet chaturanga på sanskrit? → Delad i fyra
+* sped-0106 [Japanska pussel] Vad växer fram när man löser ett nonogram, även kallat japanskt bildkryss? → En bild
+* sped-0107 [Japanska pussel] Vad ska man rita mellan öarna i logikpusslet hashiwokakero? → Broar
+* sped-0108 [Japanska pussel] Vad står i de diagonalt delade svarta rutorna i ett kakuro? → Summor
+* spec-0015 [Junior räddar pappa] Vem har låst in Donkey Kong i en bur i arkadspelet Donkey Kong Jr. från 1982? → Mario
+* spec-0130 [Juveljakt] Vilket företag utvecklade pusselspelet Bejeweled från 2001? → PopCap Games
+* spec-0195 [Jägaren Aloy] Vilka varelser styr landet där jägaren Aloy lever i Horizon Zero Dawn? → Robotdinosaurier
 spea-0072 [Kalla krigets schack] I vilken stad spelades VM-matchen i schack mellan Bobby Fischer och Boris Spasskij 1972? → Reykjavík
 spea-0073 [Kalla krigets schack] Vilket lands medborgarskap fick Bobby Fischer år 2004? → Island
 spea-0075 [Kalla krigets schack] Vilka två spelare möttes i den VM-match i schack som FIDE avbröt 1984? → Karpov och Kasparov
 spea-0076 [Kalla krigets schack] Vilken schackstormästare hoppade av från Sovjetunionen och sökte asyl i Nederländerna 1976? → Viktor Kortjnoj
+* spec-0078 [Kampen mot Combine] I vilken stad vaknar huvudpersonen upp i Half-Life 2? → City 17
+* spec-0172 [Kaos på ön] Vad heter CIA-agenten som spelaren styr i actionspelet Just Cause? → Rico Rodriguez
+* sped-0131 [Kasinospel] Vad kallas det i Black Jack när man får över 21? → Tjock
+* sped-0132 [Kasinospel] Hur mycket är kung, dam och knekt värda i Black Jack? → 10
+* sped-0133 [Kasinospel] Vad heter den svenska varianten av Black Jack? → Tjugoett
+* sped-0134 [Kasinospel] Vad får man göra i Black Jack om man får två kort av samma valör? → Splitta dem till två händer
+* sped-0135 [Kasinospel] Hur många kort till får man när man dubblar insatsen i Black Jack? → Exakt ett
+* sped-0136 [Kasinospel] Vad är gynnsamt för spelaren enligt korträkningens princip i Black Jack? → Många höga kort kvar i leken
+* sped-0247 [Kast med liten sko] Vad siktar man på när man tävlar i hästskokastning? → En järnpinne
+* sped-0194 [Katter och koder] Vad händer om man drar en exploderande kattunge utan skydd i Exploding Kittens? → Man åker ut
+* sped-0195 [Katter och koder] Vad kallas spelaren som ger ledtrådar i ordspelet Codenames? → Spionchef
+* spec-0046 [Kirbys värld] Vad heter Kirbys ärkefiende i Nintendos spel? → King Dedede
+* spec-0047 [Kirbys värld] Vad var tanken med Kirby när figuren skapades för Kirby's Dream Land 1992? → Att vara en tillfällig platshållare
+* spec-0065 [Klonat demo] Vilket Nintendo-spel kopierade id Softwares grundare i ett pc-demo som de visade för Nintendo? → Super Mario Bros. 3
+* sped-0052 [Klot på italienska] Vad heter den vita målbollen i boccia? → Pallino
+* sped-0053 [Klot på italienska] Vid vilka Paralympics tävlade man i boccia för första gången? → 1984
+* sped-0066 [Klubba och båge] Vad kallas det i krocket att träffa pinnen när man passerat alla bågar? → Att pega ut
+* sped-0067 [Klubba och båge] Vad får man i krocket när man träffar ett annat klot med sitt eget? → Ett extra slag
+* sped-0210 [Kluriga tankar] Vad kallas paradoxen i meningen ”Denna sats är falsk”? → Lögnaren
+* sped-0211 [Kluriga tankar] Vad ska de två fångarna välja mellan i tankeexperimentet Fångarnas dilemma? → Att vittna eller att tiga
 spea-0117 [Klurigt] Från vilket land kom Mordecai Meirowitz, som uppfann spelet Mastermind 1970? → Israel
 var-0036 [Klurigt] Vilken nationalitet har Ernő Rubik, som patenterade Rubiks kub 1974? → Ungersk
+* spec-0107 [Kollisioner] Vad kallas det osynliga område som avgör om en attack träffar i ett spel? → Hitbox
+* spec-0197 [Kolossjakt] Hur många kolosser måste Wander besegra i Shadow of the Colossus? → Sexton
 spea-0173 [Kombinationer] Från vilket land kommer kortspelet canasta? → Uruguay
 spea-0174 [Kombinationer] Vad betyder ordet canasta på spanska? → Korg
 spea-0175 [Kombinationer] Vilket brickspel bygger på samma grundprincip som kortspelet rummy? → Mahjong
+* spec-0081 [Kommando] Vilken fraktion strider mot Global Defense Initiative i det första Command & Conquer? → Brotherhood of Nod
+* spec-0019 [Kong-familjen] Vilken Kong i Donkey Kong Country sägs vara den ursprungliga Donkey Kong från 1980-talets arkadspel? → Cranky Kong
 speb-0001 [Konsolhistoria] Vilken var den första spelkonsolen för hemmabruk, släppt 1972? → Magnavox Odyssey
 speb-0005 [Konsolhistoria] Under vilket namn såldes Sega Mega Drive i Nordamerika? → Sega Genesis
 speb-0025 [Konsolhistoria] Vilken konsol marknadsfördes 1993 som världens första 64-bitars spelkonsol? → Atari Jaguar
-speb-0236 [Konsolkoll] Vilken Nintendo-konsol från 2017 är en hybrid som går att spela både bärbart och via tv:n? → Nintendo Switch
+speb-0236 [Konsolkoll] Vilken Nintendo-konsol är en hybrid som går att spela både bärbart och via tv:n? → Nintendo Switch
+* sped-0078 [Kors och tvärs] I vilken amerikansk tidning publicerades det första moderna korsordet 1913? → New York World
+* sped-0079 [Kors och tvärs] Under vilket namn publicerades det första svenska korsordet i Göteborgs-Tidningen 1924? → Ordfläta
+* sped-0080 [Kors och tvärs] Vad kallas bildkrysset, med ledorden inne i rutnätet, på många andra språk? → Svenskt korsord
+* sped-0081 [Kors och tvärs] I vilket land lanserades bildkrysset för första gången, 1948? → Danmark
+* sped-0082 [Kors och tvärs] Vad kallas korsordet utan nycklar, där varje nummer motsvarar en bokstav? → Krypto
+* sped-0083 [Kors och tvärs] Vad kallas pusslet där man ska leta upp och ringa in ord i en färdig bokstavshärva? → Ordsök
 spea-0237 [Kort på hand] Hur många kort finns det i varje färg i en vanlig kortlek? → 13
 spea-0238 [Kort på hand] Vilket kort är högst inom varje färg enligt den traditionella rangordningen? → Esset
+* sped-0213 [Kort som faller] Vad får ett korthus symbolisera i bildligt tal? → Något instabilt
 spea-0156 [Kortleken] Var tros spelkorten ha sitt ursprung? → Kina
 spea-0157 [Kortleken] I vilket land förenklades kortsymbolerna till spader, klöver, ruter och hjärter på 1480-talet? → Frankrike
 spea-0158 [Kortleken] Vad var esset ursprungligen i kortleken? → En etta
 spea-0159 [Kortleken] Vad betyder det grekiska ord som kortfärgen spader har fått sitt namn från? → Svärd
+* sped-0109 [Kortlekens historia] Vilka symboler är färgerna i traditionella italienska och spanska kortlekar? → Mynt, bägare, svärd och stavar
+* sped-0110 [Kortlekens historia] Vilket kort ersattes av damen i kortleken på 1400-talet? → Riddaren
+* sped-0169 [Kortlekens historia] Från namnet på vilket kortspel tros ordet joker komma? → Euchre
+* sped-0231 [Kortlekens historia] Efter vad antas det gamla hasardspelet farao ha fått sitt namn? → En kung i en fransk kortlek
 spea-0235 [Kortsamlare] Vem skapade samlarkortspelet Magic: The Gathering? → Richard Garfield
 spo-0122 [Kortspel] Vad kallas knektar, damer och kungar med ett gemensamt namn? → Klädda kort
 spo-0147 [Kortspel] Hur många färger består en vanlig kortlek av? → Fyra
@@ -145,33 +345,86 @@ spea-0236 [Kortspel för alla] I vilket kortspel ska man säga spelets namn när
 spea-0239 [Kortspel för alla] Vilket enkelt kortspel tränar minnet och kallas också komihåg? → Memory
 spea-0164 [Kortspel i världen] Vilket land räknar kortspelet skat som sitt nationalkortspel? → Tyskland
 spea-0165 [Kortspel i världen] Vad symboliserar de tolv sviterna i en japansk hanafuda-kortlek? → Årets månader
+* sped-0163 [Kortspel i världen] Av hur många kort måste en kombination i rummy minst bestå? → Tre
+* sped-0164 [Kortspel i världen] För hur många spelare är kortspelet gin rummy avsett? → Två
+* sped-0165 [Kortspel i världen] Vilken engelsk poet och hovman anses ha skapat kortspelet cribbage? → John Suckling
+* sped-0166 [Kortspel i världen] I vilket land är kortspelet jass särskilt populärt? → Schweiz
+* sped-0167 [Kortspel i världen] Vad betyder ordet durak, som förloraren kallas i det ryska kortspelet? → Dumbom
+* sped-0168 [Kortspel i världen] Från vilket land kommer kortspelet scopa? → Italien
+* spec-0139 [Kortstrider] Vad ska spelaren förstöra hos motståndaren i mobilspelet Clash Royale? → Tornen
 speb-0123 [Krigsspel] Under vilket krig utspelar sig det första Call of Duty? → Andra världskriget
 speb-0124 [Krigsspel] Vilken studio utvecklade det första Call of Duty? → Infinity Ward
+* spec-0152 [Krigsspel] Vilket år kom det första Battlefield-spelet, Battlefield 1942? → 2002
+* sped-0054 [Kubbkastning] På vilken ö arrangeras VM i kubb sedan 1995? → Gotland
+* sped-0055 [Kubbkastning] Vad kallas det förbjudna kastet i kubb där pinnen roterar horisontellt i luften? → Helikopterkast
+* sped-0056 [Kubbkastning] Vad händer om man råkar fälla kungen i kubb innan motståndarens alla kubbar är fällda? → Man förlorar spelet
+* sped-0057 [Kubbkastning] Vad kallas spelet som liknar kubb i Norge? → Kilkasting
+* sped-0058 [Kubbkastning] Vilket påstående om kubb har inte gått att styrka? → Att det är ett gotländskt vikingaspel
+* sped-0059 [Kubbkastning] Hur många vanliga kubbar finns det i ett kubbspel, utöver kungen? → 10
 spea-0212 [Kuben] Vilket yrke hade Ernő Rubik, som uppfann Rubiks kub? → Arkitekt
 spea-0213 [Kuben] Hur många färgade rutor finns det sammanlagt på en vanlig Rubiks kub? → 54
 spea-0214 [Kuben] Med hur många vridningar kan en Rubiks kub alltid lösas, enligt ett bevis från 2010? → 20
 spea-0215 [Kuben] Under vilket årtionde var Rubiks kub som mest populär? → 1980-talet
 spea-0216 [Kuben] Vem gjorde lösningsmetoden CFOP känd, så att den ofta bär hennes namn? → Jessica Fridrich
+* spec-0219 [Kubhopp] Vad ändrar Q*bert på kuberna han hoppar på i arkadspelet från 1982? → Deras färg
+* sped-0238 [Kulan rullar] Vad kallas det när ett flipperspel avbryter bollen för att spelaren skakat för hårt? → Tilt
+* sped-0239 [Kulan rullar] Vilken del saknades på de allra första flipperspelen? → Flipprarna
+* sped-0240 [Kulan rullar] I vilken amerikansk stad var flipperspel förbjudna från 1940-talet till 1976? → New York
+* spec-0118 [Kulregn] Vad kallas shoot 'em up-spel där spelaren ska väja för ett överväldigande regn av projektiler? → Bullet hell
+* sped-0060 [Kungen i mitten] Vad kallas de fällda kubbar som kastas över och reses upp på motståndarens planhalva? → Fältkubbar
+* spec-0014 [Kungens namn] Från vilket lands kök kommer maträtten som gett Bowser hans japanska namn Kuppa? → Korea
 spo-0132 [Kungligt spel] Vilken pjäs ska sättas matt för att man ska vinna ett schackparti? → Kungen
+* sped-0041 [Kägelbanan] Vad saknar ett kägelklot som ett bowlingklot har? → Hål för fingrarna
+* sped-0042 [Kägelbanan] Hur många käglor ställs upp i det klassiska europeiska spelet kägel? → Nio
+* spec-0097 [Köpa sig fördelar] Vad kallas spel där man kan köpa sig fördelar för riktiga pengar? → Pay to win
+* spec-0214 [Labyrinten] När är en bana avklarad i arkadspelet Pac-Man? → När alla piller är uppätna
+* spec-0240 [Labyrinten] Vilka bonussaker kan Pac-Man äta förutom piller? → Frukter
+* spec-0247 [Labyrinten] Vilka färger har de fyra spökena i Pac-Man? → Rött, blått, rosa och orange
+* spec-0079 [Lagbaserat] Vad heter de två lagen i Team Fortress 2? → RED och BLU
+* spec-0250 [Lagskjutare] Vilket år släpptes Blizzards lagbaserade skjutspel Overwatch? → 2016
+* spec-0026 [Legendariskt svärd] Vad heter det legendariska svärdet som hjälten brukar söka efter i Zelda-spelen? → Master Sword
+* spec-0191 [Legosoldaten] Vad heter huvudpersonen i Final Fantasy VII, en före detta soldat? → Cloud
+* sped-0186 [Lek på riktigt] Från vilket engelskt ord kommer ordet lajv, som i levande rollspel? → Live
+* sped-0187 [Lek på riktigt] Vad skiljer lajv från vanligt bordsrollspel? → Man agerar fysiskt med rekvisita
+* spec-0206 [Ljudchippet] Vad hette det berömda ljudchippet i hemdatorn Commodore 64? → SID
+* sped-0095 [Logiska nötter] Vilken känd person påstås, utan belägg, ha hittat på logikgåtan Vem äger zebran? → Albert Einstein
+* sped-0096 [Logiska nötter] I vilken tidskrift publicerades logikgåtan Vem äger zebran? 1962? → Life International
+* sped-0097 [Logiska nötter] Vad döljer sig bakom de två förlorande dörrarna i Monty Hall-problemet? → Getter
+* sped-0098 [Logiska nötter] Vilken logiker skrev de berömda pusslen om riddare och skurkar, Knights and Knaves? → Raymond Smullyan
+* sped-0099 [Logiska nötter] Vem myntade begreppet lateralt tänkande i en bok från 1967? → Edward de Bono
 spea-0155 [Logiska spel] Vilket talsystem används i den vinnande strategin för tändsticksspelet nim? → Binära tal
+* sped-0148 [Lottdragning] Från vilket land härstammar spelet keno? → Kina
+* sped-0149 [Lottdragning] Vad kallas det extra nummer som dras bland de vinnande i Svenska Spels Keno? → Kung Keno
+* sped-0236 [Lottdragning] Hur många siffror i rad behövs för bingo på en vanlig bricka? → Fem
+* sped-0232 [Lyckans hjul] Vilken stad i södra Kina har velat bli Asiens Las Vegas med sina många kasinon? → Macao
+* sped-0233 [Lyckans hjul] Vilket år legaliserades hasardspel i Las Vegas? → 1931
+* sped-0234 [Lyckans hjul] Vad blandas i den roterande trumman i en tombola? → Lotter
+* sped-0235 [Lyckans hjul] Vad händer med jackpotten i lotto om ingen vinner den? → Den växer till nästa omgång
 spea-0226 [Läggspel] Hur många bitar består ett tangram av? → Sju
 spea-0227 [Läggspel] Vilka pusselbitar brukar man börja med när man lägger ett vanligt pussel? → Kantbitarna
 spea-0228 [Läggspel] Vad händer om man byter plats på två brickor i ett femtonspel när man sätter ihop det? → Det blir olösbart
 spea-0229 [Läggspel] Vilken regel gäller när man flyttar skivor i Tornen i Hanoi? → En större skiva får inte ligga på en mindre
 spea-0230 [Läggspel] Hur många olika pentominoer finns det om rotationer och speglingar inte räknas? → 12
+* spec-0182 [Lönnmördare] I vilket land utspelar sig Assassin's Creed II? → Italien
+* spec-0163 [Magiker] Vilken svensk symbol påminner hästarna i spelet Magicka starkt om? → Dalahästen
+* spec-0101 [Magiska krafter] Vad kallas resursen som avgör hur mycket magi en spelfigur kan använda? → Mana
 spea-0221 [Magiska kvadrater] Vilken är den magiska summan i en normal magisk kvadrat med 3 × 3 rutor? → 15
 spea-0222 [Magiska kvadrater] Av vilken storlek finns det ingen magisk kvadrat? → 2x2
+* spec-0221 [Marios jobb] Vilket yrke har Mario i de flesta av Nintendos spel? → Rörmokare
 speb-0042 [Marios värld] Under vilket namn gjorde Mario debut i Donkey Kong 1981? → Jumpman
-speb-0045 [Marios värld] Vilken färg har Luigis tröja och keps? → Grön
+speb-0045 [Marios värld] Vilken färg har tröjan och kepsen hos Marios bror i Nintendos spel? → Grön
 speb-0048 [Marios värld] I vilket spel från 1990 gjorde Yoshi sin debut? → Super Mario World
 speb-0233 [Marios värld] Hur många världar har det första Super Mario Bros.? → Åtta
 spea-0014 [Medeltida fynd] På vilken ö i Yttre Hebriderna hittades en berömd samling schackpjäser från 1100-talet? → Lewis
 spea-0015 [Medeltida fynd] I vilket land tros de berömda Lewispjäserna från 1100-talet ha tillverkats? → Norge
+* spec-0165 [Medeltida ätter] Vilket år börjar handlingen i strategispelet Crusader Kings från 2004? → 1066
+* spec-0104 [Mellan spelandet] Vad kallas en filmsekvens i ett spel där spelaren inte styr och som för handlingen framåt? → Cutscene
 speb-0016 [Microsoft] Till vilken konsol lanserade Microsoft rörelsekameran Kinect 2010? → Xbox 360
 speb-0166 [Minecraft] Vad heter den växtliknande varelse i Minecraft som spränger sig själv? → Creeper
 speb-0167 [Minecraft] Under vilket smeknamn är Minecrafts skapare Markus Persson känd? → Notch
 speb-0168 [Minecraft] Vilket år släpptes version 1.0 av Minecraft? → 2011
 speb-0238 [Minecraft] I vilket spel utforskar och överlever man i en värld byggd av kubformade block? → Minecraft
+* spec-0134 [Mobilgenrer] Vilken spelgenre tillhör mobilspelet Temple Run från 2011? → Endless runner
 speb-0184 [Mobilspel] Vilket finländskt spelbolag gjorde mobilspelet Clash of Clans 2012? → Supercell
 speb-0185 [Mobilspel] Vilka djur har stulit fåglarnas ägg i Angry Birds? → Grisar
 speb-0187 [Mobilspel] Vilket klassiskt spel fanns med i mobiltelefonen Nokia 3310? → Snake
@@ -179,6 +432,7 @@ speb-0225 [Mobilspel] Varför försvann mobilspelet Flappy Bird från appbutiker
 speb-0254 [Mobilspel] Vad använder spelaren för att skjuta iväg fåglarna i Angry Birds? → En slangbella
 var-0038 [Mobilspel] I vilket land har företaget bakom Angry Birds sin bas? → Finland
 var-0039 [Mobilspel] Vilket svenskt företag ligger bakom mobilspelet Candy Crush Saga? → King
+* spec-0232 [Mobilsuccé] I vilket land har företagen bakom mobilspelet Subway Surfers sitt säte? → Danmark
 spea-0132 [Moderna klassiker] Hur många poäng behöver man för att vinna i Settlers of Catan? → 10
 spea-0133 [Moderna klassiker] Vilken historisk händelse inspirerade Klaus Teuber till spelet Catan? → Upptäckten av Island
 spea-0134 [Moderna klassiker] Vad bygger spelarna längs kartan i brädspelet Ticket to Ride? → Järnvägslinjer
@@ -188,20 +442,27 @@ spea-0122 [Monopol] Vilket år lanserade Parker Brothers sällskapsspelet Monopo
 spea-0123 [Monopol] Hur många stationer finns det på spelplanen i Monopol? → Fyra
 spo-0070 [Monopol] I vilken stad utspelar sig den amerikanska originalversionen av Monopol? → Atlantic City
 spo-0071 [Monopol] Hur många rutor har spelplanen i Monopol? → 40
+* sped-0193 [Monster och skatter] Vilket kortspel från 2001 driver med rollspelare som bara vill samla skatter och nå nivå 10? → Munchkin
 spea-0125 [Mordgåtan] Vad heter mordoffret i sällskapsspelet Cluedo? → Doktor Svart
 spea-0126 [Mordgåtan] Vilken färg hör till den misstänkte Överste Senap i Cluedo? → Gul
 spea-0246 [Mordgåtan] Hur många misstänkta personer finns det i Cluedo? → Sex
-spo-0073 [Mordgåtan] Namnet Cluedo kommer av engelskans clue och vilket latinskt ord? → Ludo
+spo-0073 [Mordgåtan] Namnet på det klassiska mordgåtespelet kommer av engelskans clue och vilket latinskt ord? → Ludo
 spo-0173 [Mordgåtan] I vilket sällskapsspel ska man lista ut mördare, mordvapen och mordplats? → Cluedo
+* spec-0050 [Museets föreståndare] Vilket djur är Blathers, som sköter museet i Animal Crossing? → En uggla
+* spec-0210 [Musikspel] Vad kallas musikspel där man ska hålla sig till musikens rytm? → Rytmspel
 speb-0033 [Myntslukare] Vilket av dessa namn bär ett av spökena i Pac-Man? → Clyde
 speb-0036 [Myntslukare] Vilket var det första kommersiella arkadspelet, tillverkat 1971? → Computer Space
 speb-0041 [Myntslukare] Vilken animatör tecknade grafiken i arkadspelet Dragon's Lair från 1983? → Don Bluth
+* spec-0058 [Myst] Vad hittar spelaren i början av Myst, som för hen till en ödslig ö? → En bok
+* spec-0059 [Myst] Vilka bröder skapade äventyrsspelet Myst från 1993? → Rand och Robyn Miller
 speb-0109 [Myter i spel] Vilken mytologi bygger det första God of War från 2005 på? → Grekisk
 speb-0110 [Myter i spel] Vilken gud har Kratos fått i uppdrag att döda i det första God of War? → Ares
 spea-0066 [Mästare på brädet] Vilken nederländare var världsmästare i schack 1935–1937? → Max Euwe
 spea-0067 [Mästare på brädet] I vilket dåvarande storfurstendöme föddes schackvärldsmästaren Michail Botvinnik 1911? → Finland
 spea-0068 [Mästare på brädet] Vem vann FIDE:s första turnering om världsmästartiteln 1948? → Michail Botvinnik
 spea-0069 [Mästare på brädet] Vilken schackvärldsmästare var även operasångare? → Vasilij Smyslov
+* spec-0037 [Många former] Vilken pokémon kan utvecklas till bland annat Vaporeon, Jolteon och Flareon? → Eevee
+* spec-0158 [Mörka sagor] Vilken gammal svensk sed bygger Simogos spel Year Walk på? → Årsgång
 speb-0008 [Nintendo] Vilket spel ingick i paketet när Wii såldes i stora delar av Europa? → Wii Sports
 speb-0010 [Nintendo] Vad heter de avtagbara handkontrollerna till Nintendo Switch? → Joy-Con
 speb-0013 [Nintendo] Vilken Nintendo-konsol från 1995 visade sin grafik i nyanser av rött? → Virtual Boy
@@ -218,6 +479,8 @@ speb-0076 [Nintendos figurer] Vad heter kaptenen som kraschlandar på en okänd 
 speb-0200 [Nintendos figurer] Vad har King K. Rool stulit från Donkey Kong i Donkey Kong Country? → Hans bananer
 speb-0077 [Nintendos historia] Vem grundade Nintendo år 1889? → Fusajiro Yamauchi
 speb-0078 [Nintendos historia] Vem var Nintendos vd från 2002 till sin död 2015? → Satoru Iwata
+* spec-0054 [Nintendos slagsmål] Hur besegrar man en motståndare i Super Smash Bros.? → Genom att slå ut den ur banan
+* spec-0249 [Nivåtaket] Vilken är den högsta nivå en pokémon kan nå i huvudspelen? → Nivå 100
 spea-0142 [Nordiska brädspel] Vad är vanligen kungens mål i det gamla nordiska brädspelet hnefatafl? → Att nå en hörnruta
 spea-0143 [Nordiska brädspel] Vem nedtecknade 1732 reglerna för det samiska brädspelet tablut? → Carl von Linné
 spea-0144 [Nordiska brädspel] Vad kallas den större pjäsen i mitten som ska fällas sist i kubb? → Kungen
@@ -227,13 +490,43 @@ speb-0178 [Nordiskt spelande] I vilket land ligger Remedy Entertainment, studion
 speb-0180 [Nordiskt spelande] Från vilket land kommer IO Interactive, som gör Hitman-spelen? → Danmark
 speb-0183 [Nordiskt spelande] Från vilket land kommer CCP Games, utvecklaren av rymdspelet EVE Online? → Island
 speb-0186 [Nordiskt spelande] Från vilket land kommer spelföretaget Funcom, känt för Anarchy Online och Age of Conan? → Norge
+* spec-0170 [Norsk resa] Vad heter huvudpersonen i det norska äventyrsspelet Den längsta resan från 1999? → April Ryan
+* spec-0012 [Ny Mario-teknik] Vad kan Mario kasta som en bumerang i Super Mario Odyssey från 2017? → Sin hatt
+* spec-0040 [Ny rival] I vilket spel gjorde Knuckles debut 1994, då som Sonics motståndare? → Sonic the Hedgehog 3
+* spec-0248 [Ny rival] Vilken färg har Knuckles i Sonic-spelen? → Röd
+* spec-0166 [Ny stad] Vilket finländskt företag utvecklade stadsbyggarspelet Cities: Skylines från 2015? → Colossal Order
+* spec-0032 [Nya typer] I vilka Pokémon-spel introducerades typen fe? → Pokémon X och Y
+* spec-0161 [Nytt namn] Vad hette skräckspelet Little Nightmares först, innan namnet byttes för att inte förväxlas med Hunger Games? → Hunger
+* spec-0096 [Nytt utseende] Vad kallas ett kosmetiskt utseende som man kan låsa upp eller köpa till sin spelfigur? → Skin
+* spec-0060 [Nöjesparken] Vem skapade simulatorspelet Rollercoaster Tycoon från 1999? → Chris Sawyer
+* spec-0109 [Nöta och nöta] Vad kallas det att om och om igen utföra samma tidsödande sak för att kunna gå vidare i ett spel? → Grinding
+* spec-0027 [Ocarina of Time] Vilket folk är skurken kung över i The Legend of Zelda: Ocarina of Time? → Gerudo
+* spec-0098 [Ofärdigt men spelbart] Vad kallas det när man kan köpa och spela ett spel medan det fortfarande utvecklas? → Early access
+* spec-0111 [Okänd terräng] Vad kallas det som döljer outforskade delar av kartan och fiendens enheter i strategispel? → Fog of war
+* spec-0136 [Om Nom] Vad ska spelaren mata det lilla gröna monstret Om Nom med i Cut the Rope? → Godis
+* spec-0084 [Ond maskin] Vad heter den artificiella intelligens som spelaren ska stoppa i System Shock från 1994? → SHODAN
+* spec-0004 [Ondskans son] Under vilken förklädnad ställer Bowser Jr. till med trubbel i Super Mario Sunshine? → Shadow Mario
+* sped-0002 [Ord från snookern] Vad betydde det engelska slangordet snooker ursprungligen? → En oerfaren kadett
 spea-0223 [Ordgåtor] Vem konstruerade det första moderna korsordet, publicerat 1913? → Arthur Wynne
 spea-0224 [Ordgåtor] Vilken tidning lanserade ordet korsord på svenska 1925? → Svenska Dagbladet
 spea-0225 [Ordgåtor] Vad kallas korsord ofta i vardagligt tal på svenska? → Kryss
 spea-0127 [Ordspel] Hur många bokstavsbrickor finns i ett Scrabblespel? → 100
 spea-0128 [Ordspel] Hur stor är spelplanen i Scrabble? → 15 gånger 15 rutor
 spo-0072 [Ordspel] Under vilket namn såldes Scrabble länge i Sverige? → Alfapet
+* spec-0236 [Ormen växer] Vad måste spelaren hindra ormen från att krocka med i Snake-spel? → Hinder och sig själv
+* spec-0006 [Paddan Wart] Vad kastar spelaren mot Warts mun för att besegra honom i Super Mario Bros. 2? → Grönsaker
+* spec-0024 [Parallellvärlden] Vad heter parallellvärlden där The Legend of Zelda: Majora's Mask utspelar sig? → Termina
 speb-0226 [Partyspel] Vad behöver man för att sjunga i Sonys Singstar? → Mikrofoner
+* spec-0213 [Partyspel] Vad för slags spel är Buzz! till Playstation? → Frågesport
+* sped-0171 [Patienser] Vad säger man på svenska om en patiens som lyckas? → Att den går ut
+* sped-0172 [Patienser] I vilken ordning bygger man sviter i patiensen Spindelharpan? → Fallande från kung till ess
+* sped-0214 [Patienser] Vilka fyra kort ska ligga kvar när man lyckas med patiensen Idioten? → Essen
+* spec-0073 [Peka och klicka] Vilket spel har gett namn åt LucasArts klassiska äventyrsmotor SCUMM? → Maniac Mansion
+* spec-0068 [Persisk prins] Vad heter den onde vesiren i Prince of Persia från 1989? → Jaffar
+* sped-0023 [Pilkastning] Hur många poäng ger den yttre gröna ringen runt mitten av en darttavla? → 25
+* sped-0024 [Pilkastning] I hur många sektioner med poäng är en vanlig darttavla indelad? → 20
+* sped-0025 [Pilkastning] Vad ger en pil som träffar den inre smala ringen halvvägs in på en darttavla? → Tredubbla poängen
+* spec-0108 [Pixelfigurer] Vad kallas en tvådimensionell bild som utgör en figur eller ett föremål i ett 2D-spel? → Sprite
 spea-0033 [Pjäsernas gång] Vilken bokstav brukar springarens drag liknas vid? → L
 spea-0248 [Pjäsernas gång] Hur många rutor kan kungen normalt flytta i ett drag i schack? → En
 spea-0249 [Pjäsernas gång] Hur många steg får en bonde som mest gå i sitt allra första drag i schack? → Två
@@ -252,6 +545,14 @@ spea-0184 [Poker] Hur många olika pokerhänder med fem kort finns det i en vanl
 spea-0185 [Poker] Vad kallas den högsta pokerhanden, ess till tia i samma färg? → Royal straight flush
 spea-0186 [Poker] Vad kallas en pokerhand med tretal och ett par? → Kåk
 spea-0187 [Poker] Hur många egna kort, så kallade hålkort, får varje spelare i Texas hold'em? → Två
+* sped-0114 [Poker] I vilket land uppstod poker på 1800-talet? → USA
+* sped-0121 [Poker] Vem vinner om den ena pokerspelaren har tretal och den andra två par? → Den med tretal
+* sped-0122 [Poker] Vad kallas en pokerhand med fem kort i följd som inte alla har samma färg? → Stege
+* sped-0123 [Poker] Vilken färg är mest värd när två spelare har varsin royal flush i poker? → Ingen, alla färger är lika
+* sped-0124 [Poker] Vad kallas föremålet som visar vem som är giv vid ett pokerbord? → Dealer button
+* sped-0125 [Poker] Vilket pokerspel spelas i huvudtävlingen i World Series of Poker? → No limit Texas hold'em
+* sped-0129 [Pokerlegender] Vilken amatör, som bara spelat på internet, vann World Series of Poker 2003? → Chris Moneymaker
+* sped-0130 [Pokerlegender] Vilken starthand i poker har fått namnet Doyle Brunson? → Tia och tvåa
 speb-0064 [Pokémon] Hur många olika pokémon finns i de första spelen Pokémon Röd och Blå? → 151
 speb-0066 [Pokémon] Vilket företag utvecklade mobilspelet Pokémon Go från 2016? → Niantic
 speb-0068 [Pokémon] Vilka färger bar namnen på de första japanska Pokémon-spelen 1996? → Röd och Grön
@@ -262,35 +563,108 @@ spo-0197 [Pokémon] Vilka två engelska ord har namnet Pokémon dragits samman a
 speb-0065 [Pokémonvärlden] I vilken region utspelar sig Pokémon Röd och Blå? → Kanto
 speb-0067 [Pokémonvärlden] Vilket nummer har Bulbasaur i den nationella Pokédexen? → Nummer 1
 speb-0201 [Pokémonvärlden] Vilket djur är Pikachu utformad som? → En mus
+* spec-0033 [Pokémonvärlden] Vilken ögrupp inspirerade spelvärlden Alola i Pokémon Sun och Moon? → Hawaii
+* spec-0034 [Pokémonvärlden] Vilket land är regionen Galar i Pokémon Sword och Shield baserad på? → Storbritannien
+* spec-0035 [Pokémonvärlden] I vilken region utspelar sig Pokémon Guld och Silver? → Johto
+* sped-0020 [Poolns stjärnor] Från vilket land kommer poolspelaren Efren Reyes, kallad Magikern? → Filippinerna
+* sped-0227 [Poängen med korten] Vad innebär det att lägga sig i poker? → Man ger upp potten
+* sped-0228 [Poängen med korten] Vad kallas samlingen av alla insatser under en pokergiv? → Pott
+* sped-0229 [Poängen med korten] Vilket kort betecknas med bokstaven T i pokerlitteratur? → Tian
+* sped-0230 [Poängen med korten] Hur många spelare deltar i det tyska kortspelet skat? → Tre
+* spec-0138 [Prinsessan Ida] Vilken konstnärs bilder har pusselspelet Monument Valley ofta jämförts med? → M.C. Escher
 speb-0054 [Prisade spel] Vilket år vann The Legend of Zelda: Breath of the Wild Game of the Year på The Game Awards? → 2017
 speb-0055 [Prisade spel] Vilket spel vann Game of the Year på The Game Awards 2021? → It Takes Two
+* spec-0053 [Prisjägaren] Vad kallas förmågan som låter Samus Aran rulla ihop sig till en boll i Metroid? → Morph Ball
+* spec-0199 [Professor Layton] Vad löser spelaren framför allt i spelserien Professor Layton? → Pussel
+* sped-0244 [Puckar på brädet] Från vilket land tros det biljardliknande brädspelet carrom komma? → Indien
+* sped-0245 [Puckar på brädet] Vad ska man stöta ner i hålen i brädspelet couronne? → Träringar
+* sped-0246 [Puckar på brädet] Hur skjuter man iväg pucken i spelet carrom? → Man knäpper med fingrarna
 speb-0237 [Pussel på skärmen] Vilket klassiskt spel går ut på att ordna olika fallande figurer? → Tetris
+* sped-0100 [Pusselbitar] Hur många pinnar har spelet Tornen i Hanoi? → Tre
+* sped-0101 [Pusselbitar] Hur många rutor rymmer ramen i ett femtonspel? → 16
+* sped-0102 [Pusselbitar] Vilken dansk uppfinnare skapade somakuben år 1936? → Piet Hein
+* sped-0103 [Pusselbitar] Av hur många bitar består en somakub? → Sju
+* spec-0105 [Pusselgenrer] Vilken spelgenre tillhör Bejeweled och Candy Crush Saga? → Match-3
 spea-0231 [Pusselkungar] I vilken tidskrift skrev Martin Gardner sina berömda spalter om matematiska spel och pussel? → Scientific American
 spea-0232 [Pusselkungar] Vilken amerikansk pusselmakare var också en av de främsta konstruktörerna av schackproblem? → Sam Loyd
 speb-0092 [Pusselspel] Vilken figur sjunger sången Still Alive i slutet av Portal? → GLaDOS
+* sped-0019 [På Shakespeares scen] I vilken av Shakespeares pjäser föreslår en drottning att man ska spela biljard? → Antonius och Cleopatra
 spo-0045 [På franska] Vad säger en schackspelare som vill rätta till en pjäs utan att behöva flytta den? → J'adoube
+* sped-0047 [På grusplanen] Var måste en spelare stå när klotet kastas i pétanque? → Med båda fötterna i en ring
+* sped-0048 [På grusplanen] Till hur många poäng spelas ett parti boule i regel? → 13
+* sped-0049 [På grusplanen] Vad kallas det i boule när ens klot slår bort motståndarens och stannar på dess plats? → Carreau
+* sped-0050 [På grusplanen] Ur vilket äldre kulspel från Provence utvecklades pétanque? → Jeu provençal
+* sped-0051 [På grusplanen] Hur många klot har varje spelare när man spelar trippel i boule? → Två
+* sped-0043 [På gräsmattan] Vilken engelsk sjöhjälte spelade enligt legenden bowls när den spanska armadan närmade sig? → Francis Drake
+* sped-0044 [På gräsmattan] Vad är speciellt med kloten i bowls? → De rullar inte rakt
+* sped-0045 [På gräsmattan] Vad kallas det lilla målklotet man siktar mot i bowls? → Jack
+* sped-0046 [På gräsmattan] I vilken stad skrev en advokat de moderna reglerna för bowls 1848–1849? → Glasgow
+* sped-0150 [På kasinot] Vad betyder det italienska ordet casino ursprungligen? → Litet hus
+* sped-0151 [På kasinot] I vilken stad öppnade det första kända kasinot, Ridotto, år 1638? → Venedig
+* sped-0152 [På kasinot] Vad betyder det franska ordet hasard, som gett hasardspel dess namn? → Slump
+* sped-0153 [På kasinot] Vad syftar armen på i namnet enarmad bandit? → Spakens hävarm på sidan
+* sped-0154 [På kasinot] Under vilket varumärke återinfördes spelautomater i Sverige 1996? → Jack Vegas
+* sped-0155 [På kasinot] Vad kallas den kasinoanställda som snurrar roulettehjulet och ropar ut vinnande nummer? → Croupier
 spo-0005 [På puben] Vilken är den högsta möjliga poängen med tre pilar i dart? → 180
 spo-0081 [På puben] Hur många poäng ger en träff i den inre röda mittcirkeln, bullseye, i dart? → 50
 spea-0114 [På rad] Vem kan alltid vinna i Fyra i rad om den spelar rätt? → Den som börjar
 spea-0115 [På rad] Hur slutar tre i rad om båda spelarna spelar helt rätt? → Oavgjort
 spea-0116 [På rad] Hur många i rad behöver man för att vinna i luffarschack? → Fem
+* spec-0103 [På tangentbordet] Vilka fyra tangenter används traditionellt för att förflytta sig i pc-spel? → W, A, S och D
 spo-0123 [På tyska] Vad heter den tyska varianten av Fia med knuff? → Mensch ärgere Dich nicht
 speb-0074 [Racing] Vilket år släpptes det första Mario Kart-spelet, Super Mario Kart? → 1992
 speb-0229 [Racing] Vilket företag står bakom racingspelserien Need for Speed? → Electronic Arts
 speb-0250 [Racing] I vilken sorts fordon tävlar Mario och hans vänner i Mario Kart? → Gokart
+* spec-0121 [Racingfusk] Vad kallas det när datorstyrda motståndare i racingspel plötsligt kommer ikapp spelaren? → Rubber banding
+* spec-0123 [Raketfart] Vad kallas tekniken att skjuta en raket mot sina egna fötter för att hoppa högre? → Rocket jumping
+* spec-0193 [Rare-klassiker] Vilka djur är Banjo och Kazooie i Nintendo 64-spelet Banjo-Kazooie? → En björn och en fågel
+* spec-0086 [Realtidsstrategi] Vilket realtidsstrategispel från 1992 inspirerade skaparna av Warcraft: Orcs & Humans? → Dune II
 speb-0003 [Retrokonsoler] Vilket år släpptes spelkonsolen Atari 2600? → 1977
 speb-0006 [Retrokonsoler] Vilken Sega-konsol slutade tillverkas redan 2001, knappt ett och ett halvt år efter Europalanseringen? → Dreamcast
 speb-0030 [Retrokonsoler] Vilken spelkonsol från 1982 hade en inbyggd skärm med vektorgrafik? → Vectrex
+* spec-0204 [Retroljud] Från vilket årtionde kom den kända musiken i Grand Theft Auto: Vice City? → 1980-talet
+* spec-0228 [Roblox] Vem skapar många av spelen på plattformen Roblox? → Användarna själva
+* spec-0043 [Robotfabriken] Vad har skurken spärrat in i sina robotar, Badniks, i det första Sonic-spelet? → Skogsdjur
+* spec-0110 [Rollfördelning] Vad kallas en tålig figur som drar till sig fiendernas attacker så att lagkamraterna kan anfalla? → Tank
 spea-0233 [Rollspel] Vilka två personer skapade rollspelet Dungeons & Dragons? → Gary Gygax och Dave Arneson
 spea-0234 [Rollspel] Vad kallas spelledaren i Dungeons & Dragons på engelska? → Dungeon master
 speb-0097 [Rollspel] Vad heter draken som enligt en profetia ska förstöra världen i Skyrim? → Alduin
 speb-0098 [Rollspel] I vilken fiktiv värld ligger provinsen Skyrim? → Tamriel
 speb-0129 [Rollspel] Vilken mangatecknare, känd för Dragon Ball, designade figurerna i Dragon Quest? → Akira Toriyama
 speb-0142 [Rollspel] Vilken fantasyförfattare bidrog med material till spelet Elden Ring från 2022? → George R.R. Martin
+* sped-0177 [Rollspel på nätet] I vilken webbserie spelar en grupp amerikanska röstskådespelare Dungeons & Dragons? → Critical Role
+* spec-0074 [Rollspelsvärldar] I vilken fiktiv värld utspelar sig rollspelsserien Ultima huvudsakligen? → Britannia
 spea-0190 [Roulette] Hur många fack har ett europeiskt roulettehjul? → 37
 spea-0191 [Roulette] Vad skiljer det amerikanska roulettehjulet från det europeiska? → Det har en dubbelnolla
 spea-0192 [Roulette] Vad betyder ordet roulette på franska? → Litet hjul
 spea-0243 [Roulette] Vilken färg har nollan på ett roulettehjul? → Grön
+* sped-0142 [Runt hjulet] Vilken fransk matematiker sägs ha uppfunnit rouletten? → Blaise Pascal
+* sped-0143 [Runt hjulet] I vilken tysk kurort lanserade bröderna Blanc rouletten med en enda nolla 1843? → Bad Homburg
+* sped-0144 [Runt hjulet] Åt vilket håll snurrar kulan i roulette i förhållande till hjulet? → I motsatt riktning
+* sped-0145 [Runt hjulet] Vilken summa får man om man adderar alla nummer på ett europeiskt roulettehjul? → 666
+* sped-0146 [Runt hjulet] Vad gör man efter varje förlust enligt spelsystemet martingal? → Dubblar insatsen
+* sped-0126 [Runt pokerbordet] Hur gammal måste man minst vara för att delta i pokertävlingen World Series of Poker i Las Vegas? → 21 år
+* sped-0127 [Runt pokerbordet] Hur många egna kort får varje spelare i Omaha hold'em? → Fyra
+* sped-0128 [Runt pokerbordet] Vilken stad har Texas lagstiftande församling utsett till Texas hold'ems födelseplats? → Robstown
+* sped-0183 [Runt rollspelsbordet] Vad styr invånarna i det humoristiska framtidsrollspelet Paranoia? → En dator
+* sped-0184 [Runt rollspelsbordet] Vilken genre blandas med cyberpunk i rollspelet Shadowrun från 1989? → Fantasy
+* sped-0185 [Runt rollspelsbordet] Vilken amerikansk stad har spelmässan Gen Con fått sitt namn efter? → Lake Geneva
+* spec-0066 [Rymdhandel] Vad syftar titeln på i rymdhandelsspelet Elite från 1984? → Den högsta stridsrangen
+* spec-0235 [Rymdinvasion] Vad ska spelaren skjuta ner i arkadspelet Space Invaders från 1978? → Utomjordingar
+* spec-0010 [Rymdmamma] I vilket spel är Rosalina adoptivmamma till de stjärnliknande varelserna Lumas? → Super Mario Galaxy
+* spec-0194 [Rymdmekanikern] Vad för slags varelse är Clank i spelserien Ratchet & Clank? → En robot
+* spec-0051 [Rymdpiloter] Under vilket namn släpptes Star Fox i Europa 1993? → Starwing
+* spec-0052 [Rymdpiloter] Vad heter rymdskeppet som spelaren flyger i Star Fox-spelen? → Arwing
+* spec-0186 [Rymdäventyr] Vad heter rymdskeppet som kommendör Shepard för befäl över i Mass Effect? → Normandy
+* spec-0177 [Rån i Los Santos] Hur många spelbara huvudpersoner har berättelsen i Grand Theft Auto V? → Tre
+* spec-0154 [Samarbetsspel] Vad måste Leo och Vincent göra i Hazelights spel A Way Out? → Rymma från ett fängelse
+* sped-0196 [Samlarkort] Hur många färger har korten i Magic: The Gathering? → Fem
+* sped-0197 [Samlarkort] Vilken landskapstyp ger främst röd mana i Magic: The Gathering? → Berg
+* sped-0198 [Samlarkort] Vilket år släpptes samlarkortspelet Magic: The Gathering? → 1993
+* sped-0199 [Samlarkort] Vad hette prototypen till Magic: The Gathering? → Mana Clash
+* sped-0200 [Samlarkort] Vad betyder den japanska titeln Yu-Gi-Oh!, på manga- och samlarkortserien? → Spelkungen
+* sped-0201 [Samlarkort] Vilken korttyp behövs för att figurerna ska kunna anfalla i Pokémons samlarkortspel? → Energikort
+* spec-0122 [Samma figur, ny färg] Vad kallas det när spelfigurer bara skiljer sig åt genom att färgerna har bytts ut? → Palette swap
 var-0005 [Schack] Vilken schackpjäs kan bara röra sig diagonalt? → Löparen
 var-0032 [Schack] Vad heter schackdraget där kungen och ett torn flyttas i samma drag? → Rockad
 var-0033 [Schack] Hur många rutor har ett schackbräde? → 64
@@ -311,7 +685,7 @@ spea-0047 [Schackautomater] Vilken fransk härskare besegrades enligt uppgift av
 spea-0048 [Schackdatorer] Vem publicerade 1950 en artikel om hur datorprogram skulle kunna spela schack? → Claude Shannon
 spea-0049 [Schackdatorer] Vilket år vann Deep Blue för första gången ett parti mot en regerande världsmästare? → 1996
 spea-0050 [Schackdatorer] Vilket företags dotterbolag presenterade schackprogrammet AlphaZero 2017? → Google
-spea-0060 [Schackets kungar] Mot vem spelade Wilhelm Steinitz den första officiella VM-matchen i schack 1886? → Johannes Zukertort
+spea-0060 [Schackets kungar] Vem förlorade den första officiella VM-matchen i schack 1886? → Johannes Zukertort
 spea-0061 [Schackets kungar] I vilken stad föddes den förste officielle schackvärldsmästaren Wilhelm Steinitz? → Prag
 spea-0062 [Schackets kungar] Vilken schackspelare var världsmästare åren 1894–1921? → Emanuel Lasker
 spea-0063 [Schackets kungar] Vilket yrke hade schackvärldsmästaren Emanuel Lasker? → Matematiker
@@ -341,12 +715,12 @@ spo-0049 [Schackpjäser] Vilken schackpjäs går som ett torn och en löpare til
 spo-0171 [Schackpjäser] Vilken schackpjäs brukar anses ha lägst värde? → Bonden
 spea-0025 [Schackrating] Vad är Arpad Elo mest känd för att ha skapat? → Ett ratingsystem för spelstyrka
 spea-0026 [Schackrating] Vilken schackspelare nådde i maj 2014 FIDE-ratingtalet 2882? → Magnus Carlsen
-spea-0002 [Schackregler] Vad kallas rockad med det torn som står närmast kungen? → Kort rockad
+spea-0002 [Schackregler] Vad kallas schackdraget med det torn som står närmast kungen? → Kort rockad
 spea-0003 [Schackregler] Hur många drag i följd utan bondedrag eller slag ger rätt att begära remi i schack? → 50
 spea-0004 [Schackregler] Hur många gånger måste samma ställning ha uppstått för att ett schackparti ska kunna bli remi? → Tre
 spo-0042 [Schackregler] Vad kallas det när en bonde slår en motståndarbonde som just gått två steg förbi den? → En passant
 spea-0077 [Schackstjärnor] I vilken stad föddes schackvärldsmästaren Garri Kasparov? → Baku
-spea-0081 [Schackstjärnor] Vad blev Magnus Carlsen först i historien med år 2014? → Att ha alla tre VM-titlarna samtidigt
+spea-0081 [Schackstjärnor] Vad blev världsmästaren i schack först i historien år 2014? → Att ha alla tre VM-titlarna samtidigt
 spea-0082 [Schackstjärnor] Vilken spelare gick 2017–2018 obesegrad i 100 klassiska partier på toppnivå? → Ding Liren
 spea-0083 [Schackstjärnor] Från vilken indisk stad kommer både Viswanathan Anand och Gukesh Dommaraju? → Chennai
 spea-0084 [Schackstjärnor] Vilket år blev Gukesh Dommaraju den yngste världsmästaren i schack genom tiderna? → 2024
@@ -369,20 +743,26 @@ speb-0017 [Sega] Vilken Sega-konsol släpptes i Japan 1994 som svar på Sonys Pl
 speb-0062 [Sega] Vilka två ord har gett Sega dess namn? → Service Games
 speb-0063 [Sega] I vilken stad grundades Sega år 1940? → Honolulu
 speb-0231 [Sega] Vilket spelföretags maskot är Sonic the Hedgehog? → Sega
+* spec-0011 [Semester på ön] Vad är F.L.U.D.D., som Mario bär på ryggen i Super Mario Sunshine? → En vattenkanon
 spea-0217 [Sifferpussel] Hur många siffror måste minst vara ifyllda från början i ett sudoku med en enda lösning? → 17
 spea-0218 [Sifferpussel] Vilket japanskt förlag gav sudoku dess namn 1984? → Nikoli
 spea-0219 [Sifferpussel] Vilken matematisk struktur utgör lösningen till ett sudoku? → En latinsk kvadrat
 spea-0220 [Sifferpussel] Vilket var det ursprungliga engelska namnet på logikspelet kakuro? → Cross Sums
 spo-0067 [Sifferpussel] I vilket land uppfanns sudoku i sin moderna form? → USA
 spo-0146 [Sifferpussel] Vilka siffror ska placeras ut i ett vanligt sudoku? → 1 till 9
+* spec-0196 [Silent Hill] Vad täcker ofta staden i skräckspelserien Silent Hill? → Dimma
 speb-0153 [Simulatorer] Vem skapade livssimulatorn The Sims, som släpptes 2000? → Will Wright
 speb-0154 [Simulatorer] Vilken roll har spelaren i Simcity från 1989? → Borgmästare
 speb-0241 [Simulatorer] Vad heter det påhittade språket som figurerna talar i The Sims? → Simlish
+* spec-0071 [Skelettnoir] Vilken högtid präglar stora delar av designen i äventyrsspelet Grim Fandango? → De dödas dag
 speb-0083 [Skjutspel] Kring vilken planet kretsar månarna där Doom från 1993 utspelar sig? → Mars
 speb-0084 [Skjutspel] Vilket id Software-spel från 1992 blev genombrottet för förstapersonsskjutare? → Wolfenstein 3D
 speb-0085 [Skjutspel] Vilket id Software-spel från 1996 använde äkta 3D-modeller i stället för platta sprites? → Quake
 speb-0093 [Skjutspel] Vilket spel var Counter-Strike från början en modifikation av? → Half-Life
 speb-0179 [Skjutspel] I vilken stad utspelar sig Max Payne från 2001? → New York
+* sped-0178 [Skräck runt bordet] Vad förlorar rollfigurerna när de lär sig mer om fasorna i skräckrollspelet Call of Cthulhu? → Sin mentala hälsa
+* sped-0179 [Skräck runt bordet] Vilket skräckrollspel gavs ut av svenska Äventyrsspel 1991 och översattes senare till engelska? → Kult
+* sped-0180 [Skräck runt bordet] Vilken biblisk gestalt är den första vampyren i rollspelet Vampire: The Masquerade? → Kain
 speb-0132 [Skräckspel] Under vilket namn är Resident Evil känt i Japan? → Biohazard
 speb-0134 [Skräckspel] Utanför vilken fiktiv stad utspelar sig det första Resident Evil? → Raccoon City
 speb-0139 [Skräckspel] Vilken släkt kämpar mot greve Dracula i Castlevania-serien? → Belmont
@@ -390,18 +770,44 @@ speb-0135 [Slagsmål] Vilket företag utvecklade fightingspelet Street Fighter I
 speb-0136 [Slagsmål] Vilket företag utvecklade arkadspelet Mortal Kombat från 1992? → Midway Games
 speb-0137 [Slagsmål] Vilken Mortal Kombat-figur fryser sina motståndare till is? → Sub-Zero
 speb-0251 [Slagsmål] Vilket land representerar Chun-Li i Street Fighter II? → Kina
+* sped-0012 [Smeknamn vid bordet] Vilket smeknamn har Ronnie O'Sullivan fått för sin snabba spelstil? → The Rocket
+* sped-0033 [Smeknamn vid tavlan] Vilket smeknamn hade den femfaldige världsmästaren i dart Eric Bristow? → The Crafty Cockney
 speb-0131 [Smygspel] Vad heter huvudpersonen i Metal Gear Solid från 1998? → Solid Snake
 speb-0181 [Smygspel] Vad kallas yrkesmördaren i spelserien Hitman? → Agent 47
+* sped-0241 [Små banor] Hur många hål har en vanlig runda på en minigolfbana? → 18
+* sped-0242 [Små banor] Vad kallas det på svenska att sänka bollen på ett enda slag i minigolf? → En spik
+* sped-0243 [Små banor] Vilket är det högsta antal slag man kan få på ett hål i minigolf? → Sju
+* spec-0057 [Små vandrare] Vad kunde spelaren inte göra med figurerna i Lemmings, till skillnad från i andra plattformsspel? → Styra dem direkt
+* spec-0041 [Snabb igelkott] Vilken stor ädelsten vaktar Knuckles i Sonic-spelen? → Master Emerald
+* spec-0045 [Snabb igelkott] Vilken färg har igelkotten Amy Rose i Sonic-spelen? → Rosa
+* spec-0112 [Snabba knapptryck] Vad kallas det när spelaren plötsligt måste trycka på en visad knapp inom kort tid för att lyckas? → Quick time event
+* spec-0099 [Snabbresor] Vad kallas funktionen som låter spelaren förflytta sig direkt till redan upptäckta platser? → Fast travel
 spea-0005 [Snabbschack] Hur lång betänketid har varje spelare som mest i ett blixtparti? → 10 minuter
+* sped-0011 [Snookerns hem] I vilken engelsk stad ligger The Crucible, där VM i snooker spelats sedan 1977? → Sheffield
+* sped-0006 [Snookerns historia] Vem vann den berömda VM-finalen i snooker 1985 på sista svarta bollen? → Dennis Taylor
+* sped-0007 [Snookerns historia] Vilken spelare dominerade snookern på 1990-talet med sju VM-titlar? → Stephen Hendry
+* sped-0008 [Snookerns historia] Vilken snookerspelare gick till sex VM-finaler utan att vinna någon av dem? → Jimmy White
+* sped-0009 [Snookerns historia] Vilken snookerspelare dominerade 1980-talet och sades synas oftare i tv än premiärministern? → Steve Davis
+* sped-0010 [Snookerns historia] Vad kallas det i snooker att vinna VM, UK Championship och Masters? → Triple Crown
+* sped-0248 [Snookerns stjärnor] Från vilket land kommer snookerspelaren Ding Junhui? → Kina
+* sped-0249 [Snookerns stjärnor] Från vilket land kommer Neil Robertson, som vann VM i snooker 2010? → Australien
+* sped-0250 [Snookerns stjärnor] Vilket smeknamn fick den nordirländske snookermästaren Alex Higgins för sin rappa spelstil? → Hurricane
+* sped-0003 [Snookerregler] Hur många poäng får motståndaren minst vid en foul i snooker? → 4
+* sped-0004 [Snookerregler] Vilken av de färgade bollarna i snooker är värd minst, två poäng? → Gul
+* sped-0005 [Snookerregler] Vad kallas ett break på minst 100 poäng i snooker? → Century
+* spec-0198 [Solgudinnan] I vilken djurform uppträder solgudinnan Amaterasu i spelet Ōkami? → En vit varg
 speb-0057 [Sonic] Vilken färg har Sonics skor? → Röda
 speb-0058 [Sonic] Vilken sorts djur är Sonics vän Tails? → En räv
 speb-0059 [Sonic] Vilken sorts djur är Knuckles i Sonic-spelen? → Ett myrpiggsvin
 speb-0060 [Sonic] Vilket annat namn har Sonics ärkefiende Dr. Eggman? → Robotnik
 speb-0061 [Sonic] Vad samlar Sonic på för att klara sig när han nuddar en fiende? → Ringar
+* spec-0038 [Sonics vänner] Vilket fullständigt namn har Sonics vän Tails? → Miles Prower
+* spec-0039 [Sonics vänner] Hur många svansar har Sonics vän Tails? → Två svansar
 speb-0014 [Sony] Vilket skivformat använde Playstation 2 för sina spel? → Dvd
 speb-0027 [Sony] Vilket lagringsmedium använde den första Playstation för sina spel? → Cd-skivor
 speb-0207 [Sony] Vilket år lanserades Playstation 5? → 2020
 speb-0209 [Sony] Vilket japanskt teknikföretag tillverkar Playstation-konsolerna? → Sony
+* spec-0207 [Soundtrack] Vilken musikgenre präglar soundtracket i actionspelet Brütal Legend? → Heavy metal
 spea-0070 [Sovjetisk skola] I vilken stad föddes schackvärldsmästaren Michail Tal? → Riga
 spea-0071 [Sovjetisk skola] Vilken schackvärldsmästare föddes 1929 i Tbilisi av armeniska föräldrar? → Tigran Petrosian
 spea-0196 [Spel om pengar] Vilket år förbjöds enarmade banditer i Sverige? → 1979
@@ -409,6 +815,15 @@ spea-0197 [Spel om pengar] I vilket lands lottospel från 1500-talet har bingo s
 spea-0198 [Spel om pengar] Hur många nummer av 35 skulle man pricka in när Lotto startade i Sverige 1980? → Sju
 spea-0199 [Spel om pengar] Hur många fotbollsmatcher har man tippat på Stryktipset sedan 1969? → 13
 spea-0200 [Spel om pengar] Vilket år hade Stryktipset premiär? → 1934
+* sped-0065 [Spel på däck] Var är shuffleboard ett särskilt populärt tidsfördriv? → På kryssningsfartyg
+* sped-0218 [Spel på film] Vid vilket universitet studerar korträknarna i filmen 21 från 2008? → MIT
+* sped-0219 [Spel på film] Vilket spel ägnar sig Paul Newmans rollfigur åt i filmen Fifflaren från 1961? → Biljard
+* sped-0220 [Spel på film] Vem spelar Paul Newmans unga biljardlärling i filmen The Color of Money från 1986? → Tom Cruise
+* sped-0221 [Spel på film] Vem spelar pokerspelaren Mike McDermott i filmen Rounders från 1998? → Matt Damon
+* sped-0222 [Spel på film] Vilken sport ägnar sig The Dude och hans vänner åt i The Big Lebowski? → Bowling
+* spec-0115 [Spel på rekordtid] Vad kallas ett evenemang där deltagarna gör ett spel från grunden på mycket kort tid? → Game jam
+* spec-0102 [Spela och prata] Vad kallas videor där en spelare kommenterar medan hen spelar igenom ett spel? → Let's Play
+* spec-0117 [Spelar sig självt] Vad kallas spel där man gör framsteg även när man inte spelar eller har stängt av spelet? → Idle game
 spea-0193 [Spelbanken] Vilken arkitekt byggde det nya kasinot i Monte Carlo, invigt 1878? → Charles Garnier
 spea-0194 [Spelbanken] Vilka har länge varit förbjudna att gå in på kasinot i Monte Carlo? → Monacos egna medborgare
 spea-0195 [Spelbanken] Vem uppfann den enarmade banditen? → Charles Fey
@@ -438,27 +853,43 @@ speb-0007 [Spelmaskiner] Vilken Nintendo-konsol från 2001 använde små optiska
 speb-0117 [Spelmotorer] Vad heter Epic Games spelmotor, som andra utvecklare kan licensiera? → Unreal Engine
 speb-0081 [Spelmusik] Vem komponerade originalmusiken till Super Mario Bros.? → Koji Kondo
 speb-0128 [Spelmusik] Vilken kompositör skrev musiken till Final Fantasy-spelen från starten 1987? → Nobuo Uematsu
+* spec-0044 [Spelmusik] Från vilket japanskt band kom Masato Nakamura, som skrev musiken till det första Sonic-spelet? → Dreams Come True
+* spec-0070 [Spelmusik] Vem gjorde bakgrundsmusiken till förstapersonsskjutaren Quake? → Trent Reznor
+* spec-0077 [Spelmusik] Vem skrev sången Still Alive, som avslutar spelet Portal? → Jonathan Coulton
+* spec-0174 [Spelmusik] I vilken svensk stad lockade spelmusikkonserten Joystick 17 000 åhörare 2006? → Malmö
 speb-0217 [Spelmässor] I vilken stad hölls spelmässan E3 nästan varje år från 1995? → Los Angeles
 speb-0218 [Spelmässor] I vilken tysk stad arrangeras spelmässan Gamescom? → Köln
 speb-0002 [Spelpionjärer] Vilken uppfinnare brukar kallas tv-spelens fader och belönades 2006 för att ha uppfunnit hemkonsolen? → Ralph Baer
-speb-0037 [Spelpionjärer] Vilket företag grundade Nolan Bushnell året efter att han designat Computer Space? → Atari
+speb-0037 [Spelpionjärer] Vilket företag grundade Nolan Bushnell 1972? → Atari
 speb-0079 [Spelskapare] Vilken utbildning hade Shigeru Miyamoto när han kom till Nintendo 1977? → Industridesign
 speb-0080 [Spelskapare] Vilken spelserie inspirerades av Shigeru Miyamotos utflykter i grottor utanför Kyoto? → The Legend of Zelda
 speb-0082 [Spelskapare] Vilken del av handkontrollen utvecklade Gunpei Yokoi på Nintendo? → Styrkorset
 speb-0130 [Spelskapare] Vilken japansk spelutvecklare skapade Metal Gear Solid? → Hideo Kojima
+* spec-0088 [Spelsnack] Vad kallas det när en spelfigur dyker upp igen efter att ha dött? → Respawn
+* spec-0089 [Spelsnack] Vad kallas det när en spelare håller sig kvar på samma plats för att överraska andra i skjutspel? → Camping
 speb-0103 [Spelstudior] Vilka bröder var med och grundade Rockstar Games 1998? → Sam och Dan Houser
 speb-0111 [Spelstudior] I vilket land har spelföretaget Ubisoft sitt huvudkontor? → Frankrike
 speb-0115 [Spelstudior] Från vilket företag kom fyra av Activisions fem grundare 1979? → Atari
 speb-0125 [Spelstudior] Vilken spelserie var polska CD Projekts debut som spelutvecklare? → The Witcher
+* spec-0176 [Spelstäder] Vilken verklig stad är Los Santos i Grand Theft Auto V baserad på? → Los Angeles
 speb-0147 [Speltermer] Vad kallas dolda överraskningar i spel, som rummet med utvecklarens namn i Ataris Adventure 1979? → Påskägg
 speb-0213 [Speltermer] Vad kallas det att försöka klara ett datorspel på kortast möjliga tid? → Speedrun
 speb-0243 [Speltermer] Vad kallas spel där man får tillgång till det mesta av innehållet gratis? → Free-to-play
 speb-0245 [Speltermer] Vad kallas ett virtuellt föremål som ger ett slumpmässigt urval av andra föremål? → Lootlåda
+* spec-0144 [Spelvaluta] Vad heter valutan i Fortnite? → V-Bucks
+* spec-0055 [Splatoon] Vad är målet i en vanlig match i Splatoon? → Att täcka störst yta med sitt lags bläck
 speb-0227 [Sportspel] Vilken sport spelar man med raketbilar i Rocket League? → Fotboll
-speb-0246 [Sportspel] Vilken sport handlar EA Sports spelserie FIFA om? → Fotboll
+speb-0246 [Sportspel] Vilken sport handlade EA Sports spelserie FIFA om? → Fotboll
+* spec-0135 [Spring för livet] Vad har upptäcktsresanden i Temple Run gjort när spelet börjar? → Stulit en uråldrig relik
+* spec-0008 [Spöken i Svampriket] Vad gör spökena Boo i Mario-spelen när Mario tittar på dem? → De håller för ögonen
+* spec-0002 [Spökjakt] Vad för slags apparat är Poltergust 3000, som Luigi använder i Luigi's Mansion? → En dammsugare
+* spec-0113 [Spöklika spel] Vad kallas ett spel som annonseras och utvecklas länge men aldrig släpps eller ställs in? → Vaporware
 spea-0166 [Sticktagning] I vilket land uppstod kortspelet whist på 1600-talet? → England
 spea-0167 [Sticktagning] Vad syftar namnet whist troligen på? → Att man ska vara tyst
 spea-0168 [Sticktagning] Hur många kort får varje spelare i en giv i whist? → 13
+* sped-0224 [Stjärnor vid bordet] I vilket kortspel tillhörde filmstjärnan Omar Sharif världseliten? → Bridge
+* sped-0225 [Stjärnor vid bordet] I vilket kortspel tävlar landslag om Bermuda Bowl? → Bridge
+* sped-0226 [Stjärnor vid bordet] Vilket kortspel undervisade britten Edmond Hoyle i och skrev en populär handledning om på 1740-talet? → Whist
 spea-0118 [Strategispel] I vilket land gavs strategispelet Risk ut första gången 1957? → Frankrike
 spea-0119 [Strategispel] Vad föreställer spelbrädet i Risk? → En världskarta
 spea-0120 [Strategispel] Vilken flyttbar pjäs är den enda som kan slå fältmarskalken i Stratego? → Spionen
@@ -469,13 +900,15 @@ speb-0157 [Strategispel] Vad heter den giftiga utomjordiska substansen i Command
 speb-0158 [Strategispel] Vilken studio skapade realtidsstrategispelet Command & Conquer? → Westwood Studios
 speb-0215 [Streaming] Vilket företag köpte streamingtjänsten Twitch 2014? → Amazon
 speb-0044 [Super Mario] Efter vem fick Nintendos Mario sitt namn? → Nintendos hyresvärd
-speb-0047 [Super Mario] Vilken sorts djur är Koopas, Bowsers folk i Super Mario Bros.? → Sköldpaddor
+speb-0047 [Super Mario] Vilken sorts djur är Koopas i Super Mario Bros.? → Sköldpaddor
 speb-0232 [Super Mario] Vad förvandlar Mario till Super Mario i Super Mario Bros.? → En magisk svamp
 speb-0253 [Super Mario] Vad använder Yoshi för att fånga och äta upp saker? → Sin långa tunga
 speb-0043 [Svampriket] Vilket yrke hade Mario i sitt debutspel Donkey Kong? → Snickare
 speb-0046 [Svampriket] I vilket rike är Prinsessan Peach kronprinsessa? → Svampriket
 speb-0049 [Svampriket] I vilket Game Boy-spel dök Wario upp för första gången 1992? → Super Mario Land 2
 speb-0234 [Svampriket] Vad heter Marios dinosauriekompis i Nintendos spel? → Yoshi
+* spec-0001 [Svampriket] Vilket land är prinsessan Daisy prinsessa över i Mario-spelen? → Sarasaland
+* spec-0007 [Svampriket] Vilken matsvamp är de bruna svampfienderna i Mario-spelen baserade på? → Shiitake
 spea-0112 [Svart och vitt] Efter vad har brädspelet Othello fått sitt namn? → En tragedi av Shakespeare
 spea-0113 [Svart och vitt] Vad hette det äldre spelet som Othello bygger på? → Reversi
 spo-0043 [Svart och vitt] Vad kallas det när spelaren vid draget saknar lagliga drag men inte står i schack? → Patt
@@ -483,12 +916,31 @@ spo-0131 [Svart och vitt] Vad kallas ett oavgjort parti i schack? → Remi
 spea-0146 [Svarta och vita stenar] Hur många linjer har ett vanligt go-bräde i varje riktning? → 19
 spea-0149 [Svarta och vita stenar] Var på brädet placerar man stenarna i go? → På linjernas skärningspunkter
 spea-0245 [Svarta och vita stenar] Vilka färger har stenarna i brädspelet go? → Svarta och vita
+* sped-0017 [Svensk biljard] I vilken biljardgren har svensken Torbjörn Blomdahl blivit världsmästare flera gånger? → Trevallars carambole
+* sped-0029 [Svensk dart] Vilken svensk vann den prestigefyllda darttävlingen News of the World 1978 och 1980? → Stefan Lord
 speb-0192 [Svensk e-sport] I vilken ort grundades spelfestivalen Dreamhack 1994? → Malung
 speb-0193 [Svensk e-sport] Vilket svenskt lag vann det första världsmästerskapet CPL Winter i Counter-Strike 2001? → Ninjas in Pyjamas
 speb-0194 [Svensk e-sport] Vilket svenskt lag vann The International i Dota 2 år 2013? → Alliance
+* spec-0243 [Svensk e-sport] Under vilket alias är den svenska Counter-Strike-ikonen Emil Christensen känd? → HeatoN
+* spec-0244 [Svensk e-sport] Vilket svenskt lag vann den första majorturneringen i Counter-Strike: Global Offensive, på DreamHack Winter 2013? → Fnatic
+* spec-0159 [Svensk skräck] I vilken svensk stad har Frictional Games, skaparna av skräckspelet Amnesia, sin bas? → Helsingborg
+* spec-0160 [Svensk skräck] Var vaknar Daniel utan minne i skräckspelet Amnesia: The Dark Descent? → I ett preussiskt slott
+* spec-0151 [Svensk spelteknik] Vad heter DICE:s svenska spelmotor, känd för att klara förstörbara spelmiljöer? → Frostbite
 spea-0179 [Svenska kortspel] Från vilket franskt hasardspel härstammar det svenska kortspelet kille? → Coucou
 spea-0180 [Svenska kortspel] Från vilket lands kortspel myllymatti härstammar troligen skitgubbe? → Finland
+* sped-0115 [Svenska kortspel] Vilket kortspel har kallats Sveriges nationalkortspel? → Vira
+* sped-0116 [Svenska kortspel] Vad isolerade enligt traditionen deltagarna vid tinget på Vira bruk, där kortspelet vira ska ha uppfunnits? → Ett snöoväder
+* sped-0158 [Svenska kortspel] Vilket kort kallas stora kasino i kortspelet kasino? → Ruter tio
+* sped-0159 [Svenska kortspel] Vilket kortspel, troligen uppfunnet i Sverige omkring 1980, blandar pokerhänder med spel om sista sticket? → Chicago
+* sped-0160 [Svenska kortspel] Vem tar hem potten i det gamla svenska kortspelet femkort? → Den som vinner sista sticket
+* sped-0170 [Svenska kortspel] Vad går kortspelet plump, även kallat beredskap, ut på? → Att ta precis så många stick som man bjudit
 spea-0145 [Svenska rollspel] Vilket år kom det svenska rollspelet Drakar och Demoner ut första gången? → 1982
+* sped-0181 [Svenska rollspel] Under vilket namn gavs rollspelet Drakar och Demoner ut på engelska av Fria Ligan? → Dragonbane
+* sped-0182 [Svenska rollspel] Vad har hänt med civilisationen i det svenska rollspelet Mutant från 1984? → Den har kollapsat efter en epidemi
+* sped-0188 [Svenska rollspel] Vilket svenskt förbund samlar föreningar för bland annat rollspel, brädspel och lajv? → Sverok
+* spec-0149 [Svenska spelbolag] Vilken svensk spelstudio utvecklade Mirror's Edge från 2008? → DICE
+* spec-0164 [Svenska spelbolag] Vilken svensk studio utvecklade Helldivers 2 från 2024? → Arrowhead Game Studios
+* spec-0234 [Svenska spelbolag] I vilken svensk stad grundades Coffee Stain Studios av högskolestudenter 2010? → Skövde
 speb-0056 [Svenska spelskapare] Vilken svensk filmregissör grundade spelstudion Hazelight 2014? → Josef Fares
 speb-0169 [Svenska spelskapare] Hos vilket spelbolag arbetade Markus Persson innan han grundade Mojang? → King
 speb-0170 [Svenska spelstudior] I vilken stad grundades spelstudion DICE 1992? → Växjö
@@ -501,6 +953,7 @@ spea-0021 [Svenskt schack] Vilken placering nådde Sverige vid schackolympiaden 
 spea-0098 [Svenskt schack] I vilken kyrka finns Albertus Pictors målning där Döden spelar schack? → Täby kyrka
 spea-0099 [Svenskt schack] Vem blev 1992 den femte kvinnan i världen att få titeln stormästare i schack? → Pia Cramling
 spea-0100 [Svenskt schack] Vilken svensk stormästare stannade i Argentina 1939–1948 sedan kriget brutit ut under schack-OS? → Gideon Ståhlberg
+* spec-0119 [Svåra spel] Efter vilken spelserie har den svåra spelgenren soulslike fått sitt namn? → Dark Souls
 spea-0140 [Sällskapsspel] Vad hette den första kommersiella versionen av Sänka skepp, utgiven i USA 1931? → Salvo
 spea-0141 [Sällskapsspel] Vilka fyra färger har cirklarna på spelmattan i Twister? → Röd, blå, gul och grön
 spea-0241 [Sällskapsspel] Vilket sällskapsspel går ut på att lagkamraterna ska gissa vad en i laget ritar? → Pictionary
@@ -511,34 +964,58 @@ spo-0203 [Taktik på brädet] Vad kallas ett schackdrag som hotar flera av motst
 spea-0160 [Tarot] Hur många kort har en tarotkortlek? → 78
 spea-0161 [Tarot] I vilket land uppstod tarotleken på 1400-talet? → Italien
 spea-0162 [Tarot] Vad heter det onumrerade trumfkortet i en tarotlek? → Narren
+* spec-0124 [Teleporterat] Vad kallas det att döda en motståndare genom att teleportera sig till platsen där den står? → Telefrag
+* spec-0072 [Tentakelns dag] Vilken färg har tentakeln som vill ta över världen i Day of the Tentacle? → Lila
 speb-0150 [Tetris] Vad betyder prefixet tetra i namnet Tetris? → Fyra
 speb-0151 [Tetris] För vilken dator skrevs den allra första versionen av Tetris? → Elektronika 60
 speb-0152 [Tetris] Vilket spel följde med Game Boy när den lanserades i Nordamerika 1989? → Tetris
 speb-0165 [Textäventyr] Vid vilket universitet skapades textäventyret Zork? → MIT
+* spec-0067 [Textäventyr] Vilket företags första produkt blev textäventyret Zork? → Infocom
+* spec-0205 [Tiden rinner ut] Vad händer med musiken i Super Mario Bros. när spelaren börjar få ont om tid? → Tempot höjs
 speb-0038 [Tidiga datorspel] Vilken apparat visade bilden i det tidiga datorspelet Tennis for Two från 1958? → Ett oscilloskop
 speb-0149 [Tidiga datorspel] Vilket år patenterades Cathode-Ray Tube Amusement Device, det första kända elektroniska spelet? → 1947
+* spec-0023 [Tidsloopen] Hur lång tidscykel upplever huvudpersonen om och om igen i The Legend of Zelda: Majora's Mask? → Tre dagar
 spea-0181 [Tjugoett] Vilken poängsumma ska man komma så nära som möjligt i Black Jack? → 21
 spea-0182 [Tjugoett] Vid vilken poäng måste dealern stanna i Black Jack? → 17
 spea-0183 [Tjugoett] Hur mycket ger en black jack, ess plus tiovärt kort, normalt i vinst? → 1,5 gånger insatsen
-speb-0120 [Tomb Raider] Vad var Lara Croft från början tänkt att heta? → Laura Cruz
+* sped-0137 [Tjugoett eller inte] Vilken poäng ska handen komma så nära som möjligt i baccarat? → 9
+* sped-0138 [Tjugoett eller inte] Hur många poäng är en kung värd i baccarat? → 0
+* sped-0139 [Tjugoett eller inte] Vilket annat namn på baccarat används bland annat på svenska kasinon? → Punto banco
+* sped-0140 [Tjugoett eller inte] Vad betyder chemin de fer, namnet på en variant av baccarat? → Järnväg
+* sped-0147 [Tjugoett eller inte] Vad kallas den som kastar tärningarna i craps? → Shooter
+speb-0120 [Tomb Raider] Vad var huvudpersonen i Tomb Raider från början tänkt att heta? → Laura Cruz
 speb-0121 [Tomb Raider] Vilket yrke har Tomb Raiders Lara Croft? → Arkeolog
 speb-0122 [Tomb Raider] Vilken studio utvecklade det första Tomb Raider 1996? → Core Design
+* spec-0132 [Trädgårdsförsvar] Vad ger solrosorna spelaren i Plants vs. Zombies? → Solenergi
+* spec-0238 [Trädgårdsförsvar] Vad ska spelaren skydda mot zombierna i Plants vs. Zombies? → Sitt hus
 spo-0089 [Tv-spelshistoria] Under vilket namn lanserades NES i Japan 1983? → Famicom
 spo-0090 [Tv-spelshistoria] Vilken serie handhållna spel blev Nintendos första internationella succé 1980? → Game & Watch
 spo-0178 [Tv-spelshistoria] Vem kidnappar prinsessan i Nintendos Super Mario Bros.? → Bowser
 spo-0179 [Tv-spelshistoria] Vilket år lanserades Nintendos Super Mario Bros.? → 1985
 spo-0204 [Tv-spelshistoria] Vilken spelutvecklare fick sin första chans hos Nintendo och skapade Donkey Kong? → Shigeru Miyamoto
+* spec-0153 [Två bröder] Hur styr man de två bröderna i Brothers: A Tale of Two Sons? → Med var sin spak på samma handkontroll
+* spec-0031 [Typfördelar] Vilken typ av attacker är markpokémon immuna mot? → Elattacker
+* spec-0075 [Tänk med portaler] Vilka färger har de två portalerna som spelaren skapar i Portal? → Blå och orange
+* spec-0076 [Tänk med portaler] Vilket föremål med ett rosa hjärta måste spelaren bära med sig genom en testkammare i Portal? → Weighted Companion Cube
 spo-0068 [Tärning och bräde] Hur många pjäser har varje spelare i backgammon? → 15
 spea-0201 [Tärningen är kastad] Vilken summa har två motstående sidor på en vanlig sexsidig tärning? → 7
 spea-0204 [Tärningen är kastad] I vilka nutida länder har man hittat tärningar av djurben från omkring 3000 f.Kr.? → Pakistan och Iran
 spea-0205 [Tärningen är kastad] Vilka valörer finns på en pokertärning? → Ess, kung, dam, knekt, 10 och 9
 spea-0206 [Tärningen är kastad] Vad betyder tärningsslaget 2T6 i rollspel? → Två sexsidiga tärningar
+* sped-0189 [Tärningskast] Vilken geometrisk kropp har formen av en fyrsidig tärning? → Tetraeder
+* sped-0212 [Tärningskast] Hur många små grisar används som tärningar i sällskapsspelet Kasta gris? → Två
 spea-0211 [Tärningsspel] Vilka ögonsummor ger direkt vinst på öppningskastet i craps? → 7 eller 11
 var-0074 [Tärningsspel] Hur många tärningar används i Yatzy? → Fem
+* spec-0171 [Ubisoft-katastrof] Under vilken shoppingdag börjar smittan spridas i Tom Clancy's The Division? → Black Friday
 speb-0177 [Udda spel] Vilket datum släpptes Goat Simulator på Steam 2014? → 1 april
+* spec-0180 [Uncharted] Vilket yrke har Nathan Drake i Uncharted-spelen? → Skattjägare
+* spec-0156 [Unravel] Vad är figuren Yarny i pusselspelet Unravel gjord av? → Garn
+* spec-0157 [Unravel] Naturen runt vilken svensk stad inspirerade landskapen i Unravel? → Umeå
+* spec-0063 [Ur slottet] Vad heter soldaten som spelaren styr i Wolfenstein 3D? → B.J. Blazkowicz
 spea-0109 [Uråldriga spel] Från vilket forntida land kommer brädspelet senet? → Egypten
 spea-0110 [Uråldriga spel] Vad kallas spelfamiljen där man flyttar kulor eller frön mellan gropar i ett bräde? → Mancala
-spea-0111 [Uråldriga spel] Från vilket språk kommer ordet mancala? → Arabiska
+spea-0111 [Uråldriga spel] Från vilket språk kommer namnet på det gamla brädspelet där man flyttar kulor eller frön mellan gropar? → Arabiska
+* spec-0183 [Utopin] Var ligger staden Rapture i spelet Bioshock? → Under havet
 spea-0074 [VM i schack] Vilken världsmästare räknas som den mest framgångsrike turneringsspelaren i schack, med minst 150 segrar? → Anatolij Karpov
 spea-0078 [VM i schack] Vem bröt sig 1993 loss från FIDE tillsammans med Garri Kasparov och spelade en egen VM-match? → Nigel Short
 spea-0079 [VM i schack] Vem besegrade Garri Kasparov i en VM-match i London år 2000? → Vladimir Kramnik
@@ -547,21 +1024,38 @@ speb-0086 [Valve] Vad heter den tystlåtne fysikern man spelar som i Half-Life? 
 speb-0088 [Valve] I vilken amerikansk delstats öken ligger forskningsanläggningen Black Mesa i Half-Life? → New Mexico
 speb-0090 [Valve] Från vilket företag kom Valves grundare Gabe Newell och Mike Harrington? → Microsoft
 speb-0239 [Valve] Vad är Valves tjänst Steam? → En spelportal
+* spec-0192 [Vapensmeden] Från vilken svensk stad kommer vapensmeden Torbjörn i Overwatch? → Göteborg
+* sped-0001 [Vid biljardbordet] Vilken brittisk officer brukar räknas som snookerns uppfinnare? → Neville Chamberlain
+* sped-0015 [Vid biljardbordet] Vad saknar ett carambolebord till skillnad från pool- och snookerbord? → Hål
+* sped-0016 [Vid biljardbordet] Hur många bollar spelar man med i carambole? → Tre
 spo-0006 [Vid biljardbordet] Hur många poäng ger ett maximumbreak i snooker i normalfallet? → 147
 spo-0007 [Vid biljardbordet] I vilket land uppfanns snooker år 1875? → Indien
+* sped-0021 [Vid darttavlan] På vilken höjd över golvet ska mitten av en darttavla sitta? → 173 cm
+* sped-0022 [Vid darttavlan] Hur långt från darttavlan ska fotmärket, kastlinjen, vara? → 237 cm
+* sped-0111 [Vid kortbordet] Vad kallas det när man saknar kort i den färg som spelas? → Renons
+* sped-0112 [Vid kortbordet] Vad kallas högen som spelarna drar nya kort från under ett kortspel? → Talong
+* sped-0113 [Vid kortbordet] Vad kallas spelaren som börjar spelet, oftast den som sitter till vänster om given? → Förhand
+* sped-0013 [Vid poolbordet] Vilka bollar är vita med en färgad rand i poolbiljard? → Nummer 9–15
+* sped-0014 [Vid poolbordet] Vilken boll måste alltid träffas först i 9-ball? → Den med lägst nummer
 spea-0001 [Vid schackbrädet] Hur många pjäser har varje spelare när ett schackparti börjar? → 16
 spea-0031 [Vid schackbrädet] På vilken ruta står den vita damen när ett schackparti börjar? → d1
 spea-0035 [Vid schackbrädet] Vad kallas de åtta lodräta rutraderna på ett schackbräde? → Linjer
 spea-0036 [Vid schackbrädet] Vilken hörnruta ska vara ljus när schackbrädet placeras rätt? → Hörnrutan närmast till höger
 spea-0247 [Vid schackbrädet] Vilka schackpjäser står i brädets hörn när ett parti börjar? → Tornen
 speb-0104 [Vilda västern] Vad heter huvudpersonen i Red Dead Redemption från 2010? → John Marston
-speb-0204 [Wii] Vilken av dessa sporter ingår i Wii Sports från 2006? → Bowling
+* spec-0179 [Vilda västern] Vad heter huvudpersonen i Red Dead Redemption 2 från 2018? → Arthur Morgan
+* sped-0216 [Vilda västern] Vilka kort ingår i pokerhanden som kallas Död mans hand? → Svarta ess och svarta åttor
+* sped-0217 [Vilda västern] Vilken revolverman sköts ihjäl under ett pokerparti i Deadwood 1876? → Wild Bill Hickok
+* spec-0133 [Växter mot zombier] Vilken spelgenre tillhör Plants vs. Zombies från 2009? → Tower defense
+* sped-0120 [Whist] Hur bestäms trumffärgen i klassisk engelsk whist? → Sista kortet i given visas upp
+speb-0204 [Wii] Vilken av dessa sporter fanns i spelet som följde med Wii-konsolen 2006? → Bowling
 speb-0205 [Wii] Vad påminner Wiis handkontroll Wii Remote om till utseendet? → En fjärrkontroll
 speb-0206 [Wii] Vilket tillbehör att stå på följde med spelet Wii Fit? → Wii Balance Board
 spea-0188 [World Series] I vilken stad avgörs World Series of Poker? → Las Vegas
 spea-0189 [World Series] Vad får varje turneringsvinnare i World Series of Poker förutom prispengar? → Ett armband
+* spec-0231 [World of Warcraft] Vad drabbade spelarna i World of Warcraft under Corrupted Blood-incidenten 2005? → En virtuell pandemi
 speb-0119 [Xbox] Vilket spel från 2001 var en av lanseringstitlarna till den första Xbox? → Halo: Combat Evolved
-speb-0202 [Xbox] Vad heter den AI som följer Master Chief i Halo-spelen? → Cortana
+speb-0202 [Xbox] Vad heter den AI som följer huvudpersonen i Halo-spelen? → Cortana
 speb-0203 [Xbox] Vad heter supersoldaten som är huvudperson i Halo-spelen? → Master Chief
 spea-0207 [Yatzy] Hur många kast får man högst per tur i Yatzy? → Tre
 spea-0208 [Yatzy] Hur många poäng måste man minst ha på övre delen av Yatzyprotokollet för att få bonus? → 63
@@ -569,10 +1063,16 @@ spea-0209 [Yatzy] Vilken amerikansk spelmakare köpte 1956 rättigheterna till t
 spea-0210 [Yatzy] Vilken är den högsta möjliga poängsumman i Yatzy? → 374
 speb-0219 [Youtube] Vilken youtubare hade världens största youtubekanal mellan 2013 och 2019? → Pewdiepie
 speb-0050 [Zelda] I vilket land utspelar sig det första The Legend of Zelda från 1986? → Hyrule
-speb-0051 [Zelda] Vem är skurken som Link ska besegra i det första The Legend of Zelda? → Ganon
+speb-0051 [Zelda] Vem är skurken som spelaren ska besegra i det första The Legend of Zelda? → Ganon
 speb-0052 [Zelda] Vad letar Link efter åtta delar av i det första The Legend of Zelda? → Triforce
 speb-0053 [Zelda] Vilket Zelda-spel från 1998 var det första i serien med 3D-grafik? → Ocarina of Time
+* spec-0020 [Zelda 1986] Vad gjorde ett batteri i kassetten möjligt i det första The Legend of Zelda? → Att spara sina framsteg
+* spec-0222 [Zeldas hjälte] Vilken färg har hjältens tunika i Zelda-spelen? → Grön
 speb-0108 [Äventyrsspel] Vad heter de två huvudpersonerna i The Last of Us från 2013? → Joel och Ellie
 speb-0159 [Äventyrsspel] Vad vill Guybrush Threepwood bli i The Secret of Monkey Island? → Pirat
 speb-0160 [Äventyrsspel] Vilket spelbolag gav ut peka-och-klicka-äventyret The Secret of Monkey Island 1990? → Lucasfilm Games
+* spec-0150 [Över hustaken] Vad heter huvudpersonen i Mirror's Edge, en kurir som springer över hustaken? → Faith Connors
+* spec-0137 [Över vägen] Vilket djur är standardfiguren i mobilspelet Crossy Road? → En kyckling
+* spec-0201 [Överlevarna] Vad kämpar de fyra överlevarna mot i Left 4 Dead? → Zombier
 speb-0176 [Överlevnad] I vilken miljö utspelar sig överlevnadsspelet Valheim från svenska Iron Gate? → Vikingamiljö
+* spec-0114 [Övertid] Vad kallas det när spelutvecklare tvingas arbeta mycket övertid inför en deadline? → Crunch

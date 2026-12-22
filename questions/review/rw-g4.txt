@@ -1,153 +1,182 @@
-REWORD kunb-0006: Vilken plats var Akhenatons nyanlagda huvudstad, som han kallade Atons horisont? | options: Luxor / Memfis / Amarna / Giza | correct: Amarna
-   GIVES AWAY kunb-0005: Vilken farao förbjöd de gamla gudarna och lät dyrka solskivan Aton som ende gud? → Akhenaton
-   note: names Akhenaton, the answer to the Aton-worship question
-REWORD kunb-0071: Över vilken japansk marionettstat utropades Puyi till kejsare 1934? | options: Mengjiang / Manchukuo / Formosa / Korea | correct: Manchukuo
-   GIVES AWAY kunb-0070: Vem var Kinas siste kejsare? → Puyi
-   note: names Puyi, the answer to 'Kinas siste kejsare'
-REWORD kunb-0073: Vem blev 1912, efter Sun Yat-sen, den nya Republiken Kinas andra president? | options: Chiang Kai-shek / Yuan Shikai / Li Yuanhong / Wang Jingwei | correct: Yuan Shikai
-   GIVES AWAY kunb-0072: Vem grundade det kinesiska partiet Kuomintang? → Sun Yat-sen
-   note: names Sun Yat-sen, the answer to the Kuomintang founder question
-REWORD kuna-0018: Vilket talfel kämpade den brittiske kungen Georg VI med? | options: Stamning / Läspning / Heshet / Sluddring | correct: Stamning
-   GIVES AWAY kuna-0215: Vem var drottning Elizabeth II:s far? → Georg VI
-   note: names Georg VI, the answer to Elizabeth II's father
-REWORD kuna-0199: Vad miste Kristian IV i ett sjöslag mot svenskarna 1644? | options: Ett ben / Synen på ena ögat / Hörseln på ena örat / Sin högra hand | correct: Synen på ena ögat
-   GIVES AWAY kuna-0231: Vilken dansk kung lät bygga Rundetårn i Köpenhamn? → Kristian IV
-   note: names Kristian IV, the answer to the Rundetårn question
-REWORD kuna-0095: I vilken sjö dog Bayerns kung Ludvig II under oklara omständigheter 1886? | options: Ammersee / Chiemsee / Starnbergsjön / Bodensjön | correct: Starnbergsjön
-   GIVES AWAY kuna-0228: Vilken bayersk kung lät bygga slotten Neuschwanstein, Linderhof och Herrenchiemsee? → Ludvig II
-   note: names Ludvig II, the answer to the Neuschwanstein question
-REWORD kuna-0233: Vilket kungahus efterträdde Tudor på Englands tron 1603? | options: Stuart / Windsor / Hannover / York | correct: Stuart
-   GIVES AWAY kuna-0007: Vilket kungahus grundades när Henrik VII tog Englands tron 1485? → Tudor
-   note: names Tudor, the answer to the Henrik VII house question
-REWORD kuna-0122: Vem var den förste Romanov på den ryska tronen, från 1613? | options: Michail Romanov / Fjodor Romanov / Aleksej Romanov / Peter den store | correct: Michail Romanov
-   GIVES AWAY his-0130: Vilken ätt styrde Ryssland från 1613 till 1917? → Romanov
-   note: names Romanov, the answer to the 1613-1917 dynasty question
-REWORD kuna-0135: Vem blev Spaniens förste kung av huset Bourbon, år 1700? | options: Karl III / Ferdinand VI / Karl IV / Filip V | correct: Filip V
-   GIVES AWAY kuna-0052: Vilket franskt kungahus grundades av Henrik IV? → Bourbon
-   note: names Bourbon, the answer to Henrik IV's house question
-REWORD kuna-0196: Vilken prinsessa av ätten Hohenzollern gifte sig Gustav II Adolf med? | options: Kristina av Holstein / Hedvig Eleonora / Maria Eleonora / Ulrika Eleonora | correct: Maria Eleonora
-   GIVES AWAY kuna-0097: Vilken ätt fick kurfurstendömet Brandenburg på 1400-talet och blev senare tyskt kejsarhus? → Hohenzollern
-   note: names Hohenzollern, the answer to the Brandenburg house question
-REWORD kuna-0083: Hur många barn födde den österrikiska härskarinnan Maria Teresia? | options: 6 / 21 / 16 / 10 | correct: 16
-   GIVES AWAY kuna-0058: Vem var Marie-Antoinettes mor? → Maria Teresia
-   note: names Maria Teresia, the answer to Marie-Antoinette's mother
-REWORD kunb-0040: Vilken inflytelserik hustru till Süleyman I kom ursprungligen från Ukraina? | options: Kösem / Mihrimah / Roxelana / Hafsa Sultan | correct: Roxelana
-   GIVES AWAY kunb-0039: Vilken osmansk sultan kallas ofta den magnifike? → Süleyman I
-   note: names Süleyman I, the answer to 'den magnifike'
-REWORD kunb-0080: Vem räknas med Toyotomi Hideyoshi och Tokugawa Ieyasu som de tre krigsherrar som enade Japan? | options: Oda Nobunaga / Minamoto no Yoritomo / Takeda Shingen / Ashikaga Takauji | correct: Oda Nobunaga
-   GIVES AWAY kunb-0081: Vilken japansk krigsherre av bondehärkomst styrde landet med titeln kampaku på 1580-talet? → Toyotomi Hideyoshi
-   note: names Toyotomi Hideyoshi, the answer to the kampaku question
-REWORD kunb-0260: Vilken titel antog Babur 1526 som härskare över det indiska Mogulriket? | options: Stormogul / Maharaja / Shah / Negus | correct: Stormogul
-   GIVES AWAY kunb-0049: Vem grundade Mogulriket i Indien? → Babur
-   note: names Babur, the answer to who founded the Mughal empire
-REWORD kunb-0032: Vilken sagolikt rik kung av Lydien förlorade sitt rike till perserkungen Kyros II? | options: Krösus / Midas / Gyges / Alyattes | correct: Krösus
-   GIVES AWAY kunb-0024: Vem räknas som den förste verklige kungen i den persiska akemeniddynastin? → Kyros II
-   note: names Kyros II, the answer to first Achaemenid king
-REWORD kunb-0223: Vad betyder hedersnamnet Atatürk, som Mustafa Kemal fick 1933? | options: Turkarnas ledare / Turkarnas fader / Den segrande / Republikens son | correct: Turkarnas fader
-   GIVES AWAY his-0098: Vem blev den turkiska republikens förste president 1923? → Mustafa Kemal Atatürk
-   note: names Mustafa Kemal, the answer to Turkey's first president
-REWORD kuna-0172: Med vilken maträtt ska Erik XIV enligt traditionen ha förgiftats? | options: Fisksoppa / Kålsoppa / Havregröt / Ärtsoppa | correct: Ärtsoppa
-   GIVES AWAY kuna-0171: Vilken svensk kung gifte sig med knektdottern Karin Månsdotter? → Erik XIV
-   note: names Erik XIV, the answer to the Karin Månsdotter question
-REWORD kuna-0194: Vilket vetenskapligt intresse var kung Gustaf VI Adolf känd för? | options: Astronomi / Arkeologi / Geologi / Ornitologi | correct: Arkeologi
-   GIVES AWAY kuna-0193: Vilken kung hade en plantskola på Sofiero fram till sin död 1973? → Gustaf VI Adolf
-   note: names Gustaf VI Adolf, the answer to the Sofiero question
-REWORD kuna-0184: Vilket år genomförde Gustav III sin statskupp? | options: 1789 / 1792 / 1771 / 1772 | correct: 1772
-   GIVES AWAY his-0049: Vilken svensk kung sköts på en maskeradbal på Operan 1792? → Gustav III
-   note: names Gustav III, the answer to the masquerade ball question
-REWORD kuna-0245: Vad kallades det palatskomplex som Nero lät bygga i Rom efter den stora branden? | options: Castel Sant'Angelo / Ara Pacis / Domus Aurea / Villa Hadriana | correct: Domus Aurea
-   GIVES AWAY his-0052: Vilken kejsare regerade när Rom drabbades av den stora branden år 64? → Nero
-   note: names Nero, the answer to the Rome fire 64 question
-REWORD kuna-0080: Vad betyder kejsar Fredrik I:s smeknamn Barbarossa? | options: Rödskägg / Lejonhjärta / Svartskägg / Järnhand | correct: Rödskägg
-   GIVES AWAY kuna-0079: Vilken tysk-romersk kejsare drunknade i en flod under tredje korståget 1190? → Fredrik I Barbarossa
-   note: names Barbarossa/Fredrik I, the answer to the drowned emperor question
-REWORD kuna-0197: Vem var far till den danske kungen Harald Blåtand? | options: Hardeknut / Gorm den gamle / Sven Tveskägg / Knut den store | correct: Gorm den gamle
-   GIVES AWAY his-0093: Vilken dansk kung lät resa den stora Jellingestenen? → Harald Blåtand
-   note: names Harald Blåtand, the answer to the Jelling stone question
-REWORD kunb-0097: Vem efterträdde Sukarno och var Indonesiens president 1967–1998? | options: Mohammad Hatta / Habibie / Abdurrahman Wahid / Suharto | correct: Suharto
-   GIVES AWAY kunb-0096: Vem var det självständiga Indonesiens förste president? → Sukarno
-   note: names Sukarno, the answer to Indonesia's first president
-REWORD kuna-0069: Vilken fransk kung var den siste som kröntes i katedralen i Reims, 1825? | options: Ludvig XVIII / Karl X / Ludvig XVI / Ludvig Filip I | correct: Karl X
-   GIVES AWAY kuna-0070: I vilken stads katedral kröntes de franska kungarna? → Reims
-   note: names Reims, the answer to the French coronation city question
-REWORD kuna-0049: Vilken fransk kung kunde krönas i Reims tack vare Jeanne d'Arc? | options: Ludvig XI / Karl VII / Karl VI / Karl VIII | correct: Karl VII
-   GIVES AWAY kuna-0070: I vilken stads katedral kröntes de franska kungarna? → Reims
-   note: names Reims, the answer to the French coronation city question
-REWORD kunb-0199: Vilken brittisk premiärminister hade en varm vänskap med drottning Victoria, som avskydde hans rival Gladstone? | options: Benjamin Disraeli / Lord Palmerston / Robert Peel / Lord Salisbury | correct: Benjamin Disraeli
-   GIVES AWAY kunb-0200: Vilken liberal brittisk premiärminister innehade posten i fyra omgångar på 1800-talet? → William Ewart Gladstone
-   note: names Gladstone, the answer to the four-time PM question
-REWORD kuna-0131: Vilken spansk kung lät uppföra slottet och klostret El Escorial? | options: Ferdinand II / Filip III / Karl V / Filip II | correct: Filip II
-   GIVES AWAY kuna-0229: Var ligger Spaniens monarker sedan Karl V begravda? → El Escorial
-   note: names El Escorial, the answer to the Spanish royal burial place question
-REWORD kuna-0249: Vem var mor till Jakob I av England, tidigare Jakob VI av Skottland? | options: Maria av Guise / Elisabet I / Margareta Tudor / Maria Stuart | correct: Maria Stuart
-   GIVES AWAY kuna-0037: Under vilket namn var Englands kung Jakob I redan kung av Skottland? → Jakob VI
-   note: names Jakob VI, the answer to Jakob I's Scottish name
-REWORD kunb-0155: Vilken skådespelare mördade Abraham Lincoln år 1865? | options: Lee Harvey Oswald / Charles Guiteau / John Wilkes Booth / Leon Czolgosz | correct: John Wilkes Booth
-   GIVES AWAY kunb-0258: Vem var USA:s president under amerikanska inbördeskriget? → Abraham Lincoln
-   note: names Abraham Lincoln, the answer to the Civil War president question
-REWORD kuna-0067: Vilket år utropades Napoleon III till fransmännens kejsare? | options: 1804 / 1852 / 1848 / 1870 | correct: 1852
-   GIVES AWAY kuna-0226: Vilken titel tog Napoleon Bonaparte i maj 1804? → Fransmännens kejsare
-   note: names 'fransmännens kejsare', the answer to Napoleon's 1804 title question
-REWORD kuna-0001: Vilken dag 1066 kröntes Vilhelm Erövraren till kung i Westminster Abbey? | options: Midsommardagen / Påskdagen / Nyårsdagen / Juldagen | correct: Juldagen
-   GIVES AWAY kuna-0002: I vilken kyrka har engelska och brittiska monarker krönts sedan 1066? → Westminster Abbey
-   note: names Westminster Abbey, the answer to the coronation church question
-REWORD kuna-0019: Vilket år kröntes Elizabeth II i Westminster Abbey? | options: 1947 / 1956 / 1952 / 1953 | correct: 1953
-   GIVES AWAY kuna-0002: I vilken kyrka har engelska och brittiska monarker krönts sedan 1066? → Westminster Abbey
-   note: names Westminster Abbey, the answer to the coronation church question
-REWORD lita-0138: Vad heter huvudpersonen som vandrar genom Dublin i James Joyces Ulysses? | options: Gabriel Conroy / Buck Mulligan / Stephen Dedalus / Leopold Bloom | correct: Leopold Bloom
-   GIVES AWAY lita-0266: I vilken stad utspelar sig James Joyces roman Ulysses? → Dublin
-   note: names Dublin, the answer to the Ulysses-city question
-REWORD lita-0297: På vilket språk skrev den Pragfödde författaren Franz Kafka? | options: Ungerska / Jiddisch / Tjeckiska / Tyska | correct: Tyska
-   GIVES AWAY lita-0224: I vilken stad föddes Franz Kafka 1883? → Prag
-   note: 'Pragfödde' gives away Prague, the birthplace answer
-REWORD lita-0117: Vad heter valfångstfartyget som kapten Ahab för befäl över i Moby Dick? | options: Essex / Hispaniola / Nautilus / Pequod | correct: Pequod
-   GIVES AWAY kul-0082: Vad heter kaptenen som jagar valen i Moby Dick? → Ahab
-   note: names 'kapten Ahab', the answer to the Moby Dick captain question
-REWORD lita-0014: För vilken kung berättar Scheherazade sagorna i Tusen och en natt? | options: Saladin / Harun al-Rashid / Shahriâr / Dareios | correct: Shahriâr
-   GIVES AWAY kul-0131: Vad heter kvinnan som berättar sagorna i Tusen och en natt? → Scheherazade
-   note: names Scheherazade, the answer to the narrator question
-REWORD lita-0226: Vad heter Phileas Foggs franske betjänt i Jorden runt på 80 dagar? | options: Aouda / Fix / Passepartout / Rigolo | correct: Passepartout
-   GIVES AWAY kul-0126: Vem slår vad om att han kan resa jorden runt på 80 dagar i Jules Vernes roman? → Phileas Fogg
-   note: names Phileas Fogg, the answer to the bet question
-REWORD kul-0093: Vad heter Frodos trogne följeslagare i Sagan om ringen? | options: Merry Vinbock / Pippin Took / Sam Gamgi / Bilbo Bagger | correct: Sam Gamgi
-   GIVES AWAY litb-0279: Vilken hob ärver härskarringen av Bilbo i början av Sagan om ringen? → Frodo
-   note: 'Frodos följeslagare' gives away Frodo
-REWORD lita-0029: Till vilken ö beordras generalen Othello i Shakespeares pjäs? | options: Kreta / Cypern / Rhodos / Sicilien | correct: Cypern
-   GIVES AWAY lita-0291: Vilken av Shakespeares gestalter kallas moren från Venedig? → Othello
-   note: names Othello, the answer to the 'moren från Venedig' question
-REWORD lita-0028: Vem är den intrigante sergeanten som gör Othello svartsjuk? | options: Cassio / Brabantio / Rodrigo / Jago | correct: Jago
-   GIVES AWAY lita-0291: Vilken av Shakespeares gestalter kallas moren från Venedig? → Othello
-   note: names Othello, the answer to the 'moren från Venedig' question
-REWORD lita-0269: Vad heter Othellos hustru i Shakespeares tragedi? | options: Emilia / Bianca / Desdemona / Ofelia | correct: Desdemona
-   GIVES AWAY lita-0291: Vilken av Shakespeares gestalter kallas moren från Venedig? → Othello
-   note: names Othello, the answer to the 'moren från Venedig' question
-REWORD litb-0055: Vilket yrke har Erica Falck i Camilla Läckbergs Fjällbackaserie? | options: Journalist / Polis / Författare / Advokat | correct: Författare
+REWORD litc-0183: Vad heter Jonas Jonassons andra roman, efter Hundraåringen som klev ut genom fönstret och försvann? | options: Analfabeten som kunde räkna / En man som heter Ove / Mördar-Anders och hans vänner / Hundraåringen som kom tillbaka | correct: Analfabeten som kunde räkna
+   GIVES AWAY kul-0008: Vem skrev Hundraåringen som klev ut genom fönstret och försvann? → Jonas Jonasson
+   note: Jonas Jonasson and Hundraåringen
+REWORD litd-0016: Vid vilket universitet har prins Hamlet studerat när Shakespeares tragedi börjar? | options: Paris / Uppsala / Oxford / Wittenberg | correct: Wittenberg
+   GIVES AWAY kul-0005: Vem skrev Hamlet? → William Shakespeare
+   note: 'prins Hamlet ... Shakespeares tragedi'
+REWORD litd-0017: Vilken son kräver hämnd för Polonius död i Shakespeares Hamlet? | options: Laertes / Horatio / Fortinbras / Osric | correct: Laertes
+   GIVES AWAY kul-0005: Vem skrev Hamlet? → William Shakespeare
+   note: 'Shakespeares Hamlet'
+REWORD litd-0086: Vad heter Romeos släkt i Shakespeares Romeo och Julia? | options: Tudor / Lancaster / Montague / Orsino | correct: Montague
+   GIVES AWAY lita-0254: Vem skrev tragedin Romeo och Julia? → William Shakespeare
+   note: 'Shakespeares Romeo och Julia'
+REWORD litc-0068: Vilket yrke har mannen som doktor Glas bestämmer sig för att mörda i Söderbergs roman? | options: Bankir / Officer / Apotekare / Präst | correct: Präst
+   GIVES AWAY kul-0038: Vem skrev romanen Doktor Glas? → Hjalmar Söderberg
+   note: doktor Glas 'i Söderbergs roman'
+REWORD litc-0111: Under vilken tid utspelar sig Sigrid Undsets Kristin Lavransdotter? | options: 1800-talet / Vikingatiden / 1700-talet / Medeltiden | correct: Medeltiden
+   GIVES AWAY kul-0043: Vem skrev romantrilogin Kristin Lavransdotter? → Sigrid Undset
+   note: 'Sigrid Undsets Kristin Lavransdotter'
+REWORD litc-0182: I vilken stad utspelar sig Knut Hamsuns roman Svält från 1890? | options: Bergen / Trondheim / Köpenhamn / Kristiania | correct: Kristiania
+   GIVES AWAY kul-0042: Vilken norsk författare skrev romanen Svält? → Knut Hamsun
+   note: 'Knut Hamsuns roman Svält'
+REWORD litc-0213: Från vilket land kommer Jostein Gaarder, författaren till Sofies värld? | options: Norge / Sverige / Finland / Danmark | correct: Norge
+   GIVES AWAY kul-0058: Vem skrev filosofiromanen Sofies värld? → Jostein Gaarder
+   note: 'Jostein Gaarder, författaren till Sofies värld'
+REWORD litc-0128: Vad visar sig Sofie vara mot slutet av Jostein Gaarders Sofies värld? | options: En fiktiv person i en bok / Ett spöke från 1800-talet / Filosofilärarens dotter / En robot | correct: En fiktiv person i en bok
+   GIVES AWAY kul-0058: Vem skrev filosofiromanen Sofies värld? → Jostein Gaarder
+   note: 'Jostein Gaarders Sofies värld'
+REWORD litc-0220: Var bor bröderna med sin mor i Aleksis Kivis Sju bröder? | options: Impivaara / Jukola / Niskavuori / Koskela | correct: Jukola
+   GIVES AWAY lita-0243: Vem skrev Sju bröder, Finlands nationalroman från 1870? → Aleksis Kivi
+   note: 'Aleksis Kivis Sju bröder'
+REWORD litd-0153: Vad misstas huvudpersonen för i Gogols komedi Revisorn? | options: En rik greve / En statlig inspektör / En berömd läkare / En förrymd fånge | correct: En statlig inspektör
+   GIVES AWAY lita-0090: Vem skrev komedipjäsen Revisorn från 1836? → Nikolaj Gogol
+   note: 'Gogols komedi Revisorn'
+REWORD litd-0151: Vad händer med träden i slutet av Tjechovs pjäs Körsbärsträdgården? | options: De planteras om / De huggs ner / De börjar blomma / De brinner upp | correct: De huggs ner
+   GIVES AWAY kul-0237: Vem skrev pjäsen Körsbärsträdgården? → Anton Tjechov
+   note: 'Tjechovs pjäs Körsbärsträdgården'
+REWORD litc-0144: Under vilken natt utspelar sig Strindbergs Fröken Julie? | options: Nyårsnatten / Midsommarnatten / Valborgsnatten / Julnatten | correct: Midsommarnatten
+   GIVES AWAY kul-0078: Vem skrev Fröken Julie? → August Strindberg
+   note: 'Strindbergs Fröken Julie'
+REWORD litc-0190: Vilken litterär riktning är Strindbergs Fröken Julie den viktigaste pjäsen för? | options: Expressionismen / Romantiken / Symbolismen / Naturalismen | correct: Naturalismen
+   GIVES AWAY kul-0078: Vem skrev Fröken Julie? → August Strindberg
+   note: 'Strindbergs Fröken Julie'
+REWORD litc-0056: Vilken skärgårdsö fick Strindberg inte återvända till efter att ha skrivit Hemsöborna? | options: Ornö / Kymmendö / Utö / Sandhamn | correct: Kymmendö
+   GIVES AWAY lita-0265: Vem skrev skärgårdsromanen Hemsöborna från 1887? → August Strindberg
+   note: says Strindberg wrote Hemsöborna
+REWORD litd-0233: Vilken egenskap är Ebenezer Scrooge känd för i Dickens En julsaga? | options: Snålhet / Avundsjuka / Lathet / Fåfänga | correct: Snålhet
+   GIVES AWAY kul-0112: Vad heter huvudpersonen i Charles Dickens En julsaga? → Ebenezer Scrooge
+   note: names Ebenezer Scrooge in En julsaga
+   GIVES AWAY lita-0294: Vem skrev spökberättelsen En julsaga (A Christmas Carol)? → Charles Dickens
+   note: 'Dickens En julsaga'
+REWORD litd-0232: Vilken färg har valen Moby Dick i Herman Melvilles roman? | options: Blå / Svart / Grå / Vit | correct: Vit
+   GIVES AWAY lita-0271: Vem skrev romanen Moby Dick från 1851? → Herman Melville
+   note: 'Herman Melvilles roman' Moby Dick
+REWORD litc-0149: Vilken författare fick i uppdrag att skriva en fjärde del i Stieg Larssons Millennium-serie? | options: Jan Guillou / Leif GW Persson / David Lagercrantz / Arne Dahl | correct: David Lagercrantz
+   GIVES AWAY litb-0286: Vem skrev deckarserien Millennium? → Stieg Larsson
+   note: 'Stieg Larssons Millennium-serie'
+REWORD litc-0126: Varifrån hämtade Henning Mankell namnet Kurt Wallander? | options: En kyrkobok / En telefonkatalog / En gravsten / En gammal klasslista | correct: En telefonkatalog
+   GIVES AWAY litb-0285: Vilken författare skapade kommissarie Kurt Wallander? → Henning Mankell
+   note: Henning Mankell named Kurt Wallander
+REWORD litc-0147: Från vilket land kommer Peter Høeg, författaren till Fröken Smillas känsla för snö? | options: Island / Norge / Danmark / Grönland | correct: Danmark
+   GIVES AWAY litb-0066: Vem skrev romanen Fröken Smillas känsla för snö? → Peter Høeg
+   note: 'Peter Høeg, författaren till Fröken Smillas'
+REWORD litc-0123: Varifrån kom Smillas mamma i Peter Høegs Fröken Smillas känsla för snö? | options: Färöarna / Grönland / Norge / Island | correct: Grönland
+   GIVES AWAY litb-0066: Vem skrev romanen Fröken Smillas känsla för snö? → Peter Høeg
+   note: 'Peter Høegs Fröken Smillas'
+REWORD litc-0169: Vilket lands kungar skildras främst i Snorre Sturlassons Heimskringla? | options: Sveriges / Danmarks / Norges / Englands | correct: Norges
+   GIVES AWAY kul-0054: Vem skrev den isländska kungasagan Heimskringla? → Snorre Sturlasson
+   note: 'Snorre Sturlassons Heimskringla'
+REWORD litc-0004: Vad betyder orden Kringla heimsins, som gett Snorres Heimskringla dess namn? | options: Världens krets / Hemmets ring / Kungarnas bok / Himlens hjul | correct: Världens krets
+   GIVES AWAY kul-0054: Vem skrev den isländska kungasagan Heimskringla? → Snorre Sturlasson
+   note: 'Snorres Heimskringla'
+REWORD litc-0006: I vilket land ligger kungahallen Heorot i det fornengelska kvädet Beowulf? | options: England / Irland / Danmark / Norge | correct: Danmark
+   GIVES AWAY kul-0130: På vilket språk skrevs hjältedikten Beowulf? → Fornengelska
+   note: 'fornengelska kvädet Beowulf'
+REWORD litc-0207: Vad heter danernas kung i det fornengelska kvädet Beowulf? | options: Hrothgar / Wiglaf / Offa / Hygelac | correct: Hrothgar
+   GIVES AWAY kul-0130: På vilket språk skrevs hjältedikten Beowulf? → Fornengelska
+   note: 'fornengelska kvädet Beowulf'
+REWORD litc-0162: Vilket yrke har Patrik Hedström i Camilla Läckbergs Fjällbackaserie? | options: Läkare / Journalist / Präst / Polis | correct: Polis
    GIVES AWAY kul-0051: I vilket bohuslänskt fiskeläge utspelar sig Camilla Läckbergs deckare? → Fjällbacka
-   note: 'Fjällbackaserie' gives away Fjällbacka
-REWORD litb-0003: I vilket schweiziskt vattenfall störtar Sherlock Holmes under kampen mot Moriarty? | options: Giessbachfallet / Rhenfallet / Reichenbachfallet / Staubbachfallet | correct: Reichenbachfallet
-   GIVES AWAY litb-0001: Vad heter Sherlock Holmes ärkefiende? → Professor Moriarty
-   note: 'kampen mot Moriarty' gives away Moriarty
-REWORD litb-0015: Vilken kapten är Hercule Poirots vän och berättare i flera av romanerna? | options: James Japp / John Watson / Robert Lewis / Arthur Hastings | correct: Arthur Hastings
-   GIVES AWAY litb-0305: Vilken detektiv förlitar sig på sina "små grå celler"? → Hercule Poirot
-   note: names Hercule Poirot, the answer to the 'små grå celler' question
-REWORD kul-0117: Vilket land kommer Agatha Christies detektiv Hercule Poirot från? | options: Schweiz / Belgien / Luxemburg / Frankrike | correct: Belgien
-   GIVES AWAY litb-0305: Vilken detektiv förlitar sig på sina "små grå celler"? → Hercule Poirot
-   note: names Hercule Poirot, the answer to the 'små grå celler' question
-REWORD lita-0133: I vilket landskap utspelar sig Selma Lagerlöfs Gösta Berlings saga? | options: Västergötland / Dalarna / Småland / Värmland | correct: Värmland
-   GIVES AWAY lita-0264: Vilken roman från 1891 var Selma Lagerlöfs debut? → Gösta Berlings saga
-   note: names Gösta Berlings saga, the answer to the debut-novel question
-REWORD lita-0191: Vilken verklig by inspirerade García Márquez fiktiva Macondo? | options: Aracataca / Barranquilla / Santa Marta / Cartagena | correct: Aracataca
-   GIVES AWAY kul-0100: Vad heter den fiktiva byn i Hundra år av ensamhet? → Macondo
-   note: names Macondo, the answer to the fictional-village question
-REWORD litb-0181: Vilken japansk poet räknas som haikuns fader? | options: Matsuo Bashō / Yasunari Kawabata / Haruki Murakami / Yukio Mishima | correct: Matsuo Bashō
-   GIVES AWAY litb-0299: Från vilket land kommer diktformen haiku? → Japan
-   note: 'japansk poet' gives away Japan
-REWORD litb-0218: Vilken världsberömd sång skrev den skotske nationalpoeten Robert Burns? | options: Greensleeves / Danny Boy / Scotland the Brave / Auld Lang Syne | correct: Auld Lang Syne
-   GIVES AWAY litb-0306: Vem räknas som Skottlands nationalpoet? → Robert Burns
-   note: 'nationalpoeten Robert Burns' gives away the national-poet answer
-REWORD litb-0219: Vilken roman av John Steinbeck inspirerades av Robert Burns dikt To a Mouse? | options: Vredens druvor / Det stora Cannery Row / Öster om Eden / Möss och människor | correct: Möss och människor
-   GIVES AWAY litb-0306: Vem räknas som Skottlands nationalpoet? → Robert Burns
-   note: names Robert Burns, the national-poet answer
-REWORD spra-0173: Vad betyder namnet Hin håle, ett noaord för Satan, ungefär? | options: Den gamle / Den svarte / Den onde i hålet / Den där hårde | correct: Den där hårde
-   GIVES AWAY spra-0016: Vem syftar ”Hin” på i uttrycket ”ett hår av Hin”? → Satan
-   note: Wording says Hin håle is a noaord for Satan, which gives away the answer 'Satan' to the 'ett hår av Hin' question.
+   note: 'Camilla Läckbergs Fjällbackaserie'
+REWORD lita-0168: Under vilket krig utspelar sig Margaret Mitchells Borta med vinden? | options: Första världskriget / Amerikanska frihetskriget / Amerikanska inbördeskriget / Mexikansk-amerikanska kriget | correct: Amerikanska inbördeskriget
+   GIVES AWAY litd-0195: Vilken roman är Margaret Mitchell berömd för? → Borta med vinden
+   note: 'Margaret Mitchells Borta med vinden'
+REWORD mat-0036: I vilket land växer rooibosbusken, som ger ett koffeinfritt rött örtte? | options: Kenya / Sydafrika / Sri Lanka / Marocko | correct: Sydafrika
+   GIVES AWAY matd-0219: Vad betyder rooibos på afrikaans? → Röd buske
+   note: "koffeinfritt rött örtte" och "rooibosbusken" ger "röd buske"
+REWORD matc-0209: Vilken process drar ut vätska ur laxen när den gravas i salt och socker? | options: Oxidation / Osmos / Fermentering / Destillation | correct: Osmos
+   GIVES AWAY matc-0049: I vilken blandning får laxen ligga när man gör gravlax? → Salt och socker
+   note: säger att laxen gravas i salt och socker
+REWORD matc-0151: Vad kallas en buffé på japanska, med ett lånord som syftar på Skandinavien? | options: Kaiseki / Omakase / Viking / Bento | correct: Viking
+   GIVES AWAY mata-0234: Vad kallas ett bord där gästerna själva förser sig med mat och dryck? → Buffé
+   note: ordet buffé står i frågan
+REWORD matc-0152: Vad betyder ordet för buffé ordagrant på bland annat estniska, litauiska och ryska? | options: Kallt bord / Kungens bord / Svenskt bord / Danskt bord | correct: Svenskt bord
+   GIVES AWAY mata-0234: Vad kallas ett bord där gästerna själva förser sig med mat och dryck? → Buffé
+   note: ordet buffé står i frågan
+REWORD matc-0058: Vad har den norska och danska fastelavnsbollen vanligen i stället för mandelmassa? | options: Kanel / Russin / Sylt / Choklad | correct: Sylt
+   GIVES AWAY matb-0141: Vad fylls en svensk semla med, förutom grädde? → Mandelmassa
+   note: säger att semlan har mandelmassa
+REWORD matc-0113: Varifrån kommer kardemumman, så vanlig i nordiska bullar, ursprungligen? | options: Sri Lanka och Sydindien / Madagaskar / Molackerna / Västindien | correct: Sri Lanka och Sydindien
+   GIVES AWAY matb-0148: Vilken krydda innehåller den svenska kanelbullen ofta, förutom kanel? → Kardemumma
+   note: säger att kardemumma är vanlig i nordiska bullar
+REWORD matc-0233: Vad har salmiak, ammoniumklorid, historiskt använts som? | options: Hostmedicin / Konserveringsmedel för fisk / Bakpulver / Tandkräm | correct: Hostmedicin
+   GIVES AWAY mat-0094: Vilket salt ger salmiakgodis sin smak? → Ammoniumklorid
+   note: säger att salmiak är ammoniumklorid
+REWORD matc-0202: Vilket ämne i lakritsroten ger lakritsen dess söta smak? | options: Vanillin / Salmiak / Kapsaicin / Glycyrrhizin | correct: Glycyrrhizin
+   GIVES AWAY matb-0142: Ur vad framställs äkta lakrits? → Roten av en växt
+   note: nämner lakritsroten
+REWORD matc-0094: När firas fårikålens egen dag i Norge? | options: Första fredagen i oktober / Den 17 maj / Sista torsdagen i september / Andra söndagen i november | correct: Sista torsdagen i september
+   GIVES AWAY mat-0082: Vilket land har utsett får i kål till sin nationalrätt? → Norge
+   note: säger att fårikål hör till Norge
+REWORD matd-0020: Vad betyder namnet på den bruna franska grundsåsen espagnole? | options: Kunglig / Spansk / Kraftfull / Mörk | correct: Spansk
+   GIVES AWAY mata-0087: Vilken brun grundsås blandas med mörk buljong och reduceras till demi-glace? → Espagnolesås
+   note: kallar espagnole den bruna grundsåsen
+REWORD matd-0041: Vad betyder ammazzacaffè, ett italienskt smeknamn på en digestivo efter maten? | options: Kaffemördare / Kaffets vän / Kaffets bror / Kaffets kung | correct: Kaffemördare
+   GIVES AWAY matd-0030: Vad kallas en dryck som dricks efter måltiden för att underlätta matsmältningen? → Digestif
+   note: "digestivo efter maten" ger digestif
+REWORD matd-0212: Var såldes kaffe först i Sverige i slutet av 1600-talet? | options: På värdshus / På torg / I kyrkor / På apotek | correct: På apotek
+   GIVES AWAY matc-0020: Under vilket århundrade kom kaffet till Sverige enligt tullhandlingar i Göteborg? → 1600-talet
+   note: säger att kaffe såldes i Sverige på 1600-talet
+REWORD matd-0070: Hur hindras tebladen från att oxidera när grönt te görs på traditionellt japanskt vis? | options: Bladen rostas i panna / Bladen jäses / Bladen soltorkas / Bladen ångas | correct: Bladen ångas
+   GIVES AWAY mat-0033: Vad gör man med tebladen till svart te, men inte med bladen till grönt te? → Låter dem oxidera
+   note: säger att grönt te inte får oxidera
+REWORD matd-0092: Vad använder man oftast för att blanda matchapulver med vatten? | options: En bambuvisp / En träsked / En tesil / En mortel | correct: En bambuvisp
+   GIVES AWAY var-0203: Vad utmärker det gröna teet matcha? → Det är ett finmalet pulver
+   note: säger matchapulver
+REWORD matd-0221: Vid vilket evenemang i St. Louis 1904 fick isteet ett uppsving i USA? | options: Världsutställningen / Presidentvalet / Hästkapplöpningen / Teatersäsongen | correct: Världsutställningen
+   GIVES AWAY matb-0171: På vilken världsutställning hade fyllda våffelstrutar premiär år 1904? → Saint Louis
+   note: nämner St. Louis 1904
+REWORD matd-0226: Vad är den geléaktiga mattan på ytan av en kombuchakultur gjord av? | options: Kasein / Cellulosa / Gelatin / Stärkelse | correct: Cellulosa
+   GIVES AWAY matb-0091: Vilken dryck görs genom att jäsa sötat te med bakterier och jäst? → Kombucha
+   note: nämner kombucha under kategorin Jäst te
+REWORD matd-0154: I vilken stil fick Parisrestaurangen Maxim's sin kända inredning år 1899? | options: Nyklassicism / Rokoko / Art déco / Art nouveau | correct: Art nouveau
+   GIVES AWAY mata-0220: Vilken Parisrestaurang beskrivs som Paris sociala och kulinariska centrum under belle époque? → Maxim's
+   note: nämner Maxim's i Paris vid sekelskiftet
+REWORD mata-0235: Vad kallas kocken som assisterar köksmästaren och tar över köket när denne är borta? | options: Souschef / Sommelier / Hovmästare / Commis | correct: Souschef
+   GIVES AWAY matd-0165: Vad kallas den kock som leder ett restaurangkök? → Köksmästare
+   note: säger att köksmästaren leder köket
+REWORD matd-0199: Vilket fett är vanligt att använda när man confiterar? | options: Ankfett / Valnötsolja / Kokosfett / Fårtalg | correct: Ankfett
+   GIVES AWAY mata-0085: Vad gör man när man confiterar till exempel anklår? → Kokar långsamt i fett
+   note: säger att man confiterar i fett
+REWORD matd-0201: Vad kallas den kinesiska eldgrytan i Malaysia? | options: Djonk / Ångbåt / Drakgryta / Tehus | correct: Ångbåt
+   GIVES AWAY mata-0239: Vad kallas den kinesiska formen av fondue, där man kokar råvaror i en gemensam buljong? → Eldgryta
+   note: "kinesiska eldgrytan" ger Eldgryta
+REWORD matc-0084: Vilken gas, som luktar ruttna ägg, bildas när surströmming jäser? | options: Svavelväte / Metan / Ammoniak / Koldioxid | correct: Svavelväte
+   GIVES AWAY matb-0118: Hur konserveras surströmming? → Genom jäsning
+   note: säger att surströmming jäser
+REWORD matc-0088: På vad ringlas smeten när man bakar en skånsk spettekaka? | options: En kopparkon / En varm stenplatta / Ett roterande träspett / Järnstänger i en ugn | correct: Ett roterande träspett
+   GIVES AWAY var-0100: Från vilket landskap kommer bakverket spettekaka? → Skåne
+   note: säger skånsk spettekaka
+REWORD matc-0073: Vilket land vann Bocuse d'Or genom bland andra Bent Stiansen 1993 och Geir Skeie 2009? | options: Danmark / Frankrike / Norge / Sverige | correct: Norge
+   GIVES AWAY mata-0035: Efter vilken kock är tävlingen Bocuse d'Or, ofta kallad Kock-VM, uppkallad? → Paul Bocuse
+   note: namnet Bocuse d'Or ger Paul Bocuse
+REWORD musd-0153: Vilket radioprogram från Nashville har sänts sedan 1925 och är USA:s äldsta fortlöpande? | options: Louisiana Hayride / Grand Ole Opry / Austin City Limits / Prairie Home Companion | correct: Grand Ole Opry
+   GIVES AWAY mus-0063: Vilken stad förknippas främst med countrymusiken? → Nashville
+   note: säger radioprogram från Nashville om country
+REWORD musc-0145: Från vilken värmländsk stad kom dansbandet Vikingarna? | options: Kristinehamn / Säffle / Arvika / Karlstad | correct: Arvika
+   GIVES AWAY musc-0146: Vad kallas en svensk orkester som spelar populärmusik till pardans, ofta bugg och foxtrot? → Dansband
+   note: ordet dansband står i frågan
+REWORD musc-0147: I vilken ort hålls Svenska dansbandsveckan varje sommar? | options: Leksand / Rättvik / Hultsfred / Malung | correct: Malung
+   GIVES AWAY musc-0146: Vad kallas en svensk orkester som spelar populärmusik till pardans, ofta bugg och foxtrot? → Dansband
+   note: ordet dansband står i frågan
+REWORD musc-0190: Vilket dansband har bland sina mest kända låtar Gråt inga tårar och Och du tände stjärnorna? | options: Thorleifs / Vikingarna / Sven-Ingvars / Lasse Stefanz | correct: Thorleifs
+   GIVES AWAY musc-0146: Vad kallas en svensk orkester som spelar populärmusik till pardans, ofta bugg och foxtrot? → Dansband
+   note: ordet dansband står i frågan
+REWORD musc-0230: Vilken irländsk sångerska kom tvåa efter Herreys i Eurovision 1984? | options: Niamh Kavanagh / Dana / Eimear Quinn / Linda Martin | correct: Linda Martin
+   GIVES AWAY noj-0023: Vilka vann Eurovision Song Contest 1984 med Diggi-Loo Diggi-Ley? → Herreys
+   note: säger att Herreys vann 1984
+REWORD musc-0117: Vilka var medlemmarna i Eurovisionvinnarna Herreys? | options: Tre kusiner / Tre bröder / Två bröder och deras far / Tre barndomsvänner | correct: Tre bröder
+   GIVES AWAY noj-0023: Vilka vann Eurovision Song Contest 1984 med Diggi-Loo Diggi-Ley? → Herreys
+   note: Diggi-loo och Eurovisionvinnarna Herreys
+REWORD musc-0121: Vilken konstnär anordnade 1906 en spelmansstämma i Gesunda för att stödja folkmusiken? | options: Bruno Liljefors / Anders Zorn / Carl Larsson / Carl Milles | correct: Anders Zorn
+   GIVES AWAY musc-0120: Vad kallas en träff där spelmän samlas för att spela med varandra? → Spelmansstämma
+   note: ordet spelmansstämma står i frågan
+REWORD musb-0002: Till vilket skivbolag gick Elvis Presley från Sun Records i november 1955? | options: Decca / Capitol / Columbia / RCA Victor | correct: RCA Victor
+   GIVES AWAY musd-0214: Vilken artist spelade in sin första skiva i Sun Studio i Memphis? → Elvis Presley
+   note: säger att Elvis var på Sun Records
+REWORD musc-0198: Vad heter den isländska sångerskan Björk i efternamn? | options: Sigurðardóttir / Guðmundsdóttir / Pálsdóttir / Jónsdóttir | correct: Guðmundsdóttir
+   GIVES AWAY musb-0268: Från vilket land kommer sångerskan Björk? → Island
+   note: säger isländska sångerskan Björk
+REWORD musd-0233: Vilken familjs verk dominerar nyårskonserten från Wien? | options: Bach / Haydn / Strauss / Mozart | correct: Strauss
+   GIVES AWAY mus-0017: Vid vilken årlig tv-konsert spelas An der schönen blauen Donau alltid som extranummer? → Nyårskonserten i Wien
+   note: nämner nyårskonserten från Wien

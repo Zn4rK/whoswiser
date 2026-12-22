@@ -1,230 +1,242 @@
 [
  {
-  "id": "ryma-0060",
-  "question": "Efter vilka figurer i grekisk mytologi har Mars två månar fått sina namn?"
+  "id": "rymc-0013",
+  "question": "Vad hette kapseln som Alan Shepard flög på sin första rymdfärd?"
  },
  {
-  "id": "ryma-0135",
-  "question": "Vilken komet lämnar efter sig det stoft som ger upphov till ett meteorregn som syns i augusti?"
+  "id": "rymc-0014",
+  "question": "Vad hette John Glenns Mercurykapsel?"
  },
  {
-  "id": "ryma-0218",
-  "question": "Efter vilken stjärnbild har det meteorregn som toppar i mitten av augusti fått sitt namn?"
+  "id": "rymc-0182",
+  "question": "Vilken NASA-matematiker fick på John Glenns begäran kontrollräkna hans bana för hand?"
  },
  {
-  "id": "ryma-0121",
-  "question": "Vilket år skulle den berömda återkommande kometen enligt förutsägelsen visa sig igen?"
+  "id": "rymc-0029",
+  "question": "Ungefär hur mycket betalade Dennis Tito för sin resa till ISS?"
  },
  {
-  "id": "ryma-0242",
-  "question": "Vilka upptäckte den stora kometen år 1995?"
- },
- {
-  "id": "ryma-0119",
-  "question": "Vilken irländsk astronom förutspådde redan 1943 ett bälte av isiga småkroppar utanför planeternas banor?"
- },
- {
-  "id": "rymb-0109",
-  "question": "Vilken del av det berömda rymdteleskopet visade sig vara felaktig när det väl var i omloppsbana?"
- },
- {
-  "id": "rymb-0200",
-  "question": "Vad hette kommandomodulen på Apollo 11, som blev kvar i omloppsbana medan månlandaren landade?"
- },
- {
-  "id": "vet-0142",
-  "question": "Vilket år sköt Sovjetunionen upp den första konstgjorda satelliten?"
- },
- {
-  "id": "rymb-0184",
-  "question": "Vad hette farkosten som den första människan i rymden flög runt jorden i?"
- },
- {
-  "id": "rymb-0230",
-  "question": "Vad kallades det svenska rymdfärdsuppdraget år 2006?"
- },
- {
-  "id": "rymb-0189",
+  "id": "rymc-0217",
   "question": null
  },
  {
-  "id": "rymb-0141",
-  "question": "Vad var raketen Falcon 9 först med?"
+  "id": "rymc-0097",
+  "question": "Vad hände med ESA:s marslandare år 2016?"
  },
  {
-  "id": "ryma-0114",
-  "question": "Vem upptäckte på nyårsdagen 1801 ett nytt objekt mellan Mars och Jupiter?"
+  "id": "rymc-0025",
+  "question": "Vilket datum landade Apollo 11 på månen?"
  },
  {
-  "id": "rymb-0126",
-  "question": "Vad hette Tycho Brahes underjordiska observatorium?"
+  "id": "rymc-0171",
+  "question": "I vilket hav landade Apollo 11:s kommandomodul när besättningen kom hem?"
  },
  {
-  "id": "ryma-0231",
-  "question": "Vilket år publicerades verket Om himlakropparnas kretslopp?"
+  "id": "rymc-0100",
+  "question": "Vad hette landaren i månuppdraget Chandrayaan-3?"
  },
  {
-  "id": "rymb-0247",
-  "question": "Vilken typ av stjärna är solens närmaste granne bland stjärnorna?"
+  "id": "rymc-0219",
+  "question": "Efter vem är NASA:s Johnson Space Center uppkallat?"
  },
  {
-  "id": "vrl-0157",
-  "question": "Ungefär hur långt från jorden ligger den stjärna som är närmast solen?"
+  "id": "rymd-0203",
+  "question": "Vad heter anläggningen vid Naturhistoriska riksmuseet i Stockholm där stjärnhimlen visas?"
  },
  {
-  "id": "rymb-0046",
-  "question": "I vilken stjärnbild finns stjärnan Sirius?"
+  "id": "rymd-0078",
+  "question": "Över ungefär vilken svensk orts latitud ligger zonen med mest norrsken oftast?"
  },
  {
-  "id": "vrl-0134",
-  "question": "I vilken stjärnbild ingår stjärnan som ligger nära himlens nordpol?"
+  "id": "rymd-0227",
+  "question": "Under vilken del av året kan man se norrsken i nordligaste Sverige?"
  },
  {
-  "id": "rymb-0080",
-  "question": "Vilken astronom gav 1949 i en radiointervju teorin om universums uppkomst dess namn?"
+  "id": "rymc-0069",
+  "question": "Vad orsakade en forskningsraket från Andøya i januari 1995?"
  },
  {
-  "id": "ryma-0226",
-  "question": "Varför räknas den största himlakroppen i asteroidbältet sedan 2006 inte längre som en vanlig asteroid?"
+  "id": "rymc-0155",
+  "question": "Vad blev en kapsel från SpaceX 2012 den första privata farkosten att göra?"
  },
  {
-  "id": "ryma-0063",
-  "question": "Ungefär hur långt är ett dygn på solsystemets största planet?"
+  "id": "rymc-0228",
+  "question": "Vad döptes den kapsel till som 2020 förde Doug Hurley och Bob Behnken till ISS?"
  },
  {
-  "id": "ryma-0016",
-  "question": "Ungefär hur långt är det mellan jorden och solen i genomsnitt?"
+  "id": "rymc-0002",
+  "question": "I vilket svenskt landskap kraschade en tysk testraket i juni 1944?"
  },
  {
-  "id": "rymb-0197",
-  "question": "Vad heter det berömda fotografi av jorden som William Anders tog 1968?"
+  "id": "rymc-0208",
+  "question": "Under vilket krig användes V-2-raketen som vapen?"
  },
  {
-  "id": "rymb-0030",
-  "question": "Vilken svensk astronom kopplade på 1920-talet en kinesisk ”gäststjärna” till en känd nebulosa?"
+  "id": "rymc-0129",
+  "question": "Vilka djur blev 1947 de första som avsiktligt skickades upp i rymden?"
  },
  {
-  "id": "ryma-0067",
-  "question": "Vad var ovanligt med kometen som 1994 gick sönder och kraschade på en planet?"
+  "id": "rymc-0200",
+  "question": "Vad släpps förutom raketer upp från Esrange för forskning?"
  },
  {
-  "id": "rymb-0039",
-  "question": "Vilken är den minsta stjärnbilden på himlen?"
+  "id": "rymc-0226",
+  "question": "Vilken sorts forskning används raketerna från Esrange numera främst till?"
  },
  {
-  "id": "spea-0002",
-  "question": "Vad kallas schackdraget med det torn som står närmast kungen?"
+  "id": "rymc-0165",
+  "question": "Hur togs Starships första steg emot när det kom tillbaka i oktober 2024?"
  },
  {
-  "id": "spea-0060",
-  "question": "Vem förlorade den första officiella VM-matchen i schack 1886?"
+  "id": "rymc-0136",
+  "question": "Vilken rymdfärja placerade Hubbleteleskopet i omloppsbana?"
  },
  {
-  "id": "spea-0061",
+  "id": "rymc-0047",
+  "question": "Vilket yrke hade Christa McAuliffe, som omkom med rymdfärjan Challenger?"
+ },
+ {
+  "id": "rymc-0134",
+  "question": "Vad låg bakom Challengerolyckan, enligt utredningen?"
+ },
+ {
+  "id": "rymc-0059",
+  "question": "Med vilken rymdfärja gjorde Christer Fuglesang sin första rymdfärd?"
+ },
+ {
+  "id": "rymc-0184",
   "question": null
  },
  {
-  "id": "speb-0045",
-  "question": "Vilken färg har tröjan och kepsen hos Marios bror i Nintendos spel?"
+  "id": "rymc-0240",
+  "question": "Varför är rymddräkterna som används utanför farkosten vita?"
  },
  {
-  "id": "speb-0051",
-  "question": "Vem är skurken som spelaren ska besegra i det första The Legend of Zelda?"
+  "id": "rymb-0191",
+  "question": "Vem blev 1984 den första kvinnan att vistas utanför sin farkost ute i rymden?"
  },
  {
-  "id": "speb-0120",
-  "question": "Vad var huvudpersonen i Tomb Raider från början tänkt att heta?"
+  "id": "rymb-0132",
+  "question": "I vilket land ligger raketbasen Bajkonur?"
  },
  {
-  "id": "speb-0204",
-  "question": "Vilken av dessa sporter fanns i spelet som följde med Wii-konsolen 2006?"
+  "id": "rymb-0133",
+  "question": "Varför fick raketbasen vid Tjuratam namnet Bajkonur?"
  },
  {
-  "id": "speb-0236",
-  "question": "Vilken Nintendo-konsol är en hybrid som går att spela både bärbart och via tv:n?"
+  "id": "rymc-0078",
+  "question": "Vilken rysk raketbas i Amur oblast gjorde sin första uppskjutning 2016?"
  },
  {
-  "id": "speb-0202",
-  "question": "Vad heter den AI som följer huvudpersonen i Halo-spelen?"
+  "id": "rymc-0210",
+  "question": "Vad betyder det ryska ordet Sojuz?"
  },
  {
-  "id": "speb-0037",
-  "question": "Vilket företag grundade Nolan Bushnell 1972?"
+  "id": "rymc-0034",
+  "question": "Vilken kosmonaut omkom 1967 när farkostens fallskärmar trasslade ihop sig?"
  },
  {
-  "id": "speb-0035",
-  "question": "Vilken ingenjör skapade Pong 1972 som ett internt övningsprojekt åt sin arbetsgivare?"
+  "id": "rymc-0035",
+  "question": "Varför förolyckades besättningen på väg hem från rymdstationen Saljut 1 år 1971?"
  },
  {
-  "id": "spea-0111",
-  "question": "Från vilket språk kommer namnet på det gamla brädspelet där man flyttar kulor eller frön mellan gropar?"
+  "id": "rymc-0032",
+  "question": "Vad byggdes rymdstationen Skylab av?"
  },
  {
-  "id": "spea-0081",
-  "question": "Vad blev världsmästaren i schack först i historien år 2014?"
+  "id": "rymc-0031",
+  "question": "Hur många olika besättningar bodde ombord på Skylab?"
  },
  {
-  "id": "spo-0073",
-  "question": "Namnet på det klassiska mordgåtespelet kommer av engelskans clue och vilket latinskt ord?"
+  "id": "rymc-0227",
+  "question": "Vem äger det svenska företag som tidigare kallades Rymdbolaget?"
  },
  {
-  "id": "speb-0047",
-  "question": "Vilken sorts djur är Koopas i Super Mario Bros.?"
+  "id": "rymc-0197",
+  "question": "Vad skulle Sveriges första satellit främst utforska?"
  },
  {
-  "id": "speb-0235",
-  "question": "Vilken färg hade den ursprungliga Game Boy?"
+  "id": "rymc-0236",
+  "question": "Vad släppte en rymdsond ner i Jupiters atmosfär när den nådde planeten 1995?"
  },
  {
-  "id": "spoa-0137",
-  "question": "Hur många NBA-titlar vann Bill Russell med sitt lag?"
+  "id": "rymc-0193",
+  "question": "Hur många raketsteg hade raketen Saturn V?"
  },
  {
-  "id": "spob-0508",
-  "question": "Varför har ledartröjan i Tour de France just den färg den har?"
+  "id": "rymc-0218",
+  "question": "Efter vilken upptäcktsresande fick NASA:s rymdsond Magellan sitt namn?"
  },
  {
-  "id": "spob-0504",
-  "question": "Vilken tidning startade Tour de France för att höja sin upplaga?"
+  "id": "speb-0178",
+  "question": "I vilket land ligger Remedy Entertainment, studion bakom Alan Wake?"
  },
  {
-  "id": "spo-0153",
-  "question": "Vilket land förlorade VM-finalen i fotboll 1994?"
+  "id": "spea-0117",
+  "question": "Från vilket land kom Mordecai Meirowitz, som uppfann spelet Mastermind?"
  },
  {
-  "id": "var-0146",
-  "question": "Vid vilket OS fick maratonloppet sin nuvarande längd?"
+  "id": "sped-0073",
+  "question": "Hur stor är spelplanen i den nyare versionen av Alfapet?"
  },
  {
-  "id": "spob-1018",
-  "question": "Hur många poäng ger en perfekt serie i bowling?"
+  "id": "spec-0029",
+  "question": "Vilket tillbehör gav idén att spelare skulle kunna byta pokémon med varandra?"
  },
  {
-  "id": "var-0209",
-  "question": "Vilken adelsmans egendom har gett namn åt en känd racketsport?"
+  "id": "sped-0131",
+  "question": "Vad kallas det i Black Jack när man får för hög poäng?"
  },
  {
-  "id": "spo-0161",
-  "question": "Vad kallas den svenske bordtennislegenden bland annat i Kina?"
+  "id": "sped-0056",
+  "question": null
  },
  {
-  "id": "spob-0433",
-  "question": "På hur många slag gick den svenska golfstjärnan sin berömda rekordrunda 2001?"
+  "id": "sped-0059",
+  "question": "Hur många vanliga kubbar finns det i ett kubbspel?"
  },
  {
-  "id": "spoa-0102",
-  "question": "Vilket tröjnummer har pensionerats av alla lag i NHL för att hedra en enskild spelare?"
+  "id": "speb-0085",
+  "question": "Vilket id Software-spel från 1996 använde äkta 3D-modeller i stället för platta figurer?"
  },
  {
-  "id": "spob-0716",
-  "question": "Vad betyder namnet på vapnet florett ursprungligen?"
+  "id": "sped-0197",
+  "question": "Vilken landskapstyp hör främst ihop med färgen rött i Magic: The Gathering?"
  },
  {
-  "id": "spo-0108",
-  "question": "Under vilket namn hölls vinterspelen år 1924?"
+  "id": "sped-0126",
+  "question": "Hur gammal måste man minst vara för att delta i pokertävlingen World Series of Poker i USA?"
  },
  {
-  "id": "spoa-0130",
-  "question": "Hur många regler skrevs ursprungligen för basket?"
+  "id": "sped-0123",
+  "question": "Vilken färg är mest värd i poker när två spelare har varsin lika hög färgstege?"
+ },
+ {
+  "id": "sped-0230",
+  "question": "Hur många spelare deltar i kortspelet skat?"
+ },
+ {
+  "id": "sped-0116",
+  "question": "Vad isolerade enligt traditionen deltagarna vid tinget där kortspelet vira ska ha uppfunnits?"
+ },
+ {
+  "id": "spoc-0044",
+  "question": "Vem vann det allra första Vasaloppet?"
+ },
+ {
+  "id": "spoc-0219",
+  "question": "Vilket lag slog ut IFK Göteborg i Champions Leagues kvartsfinal 1995?"
+ },
+ {
+  "id": "spoa-0224",
+  "question": "Vad händer med en fotbollsspelare som får sin andra varning i samma match?"
+ },
+ {
+  "id": "spoc-0153",
+  "question": "I vilket land föddes friidrottaren Ludmila Engquist?"
+ },
+ {
+  "id": "spoc-0152",
+  "question": "Vilken sport utövade friidrottaren Susanna Kallurs pappa Anders Kallur?"
  }
 ]

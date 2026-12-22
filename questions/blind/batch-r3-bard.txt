@@ -1,0 +1,250 @@
+bard-0001 [Pippi Långstrump] Vad hade Astrid Lindgren råkat ut för när hon 1944 skrev ned berättelserna om Pippi? | 0) Hon hade fått mässling / 1) Hon hade stukat foten / 2) Hon hade förlorat jobbet / 3) Hon hade brutit armen
+bard-0002 [Världens starkaste] Vad heter Pippi Långstrumps grannar Tommy och Annika i efternamn? | 0) Grankvist / 1) Settergren / 2) Svantesson / 3) Melkersson
+bard-0003 [Pippis värld] Vad heter fartyget där Pippi Långstrumps pappa är sjökapten? | 0) Albatrossen / 1) Vildanden / 2) Hoppetossa / 3) Sjöhästen
+bard-0004 [Pippi Långstrump] Vad heter poliserna som förgäves försöker få Pippi till ett barnhem i filmerna? | 0) Kling och Klang / 1) Fille och Rulle / 2) Krok och Redig / 3) Bill och Bull
+bard-0005 [Världens starkaste] Vilka två inbrottstjuvar är ute efter Pippis kappsäck med guldpengar? | 0) Fille och Rulle / 1) Kling och Klang / 2) Dunder-Karlsson och Blom / 3) Krok och Redig
+bard-0006 [Pippis värld] Vilken svensk sjöman antas ha varit förebild till Pippi Långstrumps pappa? | 0) Abraham Rydberg / 1) Evert Taube / 2) Albert Engström / 3) Carl Emil Pettersson
+bard-0007 [Pippi på franska] Vilket förnamn fick Pippi Långstrump i den franska översättningen? | 0) Lili / 1) Fifi / 2) Zizi / 3) Mimi
+bard-0008 [Pippi Långstrump] Vilket förlag gav ut den första boken om Pippi Långstrump? | 0) Wahlström & Widstrand / 1) Rabén & Sjögren / 2) Natur & Kultur / 3) Norstedts
+bard-0009 [Världens starkaste] Vad heter den tredje romanen om Pippi Långstrump, från 1948? | 0) Pippi Långstrump i Humlegården / 1) Pippi Långstrump på de sju haven / 2) Pippi Långstrump i Söderhavet / 3) Pippi Långstrump går ombord
+bard-0010 [Astrid Lindgren] Vilket skrivsätt använde Astrid Lindgren alltid i sina manuskript? | 0) Spegelskrift / 1) Versaler / 2) Chiffer / 3) Stenografi
+bard-0011 [Författarliv] Vad uppkallade Ryska vetenskapsakademin efter Astrid Lindgren år 1996? | 0) En isbrytare / 1) En rosensort / 2) En bergstopp / 3) En asteroid
+bard-0012 [Astrid Lindgren] Vilken sorts lag fick Astrid Lindgren på sin 80-årsdag, kallad Lex Lindgren? | 0) En upphovsrättslag / 1) En skattelag / 2) En lag mot barnaga / 3) En djurskyddslag
+bard-0013 [Författarliv] Hur hög marginalskatt upptäckte Astrid Lindgren att hon hade, vilket ledde till sagan Pomperipossa i Monismanien? | 0) 85 procent / 1) 102 procent / 2) 95 procent / 3) 110 procent
+bard-0014 [Astrid Lindgren] Vilket tal skrev Astrid Lindgren när hon fick tyska bokhandelns fredspris 1978? | 0) Låt barnen leka! / 1) Fred på jorden! / 2) Barnen först! / 3) Aldrig våld!
+bard-0015 [Författarliv] På vilken lista sattes Astrid Lindgrens originalmanuskript år 2005? | 0) Riksantikvarieämbetets lista / 1) Svenska Akademiens kanon / 2) Unescos världsminneslista / 3) Unescos världsarvslista
+bard-0016 [Astrid Lindgren] Vilken bok var Astrid Lindgrens debutroman 1944? | 0) Mästerdetektiven Blomkvist / 1) Kerstin och jag / 2) Britt-Mari lättar sitt hjärta / 3) Pippi Långstrump
+bard-0017 [Astrid Lindgren på film] Vilken regissör är främst känd för sina filmatiseringar av Astrid Lindgrens verk? | 0) Kay Pollak / 1) Bo Widerberg / 2) Olle Hellbom / 3) Kjell Grede
+bard-0018 [Pippis värld] Från vilket land kom Ingrid Vang Nyman, som illustrerade böckerna om Pippi Långstrump? | 0) Finland / 1) Norge / 2) Danmark / 3) Estland
+bard-0019 [Pippi Långstrump] Vart flyttades Pippi Långstrumps filmhus efter inspelningarna av tv-serien? | 0) Kneippbyn / 1) Furuvik / 2) Kolmården / 3) Skansen
+bard-0020 [I Lönneberga] Vad heter drängen som är Emil i Lönnebergas stora förebild? | 0) Erik / 1) Alfred / 2) Oskar / 3) Kalle
+bard-0021 [Emil] Vem skriver ned alla Emils hyss i blå skrivböcker? | 0) Hans lillasyster / 1) Hans mamma Alma / 2) Drängen / 3) Krösa-Maja
+bard-0022 [I Lönneberga] Vad blir Emil i Lönneberga när han blir stor, enligt böckerna? | 0) Kapten på en ångbåt / 1) Ordförande i kommunalnämnden / 2) Präst i Lönneberga / 3) Lärare i Växjö
+bard-0023 [Emil] Vart vill Lönnebergaborna skicka Emil, och samlar till och med in pengar för det? | 0) Till Australien / 1) Till Stockholm / 2) Till Amerika / 3) Till ett barnhem
+bard-0024 [I Lönneberga] Vad heter torparkäringen som berättar om mylingar och spöken för Emil? | 0) Fröken Bock / 1) Fru Fredriksson / 2) Prussiluskan / 3) Krösa-Maja
+bard-0025 [Emil] Vilken skådespelare låg bakom det berömda ropet ”Eeemiiil!” i filmerna om Emil? | 0) Gösta Ekman / 1) Sven Wollter / 2) Börje Ahlstedt / 3) Allan Edwall
+bard-0026 [På taket] Hur beskriver Karlsson på taket sig själv? | 0) Smal och snabb man i sin ungdom / 1) Liten gubbe med ett stort hjärta / 2) Lagom tjock man i sina bästa år / 3) Gammal och klok flygare
+bard-0027 [På taket] I vilket land konkurrerade böckerna om Karlsson på taket med Bibeln i popularitet, enligt landets Sverigeambassadör? | 0) Japan / 1) Tyskland / 2) Polen / 3) Sovjetunionen
+bard-0028 [På taket] Vad kallar Lillebror och Karlsson husföreståndarinnan fröken Bock? | 0) Surtanten / 1) Bockbenet / 2) Prussiluskan / 3) Husbocken
+bard-0029 [På taket] Vad heter de två inbrottstjuvarna i böckerna om Karlsson på taket? | 0) Fille och Rulle / 1) Dunder-Karlsson och Blom / 2) Krok och Redig / 3) Kling och Klang
+bard-0030 [På taket] Hur många böcker skrev Astrid Lindgren om Karlsson på taket? | 0) Fyra / 1) Tre / 2) Två / 3) Fem
+bard-0031 [Bröderna Lejonhjärta] Vad heter bröderna Lejonhjärtas hästar? | 0) Tor och Loke / 1) Grim och Fjalar / 2) Bläsen och Svarten / 3) Grane och Sleipner
+bard-0032 [Lejonhjärta] Vem visar sig vara förrädaren som hjälper Tengil i Bröderna Lejonhjärta? | 0) Mattias / 1) Jossi / 2) Orvar / 3) Hubert
+bard-0033 [Bröderna Lejonhjärta] Vad heter Tengils land i Bröderna Lejonhjärta? | 0) Ödemarken / 1) Karmanjaka / 2) Törnrosdalen / 3) Landet Utanför
+bard-0034 [Lejonhjärta] Vad heter landet dit bröderna Lejonhjärta hoppar i slutet av boken? | 0) Landet i fjärran / 1) Karmanjaka / 2) Törnrosdalen / 3) Nangilima
+bard-0035 [Bröderna Lejonhjärta] Hur skickar Sofia hemliga meddelanden mellan dalarna i Bröderna Lejonhjärta? | 0) Med flaskpost i ån / 1) Med en ryttare / 2) Med eldsignaler / 3) Med vita brevduvor
+bard-0036 [Lejonhjärta] Med vilket föremål styr Tengil sin eldsprutande drake i Bröderna Lejonhjärta? | 0) En visselpipa / 1) En lur / 2) En trollstav / 3) En gyllene kedja
+bard-0037 [Bröderna Lejonhjärta] Vilken sjukdom har Karl Lejon när Bröderna Lejonhjärta börjar? | 0) Mässling / 1) Difteri / 2) Polio / 3) Tuberkulos
+bard-0038 [Lejonhjärta] Vad heter den stora gröna lindormen i Bröderna Lejonhjärta? | 0) Fafner / 1) Grendel / 2) Karm / 3) Nidhögg
+bard-0039 [Ronja Rövardotter] Vad heter Ronja Rövardotters mamma? | 0) Alma / 1) Lisa / 2) Undis / 3) Lovis
+bard-0040 [Rövarliv] Vad kallas klyftan som Ronja och Birk utmanar varandra att hoppa över? | 0) Helvetesgapet / 1) Vargklämman / 2) Trollklyftan / 3) Karmafallet
+bard-0041 [Ronja Rövardotter] Vad säger rumpnissarna allra oftast i Ronja Rövardotter? | 0) Hujedamej, sånt barn! / 1) Alla ska vi dö en gång / 2) Voffor gör di på detta viset? / 3) Det stör inte den stora världen
+bard-0042 [Rövarliv] Vilka sagoväsen i Ronja Rövardotter är talande rovfåglar som älskar åskväder? | 0) Vildvittror / 1) Skumtroll / 2) Grådvärgar / 3) Rumpnissar
+bard-0043 [Ronja Rövardotter] Vem är den äldste rövaren i Ronja Rövardotters pappas rövarband? | 0) Fjosok / 1) Lill-Klippen / 2) Skalle-Per / 3) Knotas
+bard-0044 [Rövarliv] Var hittade Astrid Lindgren många av namnen i Ronja Rövardotter? | 0) I en telefonkatalog / 1) I en samisk ordbok / 2) I en bilatlas / 3) I en gammal kyrkbok
+bard-0045 [Astrid Lindgren på film] Vem spelade Ronja i filmen Ronja Rövardotter från 1984? | 0) Grete Havnesköld / 1) Maria Johansson / 2) Hanna Zetterberg / 3) Inger Nilsson
+bard-0046 [Landet i fjärran] Vad heter Mios bäste vän i Landet i fjärran? | 0) Milimani / 1) Benka / 2) Jum-Jum / 3) Nonno
+bard-0047 [Landet i fjärran] Vad är den onde riddarens hjärta gjort av i Mio, min Mio? | 0) Is / 1) Sten / 2) Glas / 3) Järn
+bard-0048 [Landet i fjärran] I vilken Stockholmspark fick Astrid Lindgren idén till Mio, min Mio när hon såg en ensam pojke på en bänk? | 0) Humlegården / 1) Vasaparken / 2) Kungsträdgården / 3) Tegnérlunden
+bard-0049 [Landet i fjärran] Vad får Mio som gör honom osynlig? | 0) En hatt / 1) Ett svärd / 2) En ring / 3) En mantel
+bard-0050 [Bullerbyn] Vem berättar historierna i böckerna om Barnen i Bullerbyn? | 0) Kerstin / 1) Lisa / 2) Anna / 3) Britta
+bard-0051 [Bullerbyn] Vilken av dessa gårdar ligger i Bullerbyn? | 0) Snickargården / 1) Mellangården / 2) Katthult / 3) Ryttargården
+bard-0052 [Madicken] Vad heter Madicken egentligen? | 0) Maria Settergren / 1) Margareta Engström / 2) Madeleine Svensson / 3) Margareta Nyman
+bard-0053 [Madicken] Vad heter Madickens lillasyster? | 0) Ida / 1) Lisabet / 2) Kerstin / 3) Lotta
+bard-0054 [Madicken] Vilket klädesplagg har fått sitt namn efter Madicken? | 0) Ett förkläde / 1) En kappa / 2) En kjol / 3) En mössa
+bard-0055 [Madicken] Vem var verklighetens förebild till Madicken? | 0) Edit Svensson / 1) Greta Bergström / 2) Sonja Melin / 3) Anne-Marie Ingeström
+bard-0056 [Bråkmakargatan] Vad heter Bråkmakargatan egentligen i berättelserna om Lotta? | 0) Repslagargatan / 1) Skomakargatan / 2) Smedjegatan / 3) Krukmakargatan
+bard-0057 [Bråkmakargatan] Vad heter Lottas granne på Bråkmakargatan? | 0) Tant Grön / 1) Tant Berg / 2) Fröken Bock / 3) Tant Hedvig
+bard-0058 [Mästerdetektiven] Vad heter Kalle Blomkvists gäng i kriget mot Röda Rosen? | 0) Blå Violen / 1) Gula Liljan / 2) Svarta Handen / 3) Vita Rosen
+bard-0059 [Mästerdetektiven] Vems sekreterare var Astrid Lindgren, något som inspirerade henne till böckerna om Kalle Blomkvist? | 0) Upptäckaren Sven Hedin / 1) Kriminologen Harry Söderman / 2) Diplomaten Dag Hammarskjöld / 3) Ekonomen Gunnar Myrdal
+bard-0060 [På luffen] Vad heter luffaren som Rasmus slår följe med i Rasmus på luffen? | 0) Paradis-Oskar / 1) Skalle-Per / 2) Paradis-Kalle / 3) Luffar-Pelle
+bard-0061 [På luffen] Vilka barn väljer besökarna hellre än Rasmus på barnhemmet i Rasmus på luffen? | 0) Starka pojkar / 1) Barn som sjunger / 2) Lockiga flickor / 3) Små bebisar
+bard-0062 [Saltkråkan] Vad heter familjen som hyr Snickargården på Saltkråkan? | 0) Melkersson / 1) Settergren / 2) Grankvist / 3) Svantesson
+bard-0063 [Småfolk] Vilket ord säger Bertil för att bli lika liten som Nils Karlsson Pyssling? | 0) Simsalabim / 1) Hokuspokus / 2) Hujedamej / 3) Killevippen
+bard-0064 [Sagobyn] Vad hette Astrid Lindgrens Värld när parken grundades 1981? | 0) Lindgrenbyn / 1) Sagobyn / 2) Sagolandet / 3) Lindgrenparken
+bard-0065 [Sagobyn] På vilken ö i Stockholm ligger barnkulturhuset Junibacken? | 0) Kungsholmen / 1) Skeppsholmen / 2) Djurgården / 3) Södermalm
+bard-0066 [Julberättelser] Vad säljer Kajsa Kavats mormor på torget? | 0) Polkagrisar / 1) Kringlor / 2) Äpplen / 3) Pepparkakor
+bard-0067 [Pettson och Findus] Efter vad har katten Findus fått sitt namn? | 0) Pettsons gamla skollärare / 1) Ett finskt ord för katt / 2) Lådan med gröna ärtor som han kom i / 3) En stjärna på himlen
+bard-0068 [Pettsons gård] Vad har katten Findus för sorts byxor? | 0) Rödrutiga / 1) Blårandiga / 2) Gulprickiga / 3) Grönrandiga
+bard-0069 [Pettson och Findus] Vilken färg har den höga hatt som Pettson alltid bär? | 0) Grön / 1) Gul / 2) Brun / 3) Svart
+bard-0070 [Pettsons gård] Vad heter Pettsons närmaste granne, som gärna lånar verktyg? | 0) Gustavsson / 1) Karlsson / 2) Lindqvist / 3) Johansson
+bard-0071 [Pettson och Findus] Vad heter gubben Pettson egentligen? | 0) Petrén / 1) Persson / 2) Pettersson / 3) Petterlund
+bard-0072 [Pettsons gård] Vad heter den första boken om Pettson och Findus, från 1984? | 0) Pettson tältar / 1) Pannkakstårtan / 2) Stackars Pettson / 3) Rävjakten
+bard-0073 [Pettson och Findus] Vem gav katten Findus till Pettson för att han behövde sällskap? | 0) Grannen fru Andersson / 1) Brevbäraren / 2) En kringresande försäljare / 3) Hans syster
+bard-0074 [Pettsons gård] Vad heter det högsta hönset bland Pettsons hönor? | 0) Prillan / 1) Hilma / 2) Tuppan / 3) Gullan
+bard-0075 [Pettson och Findus] Vilket land är den största marknaden för böckerna om Pettson och Findus? | 0) Frankrike / 1) Japan / 2) Tyskland / 3) Storbritannien
+bard-0076 [Pettsons gård] Var har man byggt upp Pettson och Findus gård efter bilderna i böckerna? | 0) Skansen / 1) Julita gård / 2) Kulturen i Lund / 3) Wij trädgårdar
+bard-0077 [Bilderboken] Vad utbildade sig Sven Nordqvist till innan han blev tecknare? | 0) Arkitekt / 1) Snickare / 2) Läkare / 3) Präst
+bard-0078 [Sagostund] För vilken bilderbok fick Sven Nordqvist Augustpriset 2007? | 0) Nasses taxi / 1) Minus och stora världen / 2) Var är min syster? / 3) Hundpromenaden
+bard-0079 [Bilderboken] Vilka skapade figurerna Mamma Mu och Kråkan? | 0) Inger och Lasse Sandberg / 1) Olof och Lena Landström / 2) Anders Jacobsson och Sören Olsson / 3) Jujja och Tomas Wieslander
+bard-0080 [Alfons Åberg] Vad heter den allra första boken om Alfons Åberg, från 1972? | 0) Aja baja, Alfons Åberg / 1) Hokus pokus, Alfons Åberg / 2) God natt, Alfons Åberg / 3) Raska på, Alfons Åberg
+bard-0081 [Alfons Åberg] Vem bor Alfons Åberg tillsammans med i böckerna? | 0) Sin storasyster / 1) Sin mamma / 2) Sin farmor / 3) Sin pappa
+bard-0082 [Alfons Åberg] Vilka är Alfons Åbergs riktiga vänner, efter låtsaskompisen? | 0) Milla och Viktor / 1) Bill och Bolla / 2) Lisa och Olle / 3) Mia och Totte
+bard-0083 [Alfons Åberg] Vilken bildteknik är typisk för Gunilla Bergströms illustrationer? | 0) Oljemålning / 1) Collage / 2) Träsnitt / 3) Akvarell
+bard-0084 [Alfons Åberg] I vilken stad öppnades Alfons Åbergs kulturhus år 2012? | 0) Malmö / 1) Stockholm / 2) Göteborg / 3) Uppsala
+bard-0085 [Bamses värld] Vad heter berget där Bamses farmor bor? | 0) Toppberget / 1) Höga Berget / 2) Långa Berget / 3) Molnberget
+bard-0086 [Bamse] Vilken av Bamses vänner har en mat-och-sov-klocka? | 0) Skalman / 1) Vargen / 2) Lille Skutt / 3) Husmusen
+bard-0087 [Världens starkaste björn] Vilket yrke har Lille Skutt i Bamse? | 0) Polis / 1) Snickare / 2) Bagare / 3) Brevbärare
+bard-0088 [Bamses värld] Vilka är trillingarna i Bamses familj? | 0) Nalle-Maja, Brumma och Teddy / 1) Brum, Brumma och Mini-Hopp / 2) Teddy, Nalle och Bruno / 3) Brum, Teddy och Nalle-Maja
+bard-0089 [Bamse] Vem är den girige kapitalisten i serien om Bamse? | 0) Krösus Sork / 1) Vargen / 2) Reinard Räv / 3) Husmusen
+bard-0090 [Världens starkaste björn] Vilket år fick Bamse sin egen serietidning? | 0) 1981 / 1) 1973 / 2) 1966 / 3) 1958
+bard-0091 [Bamses värld] Vad hette Bamses första långfilm på bio, med premiär 2014? | 0) Bamse och tjuvstaden / 1) Bamse och vulkanön / 2) Bamse och dunderklockan / 3) Bamse och häxans dotter
+bard-0092 [Bamse] Vilken av Rune Andréassons tidigare serier hade underrubriken ”världens starkaste björn”? | 0) Nalle ritar och berättar / 1) Lille Rikard och hans katt / 2) Pellefant / 3) Teddy
+bard-0093 [Världens starkaste björn] I vilken veckotidning gick Bamse som tecknad serie 1966–1970? | 0) Vecko-Revyn / 1) Året Runt / 2) Hemmets Journal / 3) Allers
+bard-0094 [Bamses värld] Vad heter Lille Skutts son i Bamse? | 0) Mini-Hopp / 1) Lill-Skutt / 2) Hoppsan / 3) Skuttis
+bard-0095 [Seriefigurer] Vilken färg har Rune Andréassons leksakselefant Pellefant? | 0) Grå / 1) Blå / 2) Gul / 3) Rosa
+bard-0096 [Mumindalen] Vilket djurs nos liknar Mumintrollets? | 0) Flodhästens / 1) Hästens / 2) Noshörningens / 3) Grisens
+bard-0097 [Från Finland] Vem skrämde muminböckernas författare som ung med ”mumintroll” för att hon inte skulle smygäta? | 0) Hennes lärare / 1) Hennes farmor / 2) Hennes pappa / 3) Hennes morbror
+bard-0098 [Mumindalen] Vilken färg har det höga, cylinderformade Muminhuset? | 0) Blått / 1) Vitt / 2) Gult / 3) Rött
+bard-0099 [Från Finland] Vad gör muminfamiljen enligt gammal tradition på vintern? | 0) Flyttar till en fyr / 1) Reser söderut / 2) Går i ide / 3) Bygger snöhästar
+bard-0100 [Mumindalen] Vilket instrument spelar Mumintrollets bäste vän, vagabonden med slokhatten, på bron? | 0) Flöjt / 1) Fiol / 2) Munharmonika / 3) Gitarr
+bard-0101 [Muminfigurer] Vilken muminfigur är ett porträtt av författarens livskamrat Tuulikki Pietilä? | 0) Filifjonkan / 1) Lilla My / 2) Too-ticki / 3) Mymlan
+bard-0102 [Mumintrollen] Vad förvandlas ett äggskal till när Mumintrollet lägger det i den magiska hatten han hittat? | 0) Moln / 1) Diamanter / 2) En fågel / 3) Snö
+bard-0103 [Muminfigurer] Vad bär Muminmamman alltid på ena armen? | 0) Ett paraply / 1) En svart handväska / 2) En korg med svamp / 3) En stickad sjal
+bard-0104 [Mumintrollen] Vad samlade Hemulen på innan han blev botaniker? | 0) Mynt / 1) Snäckor / 2) Fjärilar / 3) Frimärken
+bard-0105 [Muminfigurer] Vilket uttryck brukar Muminpappan ta till, ungefär i betydelsen ”herregud”? | 0) Vid min hatt / 1) Jösses och jämmer / 2) Milda makter / 3) Vid min svans
+bard-0106 [Mumintrollen] Hur stor är Lilla My i muminböckerna? | 0) Hon får plats i en ficka / 1) Stor som en björn / 2) Större än Mårran / 3) Lika stor som Snusmumriken
+bard-0107 [Från Finland] I vilken muminbok är själva muminfamiljen inte med? | 0) Pappan och havet / 1) Kometen kommer / 2) Sent i november / 3) Trollvinter
+bard-0108 [Muminfigurer] Vad bär Snorkfröken runt ena benet? | 0) En sidenrosett / 1) En pärlkedja / 2) Ett guldband / 3) En blomsterkrans
+bard-0109 [Författarliv] I vilken stad föddes Tove Jansson 1914? | 0) Helsingfors / 1) Stockholm / 2) Åbo / 3) Borgå
+bard-0110 [Författarliv] Vilket yrke hade Tove Janssons pappa Viktor Jansson? | 0) Arkitekt / 1) Präst / 2) Skulptör / 3) Fyrvaktare
+bard-0111 [Mumindalen] I vilken finländsk stad visas originalillustrationerna till muminböckerna på museet Mumindalen? | 0) Nådendal / 1) Tammerfors / 2) Åbo / 3) Helsingfors
+bard-0112 [Sagoland] Vad heter räven som förföljer gåsflocken i Nils Holgerssons underbara resa? | 0) Mikkel / 1) Reinard / 2) Smirre / 3) Rödpäls
+bard-0113 [Sagoland] Vart är vildgässen på väg i Nils Holgerssons underbara resa? | 0) Till Lappland / 1) Till Danmark / 2) Till Dalarna / 3) Till Gotland
+bard-0114 [Sagoland] Från vilken by kommer Nils Holgersson? | 0) Sevedstorp / 1) Västra Vemmenhög / 2) Mårbacka / 3) Östra Grevie
+bard-0115 [Sagodags] Vilket år föddes H.C. Andersen? | 0) 1850 / 1) 1775 / 2) 1835 / 3) 1805
+bard-0116 [Sagodags] Under vilken pseudonym gav H.C. Andersen ut sin första bok 1822? | 0) Villiam Christian Walter / 1) Hans Fynbo / 2) Holger Danske / 3) Christian Odenseanus
+bard-0117 [Sagodags] Vilken av dessa sagor skrev H.C. Andersen? | 0) De vilda svanarna / 1) Mästerkatten i stövlar / 2) Rödluvan / 3) Hans och Greta
+bard-0118 [Lekrummet] Vilket år grundade Ole Kirk Christiansen företaget Lego? | 0) 1958 / 1) 1949 / 2) 1916 / 3) 1932
+bard-0119 [Leksaker] Vilket djur föreställde leksaken som Legos grundare gjorde till sina barn och som blev en succé? | 0) En docka / 1) En gunghäst / 2) En segelbåt / 3) En anka
+bard-0120 [Lekrummet] Vilket brittiskt företags klossar stod förebild för Legos första plastklossar? | 0) Airfix / 1) Meccano / 2) Kiddicraft / 3) Hornby
+bard-0121 [Leksaker] Vilken arkitekt ritade aktivitetshuset Lego House, som invigdes 2017? | 0) Henning Larsen / 1) Jørn Utzon / 2) Bjarke Ingels / 3) Arne Jacobsen
+bard-0122 [Lekrummet] Vilket tyskt företag köpte leksakstillverkaren Brio år 2015? | 0) Märklin / 1) Haba / 2) Playmobil / 3) Ravensburger
+bard-0123 [Leksaker] Vilken av Brios mest kända träleksaker lanserades på 1950-talet? | 0) Dockskåpet / 1) Pedalbilen / 2) Gunghästen / 3) Träjärnvägen
+bard-0124 [Lekrummet] Vilket spel blev en storsäljare för Brio i slutet av 1940-talet? | 0) Fia med knuff / 1) Labyrintspelet / 2) Yatzy / 3) Monopol
+bard-0125 [Leksaker] Vad tillverkade och sålde Brios grundare Ivar Bengtsson i början? | 0) Tändstickor / 1) Korgar / 2) Träskor / 3) Barnvagnar
+bard-0126 [Lekrummet] Vilket djur formgav den danske formgivaren Kay Bojesen år 1951? | 0) En björn / 1) En häst / 2) En hund / 3) En apa
+bard-0127 [Leksaker] Vad var dalahästen från början? | 0) En gravgåva / 1) En leksak / 2) En skylt för gästgiverier / 3) En schackpjäs
+bard-0128 [Lekrummet] Vilken språkträningsmodell inspirerade figurerna Babblarna? | 0) Waldorfpedagogiken / 1) Karlstadmodellen / 2) Reggio Emilia / 3) Montessorimetoden
+bard-0129 [Julkalendern] Vilket datum har SVT:s julkalender i regel premiär? | 0) 1 november / 1) 1 december / 2) 13 december / 3) 24 november
+bard-0130 [Luckan öppnas] Vilken av SVT:s julkalendrar sändes direkt 1992? | 0) Klasses julkalender / 1) Kurt Olssons julkalender / 2) Julius Julskötare / 3) Albert & Herberts julkalender
+bard-0131 [Jul i rutan] Vem låg tillsammans med Håkan Wennberg bakom Kurt Olssons julkalender 1990? | 0) Hasse Alfredson / 1) Klasse Möllberg / 2) Robert Gustafsson / 3) Lasse Brandeby
+bard-0132 [Julkalendern] Vem spelade huvudrollen som Julskötaren i SVT:s julkalender 1978? | 0) Tomas von Brömssen / 1) Magnus Härenstam / 2) Björn Skifs / 3) Lasse Åberg
+bard-0133 [Luckan öppnas] Vilka skrev manus till julkalendern Trolltider från 1979? | 0) Hasse Alfredson och Tage Danielsson / 1) Barbro Lindgren och Eva Eriksson / 2) Maria och Camilla Gripe / 3) Inger och Lasse Sandberg
+bard-0134 [Jul i rutan] Vilken familj hamnar av misstag på ett ensligt slott i SVT:s julkalender 1996? | 0) Familjen Olsson / 1) Familjen Storm / 2) Familjen Andersson / 3) Familjen Svensson
+bard-0135 [Julkalendern] På vilket nöjesfält spelades julkalendern När karusellerna sover in? | 0) Liseberg / 1) Furuvik / 2) Tivoli / 3) Gröna Lund
+bard-0136 [Luckan öppnas] Vilken komikerduo medverkade i julkalendern Skägget i brevlådan 2008? | 0) Anders och Måns / 1) Hasse och Tage / 2) Filip och Fredrik / 3) Stefan och Krister
+bard-0137 [Jul i rutan] I vilket land spelades SVT:s julkalender Piratskattens hemlighet in? | 0) Spanien / 1) Kroatien / 2) Malta / 3) Grekland
+bard-0138 [Julkalendern] Vilka ledde julkalendern Tusen år till julafton 2015? | 0) Kristian Luuk och Hanna Hellquist / 1) Peter Settman och Lotta Engberg / 2) Erik Haag och Lotta Lundgren / 3) Måns Möller och Sissela Kyle
+bard-0139 [Luckan öppnas] Var bor tomtefamiljen i julkalendern Panik i tomteverkstan? | 0) I Rovaniemi / 1) På Nordpolen / 2) På Grönland / 3) I Lappland
+bard-0140 [Jul i rutan] Vilken julkalender från 1987 tog upp julberättelsen om Jesus efter krav på mer kristet innehåll? | 0) Stjärnhuset / 1) Jul i Kapernaum / 2) Julens hjältar / 3) Marias barn
+bard-0141 [Julkalendern] I vilken stad utspelar sig julkalendern Håll huvet kallt från 1994? | 0) Strömstad / 1) Marstrand / 2) Smögen / 3) Lysekil
+bard-0142 [Nordisk jul] Vilka två tomtefolk grälar om Månetoppen i den norska julkalendern Jul på Månetoppen? | 0) Nordtomtarna och sydtomtarna / 1) Rödtomtarna och blåtomtarna / 2) Gråtomtarna och vittomtarna / 3) Skogstomtarna och fjälltomtarna
+bard-0143 [Nordisk jul] Vad har jultomten förlorat i julkalendern Nissebanden från 1984? | 0) Sina renar / 1) Sin släde / 2) Sitt goda humör / 3) Sin önskelista
+bard-0144 [Nordisk jul] Vilken dansk julkalender från 1986 spelades in på Rosenholms slott? | 0) Pyrus i Alletiders Jul / 1) Jul på Slottet / 2) Jul i Gammelby / 3) Jul i Valhalla
+bard-0145 [Nordisk jul] Vilken mytologi bygger den danska julkalendern Jul i Valhalla på? | 0) Egyptisk mytologi / 1) Nordisk mytologi / 2) Grekisk mytologi / 3) Keltisk mytologi
+bard-0146 [Nordisk jul] Varför hade den norska julkalendern Jul i Skomakergata 1979 inslaget ”dagens rättighet”? | 0) 1979 var FN:s internationella barnår / 1) Norge fick en ny grundlag / 2) Det var Barnkonventionens 50-årsdag / 3) NRK fyllde 25 år
+bard-0147 [Barn-tv] Vem var programledare för radioprogrammet Barnens brevlåda och kallades Farbror Sven? | 0) Sven Jerring / 1) Sven Lindahl / 2) Sven-Bertil Taube / 3) Sven Melander
+bard-0148 [Barnprogram] Vilket brittiskt program var det allra första barnprogrammet i svensk tv? | 0) Teletubbies / 1) Andy Pandy / 2) Postis Per / 3) Byggare Bob
+bard-0149 [Tv för de små] Vad tycker nallebjörnen Björne i Björnes magasin mycket om att äta? | 0) Kanelbullar / 1) Blåbär / 2) Pepparkakor / 3) Honung
+bard-0150 [Barn-tv] Vem skrev och spelade huvudrollen i barnprogrammet Vilse i pannkakan från 1975? | 0) Beppe Wolgers / 1) Staffan Westerberg / 2) Lasse Åberg / 3) Magnus Härenstam
+bard-0151 [Barnprogram] Vad vill pojken inte göra i barnprogrammet Vilse i pannkakan? | 0) Gå till skolan / 1) Gå och lägga sig / 2) Äta upp sin pannkaka / 3) Borsta tänderna
+bard-0152 [Tv för de små] Vem skapade barnboksfiguren Plupp år 1955? | 0) Elsa Beskow / 1) Gunilla Wolde / 2) Inga Borg / 3) Inger Sandberg
+bard-0153 [Barn-tv] Vilken färg har Plupps hår? | 0) Blått / 1) Vitt / 2) Rött / 3) Grönt
+bard-0154 [Barnprogram] Vem ledde barnnyhetsprogrammet Barnjournalen 1972–1988? | 0) Sven Jerring / 1) Bengt Fahlström / 2) Lennart Hyland / 3) Bengt Feldreich
+bard-0155 [Tv för de små] Från vilket land kommer det animerade barnprogrammet Fablernas värld? | 0) Tjeckien / 1) Tyskland / 2) Belgien / 3) Nederländerna
+bard-0156 [Barn-tv] Vad lärde Anita och Televinken barnen från 1969, i samarbete med Barnens trafikklubb? | 0) Hur man sorterar sopor / 1) Hur man borstar tänderna / 2) Hur man beter sig i trafiken / 3) Hur man simmar
+bard-0157 [Barnprogram] Vem är Viktor i barnprogrammet Ville, Valle och Viktor? | 0) En pratande hund / 1) En robot / 2) En levande docka / 3) En liten pojke
+bard-0158 [Tv för de små] Vilken superhjälte, spelad av Anders Linder, dök upp i SVT 1976? | 0) Kenny Starfighter / 1) Kapten Zoom / 2) Super-Kalle / 3) Stålhenrik
+bard-0159 [Barn-tv] Vilken radiofigur hälsade barnen med ”Mossa mossa på er alla människobarn!”? | 0) Plupp / 1) Kalle Stropp / 2) Televinken / 3) Nicke Lilltroll
+bard-0160 [Barnprogram] Vilket yrke har Pompel och Pilt i den norska barnserien från 1969? | 0) Poliser / 1) Brandmän / 2) Bagare / 3) Reparatörer
+bard-0161 [Världens starkaste] Vad heter huset där Pippi Långstrump bor? | 0) Villa Solsken / 1) Villa Solgläntan / 2) Villa Villekulla / 3) Villa Sockerdricka
+bard-0162 [Pippis värld] Vilken färg har Pippi Långstrumps flätor? | 0) Svarta / 1) Röda / 2) Gula / 3) Bruna
+bard-0163 [Pippi Långstrump] Vilket djur är Pippi Långstrump så stark att hon kan lyfta? | 0) En björn / 1) En elefant / 2) Sin häst / 3) En val
+bard-0164 [Världens starkaste] Hur sover Pippi Långstrump enligt böckerna? | 0) I en hängmatta / 1) Stående i garderoben / 2) Med fötterna på kudden / 3) Under sängen
+bard-0165 [I Lönneberga] I vilket landskap ligger Emil i Lönnebergas hemsocken? | 0) Dalarna / 1) Skåne / 2) Småland / 3) Värmland
+bard-0166 [Ronja Rövardotter] Vart rymmer Ronja och Birk när de gör uppror mot sina fäder? | 0) Till en by vid havet / 1) Till kungens slott / 2) Till en grotta i skogen / 3) Till en ö i sjön
+bard-0167 [Landet i fjärran] Vem visar sig Mios far vara i Landet i fjärran? | 0) En riddare / 1) En väverska / 2) Landets kung / 3) En trädgårdsmästare
+bard-0168 [Bröderna Lejonhjärta] Vilket år kom Astrid Lindgrens roman Bröderna Lejonhjärta ut? | 0) 1963 / 1) 1973 / 2) 1955 / 3) 1981
+bard-0169 [På taket] Hur gammal är Lillebror, som får besök av Karlsson på taket? | 0) Tolv år / 1) Fem år / 2) Tio år / 3) Sju år
+bard-0170 [Från Finland] Vilken månad vaknar Mumintrollet ur vintersömnen i boken Trollvinter? | 0) Maj / 1) Januari / 2) Mars / 3) November
+bard-0171 [Mumintrollen] I vilken bok gjorde Lilla My sitt första framträdande 1950? | 0) Muminpappans memoarer / 1) Trollvinter / 2) Trollkarlens hatt / 3) Kometen kommer
+bard-0172 [Sagoland] Vad heter örnen i Selma Lagerlöfs Nils Holgerssons underbara resa? | 0) Hugin / 1) Akela / 2) Kaa / 3) Gorgo
+bard-0173 [Sagostund] Vilken konstnärs trädgård besöker Linnea i Linnea i målarens trädgård? | 0) Auguste Renoir / 1) Carl Larsson / 2) Vincent van Gogh / 3) Claude Monet
+bard-0174 [Sagodags] På vilken kyrkogård i Köpenhamn är H.C. Andersen begravd? | 0) Vestre Kirkegård / 1) Frederiksberg Kirkegård / 2) Holmens Kirkegård / 3) Assistens Kirkegård
+bard-0175 [Från Norge] Vad kan Teskedsgumman göra när hon har krympt? | 0) Tala med djur / 1) Flyga / 2) Bli osynlig / 3) Trolla
+bard-0176 [Från Norge] Vad bjuds alla passagerare på under den gratis spårvagnsresan i Kamomilla stad? | 0) Kakor / 1) Saft / 2) Karameller / 3) Glass
+bard-0177 [Från Norge] Vad heter Kamomilla stad i det norska originalet? | 0) Ingefærby / 1) Kardemomme by / 2) Kanelby / 3) Muskatby
+bard-0178 [Från Norge] Vilken norsk författare skrev Klas Klättermus och de andra djuren i Hackebackeskogen? | 0) Kjell Aukrust / 1) Thorbjørn Egner / 2) Anne-Cath. Vestly / 3) Alf Prøysen
+bard-0179 [Dockfilm] Vilket djur är Ludvig i dockfilmen Flåklypa Grand Prix? | 0) En igelkott / 1) En räv / 2) En skata / 3) En grävling
+bard-0180 [Från Norge] Vilken norsk författare spelade själv huvudrollen i filmer efter sina böcker om Mormor och de åtta ungarna? | 0) Thorbjørn Egner / 1) Alf Prøysen / 2) Anne-Cath. Vestly / 3) Maria Parr
+bard-0181 [Seriefigurer] Vad heter båten som Rasmus Nalle och hans vänner bygger? | 0) Pingo / 1) Bamse / 2) Hoppetossa / 3) Mary
+bard-0182 [Seriefigurer] Vilket djur är Pelle, som har allt man behöver i sin påse, i serien om Rasmus Nalle? | 0) En pingvin / 1) En struts / 2) En säl / 3) En pelikan
+bard-0183 [Från Finland] Vilken amerikansk bilderboksskapare har finländaren Mauri Kunnas jämförts med? | 0) Dr. Seuss / 1) Maurice Sendak / 2) Eric Carle / 3) Richard Scarry
+bard-0184 [Pelle Svanslös] Vad heter katten som Pelle Svanslös blir kär i? | 0) Maja Gräddnos / 1) Lisa Fluffsvans / 2) Bella Silkesmjuk / 3) Mimmi Sammetstass
+bard-0185 [Pelle Svanslös] Vad heter de två katter som är eftersägare till Pelle Svanslös värste plågoande? | 0) Kling och Klang / 1) Pim och Pom / 2) Fille och Rulle / 3) Bill och Bull
+bard-0186 [Pelle Svanslös] I vilket medium debuterade katten Pelle Svanslös 1937? | 0) I en tecknad film / 1) I en dagstidning / 2) I barnradion / 3) I en teaterpjäs
+bard-0187 [Pelle Svanslös] Vad lanserade Pelle Svanslös skapare Gösta Knutsson i svensk radio 1938? | 0) Sommarpratarna / 1) Frågesporten / 2) Önskeprogrammet / 3) Radioteatern
+bard-0188 [Mästerdetektiven] Vad har privatdetektiven i Åke Holmbergs böcker köpt av sin vän herr Omar? | 0) En osynlighetsmantel / 1) En trollspegel / 2) En magisk lampa / 3) En flygande matta
+bard-0189 [Mästerdetektiven] Vem skrev böckerna om detektiven Agaton Sax? | 0) Nils-Olof Franzén / 1) Gösta Knutsson / 2) Åke Holmberg / 3) Hans Peterson
+bard-0190 [Mästerdetektiven] Vilket fiktivt land på Balkan, med mycket långa ord, förekommer i böckerna om Agaton Sax? | 0) Byköpien / 1) Molvanien / 2) Graelien / 3) Brosnien
+bard-0191 [Bilderboken] Vem träffar Olle i Elsa Beskows Olles skidfärd från 1907? | 0) Kung Bore / 1) Fru Sommar / 2) Kung Vinter / 3) Snödrottningen
+bard-0192 [Sagostund] Vilka stod förebild till tant Grön, tant Brun och tant Gredelin? | 0) Författarens döttrar / 1) Tre lärarinnor i Djursholm / 2) Författarens ogifta mostrar / 3) Tre drottningar
+bard-0193 [Bilderboken] Vad är speciellt med texten i Elsa Beskows Hattstugan från 1930? | 0) Barnen får fylla i rimorden själva / 1) Den saknar helt ord / 2) Den är skriven baklänges / 3) Den är på både svenska och finska
+bard-0194 [Svenska barnböcker] Vem illustrerade de flesta av Maria Gripes böcker? | 0) Eva Eriksson / 1) Hennes make Harald Gripe / 2) Björn Berg / 3) Ilon Wikland
+bard-0195 [I bokhyllan] Till vilken Stockholmsförort, där han växte upp, återvänder Ulf Stark i många av sina böcker? | 0) Vällingby / 1) Bagarmossen / 2) Hässelby / 3) Stureby
+bard-0196 [Spökdags] Vad heter Lilla spöket Labans lillasyster? | 0) Busan / 1) Labolina / 2) Lillemor / 3) Spökis
+bard-0197 [Spökdags] Varför hittade författarparet på figuren Lilla spöket Laban? | 0) Som reklam för en slottsturism / 1) För en tävling i julkalendern / 2) För att lära barn räkna / 3) För att sonen inte skulle vara rädd för spöken
+bard-0198 [Barnbiblioteket] Vem skrev och tecknade böckerna om Totte och Emma? | 0) Gunilla Wolde / 1) Barbro Lindgren / 2) Gunilla Bergström / 3) Inga Borg
+bard-0199 [Svenska barnböcker] Vilket släktskap har de två Karlskogaförfattarna bakom böckerna om Sune och Bert? | 0) De är bröder / 1) De är kusiner / 2) De är gifta / 3) De är far och son
+bard-0200 [I bokhyllan] I vilken fiktiv stad bor Bert Ljung? | 0) Öreskoga / 1) Glimmerdal / 2) Byköping / 3) Valleby
+bard-0201 [Barnbiblioteket] Efter vad har Tsatsiki fått sitt namn? | 0) Morsans favoriträtt / 1) En gammal kung / 2) En fotbollsspelare / 3) Farsans båt
+bard-0202 [Svenska barnböcker] Vem skrev böckerna om Tsatsiki och Morsan? | 0) Barbro Lindgren / 1) Moni Nilsson / 2) Rose Lagercrantz / 3) Ulf Stark
+bard-0203 [Bygga och fixa] Vad använder Mulle Meck alla apparater, manicker och grunkor till? | 0) Att bygga ett museum / 1) Att bygga saker / 2) Att ge bort i present / 3) Att sälja på loppis
+bard-0204 [Bygga och fixa] Vad heter Mulle Mecks hund? | 0) Salka / 1) Buffa / 2) Totte / 3) Pricken
+bard-0205 [Sagostund] Vem skrev småbarnsboken Knacka på! från 1992? | 0) Eva Eriksson / 1) Lena Anderson / 2) Stina Wirsén / 3) Anna-Clara Tidholm
+bard-0206 [Bilderboken] Hur är småbarnsboken Knacka på! uppbyggd? | 0) Med speglar på varje sida / 1) Med flikar att lyfta på djur / 2) Med dörrar i olika färger / 3) Som ett pussel
+bard-0207 [I bokhyllan] Vad heter geten som följer med barnen i Barnen från Frostmofjället? | 0) Snövit / 1) Majros / 2) Bockfot / 3) Gullspira
+bard-0208 [Barnbiblioteket] Vem skrev romanen Barnen från Frostmofjället från 1907? | 0) Laura Fitinghoff / 1) Ottilia Adelborg / 2) Selma Lagerlöf / 3) Elsa Beskow
+bard-0209 [Mästerdetektiven] Vad heter monsteragenten Nelly Rapps bassethund? | 0) London / 1) Rom / 2) Wien / 3) Paris
+bard-0210 [Svenska barnböcker] Vilken barnrättsorganisation var författaren Gunnel Linde med och grundade? | 0) Rädda Barnen / 1) Bris / 2) Barnens rätt i samhället / 3) Unicef Sverige
+bard-0211 [Julbilder] Vilken svensk konstnär är mest känd för sina illustrationer av julkort? | 0) Ottilia Adelborg / 1) Carl Larsson / 2) Elsa Beskow / 3) Jenny Nyström
+bard-0212 [Seriefigurer] Vad heter roboten i berättelserna om Kalle Stropp och Grodan Boll? | 0) Mekano-Max / 1) Järn-Jonas / 2) Robot-Ragnar / 3) Plåt-Niklas
+bard-0213 [Svenska barnfilmer] Under vilken högtid utspelar sig filmen Dunderklumpen! från 1974? | 0) Jul / 1) Valborg / 2) Påsk / 3) Midsommar
+bard-0214 [Bullerbyn] Vad heter skomakarens hund som blir vän med Olle i Bullerbyn? | 0) Pricken / 1) Båtsman / 2) Svipp / 3) Laban
+bard-0215 [Bamse] Vilken av Bamses gamla fiender blev snäll enbart genom snällhet? | 0) Reinard Räv / 1) Vargen / 2) Katten Janson / 3) Krösus Sork
+bard-0216 [Pettson och Findus] Vad har katten Findus en stark förkärlek för att äta? | 0) Köttbullar / 1) Sill / 2) Gröt / 3) Pannkakor
+bard-0217 [Alfons Åberg] Hur gammal är Alfons Åberg i den första boken om honom? | 0) Sju år / 1) Två år / 2) Tio år / 3) Fyra år
+bard-0218 [Pelle Svanslös] På vilken gränd bor Pelle Svanslös i de första böckerna? | 0) Kattgränd / 1) Mårtensgränd / 2) Prästgatan / 3) Åsgränd
+bard-0219 [Pippis värld] Vad kallar Pippi Långstrump multiplikation? | 0) Pluttifikation / 1) Kluttifikation / 2) Gångeri / 3) Multiplutt
+bard-0220 [Pippi Långstrump] Vilket av dessa ord myntades i böckerna om Pippi Långstrump? | 0) Tjafs / 1) Mys / 2) Spunk / 3) Fika
+bard-0221 [Emil] Vad heter Emil i Lönneberga i efternamn? | 0) Nilsson / 1) Svensson / 2) Karlsson / 3) Andersson
+bard-0222 [Mumindalen] Vem får knyttet en flaskpost från i bilderboken Vem ska trösta knyttet? | 0) Mårran / 1) Hemulen / 2) Skruttet / 3) Filifjonkan
+bard-0223 [Muminfigurer] I hurdana grupper uppträder hattifnattarna alltid? | 0) Alltid två och två / 1) I udda antal / 2) Alltid tolv / 3) I jämnt antal
+bard-0224 [Mumintrollen] Var hittas Muminpappan som liten, enligt Muminpappans memoarer? | 0) På en strand efter en storm / 1) I en korg utanför ett barnhem / 2) I en hatt i skogen / 3) I ett fågelbo
+bard-0225 [I bokhyllan] Vad heter Barbro Lindgrens bok från 1991, kallad den första pekboken för vuxna? | 0) Titta Max grav! / 1) Hej då, Max! / 2) Max blir stor / 3) Max i himlen
+bard-0226 [Sagoland] I vilket landskap bor Nils Holgersson när han förvandlas till pyssling? | 0) Småland / 1) Värmland / 2) Blekinge / 3) Skåne
+bard-0227 [Seriefigurer] Vilket djur är Pingo, Rasmus Nalles bästa kompis? | 0) En pingvin / 1) En struts / 2) En säl / 3) En pelikan
+bard-0228 [Seriefigurer] Vilket par skapade serien om Rasmus Nalle? | 0) Jujja och Tomas Wieslander / 1) Bjørg och Arne Mykle / 2) Carla och Vilhelm Hansen / 3) Inger och Lasse Sandberg
+bard-0229 [Världens starkaste björn] Vilken sorts björn är Bamse? | 0) En isbjörn / 1) En svartbjörn / 2) En brunbjörn / 3) En pandabjörn
+bard-0230 [Muminfigurer] Vilken färg har mumintrollen i böckerna? | 0) Vita / 1) Grå / 2) Ljusblå / 3) Gröna
+bard-0231 [Världens starkaste] Vilket år kom den första boken om Pippi Långstrump ut? | 0) 1965 / 1) 1945 / 2) 1935 / 3) 1955
+bard-0232 [Mumintrollen] Åt vem bygger Mumintrollet och vännerna en snöhäst i boken Trollvinter? | 0) Mårran / 1) Frostjätten / 2) Snödrottningen / 3) Isfrun
+bard-0233 [Från Finland] Under vilket krig skrevs muminboken Kometjakten, senare Kometen kommer? | 0) Första världskriget / 1) Andra världskriget / 2) Vinterkriget / 3) Koreakriget
+bard-0234 [I Lönneberga] Vad heter pigan i Emil i Lönnebergas familj? | 0) Greta / 1) Lina / 2) Maja / 3) Stina
+bard-0235 [Barnbiblioteket] Vilken författare fick andra pris i samma tävling som Pippi Långstrump vann? | 0) Edith Unnerstad / 1) Hans Peterson / 2) Åke Holmberg / 3) Gösta Knutsson
+bard-0236 [Svenska barnböcker] Vem har kallats den svenska barnbokens upphovskvinna? | 0) Elsa Beskow / 1) Ottilia Adelborg / 2) Jenny Nyström / 3) Selma Lagerlöf
+bard-0237 [Sagostund] Vilka två djur är Plupps närmaste vänner? | 0) En räv och en uggla / 1) En järv och en korp / 2) En ren och en fjällräv / 3) En lämmel och en hermelin
+bard-0238 [Dockfilm] Vilken tecknares persongalleri bygger dockfilmen Flåklypa Grand Prix på? | 0) Alf Prøysen / 1) Kjell Aukrust / 2) Anne-Cath. Vestly / 3) Thorbjørn Egner
+bard-0239 [Pippi Långstrump] Hur ser Pippi Långstrumps häst ut? | 0) Rödbrun med vit man / 1) Helt kolsvart / 2) Vit med stora svarta prickar / 3) Grå med randiga ben
+bard-0240 [Leksaker] Från vilket land kommer leksaksföretaget Brio? | 0) Sverige / 1) Finland / 2) Danmark / 3) Tyskland
+bard-0241 [Bråkmakargatan] Vad heter Lottas två äldre syskon på Bråkmakargatan? | 0) Tommy och Annika / 1) Britta och Anna / 2) Jonas och Mia-Maria / 3) Lasse och Bosse
+bard-0242 [Madicken] Vem är Madicken lite förälskad i, enligt böckerna? | 0) Grannpojken Abbe / 1) Bagarens son Olle / 2) Skolkamraten Kalle / 3) Sotaren
+bard-0243 [I bokhyllan] I vilket land blev Tsatsiki till, enligt böckerna? | 0) Spanien / 1) Turkiet / 2) Italien / 3) Grekland
+bard-0244 [Madicken] Vad heter tjänsteflickan som bor hos Madickens familj? | 0) Hulda / 1) Stina / 2) Agda / 3) Alva
+bard-0245 [Bullerbyn] I vilken by går Bullerbybarnen i skolan? | 0) Lillbyn / 1) Storbyn / 2) Kyrkbyn / 3) Nedanbyn
+bard-0246 [På taket] Vad heter Lillebrors storasyster i böckerna om Karlsson på taket? | 0) Annika / 1) Bosse / 2) Kerstin / 3) Bettan
+bard-0247 [Landet i fjärran] Hos vilka bor Mio i Stockholm innan han kommer till Landet i fjärran? | 0) Tant Grön och farbror Blå / 1) Fru och herr Nilsson / 2) Tant Edla och farbror Sixten / 3) Mormor och morfar
+bard-0248 [Madicken] Vilket yrke har Madickens pappa? | 0) Tidningsredaktör / 1) Präst / 2) Apotekare / 3) Läkare
+bard-0249 [Bamses värld] Vilket år skaffade Bamse familj i serien? | 0) 1973 / 1) 1982 / 2) 1990 / 3) 1966
+bard-0250 [Från Norge] Vem bor Teskedsgumman tillsammans med i stugan på landet? | 0) Sina barnbarn / 1) Sin gubbe / 2) Sin syster / 3) Sin katt

@@ -1,210 +1,242 @@
 [
  {
-  "id": "bara-0199",
-  "question": "I vilken dal bor bröderna Lejonhjärta i Ryttargården?"
+  "id": "flac-0240",
+  "question": "Vilket djur har funnits på staden Berns sigill sedan 1224?"
  },
  {
-  "id": "barb-0111",
-  "question": "Vad heter Barbies pojkvän?"
+  "id": "bard-0170",
+  "question": "Vilken månad vaknar Mumintrollet i boken Trollvinter?"
  },
  {
-  "id": "barb-0126",
-  "question": "Vad betyder tamago, som ingår i namnet Tamagotchi?"
+  "id": "bard-0239",
+  "question": "SKIP"
  },
  {
-  "id": "barb-0136",
-  "question": "Från vilket land kom förebilden till de första ryska nästlade dockorna i trä?"
+  "id": "barc-0008",
+  "question": "Hur gamla är barnen när de börjar på Harry Potters trollkarlsskola?"
  },
  {
-  "id": "barb-0139",
-  "question": "Vem uppfann 1816 leksaken med skiftande, färgglada mönster som man tittar på genom en tub?"
+  "id": "barc-0014",
+  "question": "Vilket distrikt blev utplånat efter upproret i Hungerspelen?"
  },
  {
-  "id": "barb-0406",
-  "question": "Vad heter de tre systerdöttrarna till Kalle Ankas flickvän på svenska?"
+  "id": "barc-0211",
+  "question": "Vad heter bokserien Dagbok för alla mina fans på engelska?"
  },
  {
-  "id": "barb-0402",
-  "question": "Vem skapade Kalle Ankas rike farbror år 1947?"
+  "id": "barc-0093",
+  "question": "I vilken stad hölls scouternas första världsläger år 1920?"
  },
  {
-  "id": "bara-0077",
-  "question": "Vilket yrke hade författaren till Lille prinsen vid sidan av författandet?"
+  "id": "barc-0094",
+  "question": "Hur ofta anordnas scouternas världsläger normalt?"
  },
  {
-  "id": "bara-0177",
-  "question": "Vilken svensk författare fick ett internationellt barnlitteraturpris 1958?"
+  "id": "barc-0095",
+  "question": "Nära vilken stad hölls scouternas världsläger när Sverige var värd år 2011?"
  },
  {
-  "id": "bara-0256",
-  "question": "Vilka blir Harry Potters första vänner när han börjar skolan?"
+  "id": "barc-0104",
+  "question": "Vilken ledarvarg i Djungelboken har gett namn åt ledare inom brittisk scouting?"
  },
  {
-  "id": "bara-0172",
-  "question": "Vilken av dessa böcker undantogs när deras författares verk brändes på bokbålen 1933?"
+  "id": "barc-0248",
+  "question": "Vilken generation följde närmast efter Generation Y?"
  },
  {
-  "id": "barb-0254",
-  "question": "Vad heter barnens hund i Disneys Peter Pan?"
+  "id": "barc-0123",
+  "question": "Vilken tonsättare skrev 1868 den kända sången Wiegenlied?"
  },
  {
-  "id": "bara-0226",
-  "question": "På vilket språk skrevs böckerna om Mumintrollen ursprungligen?"
+  "id": "barc-0133",
+  "question": "Vem skrev visan Byssan lull?"
  },
  {
-  "id": "bara-0195",
-  "question": "Vad heter Birks pappa, ärkefiende till Ronjas far, i Ronja Rövardotter?"
+  "id": "barc-0136",
+  "question": "Vilken svensk lek påminner om leken till London Bridge Is Falling Down?"
  },
  {
-  "id": "barb-0415",
-  "question": "Vad heter slottet där Tintins vän, sjökaptenen, bor?"
+  "id": "barc-0183",
+  "question": "Vad gör björnen när sången tar slut i leken Björnen sover?"
  },
  {
-  "id": "barb-0702",
-  "question": "Vem skickar Shrek på uppdraget att rädda prinsessan?"
+  "id": "barc-0031",
+  "question": "Vad heter skolan där Erik Ponti hamnar i Jan Guillous roman Ondskan?"
  },
  {
-  "id": "barb-0511",
+  "id": "djuc-0030",
+  "question": "Ungefär hur länge är en hund dräktig?"
+ },
+ {
+  "id": "djuc-0234",
+  "question": "Hur många gånger om året löper de flesta honhundar?"
+ },
+ {
+  "id": "djuc-0235",
+  "question": "Vid ungefär vilken ålder kan hundvalpar klara sig utan mammans mjölk?"
+ },
+ {
+  "id": "djuc-0187",
+  "question": "Vad kallas en ung hongris som fött ungar högst en gång?"
+ },
+ {
+  "id": "djud-0026",
+  "question": "Vilken fransk utmärkelse fick fågeln Cher Ami för sina insatser under första världskriget?"
+ },
+ {
+  "id": "djuc-0100",
+  "question": "Vilket fett finns naturligt i ull och kan utvinnas när ullen tvättas?"
+ },
+ {
+  "id": "djuc-0096",
+  "question": "Vilken fårras ger de lockiga skinn som kallas persianer?"
+ },
+ {
+  "id": "djuc-0241",
+  "question": "Vad kallas höns som föds upp för köttets skull?"
+ },
+ {
+  "id": "djuc-0058",
+  "question": "Vilken engelsk hästras räknas som världens största?"
+ },
+ {
+  "id": "djuc-0220",
+  "question": "Från vilket land kommer den stora hästrasen clydesdale?"
+ },
+ {
+  "id": "djuc-0060",
+  "question": "Vilken rödbrun hästras från Sydtyrolen har alltid ljus man och svans?"
+ },
+ {
+  "id": "djuc-0029",
+  "question": "SKIP"
+ },
+ {
+  "id": "djua-0154",
+  "question": "SKIP"
+ },
+ {
+  "id": "djud-0014",
+  "question": "Vilken nattaktiv fågel i Sydamerika navigerar i mörka grottor med hjälp av ekon?"
+ },
+ {
+  "id": "djuc-0158",
+  "question": "Vilket djur blev det första som människan gjorde till tamdjur?"
+ },
+ {
+  "id": "djud-0144",
   "question": null
  },
  {
-  "id": "barb-0501",
-  "question": "Var har man hittat det äldsta kända spåret av leken där man hoppar på rutor ritade på marken?"
+  "id": "djud-0009",
+  "question": "Vad kallas det när ett djurs undersida är ljusare än ovansidan, så att djuret syns sämre?"
  },
  {
-  "id": "barb-0430",
-  "question": "Vilket år publicerades serien Peanuts för första gången?"
+  "id": "djud-0114",
+  "question": null
  },
  {
-  "id": "djua-0130",
-  "question": "Vilka av elefantens tänder är de som sticker ut på sidorna om snabeln?"
+  "id": "djud-0129",
+  "question": "Vad räddade Przewalskis häst från att dö ut helt på 1960-talet?"
  },
  {
-  "id": "djub-0212",
-  "question": "Vad är det som kobran spänner ut för att se större och farligare ut?"
+  "id": "djud-0173",
+  "question": "Hur länge kan en kapybara hålla sig under vattnet?"
  },
  {
-  "id": "djua-0062",
-  "question": "Vilken fågel är den näst tyngsta nu levande fågeln i världen?"
+  "id": "djua-0091",
+  "question": null
  },
  {
-  "id": "dju-0033",
-  "question": "Vad lever världens största val främst av?"
+  "id": "djud-0193",
+  "question": null
  },
  {
-  "id": "djub-0134",
-  "question": "Ungefär hur lång kunde dinosaurien Diplodocus bli?"
+  "id": "djud-0225",
+  "question": "Vad får bladlössen i gengäld när myror äter den söta vätska som lössen utsöndrar?"
  },
  {
-  "id": "djua-0051",
-  "question": "Vilket förstorat ben fungerar som en extra tumme när jättepandan greppar sin föda?"
+  "id": "djud-0246",
+  "question": "SKIP"
  },
  {
-  "id": "djua-0161",
-  "question": "Vad kallas den ljusgrå eller stålblå färgvarianten hos polarräven?"
+  "id": "filc-0186",
+  "question": null
  },
  {
-  "id": "fila-0198",
-  "question": "Vem spelar riddaren som utmanar Döden på ett spel i Det sjunde inseglet från 1957?"
+  "id": "filc-0063",
+  "question": null
  },
  {
-  "id": "filb-0199",
-  "question": "Vem spelar skurken Le Chiffre i Bondfilmen från 2006?"
+  "id": "filc-0218",
+  "question": null
  },
  {
-  "id": "filb-0207",
-  "question": "Vem regisserade filmen Toy Story från 1995?"
+  "id": "filc-0020",
+  "question": "Vem spelar Charles-Ingvar Jönsson i den första Jönssonligan-filmen från 1981?"
  },
  {
-  "id": "filb-0060",
-  "question": "Vem vann Oscar för bästa regi vid galan 2016?"
+  "id": "filc-0200",
+  "question": "Vem spelar ligans ledare i nyinspelningen Se upp för Jönssonligan från 2020?"
  },
  {
-  "id": "filb-0099",
-  "question": "Vilken artist skrev sången Streets of Philadelphia, som vann en Oscar för bästa sång?"
+  "id": "filc-0031",
+  "question": "Vilken bildhuggare gjorde förlagan till filmpriset Guldbjörnen?"
  },
  {
-  "id": "filb-0225",
-  "question": "Vem spelar seriemördaren Hannibal Lecter i filmen från 1991?"
+  "id": "filc-0111",
+  "question": "Vilken kinesisk film efter Mo Yans roman vann Guldbjörnen 1988?"
  },
  {
-  "id": "filb-0014",
-  "question": "Vem fick Oscar för bästa manliga huvudroll vid galan 2020?"
+  "id": "filc-0141",
+  "question": "Vilken rysk regissör vann Guldlejonet 2003 med sin första långfilm Återkomsten?"
  },
  {
-  "id": "fila-0064",
-  "question": "Hur många Oscar fick filmen från 1934 med Clark Gable och Claudette Colbert i huvudrollerna?"
+  "id": "filc-0231",
+  "question": "Vems namn bar föregångaren till filmpriset Guldlejonet, som delades ut 1934–1942?"
  },
  {
-  "id": "fil-0052",
-  "question": "Vilket företag köpte rättigheterna till Star Wars av dess skapare 2012?"
+  "id": "filc-0054",
+  "question": "På vilket kafé i Paris visade bröderna Lumière film för betalande publik första gången?"
  },
  {
-  "id": "fil-0047",
-  "question": "Vilken westernfilm från 1960 är en nyinspelning av De sju samurajerna?"
+  "id": "filc-0110",
+  "question": "Vilken sydkoreansk regissör gjorde Oldboy, som vann Bronshästen 2004?"
  },
  {
-  "id": "noj-0064",
-  "question": "Vad heter ledaren för ligan i den danska filmserie där ligan ständigt planerar nya kupper?"
+  "id": "filc-0027",
+  "question": null
  },
  {
-  "id": "fila-0111",
-  "question": "Vem spelar Mrs. Robinson, som förför Benjamin Braddock, i filmen från 1967?"
+  "id": "filc-0157",
+  "question": "Vilken Bergmanfilm belönades vid den allra första Guldbaggegalan?"
  },
  {
-  "id": "noj-0132",
-  "question": "Vilken blev 1952 den första svenska filmen att vinna Guldbjörnen?"
+  "id": "filc-0171",
+  "question": "Till vilket landskap skickas pojken Ingemar över sommaren i filmen Mitt liv som hund?"
  },
  {
-  "id": "filb-0116",
-  "question": "Vem regisserade Poor Things, som vann Guldlejonet 2023?"
+  "id": "filc-0172",
+  "question": "I vilken fontän vadar filmstjärnan Sylvia i Fellinis Det ljuva livet från 1960?"
  },
  {
-  "id": "fil-0011",
-  "question": "Vilket år instiftades Guldpalmen?"
+  "id": "filc-0176",
+  "question": "För vilken film fick Ingrid Bergman en Oscar för bästa kvinnliga biroll?"
  },
  {
-  "id": "fila-0031",
-  "question": "Vem fick den första Oscarn för bästa kvinnliga huvudroll?"
+  "id": "filc-0201",
+  "question": "Var utspelar sig den berömda trappscenen i filmen Pansarkryssaren Potemkin?"
  },
  {
-  "id": "filb-0201",
-  "question": "Vilken film från 1998 var den första som följde Lars von Triers filmmanifest?"
+  "id": "filc-0205",
+  "question": "Under vilken period utspelar sig filmen Rom – öppen stad?"
  },
  {
-  "id": "filb-0078",
-  "question": "Vad bär den lilla flickan som Oskar Schindler lägger märke till i filmen om honom?"
+  "id": "filc-0059",
+  "question": "Vilken isländsk musiker prisades som bästa kvinnliga skådespelare i Cannes 2000?"
  },
  {
-  "id": "fdnb-0178",
-  "question": "Vilket segelfartyg vid Skeppsholmen i Stockholm har sedan 1949 fungerat som vandrarhem?"
- },
- {
-  "id": "fdna-0127",
-  "question": "I vilken stad öppnade 2004 en kommersiell tåglinje med tyska Transrapid-tekniken?"
- },
- {
-  "id": "fdna-0202",
-  "question": "Vilket land satte 2015 hastighetsrekord för tåg med 603 km/h?"
- },
- {
-  "id": "fdna-0143",
-  "question": "I vilken stad är de röda tvåvåningsbussarna av typen Routemaster en symbol?"
- },
- {
-  "id": "fdna-0020",
-  "question": "Vilken bil blev 1997 den första serietillverkade bilen med både förbränningsmotor och elmotor?"
- },
- {
-  "id": "fdna-0124",
-  "question": "Hur långt är avståndet mellan rälerna på ett normalspår?"
- },
- {
-  "id": "fdna-0187",
-  "question": "Vilket avstånd mellan rälerna, unikt för Sverige, har Roslagsbanan?"
- },
- {
-  "id": "fdna-0195",
-  "question": "Vilket avstånd mellan rälerna har Finlands järnvägar, nästan samma som Rysslands?"
+  "id": "filc-0224",
+  "question": "Vilken hustru i ordningen spelar Gong Li i filmen Den röda lyktan från 1991?"
  }
 ]

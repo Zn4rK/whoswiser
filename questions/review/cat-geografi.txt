@@ -13,19 +13,29 @@ geob-0110 [Afrikas tak] Vilket berg är Afrikas näst högsta? → Mount Kenya
 geob-0123 [Afrikas tak] Vilken bergskedja i centrala Afrika har historiskt kallats Månbergen? → Ruwenzori
 geob-0162 [Aloha] Vilken är den största av Hawaiiöarna? → Hawaii
 geob-0163 [Aloha] På vilken hawaiisk ö ligger Honolulu? → Oahu
-geob-0178 [Aloha] Vilken delstat blev USA:s 50:e och senaste år 1959? → Hawaii
+geob-0178 [Aloha] Vilken delstat blev USA:s senaste år 1959? → Hawaii
 geob-0256 [Aloha] I vilket världshav ligger Hawaiiöarna? → Stilla havet
 geoa-0080 [Alpbyar] I vilket land ligger den pittoreska sjöbyn Hallstatt? → Österrike
 geoa-0090 [Alpstäder] Vid vilken flod ligger Salzburg? → Salzach
+* geoc-0090 [Amazonas] I vilket land har Amazonfloden sin källa? → Peru
+* geoc-0091 [Amazonas] I vilket hav mynnar Amazonfloden? → Atlanten
+* geoc-0092 [Amazonas] Vilken stad grundades 1669 där Rio Negro mynnar i Amazonfloden? → Manaus
+* geoc-0218 [Amazonas] Vilken av dessa floder räknas som en av jordens två längsta? → Amazonfloden
+* geoc-0221 [Amerikanska orter] I vilken delstat ligger staden Roswell? → New Mexico
 geob-0074 [Anatolien] I vilket land ligger det historiska landskapet Kappadokien? → Turkiet
 geob-0075 [Anatolien] Vilket är Turkiets högsta berg? → Ararat
 geob-0076 [Anatolien] Vilken är Turkiets största sjö? → Vansjön
+* geoc-0103 [Anderna] Genom hur många länder sträcker sig Anderna? → Sju
+* geoc-0246 [Andernas städer] I vilket land ligger staden Cusco, högt uppe i Anderna? → Peru
+* geoc-0248 [Andernas städer] I vilket land ligger storstaden Medellín? → Colombia
 geoa-0067 [Andra namn] Vilket land kallas ofta Holland i vardagligt tal? → Nederländerna
+* geoc-0142 [Antarktis] Vilket hav vid Antarktis ligger mellan Antarktiska halvön och Dronning Maud Land? → Weddellhavet
 geob-0067 [Arabiska halvön] Vilken saudisk storstad ligger vid Röda havet, omkring 75 kilometer väster om Mecka? → Jidda
 geob-0069 [Arabiska halvön] Vilket emirat består av en halvö på Arabiska halvöns nordöstkust? → Qatar
 geob-0070 [Arabiska halvön] Hur många emirat består Förenade arabemiraten av? → Sju
 geob-0071 [Arabiska halvön] Vilket är det till ytan största av Förenade arabemiratens emirat? → Abu Dhabi
 geob-0077 [Arabiska halvön] Vilket land äger den yttersta, norra delen av halvön Musandam vid Hormuzsundet? → Oman
+* geoc-0044 [Arktiska hav] Vilket randhav i Norra ishavet ligger norr om Alaska och nordvästra Kanada? → Beauforthavet
 geoa-0161 [Arktiska vatten] Vilket hav ligger mellan Kolahalvön, Svalbard och Novaja Zemlja? → Barents hav
 geoa-0101 [Arktiska öar] Vilken är den största ön i ögruppen Svalbard? → Spetsbergen
 geo-0263 [Asiatiska städer] Vid vilken flod ligger Hanoi? → Röda floden
@@ -44,19 +54,33 @@ geob-0032 [Asiens hav] Vilket hav ligger mellan Indiska subkontinenten och Malac
 geob-0169 [Asiens hav] Vilket hav avskiljer Afrika från Arabiska halvön? → Röda havet
 geob-0181 [Asiens hav] Vilket innanhav går in mellan Arabiska halvön och Iran? → Persiska viken
 geob-0236 [Asiens hav] Vilket hav ligger mellan Kamtjatka, Kurilerna, Hokkaido och Sibirien? → Ochotska havet
+* geoc-0138 [Asiens hav] Vilket hav ligger mellan Japan och Koreahalvön? → Japanska havet
+* geoc-0139 [Asiens hav] Vilket hav kallas Östra havet i Vietnam och Södra havet i Kina? → Sydkinesiska havet
+* geoc-0140 [Asiens hav] Vilket hav ligger mellan Kina, Korea, Japan och Taiwan? → Östkinesiska havet
 geob-0213 [Asiens metropoler] Vilken indisk stad har blivit ett centrum för landets IT-industri? → Bangalore
 vrl-0021 [Asiens storstäder] Vilken är Pakistans största stad? → Karachi
+* geoc-0152 [Asiens sund] Vilket sund ligger mellan den japanska ön Kyushu och Sydkorea? → Koreasundet
+* geoc-0153 [Asiens sund] Vilket sund förbinder Röda havet med Aqabaviken? → Tiransundet
+* geoc-0162 [Asiens vikar] Vilken havsvik avgränsas av Malackahalvön i väster och av Thailand, Kambodja och Vietnam i öster? → Thailandviken
+* geoc-0163 [Asiens vikar] Vilken bukt i Sydkinesiska havet gränsar till Vietnam i väster och Kina i norr? → Tonkinbukten
+* geoc-0136 [Atlantens hörn] Vilket randhav till Atlanten ligger mellan Kanadas östkust och Grönlands sydvästkust? → Labradorhavet
 geoa-0087 [Atlantens öar] På vilken ögrupp ligger Portugals högsta punkt? → Azorerna
 geoa-0246 [Atlantens öar] I vilket världshav ligger Kanarieöarna? → Atlanten
+* geoc-0231 [Atlantens öar] Till vilket land hör ögruppen Fernando de Noronha i södra Atlanten? → Brasilien
 geo-0202 [Australien] Vilket annat namn har den stora sandstensklippan Uluru i Australien? → Ayers Rock
 geo-0203 [Australien] Utanför vilket lands kust ligger Stora barriärrevet? → Australien
 geob-0172 [Australien runt] Vilken var Australiens folkrikaste stad vid folkräkningen 2021? → Sydney
 geob-0191 [Australien runt] I vilken australisk delstat ligger Stora barriärrevet? → Queensland
+* geoc-0215 [Avlägsna öar] Vilken brittisk ögrupp i södra Atlanten ligger omkring 2 800 km väster om Kapstaden? → Tristan da Cunha
+* geoc-0052 [Aztekernas sjö] I vilken sjö låg den ö där aztekerna byggde sin huvudstad? → Texcocosjön
+* geoc-0125 [Badorter] Vid vilket hav ligger den mexikanska turistorten Acapulco? → Stilla havet
+* geoc-0080 [Bahamas] Vilken är den till ytan största ön i Bahamas? → Andros
 geob-0209 [Bakom namnet] Vilket land i Sydostasien är uppkallat efter kung Filip II av Spanien? → Filippinerna
 geob-0239 [Bakom namnet] Vilket land har Bharat som officiellt namn vid sidan av sitt mer kända namn? → Indien
 geoa-0208 [Baltiska floder] Vid sammanflödet av Vilnia och vilken flod ligger Vilnius? → Neris
 geoa-0091 [Belgien] Vilken region i Belgien är mestadels nederländskspråkig? → Flandern
 geoa-0061 [Belgiska vatten] Vid vilken flod ligger den belgiska hamnstaden Antwerpen? → Schelde
+* geod-0034 [Berg och backar] Vid vilken sjös strand reser sig berget Omberg? → Vättern
 geob-0227 [Bergsbestigning] Vilket berg är jordens högsta mätt i meter över havet? → Mount Everest
 geo-0152 [Bergskedjor] Vilken bergskedja i Ryssland, som löper från norr till söder, brukar räknas som gräns mellan Europa och Asien? → Uralbergen
 geo-0153 [Bergskedjor] I vilken världsdel ligger Atlasbergen? → Afrika
@@ -71,39 +95,70 @@ geob-0093 [Bergskedjor] Vilken är Atlasbergens högsta topp? → Toubkal
 geob-0141 [Bergskedjor] Vilka berg är de högsta i Sydafrika och Lesotho? → Drakensberg
 geob-0194 [Bergskedjor] Vilken bergskedja ligger mellan Svarta havet och Kaspiska havet? → Kaukasus
 geob-0251 [Bergskedjor] Vilket bergsområde ligger i gränstrakterna mellan Kazakstan, Kirgizistan och Xinjiang? → Tian Shan
+* geoc-0128 [Bergskedjor] Vilken stor bergskedja i västra Nordamerika sträcker sig från södra USA upp i Kanada? → Klippiga bergen
+* geoc-0129 [Bergskedjor] Vilken bergskedja i östra Nordamerika sträcker sig från Newfoundland ner till Alabama? → Appalacherna
 geoa-0177 [Bergspass] Mellan vilka två länder går Brennerpasset? → Österrike och Italien
 geob-0031 [Bergspass] Vilka två länder förbinds av det berömda Khyberpasset? → Pakistan och Afghanistan
 vrl-0013 [Bergsriken] Vilket kungadöme i Himalaya heter Druk Yul på det egna språket? → Bhutan
 geo-0019 [Bergstoppar] Vad heter Sveriges högsta berg? → Kebnekaise
 geo-0150 [Bergstoppar] Vilket är Japans högsta berg? → Fuji
 geo-0151 [Bergstoppar] Vilket är Greklands högsta berg? → Olympos
+* geod-0147 [Bergväggar] Vilken bergvägg i Romsdalen är Europas högsta lodräta bergvägg? → Trollveggen
+* geoc-0105 [Bordsberg] På gränsen mellan vilka tre länder ligger bordsberget Roraima? → Venezuela, Brasilien och Guyana
+* geoc-0093 [Brasiliens grannar] Vilka två sydamerikanska länder gränsar inte till Brasilien? → Chile och Ecuador
+* geoc-0102 [Brasiliens städer] Vilken är Brasiliens största stad? → São Paulo
 geoa-0236 [Brittiska landskap] I vilken del av Storbritannien ligger Lake District? → England
 geoa-0237 [Brittiska landskap] I vilken historisk region i Skottland ligger Loch Ness? → Skotska högländerna
+* geoc-0154 [Brittiska sund] Vilket sund skiljer Isle of Wight från det brittiska fastlandet? → Solent
 geoa-0057 [Brittiska öarna] Vilken är Irlands längsta flod? → Shannon
 geoa-0058 [Brittiska öarna] Vilken är Storbritanniens längsta flod? → Severn
 geoa-0059 [Brittiska öarna] Vilken flod delar Dublin i en nordlig och en sydlig sida? → Liffey
 geoa-0065 [Brittiska öarna] Hur många riksdelar består Storbritannien av? → Fyra
 geoa-0144 [Brittiska öarna] Vilken är Englands största ö, bortsett från Storbritannien självt? → Isle of Wight
 geoa-0228 [Brittiska öarna] Vilken del av Storbritannien ligger på ön Irland? → Nordirland
+* geod-0122 [Bygder] I vilket landskap ligger Österlen? → Skåne
+* geod-0123 [Bygder] I vilket landskap ligger kustområdet Roslagen? → Uppland
+* geod-0124 [Bygder] Tornedalen ligger i nordöstra Sverige och i vilket annat land? → Finland
+* geod-0125 [Bygder] Vilken skogsbygd utgör gränsområde mellan Västergötland och Närke? → Tiveden
+* geod-0126 [Bygder] Vilken halvö i nordvästra Skåne ligger mellan Laholmsbukten och Skälderviken? → Bjärehalvön
 geoa-0183 [Byte av namn] Vilken polsk stad hette på tyska och äldre svenska Danzig? → Gdańsk
 geoa-0184 [Byte av namn] Vilken polsk stad hette tidigare Breslau? → Wrocław
 geoa-0185 [Byte av namn] Vilken stad var på svenska länge känd under det tyska namnet Pressburg? → Bratislava
 geoa-0186 [Byte av namn] Vilken stad hette tidigare Reval på tyska, danska och svenska? → Tallinn
 geob-0176 [Bytt namn] Vilket land hade Persien som officiellt namn fram till 1935? → Iran
+* geoc-0061 [Centralamerika] Vilket land i Centralamerika hette tidigare Brittiska Honduras? → Belize
+* geoc-0062 [Centralamerika] Vilket är det enda landet i Centralamerika som saknar kust mot Karibiska havet? → El Salvador
+* geoc-0189 [Centralamerika] Vilket är Centralamerikas till ytan största land? → Nicaragua
+* geoc-0063 [Centralamerikas sjöar] Vilken är Centralamerikas största sjö? → Nicaraguasjön
 geob-0257 [Charterresmål] På vilken halvö ligger den egyptiska turistorten Sharm el-Sheikh? → Sinaihalvön
 geob-0258 [Charterresmål] Vid vilket hav ligger den egyptiska turistorten Hurghada? → Röda havet
 geob-0259 [Charterresmål] Vid vilket hav ligger den turkiska turiststaden Antalya? → Medelhavet
+* geoc-0234 [Chile] Mellan vilket hav och vilken bergskedja ligger Chile? → Stilla havet och Anderna
+* geoc-0108 [Chiles öar] Vilken ö är den nordligaste i Chiles skärgård som sträcker sig ned till Kap Horn? → Chiloé
+* geoc-0213 [Columbus] I vilken av dagens östater låg den första ö som Columbus nådde i Västindien? → Bahamas
 geob-0133 [Dammsjöar] I vilken flod har Karibasjön dämts upp? → Zambezi
 geo-0087 [Danmark] På vilka två öar ligger Köpenhamn? → Själland och Amager
 geo-0094 [Danmark] Vid vilken dansk stad ligger udden Grenen, där Kattegatt möter Skagerrak? → Skagen
 geo-0108 [Danmark] Vilken halvö utgör Danmarks fastland? → Jylland
+* geod-0069 [Danska naturen] Vad är Råbjerg Mile mellan Skagen och Frederikshavn? → En vandrande sanddyn
+* geod-0067 [Danska städer] Vilken är Danmarks näst största stad? → Århus
+* geod-0068 [Danska städer] Vilken dansk hamnstad anlades sedan Danmark förlorat Altona i kriget 1864? → Esbjerg
+* geod-0234 [Danska städer] Vilken är Danmarks tredje största stad? → Odense
+* geod-0065 [Danska sund] Vilket sund skiljer Jylland från Fyn? → Lilla Bält
+* geod-0066 [Danska sund] Vilket 180 kilometer långt sund i Jylland förbinder Nordsjön med Kattegatt? → Limfjorden
+* geod-0063 [Danska vatten] Vilket är Danmarks längsta vattendrag? → Gudenå
+* geod-0064 [Danska vatten] Vilken är Danmarks största insjö? → Arresø
 geo-0088 [Danska öar] Vilken dansk ö ligger i Östersjön sydost om Skåne? → Bornholm
 geo-0259 [Danska öar] Vad heter Bornholms centralort? → Rønne
 geoa-0102 [Danska öar] Vilken är Danmarks största ö, om man bortser från Grönland? → Själland
 geoa-0104 [Danska öar] På vilken dansk ö ligger Odense? → Fyn
+* geoc-0083 [Danska öar] Från vilket land köpte USA de öar som 1917 döptes om till Amerikanska Jungfruöarna? → Danmark
+* geod-0161 [Danska öar] Vilken dansk ö söder om Själland har Nakskov som största ort? → Lolland
+* geod-0239 [Danska öar] På vilken dansk ö ligger färjeorten Gedser? → Falster
 geob-0042 [Delade öar] Vilka tre länder delar på ön Borneo? → Indonesien, Malaysia och Brunei
 geob-0050 [Delade öar] Vilket land delar ön Timor med Östtimor? → Indonesien
 geob-0242 [Delade öar] Vad kallas den indonesiska delen av ön Borneo? → Kalimantan
+* geoc-0073 [Delade öar] Vilken karibisk ö har sedan 1648 varit delad mellan Frankrike och Nederländerna? → Saint Martin
 geo-0201 [Delstat och provins] I vilken australisk delstat ligger Sydney? → New South Wales
 geo-0204 [Delstat och provins] I vilken kanadensisk provins är franska det enda officiella språket? → Québec
 geo-0205 [Delstat och provins] I vilken tysk delstat ligger München? → Bayern
@@ -112,8 +167,17 @@ geo-0199 [Delstater] Vilken är USA:s till ytan största delstat? → Alaska
 geo-0200 [Delstater] Vilken är USA:s till ytan minsta delstat? → Rhode Island
 geo-0207 [Delstater] Hur många delstater har USA? → 50
 geo-0254 [Delstater] I vilken delstat ligger Grand Canyon? → Arizona
+* geoc-0019 [Delstater] Vilken delstat består av två halvöar, kallade den övre och den nedre? → Michigan
+* geoc-0117 [Delstater] Vilken är USA:s till ytan näst största delstat? → Texas
+* geoc-0184 [Delstater] I vilken delstat ligger Philadelphia? → Pennsylvania
+* geoc-0185 [Delstater] I vilken delstat ligger Chicago? → Illinois
+* geoc-0207 [Delstater] Vilken är USA:s folkrikaste delstat? → Kalifornien
+* geoc-0235 [Delstater] Vilken är den enda amerikanska delstaten som enbart består av öar? → Hawaii
 geoa-0034 [Deltan och våtmarker] Mellan vilken flods två mynningsarmar ligger våtmarksområdet Camargue? → Rhône
 geoa-0180 [Djupa raviner] Vilken flod i Montenegro har grävt ut Europas djupaste kanjon? → Tara
+* geoc-0015 [Djupa sjöar] Vilken sjö räknas som USA:s djupaste insjö? → Crater Lake
+* geoc-0133 [Djuphavsgravar] Vid vilken djuphavsgrav finns Atlantens största djup? → Puerto Ricograven
+* geod-0058 [Djupt vatten] Vilken norsk sjö är med sina 514 meter Europas djupaste insjö? → Hornindalsvatnet
 geoa-0046 [Donau] Vilken är Europas näst längsta flod? → Donau
 geoa-0047 [Donau] Vilken huvudstad passerar Donau mellan Wien och Budapest? → Bratislava
 geoa-0048 [Donau] Genom eller längs hur många länder flyter Donau? → Tio
@@ -128,6 +192,18 @@ geob-0150 [Down under] I vilket australiskt territorium ligger klippan Uluru? �
 geob-0151 [Down under] Vilken är Australiens till ytan största delstat? → Western Australia
 geoa-0066 [Dracula-land] I vilket land ligger det historiska landskapet Transsylvanien? → Rumänien
 fil-0139 [Drömfabriken] I vilken stad ligger stadsdelen Hollywood? → Los Angeles
+* geoc-0009 [Där floder möts] Vilken flod bildas i Pittsburgh när Allegheny och Monongahela flyter samman? → Ohiofloden
+* geoc-0209 [Där floder möts] Vid vilken stad förenas Missourifloden med Mississippi? → Saint Louis
+* geod-0003 [Där landshövdingen bor] Vilken stad är residensstad i Södermanlands län? → Nyköping
+* geod-0008 [Där landshövdingen bor] Vilken stad är residensstad i Norrbottens län? → Luleå
+* geod-0130 [Där landshövdingen bor] Vilken stad är residensstad i Dalarnas län? → Falun
+* geod-0195 [Där landshövdingen bor] Vilken stad är residensstad i Jämtlands län? → Östersund
+* geod-0099 [Eldens ö] Vilken isländsk fiskeort fick utrymmas i november 2023 på grund av vulkanisk aktivitet? → Grindavík
+* geod-0100 [Eldens ö] Mellan vilka två kontinentalplattor ligger Þingvellir på Island? → Nordamerikanska och Eurasiska plattan
+* geod-0156 [Eldens ö] Vilken vulkanisk halvö ligger på sydvästra Island, nära Reykjavik? → Reykjanes
+* geod-0168 [Eldens ö] Vilken glaciär täcker delvis den isländska vulkanen Katla? → Mýrdalsjökull
+* geod-0225 [Eldens ö] Till vilket land hör Västmannaöarna? → Island
+* geoc-0023 [Ensam granne] Vilken är den enda delstaten i USA som gränsar till bara en annan delstat? → Maine
 geob-0233 [Ett namn, en historia] Vilken östat har ett namn som är ett lokalt uttal av 'Gilberts'? → Kiribati
 geo-0010 [Europas floder] Vid vilken flod ligger Budapest? → Donau
 geo-0121 [Europas floder] Vilken är Europas längsta flod? → Volga
@@ -136,6 +212,7 @@ geo-0124 [Europas floder] Vilken flod mynnar i Tyrrenska havet utanför Rom? →
 geo-0125 [Europas floder] Vid vilken flod ligger Köln? → Rhen
 geo-0130 [Europas floder] Vid vilken flod ligger Prag? → Moldau (Vltava)
 geoa-0002 [Europas länder] Vilket är det största landet som ligger helt och hållet i Europa? → Ukraina
+* geod-0032 [Europas sjöar] Vilken sjö är Europas tredje största insjö, efter Ladoga och Onega? → Vänern
 geoa-0165 [Europas tak] Vilket berg i Kaukasus räknas som Europas högsta? → Elbrus
 geob-0096 [Exklaver] Vilket europeiskt land tillhör staden Ceuta på Afrikas nordkust? → Spanien
 geob-0090 [Faraonernas land] Vilken egyptisk stad vid Medelhavet grundades år 332 f.Kr.? → Alexandria
@@ -143,18 +220,33 @@ geob-0091 [Faraonernas land] Vilken sjö skapades när Assuandammen byggdes? →
 geob-0092 [Faraonernas land] Nära vilken nutida egyptisk stad ligger Konungarnas dal? → Luxor
 geo-0100 [Finland] Vilken finsk stad ligger mitt emot Umeå på andra sidan Kvarken? → Vasa
 geo-0251 [Finland] Vilket havsområde ligger mellan Finland och Estland? → Finska viken
+* geod-0077 [Finland runt] Vilken sjö i finska Lappland är Finlands tredje största? → Enare träsk
+* geod-0083 [Finland runt] Vilken stad rinner Aura å igenom innan den når havet? → Åbo
+* geod-0084 [Finland runt] I vilket finländskt landskap ligger Helsingfors? → Nyland
+* geod-0085 [Finland runt] Vilket finländskt landskaps centralort är Vasa? → Österbotten
+* geod-0237 [Finska borgar] I vilken finländsk stad ligger den medeltida borgen Olofsborg? → Nyslott
 geoa-0106 [Finska sjöar] Vilken finsk stad ligger mellan sjöarna Näsijärvi och Pyhäjärvi? → Tammerfors
 geoa-0108 [Finska sjöar] Vilken är Finlands näst största sjö? → Päijänne
+* geod-0235 [Finska städer] Vilken är Finlands näst största stad, granne med Helsingfors? → Esbo
 geoa-0107 [Finska vatten] Vilken är Finlands längsta älv? → Kemi älv
+* geod-0027 [Fiskevatten] Vilken blekingsk å är världskänd för sitt laxfiske? → Mörrumsån
 geo-0089 [Fjordar] Vilken är Norges längsta fjord? → Sognefjorden
 geo-0102 [Fjordar] Vid vilken fjord ligger klippan Preikestolen? → Lysefjorden
 geoa-0099 [Fjordar] Tillsammans med vilken fjord blev Geirangerfjorden världsarv 2005? → Nærøyfjorden
+* geod-0048 [Fjordlandet] Vilken fjord är, med sina 180 kilometer, Norges näst längsta? → Hardangerfjorden
+* geod-0141 [Fjordlandet] I vilket land ligger Geirangerfjorden? → Norge
 geoa-0252 [Fjällkedjan] Vilken fjällrygg utgör på vissa breddgrader gräns mellan Sverige och Norge? → Kölen
+* geod-0221 [Fjällkedjan] Vad heter bergskedjan som sträcker sig genom Norge och Sverige? → Skanderna
 dju-0150 [Fjällvärlden] Vilket är Sveriges näst högsta berg? → Sarektjåhkkå
 dju-0152 [Fjällvärlden] Vad heter Europas största fastlandsglaciär, som ligger i Norge? → Jostedalsbreen
 geo-0053 [Fjällvärlden] Vilket fjäll reser sig över turistorten Åre? → Åreskutan
 geo-0076 [Fjällvärlden] Vilket är Norges högsta berg? → Galdhøpiggen
 geo-0101 [Fjällvärlden] På vilket fjäll ligger Finlands högsta punkt? → Halti
+* geod-0033 [Fjällvärlden] Varför är Kebnekaises sydtopp sedan 2018 lägre än nordtoppen? → Glaciären på toppen har smält
+* geod-0056 [Fjällvärlden] Vilket berg i Jotunheimen är Norges näst högsta? → Glittertind
+* geod-0120 [Fjällvärlden] I vilket landskap ligger Kebnekaise? → Lappland
+* geod-0121 [Fjällvärlden] I vilket landskap ligger fjällorten Åre? → Jämtland
+* geod-0217 [Fjällvärlden] Vid vilken norrländsk gruvort ligger lågfjället Dundret? → Gällivare
 geo-0129 [Floder] I vilket hav mynnar Donau? → Svarta havet
 geo-0131 [Floder] Vid vilken flod ligger Hamburg? → Elbe
 geo-0132 [Floder] Vilken flod har format Grand Canyon? → Coloradofloden
@@ -174,9 +266,14 @@ geob-0020 [Floder i Asien] Vilken stor flod kallas Yarlung Tsangpo i Tibet? → 
 geob-0021 [Floder i Asien] I vilket land ligger det mesta av Gangesdeltat? → Bangladesh
 geob-0038 [Floder i Asien] Vid vilken glaciär har Ganges sin källa? → Gangotriglaciären
 geob-0047 [Floder i Asien] Vilken är Myanmars viktigaste flod? → Irrawaddy
-geob-0238 [Floder i Asien] Vid vilken flod ligger Agra, staden med Taj Mahal? → Yamuna
+geob-0238 [Floder i Asien] Vid vilken flod ligger staden Agra? → Yamuna
+* geoc-0033 [Floder i Kanada] Vid vilken flod ligger både Montréal och staden Québec? → Saint Lawrencefloden
+* geoc-0003 [Floder i Nordamerika] Mellan vilka två sjöar flyter Niagarafloden? → Eriesjön och Ontariosjön
+* geoc-0242 [Floders mynningar] Var mynnar Coloradofloden? → I Californiaviken
 geo-0052 [Fornminnen] I vilket landskap finns skeppssättningen Ales stenar? → Skåne
 geo-0066 [Fornminnen] I vilket landskap finns de världsarvslistade hällristningarna i Tanum? → Bohuslän
+* geoc-0173 [Fornstäder] I vilket land ligger den förkoloniala ruinstaden Teotihuacán? → Mexiko
+* geoc-0174 [Fornstäder] I vilket land ligger den gamla mayastaden Tikal? → Guatemala
 geo-0211 [Forntida platser] I vilket land ligger inkastaden Machu Picchu? → Peru
 geo-0212 [Forntida platser] I vilket land ligger klippstaden Petra? → Jordanien
 geo-0214 [Forntida platser] I vilket land ligger mayastaden Chichén Itzá? → Mexiko
@@ -189,13 +286,25 @@ geob-0086 [Forntida ruiner] I vilket land ligger ruinerna av den antika staden E
 geoa-0178 [Frankrikes landskap] Vilket höglandsområde täcker en sjättedel av Frankrikes yta? → Centralmassivet
 geoa-0188 [Frankrikes landskap] Vilken historisk provins ligger mellan Rhône, Medelhavet och Alperna? → Provence
 geoa-0200 [Frankrikes landskap] Vilken tidigare fransk provins var Strasbourg huvudort i? → Alsace
+* geoc-0075 [Franska Västindien] Vilket franskt departement i Västindien har Basse-Terre som huvudort och Pointe-à-Pitre som största stad? → Guadeloupe
+* geoc-0085 [Franska Västindien] Vilket land hör Martinique till? → Frankrike
+* geoc-0208 [Franska öar] Vilket europeiskt land äger ögruppen Saint-Pierre och Miquelon söder om Newfoundland? → Frankrike
+* geoc-0018 [Fyra hörn] Vid Four Corners möts Arizona, Colorado, Utah och vilken fjärde delstat? → New Mexico
+* geod-0044 [Fyrar] Vad kallas fyren på Ölands södra udde, Sveriges högsta fyr? → Långe Jan
+* geod-0172 [Fyrar] På vilken ö står fyren Långe Erik? → Öland
+* geoc-0021 [Fängelseön] Vid vilken stad ligger den gamla fängelseön Alcatraz? → San Francisco
 geoa-0115 [Färöarna] Vilket är Färöarnas högsta berg? → Slættaratindur
+* geod-0071 [Färöarna] Vilken är Färöarnas största ö? → Streymoy
+* geod-0158 [Färöarna] Vilken är Färöarnas näst största tätort? → Klaksvík
+* geod-0159 [Färöarna] Vad heter Färöarnas största sjö? → Sørvágsvatn
+* geod-0222 [Färöarna] I vilket världshav ligger Färöarna? → Atlanten
 geoa-0181 [Förr hette den] Vilken stad hette Leningrad mellan 1924 och 1991? → Sankt Petersburg
 geoa-0182 [Förr hette den] Vilken rysk stad hette Stalingrad mellan 1925 och 1961? → Volgograd
 geob-0223 [Förr hette det] Vilket land hette Nordrhodesia före självständigheten 1964? → Zambia
 geob-0241 [Förr hette det] Vilken indonesisk ö hette tidigare Celebes? → Sulawesi
 geob-0246 [Förr hette det] Vilket namn gav Abel Tasman Australiens kontinent år 1644? → Nya Holland
 geob-0247 [Förr hette det] Vilket land hette Transjordanien när det erkändes som självständig stat 1946? → Jordanien
+* geoc-0227 [Galápagos] Vilken är den största ön i Galápagosöarna? → Isabela
 geob-0012 [Gamla namn] Vilken ö kallades förr ofta Formosa i Europa? → Taiwan
 geob-0015 [Gamla namn] Vilken kinesisk storstad har på svenska traditionellt kallats Kanton? → Guangzhou
 geob-0023 [Gamla namn] Vilken indisk storstad hette officiellt Madras fram till 1996? → Chennai
@@ -208,8 +317,11 @@ vrl-0075 [Gamla namn] Vad hette Tokyo innan staden fick sitt nuvarande namn 1868
 geoa-0103 [Gamla städer] Vilken stad brukar räknas som Danmarks äldsta? → Ribe
 geo-0083 [Glaciärer] Vilken glaciär på Island är Europas största? → Vatnajökull
 geoa-0179 [Glaciärer] Vilken är Alpernas största glaciär? → Aletsch
+* geoc-0107 [Gran Chaco] Vilken flod utgör Gran Chacos gräns i öster? → Paraguayfloden
 geoa-0209 [Grannar emellan] Vilka tre stater brukar räknas till Baltikum? → Estland, Lettland och Litauen
+* geoc-0245 [Grannar över havet] Vilken amerikansk delstat ligger närmast Ryssland? → Alaska
 geob-0254 [Granne med] Vilka två länder är Nepals enda grannländer? → Indien och Kina
+* geod-0190 [Granne med Norge] Vilket av dessa landskap gränsar till Norge? → Bohuslän
 geo-0167 [Grannländer] Vilket land delar ön Hispaniola med Dominikanska republiken? → Haiti
 geo-0194 [Grannländer] Vilket är Portugals enda grannland? → Spanien
 geoa-0223 [Grannländer] Vilket är Danmarks enda grannland på land? → Tyskland
@@ -223,15 +335,26 @@ geob-0139 [Grannländer] Vilket land gränsar endast till Sydafrika och Moçambi
 geob-0174 [Grannländer] Vilket land gränsar till Egypten i väster? → Libyen
 geob-0199 [Grannländer] Vilket afrikanskt land har kust mot både Medelhavet och Röda havet? → Egypten
 geob-0200 [Grannländer] Vilket land ligger direkt söder om Egypten? → Sudan
+* geoc-0179 [Grannländer] Vilket land ligger mellan Nicaragua och Panama? → Costa Rica
+* geoc-0180 [Grannländer] Vilka två länder gränsar Uruguay till? → Argentina och Brasilien
+* geoc-0238 [Grannländer] Vilka två länder gränsar Ecuador till? → Colombia och Peru
+* geoc-0239 [Grannländer] Vilka tre länder gränsar Venezuela till? → Brasilien, Colombia och Guyana
+* geoc-0240 [Grannländer] Vilka två länder gränsar till Mexiko i sydöst? → Guatemala och Belize
+* geoc-0241 [Grannländer] Vilket av dessa länder gränsar till Bolivia? → Chile
 geoa-0026 [Grekiska halvöar] Vilken större halvö är klosterhalvön Athos den östligaste delen av? → Chalkidike
 geoa-0216 [Grekiska halvöar] Vilken grekisk halvö skiljs från övriga fastlandet av Korintiska viken och näset? → Peloponnesos
 geoa-0073 [Grekiska öar] Till vilken ögrupp hör Santorini? → Kykladerna
 geoa-0142 [Grekiska öar] Vilken är den största ön i ögruppen Tolvöarna (Dodekanesos)? → Rhodos
 geoa-0014 [Gränsberg] Vilket är Pyrenéernas högsta berg? → Aneto
+* geod-0080 [Gränsfall] Vilket litet skär delas sedan 1921 av gränsen mellan Sverige och Finland? → Märket
+* geod-0082 [Gränsfall] Vilken finländsk stad ligger alldeles intill Haparanda, på andra sidan gränsen? → Torneå
+* geod-0086 [Gränsfall] Vilken biflod till Torne älv utgör en del av riksgränsen mellan Sverige och Finland? → Muonioälven
+* geod-0087 [Gränsfall] Vilken älv bildar på en lång sträcka gräns mellan Norge och Ryssland? → Pasvikälven
 geoa-0063 [Gränsfloder] Vilken flod bildar, tillsammans med Neisse, gräns mellan Tyskland och Polen? → Oder
 geob-0010 [Gränsfloder] Vilken flod löper längs gränsen mellan Kina och Nordkorea? → Yalu
 geob-0222 [Gränsfloder] Vilken flod följer Sydafrikas gräns mot Botswana och Zimbabwe? → Limpopo
 geob-0248 [Gränsfloder] Vilken flod utgjorde länge gränsen mellan kinesiska Manchuriet och Ryssland? → Amur
+* geoc-0007 [Gränsfloder] Vilken flod bildar en lång del av gränsen mellan USA och Mexiko? → Rio Grande
 geo-0040 [Gränsland] Vid Treriksröset möts Sverige, Norge och vilket tredje land? → Finland
 geo-0041 [Gränsland] Gränsen mellan Sverige och Norge går från Treriksröset i norr till vilket sund i söder? → Svinesund
 geo-0051 [Gränsland] Vilken älv utgör en stor del av gränsen mellan Sverige och Finland? → Torne älv
@@ -243,9 +366,15 @@ geoa-0171 [Gränssjöar] Vilken sjö utgör Schweiz lägsta punkt? → Lago Magg
 geoa-0172 [Gränssjöar] Mellan vilka två länder delas Genèvesjön? → Schweiz och Frankrike
 geoa-0212 [Gränssjöar] Vilken stäppsjö ligger på gränsen mellan Österrike och Ungern? → Neusiedlersjön
 geoa-0198 [Gränsstäder] Vilken schweizisk stad ligger vid gränsen till både Frankrike och Tyskland? → Basel
+* geoc-0057 [Gränsstäder] Vilken mexikansk stad ligger på andra sidan gränsen från El Paso i Texas? → Ciudad Juárez
+* geoc-0058 [Gränsstäder] Vilken mexikansk stad bildar ett gränsöverskridande storstadsområde med San Diego? → Tijuana
 geoa-0094 [Gränstrakter] Nära gränsen till vilket land ligger staden Tjernobyl i Ukraina? → Belarus
 geoa-0154 [Grävda kanaler] Vilka två vatten förbinder Korinthkanalen i Grekland? → Korintiska viken och Saroniska bukten
 geoa-0155 [Grävda kanaler] Vilken kanal genom Schleswig-Holstein förbinder Östersjön med Nordsjön? → Kielkanalen
+* geoc-0089 [Grönland] Till vilken världsdel hör Grönland naturgeografiskt? → Nordamerika
+* geoc-0137 [Grönland] Vad heter Grönlands sydspets? → Kap Farvel
+* geod-0072 [Grönland] Vad heter Grönlands högsta berg? → Gunnbjørn Fjeld
+* geod-0097 [Grönland] Vilken fjord på östra Grönland räknas som världens längsta? → Scoresby sund
 geoa-0068 [Halvöar] På vilken halvö ligger Spanien, Portugal och Andorra? → Iberiska halvön
 geoa-0069 [Halvöar] Vilka två småstater ligger, förutom Italien, på Apenninska halvön? → San Marino och Vatikanstaten
 geoa-0092 [Halvöar] Vilken fransk halvö avgränsas av Engelska kanalen i norr och Biscayabukten i söder? → Bretagne
@@ -255,16 +384,31 @@ geob-0066 [Halvöar] Vilken halvö gränsar i väst mot Suezkanalen och i öst m
 geob-0193 [Halvöar] Vilken halvö i Sydostasien kallas även Bortre Indien? → Indokina
 geob-0216 [Halvöar] Vilken rysk halvö har omkring 160 vulkaner? → Kamtjatka
 geob-0240 [Halvöar] Vilken halvö i sydvästra Asien utgör större delen av Turkiet? → Anatolien
+* geoc-0017 [Halvöar] Vilken långsmal halvö i Massachusetts skiljs från fastlandet av en kanal? → Cape Cod
+* geoc-0043 [Halvöar] Vilken provins delar Labradorhalvön med Newfoundland och Labrador? → Québec
+* geoc-0155 [Halvöar] Vilken halvö sticker ut från Svarta havets norra kust? → Krim
+* geoc-0156 [Halvöar] På vilken halvö ligger Murmansk? → Kolahalvön
+* geoc-0187 [Halvöar] Vilken delstat ligger till stor del på en halvö mellan Mexikanska golfen och Atlanten? → Florida
+* geod-0215 [Halvöar] Vilken halvö i nordvästra Skåne ligger mellan Öresund och Skälderviken? → Kullahalvön
+* geod-0216 [Halvöar] Vilken halvö är Sveriges sydvästligaste plats? → Falsterbonäset
+* geod-0247 [Halvöar] I vilket land ligger halvön Snæfellsnes? → Island
 geoa-0191 [Hamnstäder] Vid vilket hav ligger Odessa? → Svarta havet
 geob-0117 [Hamnstäder] Vilken kenyansk stad har Östafrikas största hamn? → Mombasa
 geob-0182 [Hamnstäder] Vilken stad har Sydkoreas största hamn? → Busan
 geob-0208 [Hamnstäder] Vilken är Iraks främsta hamnstad? → Basra
+* geoc-0098 [Hamnstäder] I vilket land ligger den karibiska hamnstaden Cartagena de Indias? → Colombia
+* geoc-0099 [Hamnstäder] I vilket land ligger hamnstaden Valparaíso? → Chile
 geoa-0075 [Hav och vikar] Vilket hav ligger mellan Grekland och Turkiets västkust? → Egeiska havet
 geoa-0153 [Hav och vikar] Vilket innanhav ligger mellan Bosporen och Dardanellerna? → Marmarasjön
 geoa-0157 [Hav och vikar] Vid vilket hav ligger den ryska hamnstaden Archangelsk? → Vita havet
 geoa-0158 [Hav och vikar] Vilken bukt i Atlanten ligger i hörnet mellan Frankrike och Spanien? → Biscayabukten
 geoa-0162 [Hav och vikar] Vilket innanhav skiljer Irland från Storbritannien? → Irländska sjön
 geoa-0164 [Hav och vikar] Vilket hav ligger mellan Apenninska halvön, Sicilien, Sardinien och Korsika? → Tyrrenska havet
+* geod-0045 [Havet runt oss] Vilket hav ligger mellan danska Jylland, svenska Bohuslän och södra Norge? → Skagerrak
+* geod-0102 [Havet runt oss] Vilket havsområde ligger mellan Sverige och Danmark, mellan Skagerrak och Bälten? → Kattegatt
+* geod-0103 [Havet runt oss] Vilken vik av Östersjön ligger mellan Sverige och Finland? → Bottniska viken
+* geod-0061 [Havets krafter] Nära vilken norsk stad finns tidvattenströmmen Saltstraumen? → Bodø
+* geod-0226 [Havets namn] Vilket hav ligger direkt väster om Danmark? → Nordsjön
 geob-0062 [Heliga landet] Vilken flod mynnar i Döda havet? → Jordanfloden
 geob-0063 [Heliga landet] Vilken sjö i norra Israel genomrinns av Jordanfloden? → Gennesaretsjön
 geob-0206 [Heliga landet] I vilket land ligger den antika ökenfästningen Masada nära Döda havet? → Israel
@@ -275,7 +419,14 @@ vrl-0097 [Heliga platser] På vilket berg tog Mose emot de tio budorden enligt B
 vrl-0101 [Heliga platser] I vilken indisk stad ligger sikhernas Gyllene templet? → Amritsar
 geob-0168 [Heliga städer] I vilket land ligger Mecka? → Saudiarabien
 geob-0124 [Heta platser] I vilket land ligger huvuddelen av Danakilsänkan? → Etiopien
+* geoc-0188 [Hispaniola] Hur stor del av ön Hispaniola upptar Dominikanska republiken? → De östra två tredjedelarna
 geoa-0093 [Historiska landskap] I vilket nuvarande land ligger det historiska landskapet Böhmen? → Tjeckien
+* geoc-0008 [Huvudstadens flod] Vid vilken flod ligger Washington, D.C.? → Potomac
+* geoc-0026 [Huvudstadens läge] På gränsen mellan vilka två delstater beslöts 1790 att USA:s huvudstad skulle ligga? → Maryland och Virginia
+* geod-0224 [Huvudstäder på kartan] Vilken är Europas västligaste huvudstad i en självständig stat? → Reykjavík
+* geod-0095 [Huvudstäder vid vatten] Mellan vilken sjö och Saltsjön växte Stockholm fram? → Mälaren
+* geod-0096 [Huvudstäder vid vatten] Vid vilket sund ligger Köpenhamn? → Öresund
+* geod-0169 [Huvudstäder vid vatten] Vid vilken bukt ligger Reykjavík? → Faxaflói
 geo-0004 [Höga berg] I vilken bergskedja ligger Mount Everest? → Himalaya
 geo-0146 [Höga berg] I vilket land ligger Kilimanjaro? → Tanzania
 geo-0147 [Höga berg] Vilket är Alpernas högsta berg? → Mont Blanc
@@ -292,7 +443,15 @@ geob-0025 [Höga toppar] I vilket land ligger bergsmassivet Annapurna? → Nepal
 geob-0026 [Höga toppar] Mount Everest ligger på gränsen mellan Kina och vilket annat land? → Nepal
 geob-0027 [Höga toppar] Vad kallas Mount Everest i Nepal? → Sagarmatha
 geob-0072 [Höga toppar] Vilket är Irans högsta berg? → Damavand
+* geoc-0011 [Höga toppar] Vilket är det högsta berget i USA utanför Alaska och Hawaii? → Mount Whitney
+* geoc-0040 [Höga toppar] Vilket är Kanadas högsta berg? → Mount Logan
+* geoc-0050 [Höga toppar] Vilket är Mexikos högsta berg? → Pico de Orizaba
+* geoc-0182 [Höga toppar] I vilket land ligger berget Aconcagua? → Argentina
 geob-0036 [Högplatåer] Vad heter högplatån som täcker stora delar av södra Indien? → Deccan
+* geod-0242 [Högst i norr] Vad kallas området runt polcirkeln i Norge, Sverige och Finland? → Nordkalotten
+* geod-0193 [Högsta punkten] I vilket landskap ligger Tomtabacken, Götalands högsta punkt? → Småland
+* geod-0194 [Högsta punkten] Vilket är Sveriges högsta fjäll söder om polcirkeln? → Helags
+* geod-0240 [Högsta punkten] Vad heter det egentliga Danmarks högsta naturliga punkt? → Møllehøj
 geoa-0020 [I Alperna] På gränsen mellan vilka två länder ligger Matterhorn? → Schweiz och Italien
 geoa-0072 [I Alperna] I vilket land ligger Dolomiterna? → Italien
 geoa-0083 [I Alperna] I vilken bergsregion i Schweiz ligger berget Jungfrau? → Berner Oberland
@@ -300,17 +459,30 @@ geob-0006 [I Japan] I vilken japansk stad ligger templet Kinkaku-ji, även kalla
 geob-0225 [I Japan] Vilken är Japans näst största stad räknat till invånare inom stadsgränsen? → Yokohama
 geo-0003 [I kartboken] Vilken flod rinner genom Kairo? → Nilen
 geo-0011 [I kartboken] Vilket är världens till ytan största land? → Ryssland
+* geoc-0141 [Indiska oceanen] Vilken del av Indiska oceanen ligger mellan Indien och Arabiska halvön? → Arabiska havet
 geoa-0190 [Innanhav] Vilket hav ligger mellan Europa, Afrika och Asien? → Medelhavet
 geo-0185 [Inneslutna länder] Vilket land är helt omgivet av Sydafrika? → Lesotho
 geo-0186 [Inneslutna länder] Vilket land omger San Marino helt? → Italien
 geo-0193 [Inneslutna länder] Vilket land omsluter Gambia nästan helt? → Senegal
+* geod-0060 [Insjö i Norge] Vid vilken sjö ligger Lillehammer? → Mjøsa
 geo-0091 [Insjöar] Vilken är Finlands största sjö? → Saimen
 geo-0135 [Insjöar] Vilken är världens till ytan största sjö? → Kaspiska havet
 geo-0137 [Insjöar] Vilken är Afrikas största sjö? → Victoriasjön
 geo-0141 [Insjöar] Vilken är den största av de stora sjöarna i Nordamerika? → Övre sjön
 geo-0142 [Insjöar] Vilken är Europas största sjö? → Ladoga
+* geod-0153 [Insjöar i Finland] Vid vilken sjös norra ände ligger Jyväskylä? → Päijänne
+* geod-0154 [Insjöar i Finland] Vilken flod rinner från Saimen till Ladoga? → Vuoksen
 geoa-0211 [Irländska vatten] Vilken är de Brittiska öarnas största insjö? → Lough Neagh
+* geod-0057 [Isens rike] Vilken glaciär i Nordnorge är egentligen två glaciärer, varav den västra är Norges näst största? → Svartisen
+* geod-0098 [Ishavet] Vilket hav ligger mellan Grönland i väster och Svalbard i öster? → Grönlandshavet
+* geod-0054 [Ishavsöar] Vad heter vulkanen på Jan Mayen, världens nordligaste aktiva vulkan? → Beerenberg
+* geod-0059 [Ishavsöar] Vad är Barentsburg på Svalbard? → En rysk gruvort
+* geod-0062 [Ishavsöar] Vilken ö ligger i Norra ishavet, söder om Svalbard? → Björnön
+* geod-0101 [Ishavsöar] Vilket land hör ön Jan Mayen i Norra ishavet till? → Norge
+* geod-0160 [Ishavsöar] Vilken är den näst största ön i ögruppen Svalbard? → Nordostlandet
+* geod-0055 [Isiga anspråk] Vilket land gör anspråk på Drottning Mauds land i Antarktis? → Norge
 geoa-0111 [Isländska städer] Vilken är den största staden på norra Island? → Akureyri
+* geod-0236 [Isländska städer] Vilken är Islands näst största stad? → Kópavogur
 geoa-0114 [Isländska toppar] Vilken är Islands högsta topp? → Hvannadalshnjúkur
 geoa-0110 [Isländska under] Vilken isländsk het källa har gett namn åt alla gejsrar? → Geysir
 geoa-0109 [Isländska vatten] Vilket isländskt vattenfall omnämns ofta som Europas mäktigaste? → Dettifoss
@@ -319,6 +491,7 @@ geoa-0195 [Italienska kuster] I vilken italiensk region ligger kuststräckan Cin
 geoa-0043 [Italienska vatten] Vilken är Italiens längsta flod? → Po
 geoa-0044 [Italienska vatten] Vilken är den största staden som floden Po rinner igenom? → Turin
 geoa-0045 [Italienska vatten] Vid vilken flod ligger Verona? → Adige
+* geoc-0079 [Jamaica] Vilken bergskedja ligger i den östra delen av Jamaica? → Blue Mountains
 geob-0005 [Japanska öar] Vilken är Japans näst största ö? → Hokkaido
 geob-0007 [Japanska öar] Vilken är den sydligaste av Japans fyra stora öar? → Kyushu
 geob-0008 [Japanska öar] Vilken är den största ön i den japanska ögruppen Ryukyuöarna? → Okinawa
@@ -329,16 +502,44 @@ geo-0197 [Jorden runt] Genom vilken stadsdel i London går nollmeridianen? → G
 geo-0210 [Jorden runt] Vilken är jordens minsta kontinent? → Australien
 geo-0247 [Jorden runt] Norr om vilken linje kan man se midnattssol på norra halvklotet? → Norra polcirkeln
 geo-0261 [Jorden runt] I vilken dalsänka finns Nordamerikas lägsta punkt? → Death Valley
+* geoc-0181 [Jordens vatten] Ungefär hur stor del av jordens yta täcks av hav? → Cirka 70 procent
+* geoc-0034 [Kanada] Hur många provinser har Kanada? → Tio
+* geoc-0035 [Kanada] Vilken är Kanadas till ytan och folkmängden minsta provins? → Prince Edward Island
+* geoc-0036 [Kanada] Vilket kanadensiskt territorium bildades 1999 genom att Nordvästterritorierna delades? → Nunavut
+* geoc-0167 [Kanada] Vilket stort innanhav ligger i nordöstra Kanada? → Hudson Bay
+* geoc-0039 [Kanadas sjöar] Vilken är Kanadas största sjö, om man räknar sjöar som ligger helt inom landet? → Stora Björnsjön
+* geoc-0122 [Kanadas städer] I vilken kanadensisk provins ligger Vancouver? → British Columbia
+* geoc-0123 [Kanadas städer] Vilken är Kanadas största stad? → Toronto
+* geoc-0124 [Kanadas städer] Vilken är den största staden i provinsen Québec? → Montréal
+* geoc-0183 [Kanadas städer] I vilken provins ligger Calgary? → Alberta
+* geoc-0237 [Kanadas städer] Vilken kanadensisk stad har landets tredje största storstadsområde? → Vancouver
 geo-0016 [Kanaler] Vilka två hav förbinder Panamakanalen? → Atlanten och Stilla havet
 geo-0043 [Kanaler] Vid vilken sjö börjar Göta kanal i väster? → Vänern
 geo-0168 [Kanaler] Vilka två hav förbinds av Suezkanalen? → Medelhavet och Röda havet
 geo-0248 [Kanaler] Hur många slussar har Göta kanal? → 58
 geoa-0089 [Kanalstäder] I vilket land ligger kanalstaden Brygge (Brügge)? → Belgien
+* geoc-0059 [Kanjoner] I vilken mexikansk delstat ligger kanjonområdet Barranca del Cobre? → Chihuahua
 geob-0137 [Kapstaden] Över vilken stad reser sig Taffelberget? → Kapstaden
 geob-0230 [Kapstaden] Vilken sydafrikansk stad har smeknamnet 'moderstaden'? → Kapstaden
 geo-0264 [Karibien] Till vilken ögrupp hör Hispaniola? → Stora Antillerna
+* geoc-0076 [Karibiska havet] Vad heter Karibiska havets djupaste del? → Caymangraven
+* geoc-0195 [Karibiska havet] Vilket hav ligger mellan Stora Antillerna, Centralamerika och Sydamerika? → Karibiska havet
+* geoc-0065 [Karibiska kuster] I vilka två länder ligger kustslätten Mosquitokusten vid Karibiska havet? → Nicaragua och Honduras
+* geoc-0166 [Karibiska vikar] Vilka tre länder omger Hondurasbukten i Karibiska havet? → Belize, Guatemala och Honduras
+* geoc-0068 [Karibiska öar] Till vilket land hör ön Roatán i Karibiska havet? → Honduras
+* geoc-0071 [Karibiska öar] Utanför vilket lands kust ligger ABC-öarna Aruba, Bonaire och Curaçao? → Venezuela
+* geoc-0072 [Karibiska öar] Vilken ö är Västindiens sydligaste och ligger bara 11 kilometer från Venezuelas kust? → Trinidad
+* geoc-0087 [Karibiska öar] Vilket land är Puerto Rico ett självstyrande territorium under? → USA
 geoa-0064 [Kartans former] Vilket land liknar en stövel till formen? → Italien
 geoa-0251 [Kartans former] Vilket land kallas ofta l'hexagone efter formen på sin europeiska fastlandsdel? → Frankrike
+* geod-0016 [Kartans kanter] Vilken stad brukar räknas som Sveriges västligaste? → Strömstad
+* geod-0017 [Kartans kanter] Vilken är Sveriges östligaste tätort? → Haparanda
+* geod-0039 [Kartans kanter] Vilka öar är Sveriges västligaste bebodda plats? → Kosteröarna
+* geod-0078 [Kartans kanter] Vilken är Finlands sydligaste stad? → Hangö
+* geod-0104 [Kartans kanter] Vilket nordiskt land har Nordens sydligaste punkt? → Danmark
+* geod-0167 [Kartans kanter] Vilken är Norges östligaste tätort? → Vardø
+* geod-0238 [Kartans kanter] Vilket norskt fylke ligger längst i norr och öster? → Finnmark
+* geoc-0161 [Kaspiska havet] Vilken huvudstad ligger på halvön Apsjeron vid Kaspiska havet? → Baku
 geob-0049 [Kejserliga städer] Vilken vietnamesisk stad var huvudstad under Nguyễndynastin? → Huế
 geob-0001 [Kinesiska städer] Genom vilken kinesisk storstad flyter floden Huangpu? → Shanghai
 geob-0014 [Kinesiska städer] I vilken stad ligger Förbjudna staden, de kinesiska kejsarnas gamla palats? → Peking
@@ -350,13 +551,25 @@ geob-0155 [Kiwilandet] Vilket är Nya Zeelands högsta berg? → Aoraki/Mount Co
 geob-0156 [Kiwilandet] Vad heter Nya Zeeland på maori? → Aotearoa
 geob-0157 [Kiwilandet] Vilken är den största staden på Nya Zeelands Sydö? → Christchurch
 geoa-0082 [Kloster på klippor] I vilket land ligger klosterkomplexet Meteora? → Grekland
+* geoc-0223 [Kolonialstäder] I vilket land ligger kolonialstaden Granada vid Nicaraguasjön? → Nicaragua
 geob-0002 [Kolonialt arv] Vilken stad i södra Kina grundades som portugisisk koloni år 1557? → Macao
 geob-0016 [Kolonialt arv] Vilken stad var en brittisk besittning från 1841 till 1997? → Hongkong
+* geod-0133 [Kommunkoll] Vilken är Sveriges till ytan största kommun? → Kiruna kommun
+* geod-0134 [Kommunkoll] Hur många kommuner är Sverige indelat i? → 290
+* geoc-0027 [Konstgjorda sjöar] Vilken konstgjord sjö skapades när Hooverdammen byggdes? → Lake Mead
+* geod-0014 [Kors och tvärs i Sverige] Vilken är den enda orten i Dalsland som har fått stadsprivilegier? → Åmål
+* geod-0113 [Kors och tvärs i Sverige] I vilket landskap ligger Trollhättan? → Västergötland
+* geod-0174 [Kors och tvärs i Sverige] I vilket landskap ligger Karlskrona? → Blekinge
+* geod-0181 [Kors och tvärs i Sverige] I vilket landskap ligger Lidköping? → Västergötland
+* geod-0023 [Kranvatten] Vilken småländsk sjö förser många skånska kommuner med dricksvatten genom en lång tunnel? → Bolmen
 geob-0084 [Kring Persiska viken] Vilket land ligger vid nordvästra Persiska viken och gränsar mot Saudiarabien och Irak? → Kuwait
 geob-0232 [Kring Persiska viken] Vilket land gränsar till Förenade arabemiraten, Saudiarabien och Jemen? → Oman
 geob-0116 [Kryddöar] Vilken ögrupp utanför Östafrikas kust är ett delvis självstyrande örike i union med Tanzania? → Zanzibar
 geob-0198 [Kryddöar] Vilken indonesisk ögrupp kallades förr Kryddöarna? → Moluckerna
+* geoc-0197 [Kuba] Vilken är Kubas näst största stad? → Santiago de Cuba
+* geoc-0078 [Kubas öar] Vilken är Kubas näst största ö? → Isla de la Juventud
 geob-0135 [Kuster] Vilket land har större delen av den ökenkust som kallas Skelettkusten? → Namibia
+* geoc-0216 [Kuststäder] I vilket land ligger kuststaden Fortaleza? → Brasilien
 geo-0022 [Kända broar] Vilken svensk stad förbinds med Köpenhamn av Öresundsbron? → Malmö
 geo-0057 [Kända broar] Vilken stad förbinds med Öland av Ölandsbron? → Kalmar
 geo-0217 [Kända broar] I vilken amerikansk delstat ligger Golden Gate-bron? → Kalifornien
@@ -392,24 +605,76 @@ geoa-0231 [Landets tak] Vilket är Balkanhalvöns högsta berg? → Musala
 geoa-0232 [Landets tak] Vilket är Irlands högsta berg? → Carrantuohill
 geo-0218 [Landmärken] I vilken stad står Kristusstatyn på berget Corcovado? → Rio de Janeiro
 geo-0223 [Landmärken] I vilken delstat finns presidentmonumentet Mount Rushmore? → South Dakota
+* geod-0135 [Landsdelar] Vilka är Sveriges tre traditionella landsdelar? → Svealand, Götaland och Norrland
+* geod-0136 [Landsdelar] Vilken är till ytan den största av Sveriges landsdelar? → Norrland
+* geod-0137 [Landsdelar] Hur många landskap räknas traditionellt till Norrland? → Nio
+* geod-0138 [Landsdelar] Till vilken landsdel räknas Värmland sedan 1815? → Svealand
+* geod-0187 [Landsdelar] Vilket av dessa landskap räknas till Norrland? → Gästrikland
+* geod-0188 [Landsdelar] Vilket av dessa landskap räknas till Svealand? → Närke
+* geod-0189 [Landsdelar] Vad kallas den sydligaste av Sveriges tre landsdelar? → Götaland
+* geod-0001 [Landskapsresan] I vilket landskap ligger Gävle? → Gästrikland
+* geod-0109 [Landskapsresan] I vilket landskap ligger Borlänge, landskapets största tätort? → Dalarna
+* geod-0114 [Landskapsresan] I vilket landskap ligger Eskilstuna? → Södermanland
+* geod-0175 [Landskapsresan] I vilket landskap ligger Västerås? → Västmanland
+* geod-0182 [Landskapsresan] I vilket landskap ligger Kumla? → Närke
 geoa-0160 [Landvinning] Vilken nederländsk sjö uppstod 1932 när en damm byggdes i Zuiderzee? → IJsselmeer
 geob-0104 [Lerstäder] I vilket land ligger staden Djenné, känd för sin stora moské av lera? → Mali
+* geod-0115 [Lurigt läge] I vilket landskap ligger Karlskoga? → Värmland
+* geod-0116 [Lurigt läge] I vilket landskap ligger Södertälje? → Södermanland
+* geod-0117 [Lurigt läge] I vilket landskap ligger Lycksele? → Lappland
+* geod-0118 [Lurigt läge] I vilket landskap ligger Sveg? → Härjedalen
+* geod-0119 [Lurigt läge] I vilket landskap ligger Enköping? → Uppland
 geob-0167 [Lyxiga Dubai] I vilken stad ligger den palmformade konstgjorda ön Palm Jumeirah? → Dubai
+* geod-0127 [Län för län] Vilket är Sveriges till ytan största län? → Norrbottens län
+* geod-0197 [Län för län] I vilket län ligger Sundsvall? → Västernorrlands län
+* geod-0198 [Län för län] Vilket län hör Öland till? → Kalmar län
+* geod-0199 [Län för län] I vilket län ligger Kebnekaise? → Norrbottens län
+* geod-0200 [Län för län] I vilket län ligger Södertälje? → Stockholms län
+* geod-0201 [Län för län] Vilket är Sveriges till befolkningen minsta län? → Gotlands län
+* geod-0202 [Län för län] Vilka två län slogs ihop till Skåne län 1997? → Malmöhus och Kristianstads län
 geoa-0036 [Längs floden] Vilken flod rinner genom Paris? → Seine
 geoa-0038 [Längs floden] Vid vilken flod ligger Toulouse? → Garonne
 geoa-0039 [Längs floden] Vid vilken flod ligger Sevilla? → Guadalquivir
 geoa-0051 [Längs floden] Vid vilken flod ligger Kiev? → Dnepr
 geoa-0056 [Längs floden] Vilken flod rinner genom Berlin? → Spree
 geoa-0204 [Längs floden] Vid vilken flod ligger Glasgow? → Clyde
+* geoc-0104 [Längst från jordens mitt] Vilket bergs topp är den punkt på jordytan som ligger längst från jordens kärna? → Chimborazo
+* geoc-0024 [Längst norrut] Vad hette Utqiaġvik, USA:s nordligaste ort, fram till 2016? → Barrow
+* geoc-0205 [Längst norrut] På vilken halvö ligger Punta Gallinas, Sydamerikas fastlands nordligaste punkt? → Guajirahalvön
+* geoc-0022 [Längst söderut] I vilken stad på Florida Keys står monumentet Southernmost Point, vid det kontinentala USA:s sydspets? → Key West
+* geoc-0082 [Längst österut] Vilken karibisk östat ligger i Atlanten, öster om de övriga karibiska öarna? → Barbados
+* geod-0002 [Länsresidens] Vilken stad är residensstad i Västernorrlands län? → Härnösand
+* geod-0007 [Länsresidens] Vilken stad är residensstad i Östergötlands län? → Linköping
+* geod-0129 [Länsresidens] Vilken stad är residensstad i Skåne län? → Malmö
+* geod-0132 [Länsresidens] Vilken stad är residensstad i Västmanlands län? → Västerås
+* geoc-0004 [Långa floder] I vilken delstat rinner Mississippifloden upp? → Minnesota
+* geoc-0005 [Långa floder] Vilken flod bildar tillsammans med Mississippi världens fjärde längsta flodsystem? → Missourifloden
+* geoc-0006 [Långa floder] Var mynnar Mississippifloden? → I Mexikanska golfen
+* geoc-0038 [Långa floder] Vilken är Kanadas längsta flod? → Mackenziefloden
+* geoc-0047 [Långa floder] I vilket hav mynnar Yukonfloden? → Berings hav
+* geoc-0114 [Långa floder] Vilken är Sydamerikas näst längsta flod? → Paranáfloden
+* geoc-0045 [Långa gränser] Vilka två länder delar världens längsta gräns mellan två stater? → Kanada och USA
 geob-0203 [Långt söderut] På vilken av Nya Zeelands huvudöar bor ungefär tre fjärdedelar av befolkningen? → Nordön
+* geoc-0088 [Malvinerna] Efter vilken fransk hamnstad har Falklandsöarnas spanska namn Islas Malvinas sitt ursprung? → Saint-Malo
+* geoc-0143 [Medelhavets delar] Vilken del av Medelhavet ligger mellan den italienska rivieran och Korsika? → Liguriska havet
+* geoc-0144 [Medelhavets delar] Vilket havsområde utgör Medelhavets västligaste del, innanför Gibraltar sund? → Alboránsjön
+* geoc-0145 [Medelhavets delar] Vad kallas Medelhavets östligaste del? → Levantinska sjön
+* geoc-0164 [Medelhavets vikar] Vilken bukt vid Libyens kust utgör Medelhavets sydligaste del? → Sidrabukten
+* geoc-0165 [Medelhavets vikar] Vilken bukt i Medelhavet ligger vid Frankrikes sydkust, mellan Katalonien och Toulon? → Lionbukten
 geoa-0009 [Medelhavsöar] Vilken av dessa Medelhavsöar hör till Italien? → Sardinien
 geoa-0141 [Medelhavsöar] Till vilket land hör ön Ibiza? → Spanien
 geoa-0143 [Medelhavsöar] I vilken bukt ligger ön Capri? → Neapelbukten
 geoa-0147 [Medelhavsöar] Vilken är Maltas näst största ö? → Gozo
 geob-0201 [Mellan haven] Vilken egyptisk stad ligger vid Suezkanalens mynning i Medelhavet? → Port Said
 geoa-0250 [Mellan två kontinenter] Vilket land ligger på den afrikanska sidan av Gibraltar sund? → Marocko
+* geoc-0200 [Mellan öarna] Vilket sund skiljer Hispaniola från Puerto Rico? → Monapassagen
+* geoc-0060 [Mexiko] I hur många delstater är Mexiko indelat? → 31
+* geoc-0211 [Mexikos berg] Vilken bergskedja löper genom Mexikos västra del? → Sierra Madre Occidental
+* geoc-0048 [Mexikos kust] Vilken havsvik skiljer halvön Baja California från Mexikos fastland? → Californiaviken
+* geoc-0049 [Mexikos kust] Efter vilken spansk conquistador uppkallades Californiaviken år 1539? → Hernán Cortés
 geob-0186 [Monument] I vilken indisk stad står monumentet Gateway of India? → Mumbai
 geob-0231 [Mot toppen] Vilket berg är Nordkoreas högsta? → Paektusan
+* geod-0244 [Museihalvön] I vilken stad ligger museihalvön Bygdøy, med Kon-Tikimuseet? → Oslo
 geoa-0037 [Mynningar] Var mynnar floden Seine? → Engelska kanalen
 geoa-0040 [Mynningar] Vid vilken stad mynnar floden Tajo i Atlanten? → Lissabon
 geoa-0041 [Mynningar] Nära vilken flods mynning ligger den portugisiska staden Porto? → Douro
@@ -417,6 +682,11 @@ geoa-0042 [Mynningar] I vilket hav mynnar Spaniens flod Ebro? → Medelhavet
 geoa-0053 [Mynningar] I vilken vik mynnar floden Daugava (Düna)? → Rigabukten
 geoa-0205 [Mynningar] Vid vilken flods mynning ligger Liverpool? → Mersey
 geob-0061 [Märkliga platser] I vilket land ligger byn Darvaza, känd för en ständigt brinnande gaskrater? → Turkmenistan
+* geoc-0010 [Namn på floder] Vilken flod i nordvästra USA har fått sitt namn efter ett fartyg? → Columbiafloden
+* geoc-0077 [Namn på hav] Efter vilket folk har Karibiska havet fått sitt namn? → Kariberna
+* geoc-0111 [Namn på platser] Varför fick ögruppen Eldslandet sitt namn? → Efter ursprungsbefolkningens brasor
+* geoc-0233 [Namn på platser] Vad betyder provinsnamnet Nova Scotia? → Nya Skottland
+* geoc-0046 [Namn på städer] Vilken kanadensisk storstad har fått sitt namn efter en stor sjö drygt fem mil norr om staden? → Winnipeg
 geob-0105 [Namnbyten] Vilket land i Västafrika hette tidigare Guldkusten? → Ghana
 geob-0106 [Namnbyten] Vilket land i Västafrika hette Dahomey före 1975? → Benin
 geob-0107 [Namnbyten] Vilket land hette Övre Volta mellan 1960 och 1984? → Burkina Faso
@@ -428,11 +698,20 @@ geob-0111 [Namnens ursprung] Vilket afrikanskt land har fått sitt namn efter si
 geob-0125 [Namnens ursprung] Vilket land har fått sitt namn från den grekiska benämningen på Röda havet? → Eritrea
 geob-0177 [Namnens ursprung] Vilket lands namn är en sammanslagning av Tanganyika och Zanzibar? → Tanzania
 vrl-0011 [Namnens ursprung] Vilket djur syftar namnet Singapore på? → Lejon
+* geod-0040 [Namnet ljuger] I vilket landskap ligger ön Hallands Väderö? → Skåne
+* geod-0246 [Namnet lurar] Vilken av dessa norska fjordar är egentligen en insjö? → Randsfjorden
 geoa-0027 [Namnets ursprung] Efter vilket lands högsta berg är Dinariska alperna uppkallade? → Kroatien
 geoa-0060 [Namnets ursprung] Efter vilket vattendrag har Amsterdam fått sitt namn? → Amstel
 geo-0224 [Nationalparker] I vilket land ligger nationalparken Serengeti? → Tanzania
 geo-0246 [Nationalparker] I vilken kommun ligger Sareks nationalpark? → Jokkmokk
+* geoc-0130 [Nationalparker] I vilken delstat ligger nästan hela Yellowstone nationalpark? → Wyoming
+* geoc-0196 [Nationalparker] I vilken delstat ligger Yosemite nationalpark? → Kalifornien
+* geoc-0222 [Nationalparker] I vilken delstat ligger Acadia nationalpark? → Maine
 geoa-0081 [Naturens under] I vilket land ligger kustklipporna Cliffs of Moher? → Irland
+* geoc-0028 [New Yorks öar] På vilken ö i New Yorks hamn står Frihetsgudinnan? → Liberty Island
+* geoc-0029 [New Yorks öar] Vilken flod begränsar Manhattan i väster? → Hudsonfloden
+* geoc-0030 [New Yorks öar] Vilka två av New Yorks stadsdelar ligger på Long Island? → Queens och Brooklyn
+* geoc-0186 [Niagara] I vilken kanadensisk provins ligger den kanadensiska sidan av Niagarafallen? → Ontario
 vrl-0034 [Nilen] I vilken stad flyter Vita och Blå Nilen samman? → Khartoum
 vrl-0035 [Nilen] Vid vilken sjö i Etiopien bildas Blå Nilen? → Tanasjön
 vrl-0036 [Nilen] Vilken flod har Victoriasjön som källa? → Vita Nilen
@@ -443,18 +722,41 @@ geob-0210 [Nordafrikanska städer] Vilken marockansk stad ligger vid Gibraltar s
 geo-0245 [Nordamerika] Vid vilken av de stora sjöarna i Nordamerika ligger Chicago? → Michigansjön
 geo-0080 [Nordatlanten] Till vilket rike hör Färöarna? → Danmark
 geo-0260 [Nordatlanten] Av hur många större öar består Färöarna? → 18
+* geoc-0149 [Nordatlantens sund] Vilket sund ligger mellan Island och Grönland? → Danmarksundet
+* geoc-0150 [Nordatlantens sund] Vilket sund mellan Svalbard och Grönland är den djupaste förbindelsen mellan Nordatlanten och Norra ishavet? → Framsundet
+* geod-0223 [Norden i siffror] Hur många självständiga stater består Norden av? → Fem
+* geoc-0146 [Nordenskiöld] Vilket arktiskt hav kallades Nordenskiölds hav fram till 1935? → Laptevhavet
 geo-0077 [Nordiska grannar] Vilket land kallas ofta de tusen sjöarnas land? → Finland
 geo-0078 [Nordiska grannar] Till vilket land hör ögruppen Åland? → Finland
 geo-0085 [Nordiska grannar] Vilket land har överhöghet över ögruppen Svalbard? → Norge
 geo-0104 [Nordiska grannar] I vilken stad ligger backen Holmenkollen? → Oslo
+* geoc-0203 [Nordiska hav] Vilket bihav till Atlanten ligger mellan Norge, Island och Färöarna? → Norska havet
+* geod-0142 [Nordiska städer] I vilket land ligger staden Ålborg? → Danmark
+* geod-0143 [Nordiska städer] I vilket land ligger staden Kristiansand? → Norge
+* geod-0144 [Nordiska städer] I vilket land ligger staden Kuopio? → Finland
+* geod-0140 [Nordligt läge] I vilket land ligger den berömda udden Nordkap? → Norge
+* geod-0148 [Nordligt läge] I vilket land ligger EU:s nordligaste punkt? → Finland
 geoa-0213 [Norr om polcirkeln] Vilken är den största staden norr om norra polcirkeln? → Murmansk
 geob-0217 [Norra Asien] Vilket vidsträckt område utgör större delen av norra Asien? → Sibirien
 geob-0218 [Norra Asien] Vilken sibirisk storstad ligger närmast Bajkalsjön? → Irkutsk
 geob-0249 [Norra Asien] Vilken stor rysk ö ligger norr om den japanska ön Hokkaido? → Sachalin
 geob-0250 [Norra Asien] Vilken är Sibiriens största stad? → Novosibirsk
+* geod-0090 [Norra Europa] Vilka tre länder omfattar Skandinavien i traditionell, snäv mening? → Danmark, Norge och Sverige
+* geod-0091 [Norra Europa] Vad kallas området som omfattar Skandinaviska halvön, Finland, Kolahalvön och Karelen? → Fennoskandien
+* geod-0092 [Norra Europa] Vilket historiskt landområde ligger i dag inom både Finlands och Rysslands gränser? → Karelen
+* geod-0146 [Norra Europa] Vilken halvö omfattar hela Norge och Sverige? → Skandinaviska halvön
+* geod-0009 [Norrlandskusten] Invid vilken älv ligger Umeå? → Umeälven
+* geod-0112 [Norrlandskusten] I vilket landskap ligger Piteå? → Norrbotten
+* geod-0211 [Norrlandskusten] Vilken är Norrlands största tätort? → Umeå
+* geod-0051 [Norska städer] Vilken norsk stad brukar kallas landets oljehuvudstad? → Stavanger
+* geod-0052 [Norska städer] Vilken norsk stad är framför allt känd för sin jugendarkitektur? → Ålesund
+* geod-0166 [Norska städer] Vilken är Norges näst största stad? → Bergen
 geoa-0096 [Norska vatten] Vilken är Norges största insjö? → Mjøsa
 geoa-0097 [Norska vatten] Vilket är Norges längsta vattendrag? → Glomma
 geoa-0098 [Norska öar] I vilket norskt fylke ligger ögruppen Lofoten? → Nordland
+* geoc-0202 [Norska öar] Vilket land har sedan 1927 den avlägsna Bouvetön i Sydatlanten? → Norge
+* geod-0049 [Norska öar] Vilken är Norges största ö, om man bortser från Svalbard? → Hinnøya
+* geod-0050 [Norska öar] Vilken stad är centralort för ögruppen Lofoten? → Svolvær
 geob-0171 [Nya Zeeland] Vilket land består av två huvudsakliga landmassor, Nordön och Sydön? → Nya Zeeland
 geob-0229 [Nya Zeeland] Vilket lands ursprungsbefolkning är maorierna? → Nya Zeeland
 geob-0121 [Nya stater] Vilket afrikanskt land blev självständigt 2011? → Sydsudan
@@ -464,7 +766,10 @@ geo-0074 [Nöjesparker] På vilken ö i Stockholm ligger Gröna Lund? → Djurg�
 geoa-0220 [Nöjesparker] I vilken stad ligger nöjesparken Tivoli, mittemot centralstationen? → Köpenhamn
 geob-0098 [Oaser] I vilket land ligger oasen Siwa, där Amons orakel fanns i forntiden? → Egypten
 vrl-0059 [Officiella språk] Vilket land i Sydamerika har nederländska som officiellt språk? → Surinam
+* geoc-0067 [Panama] Vilken hamnstad vid Karibiska havet grundades 1850 som slutstation för Panamajärnvägen? → Colón
+* geod-0075 [Polcirkeln] Vilken bebodd isländsk ö ligger norr om norra polcirkeln? → Grímsey
 geoa-0221 [Polska städer] I vilket land ligger Kraków? → Polen
+* geoc-0244 [Prärien] Vilken av Kanadas tre prärieprovinser ligger i mitten, mellan Alberta och Manitoba? → Saskatchewan
 geoa-0025 [På bulgariska] Vilken bergskedja heter Stara Planina på bulgariska? → Balkanbergen
 geoa-0193 [På eget språk] Vilket land heter Elláda på det egna språket? → Grekland
 geoa-0194 [På eget språk] Vilket land heter Shqipëria på det egna språket? → Albanien
@@ -472,12 +777,36 @@ geoa-0247 [På eget språk] Vilket land heter Éire på iriska? → Irland
 geoa-0248 [På eget språk] Vilken riksdel i Storbritannien heter Cymru på sitt eget språk? → Wales
 geoa-0249 [På eget språk] Vilket land heter Suomi på det egna språket? → Finland
 geoa-0229 [På franska] Vad kallas Franska rivieran på franska? → Côte d'Azur
+* geod-0184 [På rätt plats] Vilken av dessa orter ligger i Dalsland? → Mellerud
+* geod-0186 [På rätt plats] Vilken av dessa städer ligger i Småland? → Tranås
+* geod-0230 [På rätt plats] Vilken av dessa städer ligger i Norge? → Fredrikstad
+* geod-0232 [På rätt plats] Vilken av dessa öar är dansk? → Samsø
+* geod-0081 [På svenska] Vad heter den finländska staden Oulu på svenska? → Uleåborg
 geoa-0156 [Rekordvatten] Vilket hav räknas som världens grundaste? → Azovska sjön
+* geod-0006 [Residensstäder] Vilken stad är residensstad i Kronobergs län? → Växjö
+* geod-0128 [Residensstäder] Vilken stad är residensstad i Västra Götalands län? → Göteborg
+* geod-0131 [Residensstäder] Vilken stad är residensstad i Värmlands län? → Karlstad
+* geod-0196 [Residensstäder] Vilken stad är residensstad i Hallands län? → Halmstad
 geo-0106 [Resmål] I vilket land ligger badet Blå lagunen? → Island
+* geoc-0100 [Rio de Janeiro] I vilken stad reser sig berget Sockertoppen, Pão de Açúcar? → Rio de Janeiro
+* geoc-0101 [Rio de Janeiro] Vilken stad ligger mitt emot Rio de Janeiro vid inloppet till Guanabarabukten? → Niterói
+* geoc-0109 [Robinsons ö] Vilket land tillhör Juan Fernández-öarna, där förebilden till Robinson Crusoe levde ensam? → Chile
 geob-0097 [Ruiner] I vilket land ligger ruinerna av Karthago? → Tunisien
 geoa-0052 [Ryska vatten] Vilken flod rinner från sjön Ladoga till Sankt Petersburg? → Neva
 geoa-0054 [Ryska vatten] I vilket höjdområde har Volga sina källor? → Valdajhöjderna
 geoa-0055 [Ryska vatten] I vilket hav mynnar Volga? → Kaspiska havet
+* geod-0012 [Rätt landskap] I vilket landskap ligger Hudiksvall? → Hälsingland
+* geod-0111 [Rätt landskap] I vilket landskap ligger Varberg? → Halland
+* geod-0173 [Rätt landskap] I vilket landskap ligger Skellefteå? → Västerbotten
+* geod-0180 [Rätt landskap] I vilket landskap ligger Sandviken? → Gästrikland
+* geod-0192 [Rätt landskap] Vilket landskap ligger mellan Skåne och Småland, vid Östersjön? → Blekinge
+* geod-0073 [Sagaön] Vad betyder namnet på det isländska vattenfallet Gullfoss? → Guldfallet
+* geod-0074 [Sagaön] Vilken är Islands största naturliga sjö? → Þingvallavatn
+* geod-0076 [Sagaön] Vilken isländsk sjö har fått sitt namn efter alla myggor i området? → Mývatn
+* geod-0155 [Sagaön] Vad kallas halvön och regionen i nordvästra Island? → Västfjordarna
+* geod-0157 [Sagaön] Vilken isländsk stad vid bukten Skjálfandi har blivit ett centrum för valskådning? → Húsavík
+* geoc-0013 [Salta sjöar] I vilken delstat ligger Stora Saltsjön? → Utah
+* geoc-0095 [Saltöknar] I vilket land ligger världens största saltöken, Salar de Uyuni? → Bolivia
 geo-0182 [Sand och sten] Vilket land har fått sitt namn efter öknen längs sin kust? → Namibia
 geo-0183 [Sand och sten] På vilken halvö ligger öknen Rub al-Khali? → Arabiska halvön
 geob-0099 [Sand och sten] Vilket berg är Saharas högsta? → Emi Koussi
@@ -485,6 +814,10 @@ geoa-0062 [Schweiz] Vilken flod passerar huvudstaden Bern? → Aare
 geoa-0070 [Semesterkuster] I vilket land ligger turistregionen Algarve? → Portugal
 geoa-0071 [Semesterkuster] Vid vilken spansk kust ligger Marbella och Torremolinos? → Costa del Sol
 geoa-0076 [Semesterkuster] I vilken italiensk region ligger Amalfikusten? → Kampanien
+* geoc-0175 [Semesterorter] I vilket land ligger turistorten Punta Cana? → Dominikanska republiken
+* geoc-0176 [Semesterorter] I vilket land ligger staden Montego Bay? → Jamaica
+* geoc-0217 [Semesterorter] I vilket land ligger badorten Punta del Este? → Uruguay
+* geoc-0250 [Semesterorter] I vilket land ligger badorten Varadero? → Kuba
 geo-0157 [Semesteröar] Till vilken ögrupp hör Mallorca? → Balearerna
 geo-0158 [Semesteröar] Vilken är Greklands största ö? → Kreta
 geo-0163 [Semesteröar] I vilket land ligger ön Bali? → Indonesien
@@ -494,6 +827,8 @@ geo-0213 [Sevärdheter] I vilken indisk stad ligger Taj Mahal? → Agra
 geo-0215 [Sevärdheter] I vilken spansk stad ligger palatset Alhambra? → Granada
 geo-0220 [Sevärdheter] I vilken fransk region ligger klosterön Mont-Saint-Michel? → Normandie
 vrl-0014 [Sidenvägens städer] I vilket land ligger den gamla sidenvägsstaden Samarkand? → Uzbekistan
+* geoc-0112 [Silverfloden] Vilket stort flodmynningsområde mellan Uruguay och Argentina kallas på svenska Silverfloden? → Río de la Plata
+* geoc-0212 [Silverfloden] Vilken huvudstad ligger, liksom Buenos Aires, vid Río de la Plata? → Montevideo
 geoa-0030 [Sjöar] Vilken sjö delas mellan Tyskland, Österrike och Schweiz? → Bodensjön
 geoa-0077 [Sjöar] I vilken region i norra Italien ligger Comosjön? → Lombardiet
 geoa-0078 [Sjöar] I vilket land ligger Plitvicesjöarna? → Kroatien
@@ -501,19 +836,29 @@ geoa-0079 [Sjöar] I vilket land ligger turistorten Bled med sin berömda sjö? 
 geoa-0173 [Sjöar] Vilken är Europas näst största sjö? → Onega
 geob-0102 [Sjöar i Afrika] Vilken sjö i Centralafrika krympte med upp till 95 procent mellan 1963 och 1998? → Tchadsjön
 geob-0108 [Sjöar i Afrika] Vilken sjö i Ghana räknas som världens till ytan största konstgjorda sjö? → Voltasjön
-geob-0112 [Sjöar i Afrika] Vilken afrikansk sjö är världens näst djupaste, efter Bajkalsjön? → Tanganyikasjön
+geob-0112 [Sjöar i Afrika] Vilken afrikansk sjö är världens näst djupaste? → Tanganyikasjön
 geob-0113 [Sjöar i Afrika] Vilka tre länder gränsar till Victoriasjön? → Tanzania, Uganda och Kenya
 geob-0122 [Sjöar i Afrika] Vilken afrikansk sjö hette tidigare Nyasasjön? → Malawisjön
 geob-0003 [Sjöar i Asien] Vilken är Kinas största sötvattensjö? → Poyangsjön
 geob-0044 [Sjöar i Asien] Vilken är Sydostasiens största sötvattensjö? → Tonle Sap
 geob-0057 [Sjöar i Asien] Vilken av dessa floder rinner till Aralsjön? → Amu-Darja
 geob-0059 [Sjöar i Asien] I vilket land ligger bergssjön Issyk-Kul? → Kirgizistan
+* geoc-0113 [Sjöar i Sydamerika] Vilken havsvik i Venezuela kallas ibland, oegentligt, Sydamerikas största sjö? → Maracaibosjön
+* geoc-0014 [Sjöar i USA] Mellan vilka två delstater ligger Tahoesjön? → Kalifornien och Nevada
 geo-0136 [Sjöar i världen] Vilken är världens djupaste sjö? → Bajkalsjön
 geo-0138 [Sjöar i världen] Vilka två länder delar på Titicacasjön? → Peru och Bolivia
 geo-0140 [Sjöar i världen] Vilken sjö är Storbritanniens näst djupaste, efter Loch Morar? → Loch Ness
 geo-0143 [Sjöar i världen] I vilket land ligger sjön Balaton? → Ungern
 geo-0144 [Sjöar i världen] Vilken är Italiens största sjö? → Gardasjön
 geo-0145 [Sjöar i världen] Vilken sjö i Centralasien har krympt kraftigt sedan 1960-talet? → Aralsjön
+* geod-0019 [Sjöarnas land] Vad bildade Siljansringen i Dalarna för omkring 377 miljoner år sedan? → Ett meteoritnedslag
+* geod-0020 [Sjöarnas land] Vilken är till ytan Sveriges tredje största sjö? → Mälaren
+* geod-0021 [Sjöarnas land] Vilken sjö är till ytan Sveriges femte största? → Storsjön
+* geod-0022 [Sjöarnas land] Vilken är Skånes största sjö? → Ivösjön
+* geoc-0219 [Skidorter] I vilken delstat ligger skidorten Aspen? → Colorado
+* geod-0177 [Skidresan] I vilket landskap ligger skidorten Sälen? → Dalarna
+* geod-0178 [Skidresan] I vilket landskap ligger skidorten Tärnaby? → Lappland
+* geod-0228 [Skidresan] I vilket land ligger skidorten Hemsedal? → Norge
 geoa-0028 [Skogar och berg] I sydöstra delen av vilket land ligger det skogklädda bergsområdet Ardennerna? → Belgien
 geoa-0222 [Skotska städer] Vilken är Skottlands största stad? → Glasgow
 geoa-0088 [Skotska vatten] Vid vilken fjord ligger Edinburgh? → Firth of Forth
@@ -522,8 +867,17 @@ geoa-0214 [Skotska öar] Vilken skotsk ögrupp ligger mellan Orkneyöarna, Fär�
 geoa-0215 [Skotska öar] Vilken är den största ön i Hebriderna? → Lewis and Harris
 geob-0207 [Skyskrapor] I vilken stad står TV-tornet Skytree? → Tokyo
 geoa-0129 [Skärgården] Ungefär hur många öar, holmar och skär har Stockholms skärgård? → Över 24 000
+* geod-0042 [Skärgårdsliv] På vilken ö ligger fyren Landsort i Stockholms södra skärgård? → Öja
+* geod-0043 [Skärgårdsliv] På vilken ö ligger Sandhamn i Stockholms skärgård? → Sandön
+* geod-0079 [Skärgårdsliv] Vilket havsområde ligger mellan fasta Åland och det finländska fastlandet? → Skärgårdshavet
+* geod-0250 [Skåneresan] Vilken av dessa skånska städer ligger på sydkusten? → Ystad
+* geod-0036 [Slott på ö] På vilken ö i Vänern ligger Läckö slott? → Kållandsö
+* geod-0037 [Slott på ö] På vilken ö i Mälaren ligger Drottningholms slott? → Lovön
+* geoc-0053 [Smala näs] Vilket näs är Mexikos smalaste del mellan Mexikanska golfen och Stilla havet? → Tehuantepecnäset
 geob-0148 [Smala passager] Vilket sund skiljer Australien från Nya Guinea? → Torres sund
 geob-0219 [Smala passager] Vilket sund skiljer Java från Sumatra? → Sundasundet
+* geoc-0031 [Smala vatten] Vilket sund skiljer USA från Kuba? → Floridasundet
+* geoc-0214 [Smala vatten] Vilket sund förbinder Karibiska havet med Mexikanska golfen? → Yucatánkanalen
 geo-0058 [Smeknamn] Vilken norrländsk stad kallas björkarnas stad? → Umeå
 geo-0064 [Smeknamn] Vilken svensk stad har kallats Lilla London? → Göteborg
 geo-0068 [Smeknamn] Vilket landskap brukar kallas Sveriges trädgård? → Blekinge
@@ -534,6 +888,16 @@ geoa-0238 [Smeknamn] Vilken stad kallas ibland Nordens Aten? → Edinburgh
 geoa-0240 [Smeknamn] Vilken tysk stad kallas ofta Elbflorenz, Florens vid Elbe? → Dresden
 geob-0118 [Smeknamn] Vilket afrikanskt land kallas ofta 'de tusen kullarnas land'? → Rwanda
 geob-0212 [Smeknamn] Vilket land kallades under kolonialtiden 'Afrikas pärla'? → Uganda
+* geoc-0115 [Smeknamn] Vilken amerikansk stad kallas the Windy City? → Chicago
+* geoc-0116 [Smeknamn] Vilken amerikansk stad kallas the Big Easy? → New Orleans
+* geod-0149 [Smeknamn] Vilken finländsk stad kallas Finlands Manchester? → Tammerfors
+* geod-0150 [Smeknamn] Vilken svensk stad kallas ofta Smålands Jerusalem? → Jönköping
+* geod-0151 [Smeknamn] I vilken stad kallas centrum Stenstaden, sedan bara stenhus fick byggas efter branden 1888? → Sundsvall
+* geod-0212 [Smeknamn] Vilken svensk stad kallas ibland Guldstaden? → Skellefteå
+* geod-0213 [Smeknamn] Vilken stad vid Vänern har kallats Lilla Paris? → Vänersborg
+* geod-0214 [Smeknamn] Vilken småländsk stad marknadsför sig som den unika trästaden? → Eksjö
+* geoc-0081 [Små länder] Vilket är det till ytan minsta självständiga landet i Amerika? → Saint Kitts och Nevis
+* geoc-0127 [Små länder] Vilket är Sydamerikas till ytan minsta självständiga land? → Surinam
 geoa-0003 [Små stater] Vilket land omger furstendömet Monaco på landsidan? → Frankrike
 geoa-0004 [Små stater] Vilken är världens näst minsta självständiga stat till ytan? → Monaco
 geoa-0086 [Små stater] I vilket land ligger Monte Carlo? → Monaco
@@ -557,6 +921,7 @@ geoa-0234 [Stadsparker] I vilken stad ligger Phoenix Park, en av Europas störst
 vrl-0010 [Stadsstater] Vilken stadsstat ligger vid Malackahalvöns sydspets? → Singapore
 geob-0149 [Stilla havets hav] Vilket hav ligger mellan Australien och Nya Zeeland? → Tasmanhavet
 geob-0204 [Stilla havets hav] I vilket hav ligger Stora barriärrevet? → Korallhavet
+* geoc-0135 [Stilla havets kanter] Vilket är Stilla havets nordligaste randhav, mellan Sibirien och Alaska? → Berings hav
 geob-0187 [Stilla havets öar] Vilken är den största ön i Sällskapsöarna i Franska Polynesien? → Tahiti
 geob-0234 [Stilla havets öar] I vilken östat ligger Bikiniatollen, där USA provsprängde kärnvapen? → Marshallöarna
 geoa-0242 [Stockholm] På vilken holme är Stockholms Gamla stan uppbyggd? → Stadsholmen
@@ -566,30 +931,66 @@ geo-0127 [Stora floder] Vilken är Asiens längsta flod? → Yangtze
 geo-0133 [Stora floder] Vilken flod räknas som världens djupaste? → Kongofloden
 geo-0134 [Stora floder] Vid vilken flod ligger Bagdad? → Tigris
 geob-0131 [Stora länder] Vilket är Afrikas till ytan näst största land? → Kongo-Kinshasa
+* geoc-0171 [Stora länder] Vilket är världens till ytan näst största land? → Kanada
+* geoc-0172 [Stora länder] Vilket är Sydamerikas till ytan näst största land? → Argentina
+* geoc-0001 [Stora sjöarna] Vilken av Nordamerikas stora sjöar är den enda som inte gränsar till Kanada? → Michigansjön
+* geoc-0002 [Stora sjöarna] Vilken av Nordamerikas stora sjöar är minst till ytan? → Ontariosjön
+* geoc-0177 [Stora sjöarna] Vid vilken av Nordamerikas stora sjöar ligger Toronto? → Ontariosjön
+* geoc-0178 [Stora sjöarna] Hur många sjöar räknas till Stora sjöarna i Nordamerika? → Fem
+* geoc-0210 [Stora sjöarna] Vilken av Nordamerikas stora sjöar är den grundaste? → Eriesjön
 geo-0018 [Stora öar] Vilken är jordens största ö? → Grönland
 geo-0159 [Stora öar] Vilken stor ö ligger i Indiska oceanen öster om södra Afrika? → Madagaskar
 geo-0160 [Stora öar] Vilket land ligger helt och hållet på ön Borneo? → Brunei
 geo-0164 [Stora öar] Vilken är Karibiens största ö? → Kuba
 geo-0165 [Stora öar] Vilken är Japans största ö? → Honshū
 geo-0166 [Stora öar] Vilken är världens näst största ö? → Nya Guinea
+* geoc-0037 [Stora öar] Vilken ö i Nunavut är världens femte största? → Baffinön
+* geoc-0041 [Stora öar] Vilken är den största ön på Nordamerikas västkust? → Vancouverön
+* geoc-0226 [Stora öar] Vilken arktisk ö i Nunavut är världens tionde största ö? → Ellesmereön
 vrl-0025 [Stora öar] Vilka två länder delar på ön Nya Guinea? → Indonesien och Papua Nya Guinea
+* geod-0218 [Storstadsliv] I vilken stad ligger parken Slottsskogen? → Göteborg
+* geod-0219 [Storstadsliv] På vilken ö ligger Stockholms stadshus? → Kungsholmen
+* geod-0220 [Storstadsliv] På vilken holme ligger Sveriges riksdagshus? → Helgeandsholmen
+* geod-0245 [Storstadsliv] I vilken stad ligger den holländskinspirerade stadsdelen Christianshavn? → Köpenhamn
+* geoc-0169 [Storstäder] Vilken är USA:s folkrikaste stad? → New York
+* geoc-0170 [Storstäder] Vilken är USA:s näst största stad? → Los Angeles
+* geoc-0206 [Storstäder] Vilken är USA:s tredje största stad? → Chicago
+* geoc-0247 [Storstäder] I vilket land ligger storstaden Monterrey? → Mexiko
+* geod-0093 [Storstäder] Vilken är Sveriges näst största tätort, efter Stockholm? → Göteborg
+* geod-0094 [Storstäder] Vilken är Sveriges tredje största tätort? → Malmö
+* geod-0108 [Storstäder] Vilken är Sveriges fjärde största tätort? → Uppsala
 geob-0202 [Stränder] I vilken stad ligger den berömda badstranden Bondi Beach? → Sydney
+* geoc-0020 [Städer i USA] Vilken är den största staden i delstaten Nevada? → Las Vegas
+* geoc-0119 [Städer i USA] Vilken stad i Alaska är USA:s till ytan största stad? → Sitka
+* geoc-0120 [Städer i USA] Vilken är den största staden i delstaten Washington? → Seattle
+* geoc-0121 [Städer i USA] Vilken är Floridas största stad räknat inom stadsgränsen? → Jacksonville
+* geoc-0194 [Städer i USA] Vilken är Alaskas största stad? → Anchorage
+* geoc-0243 [Städernas floder] Vid vilken flod ligger Philadelphia? → Delawarefloden
 geo-0012 [Sund] Vilket sund skiljer Helsingborg från Helsingör? → Öresund
 geo-0171 [Sund] Vilket sund förbinder Atlanten med Medelhavet? → Gibraltar sund
 geo-0172 [Sund] Vilket sund delar Istanbul i en europeisk och en asiatisk del? → Bosporen
 geo-0173 [Sund] Vilket sund skiljer Asien från Nordamerika? → Berings sund
 geo-0179 [Sund] Vilket sund skiljer Sydamerikas fastland från Eldslandet? → Magellans sund
+* geoc-0110 [Sund] Vilket vatten skiljer Eldslandet från Antarktiska halvön? → Drakes sund
+* geoc-0148 [Sund] Vilket sund skiljer Storbritannien från det europeiska fastlandet? → Engelska kanalen
+* geoc-0151 [Sund] Vilket sund mellan Baffinön och Grönland bär namnet efter en engelsk sjöfarare som seglade där 1585? → Davis sund
+* geoc-0230 [Sund] Vilket sund skiljer Prince Edward Island från New Brunswick och Nova Scotia? → Northumberland Strait
+* geod-0203 [Sund och bält] Vilket sund skiljer Öland från fastlandet? → Kalmarsund
+* geod-0249 [Sund och bält] Mellan vilka två länder ligger Öresund? → Sverige och Danmark
 vrl-0008 [Sund och farleder] Vilket sund skiljer Malackahalvön från Sumatra? → Malackasundet
 geoa-0010 [Sund och kanaler] Vilket sund skiljer Sicilien från Italiens fastland? → Messinasundet
 geoa-0150 [Sund och kanaler] Vilket sund skiljer Korsika från Sardinien? → Bonifaciosundet
 geoa-0151 [Sund och kanaler] Vilket sund skiljer Italien från Albanien? → Otrantosundet
-geoa-0152 [Sund och kanaler] Vilket sund förbinder Egeiska havet med Marmarasjön? → Dardanellerna
+geoa-0152 [Sund och kanaler] Vilket sund i Turkiet förbinder Egeiska havet med ett innanhav? → Dardanellerna
 geoa-0163 [Sund och kanaler] Vilket sund skiljer Irland från Skottland? → Nordkanalen
 geob-0028 [Sund och kanaler] Vilket sund skiljer Indien från Sri Lanka? → Palksundet
 geob-0064 [Sund och kanaler] Vilket sund förbinder Persiska viken med Omanbukten? → Hormuzsundet
 geob-0065 [Sund och kanaler] Vilket sund leder från Adenviken in i Röda havet? → Bab al-Mandab
 geob-0119 [Sund och kanaler] Vilket sund skiljer Madagaskar från Afrikas fastland? → Moçambiquekanalen
 geob-0147 [Sund och kanaler] Vilket sund skiljer Tasmanien från det australiska fastlandet? → Bass sund
+* geoc-0056 [Svalornas ö] Vilken mexikansk ö i Karibiska havet har ett namn som på mayaspråk betyder svalornas ö? → Cozumel
+* geoc-0147 [Svarta havet] Vilket sund förbinder Azovska sjön med Svarta havet? → Kertjsundet
+* geoc-0168 [Svarta havet] Vilket av dessa länder har kust mot Svarta havet? → Georgien
 geo-0055 [Svensk natur] Vad kallas de pelarlika kalkstensformationerna längs Gotlands kuster? → Raukar
 geo-0062 [Svenska bygder] I vilket landskap ligger det så kallade Glasriket? → Småland
 vet-0020 [Svenska forskare] I vilket landskap föddes Carl von Linné? → Småland
@@ -607,6 +1008,8 @@ geo-0059 [Svenska sjöar] Vilken är Sveriges fjärde största sjö? → Hjälma
 geoa-0116 [Svenska sjöar] Vilken är Sveriges näst största sjö? → Vättern
 geoa-0127 [Svenska sjöar] Vilken sjö i Kiruna kommun är Skandinaviens största fjällsjö? → Torneträsk
 geoa-0128 [Svenska skogar] Norr om vilken vik ligger skogs- och bergsområdet Kolmården? → Bråviken
+* geoc-0084 [Svenska spår] Efter vilken svensk kung är staden Gustavia i Västindien uppkallad? → Gustav III
+* geoc-0204 [Svenska spår] Vilken stad i Kansas, grundad 1869 av värmländska invandrare, kallas Little Sweden? → Lindsborg
 geo-0015 [Svenska städer] Vilken stad kallas rosornas och ruinernas stad? → Visby
 geo-0036 [Svenska städer] Vid vilken sjö ligger Jönköping? → Vättern
 geo-0037 [Svenska städer] Vid vilken sjö ligger Västerås? → Mälaren
@@ -620,17 +1023,31 @@ geo-0249 [Svenska vatten] Vid vilken ort mynnar Dalälven ut i Bottenhavet? → 
 geoa-0120 [Svenska vatten] Vilket vattendrag räknas vanligen som Sveriges längsta? → Göta älv–Klarälven
 geo-0038 [Svenska öar] Vilken är Sveriges största ö? → Gotland
 geo-0050 [Svenska öar] Vad heter den stora ö som utgör en del av Göteborg? → Hisingen
-geo-0054 [Svenska öar] Vilken ö nordost om Gotland är känd för sina raukar? → Fårö
+geo-0054 [Svenska öar] Vilken ö nordost om Gotland är känd för sina kalkstensformationer? → Fårö
 geo-0070 [Svenska öar] Vilken svensk ö ligger mitt i Öresund? → Ven
 geoa-0117 [Svenska öar] Vilken är Sveriges näst största ö? → Öland
 geoa-0118 [Svenska öar] Vilken är den största ön i Vättern? → Visingsö
 geoa-0119 [Svenska öar] Vilken ö är både Mälarens största och Sveriges största insjö-ö? → Selaön
 geoa-0125 [Svenska öar] Utanför vilken ö ligger fågelön Stora Karlsö? → Gotland
+* geod-0010 [Sverigekartan] I vilket landskap ligger Örnsköldsvik? → Ångermanland
+* geod-0110 [Sverigekartan] I vilket landskap ligger Motala? → Östergötland
+* geod-0139 [Sverigekartan] Vilket är Sveriges sydligaste landskap? → Skåne
+* geod-0176 [Sverigekartan] I vilket landskap ligger Växjö? → Småland
+* geod-0191 [Sverigekartan] Vilket landskap ligger direkt väster om Vänern? → Dalsland
+* geoc-0158 [Sydafrika] På vilken halvö ligger Godahoppsudden? → Kaphalvön
 geob-0140 [Sydafrikanska städer] Vilket är Sydafrikas största storstadsområde? → Johannesburg
 geob-0142 [Sydafrikanska städer] Vilken sydafrikansk stad grundades 1824 under namnet Port Natal? → Durban
 geo-0030 [Sydamerika] Hur många självständiga stater finns det i Sydamerika? → 12
 geo-0257 [Sydamerika] Vilket näs förbinder Nordamerika med Sydamerika? → Panamanäset
 vrl-0163 [Sydamerika] Vilket är Sydamerikas till ytan största land? → Brasilien
+* geoc-0096 [Sydamerikas spets] Vad heter Sydamerikas sydligaste område, som i norr gränsar mot Pampas? → Patagonien
+* geoc-0193 [Sydamerikas språk] Vilket är det enda landet i Sydamerika där engelska är officiellt språk? → Guyana
+* geoc-0190 [Sydamerikas städer] Vilken är Ecuadors största stad? → Guayaquil
+* geoc-0191 [Sydamerikas städer] Vilken är Argentinas näst största stad? → Córdoba
+* geoc-0192 [Sydamerikas städer] Vilken är Perus näst största stad? → Arequipa
+* geoc-0225 [Sydamerikas städer] Vilken är Venezuelas näst största stad? → Maracaibo
+* geod-0088 [Sápmi] I vilken norsk ort ligger det norska sametinget? → Karasjok
+* geod-0089 [Sápmi] Vilket land omfattar samernas område Sápmi, förutom Sverige, Norge och Finland? → Ryssland
 geob-0158 [Söderhavet] Vilken är Fijis största ö? → Viti Levu
 geob-0159 [Söderhavet] Vilket land är världens minsta oberoende republik? → Nauru
 geob-0161 [Söderhavet] Vilket polynesiskt kungadöme blev åter självständigt 1970? → Tonga
@@ -641,15 +1058,17 @@ geob-0004 [Tak över Asien] I vilken stad ligger Potalapalatset, dalai lamas gam
 geob-0052 [Tempel och pagoder] I vilket land ligger ruinområdet Pagan med omkring 2 500 buddhistiska byggnader? → Myanmar
 geob-0053 [Tempel och pagoder] I vilken stad står den gyllene stupan Shwedagon? → Rangoon
 geob-0055 [Tempel och pagoder] I vilken stad ligger Wat Arun, även kallat Gryningstemplet? → Bangkok
+* geoc-0118 [Texas] Vilken är den största staden i Texas? → Houston
 geoa-0133 [Torg och platser] I vilken stad ligger Röda torget? → Moskva
 geoa-0134 [Torg och platser] I vilken stad ligger Markusplatsen? → Venedig
 geoa-0135 [Torg och platser] I vilken stad ligger torget Grand-Place? → Bryssel
 geoa-0136 [Torg och platser] I vilken stad ligger Trafalgar Square? → London
 geoa-0244 [Torg och platser] I vilken stad ligger platsen Puerta del Sol? → Madrid
 geoa-0245 [Torg och platser] I vilken stad ligger Václavplatsen (Wenzelplatsen)? → Prag
-geob-0228 [Torra trakter] Vilken öken på Arabiska halvön kallas 'Det tomma området'? → Rub al-Khali
 geoa-0197 [Tre floder] Vilken bayersk stad ligger där Inn och Ilz flyter ut i Donau? → Passau
 geoa-0219 [Tre floder] I vilken tysk stad flyter Mosel ihop med Rhen? → Koblenz
+* geoc-0126 [Två kuster] Vilket sydamerikanskt land har kust mot både Karibiska havet och Stilla havet? → Colombia
+* geoc-0042 [Två språk] Vilken är den enda officiellt tvåspråkiga provinsen i Kanada? → New Brunswick
 geob-0085 [Tvåflodslandet] Vilken flod bildas när Eufrat och Tigris flyter samman? → Shatt al-Arab
 geob-0089 [Tvåflodslandet] I vilket land rinner floden Tigris upp? → Turkiet
 geoa-0201 [Tyska delstater] I vilket förbundsland ligger Köln? → Nordrhein-Westfalen
@@ -662,6 +1081,7 @@ geob-0184 [Uddar och kap] Vilka två världshav möts officiellt vid Kap Agulhas
 geob-0243 [Uddar och kap] Vilket land är det västligaste på Afrikas fastland? → Senegal
 geob-0244 [Uddar och kap] Vilket land är Afrikas nordligaste? → Tunisien
 geob-0245 [Uddar och kap] I vilket land ligger Kap Hafun, den afrikanska kontinentens östligaste punkt? → Somalia
+* geod-0015 [Under havsytan] I vilken stad finns Sveriges lägsta punkt, 2,41 meter under havsytan? → Kristianstad
 geoa-0176 [Under jord] I vilket land ligger Postojnagrottan? → Slovenien
 geo-0190 [Utan kust] Vilket av dessa sydamerikanska länder saknar kust? → Paraguay
 geo-0191 [Utan kust] Vilket är världens största land utan kust? → Kazakstan
@@ -685,19 +1105,57 @@ geo-0255 [Vattenfall] Vilket är det största av de tre Niagarafallen? → Häst
 geoa-0174 [Vattenfall] Nära vilken schweizisk stad ligger Rhenfallet? → Schaffhausen
 geob-0132 [Vattenfall] Mellan vilka två länder ligger Victoriafallen? → Zimbabwe och Zambia
 geob-0235 [Vattenfall] Vilket vattenfall är Afrikas högsta? → Tugelafallen
+* geoc-0094 [Vattenfall] På gränsen mellan vilka två länder ligger Iguazúfallen? → Brasilien och Argentina
+* geoc-0198 [Vattenfall] Efter vem är Angelfallen, världens högsta vattenfall, uppkallade? → En amerikansk flygare
+* geod-0018 [Vattenfall] Vilken älvs fallområde var det som ursprungligen kallades Trollhättan? → Göta älv
+* geod-0046 [Vattenfall] I vilken älv ligger Storforsen, en av Europas största forsar? → Piteälven
+* geod-0047 [Vattenfall] I vilket landskap ligger vattenfallet Tännforsen? → Jämtland
 vrl-0037 [Vattenfall] Vilket vattenfall kallas på lozi Mosi-oa-Tunya, den dundrande röken? → Victoriafallen
+* geoc-0224 [Venezuelas öar] Vilket land tillhör ön Isla Margarita? → Venezuela
 geoa-0074 [Vid Adriatiska havet] I vilket land ligger den murade gamla staden Dubrovnik? → Kroatien
 geoa-0218 [Vid Adriatiska havet] I vilket land ligger Kotorbukten? → Montenegro
 geoa-0005 [Vid Medelhavet] Vilket land styr över Gibraltar vid Iberiska halvöns sydspets? → Storbritannien
+* geod-0227 [Vid gränsen] Med vilket land har Finland en 1 340 kilometer lång gräns? → Ryssland
+* geod-0243 [Vid gränsen] Vilken fjord utgör gräns mellan Norge och Sverige? → Idefjorden
 geoa-0105 [Vid polcirkeln] Vilken finsk stad, med tomtelandet Santa Park, ligger vid norra polcirkeln? → Rovaniemi
+* geod-0204 [Vid sjön] Vid vilken stor dalasjö ligger Mora? → Siljan
+* geod-0205 [Vid sjön] Vid vilken sjö ligger Örebro? → Hjälmaren
+* geod-0206 [Vid sjön] Vid vilken sjö ligger Mariestad? → Vänern
+* geod-0207 [Vid sjön] Vid vilken sjö ligger Strängnäs? → Mälaren
+* geod-0208 [Vid sjön] Vid vilken sjös västra strand ligger trästaden Hjo? → Vättern
+* geoc-0032 [Vid vattnet] Vid vilken havsvik ligger Seattle? → Pugetsundet
+* geod-0152 [Vid älven] Vilken stad ligger där Göta älv rinner ut ur Vänern? → Vänersborg
+* geod-0005 [Vid ån] Vilken å mynnar i havet vid Halmstad? → Nissan
+* geod-0028 [Vid ån] Vilken å rinner genom Borås? → Viskan
+* geod-0029 [Vid ån] Vilken å rinner genom Örebro? → Svartån
+* geod-0030 [Vid ån] Vilket vattendrag rinner genom Norrköping ut i Bråviken? → Motala ström
+* geod-0209 [Vid ån] Vilken å rinner genom Linköping? → Stångån
+* geod-0210 [Vid ån] Vilken å rinner genom både Värnamo och Ljungby? → Lagan
+* geoc-0016 [Vikar i USA] Vilken vik, omgiven av Maryland och Virginia, är USA:s största estuarium? → Chesapeake Bay
 geob-0082 [Vikar och bukter] Vilken israelisk stad ligger vid Aqabavikens nordspets? → Eilat
 geob-0101 [Vikar och bukter] I vilken bukt mynnar floden Niger? → Guineabukten
 geob-0214 [Vikar och bukter] Vilken havsvik ligger mellan Jemen och Somalia? → Adenviken
+* geod-0024 [Vilda älvar] Vilken av dessa älvar är en av Sveriges fyra stora outbyggda nationalälvar? → Kalixälven
+* geod-0025 [Vilda älvar] Vilken älv rinner från Jämtlandsfjällen genom Storsjön och vidare mot Bottenhavet? → Indalsälven
+* geod-0026 [Vilda älvar] Vilken älv är Vindelälven ett biflöde till? → Umeälven
+* geod-0183 [Vilken hör hemma?] Vilken av dessa städer ligger i Halland? → Falkenberg
+* geod-0185 [Vilken hör hemma?] Vilken av dessa städer ligger i Blekinge? → Ronneby
+* geod-0229 [Vilken hör hemma?] Vilken av dessa städer ligger i Danmark? → Kolding
+* geod-0231 [Vilken hör hemma?] Vilken av dessa städer ligger i Finland? → Björneborg
+* geod-0233 [Vilken hör hemma?] Vilken av dessa öar ligger i Norge? → Senja
 geo-0014 [Vulkaner] På vilken ö ligger vulkanen Etna? → Sicilien
 geo-0093 [Vulkaner] Vilken isländsk vulkan störde flygtrafiken i Europa vid utbrottet 2010? → Eyjafjallajökull
 geo-0155 [Vulkaner] Vilken vulkan begravde Pompeji år 79? → Vesuvius
+* geoc-0012 [Vulkaner i USA] Vilken vulkan är den högsta toppen i Kaskadbergen? → Mount Rainier
+* geoc-0051 [Vulkannamn] Vad betyder namnet på vulkanen Popocatépetl på nahuatl? → Det rykande berget
+* geoc-0066 [Vulkansjöar] I vilket land ligger den vulkaniska sjön Atitlán? → Guatemala
+* geoc-0064 [Vulkanöar] Vilken ö i Nicaraguasjön består av två vulkaner förenade av en landtunga? → Ometepe
+* geoc-0074 [Vulkanöar] Vilken brittisk ö i Karibien fick sin huvudstad Plymouth förstörd av ett vulkanutbrott som började 1995? → Montserrat
 geoa-0196 [Vulkanön] I vilket land ligger vulkanen Hekla? → Island
 vrl-0016 [Världens tak] Vilket bergsområde i Centralasien kallas världens tak? → Pamir
+* geoc-0157 [Världens yttersta] Vilken udde är den östligaste punkten på den eurasiska kontinenten? → Kap Dezjnjov
+* geoc-0159 [Världens yttersta] Vilken udde är det australiska fastlandets nordligaste punkt? → Kap York
+* geoc-0229 [Världens yttersta] Vilken halvö i Alaska är det västligaste området på den amerikanska kontinenten? → Sewardhalvön
 geo-0042 [Världsarv] I vilket landskap ligger världsarvet Höga kusten? → Ångermanland
 geo-0056 [Världsarv] På vilken ö ligger det världsarvslistade Stora alvaret? → Öland
 geo-0060 [Världsarv] Vilken svensk stads gamla koppargruva blev världsarv 2001? → Falun
@@ -705,6 +1163,12 @@ geo-0065 [Världsarv] I vilket landskap ligger världsarvet med de dekormålade 
 geo-0092 [Världsarv] I vilken norsk stad finns den gamla hamnbebyggelsen Bryggen? → Bergen
 geo-0105 [Världsarv] Utanför vilken stad ligger sjöfästningen Sveaborg? → Helsingfors
 geoa-0112 [Världsarv i norr] Vilket finländskt område blev 2006 en utvidgning av världsarvet Höga kusten? → Kvarken
+* geod-0053 [Världsarv i norr] Vilken norsk bergsstad på världsarvslistan levde på koppar fram till 1977? → Røros
+* geod-0105 [Världsarv i norr] I vilket land ligger kalkstensklinten Stevns klint, världsarv sedan 2014? → Danmark
+* geod-0162 [Världsarv i norr] I vilket land finns Nordeuropas största hällristningsområde, vid Altafjorden? → Norge
+* geod-0163 [Världsarv i norr] I vilket land ligger världsarvet Gamla Raumo, en bevarad nordisk trästad? → Finland
+* geod-0164 [Världsarv i norr] Från vilken norsk stad i norr utgår den världsarvslistade Struves meridianbåge? → Hammerfest
+* geod-0165 [Världsarv i norr] Utanför vilken stad ligger Gammelstads kyrkstad, Sveriges största kyrkstad? → Luleå
 geob-0165 [Världsdelar] Vilken är jordens största världsdel? → Asien
 geob-0166 [Världsdelar] Vilken världsdel är jordens näst största till ytan? → Afrika
 geo-0169 [Världshaven] Vilket är jordens största världshav? → Stilla havet
@@ -713,28 +1177,53 @@ geo-0174 [Världshaven] Vilket hav i norra Atlanten avgränsas av fyra havsströ
 geo-0175 [Världshaven] Vilket hav ligger mellan Italien och Kroatien? → Adriatiska havet
 geo-0176 [Världshaven] Vilken havsström har stor betydelse för det milda klimatet i Västeuropa? → Golfströmmen
 geob-0170 [Världshaven] Vilket världshav ligger mellan Afrika, Asien och Australien? → Indiska oceanen
+* geoc-0131 [Världshaven] Vilket är det minsta av jordens världshav? → Norra ishavet
+* geoc-0132 [Världshaven] Vilket är jordens näst största världshav? → Atlanten
+* geoc-0134 [Världshaven] Söder om vilken breddgrad räknas havet som Antarktiska oceanen, Södra ishavet? → 60° S
+* geoc-0236 [Världshaven] Vilket är världens djupaste världshav? → Stilla havet
 geoa-0123 [Västgötaberg] Vid vilken sjö ligger berget Kinnekulle? → Vänern
 geoa-0124 [Västgötaberg] Vilken stad ligger vid foten av platåberget Billingen? → Skövde
+* geoc-0069 [Västindien] Vilken är den näst största ön i Västindien, efter Kuba? → Hispaniola
+* geoc-0249 [Västindien] Vilken är den tredje största av de västindiska öarna? → Jamaica
+* geoc-0070 [Västindiens berg] Vad heter Hispaniolas högsta topp? → Pico Duarte
+* geoc-0086 [Västindiska öar] Inom vilket kungarike är Aruba ett av fyra autonoma länder? → Nederländerna
+* geoc-0232 [Västindiska öar] Vilket område hör ön Vieques i Karibiska havet till? → Puerto Rico
+* geod-0013 [Västkusten] I vilket landskap ligger Uddevalla? → Bohuslän
+* geod-0038 [Västkusten] På vilken ö ligger Carlstens fästning? → Marstrandsön
+* geod-0107 [Västkusten] Vad kallas havet vid Sveriges västkust, som omfattar Skagerrak, Kattegatt och Öresund? → Västerhavet
+* geod-0179 [Västkusten] I vilket landskap ligger ön Orust? → Bohuslän
 geo-0039 [Ytterlighetspunkter] Vad heter Sveriges sydligaste udde? → Smygehuk
 geo-0086 [Ytterlighetspunkter] På vilken ö ligger Nordkap? → Magerøya
 geo-0250 [Ytterlighetspunkter] Vad heter Grönlands nordligaste punkt? → Kap Morris Jesup
 geoa-0100 [Ytterpunkter] Vad heter det europeiska fastlandets nordligaste punkt? → Kinnarodden
 geoa-0166 [Ytterpunkter] I vilket engelskt grevskap ligger udden Land's End? → Cornwall
 geoa-0167 [Ytterpunkter] Vad heter det europeiska fastlandets västligaste punkt? → Kap Roca
+* geoc-0054 [Yucatán] Vilken halvö skiljer Karibiska havet från Mexikanska golfen? → Yucatánhalvön
+* geoc-0055 [Yucatán] Vilken är den största staden på Yucatánhalvön? → Mérida
+* geod-0241 [Ålandsresan] Vilket hav skiljer Åland från det svenska fastlandet? → Ålands hav
 geob-0048 [Ö-hopping] Vilken är Thailands största ö? → Phuket
 geob-0078 [Ö-hopping] Till vilket land hör ön Sokotra? → Jemen
 geob-0143 [Öar i Afrika] Till vilket land hör ön Bioko i Guineabukten? → Ekvatorialguinea
 geob-0220 [Öar i Asien] Till vilket land hör ögruppen Langkawi? → Malaysia
 geob-0221 [Öar i Asien] I vilket land ligger den långsmala ön Palawan? → Filippinerna
 geob-0226 [Öar i Asien] Vilken kinesisk provins består av en ö i Sydkinesiska havet? → Hainan
+* geod-0106 [Öar i Europa] Vilken är Europas näst största ö, efter Storbritannien? → Island
 geob-0120 [Öar i Indiska oceanen] Vilken östat ligger i norra änden av Moçambiquekanalen, mellan Moçambique och Madagaskar? → Komorerna
 geob-0128 [Öar i Indiska oceanen] Vilket europeiskt land har ett departement på ön Réunion i Indiska oceanen? → Frankrike
 geob-0215 [Öar i Indiska oceanen] Vilken östat med 115 öar ligger norr om Madagaskar? → Seychellerna
 geoa-0145 [Öar i Nordsjön] I vilket hav ligger den tyska ön Helgoland? → Nordsjön
+* geoc-0220 [Öar i USA] Till vilken delstat hör ön Nantucket? → Massachusetts
+* geoc-0228 [Öar i USA] Vilken ö i Alaska är USA:s näst största ö, efter ön Hawaii? → Kodiak Island
+* geod-0035 [Öar i insjöar] Vilken är den största ön i Siljan? → Sollerön
+* geod-0011 [Öar i norr] Vilken ö i Örnsköldsviks skärgård räknas som Sveriges högsta ö? → Mjältön
+* geod-0041 [Öar i norr] Vilken ögrupp i Norra Kvarken hör till Umeå kommun? → Holmöarna
+* geoc-0201 [Öar i sjöar] Vilken är världens största ö i en insjö? → Manitoulin Island
 geoa-0001 [Öar i Östersjön] Vilken är Tysklands största ö? → Rügen
 geoa-0146 [Öar i Östersjön] Till vilket land hör ön Ösel (Saaremaa)? → Estland
 geoa-0148 [Öar i Östersjön] Vilken ö i Östersjön delas mellan Tyskland och Polen? → Usedom
 geoa-0192 [Öarnas städer] På vilken ö ligger staden Palma? → Mallorca
+* geoc-0025 [Ökedjor] Vilken ökedja med över 200 öar sträcker sig från Alaska mot Kamtjatka? → Aleuterna
+* geoc-0097 [Ökengåtor] I vilket land finns de stora markfigurerna Nascalinjerna? → Peru
 geob-0188 [Ökenstater] Vilket land på Arabiska halvön gränsar till både Röda havet och Adenviken? → Jemen
 geo-0008 [Öknar] I vilket land ligger Atacamaöknen, ett av jordens torraste områden? → Chile
 geo-0180 [Öknar] Vilken är jordens största öken utanför polarområdena? → Sahara
@@ -745,11 +1234,20 @@ geob-0022 [Öknar] Vilken öken breder ut sig över gränsen mellan Indien och P
 geob-0060 [Öknar] Vilken öken täcker nästan hela Turkmenistan? → Karakum
 geob-0083 [Öknar] Vilket öken- och halvökenområde täcker stora delar av södra Israel? → Negev
 geob-0088 [Öknar] I vilket land ligger ökendalen Wadi Rum? → Jordanien
+* geoc-0199 [Öknar] I vilken öken ligger landsänkan Death Valley? → Mojaveöknen
+* geod-0170 [Öliv] På vilken ö ligger Visby? → Gotland
+* geod-0171 [Öliv] På vilken ö ligger Borgholm? → Öland
+* geod-0248 [Öliv] Till vilken kommun hör ön Ven? → Landskrona kommun
 geob-0019 [Öriken] Vilken östat i Indiska oceanen består av 26 atoller? → Maldiverna
 geob-0039 [Öriken] Vilket land i Sydostasien består av över 13 000 öar? → Indonesien
 geob-0068 [Öriken] Vilken östat ligger i Persiska viken? → Bahrain
 geob-0196 [Öriken] Vilken östat ligger sydost om Indien? → Sri Lanka
+* geod-0004 [Örlogsstaden] På vilken ö ligger Karlskronas stadskärna? → Trossö
+* geoc-0160 [Östersjökusten] I vilket land ligger den smala sandhalvön Hel? → Polen
 geo-0099 [Östersjön] Vad heter den innersta, nordligaste delen av Bottniska viken? → Bottenviken
 geo-0198 [Östersjön] Till vilket land hör exklaven Kaliningrad vid Östersjön? → Ryssland
+* geod-0145 [Östersjön] I vilket hav ligger Gotland? → Östersjön
+* geod-0070 [Östersjööar] På vilken ö ligger den medeltida borgruinen Hammershus? → Bornholm
+* geod-0031 [Över gränsen] Genom vilken stor norsk sjö flyter Klarälven i sitt övre lopp? → Femunden
 geoa-0159 [Över kanalen] Vilken fransk stad ligger vid Doverkanalen, mitt emot Dover? → Calais
 geob-0056 [Övärlden] Vilken är den största ön som helt och hållet tillhör Indonesien? → Sumatra

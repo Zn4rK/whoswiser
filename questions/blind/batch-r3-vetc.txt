@@ -1,0 +1,250 @@
+vetc-0001 [Nobelpris i fysik] Vilket års Nobelpris i fysik tilldelades Albert Einstein? | 0) 1930 / 1) 1921 / 2) 1915 / 3) 1905
+vetc-0002 [Fysikens pristagare] Vilken svag bindning mellan molekyler är uppkallad efter nobelpristagaren i fysik 1910? | 0) Jonbindning / 1) Metallbindning / 2) Van der Waals-bindning / 3) Vätebindning
+vetc-0003 [Nobel i fysik] Vilken tysk fysiker fick Nobelpriset 1911 och har gett namn åt en strålningslag från 1893? | 0) Ernst Mach / 1) Heinrich Hertz / 2) Hermann von Helmholtz / 3) Wilhelm Wien
+vetc-0004 [Kalla fakta] Vilken gas var Heike Kamerlingh Onnes först med att göra flytande? | 0) Väte / 1) Helium / 2) Kväve / 3) Syre
+vetc-0005 [Ljusets gåtor] Vad kallas det när spektrallinjer splittras i ett elektriskt fält, en upptäckt som gav Nobelpriset 1919? | 0) Starkeffekten / 1) Zeemaneffekten / 2) Dopplereffekten / 3) Comptoneffekten
+vetc-0006 [Fysikens pristagare] För vilket nickelstål, som knappt ändrar storlek vid uppvärmning, fick Charles Édouard Guillaume Nobelpriset 1920? | 0) Konstantan / 1) Alnico / 2) Nysilver / 3) Invar
+vetc-0007 [Atomernas värld] Vad fick Jean Perrin Nobelpriset i fysik 1926 för att ha visat? | 0) Att universum expanderar / 1) Att materien består av atomer / 2) Att atomkärnan kan klyvas / 3) Att ljuset kan böjas av gravitation
+vetc-0008 [Partikeljakten] Vilket instrument, som gör laddade partiklars banor synliga, uppfann skotten C.T.R. Wilson? | 0) Dimkammaren / 1) Geigermätaren / 2) Gnistkammaren / 3) Bubbelkammaren
+vetc-0009 [Ljusets gåtor] Vad kallas effekten där ljus får en ny våglängd när det träffar elektroner, upptäckt 1923? | 0) Fotoelektriska effekten / 1) Comptoneffekten / 2) Ramaneffekten / 3) Zeemaneffekten
+vetc-0010 [Kvantvärlden] Med vem delade Erwin Schrödinger Nobelpriset i fysik 1933? | 0) Max Born / 1) Wolfgang Pauli / 2) Enrico Fermi / 3) Paul Dirac
+vetc-0011 [Strålande fynd] För upptäckten av vad fick österrikaren Victor Hess Nobelpriset i fysik 1936? | 0) Gammastrålning / 1) Neutronstrålning / 2) Röntgenstrålning / 3) Kosmisk strålning
+vetc-0012 [Antimateria] Vilken antipartikel upptäckte den svenskättade amerikanske fysikern Carl D. Anderson? | 0) Antiprotonen / 1) Antineutronen / 2) Positronen / 3) Antineutrinon
+vetc-0013 [Forskarliv] Till vilket land emigrerade Enrico Fermi med familjen efter att ha hämtat sitt Nobelpris i Stockholm 1938? | 0) USA / 1) Sverige / 2) Storbritannien / 3) Schweiz
+vetc-0014 [Partikeljakten] Vilken typ av partikelaccelerator uppfann Ernest Lawrence, något som gav honom Nobelpriset 1939? | 0) Linjäracceleratorn / 1) Betatronen / 2) Synkrotronen / 3) Cyklotronen
+vetc-0015 [Dubbelt prisad] Vilken amerikansk fysiker fick Nobelpriset i fysik två gånger, 1956 och 1972? | 0) William Shockley / 1) Linus Pauling / 2) John Bardeen / 3) Richard Feynman
+vetc-0016 [Antimateria] Vilken partikel upptäckte Emilio Segrè och Owen Chamberlain, vilket gav dem Nobelpriset 1959? | 0) Neutrinon / 1) Pimesonen / 2) Antiprotonen / 3) Positronen
+vetc-0017 [Partikeljakten] Vilket instrument för partikelfysik uppfann Donald Glaser år 1952? | 0) Cyklotronen / 1) Scintillationsräknaren / 2) Dimkammaren / 3) Bubbelkammaren
+vetc-0018 [Före lasern] För vilken uppfinning, en föregångare till lasern, fick Charles Townes Nobelpriset i fysik 1964? | 0) Transistorn / 1) Klystronen / 2) Masern / 3) Magnetronen
+vetc-0019 [Kvantvärlden] För arbeten inom vilken teori delade Richard Feynman Nobelpriset i fysik 1965? | 0) Strängteori / 1) Allmän relativitetsteori / 2) Kvantelektrodynamik / 3) Kvantkromodynamik
+vetc-0020 [Stjärnornas eld] Vad handlade Hans Bethes teori om, som gav honom Nobelpriset i fysik 1967? | 0) Universums expansion / 1) Svarta hålens strålning / 2) Planeternas bildning / 3) Energiproduktionen i stjärnor
+vetc-0021 [Ljusets gåtor] För vilken metod fick ungersk-britten Dennis Gabor Nobelpriset i fysik 1971? | 0) Holografi / 1) Fiberoptik / 2) Datortomografi / 3) Laserkylning
+vetc-0022 [Nobel i fysik] Från vilket land kom Abdus Salam, som 1979 delade Nobelpriset i fysik? | 0) Iran / 1) Pakistan / 2) Indien / 3) Bangladesh
+vetc-0023 [I mikroskopet] Vilket instrument konstruerade Ernst Ruska, som gav honom Nobelpriset i fysik 1986? | 0) Det första faskontrastmikroskopet / 1) Det första elektronmikroskopet / 2) Det första röntgenteleskopet / 3) Den första lasern
+vetc-0024 [Fysikens pristagare] Vem blev 1949 den förste japan att få Nobelpriset i fysik? | 0) Leo Esaki / 1) Hideki Yukawa / 2) Shin'ichirō Tomonaga / 3) Yoichiro Nambu
+vetc-0025 [Atomernas värld] Vilket grundämnes atomer bombarderade Cockcroft och Walton med protoner i sitt nobelprisbelönade försök? | 0) Litium / 1) Uran / 2) Beryllium / 3) Kväve
+vetc-0026 [I mikroskopet] Vilken typ av mikroskop uppfann nederländaren Frits Zernike, vilket gav honom Nobelpriset 1953? | 0) Elektronmikroskop / 1) Fluorescensmikroskop / 2) Faskontrastmikroskop / 3) Sveptunnelmikroskop
+vetc-0027 [Över våra huvuden] Vilket skikt i atmosfären fick britten Edward Appleton Nobelpriset i fysik 1947 för att ha utforskat? | 0) Ozonskiktet / 1) Jonosfären / 2) Stratosfären / 3) Troposfären
+vetc-0028 [Nya material] För upptäckten av vilket material fick Andre Geim och Konstantin Novoselov Nobelpriset i fysik 2010? | 0) Aerogel / 1) Grafen / 2) Fulleren / 3) Kolnanorör
+vetc-0029 [Kamerans öga] Vilken bildsensor gav Willard Boyle och George Smith Nobelpriset i fysik 2009? | 0) CMOS-sensorn / 1) Vidikonröret / 2) CCD-sensorn / 3) Fotomultiplikatorn
+vetc-0030 [Nobel i fysik] Vad upptäckte Albert Fert och Peter Grünberg, vilket gav dem Nobelpriset i fysik 2007? | 0) Neutrinooscillationer / 1) Jättemagnetoresistans / 2) Högtemperatursupraledning / 3) Kvantiserad Halleffekt
+vetc-0031 [Evolutionens upptäckare] Vad hette Charles Darwins farfar, en läkare och naturfilosof som också hade en teori om arternas utveckling? | 0) Francis Darwin / 1) George Darwin / 2) Erasmus Darwin / 3) Robert Darwin
+vetc-0032 [Spökpartiklar] Vad visade upptäckten av neutrinooscillationer, som gav Nobelpriset i fysik 2015? | 0) Att neutriner har massa / 1) Att protonen sönderfaller / 2) Att neutriner saknar laddning / 3) Att neutriner är snabbare än ljuset
+vetc-0033 [Kalla fakta] Med vilken metod kylde Steven Chu atomer, något som gav honom Nobelpriset i fysik 1997? | 0) Torris / 1) Flytande helium / 2) Magnetisk avkylning / 3) Laserljus
+vetc-0034 [Kvantvärlden] Med vad experimenterade Aspect, Clauser och Zeilinger i de försök som gav Nobelpriset i fysik 2022? | 0) Gravitationsvågor / 1) Attosekundpulser / 2) Ultrakalla atomer / 3) Sammanflätade fotoner
+vetc-0035 [Kvantvärlden] Vilket fenomen visade Clarke, Devoret och Martinis i en elektrisk krets, något som gav Nobelpriset i fysik 2025? | 0) Bose–Einstein-kondensation / 1) Kvantteleportering / 2) Kvantmekanisk tunnling / 3) Kvantsammanflätning
+vetc-0036 [Grundämnen med namn] Ur stoftet från vilken händelse isolerades grundämnet einsteinium första gången 1952? | 0) Den första atomreaktorn / 1) Ett meteoritnedslag / 2) Tjernobylolyckan / 3) Den första vätebombsexplosionen
+vetc-0037 [Döpt efter] Vilket grundämne namngavs av forskare vid Nobelinstitutet för fysik i Stockholm år 1957? | 0) Nobelium / 1) Holmium / 2) Skandium / 3) Seaborgium
+vetc-0038 [Grundämnen med namn] Vilken av dessa kvinnliga forskare har gett namn åt ett grundämne? | 0) Rosalind Franklin / 1) Ada Lovelace / 2) Lise Meitner / 3) Emmy Noether
+vetc-0039 [Döpt efter] Vilket av dessa grundämnen är inte uppkallat efter en forskare? | 0) Fermium / 1) Europium / 2) Curium / 3) Einsteinium
+vetc-0040 [Kvinnor i vetenskapen] I vilken byggnad i Paris begravdes Marie Curie 1995, som första kvinna för egna meriter? | 0) Panthéon / 1) Invalidkyrkan / 2) Notre-Dame / 3) Sacré-Cœur
+vetc-0041 [Nobels arv] Vilket år skrev Alfred Nobel det testamente som instiftade Nobelpriset? | 0) 1888 / 1) 1895 / 2) 1896 / 3) 1901
+vetc-0042 [Alfred Nobel] I vilken stad dog Alfred Nobel år 1896? | 0) Sanremo / 1) Paris / 2) Stockholm / 3) Karlskoga
+vetc-0043 [Stockholm i december] I vilken byggnad delas Nobelprisen i fysik, kemi och medicin ut i Stockholm? | 0) Kungliga slottet / 1) Stadshuset / 2) Konserthuset / 3) Operan
+vetc-0044 [Antikens tänkare] Vilken grekisk filosof får ofta äran för att ha grundat atomläran? | 0) Platon / 1) Pythagoras / 2) Aristoteles / 3) Demokritos
+vetc-0045 [I laboratoriet] Vad heter den grunda skål som används i laboratorier för att odla mikroorganismer? | 0) Degel / 1) Erlenmeyerkolv / 2) Mortel / 3) Petriskål
+vetc-0046 [Labbutrustning] Vad kallas laboratoriets gasbrännare där luft och gas blandas före förbränningen? | 0) Primuskök / 1) Blåslampa / 2) Bunsenbrännare / 3) Spritkök
+vetc-0047 [Mätinstrument] Vad mäter man med en kalorimeter? | 0) Hur tät en vätska är / 1) Hur starkt ljuset är / 2) Hur mycket energi som frigörs / 3) Hur fuktig luften är
+vetc-0048 [Nobels kemipris] Vilket grundämne isolerade fransmannen Henri Moissan, vilket gav honom Nobelpriset i kemi 1906? | 0) Klor / 1) Jod / 2) Brom / 3) Fluor
+vetc-0049 [Svensk kemi] Vilket svenskt företag lyckades 1953 som första med säkerhet framställa syntetiska diamanter? | 0) Alfa Laval / 1) Ericsson / 2) Sandvik / 3) ASEA
+vetc-0050 [Överraskande pris] I vilket ämne fick Ernest Rutherford sitt Nobelpris år 1908? | 0) Fred / 1) Fysiologi eller medicin / 2) Kemi / 3) Fysik
+vetc-0051 [Kemipriset] Vilket växtfärgämne forskade Richard Willstätter om, vilket gav honom Nobelpriset i kemi 1915? | 0) Karoten / 1) Indigo / 2) Antocyan / 3) Klorofyll
+vetc-0052 [Nobels kemipris] För sin teori om vad fick britten Frederick Soddy Nobelpriset i kemi 1921? | 0) Katalysatorer / 1) Ädelgaser / 2) Isotoper / 3) Kemiska bindningar
+vetc-0053 [Vad mäter den?] Vilket instrument konstruerade Francis Aston, nobelpristagare i kemi 1922? | 0) Masspektrografen / 1) Ultracentrifugen / 2) Dimkammaren / 3) Elektronmikroskopet
+vetc-0054 [Kemipriset] Vem delade Nobelpriset i kemi 1931 med Friedrich Bergius för kemiska högtrycksmetoder? | 0) Wilhelm Ostwald / 1) Walther Nernst / 2) Fritz Haber / 3) Carl Bosch
+vetc-0055 [Uppfinnande kemister] Vad uppfann Irving Langmuir, som fick Nobelpriset i kemi 1932 för sitt arbete inom ytkemin? | 0) Den gasfyllda glödlampan / 1) Dammsugaren / 2) Mikrovågsugnen / 3) Lysröret
+vetc-0056 [Medaljer i syra] Vad präglades efter kriget av guldet från de Nobelmedaljer som George de Hevesy löst upp 1940? | 0) Guldtackor / 1) Vigselringar / 2) Minnesmynt / 3) Ersättningsmedaljer
+vetc-0057 [Kärnklyvningen] Vilken tysk kemist, kallad ”kärnkemins fader”, fick Nobelpriset i kemi 1944 för upptäckten av kärnklyvningen? | 0) Lise Meitner / 1) Fritz Haber / 2) Werner Heisenberg / 3) Otto Hahn
+vetc-0058 [Jättemolekyler] Vilka slags jättemolekyler, grunden för plastindustrin, forskade Hermann Staudinger om? | 0) Isotoper / 1) Polymerer / 2) Ädelgaser / 3) Kvasikristaller
+vetc-0059 [Nobels kemipris] Vilket hormons molekylstruktur klarlade Frederick Sanger, något som gav honom Nobelpriset i kemi 1958? | 0) Adrenalin / 1) Testosteron / 2) Tyroxin / 3) Insulin
+vetc-0060 [Dubbelt prisad] Vilken kemist fick Nobelpriset i kemi både 2001 och 2022? | 0) Linus Pauling / 1) Barry Sharpless / 2) Richard Smalley / 3) Frederick Sanger
+vetc-0061 [Proteinernas form] Strukturen hos vilka två proteiner kartlade Max Perutz och John Kendrew, vilket gav Nobelpriset 1962? | 0) Keratin och kollagen / 1) Hemoglobin och myoglobin / 2) Insulin och glukagon / 3) Aktin och myosin
+vetc-0062 [Nordiska pristagare] Vilken norsk kemist delade Nobelpriset i kemi 1969 med britten Derek Barton? | 0) Lars Onsager / 1) Odd Hassel / 2) Kristian Birkeland / 3) Ivar Giæver
+vetc-0063 [Luftens kemi] Vilket ämnes bildning och nedbrytning i atmosfären forskade Crutzen, Molina och Rowland om? | 0) Koldioxid / 1) Metan / 2) Ozon / 3) Kvävedioxid
+vetc-0064 [Kolets former] Vad upptäckte Kroto, Curl och Smalley, vilket gav dem Nobelpriset i kemi 1996? | 0) Fullerener / 1) Grafen / 2) Syntetiska diamanter / 3) Kolnanorör
+vetc-0065 [Snabbare än blixten] Med vilken teknik studerade Ahmed Zewail kemiska reaktioner, vilket gav honom Nobelpriset i kemi 1999? | 0) Kryoelektronmikroskopi / 1) Masspektrometri / 2) Röntgenkristallografi / 3) Femtosekundspektroskopi
+vetc-0066 [Lysande proteiner] Från vilket djur kommer det fluorescerande protein som Osamu Shimomura belönades för med Nobelpriset 2008? | 0) Eldfluga / 1) Korall / 2) Bläckfisk / 3) Manet
+vetc-0067 [Kemipriset] Vad upptäckte israelen Dan Shechtman, vilket gav honom Nobelpriset i kemi 2011? | 0) Supraledare / 1) Kvasikristaller / 2) Kvantprickar / 3) Fullerener
+vetc-0068 [Små ljuskällor] För upptäckt och syntes av vad fick Bawendi, Brus och Ekimov Nobelpriset i kemi 2023? | 0) Kolnanorör / 1) Metallorganiska ramverk / 2) Kvantprickar / 3) Kvasikristaller
+vetc-0069 [Svensk kemi] Vilken svensk kemist upptäckte grundämnet tantal år 1802? | 0) Jöns Jacob Berzelius / 1) Anders Gustaf Ekeberg / 2) Carl Gustaf Mosander / 3) Johan Gottlieb Gahn
+vetc-0070 [Nobels kemipris] Vad belönades Yaghi, Kitagawa och Robson för med Nobelpriset i kemi 2025? | 0) Kvantprickar / 1) Molekylära maskiner / 2) Metallorganiska ramverk / 3) Klickkemi
+vetc-0071 [Svenska pristagare] För studier av vad fick svensken Tomas Lindahl Nobelpriset i kemi 2015? | 0) Proteinveckning / 1) DNA-reparation / 2) Gensaxen CRISPR / 3) Fotosyntesen
+vetc-0072 [Små maskiner] Vad designade och byggde Feringa, Stoddart och Sauvage enligt motiveringen till Nobelpriset i kemi 2016? | 0) Konstgjorda enzymer / 1) Syntetiska diamanter / 2) Kvantdatorer / 3) Molekylära maskiner
+vetc-0073 [I mikroskopet] Vilken mikroskopiteknik belönades Dubochet, Frank och Henderson för med Nobelpriset i kemi 2017? | 0) Ljusmikroskopi / 1) Kryoelektronmikroskopi / 2) Sveptunnelmikroskopi / 3) Röntgenmikroskopi
+vetc-0074 [Laddad forskning] Vilken typ av batteri tillskrivs nobelpristagaren John Goodenough upptäckten och utvecklingen av? | 0) Litiumjonbatteriet / 1) Alkaliska batteriet / 2) Blybatteriet / 3) Nickel-metallhydridbatteriet
+vetc-0075 [Nobelrekord] Hur gammal var John B. Goodenough när han fick Nobelpriset i kemi 2019? | 0) 97 år / 1) 101 år / 2) 92 år / 3) 87 år
+vetc-0076 [Nobels regler] Hur många personer får som mest dela på ett och samma Nobelpris? | 0) Tre / 1) Fem / 2) Fyra / 3) Två
+vetc-0077 [Enheternas namn] Vilken nationalitet hade fysikern Alessandro Volta, som gett namn åt enheten volt? | 0) Tysk / 1) Spansk / 2) Italiensk / 3) Fransk
+vetc-0078 [Enheternas namn] Vilken nationalitet hade fysikern Georg Simon Ohm? | 0) Dansk / 1) Italiensk / 2) Fransk / 3) Tysk
+vetc-0079 [Enheternas namn] Vad ses fransmannen André-Marie Ampère som en av upptäckarna av? | 0) Röntgenstrålningen / 1) Radioaktiviteten / 2) Elektromagnetismen / 3) Supraledningen
+vetc-0080 [Enheternas namn] Vilken nationalitet hade fysikern och filosofen Ernst Mach? | 0) Schweizisk / 1) Tysk / 2) Österrikisk / 3) Ungersk
+vetc-0081 [Vågor i luften] Vems teori om ljuset bekräftade Heinrich Hertz genom experiment år 1886? | 0) Isaac Newton / 1) Michael Faraday / 2) James Clerk Maxwell / 3) Albert Einstein
+vetc-0082 [Enheternas namn] Vilken nationalitet hade uppfinnaren James Watt? | 0) Engelsk / 1) Skotsk / 2) Irländsk / 3) Amerikansk
+vetc-0083 [Instrumentlådan] Vad mäter man med en teodolit? | 0) Temperatur / 1) Vattendjup / 2) Lufttryck / 3) Vinklar
+vetc-0084 [Kemins historia] Vilken fransk naturforskare har kallats ”den moderna kemins fader”? | 0) Joseph Louis Gay-Lussac / 1) Louis Pasteur / 2) Antoine Lavoisier / 3) Henri Becquerel
+vetc-0085 [Antikens tänkare] Vilka var de fyra klassiska grundelementen? | 0) Jord, luft, eld och vatten / 1) Ljus, mörker, eld och vatten / 2) Jord, luft, eld och trä / 3) Vatten, metall, trä och eld
+vetc-0086 [Kemins pionjärer] Vad kallades det tänkta ämne som man förr trodde fanns i allt brännbart och försvann vid förbränning? | 0) Flogiston / 1) Plasma / 2) Eter / 3) Kvintessens
+vetc-0087 [Lärda sällskap] Vilket år grundades det brittiska vetenskapliga sällskapet Royal Society? | 0) 1687 / 1) 1739 / 2) 1660 / 3) 1605
+vetc-0088 [Lärda sällskap] Vilken berömd naturforskare var en av de sex grundarna av Kungliga Vetenskapsakademien 1739? | 0) Anders Celsius / 1) Emanuel Swedenborg / 2) Carl von Linné / 3) Carl Wilhelm Scheele
+vetc-0089 [Forskarliv] Vilket yrke började Michael Faraday lära sig som fjortonåring? | 0) Smed / 1) Apotekare / 2) Urmakare / 3) Bokbindare
+vetc-0090 [Forskarliv] Vilken berömd kemist anställde den unge Michael Faraday som sekreterare efter en ögonskada? | 0) Henry Cavendish / 1) John Dalton / 2) Joseph Priestley / 3) Humphry Davy
+vetc-0091 [Blommornas kung] Efter vilka delar av växterna byggde Carl von Linné sitt sexualsystem? | 0) Blad och rötter / 1) Ståndare och pistiller / 2) Frön och frukter / 3) Stjälkar och knoppar
+vetc-0092 [Blommornas kung] I vilket land gav Carl von Linné ut den första upplagan av Systema Naturae? | 0) England / 1) Frankrike / 2) Nederländerna / 3) Sverige
+vetc-0093 [Evolutionens upptäckare] Vilken brittisk naturforskare skickade i juni 1858 en uppsats till Charles Darwin? | 0) Charles Lyell / 1) Joseph Hooker / 2) Thomas Huxley / 3) Alfred Russel Wallace
+vetc-0094 [Kalla fakta] Vilken temperaturskala har sin nollpunkt vid den absoluta nollpunkten? | 0) Kelvin / 1) Réaumur / 2) Celsius / 3) Fahrenheit
+vetc-0095 [Spektralanalys] Vilket grundämne upptäckte Bunsen och Kirchhoff med spektralanalys år 1860? | 0) Radium / 1) Neon / 2) Cesium / 3) Helium
+vetc-0096 [Mätinstrument] Vad påvisar man med ett elektroskop? | 0) Magnetfält / 1) Ljudvågor / 2) Elektriska laddningar / 3) Luftfuktighet
+vetc-0097 [Vad mäter den?] Vad mäter en galvanometer? | 0) Ljusstyrka / 1) Vätskors densitet / 2) Lufttryck / 3) Små elektriska strömmar
+vetc-0098 [Linser och ljus] Vilken nederländsk linstillverkare konstruerade ett teleskop år 1608? | 0) Antonie van Leeuwenhoek / 1) Hans Lippershey / 2) Christiaan Huygens / 3) Willebrord Snell
+vetc-0099 [Forskarliv] Vad hette Albert Einsteins första fru, som var hans studiekamrat? | 0) Elsa Löwenthal / 1) Mileva Marić / 2) Emmy Noether / 3) Lise Meitner
+vetc-0100 [Skämtsamt pris] Vad heter parodin på Nobelpriset som premierar rolig forskning? | 0) Darwinpriset / 1) Ig Nobelpriset / 2) Alternativa Nobelpriset / 3) Guldhallonet
+vetc-0101 [Kemins historia] Vilka två grundämnen upptäckte den engelske kemisten Humphry Davy? | 0) Litium och cesium / 1) Radium och polonium / 2) Helium och neon / 3) Natrium och kalium
+vetc-0102 [Medicinpriset] Vem fick det allra första Nobelpriset i fysiologi eller medicin år 1901? | 0) Ivan Pavlov / 1) Robert Koch / 2) Emil von Behring / 3) Ronald Ross
+vetc-0103 [Pris i fångenskap] Vad var Robert Bárány när han tilldelades Nobelpriset i fysiologi eller medicin 1914? | 0) Fältläkare i Frankrike / 1) Polarforskare på Grönland / 2) Skeppsläkare till sjöss / 3) Rysk krigsfånge
+vetc-0104 [Nordiska pristagare] Vilka små blodkärl forskade dansken August Krogh om, vilket gav honom Nobelpriset 1920? | 0) Kransartärerna / 1) Kapillärerna / 2) Aortan / 3) Halsvenerna
+vetc-0105 [Nobel i medicin] Vilket instrument uppfann Willem Einthoven, något som gav honom Nobelpriset 1924? | 0) Elektrokardiograf / 1) Stetoskop / 2) Blodtrycksmätare / 3) Röntgenapparat
+vetc-0106 [Smittans vägar] Genom vilka djur visade Charles Nicolle att fläcktyfus överförs till människan? | 0) Råttor / 1) Fästingar / 2) Klädlöss / 3) Myggor
+vetc-0107 [Ärftlighetens historia] För upptäckten av vad, och deras placering i cellen, fick Thomas Hunt Morgan Nobelpriset 1933? | 0) Enzymer / 1) Ribosomer / 2) Mitokondrier / 3) Gener
+vetc-0108 [Prisad medicin] Vilket vitamin stod i fokus för Albert Szent-Györgyis upptäckter, som gav honom Nobelpriset 1937? | 0) D-vitamin / 1) A-vitamin / 2) C-vitamin / 3) B12-vitamin
+vetc-0109 [Generös gåva] Till vilket land skänkte Albert Szent-Györgyi sina Nobelprispengar år 1940? | 0) Finland / 1) Norge / 2) Polen / 3) Ungern
+vetc-0110 [Läkemedlens historia] Vad hette det första sulfapreparatet, vars bakteriedödande verkan Gerhard Domagk upptäckte? | 0) Penicillin / 1) Salvarsan / 2) Prontosil / 3) Aspirin
+vetc-0111 [Läkekonstens pris] Vilket ämne upptäckte schweizaren Paul Hermann Müller kunde användas som insektsgift? | 0) Freon / 1) DDT / 2) PCB / 3) Arsenik
+vetc-0112 [Hjärtats väg] Inom vilken metod gjorde Werner Forssmann en pionjärinsats, som gav honom Nobelpriset 1956? | 0) Hjärttransplantation / 1) Bypassoperation / 2) Pacemakerbehandling / 3) Hjärtkateterisering
+vetc-0113 [Hoppande gener] Vad upptäckte Barbara McClintock, något som gav henne Nobelpriset 1983? | 0) Transposoner / 1) Telomerer / 2) Prioner / 3) Ribosomer
+vetc-0114 [Bilder inifrån] Vilken medicinsk utrustning ledde Lauterburs och Mansfields nobelprisbelönade upptäckter fram till? | 0) Gammakameran / 1) Ultraljudsapparaten / 2) Magnetkameran / 3) Datortomografen
+vetc-0115 [Medicinpriset] Vilken bakteries roll för magsår upptäckte Barry Marshall och Robin Warren? | 0) Escherichia coli / 1) Streptococcus / 2) Salmonella / 3) Helicobacter pylori
+vetc-0116 [Nobel i medicin] För arbetet med vilken metod fick britten Robert Edwards Nobelpriset i fysiologi eller medicin 2010? | 0) Organtransplantation / 1) Provrörsbefruktning / 2) Genterapi / 3) Kloning av däggdjur
+vetc-0117 [Cellernas städning] För upptäckter om vilken process fick japanen Yoshinori Ohsumi Nobelpriset 2016? | 0) Autofagi / 1) Mitos / 2) Fagocytos / 3) Apoptos
+vetc-0118 [Virusjakt] Vilket virus upptäckte Luc Montagnier och Françoise Barré-Sinoussi? | 0) Ebolaviruset / 1) Hepatit C-viruset / 2) HIV / 3) Zikaviruset
+vetc-0119 [Svenska pristagare] Vilka ämnen gällde upptäckterna som gav två svenskar och britten John Vane Nobelpriset i medicin 1982? | 0) Interferoner / 1) Steroider / 2) Endorfiner / 3) Prostaglandiner
+vetc-0120 [Virusjakt] Vad visade Peyton Rous att vissa virus kan orsaka? | 0) Alzheimers sjukdom / 1) Multipel skleros / 2) Cancer / 3) Diabetes
+vetc-0121 [Prisad medicin] Vilka små molekyler upptäckte Victor Ambros och Gary Ruvkun, vilket gav Nobelpriset 2024? | 0) Antikroppar / 1) Prioner / 2) Mikro-RNA / 3) Plasmider
+vetc-0122 [Virusjakt] Vilket virus forskade Harvey Alter om, något som gav honom Nobelpriset 2020? | 0) Hepatit A-viruset / 1) Ebolaviruset / 2) Hepatit C-viruset / 3) Zikaviruset
+vetc-0123 [Läkekonstens pris] För upptäckter rörande vad fick Sakaguchi, Brunkow och Ramsdell Nobelpriset i medicin 2025? | 0) Mikro-RNA / 1) Autofagi / 2) Perifer immuntolerans / 3) Dygnsrytmen
+vetc-0124 [Vetenskap mot kyrkan] Vilken bok gav Galileo Galilei ut år 1632? | 0) Dialog om de två världssystemen / 1) Om himlakropparnas kretslopp / 2) Naturfilosofins matematiska principer / 3) Stjärnbudbäraren
+vetc-0125 [Bevingade ord] Vem myntade uttrycket ”survival of the fittest”? | 0) Thomas Huxley / 1) Charles Darwin / 2) Herbert Spencer / 3) Francis Galton
+vetc-0126 [Newtons år] Vid vilket college i Cambridge började Isaac Newton studera år 1661? | 0) St John's College / 1) King's College / 2) Trinity College / 3) Christ's College
+vetc-0127 [Einsteins år] Vilket lands president erbjöds Albert Einstein att bli år 1952? | 0) Schweiz / 1) USA / 2) Tyskland / 3) Israel
+vetc-0128 [Livets molekyler] Vilken schweizisk forskare var 1869 den förste som isolerade nukleinsyra? | 0) Albrecht Kossel / 1) Gregor Mendel / 2) Louis Pasteur / 3) Friedrich Miescher
+vetc-0129 [Dansande korn] Vad såg Robert Brown röra sig kaotiskt i vatten 1827, i det som kallas brownsk rörelse? | 0) Sotpartiklar / 1) Pollen / 2) Bakterier / 3) Sandkorn
+vetc-0130 [Atombomben] Vad var kodnamnet på historiens första kärnvapenprov, den 16 juli 1945? | 0) Fat Man / 1) Ivy Mike / 2) Trinity / 3) Little Boy
+vetc-0131 [Ärftlighetens historia] Vilket centralt begrepp inom ärftlighetsläran infördes av dansken Wilhelm Johannsen? | 0) Mutation / 1) Gen / 2) Kromosom / 3) DNA
+vetc-0132 [Magnetiska fakta] Vad heter William Gilberts skrift från år 1600 som grundlade läran om jordmagnetismen? | 0) Principia / 1) Micrographia / 2) De Magnete / 3) Sidereus Nuncius
+vetc-0133 [I bokhyllan] Vilken bok gav evolutionsbiologen Richard Dawkins ut år 1976? | 0) Tyst vår / 1) Kort historia om tiden / 2) Den själviska genen / 3) Den blinde urmakaren
+vetc-0134 [Forskarliv] Inom vilket ämne tog Amedeo Avogadro först en doktorsexamen, innan han gick över till fysiken? | 0) Filosofi / 1) Juridik / 2) Medicin / 3) Teologi
+vetc-0135 [Enheter med namn] Vilken storhet mäts i SI-enheten henry? | 0) Resistans / 1) Kapacitans / 2) Frekvens / 3) Induktans
+vetc-0136 [Enheter med namn] Vilken storhet mäts i SI-enheten weber, uppkallad efter fysikern Wilhelm Weber? | 0) Elektrisk laddning / 1) Magnetiskt flöde / 2) Ljusflöde / 3) Ljudintensitet
+vetc-0137 [Enheter med namn] Vilken SI-enhet för konduktans är uppkallad efter en tysk industrialist? | 0) Weber / 1) Siemens / 2) Tesla / 3) Henry
+vetc-0138 [Strålande enheter] Vad mäts i SI-enheten gray? | 0) Magnetiskt flöde / 1) Absorberad dos / 2) Ljusstyrka / 3) Ljudnivå
+vetc-0139 [Enheter med namn] Vilket alternativt namn på atommassenheten används ofta för att ange proteiners massa? | 0) Dalton / 1) Svedberg / 2) Mol / 3) Avogadro
+vetc-0140 [Kalla fakta] Vilken temperaturskala utgår från absoluta nollpunkten men använder fahrenheitgrader? | 0) Kelvin / 1) Rømer / 2) Réaumur / 3) Rankine
+vetc-0141 [Instrumentlådan] Vad anger en dosimeter? | 0) Ljudnivå / 1) Blodsockerhalt / 2) Stråldos / 3) Alkoholhalt
+vetc-0142 [Mätinstrument] Vad mäter en strålningspyrometer för att bestämma temperaturen hos ett hett föremål? | 0) Ljudvågor / 1) Elektrisk laddning / 2) Värmestrålning / 3) Magnetfält
+vetc-0143 [Vad mäter den?] Vad bestämmer man med en fotometer? | 0) Vindstyrka / 1) Lufttryck / 2) Ljudnivå / 3) Ljusintensitet
+vetc-0144 [I laboratoriet] Vad kallas den eldfasta behållare som används inom kemi och metallhantering? | 0) Degel / 1) Byrett / 2) Mortel / 3) Kolv
+vetc-0145 [Labbutrustning] Vad kallas den kraftiga skål där man stöter sönder till exempel kryddor eller medikamenter? | 0) Degel / 1) Petriskål / 2) Mortel / 3) Durkslag
+vetc-0146 [I laboratoriet] Vilken maskin separerar material med hjälp av en mycket snabb roterande rörelse? | 0) Autoklav / 1) Kompressor / 2) Destillationsapparat / 3) Centrifug
+vetc-0147 [Kemins pionjärer] Vad kallas den äldre protovetenskap som den moderna kemin växte fram ur? | 0) Numerologi / 1) Astrologi / 2) Alkemi / 3) Frenologi
+vetc-0148 [Instrumentlådan] Vad mäter en hydrometer, även kallad areometer? | 0) Luftens fuktighet / 1) Regnmängd / 2) Vätskors densitet / 3) Vattnets djup
+vetc-0149 [Mätinstrument] Vad visar ett oscilloskop? | 0) Hur en elektrisk spänning varierar över tiden / 1) Hur radioaktiviteten avtar / 2) Hur ett ämnes densitet ändras / 3) Hur luftfuktigheten varierar över dygnet
+vetc-0150 [Nobels arv] Vad får varje Nobelpristagare, förutom ett diplom och en summa pengar? | 0) En bronsbyst av Nobel / 1) En silverplakett / 2) En guldmedalj / 3) En kristallskulptur
+vetc-0151 [Alfred Nobel] Under vilken månad tillkännages årets Nobelpristagare? | 0) Juni / 1) Mars / 2) December / 3) Oktober
+vetc-0152 [Svensk kemi] Vilken svensk kemist har fått epitetet ”den svenska kemins fader”? | 0) Jöns Jacob Berzelius / 1) Torbern Bergman / 2) Carl Wilhelm Scheele / 3) Svante Arrhenius
+vetc-0153 [Nordiska pristagare] För utvecklingen av vad fick dansken Morten Meldal Nobelpriset i kemi 2022? | 0) DNA-reparation / 1) Molekylära maskiner / 2) Kvantprickar / 3) Klickkemi
+vetc-0154 [Livets gåta] Vad kallas föreställningen att liv kan uppstå spontant, som Louis Pasteur gjorde slut på? | 0) Uralstring / 1) Kreationism / 2) Geocentrism / 3) Flogiston
+vetc-0155 [Strålande fynd] Vilka salter undersöktes när radioaktiviteten av en slump upptäcktes år 1896? | 0) Koksalt / 1) Silversalter / 2) Uransalter / 3) Kalisalter
+vetc-0156 [Kvantvärlden] Vilket år lade Max Planck grunden för sin strålningslag, vid ett datum som kallats den moderna fysikens födelsedag? | 0) 1911 / 1) 1905 / 2) 1895 / 3) 1900
+vetc-0157 [Atombomben] Vilken general tog 1942 över som militär ledare för Manhattanprojektet? | 0) Douglas MacArthur / 1) Dwight D. Eisenhower / 2) George Patton / 3) Leslie Groves
+vetc-0158 [Ärftlighetens historia] I vilken stad låg klostret där Gregor Mendel levde och gjorde sina försök? | 0) Prag / 1) Brno / 2) Wien / 3) Kraków
+vetc-0159 [Osynligt ljus] Vilken strålning upptäckte Johann Wilhelm Ritter, som han kallade ”kemiska strålar”? | 0) Infraröd strålning / 1) Röntgenstrålning / 2) Gammastrålning / 3) Ultraviolett strålning
+vetc-0160 [Kemins historia] Vilken gas upptäckte skotten Joseph Black år 1755 och kallade ”fixerad luft”? | 0) Koldioxid / 1) Väte / 2) Kväve / 3) Syre
+vetc-0161 [Evolutionens upptäckare] Vilken idé förknippas med lamarckismen, uppkallad efter fransmannen Lamarck? | 0) Att arter aldrig förändras / 1) Att alla arter skapats samtidigt / 2) Att liv kan uppstå spontant / 3) Att förvärvade egenskaper hos en organism ärvs
+vetc-0162 [Virusjakt] Vilket virus räknas som det första som upptäcktes? | 0) Rabiesviruset / 1) Smittkoppsviruset / 2) Influensaviruset / 3) Tobaksmosaikvirus
+vetc-0163 [Atombomben] Till vilken amerikansk president skickades Einstein–Szilárd-brevet om kärnvapen år 1939? | 0) Franklin D. Roosevelt / 1) Dwight D. Eisenhower / 2) Herbert Hoover / 3) Harry S. Truman
+vetc-0164 [Strålningsmätare] Vem utvecklade geigermätaren tillsammans med Hans Geiger? | 0) Wilhelm Wien / 1) Walther Müller / 2) Max Born / 3) Otto Hahn
+vetc-0165 [Skärmens ursprung] Vad konstruerade Ferdinand Braun 1897, i tyskspråkiga länder kallat ”Braunska rör”? | 0) Röntgenrör / 1) Lysrör / 2) Elektronrör för radio / 3) Katodstrålerör
+vetc-0166 [Livets gåta] Förhållanden från vilken tid försökte Stanley Miller och Harold Urey återskapa i sitt berömda experiment? | 0) Den senaste istiden / 1) Universums första sekunder / 2) Jordens tidiga historia / 3) Dinosauriernas utdöende
+vetc-0167 [Vätebomben] Vilken ungerskfödd fysiker är i USA känd som ”vätebombens fader”? | 0) Robert Oppenheimer / 1) Edward Teller / 2) Leó Szilárd / 3) Enrico Fermi
+vetc-0168 [Forskarnas ursprung] Vilken nationalitet hade kemisten Dmitrij Mendelejev? | 0) Tysk / 1) Polsk / 2) Ukrainsk / 3) Rysk
+vetc-0169 [Forskarnas ursprung] Vilken nationalitet hade mikrobiologen Louis Pasteur? | 0) Belgisk / 1) Schweizisk / 2) Tysk / 3) Fransk
+vetc-0170 [Forskarnas ursprung] Vilken nationalitet hade 1600-talsforskaren Christiaan Huygens? | 0) Nederländsk / 1) Belgisk / 2) Fransk / 3) Dansk
+vetc-0171 [Forskarnas ursprung] Från vilken del av Storbritannien kom bakteriologen Alexander Fleming? | 0) Wales / 1) Skottland / 2) Cornwall / 3) Nordirland
+vetc-0172 [Klimatets fysik] Modeller av vad belönades Syukuro Manabe och Klaus Hasselmann för med Nobelpriset i fysik 2021? | 0) Jordens klimat / 1) Solens inre / 2) Havens tidvatten / 3) Jordens inre kärna
+vetc-0173 [Fysikens pristagare] Vilken elektronisk komponent ledde till Nobelpriset i fysik 1956? | 0) Transistorn / 1) Elektronröret / 2) Lasern / 3) Integrerade kretsen
+vetc-0174 [Medicinpriset] Vilket organ forskade schweizaren Theodor Kocher om, vilket gav honom Nobelpriset 1909? | 0) Bukspottkörteln / 1) Hypofysen / 2) Sköldkörteln / 3) Binjurarna
+vetc-0175 [Nobel i medicin] Vilket hormon isolerades i det arbete som gav Kendall, Hench och Reichstein Nobelpriset 1950? | 0) Tyroxin / 1) Insulin / 2) Adrenalin / 3) Kortison
+vetc-0176 [Vaccinets historia] Mot vilken sjukdom tog Max Theiler fram ett vaccin, vilket gav honom Nobelpriset 1951? | 0) Smittkoppor / 1) Polio / 2) Gula febern / 3) Mässling
+vetc-0177 [Virusjakt] Vilket virus upptäckte tysken Harald zur Hausen, något som gav honom Nobelpriset 2008? | 0) Hepatit B-virus / 1) HPV / 2) Epstein–Barr-virus / 3) Herpesvirus
+vetc-0178 [Nobels regler] Vad hade Ralph Steinman, utan att Nobelkommittén visste om det, gjort tre dagar innan han tilldelades priset 2011? | 0) Tackat nej till priset / 1) Bytt medborgarskap / 2) Gått i pension / 3) Avlidit
+vetc-0179 [Blommornas kung] I vilken stad dog Carl von Linné år 1778? | 0) Uppsala / 1) Växjö / 2) Lund / 3) Stockholm
+vetc-0180 [Grundämnen med namn] Vilket grundämne har fått sitt namn efter Marie Curie? | 0) Francium / 1) Radium / 2) Curium / 3) Polonium
+vetc-0181 [Elektricitetens pionjärer] Vilken upptäckt inom elektriciteten tillskrivs Benjamin Franklin? | 0) Elektromagnetisk induktion / 1) Negativ och positiv laddning / 2) Elektronen / 3) Supraledning
+vetc-0182 [Ljusets gåtor] Vad upptäckte optikern Joseph von Fraunhofer i solljusets spektrum? | 0) Infraröd strålning / 1) Ultraviolett strålning / 2) Mörka linjer / 3) Polariserat ljus
+vetc-0183 [Atomernas värld] Vilken egenskap hos grundämnena visade Henry Moseley att deras röntgenspektra hänger ihop med? | 0) Densitet / 1) Atommassa / 2) Atomnummer / 3) Smältpunkt
+vetc-0184 [Forskning på höjden] Vad använde Joseph Louis Gay-Lussac år 1804 för att forska på hög höjd? | 0) En ballong / 1) Ett berg / 2) En drake / 3) Ett kyrktorn
+vetc-0185 [Svensk kemi] I vilken stad drev kemisten Carl Wilhelm Scheele apotek? | 0) Falun / 1) Lund / 2) Köping / 3) Stralsund
+vetc-0186 [Antikens tänkare] Vem räknas jämte Aristoteles som grundläggare av läran om växterna? | 0) Euklides / 1) Theofrastos / 2) Platon / 3) Hippokrates
+vetc-0187 [Vad mäter den?] Vilket mekaniskt räkneredskap var vanligt innan miniräknare fanns? | 0) Räknesticka / 1) Gradskiva / 2) Planimeter / 3) Passare
+vetc-0188 [Labbutrustning] Vad kallas laboratorieverktyget för att mäta upp och överföra en bestämd volym vätska? | 0) Mortel / 1) Pipett / 2) Spatel / 3) Tratt
+vetc-0189 [I laboratoriet] Vad kallas det smala, graderade glasröret med en kran i nedre delen? | 0) Byrett / 1) Kapillärrör / 2) Provrör / 3) Pipett
+vetc-0190 [Labbutrustning] Vad kallas den trycksatta apparat som används för sterilisering i laboratorier och sjukvård? | 0) Autoklav / 1) Inkubator / 2) Exsickator / 3) Kalorimeter
+vetc-0191 [Livets gåta] Vilken teori om cellernas ursprung är biologen Lynn Margulis känd för? | 0) Cellteorin / 1) Panspermiteorin / 2) Uralstringsteorin / 3) Endosymbiontteorin
+vetc-0192 [Insekternas forskare] Vilka djur ägnade sig biologen Edward O. Wilson särskilt åt att forska om? | 0) Skalbaggar / 1) Fjärilar / 2) Bin / 3) Myror
+vetc-0193 [Evolutionens försvarare] Vilken brittisk biolog kallade sig ”Darwins bulldogg” när han försvarade evolutionsteorin? | 0) Charles Lyell / 1) Joseph Hooker / 2) Thomas Henry Huxley / 3) Richard Owen
+vetc-0194 [Den vetenskapliga metoden] Vilken arbetsmetod krävde 1600-talsfilosofen Francis Bacon att vetenskapen skulle använda? | 0) Intuition / 1) Induktion / 2) Deduktion / 3) Uppenbarelse
+vetc-0195 [Utdöda djur] Vilken teori använde Georges Cuvier för att förklara att djurarter hade gått under? | 0) Kontinentaldrift / 1) Evolutionsteori / 2) Katastrofteori / 3) Uralstring
+vetc-0196 [Kvinnor i vetenskapen] Vem blev den första kvinnan att få Nobelpriset i fysiologi eller medicin? | 0) Rosalyn Yalow / 1) Marie Curie / 2) Barbara McClintock / 3) Gerty Cori
+vetc-0197 [Svensk fysik] Vilken svensk fysiker vidareutvecklade 1926 idén om en femte dimension? | 0) Manne Siegbahn / 1) Janne Rydberg / 2) Hannes Alfvén / 3) Oskar Klein
+vetc-0198 [Linnés lärjungar] Vilken svensk biolog kallas iktyologins, fiskforskningens, fader? | 0) Peter Artedi / 1) Daniel Solander / 2) Carl Peter Thunberg / 3) Pehr Kalm
+vetc-0199 [Linnés lärjungar] Till vilken världsdel gick Pehr Kalms längsta resa, som påbörjades 1747? | 0) Asien / 1) Afrika / 2) Australien / 3) Amerika
+vetc-0200 [Kvantvärlden] Vad kallas de tolkningar av kvantmekaniken som växte fram kring Niels Bohrs institut på 1920-talet? | 0) Mångavärldstolkningen / 1) Pilotvågstolkningen / 2) Köpenhamnstolkningen / 3) Göttingentolkningen
+vetc-0201 [Spektralanalys] Vilket ljusfenomens spektrum var Anders Ångström 1867 först med att undersöka? | 0) Regnbågen / 1) Mareld / 2) Norrskenet / 3) Zodiakalljuset
+vetc-0202 [Kristallklart] För upptäckten av vad fick Max von Laue Nobelpriset i fysik för 1914? | 0) Radioaktivitet i uran / 1) Piezoelektricitet i kvarts / 2) Röntgendiffraktion i kristaller / 3) Supraledning i metaller
+vetc-0203 [Döpt efter] Vilket grundämne framställde Edwin McMillan år 1940? | 0) Neptunium / 1) Uran / 2) Radium / 3) Polonium
+vetc-0204 [Fredspriset] Vilken organisation utser mottagarna av Nobels fredspris? | 0) Kungliga Vetenskapsakademien / 1) Norska Nobelkommittén / 2) Karolinska institutet / 3) Svenska Akademien
+vetc-0205 [I laboratoriet] Vad kallas det ventilerade skåp där man hanterar farliga kemikalier i ett laboratorium? | 0) Inkubator / 1) Dragskåp / 2) Kylskåp / 3) Exsickator
+vetc-0206 [Stockholm i december] I vilken byggnad delades de allra första Nobelprisen ut år 1901? | 0) Kungliga Musikaliska Akademien / 1) Stockholms stadshus / 2) Kungliga Operan / 3) Konserthuset
+vetc-0207 [Nobels arv] Vilken organisation förvaltar den förmögenhet som finansierar Nobelpriset? | 0) Svenska Akademien / 1) Kungliga Vetenskapsakademien / 2) Riksbanken / 3) Nobelstiftelsen
+vetc-0208 [Kvinnor i vetenskapen] Vem blev 1748 som första kvinna invald i Kungliga Vetenskapsakademien? | 0) Eva Ekeblad / 1) Hedvig Charlotta Nordenflycht / 2) Fredrika Bremer / 3) Sofia Kovalevskaja
+vetc-0209 [Fysiker på planen] Vilken position spelade Niels Bohr i fotbollslaget Akademisk Boldklub? | 0) Anfallare / 1) Back / 2) Mittfältare / 3) Målvakt
+vetc-0210 [Nordiska forskare] Vilket danskt lärosäte var H.C. Ørsted med och grundade och ledde som förste direktör 1829–1851? | 0) Niels Bohr-institutet / 1) Aarhus universitet / 2) Köpenhamns universitet / 3) Polyteknisk Læreanstalt
+vetc-0211 [Brittiska fysiker] Vid vilket universitet var Lord Kelvin professor från 1846 till 1899? | 0) Edinburgh / 1) Cambridge / 2) Glasgow / 3) Oxford
+vetc-0212 [Kemins pionjärer] Under vilket latiniserat namn är 700-talskemisten Jabir ibn Hayyan känd i Europa? | 0) Avicenna / 1) Averroes / 2) Rhazes / 3) Geber
+vetc-0213 [Atombomben] Vem ledde det sovjetiska atombombsprojektet? | 0) Pjotr Kapitsa / 1) Igor Kurtjatov / 2) Andrej Sacharov / 3) Lev Landau
+vetc-0214 [Atombomben] Vilken fysiker från Los Alamos läckte information om atombomben till Sovjetunionen? | 0) Leó Szilárd / 1) Niels Bohr / 2) Edward Teller / 3) Klaus Fuchs
+vetc-0215 [Djurens beteende] Med vilka två forskare delade Niko Tinbergen Nobelpriset i fysiologi eller medicin 1973? | 0) Konrad Lorenz och Karl von Frisch / 1) Ivan Pavlov och B.F. Skinner / 2) Ernst Mayr och Julian Huxley / 3) Jane Goodall och Dian Fossey
+vetc-0216 [Prisad medicin] Vad upptäckte Hermann Joseph Muller att röntgenstrålning framkallar, vilket gav honom Nobelpriset 1946? | 0) Kärnklyvning / 1) Fosforescens / 2) Mutationer / 3) Supraledning
+vetc-0217 [Utan Nobelpris] Vilka två uppfinnare nämndes 1915 som tänkbara mottagare av Nobelpriset i fysik men fick det aldrig? | 0) Bell och Marconi / 1) Wright och Ford / 2) Edison och Tesla / 3) Westinghouse och Siemens
+vetc-0218 [DNA:s historia] Vilken kollega till Rosalind Franklin fortsatte hennes arbete och fick Nobelpriset i kemi 1982? | 0) Aaron Klug / 1) Francis Crick / 2) Maurice Wilkins / 3) Linus Pauling
+vetc-0219 [Läkekonstens pris] Infektioner orsakade av vad gällde den nya terapi som gav Campbell och Ōmura Nobelpriset 2015? | 0) Parasitmaskar / 1) Svampar / 2) Virus / 3) Bakterier
+vetc-0220 [Alfred Nobel] Vid vilken domstol lagfördes Alfred Nobels testamente? | 0) Svea hovrätt / 1) Stockholms rådhusrätt / 2) Uppsala domkapitel / 3) Karlskoga häradsrätt
+vetc-0221 [Nobels arv] Hur många uppfinningar stod Alfred Nobel för under sin livstid? | 0) 1 055 / 1) 55 / 2) 355 / 3) 155
+vetc-0222 [Kärnklyvningen] Till vilken stad kom Lise Meitner i september 1938 för att arbeta vid Nobelinstitutet för fysik? | 0) Stockholm / 1) Göteborg / 2) Uppsala / 3) Köpenhamn
+vetc-0223 [Nordiska pristagare] Vilken norskfödd kemist fick Nobelpriset i kemi 1968? | 0) Odd Hassel / 1) Ivar Giæver / 2) Kristian Birkeland / 3) Lars Onsager
+vetc-0224 [Svenska pristagare] Vad studerade Hans von Euler-Chelpin, enligt motiveringen till hans Nobelpris i kemi 1929? | 0) Jäsning av socker / 1) Rostbildning hos järn / 2) Fotosyntes i växter / 3) Radioaktivt sönderfall
+vetc-0225 [Nobels historia] Under vilka år delades inget Nobelpris ut i någon kategori? | 0) 1914–18 / 1) 1940–42 / 2) 1944–45 / 3) 1918–20
+vetc-0226 [Nobels historia] Vilken stat förbjöd 1938 och 1939 tre pristagare, bland dem Gerhard Domagk, att ta emot sina Nobelpris? | 0) Sovjetunionen / 1) Nazityskland / 2) Fascistiska Italien / 3) Francos Spanien
+vetc-0227 [Vetenskapens tidskrifter] Vilken brittisk vetenskaplig veckotidskrift började ges ut 1869? | 0) New Scientist / 1) Nature / 2) The Lancet / 3) Science
+vetc-0228 [Vetenskapens tidskrifter] Vilken amerikansk tidskrift har getts ut av American Association for the Advancement of Science sedan 1880? | 0) Science / 1) Scientific American / 2) Nature / 3) National Geographic
+vetc-0229 [Berömda laboratorier] Vid vilket universitet finns fysikinstitutionen Cavendishlaboratoriet? | 0) Cambridge / 1) Edinburgh / 2) Oxford / 3) London
+vetc-0230 [Svensk vetenskap] Vilken stiftelse är läkaren och folkbildaren Hans Rosling känd för att ha arbetat med? | 0) Greenpeace / 1) Amnesty International / 2) Gapminder / 3) Wikimedia
+vetc-0231 [Grundämnen med namn] Vilket grundämne med atomnummer 95 fick sitt namn efter Amerika? | 0) Berkelium / 1) Lutetium / 2) Californium / 3) Americium
+vetc-0232 [Döpt efter] Vilket grundämne är uppkallat efter Dmitrij Mendelejev? | 0) Mendelevium / 1) Einsteinium / 2) Fermium / 3) Nobelium
+vetc-0233 [Strålande fynd] Vilket år upptäcktes röntgenstrålningen? | 0) 1895 / 1) 1876 / 2) 1912 / 3) 1905
+vetc-0234 [DNA:s historia] Vilket år beskrevs DNA-molekylens dubbelspiral för första gången? | 0) 1938 / 1) 1971 / 2) 1962 / 3) 1953
+vetc-0235 [Atombomben] Vilket år skapades den första kontrollerade kedjereaktionen i reaktorn Chicago Pile-1? | 0) 1938 / 1) 1942 / 2) 1945 / 3) 1951
+vetc-0236 [Medicinpriset] Vilket år fick Ivan Pavlov Nobelpriset i fysiologi eller medicin? | 0) 1955 / 1) 1936 / 2) 1921 / 3) 1904
+vetc-0237 [Sista vilan] I vilken kyrka begravdes Charles Darwin, nära Isaac Newton? | 0) Canterbury Cathedral / 1) Westminster Abbey / 2) St Paul's Cathedral / 3) Southwark Cathedral
+vetc-0238 [Sista vilan] På vilken begravningsplats i Stockholm vilar Alfred Nobel? | 0) Skogskyrkogården / 1) Galärvarvskyrkogården / 2) Norra begravningsplatsen / 3) Adolf Fredriks kyrkogård
+vetc-0239 [Uppkallat efter] Vilket grundämne är uppkallat efter fysikern Ernest Rutherford? | 0) Rutherfordium / 1) Lawrencium / 2) Bohrium / 3) Seaborgium
+vetc-0240 [Svenska pristagare] Vilken svensk biokemist fick Nobelpriset i fysiologi eller medicin 1955? | 0) Hugo Theorell / 1) Ulf von Euler / 2) Ragnar Granit / 3) Sune Bergström
+vetc-0241 [Uppkallat efter] Vilket grundämne är uppkallat efter Niels Bohr? | 0) Hafnium / 1) Meitnerium / 2) Bohrium / 3) Nobelium
+vetc-0242 [Einsteins år] Till vilken amerikansk stad flyttade Albert Einstein när Hitler kom till makten 1933? | 0) Boston / 1) Chicago / 2) Pasadena / 3) Princeton
+vetc-0243 [Bevingade ord] Vilken teori syftade Einstein på med sitt kända citat ”Gud kastar inte tärning”? | 0) Evolutionsteorin / 1) Big Bang-teorin / 2) Kvantmekaniken / 3) Kontinentaldriften
+vetc-0244 [Kemins historia] Vilken gas studerade Humphry Davy som laboratorieassistent i Bristol? | 0) Klorgas / 1) Lustgas / 2) Vätgas / 3) Senapsgas
+vetc-0245 [Folkbildning] Vilken föreläsningstradition vid Royal Institution grundade Michael Faraday år 1825? | 0) Giffordföreläsningarna / 1) Bakerföreläsningarna / 2) Reithföreläsningarna / 3) Julföreläsningarna
+vetc-0246 [Kalla fakta] Inom vilket område fick Pjotr Kapitsa halva Nobelpriset i fysik 1978? | 0) Kärnfysik / 1) Plasmafysik / 2) Lågtemperaturfysik / 3) Astrofysik
+vetc-0247 [Virusjakt] Vilket virus forskade Baruch Blumberg om, något som gav honom Nobelpriset 1976? | 0) Mässlingsviruset / 1) Poliovirus / 2) Rabiesviruset / 3) Hepatit B-viruset
+vetc-0248 [Ordets ursprung] Vilken tysk biolog skapade 1866 ordet för läran om organismernas samspel med sin miljö? | 0) Gregor Mendel / 1) Ernst Haeckel / 2) Matthias Schleiden / 3) Alexander von Humboldt
+vetc-0249 [Labbutrustning] Vad kallas kolven med plan botten, smal hals och en nivåmarkering som används för att mäta upp exakta volymer? | 0) Rundkolv / 1) Erlenmeyerkolv / 2) Mätkolv / 3) Destillationskolv
+vetc-0250 [Kalla fakta] För teorin om vad fick sovjetiske Lev Landau Nobelpriset i fysik 1962? | 0) Suprafluiditet / 1) Kvantelektrodynamik / 2) Kärnfusion / 3) Supraledning

@@ -4,6 +4,9 @@ spob-0321 [Alpina legender] I vilken gren tog Pernilla Wiberg OS-guld i Albertvi
 spob-1022 [Alpina legender] I vilket land ligger Kitzbühel, känt för störtloppet Hahnenkamm? → Österrike
 spob-1023 [Alpina legender] Vilken av de klassiska alpina grenarna har högst fart? → Störtlopp
 spob-1032 [Alpina legender] Vilken svensk vann OS-guld i slalom 2018? → Frida Hansdotter
+* spoc-0064 [Alpina rekord] Vad blev Anja Pärson först i historien med i alpin skidåkning? → VM-guld i alla fem discipliner
+* spoc-0065 [Alpina rekord] I vilken gren tog Pernilla Wiberg OS-guld vid vinter-OS 1994? → Kombination
+* spoc-0218 [Alpina rekord] Vilken svensk alpin åkare vann totala världscupen både 2004 och 2005? → Anja Pärson
 spo-0018 [Amerikansk fotboll] Hur många poäng ger ett field goal i amerikansk fotboll? → Tre
 spo-0078 [Amerikansk fotboll] Vilka två universitet möttes i den första matchen i amerikansk fotboll 1869? → Princeton och Rutgers
 spo-0079 [Amerikansk fotboll] Vilket lag vann den allra första Super Bowl? → Green Bay Packers
@@ -18,11 +21,30 @@ var-0205 [Amerikansk sport] Super Bowl är finalmatchen i vilken liga? → NFL
 spo-0019 [Antikens OS] Vilken romersk kejsare förbjöd de antika olympiska spelen år 394? → Theodosius I
 spo-0020 [Antikens OS] Vilken var den enda grenen vid de tidigaste antika olympiska spelen? → Löpning
 spo-0143 [Antikens OS] I vilket land låg Olympia, platsen för antikens olympiska spel? → Grekland
+* spod-0007 [Antikens Rom] Hur många varv kördes i en kapplöpning på Circus Maximus i Rom? → Sju
+* spod-0008 [Antikens Rom] Vilka två supporterfraktioner dominerade kapplöpningarna i Konstantinopel på 500-talet? → De blå och de gröna
+* spod-0009 [Antikens Rom] Vilken typ av gladiator kämpade med nät, treudd och dolk? → Retiarius
+* spod-0001 [Antikens arenor] Vilken antik tävlingsgren var en blandning av brottning och boxning? → Pankration
+* spod-0006 [Antikens arenor] Ungefär hur lång var löpgrenen stadion vid antikens olympiska spel? → 190 meter
+* spod-0002 [Antikens spel] Till vilken guds ära hölls de pythiska spelen vid Delfi? → Apollon
+* spod-0003 [Antikens spel] Nära vilken stad hölls de isthmiska spelen i antikens Grekland? → Korinth
+* spod-0004 [Antikens spel] Vilken av dessa grenar ingick i antikens femkamp? → Brottning
+* spod-0005 [Antikens spel] Hur tävlade idrottarna i de flesta grenarna vid antikens grekiska spel? → Utan kläder
+* spod-0197 [Arenakoll] Vilket stort fotbollslag har Allianz Arena som hemmaplan? → Bayern München
+* spod-0201 [Arenakoll] Vilket godis har fått ge smeknamn åt Boca Juniors arena La Bombonera? → Choklad
+* spod-0205 [Arenakoll] Ovanpå vad är arenan Madison Square Garden byggd? → En järnvägsstation
+* spod-0209 [Arenakoll] I vilken stad ligger den stora arenan Luzjniki, tidigare kallad Lenin-stadion? → Moskva
+* spod-0213 [Arenakoll] Vad betyder namnet på Paris Saint-Germains arena Parc des Princes? → Prinsarnas park
 spoa-0055 [Arenor] Vilken klubb har Camp Nou, byggd 1957, som hemmaarena? → FC Barcelona
 spoa-0056 [Arenor] Efter vilken italiensk storspelare är San Siro i Milano officiellt uppkallad? → Giuseppe Meazza
 spoa-0057 [Arenor] Vilken fotbollsarena i Rio de Janeiro var världens största mellan 1950 och 1992? → Maracanã
 spoa-0228 [Arenor] Vilken engelsk klubb har spelat på Old Trafford sedan 1910? → Manchester United
 spoa-0229 [Arenor] I vilken stad ligger Englands nationalarena Wembley? → London
+* spoc-0124 [Arenor] Vilken arkitekt ritade Stockholms stadion i nationalromantisk stil? → Torben Grut
+* spoc-0177 [Arenor] I vilken stad invigdes inomhusarenan Scandinavium 1971? → Göteborg
+* spoc-0228 [Arenor] I vilken norsk stad ligger skridskohallen Vikingskipet? → Hamar
+* spod-0016 [Asiatisk sport] Vad får den anfallande spelaren i kabaddi inte göra under sitt anfall? → Ta ett andetag
+* spoc-0075 [Backhopparveckan] Hur många gånger vann finländaren Janne Ahonen den tysk-österrikiska backhopparveckan? → Fem
 spo-0077 [Bandy] I vilket land kallas bandy också för rysk hockey? → Ryssland
 spoa-0112 [Bandy] Hur lång får en bandyklubba högst vara? → 127 centimeter
 spoa-0113 [Bandy] Vad skiljer bandymålvakten från lagets utespelare? → Målvakten har ingen klubba
@@ -30,6 +52,7 @@ spoa-0114 [Bandy] Vilken färg har en bandyboll i regel? → Cerise
 spoa-0115 [Bandy] Från vilket språk sägs ordet bandy komma? → Walesiska
 spoa-0118 [Bandy] Hur lång utvisning ger ett vitt kort i bandy? → 5 minuter
 spoa-0249 [Bandy] Vilken sport kallas poetiskt för vinterns fotboll? → Bandy
+* spoc-0096 [Bandy] Vilket år bröt Sverige Sovjetunionens svit och vann bandy-VM för första gången? → 1981
 spoa-0116 [Bandyhistoria] Vem introducerade bandyn i Sverige 1895? → Clarence von Rosen
 spoa-0117 [Bandyhistoria] I vilken stad spelades det första världsmästerskapet i bandy 1957? → Helsingfors
 spoa-0119 [Bandyhistoria] På vilken arena i Uppsala spelades SM-finalen i bandy 1991–2012? → Studenternas IP
@@ -50,7 +73,7 @@ var-0009 [Basket] Hur många spelare har ett basketlag på planen samtidigt? →
 var-0149 [Basket] Efter hur många personliga fouls får en basketspelare inte spela mer (utom i NBA)? → Fem
 var-0180 [Basket] Vilket NBA-lag förknippas främst med Michael Jordan? → Chicago Bulls
 spoa-0129 [Baskethistoria] I vilken stad i Massachusetts uppfanns basketen 1891? → Springfield
-spoa-0130 [Baskethistoria] Hur många regler skrev James Naismith ursprungligen för basket? → 13
+spoa-0130 [Baskethistoria] Hur många regler skrevs ursprungligen för basket? → 13
 spoa-0144 [Baskethistoria] Vilket år grundades det internationella basketförbundet Fiba? → 1932
 spoa-0213 [Baskethistoria] Vilket datum firas World Basketball Day, till minne av den första basketmatchen? → 21 december
 spoa-0131 [Basketregler] Hur långt från korgen går trepoängslinjen enligt FIBA:s regler? → 6,75 meter
@@ -58,6 +81,7 @@ spoa-0132 [Basketregler] Vad kallas det i basket att dribbla, ta upp bollen och 
 spoa-0133 [Basketregler] Hur långa är perioderna i en basketmatch enligt FIBA:s regler? → 10 minuter
 spoa-0134 [Basketregler] Vad kallas det i basket när en spelare når tvåsiffrigt i tre statistikkategorier i samma match? → Triple-double
 spoa-0235 [Basketregler] Hur många poäng ger ett lyckat straffkast i basket? → Ett
+* spod-0061 [Basketregler] Hur många sekunder har ett lag på sig att skjuta enligt skottklockan i NBA? → 24 sekunder
 spoa-0138 [Basketstjärnor] Hur många poäng gjorde Wilt Chamberlain i en och samma NBA-match? → 100
 spoa-0139 [Basketstjärnor] Vilken basketstjärna hette ursprungligen Lew Alcindor? → Kareem Abdul-Jabbar
 spoa-0141 [Basketstjärnor] För vilket NBA-lag spelade Magic Johnson? → Los Angeles Lakers
@@ -66,13 +90,27 @@ spoa-0240 [Beachvolley] Hur många spelare har varje lag i beachvolleyboll? → 
 spoa-0126 [Bengan Boys] Vem tog över som förbundskapten för herrlandslaget i handboll 1988 och gav namn åt Bengan Boys? → Bengt Johansson
 spoa-0127 [Bengan Boys] Vilket år blev Sverige världsmästare i handboll i Tjeckoslovakien? → 1990
 spoa-0128 [Bengan Boys] Vilken tysk klubb har pensionerat Magnus Wislanders tröjnummer 2? → THW Kiel
+* spoc-0219 [Blåvitt i Europa] Vilket lag slog ut IFK Göteborg i Champions Leagues kvartsfinal 1995 på bortamålsregeln? → Bayern München
 spo-0032 [Bojkotter] Vilket östblocksland deltog trots bojkotten i OS i Los Angeles 1984? → Rumänien
 spo-0062 [Bojkotter] Vilket land bojkottade VM-slutspelet 1934 trots att det var regerande världsmästare? → Uruguay
 spo-0112 [Bollbråk] Hur löste man tvisten om vilken boll som skulle användas i VM-finalen 1930? → Varsin boll i var halvlek
+* spod-0017 [Bollkoll] Vilken korgsport spelas av lag med fyra män och fyra kvinnor? → Korfball
+* spod-0183 [Bollkoll] Åt vilket håll är det förbjudet att kasta bollen till en medspelare i rugby union? → Framåt
+* spod-0186 [Bollkoll] Vad kallas det i amerikansk fotboll när en spelare tappar bollen, till exempel vid en tackling? → Fumble
+* spod-0189 [Bollkoll] Hur måste bollen kastas till slagmannen i softboll? → Med underarmskast
+* spod-0192 [Bollkoll] För vilka är den irländska sporten camogie avsedd? → Kvinnor
 var-0030 [Bollsport] Hur många spelare har ett handbollslag på planen, målvakten inräknad? → Sju
 var-0057 [Bollsport] Hur många käglor ska man välta i vanlig bowling? → Tio
 var-0060 [Bollsport] Hur många spelare har ett lag i rugby union? → 15
+* spod-0020 [Bollsport i världen] Från vilken region härstammar bollsporten jai alai? → Baskien
+* spod-0021 [Bollsport i världen] Vad kallas den flätade slunga som spelarna fångar och kastar bollen med i jai alai? → Cesta
+* spod-0036 [Bollsport i världen] Vilken form har planerna som australisk fotboll spelas på? → Oval
+* spod-0037 [Bollsport i världen] Från vilket land kommer klubbsporten shinty? → Skottland
+* spoc-0085 [Bordtennis] Vem blev 1971 den förste svensken att bli världsmästare i bordtennis i herrsingel? → Stellan Bengtsson
+* spoc-0080 [Borgs karriär] Vilken italienare var den ende som besegrade Björn Borg i Franska öppna? → Adriano Panatta
+* spoc-0081 [Borgs karriär] Vem besegrade Björn Borg i finalen när han vann sin första Wimbledontitel 1976? → Ilie Năstase
 spob-1024 [Boule] Vad kallas den lilla träkulan som man kastar mot i boule? → Lillen
+* spod-0022 [Brottning] I vilket land utövas brottningsformen schwingen framför allt? → Schweiz
 spoa-0166 [Cricket] Hur många lodräta pinnar, stumps, består en cricketgrind av? → Tre
 spoa-0167 [Cricket] Hur många godkända kast ingår i en over i cricket? → Sex
 spoa-0168 [Cricket] Hur många dagar kan en testmatch i cricket som längst pågå? → Fem
@@ -98,9 +136,12 @@ spob-1029 [Curling] Hur många spelare består ett curlinglag normalt av? → Fy
 spob-0513 [Cykelförbundet] I vilken stad bildades det internationella cykelförbundet UCI år 1900? → Paris
 spob-0509 [Cykelklassiker] Vilket cykellopp kallas helvetet i norr på grund av sina gatstenssträckor? → Paris–Roubaix
 spob-0510 [Cykelklassiker] Vilken färg har ledartröjan i Vuelta a España sedan 2010? → Röd
+* spoc-0086 [Cykelklassiker] Vilket klassiskt endagslopp vann Magnus Bäckstedt 2004 som förste svensk? → Paris–Roubaix
 var-0011 [Cykelsport] Vilken färg har ledartröjan i Tour de France? → Gul
 var-0150 [Cykelsport] Vilket år kördes Tour de France för första gången? → 1903
 var-0207 [Cykelsport] Vilken färg har ledartröjan i Giro d'Italia? → Rosa
+* spoc-0118 [Cykelstjärnor] Vilken dansk vann Tour de France 2022? → Jonas Vingegaard
+* spoc-0159 [Cykelstjärnor] Vilken norrman blev världsmästare i landsvägscykling 2010? → Thor Hushovd
 spob-0515 [Cykling] Vid vilket OS blev BMX en olympisk gren? → Peking 2008
 spo-0149 [Dalarna] Vilken svensk kungs flykt är Vasaloppet baserat på? → Gustav Vasa
 spoa-0024 [Damfotboll] I vilket land spelades det första officiella VM:et i fotboll för damer, 1991? → Kina
@@ -108,9 +149,26 @@ spoa-0025 [Damfotboll] Vilket land vann damernas fotbolls-VM i Sverige 1995? →
 spoa-0080 [Damfotboll] Vilket land vann det första Europamästerskapet i fotboll för damer 1984? → Sverige
 spoa-0081 [Damfotboll] Mot vilket land förlorade Sverige damernas VM-final i fotboll 2003? → Tyskland
 spoa-0231 [Damfotboll] Hur ofta spelas världsmästerskapet i fotboll för damer? → Vart fjärde år
+* spoc-0011 [Damfotboll] För vilken svensk klubb spelade brasilianskan Marta åren 2004–2008? → Umeå IK
+* spoc-0012 [Damfotboll] Vilket lands damlandslag ledde Pia Sundhage till OS-guld 2008 och 2012? → USA
+* spoc-0013 [Damfotboll] Vilket land förlorade mot Sveriges damlandslag på straffar i OS-semifinalen i fotboll 2016? → Brasilien
+* spoc-0246 [Damfotboll] I vilken fransk klubb spelade Lotta Schelin 2008–2016? → Olympique Lyonnais
+* spoc-0033 [Damhockey] Vilket land besegrades av Sveriges damlandslag i ishockey i den historiska OS-semifinalen 2006? → USA
+* spoc-0115 [Dansk dominans] Hur många gånger vann dansken Tom Kristensen Le Mans 24-timmars? → Nio
+* spoc-0116 [Dansk dominans] I vilken sport vann dansken Paul Elvstrøm OS-guld vid fyra spel i rad, 1948–1960? → Segling
+* spoc-0117 [Dansk dominans] I vilken sport vann dansken Viktor Axelsen OS-guld 2021 och försvarade det 2024? → Badminton
+* spoc-0099 [Dansk fotbollsglans] Vilken dansk fick Ballon d'Or som Europas bäste fotbollsspelare 1977? → Allan Simonsen
+* spoc-0102 [Dansk fotbollsglans] Med vilken klubb vann Michael Laudrup Europacupen 1992? → FC Barcelona
+* spoc-0161 [Dansk fotbollsglans] Vilket smeknamn fick Danmarks fotbollslandslag efter EM-slutspelet 1984? → Dansk dynamit
+* spoc-0163 [Dansk fotbollsglans] Vem efterträdde Sepp Piontek som Danmarks förbundskapten i fotboll 1990? → Richard Møller Nielsen
+* spoc-0172 [Danska stjärnor] Vilket landslag spelar mittfältaren Christian Eriksen för? → Danmark
+* spoc-0173 [Danska stjärnor] I vilken sport var dansken Mikkel Hansen en världsstjärna? → Handboll
+* spoc-0226 [Danska stjärnor] Vilken position spelar dansken Niklas Landin Jacobsen i handboll? → Målvakt
+* spoc-0222 [Davis Cup] Vilket land besegrades av Sverige med 4–1 i Davis Cup-finalen 1984 i Göteborg? → USA
 spoa-0058 [Derbyn] Vilka två klubbar möts i Old Firm-derbyt? → Celtic och Rangers
 spoa-0059 [Derbyn] Mellan vilka två klubbar spelas El Clásico? → FC Barcelona och Real Madrid
 spoa-0060 [Derbyn] Vilka två argentinska klubbar möts i Superclásico? → Boca Juniors och River Plate
+* spod-0246 [Domarens ficka] Vilken färg har kortet som fotbollsdomaren visar vid en varning? → Gult
 spoa-0042 [Domarens regler] Hur lång är en förlängning i en utslagsmatch i fotboll? → 2 × 15 minuter
 spoa-0043 [Domarens regler] Vad inspirerade domaren Ken Aston till idén med gula och röda kort? → Trafikljus
 spoa-0224 [Domarens regler] Vad händer med en fotbollsspelare som får sitt andra gula kort i samma match? → Spelaren blir utvisad
@@ -120,9 +178,13 @@ spo-0034 [Dopning] Vilken sprinter avslöjades som dopad efter att ha vunnit 100
 spo-0027 [Drömlaget] Vid vilket OS fick USA för första gången ställa upp med NBA-proffs i basket? → 1992
 spo-0192 [Drömmilen] Vem sprang 1954 som förste person en engelsk mil under fyra minuter? → Roger Bannister
 spo-0193 [Drömmilen] Vilken svensk hade världsrekordet på en engelsk mil före Bannisters drömmil 1954? → Gunder Hägg
+* spoc-0039 [Dubbelidrottare] Vilken svensk vann SM-guld i både fotboll och ishockey samma år, 1959? → Sven Tumba
 spo-0214 [EM i Sverige] Vad stod för första gången på spelarnas tröjor vid fotbolls-EM 1992? → Spelarnas namn
+* spoc-0014 [EM på hemmaplan] Vem gjorde Sveriges segermål mot England vid fotbolls-EM 1992? → Tomas Brolin
+* spoc-0015 [EM på hemmaplan] Vilket land slog ut Sverige i semifinalen vid fotbolls-EM på hemmaplan 1992? → Tyskland
+* spoc-0164 [EM på hemmaplan] I vilken svensk stad spelades finalen i fotbolls-EM 1992? → Göteborg
 spob-1005 [Elden tänds] Vilken boxare tände den olympiska elden vid OS i Atlanta 1996? → Muhammad Ali
-spob-0716 [En garde] Vad betyder namnet på fäktvapnet florett ursprungligen? → Liten blomma
+spob-0716 [En garde] Vad betyder namnet på vapnet florett ursprungligen? → Liten blomma
 spob-1015 [En garde] I vilken sport används vapnet florett? → Fäktning
 spoa-0048 [Europacupen] Vilken klubb vann Europacupen fem år i rad 1956–1960? → Real Madrid
 spoa-0049 [Europacupen] Vilken klubb vann Europacupen för mästarlag tre år i rad 1971–1973? → Ajax
@@ -130,9 +192,27 @@ spoa-0050 [Europacupen] Vilket lag blev 1967 det första brittiska att vinna Eur
 spoa-0051 [Europacupen] Vilket lag besegrade Malmö FF i Europacupfinalen 1979? → Nottingham Forest
 spoa-0052 [Europacupen] Vilken klubb vann den första finalen under namnet Uefa Champions League 1993? → Olympique Marseille
 spoa-0053 [Europacupen] På vilken kompositörs kröningshymn bygger Champions League-hymnen? → Georg Friedrich Händel
+* spod-0032 [Extremsport] Vad står bokstaven S för i BASE-hoppning? → Span (brospann)
+* spod-0033 [Extremsport] I vilket land har bungyjump sina rötter i en gammal tradition? → Vanuatu
+* spod-0034 [Extremsport] I vilket land grundades träningsformen parkour? → Frankrike
 spo-0023 [Fem ringar] I vilken stad har Internationella olympiska kommittén sitt säte? → Lausanne
 spo-0142 [Fem ringar] Hur ofta hålls olympiska sommarspel? → Vart fjärde år
+* spoc-0110 [Finsk fotboll] Vilket var det första stora fotbollsmästerskapet som Finlands herrlandslag kvalificerade sig för? → EM 2020
+* spoc-0111 [Finsk fotboll] Med vilken klubb vann finländaren Jari Litmanen Champions League 1995? → Ajax
+* spoc-0071 [Finsk guldglans] Vilken finländska vann tre individuella guld i längdskidåkning vid vinter-OS 1984? → Marja-Liisa Hämäläinen
+* spoc-0072 [Finsk guldglans] Vilken finländare vann OS-guld i backhoppning i stora backen 1992? → Toni Nieminen
+* spoc-0135 [Finsk hockey] Vilket år vann Finland sitt första VM-guld i ishockey, efter finalseger mot Sverige i Globen? → 1995
+* spoc-0136 [Finsk hockey] Vilket år vann Finland sitt första OS-guld i herrishockey? → 2022
+* spoc-0212 [Finsk hockey] I vilken finländsk stad vann Finland hemma-VM i ishockey 2022? → Tammerfors
+* spoc-0247 [Finsk hockey] Vad betyder namnet på den finländska ishockeyklubben Jokerit? → Jokrarna
 spo-0095 [Finsk löparkonst] Vilken finländare satte olympiska rekord på både 5 000 och 10 000 meter vid OS 1912? → Hannes Kolehmainen
+* spoc-0112 [Finska förare] Med vilket stall blev Kimi Räikkönen världsmästare i formel 1 2007? → Ferrari
+* spoc-0113 [Finska förare] Vilken finländare vann rally-VM fyra år i rad 1996–1999? → Tommi Mäkinen
+* spoc-0114 [Finska förare] Vilken finländsk rallyvärldsmästare valdes senare in i Europaparlamentet? → Ari Vatanen
+* spoc-0139 [Finska förare] Vilket smeknamn fick Mika Häkkinen under sin formel 1-karriär? → The Flying Finn
+* spoc-0223 [Finska förare] Vilken finländare blev rallyvärldsmästare 2000 och 2002 för Peugeot? → Marcus Grönholm
+* spoc-0244 [Finska förare] Vilken motorsport tävlar finländaren Kalle Rovanperä i? → Rally
+* spoc-0175 [Finska stjärnor] Vilken sport utövar finländaren Lauri Markkanen professionellt? → Basket
 spob-0606 [Flygande finnar] I vilket land är den finländske F1-världsmästaren Keke Rosberg född? → Sverige
 spob-0607 [Flygande finnar] Med vilket stall blev Mika Häkkinen världsmästare i formel 1 1998 och 1999? → McLaren
 spob-0608 [Flygande finnar] Vilket smeknamn har den finländske racerföraren Kimi Räikkönen? → The Iceman
@@ -155,6 +235,10 @@ var-0041 [Fotbolls-VM] Hur långt nådde Sverige i fotbolls-VM i USA 1994? → T
 var-0045 [Fotbolls-VM] Vilket land blev den första världsmästaren i fotboll 1930? → Uruguay
 var-0071 [Fotbolls-VM] Hur gammal var Pelé när han slog igenom vid fotbolls-VM i Sverige 1958? → 17 år
 var-0179 [Fotbolls-VM] Vilket land blev världsmästare i fotboll på hemmaplan 1966? → England
+* spoc-0010 [Fotbollsbossar] Vilken svensk var ordförande för europeiska fotbollsförbundet Uefa 1990–2007? → Lennart Johansson
+* spoc-0165 [Fotbollsfamiljer] Vilken dansk målvakt är son till Manchester Uniteds tidigare stormålvakt Peter Schmeichel? → Kasper Schmeichel
+* spoc-0185 [Fotbollsfamiljer] Vad heter Michael Laudrups bror, som också blev en dansk fotbollsstjärna? → Brian Laudrup
+* spoc-0205 [Fotbollsfamiljer] Vad heter Thomas Ravellis tvillingbror, som också var en framgångsrik fotbollsspelare? → Andreas Ravelli
 spo-0124 [Fotbollshistoria] Vilka två lag spelade den första fotbollslandskampen 1872? → Skottland och England
 spo-0125 [Fotbollshistoria] Vilket år bildades det engelska fotbollsförbundet The Football Association? → 1863
 spoa-0034 [Fotbollshistoria] Vad heter det kinesiska bollspel som räknas som den äldsta dokumenterade formen av fotboll? → Cuju
@@ -165,12 +249,22 @@ spoa-0202 [Fotbollshistoria] Vilka två länder spelade den första fotbollsland
 spoa-0203 [Fotbollsjuridik] Vad gav Bosmandomen 1995 fotbollsspelare inom EU rätt till? → Fritt klubbyte när kontraktet gått ut
 spo-0013 [Fotbollsregler] Hur långt från mållinjen ligger straffpunkten på en fotbollsplan? → 11 meter
 spo-0134 [Fotbollsregler] Hur långa är halvlekarna i en vanlig fotbollsmatch? → 45 minuter
+* spod-0054 [Fotbollsregler] Vilken fotbollsregel avgör hur långt fram en anfallare får stå för att kunna ta emot en passning? → Offside
+* spod-0060 [Fotbollsregler] Vilken regel för att skilja lag åt i dubbelmöten avskaffade Uefa år 2021? → Bortamålsregeln
+* spod-0194 [Fotbollsregler] Vad kallades regeln i fotboll där första målet i förlängningen direkt avgjorde matchen? → Golden goal
+* spod-0195 [Fotbollsregler] Hur ska inkastaren hålla bollen vid ett inkast i fotboll? → Med båda händerna
+* spod-0247 [Fotbollsregler] Vem får försöka stoppa skottet vid en straffspark i fotboll? → Bara målvakten
+* spoc-0109 [Fotbollsskrällar] Vilket land besegrades av Färöarna 1990 i landslagets första seger i ett EM-kval? → Österrike
 spoa-0227 [Fotbollsspråk] Hur många mål har en fotbollsspelare gjort när det kallas hattrick? → Tre
 spoa-0069 [Fotbollsstjärnor] Vilken fotbollsspelare hette egentligen Edson Arantes do Nascimento? → Pelé
 spoa-0070 [Fotbollsstjärnor] Hur många VM-guld vann Pelé som spelare? → Tre
 spoa-0071 [Fotbollsstjärnor] Vilken tysk fotbollslegend kallades der Kaiser? → Franz Beckenbauer
 spoa-0072 [Fotbollsstjärnor] Med vilken klubb blev Diego Maradona italiensk mästare 1987 och 1990? → Napoli
 spo-0206 [Fotbollstermer] Vad kallas i vissa spelsystem den sista backen i ett fotbollslag? → Libero
+* spod-0056 [Fotbollstermer] Vad kallas sparken där spelaren ligger i luften och skjuter bollen bakåt över sitt eget huvud? → Cykelspark
+* spod-0057 [Fotbollstermer] Vad kallas det i fotboll när man avsiktligt spelar bollen mellan motståndarens ben? → Tunnel
+* spod-0058 [Fotbollstermer] Vad kallas det när en fotbollsspelare slår bollen med fel fot bakom sitt stödjeben? → Rabona
+* spod-0196 [Fotbollstermer] Vilket tröjnummer förknippas traditionellt med lagets offensiva spelfördelare? → 10
 spoa-0041 [Fotbollsvarianter] Vad heter Fifas inomhusvariant av fotboll där tacklingar är förbjudna och bollen är lite mindre? → Futsal
 spo-0003 [Friidrott] Hur långt är ett varv på en vanlig utomhusbana i friidrott? → 400 meter
 spo-0187 [Friidrott] Vilken höjdhoppsstil, med ryggen mot ribban, har fått sitt namn efter en amerikansk OS-vinnare? → Fosbury-flopp
@@ -180,22 +274,48 @@ spob-0201 [Friidrott] Vad användes som riktmärke i de tidiga brittiska hinderl
 spob-0202 [Friidrott] Hur många häckar ska en löpare passera på 110 meter häck? → 10
 spob-0213 [Friidrott] I vilken stad grundades det internationella friidrottsförbundet, i dag World Athletics, år 1912? → Stockholm
 spob-1105 [Friidrott] I vilken löpgren springer man över hinder och en vattengrav? → Hinderlöpning
+* spod-0068 [Friidrott] Vad kallas anordningen som sprinters sätter fötterna mot vid starten? → Startblock
+* spod-0076 [Friidrott] I vilken friidrottsgren ströks världsrekorden 1986 sedan redskapets tyngdpunkt flyttats fram? → Spjutkastning
+* spod-0078 [Friidrott] Hur stark medvind får det högst vara för att ett längdhopp ska kunna räknas som rekord? → 2 m/s
+* spod-0080 [Friidrott] Hur mycket väger en diskus för herrar? → 2 kg
 var-0007 [Friidrott] Hur långt är ett maratonlopp? → 42 195 meter
 var-0061 [Friidrott] Hur många OS-guld tog Jesse Owens vid spelen 1936? → Fyra
 spob-0212 [Friidrotts-VM] I vilken stad hölls de första världsmästerskapen i friidrott 1983? → Helsingfors
+* spoc-0076 [Friidrottsguld] I vilken gren tog Anders Gärderud OS-guld 1976? → 3 000 meter hinder
+* spoc-0077 [Friidrottsguld] I vilken gren tog Eric Lemming flera olympiska guld i början av 1900-talet? → Spjutkastning
+* spoc-0078 [Friidrottsguld] I vilken kastgren har Daniel Ståhl blivit olympisk mästare och världsmästare? → Diskus
+* spoc-0153 [Friidrottsguld] I vilket land föddes häcklöperskan Ludmila Engquist? → Sovjetunionen
+* spoc-0234 [Friidrottsguld] I vilken gren tävlade friidrottaren Emma Green? → Höjdhopp
+* spod-0229 [Friluftsliv] Vilket vitt pulver har klättrare i en påse för att få bättre grepp? → Krita
+* spod-0231 [Friluftsliv] Vad är paintballkulor fyllda med? → Färg
+* spod-0233 [Friluftsliv] Vad försöker discgolfaren till slut träffa med sin skiva? → En korg med kedjor
+* spod-0235 [Friluftsliv] Hur många hål består en bangolfrunda normalt av? → 18
+* spod-0138 [Full gas] Vad betyder den svartvitrutiga flaggan i Formel 1? → Loppet är över
+* spod-0140 [Full gas] På vilken tidigare anläggning byggdes racerbanan Silverstone 1948? → Ett flygfält
+* spod-0142 [Full gas] I vilket land ligger Formel 1-banan Spa-Francorchamps? → Belgien
+* spod-0144 [Full gas] På vilken racerbana ligger den drygt 20 kilometer långa Nordschleife? → Nürburgring
+* spoc-0005 [Före proffslivet] Vilket yrke hade Gunnar Nordahl i Norrköping åren innan han blev proffs i Italien? → Brandman
+* spod-0010 [Förr i tiden] Med vilken kroppsdel stötte spelarna oftast bollen i det mesoamerikanska bollspelet? → Höfterna
+* spod-0011 [Förr i tiden] Med vad slog man bollen i den ursprungliga formen av jeu de paume, föregångaren till tennis? → Händerna
 spo-0097 [Första OS] I vilken gren blev James Connolly den förste segraren i moderna OS 1896? → Tresteg
 spo-0098 [Första OS] Vilken medalj fick segrarna vid OS i Aten 1896? → Silver
 spo-0099 [Första OS] I vilken gren blev Viggo Jensen 1896 Danmarks förste olympiske segrare? → Tyngdlyftning
 spo-0100 [Första OS] Vilken grek vann det första olympiska maratonloppet 1896? → Spyridon Louis
 spo-0110 [Första VM] Vilket land förlorade den första VM-finalen i fotboll 1930? → Argentina
 spo-0111 [Första VM] Vem gjorde det allra första målet i fotbolls-VM:s historia 1930? → Lucien Laurent
+* spoc-0068 [Första vinter-OS] Vilken norrman vann tre guld vid de första olympiska vinterspelen 1924? → Thorleif Haug
+* spod-0146 [Gasen i botten] Vilken viktig del saknar motorcyklarna i speedway? → Broms
+* spod-0148 [Gasen i botten] Vad betyder ordet som motorsporten enduro har fått sitt namn av? → Uthållighet
+* spod-0150 [Gasen i botten] Vilka två underlag blandas på en rallycrossbana? → Grus och asfalt
+* spod-0152 [Gasen i botten] Vad gör en monstertruck gärna till publikens jubel? → Kör över personbilar
 spob-0514 [Giro d'Italia] Vilken italiensk cyklist har gett namn åt den högsta punkten i varje Giro d'Italia? → Fausto Coppi
 spob-0430 [Golf] Vad heter damernas motsvarighet till golfens Ryder Cup? → Solheim Cup
 spob-0432 [Golf] Vem blev 1988 den första svenska golfaren att vinna en major? → Liselotte Neumann
-spob-0433 [Golf] På hur många slag gick Annika Sörenstam sin berömda rekordrunda 2001? → 59
+spob-0433 [Golf] På hur många slag gick den svenska golfstjärnan sin berömda rekordrunda 2001? → 59
 spob-0434 [Golf] Vad heter golfspelaren Tiger Woods egentligen i förnamn? → Eldrick
 var-0006 [Golf] Vad kallas det i golf när man går ett hål på ett slag under par? → Birdie
 var-0206 [Golf] I vilken sport möts Europa och USA i Ryder Cup? → Golf
+* spod-0065 [Golfens fåglar] Vad kallas det i golf att gå ett hål på två slag under par? → Eagle
 spob-0421 [Golfens historia] I vilket land förbjöds spelet gowf i lagar från 1400-talet? → Skottland
 spob-0422 [Golfens historia] I vilket land grundades 1829 den första golfklubben utanför Storbritannien? → Indien
 spob-0425 [Golfens majors] Vad får segraren i golftävlingen The Masters bära? → En grön kavaj
@@ -212,10 +332,12 @@ spob-0400 [Grand Slam] På vilket underlag spelas Australiska öppna i tennis? �
 spob-0404 [Grand Slam] Vilken australier vann tennisens äkta Grand Slam både 1962 och 1969? → Rod Laver
 spob-0405 [Grand Slam] Vem blev 1938 den förste mannen att vinna en äkta Grand Slam i tennis? → Donald Budge
 spob-1100 [Grand Slam] I vilken stad spelas Grand Slam-turneringen US Open i tennis? → New York
+* spoc-0186 [Gre-No-Li-eran] Vilken svensk fotbollsspelare kallades Nacka? → Lennart Skoglund
 spoa-0196 [Gridiron] Vad kallas den långa höga spark ett lag ofta gör på fjärde försöket i amerikansk fotboll? → Punt
 spoa-0197 [Gridiron] Hur många spelare har ett lag på planen i kanadensisk fotboll? → Tolv
 spoa-0222 [Gridiron] Vad kallas det när quarterbacken samlar anfallsspelarna för att förmedla nästa spel? → Huddle
 spoa-0246 [Gridiron] Vilken position kastar oftast passningarna i amerikansk fotboll? → Quarterback
+* spoc-0031 [Guld i Turin] Vilket land förlorade OS-finalen i herrishockey 2006 med 2–3? → Finland
 spoa-0073 [Guldbollar] Vilken fransk fotbollstidning delar ut priset Ballon d'Or? → France Football
 spoa-0074 [Guldbollar] Vilken sovjetisk målvakt fick Ballon d'Or 1963? → Lev Jasjin
 spoa-0075 [Guldbollar] Efter vilken ungersk legend är Fifas pris för årets vackraste mål uppkallat? → Ferenc Puskás
@@ -232,52 +354,99 @@ spo-0135 [Handboll] Hur lång är en handbollsmatch för seniorer? → 2 x 30 mi
 spoa-0120 [Handboll] Hur många steg får en handbollsspelare ta med bollen utan att studsa den? → Tre
 spoa-0121 [Handboll] Hur långt från målet går målgårdslinjen i handboll? → 6 meter
 spoa-0122 [Handboll] Bakom vilken linje läggs ett straffkast i handboll? → Sjumeterslinjen
+* spoc-0097 [Handboll] I vilket land vann Sverige handbolls-VM 1958? → Östtyskland
+* spoc-0098 [Handboll] Vilket land slog Sverige med 22–21 i OS-finalen i herrhandboll 2012? → Frankrike
+* spoc-0201 [Handboll] Vilket land besegrades av Sverige i finalen när herrlandslaget vann handbolls-EM 2022? → Spanien
+* spoc-0215 [Handboll] Vilket land arrangerade handbolls-VM för herrar 2023 tillsammans med Sverige? → Polen
 spoa-0123 [Handbollshistoria] Vilket år blev inomhushandboll för herrar officiell olympisk gren? → 1972
-spoa-0124 [Handbollshistoria] Vilket lands språk har gett handbollen dess internationella namn handball? → Sverige
 spoa-0216 [Handbollshistoria] Vilket år spelades det sista världsmästerskapet i handboll för elvamannalag? → 1966
 spoa-0217 [Handbollshistoria] Vilket år bildades det internationella handbollsförbundet IHF? → 1946
+* spoc-0182 [Handbollskungar] Vilken svensk utsågs av Internationella handbollsförbundet till 1900-talets bästa handbollsspelare? → Magnus Wislander
+* spoc-0119 [Handbollsnationer] Vilket lands damlandslag vann tre raka OS-guld i handboll 1996, 2000 och 2004? → Danmark
+* spoc-0120 [Handbollsnationer] Vilket land besegrade Sverige med 26–24 i VM-finalen i herrhandboll 2021? → Danmark
+* spoc-0007 [Hemma-VM 1958] Mot vilket lag gjorde Kurt Hamrin sitt berömda solomål i VM-semifinalen 1958? → Västtyskland
+* spoc-0008 [Hemma-VM 1958] I vilken spansk storklubb var VM-stjärnan Agne Simonsson proffs? → Real Madrid
 spoa-0054 [Hemmaplan] Vem var Santiago Bernabéu, som gett namn åt Real Madrids hemmaarena? → Klubbens ordförande
 spoa-0230 [Hemmaplan] Vilken engelsk klubb har Anfield som hemmaarena? → Liverpool
 spoa-0100 [Hockeylegender] Vilken kanadensisk ishockeyspelare kallades Rocket? → Maurice Richard
 spoa-0101 [Hockeylegender] Efter vad fick Mario Lemieux sitt smeknamn Super Mario? → En tv-spelsfigur
-spoa-0102 [Hockeylegender] Vilket tröjnummer har pensionerats av alla lag i NHL för att hedra Wayne Gretzky? → 99
+spoa-0102 [Hockeylegender] Vilket tröjnummer har pensionerats av alla lag i NHL för att hedra en enskild spelare? → 99
+* spoc-0146 [Hockeylegender] Vilken finländsk ishockeyspelare var Wayne Gretzkys kedjekamrat under 1980-talet? → Jari Kurri
+* spoc-0147 [Hockeylegender] Vilket NHL-lag var finländaren Saku Koivu lagkapten för 1999–2009? → Montreal Canadiens
+* spoc-0148 [Hockeylegender] För vilket NHL-lag spelade Daniel Alfredsson 17 säsonger? → Ottawa Senators
 spoa-0086 [Hockeyminnen] Vilket land besegrades av USA:s collegespelare i Miracle on Ice vid OS 1980? → Sovjetunionen
 spoa-0087 [Hockeyminnen] Vilka två länder möttes i ishockeyns Summit Series 1972? → Kanada och Sovjetunionen
 spoa-0088 [Hockeyminnen] Vilket land bojkottade ishockey-VM 1970–1976 i protest mot amatörreglerna? → Kanada
 spoa-0089 [Hockeyminnen] Vilket land vann den första olympiska damturneringen i ishockey 1998? → USA
 spo-0119 [Hockeypokaler] Efter vem har ishockeypokalen Stanley Cup fått sitt namn? → Kanadas generalguvernör
+* spoc-0043 [Hockeypriser] Vilken tidning delar ut Guldpucken tillsammans med Svenska Ishockeyförbundet? → Expressen
+* spoc-0237 [Hockeypriser] Vilket ishockeypris röstas fram av spelarna själva och går till SHL:s mest värdefulla spelare? → Guldhjälmen
 spoa-0092 [Hockeyspråk] Vad heter regeln som blåser av spelet när pucken slås från egen planhalva förbi motståndarnas förlängda mållinje? → Icing
 spoa-0093 [Hockeyspråk] Vad kallas det i ishockey när ett lag spelar med färre spelare på isen än motståndarna? → Boxplay
 spoa-0094 [Hockeyspråk] Vad kallas det när domaren släpper pucken mellan två spelare för att starta spelet? → Tekning
 spoa-0095 [Hockeyspråk] Vem har gett namn åt ismaskinen Zamboni? → Dess uppfinnare
 spoa-0211 [Hockeyspråk] Vad kallas förlängning i ishockey där första målet avgör matchen? → Sudden death
 spoa-0232 [Hockeyspråk] Hur lång är den vanligaste utvisningen i ishockey? → Två minuter
+* spoc-0040 [Hockeystäder] I vilken stad har ishockeyklubben Färjestad BK sin hemvist? → Karlstad
+* spoc-0202 [Hockeystäder] Från vilken stad kommer ishockeyklubben Modo Hockey? → Örnsköldsvik
+* spoc-0203 [Hockeystäder] I vilken stad hör idrottsföreningen Brynäs IF hemma? → Gävle
 spo-0014 [Hockeytraditioner] I vilken stad började man enligt traditionen kasta hattar på isen efter hattrick? → Toronto
 spoa-0212 [Hockeyturneringar] I vilken schweizisk ort spelas ishockeyturneringen Spengler Cup kring jul och nyår? → Davos
+* spoc-0073 [Holmenkollen] Vilken svensk blev 1939 den förste utlänningen att vinna backhoppningen i Holmenkollen? → Sven Selånger
+* spoc-0074 [Holmenkollen] Vilket år arrangerades skidtävlingarna i Holmenkollen för första gången? → 1892
 spob-0206 [Hoppgrenar] Vem blev 1985 den förste stavhopparen att klara sex meter? → Sergej Bubka
 spob-0207 [Hoppgrenar] Vilket land representerade höjdhopparen Javier Sotomayor, som hoppade 2,45 meter 1993? → Kuba
 spob-0208 [Hoppgrenar] I vilken stad hoppade Jonathan Edwards 18,29 meter i tresteg vid VM 1995? → Göteborg
 spob-0214 [Hoppgrenar] För vilket land tog stavhopparen Armand Duplantis OS-guld 2021? → Sverige
 spob-1025 [Hoppgrenar] Efter hur många misslyckade försök i följd blir man utslagen i höjdhopp? → Tre
 spob-0906 [Hästsport] Vilka tre moment ingår i ridsportens fälttävlan? → Dressyr, banhoppning och terrängritt
+* spod-0038 [Hästsport] Vad kallas perioderna som en polomatch delas in i? → Chukkas
+* spod-0043 [Hästsport] Vilket land har pato, ett bollspel till häst, som nationalsport? → Argentina
+* spod-0158 [Hästsport] Vad kallas dressyrrörelsen där hästen nästan travar på stället? → Piaff
+* spod-0160 [Hästsport] Vad gör utövarna i ridsporten voltige? → Gymnastik på hästryggen
+* spod-0162 [Hästsport] Hur gamla är hästarna som springer i Epsom Derby? → Tre år
+* spod-0164 [Hästsport] Med vad fångar man in kalvar på en rodeo? → Lasso
+* spoc-0045 [I Vasas spår] Vem lanserade idén till Vasaloppet i en tidningsartikel i februari 1922? → Anders Pers
+* spoc-0048 [I Vasas spår] Vid vilken kontroll delas Vasaloppets spurtpris Bergspriset ut sedan 1970? → Evertsberg
+* spoc-0229 [I Vasas spår] Vilken söndag i mars körs Vasaloppet? → Den första
 spob-0300 [I backen] Vilken svensk backhoppare introducerade V-stilen i internationella tävlingar 1985? → Jan Boklöv
 spob-0304 [I backen] Vilken alpin gren blev olympisk först 1988? → Super-G
 spob-0316 [I backen] I vilken gren vann finländaren Matti Nykänen alla tre tävlingar vid OS i Calgary 1988? → Backhoppning
 spob-0317 [I backen] Vilket land representerade backhopparen Eddie the Eagle vid OS i Calgary 1988? → Storbritannien
 spob-1104 [I backen] Vad kallas den gren som utvecklats ur backhoppningen och avgörs i extra stora backar? → Skidflygning
+* spod-0123 [I backen] Vad ser snowboardbanan halfpipe ut som? → Ett halvt rör
+* spod-0124 [I backen] Vad hette snowboardens föregångare, som fick sitt namn av uppfinnarens fru? → Snurfer
+* spod-0125 [I backen] Vad är fritt när man åker telemark i stället för vanlig utförsåkning? → Hälen
+* spod-0126 [I backen] Vad hette skidgrenen speedski oftast tidigare? → Flygande kilometern
 spob-0803 [I bassängen] Hur många utespelare har ett vattenpololag i vattnet utöver målvakten? → Sex
 spob-0804 [I bassängen] Vilka länder möttes i vattenpolomatchen Blodbadet i Melbourne vid OS 1956? → Ungern och Sovjetunionen
 spob-0818 [I bassängen] Sedan vilket år är konstsim, eller artistisk simning, en olympisk gren? → 1984
+* spod-0073 [I bassängen] Vilket simsätt inleder ett individuellt medleylopp? → Fjärilsim
+* spod-0113 [I bassängen] Vad hoppar man från i svikthopp? → En fjädrande bräda
+* spod-0114 [I bassängen] Vad satt spelarna på i den brittiska 1800-talsvarianten av vattenpolo? → Flytande tunnor
+* spod-0115 [I bassängen] Vilka fick delta i de första tävlingarna i konstsim, i Berlin 1891? → Bara män
 spo-0004 [I bowlinghallen] Vad kallas det i bowling när alla käglor fälls med första klotet? → Strike
 spob-1017 [I bowlinghallen] Vad kallas det i bowling när alla käglor fälls först med det andra klotet? → Spärr
-spob-1018 [I bowlinghallen] Hur många poäng ger en perfekt serie i bowling, med tolv raka strikar? → 300
+spob-1018 [I bowlinghallen] Hur många poäng ger en perfekt serie i bowling? → 300
+* spod-0108 [I forsen] Hur många sekunders tillägg får en kanotslalomåkare för att nudda en portkäpp? → Två
+* spod-0109 [I forsen] Hur ska portarna med rödvita stänger passeras i kanotslalom? → Uppströms
 spob-0418 [I golfbagen] Hur många klubbor får en golfspelare som mest ha med sig under en tävling? → 14
 spob-0435 [I golfbagen] Vad kallas de små groparna på en golfbolls yta? → Dimples
 spob-1011 [I golfbagen] Vilken golfklubba används för att slå bollen i hål på greenen? → Putter
 spob-1103 [I golfbagen] Vilken typ av golfklubbor används för de längsta slagen? → Träklubbor
+* spod-0240 [I gymnastiksalen] Vilket av dessa redskap används i rytmisk gymnastik? → Tunnband
+* spod-0241 [I gymnastiksalen] Hur skiljer sig damernas barr från herrarnas i artistisk gymnastik? → Holmarna är olika höga
+* spod-0242 [I gymnastiksalen] Vilken tysk gymnastikpionjär tog fram redskap som räck och barr? → Friedrich Ludwig Jahn
+* spod-0243 [I gymnastiksalen] Hur många övningar ingår i en tävlingsserie på trampolin? → Tio
+* spod-0127 [I hoppbacken] Vad kallas backhopparens klassiska landning med ena foten framför den andra? → Telemarkslandning
+* spod-0128 [I hoppbacken] Hur många domare sätter stilpoäng i backhoppning? → Fem
 spob-0308 [I isrännan] I vilken kälksport ligger åkaren på rygg och åker med fötterna först? → Rodel
 spob-0309 [I isrännan] I vilken vintersport ligger den tävlande på magen på en kälke nedför en isbana? → Skeleton
 spob-0313 [I isrännan] Vilket lands boblag blev känt genom vinter-OS 1988 och filmen Cool Runnings? → Jamaica
+* spod-0134 [I isrännan] I vilken alport skapade engelska turister bobsporten i slutet av 1800-talet? → Sankt Moritz
+* spod-0250 [I isrännan] Hur många personer åker som mest tillsammans i en bob? → Fyra
+* spoc-0090 [I kajaken] I vilken sport vann Gert Fredriksson sex olympiska guld 1948–1960? → Kanot
+* spod-0248 [I kanoten] Hur många blad har en kajakpaddel? → Två
 spo-0064 [I ringen] Vilka regler från 1867 ligger till grund för den moderna boxningen? → Queensberryreglerna
 spo-0065 [I ringen] Hur lång är en rond i professionell herrboxning? → Tre minuter
 spo-0109 [I ringen] Vilken ungersk boxare blev 1956 den förste att vinna tre OS-guld i boxning? → László Papp
@@ -290,6 +459,14 @@ spob-0702 [I ringen] Vem besegrade Muhammad Ali 1978 men var sedan WBC-mästare 
 spob-0703 [I ringen] Med hur många raka segrar, utan en enda förlust, avslutade Rocky Marciano sin proffskarriär? → 49
 spob-0704 [I ringen] Vilken tjugoåring tog 1986 VM-titeln i tungvikt och slog Floyd Pattersons rekord som yngste mästare? → Mike Tyson
 spob-0705 [I ringen] Vem mötte Muhammad Ali i matchen The Thrilla in Manila 1975? → Joe Frazier
+* spod-0074 [I ringen] Vad innebär teknisk knockout i boxning? → Domaren avbryter matchen
+* spod-0106 [I roddbåten] Hur många åror har varje roddare i en sculler? → Två
+* spod-0107 [I roddbåten] Hur lång är tävlingssträckan vid de stora roddregattorna? → 2 000 meter
+* spod-0039 [I sadeln] Bland vilka uppstod hästpolon för omkring 2 500 år sedan? → Iranska folk i Centralasien
+* spod-0157 [I sadeln] Vad kallas ryttarna i galoppsport? → Jockeyer
+* spod-0159 [I sadeln] Vad ackompanjerar ryttarens egenkomponerade kürprogram i dressyr? → Musik
+* spod-0161 [I sadeln] Vilket löp ingår i USA:s Triple Crown tillsammans med Kentucky Derby och Belmont Stakes? → Preakness Stakes
+* spod-0163 [I sadeln] Ur vilken verksamhet sägs banhoppningen härstamma? → Rävjakt
 spo-0096 [I simhallen] Vilken hawaiiansk simmare vann 100 meter frisim vid OS i Stockholm 1912? → Duke Kahanamoku
 spo-0184 [I simhallen] Hur många guldmedaljer tog Michael Phelps vid OS i Peking 2008? → Åtta
 spo-0185 [I simhallen] Vems rekord på sju guld vid ett och samma OS slog Michael Phelps 2008? → Mark Spitz
@@ -300,10 +477,24 @@ spob-0813 [I simhallen] Från hur hög höjd kan man som mest hoppa i simhoppsgr
 spob-0919 [I skogen] Ur vad växte sporten orientering fram i Norden under 1800-talet? → Militärövningar
 spob-0920 [I skogen] Vilka färger har skärmarna som markerar kontrollerna i orientering? → Orange och vit
 spob-0921 [I skogen] Vad kallades orienteringstävlingen O-Ringen tidigare? → 5-dagars
+* spoc-0195 [I skogen] Vilken sport är Tove Alexandersson främst känd för? → Orientering
+* spoc-0160 [Idrottens hus] I vilken stad ligger Bislett stadion, där friidrottsgalan Bislett Games arrangeras? → Oslo
+* spoc-0200 [Idrottens hus] Vad heter Danmarks nationalarena för fotboll i Köpenhamn? → Parken
+* spoc-0152 [Idrottsfamiljer] Vilken sport utövade häcklöperskan Susanna Kallurs pappa Anders Kallur? → Ishockey
+* spod-0069 [Idrottsord] Vad kallas det att rangordna de bästa deltagarna så att de inte möts tidigt i en turnering? → Seedning
+* spod-0070 [Idrottsord] Vad får en idrottare som tillåts delta i en tävling utan att ha kvalificerat sig? → Ett wild card
+* spod-0176 [Idrottsord] Vad betyder förkortningen w.o. i en resultatlista? → Walkover
+* spod-0245 [Idrottsord] Vad får en ishockeyspelare en poäng för i poängligan, förutom mål? → Målgivande passning
+* spod-0249 [Idrottsord] Vad menas med det engelska uttrycket fair play inom idrotten? → Ärligt spel
+* spoc-0121 [Idrottspriser] Vad kallas Svenska Dagbladets guldmedalj för årets främsta svenska idrottsbragd i folkmun? → Bragdguldet
+* spoc-0122 [Idrottspriser] Vilken redaktion instiftade Jerringpriset, som delades ut första gången 1979? → Sveriges Radios sportredaktion
+* spoc-0123 [Idrottsrörelsen] Vilket år bildades Riksidrottsförbundet, paraplyorganisationen för svensk idrott? → 1903
 spo-0118 [Idrottsögonblick] Vems straffräddning mot Rumänien 1994 har utsetts till tidernas svenska idrottsögonblick? → Thomas Ravelli
 spoa-0250 [Innebandy] Hur många utespelare har ett innebandylag på planen samtidigt? → Fem
 spo-0029 [Inställda spel] Vilken stad skulle ha arrangerat de inställda sommarspelen 1916? → Berlin
 spo-0028 [Invigningen] Vilket land går alltid först i inmarschen vid OS-invigningen? → Grekland
+* spod-0012 [Irländsk sport] I vilket land är hurling en traditionell lagsport? → Irland
+* spod-0013 [Irländsk sport] Vad heter den läderklädda bollen i irländsk hurling? → Sliotar
 spo-0074 [Ishockey] Hur många spelare per lag får som mest vara på isen samtidigt i ishockey? → Sex
 spo-0076 [Ishockey] Vilket år var ishockey med i olympiska spelen för första gången? → 1920
 spo-0150 [Ishockey] Vad kallas den gummitrissa man spelar med i ishockey? → Puck
@@ -315,7 +506,19 @@ spoa-0085 [Ishockeyhistoria] Vad kallas de sex lag som utgjorde NHL mellan 1942 
 spoa-0209 [Ishockeyhistoria] Vilken annan sport hanterade det internationella ishockeyförbundet från början, när det bildades 1908? → Bandy
 spo-0188 [Ishockeystjärnor] Vilken ishockeyspelare kallas The Great One? → Wayne Gretzky
 spo-0189 [Ishockeystjärnor] Med vilket NHL-lag vann Wayne Gretzky fyra Stanley Cup? → Edmonton Oilers
+* spod-0071 [Iskallt] Vad kallas utvisningsbåset i ishockey populärt? → Syndabås
+* spod-0131 [Iskallt] Vad är förbjudet i isdans men självklart i paråkning? → Kasthopp
+* spod-0133 [Iskallt] Vad heter målområdet med ringar som man siktar mot i curling? → Boet
+* spoc-0183 [Isprinsessan] Vid vilka olympiska spel vann norskan Sonja Henie guld i konståkning? → 1928, 1932 och 1936
+* spoc-0004 [Italienska äventyr] Hur många gånger vann Gunnar Nordahl skytteligan i italienska Serie A? → Fem
+* spoc-0006 [Italienska äventyr] Vilken italiensk klubb ledde Nils Liedholm som tränare till ligaguld säsongen 1982/83? → AS Roma
 spo-0030 [Kalla kriget] Vilket år deltog Sovjetunionen för första gången i olympiska spelen? → 1952
+* spoc-0026 [Kallas också] Vilken fotbollsklubb kallas i folkmun Peking? → IFK Norrköping
+* spoc-0126 [Kallas också] Vilken klubbs fotbollslag fick på 1960-talet smeknamnet Järnkaminerna för sitt hårda spel? → Djurgårdens IF
+* spoc-0208 [Kallas också] Vilken svensk ishockeyspelare kallades Magic Man i NHL? → Kent Nilsson
+* spod-0166 [Kampkonst] I vilket land har självförsvarssystemet krav maga sina rötter? → Israel
+* spod-0168 [Kampkonst] Vad ägnar man sig åt i den japanska konsten kyudo? → Bågskytte
+* spod-0170 [Kampkonst] Vad händer ceremoniellt när en sumobrottare avslutar karriären? → Hårknuten klipps av
 spo-0015 [Kampsport] Vad kallas den högsta poängen i judo, som direkt avgör matchen? → Ippon
 spo-0016 [Kampsport] Vem skapade kampsporten judo i Japan i slutet av 1800-talet? → Jigoro Kano
 spo-0017 [Kampsport] Vad betyder namnet på kampsporten taekwondo? → Fotens och handens väg
@@ -325,20 +528,60 @@ spob-0711 [Kampsport] Vad kallas bambusvärdet som används i den japanska kamps
 spob-0712 [Kampsport] I vilket land utvecklade afrikanska slavar kampkonsten capoeira? → Brasilien
 spob-0713 [Kampsport] Vilken familj grundade brasiliansk jiu-jitsu? → Gracie
 spob-0715 [Kampsport] Vilken kampsport kallas en åttapunkters kampsport eftersom fötter, knän, händer och armbågar används? → Muay thai
+* spod-0165 [Kampsport] Från vilket land kommer kampsporten savate, även kallad boxe française? → Frankrike
+* spod-0167 [Kampsport] Vem grundade den japanska kampkonsten aikido? → Morihei Ueshiba
+* spod-0169 [Kampsport] Vad finns inte i professionell sumo, till skillnad från i judo och boxning? → Viktklasser
 var-0208 [Kampsport] Vad kallas sumobrottarna på japanska? → Rikishi
+* spoc-0036 [Kaptenen] Vilket NHL-lag var Henrik Zetterberg lagkapten för? → Detroit Red Wings
 spob-0203 [Kast och stötar] Hur mycket väger kulan i kulstötning för herrar? → 7,26 kg
 spob-0204 [Kast och stötar] Hur mycket väger ett tävlingsspjut för herrar? → 800 gram
 spob-0217 [Kast och stötar] I vilken gren vann Al Oerter OS-guld fyra gånger i rad 1956–1968? → Diskus
+* spod-0199 [Klassiska arenor] I vilken huvudstad ligger Aztekastadion? → Mexico City
+* spod-0203 [Klassiska arenor] Vilken sport är arenan Twickenham i London mest känd för? → Rugby
+* spod-0207 [Klassiska arenor] Vilken stads basebollag Cubs spelar på Wrigley Field? → Chicago
+* spod-0211 [Klassiska arenor] Vilken klubb spelar på Estádio da Luz i Lissabon? → Benfica
+* spod-0215 [Klassiska arenor] Vilket år var Melbourne Cricket Ground huvudarena för de olympiska sommarspelen? → 1956
+* spoc-0021 [Klubbhistoria] Vilken klubb blev den första svenska mästaren i fotboll 1896? → Örgryte IS
+* spoc-0022 [Klubbhistoria] Vilken klubb, i dag mest känd för ishockey, blev svensk mästare i fotboll 1925? → Brynäs IF
+* spoc-0024 [Klubbhistoria] Vilken sport ägnade sig Hammarbys föregångare åt när föreningen bildades 1889? → Rodd
 spoa-0061 [Klubbnamn] Under vilket namn grundades Manchester United år 1878? → Newton Heath
 spoa-0062 [Klubbnamn] Vad betyder klubbnamnet Juventus på latin? → Ungdom
 spoa-0204 [Klubbnamn] I vilken stadsdel i London grundades Arsenal 1886? → Woolwich
+* spoc-0025 [Klubbnamn] Vilken fotbollsklubb kallas Di blåe efter sina himmelsblå tröjor? → Malmö FF
+* spoc-0125 [Klubbnamn] Vilken svensk idrottsförening har sedan 1920-talet smeknamnet Gnaget? → AIK
+* spoc-0192 [Klubbsporter] Vilken sport är IK Sävehof från Partille känd för? → Handboll
 spo-0106 [Konståkning] Vilken norsk konståkerska tävlade i vinter-OS 1924 som elvaåring? → Sonja Henie
 spo-0107 [Konståkning] Vilken svensk blev 1924 den förste att försvara ett sommar-OS-guld vid ett vinter-OS? → Gillis Grafström
 spob-0301 [Konståkning] Från vilket land kom Ulrich Salchow, som gett namn åt ett konståkningshopp? → Sverige
 spob-0302 [Konståkning] I vilket konståkningshopp roterar man ett halvt varv mer än hoppets namn anger? → Axel
 spob-0322 [Konståkning] Vilken vintersport fanns med redan vid sommar-OS 1908, 16 år före de första vinterspelen? → Konståkning
+* spod-0044 [Kraftmätning] Hur långt ska ett lag dra motståndarna för att vinna ett drag i dragkamp? → Fyra meter
 spo-0035 [Kvinnor i OS] Vid vilka spel fick kvinnor för första gången delta i OS? → Paris 1900
 spo-0113 [Kända arenor] På vilken arena spelades den första VM-finalen 1930? → Estadio Centenario
+* spod-0035 [Kända arenor] På vilken arena i Dublin avgörs de stora finalerna i gaelisk fotboll? → Croke Park
+* spod-0200 [Kända arenor] Vad betyder arenanamnet Camp Nou på katalanska? → Nya fältet
+* spod-0204 [Kända arenor] I vilken stad ligger arenan Madison Square Garden? → New York
+* spod-0208 [Kända arenor] Vilken uppfinning fick sitt namn efter inomhusarenan Astrodome i Houston? → Ett konstgräs
+* spod-0212 [Kända arenor] Vem är huvudarenan för tennisturneringen Australian Open uppkallad efter? → Rod Laver
+* spod-0040 [Kända lopp] På vilket torg rids Sienas berömda hästkapplöpning Palio? → Piazza del Campo
+* spod-0041 [Kända lopp] Hur långt är det nederländska skridskoloppet Elfstedentocht? → 200 kilometer
+* spod-0019 [Lagspel] Vad saknas vid korgarna i netball, till skillnad från i basket? → Målbräda
+* spod-0184 [Lagspel] I vilken del av Storbritannien uppstod sjumannarugbyn 1883? → Skottland
+* spod-0187 [Lagspel] Vad kallas det i baseboll när slagmannen hinner runda alla baser på sitt eget slag? → Homerun
+* spod-0190 [Lagspel] Hur många hål har en innebandyboll? → 26
+* spod-0193 [Lagspel] Vad hette rinkbandy i Sverige fram till 1971? → Hockeybockey
+* spod-0014 [Lagsporter] Från vilka kommer lagsporten lacrosse ursprungligen? → Nordamerikas urfolk
+* spod-0182 [Lagsporter] Med vilken del av kroppen får man inte ta bollen i den asiatiska nätsporten sepak takraw? → Händerna
+* spod-0185 [Lagsporter] Vad kallas det i amerikansk fotboll när quarterbacken tacklas innan han hunnit passa? → Sack
+* spod-0188 [Lagsporter] I vilken sport finns positionen shortstop? → Baseboll
+* spod-0191 [Lagsporter] På vilket underlag spelas landhockey på elitnivå numera nästan uteslutande? → Konstgräs
+* spoc-0001 [Landslagshistoria] Mot vilket land spelade Sverige sin första officiella fotbollslandskamp 1908? → Norge
+* spoc-0003 [Landslagshistoria] Från vilket land kom George Raynor, som i praktiken ledde Sverige vid fotbolls-VM 1958? → England
+* spoc-0166 [Landslagshistoria] Vem tog 1991 över som Sveriges förbundskapten i fotboll och ledde laget vid VM 1994? → Tommy Svensson
+* spoc-0167 [Landslagshistoria] Vem efterträdde Erik Hamrén som Sveriges förbundskapten i fotboll 2016? → Janne Andersson
+* spoc-0131 [Landslagsnamn] Vad kallas Sveriges damlandslag i ishockey? → Damkronorna
+* spoc-0132 [Landslagsnamn] Vad kallas Sveriges herrlandslag i fotboll ofta? → Blågult
+* spoc-0134 [Landslagsnamn] Vilket smeknamn har Finlands herrlandslag i ishockey? → Finlands lejon
 spoa-0199 [Ligor] Vilket år grundades engelska Premier League? → 1992
 spoa-0200 [Ligor] Vilken säsong startade den tyska proffsligan Bundesliga? → 1963/64
 spoa-0201 [Ligor] Vilken säsong startade den engelska fotbollsligan? → 1888/1889
@@ -351,7 +594,10 @@ spob-1030 [Längdskidor] Vilken svensk längdskidåkare vann OS-guld på 10 km f
 spo-0212 [Långdistans] Vilken tjeckoslovak vann tre guld i långdistanslöpning vid sommar-OS 1952? → Emil Zátopek
 spob-0218 [Långdistans] Vilka två distanser vann Mo Farah vid både OS 2012 och OS 2016? → 5 000 m och 10 000 m
 spob-0219 [Långdistans] Vilken finländare föll i 10 000-metersfinalen vid OS 1972 men vann ändå på världsrekordtid? → Lasse Virén
+* spoc-0204 [Långlöpare] Vilken norsk löpare vann VM-guld på 10 000 meter 1987? → Ingrid Kristiansen
 spob-1019 [Löparbanan] Hur långt är ett halvmaraton? → Cirka 21 km
+* spoc-0128 [Löparlegender] Hur många världsrekord slog Gunder Hägg under de så kallade 80 dagarna sommaren 1942? → Tio
+* spoc-0129 [Löparlegender] Vem var Gunder Häggs hårdaste konkurrent på medeldistans under 1940-talet? → Arne Andersson
 spoa-0181 [MLB] Vilka två ligors mästare möts i basebollens World Series? → National League och American League
 spoa-0186 [MLB] I vilken ort i delstaten New York ligger basebollens Hall of Fame? → Cooperstown
 spoa-0245 [MLB] Vad heter Nordamerikas stora proffsliga i baseboll? → Major League Baseball
@@ -359,20 +605,48 @@ spob-0205 [Maraton] I vilken stad sprang Eliud Kipchoge 2019 som förste person 
 spob-0211 [Maraton] Vilket stort maratonlopp vann norskan Grete Waitz hela nio gånger? → New York Maraton
 spo-0094 [Maratonhistoria] Vilken japansk löpare försvann mitt i OS-maran 1912 och fullbordade loppet 54 år senare? → Shiso Kanaguri
 spo-0219 [Maratonhistoria] Vilken etiopier vann OS-maraton i Rom 1960 barfota? → Abebe Bikila
+* spod-0046 [Maskotparaden] Vilket djur var Hodori, maskoten vid OS i Seoul 1988? → Tiger
+* spod-0050 [Maskotparaden] Vilket av dessa djur var en av de tre maskotarna vid OS i Sydney 2000? → Näbbdjur
+* spod-0052 [Maskotparaden] Vad föreställde Wenlock och Mandeville, maskotarna vid OS i London 2012? → Ståldroppar
+* spoc-0194 [Mattans män] I vilken sport blev Frank Andersson världsmästare 1977, 1979 och 1982? → Brottning
+* spod-0136 [Med hundspann] I vilken amerikansk delstat körs hundspannsloppet Iditarod? → Alaska
+* spod-0092 [Med racket] Vilken av dessa sporter är en av de fyra grenarna i racketlon? → Squash
+* spod-0094 [Med racket] Hur många väggar omger en squashbana? → Fyra
+* spod-0096 [Med racket] Hur räknas poängen i padel? → Som i tennis
+* spod-0098 [Med racket] Vad slår man på i pickleball? → En perforerad plastboll
+* spod-0100 [Med racket] Vid vilken ställning i ett set spelas normalt tiebreak i tennis? → 6–6
 spob-0221 [Medeldistans] Vilken britt tog OS-guld på 1 500 meter både 1980 och 1984? → Sebastian Coe
 spoa-0015 [Moderna VM] Vilket land förlorade VM-finalen 2018 mot Frankrike? → Kroatien
 spoa-0016 [Moderna VM] Vilket land vann VM-finalen 2022 i Qatar efter straffläggning? → Argentina
 spoa-0017 [Moderna VM] Vilket värdland blev 2022 det första att förlora sin öppningsmatch i ett fotbolls-VM? → Qatar
 spoa-0018 [Moderna VM] Vilka tre länder arrangerade tillsammans fotbolls-VM 2026? → Kanada, USA och Mexiko
+* spoc-0046 [Mot Mora] Vem blev 1923 den första kvinnan att åka Vasaloppet? → Margit Nordin
+* spoc-0049 [Mot Mora] Vilket år direktsändes Vasaloppet i tv för första gången? → 1966
+* spoc-0052 [Motionslopp] Vilken distans springer man i Göteborgsvarvet? → Halvmaraton
+* spoc-0053 [Motionslopp] Vilket år arrangerades Stockholm Marathon för första gången? → 1979
+* spoc-0054 [Motionslopp] Hur lång är motionärernas cykellopp Vätternrundan? → 315 kilometer
+* spoc-0145 [Motionslopp] Hur långt är Lidingöloppets huvudlopp? → 30 kilometer
+* spoc-0233 [Motionslopp] Hur lång är löpartävlingen Tjejmilen i Stockholm? → 10 kilometer
+* spod-0145 [Motorsport] Vad drivs speedwaymotorcyklar med? → Metanol
+* spod-0147 [Motorsport] Hur lång är den klassiska sträckan i dragracing? → En kvarts engelsk mil
+* spod-0149 [Motorsport] Från vilket land kom folkrace till Sverige 1981? → Finland
+* spod-0151 [Motorsport] I vilket land växte biltävlingsformen drifting fram på slingriga bergsvägar? → Japan
 var-0181 [Motorsport] Hur många gånger blev Ayrton Senna världsmästare i Formel 1? → Tre
 spoa-0198 [Mästerskap] Vilket är världens äldsta kontinentala mästerskap i fotboll, spelat första gången 1916? → Copa América
+* spoc-0189 [Mästerskapsorter] Vilken svensk ort arrangerade VM i alpin skidsport 2019? → Åre
+* spoc-0190 [Mästerskapsorter] I vilken svensk stad avgjordes VM i skidskytte 2019? → Östersund
+* spoc-0191 [Mästerskapsorter] I vilken svensk stad avgjordes VM i nordisk skidsport 2015? → Falun
+* spoc-0037 [Målvaktsprofiler] Vilken svensk blev 1985 den förste europé att vinna NHL-priset Vezina Trophy? → Pelle Lindbergh
+* spoc-0213 [Målvaktsprofiler] Vilken svensk målvakt vann Vezina Trophy säsongen 2011–12? → Henrik Lundqvist
+* spoc-0249 [Målvaktsprofiler] För vilket NHL-lag spelade den finländske målvakten Pekka Rinne under större delen av karriären? → Nashville Predators
 spob-0227 [Mångkamp] Vilken av dessa grenar ingår i damernas sjukamp? → Spjutkastning
 spob-0228 [Mångkamp] Vilken amerikanska satte världsrekord i sjukamp med 7 291 poäng vid OS i Seoul 1988? → Jackie Joyner-Kersee
 spob-0907 [Mångkamp] Vilken mångkamp, en idé av Pierre de Coubertin, infördes vid OS i Stockholm 1912? → Modern femkamp
 spob-0908 [Mångkamp] Vilka två moment kombineras i modern femkamps avslutande LaserRun? → Terränglöpning och skytte
+* spoc-0092 [Mångkamp] I vilken sport blev Lars Hall olympisk mästare både 1952 och 1956? → Modern femkamp
 spoa-0135 [NBA] Vad hette NBA när ligan grundades 1946? → Basketball Association of America
 spoa-0136 [NBA] Vilket NBA-lag vann åtta raka mästerskap 1959–1966? → Boston Celtics
-spoa-0137 [NBA] Hur många NBA-titlar vann Bill Russell med Boston Celtics? → Elva
+spoa-0137 [NBA] Hur många NBA-titlar vann Bill Russell med sitt lag? → Elva
 spoa-0140 [NBA] Vad kallas det i NBA att vinna mästerskapet tre år i rad? → Three-peat
 spoa-0236 [NBA] Vad står förkortningen NBA för? → National Basketball Association
 spoa-0189 [NFL-historia] Vilket år blev det tillåtet att passa bollen framåt i amerikansk fotboll? → 1906
@@ -380,12 +654,42 @@ spoa-0190 [NFL-historia] Vad hette NFL när ligan bildades 1920? → American Pr
 spoa-0191 [NFL-historia] Vilken av dessa NFL-klubbar var med redan när ligan bildades 1920? → Chicago Bears
 spoa-0192 [NFL-historia] Vilken konkurrerande liga slogs ihop med NFL 1970? → AFL
 spoa-0195 [NFL-historia] Vilken NFL-klubb vann samtliga matcher under säsongen 1972, slutspelet inräknat? → Miami Dolphins
+* spoc-0035 [NHL-affärer] Vilken stjärna bytte Quebec Nordiques 1992 bort till Philadelphia Flyers mot sex spelare, draftval och pengar? → Eric Lindros
+* spoc-0232 [NHL-draften] Vilket NHL-lag valde Rasmus Dahlin som nummer ett i draften 2018? → Buffalo Sabres
+* spoc-0034 [NHL-pionjärer] För vilket NHL-lag spelade Ulf Sterner säsongen 1964–65? → New York Rangers
+* spoc-0181 [NHL-pionjärer] Vem blev 1996 den förste svenske ishockeyspelaren att väljas in i Hockey Hall of Fame? → Börje Salming
+* spoc-0207 [NHL-pionjärer] För vilket NHL-lag gjorde Håkan Loob 50 mål säsongen 1987–88? → Calgary Flames
 spoa-0096 [NHL-priser] Vilken spelare i NHL belönas med Vézina Trophy? → Ligans bästa målvakt
 spoa-0097 [NHL-priser] Vad belönas med Conn Smythe Trophy i NHL? → Mest värdefulla spelare i slutspelet
 spoa-0098 [NHL-priser] Vilken NHL-utmärkelse ges till årets bäste nykomling? → Calder Memorial Trophy
 spoa-0099 [NHL-priser] Vilket pris får den spelare som gör flest poäng under NHL:s grundserie? → Art Ross Trophy
+* spod-0216 [NHL-priser] Vilken sorts spelare belönas med James Norris Memorial Trophy i NHL? → Bästa back
+* spod-0217 [NHL-priser] Vad belönas med Lady Byng Memorial Trophy i NHL? → Sportsligt uppträdande
+* spod-0218 [NHL-priser] Vem i ett NHL-lag kan få priset Jack Adams Award? → Tränaren
+* spoc-0137 [NHL-rekord] Hur många mål gjorde Teemu Selänne under sin debutsäsong i NHL 1992–93? → 76
+* spoc-0017 [Nationalarenan] Vilken arena ersatte Friends Arena som Sveriges nationalarena för fotboll 2012? → Råsunda
 spo-0213 [Nordisk fotboll] Vilket land vann fotbolls-EM i Sverige 1992 efter att ha fått Jugoslaviens plats? → Danmark
 spo-0211 [Nordiska OS] I vilken nordisk stad hölls sommar-OS 1952? → Helsingfors
+* spoc-0169 [Nordiska förare] Från vilket land kommer formel 1-föraren Valtteri Bottas? → Finland
+* spoc-0170 [Nordiska förare] Från vilket land kommer formel 1-föraren Kevin Magnussen? → Danmark
+* spoc-0199 [Nordiska klubbar] I vilken norsk stad spelar fotbollsklubben Rosenborg BK? → Trondheim
+* spod-0023 [Nordiska lekar] I vilket land har brottningsformen glima levt kvar i obruten tradition? → Island
+* spod-0024 [Nordiska lekar] Vilken amerikansk sport studerade Lauri Pihkala när han skapade den finländska bobollen? → Baseboll
+* spod-0025 [Nordiska lekar] I vilket land uppstod sporten kärringkånk, där männen springer med en kvinna på ryggen? → Finland
+* spoc-0220 [Nordiska serier] Vad kallas Finlands högsta division i ishockey på finska? → Liiga
+* spoc-0221 [Nordiska serier] Vad heter Danmarks högsta fotbollsserie för herrar? → Superligaen
+* spoc-0103 [Norsk fotboll] Vid vilket OS tog Norges herrlandslag i fotboll brons? → 1936
+* spoc-0105 [Norsk fotboll] I vilken engelsk stad är Erling Haaland född? → Leeds
+* spoc-0158 [Norska förare] I vilka två bilsportgrenar har norrmannen Petter Solberg blivit världsmästare? → Rally och rallycross
+* spoc-0067 [Norska legender] Hur många medaljer tog norrmannen Kjetil André Aamodt sammanlagt i alpina OS och VM? → 20
+* spoc-0069 [Norska legender] Vilken alpin gren vann backhopparen Birger Ruud inom kombinationen vid OS 1936? → Störtlopp
+* spoc-0141 [Norska stjärnor] Vilket land representerar fotbollsspelaren Martin Ødegaard? → Norge
+* spoc-0142 [Norska stjärnor] I vilken sport har norskan Therese Johaug blivit världsmästare fjorton gånger? → Längdskidåkning
+* spoc-0143 [Norska stjärnor] I vilken sport tog norrmannen Johannes Høsflot Klæbo tre OS-guld redan vid sina första spel 2018? → Längdskidåkning
+* spoc-0225 [Norska stjärnor] Vilken norsk spelare vann Ballon d'Or för damer 2018? → Ada Hegerberg
+* spoc-0227 [Norska stjärnor] I vilken sport tävlade norrmannen Johannes Thingnes Bø? → Skidskytte
+* spoc-0248 [Norska stjärnor] Vilken sport utövar norrmannen Jakob Ingebrigtsen? → Löpning
+* spoc-0198 [Norska tränare] Vilken norsk fotbollstränare är känd under smeknamnet Drillo? → Egil Olsen
 spo-0101 [Nästan OS] Vilken svensk stad förlorade omröstningen om vinter-OS 1994 med 39 röster mot 45? → Östersund
 spob-0103 [OS i Asien] Vilken japansk stad stod värd för olympiska vinterspelen 1972? → Sapporo
 spob-0104 [OS i Asien] Vilka olympiska sommarspel var de första som hölls i Asien? → Tokyo 1964
@@ -398,10 +702,16 @@ spob-0108 [OS-historia] Vilket land ledde bojkotten av sommar-OS i Moskva 1980? 
 spob-0112 [OS-historia] I vilken konstform vann Pierre de Coubertin själv OS-guld 1912? → Litteratur
 spob-0113 [OS-historia] Vilket år avlades den olympiska eden för första gången vid ett OS? → 1920
 var-0070 [OS-historia] Vilken stad stod värd för ridsporten vid olympiska sommarspelen 1956? → Stockholm
-var-0146 [OS-historia] Vid vilket OS fick maratonloppet sin längd på 42 195 meter? → London 1908
+var-0146 [OS-historia] Vid vilket OS fick maratonloppet sin nuvarande längd? → London 1908
 var-0183 [OS-historia] Vilket år tog Cassius Clay, sedermera Muhammad Ali, OS-guld i Rom? → 1960
 spob-0109 [OS-maskotar] Vilket djur var Waldi, den första officiella OS-maskoten, i München 1972? → En tax
 spob-0110 [OS-maskotar] Vilket djur var Misja, maskoten vid OS i Moskva 1980? → En brunbjörn
+* spod-0045 [OS-maskotar] Vilket djur var Amik, maskoten vid OS i Montréal 1976? → Bäver
+* spod-0047 [OS-maskotar] Vad föreställde Cobi, maskoten vid OS i Barcelona 1992? → En hund
+* spod-0049 [OS-maskotar] Vilken fågel var Sam, maskoten vid OS i Los Angeles 1984? → Vithövdad havsörn
+* spod-0051 [OS-maskotar] Vad bildar stavelserna i namnen på Fuwa, de fem maskotarna vid OS i Peking 2008? → Välkommen till Peking
+* spod-0053 [OS-maskotar] Vad hette maskotarna vid vinter-OS i Lillehammer 1994? → Kristin och Håkon
+* spoc-0030 [OS-skrällar] Vilket land slog sensationellt ut Sverige i OS-kvartsfinalen i ishockey 2002? → Belarus
 spob-0105 [OS-städer] Vilken stad blev 2022 den första att ha arrangerat både sommar- och vinter-OS? → Peking
 spob-0106 [OS-städer] Vilken stad blev 2012 den första att ha arrangerat tre olympiska sommarspel? → London
 spob-1000 [OS-städer] I vilken stad hölls olympiska sommarspelen 2000? → Sydney
@@ -428,12 +738,19 @@ spo-0037 [Olympiska städer] Vilken stad stod värd för det första OS i Sydame
 spob-0120 [Olympiska symboler] Vid vilka spel introducerades den olympiska devisen Citius, Altius, Fortius? → Paris 1924
 spob-0121 [Olympiska symboler] Vad används för att tända den olympiska elden med solens hjälp i Olympia? → En parabolisk spegel
 spob-1009 [Olympiska symboler] Vilken färg har bakgrunden på den olympiska flaggan? → Vit
+* spod-0225 [Olympiska symboler] Vilken grekisk gudinnas altare i Olympia brann det en evig eld på? → Hestias
+* spod-0226 [Olympiska symboler] Vad symboliserar de fem olympiska ringarna? → Världsdelarna
 spo-0024 [Olympiska veteraner] Vilken av dessa idrotter har funnits med vid samtliga moderna sommar-OS? → Fäktning
 spoa-0208 [Ordet soccer] Från vilken sport ville man ursprungligen skilja vanlig fotboll med ordet soccer? → Rugby
 spo-0140 [Ordets ursprung] Från vilken sport kommer uttrycket hattrick ursprungligen? → Cricket
+* spod-0015 [Ordets ursprung] Vad syftar det franska ordet i namnet lacrosse på? → Den böjda klubban
 spob-0100 [Paralympics] I vilken stad hölls de första paralympiska sommarspelen 1960? → Rom
 spob-0101 [Paralympics] I vilken svensk stad hölls de första paralympiska vinterspelen 1976? → Örnsköldsvik
 spob-0102 [Paralympics] Vilken neurolog tog initiativ till Stoke Mandeville Games, föregångaren till Paralympics? → Ludwig Guttmann
+* spod-0082 [Parasport] Vad finns inuti bollen i goalball, så att synskadade spelare kan följa den? → En pingla
+* spod-0083 [Parasport] Vad sitter spelarna i paraishockey på? → Kälkar
+* spod-0084 [Parasport] Vad är inte tillåtet i rullstolscurling, till skillnad från i vanlig curling? → Att sopa isen
+* spod-0085 [Parasport] Vilken sport kallades ursprungligen mördarboll, murderball på engelska? → Rullstolsrugby
 spob-0915 [Pingis] Till hur många poäng spelas ett set i bordtennis sedan 2001? → 11
 spob-0916 [Pingis] Vilken diameter har en bordtennisboll? → 40 mm
 spob-0917 [Pingis] Varifrån kommer namnet ping-pong? → Från ljudet bollen ger
@@ -448,16 +765,30 @@ spoa-0103 [Pokaler] Efter vem är KHL:s segertrofé Gagarin Cup uppkallad? → J
 spoa-0106 [Pokaler] Vad heter segertrofén för svenska mästerskapet i ishockey? → Le Mat-pokalen
 spoa-0194 [Pokaler] Vad heter trofén som vinnaren av Super Bowl får? → Vince Lombardi Trophy
 spoa-0210 [Pokaler] Till vilka lag skulle Stanley Cup ursprungligen delas ut när pokalen skänktes 1892? → Kanadas bästa amatörlag
+* spod-0101 [Pokaler] Efter vilken tidigare spelare är den stora lagtävlingen i tennis för damlandslag uppkallad? → Billie Jean King
+* spod-0103 [Pokaler] Vilken världsdels tennisspelare möter ett lag från övriga världen i Laver Cup? → Europa
+* spod-0105 [Pokaler] Vad är seglingstävlingen America's Cup uppkallad efter? → En skonare
+* spod-0220 [Pokaler] I vilket land spelar klubblagen om Copa del Rey? → Spanien
 spo-0031 [Protest på pallen] Vid vilket OS protesterade Tommie Smith och John Carlos på prispallen? → Mexico City 1968
+* spod-0026 [På Gotland] Vilken gotländsk idrott går ut på att kasta iväg en drygt fyra meter lång granstock? → Stångstörtning
 spob-0924 [På brädan] Vilken skateboardåkare blev först i världen med en 900-gradersrotation i en tävling? → Tony Hawk
 spob-1012 [På cykeln] Hur länge pågår cykelns stora etapplopp, som Tour de France? → Ungefär tre veckor
 var-0001 [På fotbollsplanen] Hur många spelare har ett fotbollslag normalt på planen samtidigt? → Elva
+* spod-0075 [På friidrottsarenan] Vad kallas det när en längd- eller trestegshoppare trampar över avstampsbrädan? → Övertramp
+* spod-0077 [På friidrottsarenan] Vad förbinder klotet med handtaget i släggkastning? → En vajer
+* spod-0079 [På friidrottsarenan] Vilket material slog igenom i stavhoppet 1961 och revolutionerade grenen? → Glasfiber
+* spod-0081 [På friidrottsarenan] Hur måste tävlingsgångarens främre ben vara när foten sätts i marken? → Sträckt
 spo-0001 [På golfbanan] Vad kallas det i golf att gå ett hål på tre slag under par? → Albatross
 spo-0002 [På golfbanan] I vilken skotsk ort finns golfklubben som tillsammans med USGA fastställer golfreglerna? → St Andrews
 spo-0141 [På golfbanan] Vad kallas den kortklippta ytan kring hålet på en golfbana? → Green
 spo-0176 [På golfbanan] Vad kallas det i golf när bollen går i hål på första slaget från tee? → Hole-in-one
 spo-0195 [På golfbanan] Var vann Tiger Woods sin första majortävling i april 1997? → Augusta
 spob-1010 [På golfbanan] Hur många hål har en golfbana av full storlek? → 18
+* spod-0062 [På golfbanan] Vad är en bunker på en golfbana? → Ett hinder med sand
+* spod-0063 [På golfbanan] Vad ropar en golfspelare för att varna om bollen kan träffa någon? → Fore
+* spod-0064 [På golfbanan] Vad kallas medhjälparen som bär golfspelarens bag och kan ge råd om klubbval? → Caddie
+* spod-0066 [På golfbanan] Vad kallas det i sällskapsgolf när man får slå om ett misslyckat slag utan att det räknas? → Mulligan
+* spod-0067 [På golfbanan] Vad kallas det i matchspel när en spelare leder med lika många hål som återstår? → Dormie
 spob-0406 [På gruset] Vad var Roland Garros, som tennisarenan för Franska öppna är uppkallad efter? → Flygpionjär
 spob-0410 [På gruset] Vem blev 2009 den förste att besegra Rafael Nadal i Franska öppna? → Robin Söderling
 spob-0411 [På gruset] Hur många gånger vann Rafael Nadal Franska öppna i herrsingel? → 14
@@ -467,17 +798,50 @@ spob-0407 [På gräset] Hur många singeltitlar i Wimbledon vann Martina Navrati
 spob-0413 [På gräset] Vem blev 2013 den förste britten på 77 år att vinna herrsingeln i Wimbledon? → Andy Murray
 spob-0417 [På gräset] Vilket annat spel än tennis finns med i namnet på klubben som arrangerar Wimbledon? → Krocket
 spob-1026 [På gräset] Under vilka månader spelas Wimbledonmästerskapen? → Juni och juli
+* spod-0236 [På gräsmattan] Med vad slår man klotet genom bågarna i krocket? → En träklubba
+* spod-0237 [På gräsmattan] Vilket spel ska Francis Drake ha spelat när spanska armadan närmade sig 1588? → Bowls
+* spod-0198 [På hemmaplan] I vilken stad ligger fotbollsarenan Signal Iduna Park, tidigare Westfalenstadion? → Dortmund
+* spod-0202 [På hemmaplan] Vad gestaltar formen på den stora fotbollsarenan Soccer City i Johannesburg? → En afrikansk kruka
+* spod-0206 [På hemmaplan] I vilken stad ligger den klassiska basebollarenan Fenway Park? → Boston
+* spod-0210 [På hemmaplan] I vilken stad ligger Skottlands nationalarena för fotboll, Hampden Park? → Glasgow
+* spod-0214 [På hemmaplan] Vilken klubb har Johan Cruijff Arena som hemmaplan? → Ajax
+* spoc-0062 [På isen] Vilken svensk skipper ledde sitt curlinglag till OS-guld både 2006 och 2010? → Anette Norberg
+* spod-0031 [På isen] Vilken issport skapades i Kanada 1963 som ett alternativ till ishockey för flickor? → Ringette
+* spod-0122 [På isen] Vad driver en isjakt framåt? → Vinden
+* spod-0132 [På isen] I vilken sport kan man få se en lutz? → Konståkning
+* spod-0135 [På isen] Vad sitter det på motorcykeldäcken i isracing? → Långa stålspikar
 var-0008 [På isen] Hur många perioder har en ordinarie ishockeymatch? → Tre
 var-0055 [På isen] Hur många spelare har ett bandylag på isen samtidigt? → Elva
 var-0147 [På isen] Vad hette ishockeyligan SHL tidigare? → Elitserien
 var-0182 [På isen] Vilken ishockeyliga delar ut Stanley Cup till sin slutspelsvinnare? → NHL
+* spod-0244 [På kartan] Vilket hjälpmedel har orienteraren med sig utöver kartan? → Kompass
 spoa-0063 [På läktaren] Vilken sång har Liverpool FC:s supportrar sjungit sedan 1960-talet och står på klubbmärket? → You'll Never Walk Alone
+* spod-0059 [På läktaren] Vad kallas publikens stora dekorationer med banderoller och flaggor när laget springer in på planen? → Tifo
+* spod-0179 [På läktaren] Vad heter den högljudda plasttutan som blev känd under fotbolls-VM i Sydafrika 2010? → Vuvuzela
+* spod-0180 [På läktaren] Vad låter många ishockeyspelare bli att raka under slutspelet? → Skägget
+* spod-0181 [På läktaren] Vilka var de första cheerleaders vid amerikansk fotboll på 1800-talet? → Män
+* spod-0172 [På löparbanan] Vad måste löparna föra med sig runt banan i en stafett? → En pinne
+* spod-0173 [På löparbanan] Vad kallas det när en löpare ger sig av innan startsignalen har gått? → Tjuvstart
+* spod-0174 [På löparbanan] Vid vilken sorts tävling togs det första målfotot, i USA 1881? → Hästkapplöpning
+* spod-0175 [På löparbanan] I vilket land springs ultraloppet Comrades Marathon? → Sydafrika
 spob-0710 [På mattan] I vilken brottningsstil får man inte ta grepp under motståndarens höft? → Grekisk-romersk stil
+* spoc-0093 [På mattan] Hur många OS-guld vann brottaren Ivar Johansson vid ett och samma OS, i Los Angeles 1932? → Två
+* spod-0171 [På pisten] I vilken fäktgren får man poäng både för hugg och stötar? → Sabel
+* spod-0055 [På planen] Vad kallas det när en spelare råkar få in bollen i sitt eget lags mål? → Självmål
+* spod-0137 [På racerbanan] Vad driver bilarna i racingserien Formel E? → El
+* spod-0139 [På racerbanan] Vad får förarna inte göra i Formel 1 så länge säkerhetsbilen är ute på banan? → Köra om
+* spod-0141 [På racerbanan] Vilken form har den japanska racerbanan Suzuka? → En åtta
+* spod-0143 [På racerbanan] I vilken stad ligger racerbanan Interlagos? → São Paulo
+* spod-0238 [På rullar] Vad har spelarna på fötterna i roller derby? → Rullskridskor
+* spod-0239 [På rullar] Vad heter skateboardtricket där åkaren hoppar upp med brädan utan att ta i den med händerna? → Ollie
+* spod-0129 [På skidor] Vad väntar en skidskytt som bommar i till exempel en sprinttävling? → Straffrunda
+* spod-0130 [På skidor] Hur många måltavlor ska en skidskytt träffa vid varje skjutning? → Fem
 spob-0303 [På skridsko] Hur många guld i hastighetsåkning på skridskor vann Eric Heiden vid vinter-OS 1980? → Fem
 spob-0323 [På skridsko] Vad kallas skridskon där hälen sitter löst, ungefär som på en längdskida? → Klappskridsko
 spob-0324 [På skridsko] På vilken svensk arena invigdes världens första konstfrusna 400-metersbana för hastighetsåkning på skridskor? → Ullevi
 spob-1033 [På skridsko] Hur många OS-guld vann skridskoåkaren Tomas Gustafson? → Tre
 spo-0104 [På skridskor] Vilken norsk skridskoåkare vann de tre längre distanserna vid OS i Oslo 1952? → Hjalmar Andersen
+* spoc-0061 [På skridskor] På vilka två distanser vann Nils van der Poel OS-guld vid vinter-OS 2022? → 5 000 meter och 10 000 meter
 spob-1013 [På startlinjen] Vad kallas den främsta startpositionen i ett race? → Pole position
 spob-0714 [På tatamin] Från vilket land kom Anton Geesink, som vann den öppna judoklassen vid OS i Tokyo 1964? → Nederländerna
 spob-1014 [På tatamin] Vilken färg har bältet hos en judoka med första till femte dan? → Svart
@@ -488,6 +852,10 @@ spob-1016 [På travbanan] I vilken hästsport kör kusken en tvåhjulig vagn som
 spob-0615 [På två hjul] På vilken ö körs motorcykeltävlingen Tourist Trophy sedan 1907? → Isle of Man
 spob-0616 [På två hjul] Vilken italiensk motorcykelförare kallas The Doctor? → Valentino Rossi
 spob-0617 [På två hjul] I vilken sport blev Tony Rickardsson sexfaldig individuell världsmästare? → Speedway
+* spod-0153 [På två hjul] Vad kallas den ovala banan med doserade kurvor där man tävlar i bancykling? → Velodrom
+* spod-0154 [På två hjul] Vad saknar en bancykel? → Bromsar
+* spod-0155 [På två hjul] Vad betyder det franska ordet peloton, som används om klungan i cykellopp? → Pluton
+* spod-0156 [På två hjul] Hur startar cyklisterna i ett individuellt tempolopp? → En i taget
 spob-0805 [På vattnet] Vilka två universitet tävlar mot varandra i roddtävlingen The Boat Race? → Oxford och Cambridge
 spob-0806 [På vattnet] Vad kallas den person i en roddbåt som styr men inte ror? → Styrman
 spob-0808 [På vattnet] Vad står bokstaven K för i kanotklasser som K1, K2 och K4? → Kajak
@@ -495,18 +863,34 @@ spob-0511 [På velodromen] Från vilket land kommer bancykelgrenen keirin? → J
 spob-0922 [På väggen] Vilka tre grenar tävlade man i inom sportklättring vid OS i Tokyo? → Speed, lead och boulder
 spob-0923 [På väggen] Vad kallas den tjocka madrassen som skyddar vid fall i bouldering? → Crash pad
 spob-0817 [På vågen] Var har surfingen sitt ursprung? → Hawaii
+* spod-0110 [På vågorna] Vad drar en kitesurfare fram över vattnet? → En drake
+* spod-0111 [På vågorna] Vad syftar ordet wake på i wakeboard? → Båtens svallvåg
+* spod-0112 [På vågorna] Vad drar vanligen en vattenskidåkare? → En motorbåt
 spob-0603 [Racerbanor] Hur gick starten till i Le Mans 24-timmars fram till 1969? → Förarna sprang över banan till bilarna
 spob-0604 [Racerbanor] Vad dricker vinnaren av Indianapolis 500 traditionellt i vinnarcirkeln? → Mjölk
 spob-1101 [Racerbanor] Vilken tid på dagen går starten i Le Mans 24-timmars traditionellt? → Klockan 16.00
+* spoc-0209 [Racerfamiljer] Vilken racerförare är son till 1982 års formel 1-världsmästare Keke Rosberg? → Nico Rosberg
 spob-0605 [Racerförare] Vilken brittisk förare vann Indianapolis 500 1966, Le Mans 1972 och Monacos GP fem gånger? → Graham Hill
 spob-0618 [Racerförare] Vilken svensk vann racerklassikern Indianapolis 500 år 2022? → Marcus Ericsson
 spo-0054 [Racket och nät] Vilket år spelades tennisens Davis Cup för första gången? → 1900
 spo-0055 [Racket och nät] Vilket år inleddes den öppna eran, då även proffs fick spela tennisens Grand Slam-turneringar? → 1968
 spo-0170 [Racketsport] I vilken racketsport slår man en fjäderboll fram och tillbaka över ett nät? → Badminton
+* spoc-0171 [Racketsport] Vilken nation tävlar tennisspelaren Casper Ruud för? → Norge
+* spoc-0231 [Racketsport] I vilken sport tog Truls Möregårdh OS-silver 2024? → Bordtennis
+* spod-0093 [Racketsport] Hur många fjädrar har en badmintonboll? → 16
+* spod-0095 [Racketsport] Vilken färg har de två prickarna på tävlingsspelarnas squashboll? → Gul
+* spod-0097 [Racketsport] Hur måste serven slås i padel? → Underifrån
+* spod-0099 [Racketsport] I vilken amerikansk delstat uppfanns pickleball på en ö 1965? → Washington
+* spoc-0106 [Radioklassiker] Vilket land besegrades av Norge 1981 i den VM-kvalmatch som radiokommentatorn Bjørge Lillelien blev berömd för? → England
 spob-0612 [Rally] Till vilken stad flyttade Svenska rallyt sin bas 2022, efter över 50 år i Värmland? → Umeå
 spob-0613 [Rally] Till vilken världsdel flyttades Dakarrallyt 2009? → Sydamerika
 spob-0614 [Rally] I vilket land låg målstaden för det ursprungliga Paris–Dakar-rallyt? → Senegal
 spob-0619 [Rally] Vem blev 1979 den förste officielle världsmästaren i rally? → Björn Waldegård
+* spoc-0088 [Rally] Med vilket bilmärke blev Stig Blomqvist rallyvärldsmästare 1984? → Audi
+* spoc-0156 [Rally] Under vilken årstid har Svenska rallyt körts sedan 1965? → Vinter
+* spoc-0094 [Ridsport] I vilken ridsportgren vann Henri Saint Cyr fyra olympiska guld? → Dressyr
+* spoc-0095 [Ridsport] Vad heter hästen som Peder Fredricson tog tre OS-medaljer i banhoppning med? → H&M All In
+* spoc-0197 [Ridsport] Inom vilken sport har Malin Baryard-Johnsson nått stora internationella framgångar? → Hästhoppning
 spoa-0090 [Rinken] Hur bred är en ishockeymålbur? → 183 centimeter
 spoa-0091 [Rinken] Hur stor diameter har en ishockeypuck? → 7,62 centimeter
 spoa-0233 [Rinken] Vad kallas den vägg som omger en ishockeyrink? → Sarg
@@ -525,15 +909,36 @@ spoa-0157 [Rugbyregler] Vad kallas rugbyns fasta situation där lagens forwards 
 spoa-0161 [Rugbyturneringar] Vilket land blev år 2000 det sjätte landet i rugbyturneringen Six Nations? → Italien
 spoa-0162 [Rugbyturneringar] Vilken variant av rugby kom med i de olympiska spelen 2016? → Sjumannarugby
 spoa-0218 [Rugbyturneringar] Vilka fyra lag spelade rugbyturneringen som senare blev Six Nations när den startade 1883? → England, Irland, Skottland och Wales
+* spoc-0107 [Sagoön] Vilket land slogs ut av Island i åttondelsfinalen vid fotbolls-EM 2016? → England
+* spoc-0108 [Sagoön] Vilket år spelade Island sitt första fotbolls-VM? → 2018
+* spoc-0174 [Sagoön] Vilket land kommer fotbollsspelaren Eiður Guðjohnsen från? → Island
+* spoc-0184 [Sagoön] Vilket lands herrlandslag tog OS-silver i handboll 2008, efter finalförlust mot Frankrike? → Island
+* spoc-0091 [Seglare och formgivare] Vilken bilmodell formgav OS-seglaren Pelle Petterson? → Volvo P1800
 spob-0807 [Segling] Vilken klubb behöll seglingens America's Cup utan avbrott från 1851 till 1983? → New York Yacht Club
+* spoc-0041 [Seriesystemet] Sedan vilken säsong har Sveriges högsta ishockeyserie, numera SHL, spelats i sin moderna form? → 1975/1976
+* spoc-0216 [Seriesystemet] Vilken sport spelas i Svenska Superligan, SSL? → Innebandy
+* spoc-0217 [Seriesystemet] Vad heter Sveriges högsta division i fotboll för damer? → Damallsvenskan
+* spoc-0235 [Seriesystemet] Vad heter den näst högsta divisionen i svensk herrfotboll sedan år 2000? → Superettan
+* spoc-0236 [Seriesystemet] Vad heter den näst högsta divisionen i svensk ishockey för herrar? → Hockeyallsvenskan
+* spoc-0079 [Simhistoria] Med hur liten marginal vann Gunnar Larsson 400 meter medley vid OS i München 1972? → Två tusendelar
+* spoc-0151 [Simhistoria] I vilken gren tog Lars Frölander OS-guld 2000? → 100 meter fjärilsim
 spob-0809 [Simlegender] Vilken filmroll gjorde den olympiske simmaren Johnny Weissmuller berömd? → Tarzan
 spob-0810 [Simlegender] Vem blev 1926 den första kvinnan att simma över Engelska kanalen? → Gertrude Ederle
 spo-0026 [Skandaler] Vem diskvalificerades i efterhand som femkampssegrare 1912 för att ha spelat baseboll som halvproffs? → Jim Thorpe
+* spoc-0070 [Skid-VM 1982] Vad hände Oddvar Brå strax före mål på sista stafettsträckan vid skid-VM 1982? → Han bröt av ena staven
+* spoc-0060 [Skiddrottningar] Vilken svensk längdåkare tog OS-guld på både 5 och 10 km i Grenoble 1968? → Toini Gustafsson
+* spoc-0154 [Skiddrottningar] Vilket etapplopp i längdskidåkning vann Charlotte Kalla 2008 som första svensk? → Tour de Ski
+* spoc-0196 [Skiddrottningar] I vilken längdskidgren har Jonna Sundling vunnit både OS- och VM-guld? → Sprint
+* spoc-0059 [Skidkungar] Hur många olympiska medaljer tog längdåkaren Sixten Jernberg totalt? → Nio
 spob-0305 [Skidskytte] Under vilket namn fanns skidskytte med vid de första olympiska vinterspelen 1924? → Militärpatrull
 spob-0306 [Skidskytte] Hur långt är skjutavståndet till måltavlorna i skidskytte? → 50 meter
 spob-0314 [Skidskytte] I vilken sport vann norrmannen Ole Einar Bjørndalen alla fyra tävlingar vid OS 2002? → Skidskytte
 spob-1020 [Skidskytte] Vilka två sporter kombineras i skidskytte? → Längdskidåkning och skytte
 spob-1031 [Skidskytte] I vilken sport vann Magdalena Forsberg världscupen sex år i rad, 1997–2002? → Skidskytte
+* spoc-0063 [Skidskytte] Vilken svensk vann den första olympiska skidskyttetävlingen, i Squaw Valley 1960? → Klas Lestander
+* spoc-0066 [Skidskytte] På vilken distans tog Hanna Öberg OS-guld i skidskytte 2018? → 15 km
+* spoc-0140 [Skidstäder] Vilken finländsk stad med Salpausselkä-backarna har arrangerat flera VM i nordisk skidsport? → Lahtis
+* spoc-0020 [Skotsk hjälte] Vilken skotsk klubb värvade Henrik Larsson från Feyenoord 1997? → Celtic
 spo-0116 [Skrällar] Vilket land besegrade Italien med 1–0 vid fotbolls-VM 1966? → Nordkorea
 spoa-0022 [Skyttekungar] Vilken fransman gjorde 13 mål vid fotbolls-VM 1958 i Sverige? → Just Fontaine
 spoa-0023 [Skyttekungar] Vilken tysk gjorde totalt 16 mål i VM-slutspel mellan 2002 och 2014? → Miroslav Klose
@@ -547,16 +952,41 @@ spoa-0066 [Smeknamn] Vilket fotbollslandslag kallas The Socceroos? → Australie
 spoa-0067 [Smeknamn] Vilket fotbollslandslag kallas Gli azzurri, de blå? → Italien
 spoa-0068 [Smeknamn] Vilket landslag kallades Clockwork Orange under storhetstiden 1974–1978? → Nederländerna
 spoa-0125 [Smeknamn] Efter vilken tv-serie har Frankrikes handbollslandslag fått smeknamnet Les Experts? → CSI
+* spoc-0023 [Smeknamn] Vilken svensk idrottsförening har smeknamnet Bajen? → Hammarby IF
+* spoc-0042 [Smeknamn] Vilket smeknamn antog Frölunda HC inför säsongen 1995/96? → Indians
+* spoc-0193 [Smeknamn] Vilket smeknamn har fotbollsspelaren Henrik Larsson? → Henke
+* spoc-0016 [Sommaren 1994] Vilket land besegrades av Sverige med 4–0 i bronsmatchen vid fotbolls-VM 1994? → Bulgarien
+* spoc-0168 [Sommaren 2018] Vem gjorde Sveriges segermål mot Schweiz i åttondelsfinalen vid fotbolls-VM 2018? → Emil Forsberg
+* spoc-0089 [Speedway] Hur många individuella VM-guld i speedway vann Ove Fundin? → Fem
+* spoc-0138 [Spjutnationen] Vilken finländare vann spjutkastning vid friidrotts-VM 2007? → Tero Pitkämäki
 var-0031 [Sporthistoria] Vad kallades volleybollen ursprungligen när den uppfanns 1895? → Mintonette
 var-0059 [Sporthistoria] Vem räknas som basketsportens upphovsman? → James Naismith
-var-0209 [Sporthistoria] Badminton har fått namn efter en egendom som tillhörde vilken adelsman? → Hertigen av Beaufort
+var-0209 [Sporthistoria] Vilken adelsmans egendom har gett namn åt en känd racketsport? → Hertigen av Beaufort
 spo-0215 [Sprintkungar] Vilket land representerade sprintern Usain Bolt? → Jamaica
 spob-0215 [Sprintstjärnor] Vilken amerikanska, kallad Den svarta gasellen, vann tre OS-guld i sprint i Rom 1960? → Wilma Rudolph
 spob-0216 [Sprintstjärnor] Vilka två distanser blev Michael Johnson 1996 den förste att vinna vid ett och samma OS? → 200 och 400 meter
 spob-0223 [Sprintstjärnor] Vid vilket mästerskap sprang Usain Bolt 100 meter på 9,58? → VM i Berlin 2009
+* spoc-0058 [Spurtstrider] Med hur liten marginal slog Thomas Wassberg finländaren Juha Mieto på 15 km vid OS 1980? → En hundradels sekund
 spob-0229 [Stafett] Vem får enligt reglerna plocka upp en tappad stafettpinne i friidrott? → Löparen som tappade den
+* spoc-0179 [Stanley Cup] Med vilket NHL-lag vann Nicklas Bäckström Stanley Cup 2018? → Washington Capitals
+* spoc-0180 [Stanley Cup] Med vilket NHL-lag vann backen Victor Hedman Stanley Cup 2020 och 2021? → Tampa Bay Lightning
+* spoc-0242 [Stanley Cup] Vem blev 2008 den förste europeiske lagkaptenen att lyfta Stanley Cup? → Nicklas Lidström
+* spoc-0157 [Starka män] Vilken sport spelade den isländske strongmanen Hafþór Júlíus Björnsson professionellt tidigare? → Basket
+* spoc-0127 [Stavhoppsstjärnan] I vilken amerikansk delstat är stavhopparen Armand Duplantis född och uppvuxen? → Louisiana
+* spoc-0176 [Stavhoppsstjärnan] Vilken svensk friidrottare har smeknamnet Mondo? → Armand Duplantis
+* spoc-0056 [Stenmark] Varför fick Ingemar Stenmark inte tävla vid vinter-OS 1984? → Han ansågs som proffs
+* spoc-0057 [Stenmark] Vid vilket vinter-OS vann Ingemar Stenmark guld i både slalom och storslalom? → 1980
+* spoc-0130 [Stockholm 1912] Vilket yrke hade de flesta i Sveriges guldlag i dragkamp vid OS 1912? → Poliser
+* spoc-0240 [Stora scener] Inför vilket mästerskap byggdes Ullevi i Göteborg? → Fotbolls-VM 1958
+* spoc-0241 [Stora scener] Vilket mästerskap var det första stora evenemanget i Globen efter invigningen 1989? → Ishockey-VM för herrar
+* spod-0086 [Stora spel] Vilka tävlar i Universiaden? → Universitetsstudenter
+* spod-0087 [Stora spel] Vem i familjen Kennedy grundade idrottsorganisationen Special Olympics 1968? → Eunice Kennedy Shriver
+* spod-0088 [Stora spel] Vad hette Samväldesspelen när de började hållas 1930? → Brittiska imperiespelen
+* spod-0089 [Stora spel] Vilken tv-kanal äger och producerar extremsportevenemanget X Games? → ESPN
+* spod-0090 [Stora spel] Vad utmärker idrotterna i World Games? → De ingår inte i de olympiska spelen
+* spod-0091 [Stora spel] Vilken ålder ska deltagarna ha i de olympiska spelen för ungdomar? → 14–18 år
 spo-0117 [Straffdrama] Vilket år avgjordes en VM-final i fotboll för första gången på straffsparkar? → 1994
-spo-0153 [Straffdrama] Vilket land förlorade VM-finalen i fotboll 1994 på straffsparkar? → Italien
+spo-0153 [Straffdrama] Vilket land förlorade VM-finalen i fotboll 1994? → Italien
 spoa-0044 [Straffpunkten] Vilken tjeckoslovak har gett namn åt en löst chippad straff mitt i målet? → Antonín Panenka
 spoa-0205 [Straffpunkten] Vilken före detta domare brukar anses ha kommit på idén med straffsparksläggning? → Karl Wald
 spob-0706 [Sumo] Vad kallas den högsta rangen inom sumo? → Yokozuna
@@ -565,7 +995,7 @@ spoa-0193 [Super Bowl] Med vilka siffror numreras Super Bowl-matcherna? → Rome
 spo-0022 [Svensk OS-historia] Var i Sverige hölls så kallade olympiska spel redan 1834? → Ramlösa
 spo-0033 [Svensk OS-historia] Vad fälldes femkamparen Hans-Gunnar Liljenwall för, som förste dopade i OS, 1968? → Alkohol
 spo-0036 [Svensk OS-historia] Vilka sommarspel är de enda som Sverige inte deltog i? → St. Louis 1904
-spo-0161 [Svensk bordtennis] Vad kallas Jan-Ove Waldner bland annat i Kina? → Det evigt gröna trädet
+spo-0161 [Svensk bordtennis] Vad kallas den svenske bordtennislegenden bland annat i Kina? → Det evigt gröna trädet
 spo-0162 [Svensk bordtennis] Vilken svensk var först från ett icke-asiatiskt land att ta OS-guld i bordtennis? → Jan-Ove Waldner
 spo-0158 [Svensk boxning] Vem besegrade Ingemar Johansson när han blev världsmästare i tungvikt 1959? → Floyd Patterson
 spo-0159 [Svensk boxning] Vilket smeknamn hade tungviktsboxaren Ingemar Johansson? → Ingo
@@ -591,6 +1021,10 @@ spob-0226 [Svensk friidrott] Vilken svensk trestegshoppare vann OS-guld i Aten 2
 spo-0160 [Svensk golf] Vilken svensk golfspelare ställde 2003 upp i en tävling på herrarnas PGA-tour? → Annika Sörenstam
 spo-0066 [Svensk idrottshistoria] Vilket år totalförbjöds professionell boxning i Sverige? → 1970
 spo-0075 [Svensk idrottshistoria] Vilken sport gick ishockeyn om som svensk publiksport 1955? → Bandy
+* spoc-0087 [Svensk motorsport] Vilken svensk vann IndyCar-mästerskapet 1998 och Indianapolis 500 året därpå? → Kenny Bräck
+* spoc-0155 [Svensk motorsport] Vad heter dokumentärfilmen från 2017 om formel 1-föraren Ronnie Peterson? → Superswede
+* spoc-0187 [Svensk motorsport] I vilken racingserie vann Mattias Ekström mästerskapet 2004 och 2007? → DTM
+* spoc-0245 [Svensk motorsport] I vilken amerikansk racingserie blev Felix Rosenqvist årets nykomling 2019? → IndyCar
 spob-0814 [Svensk simning] På vilken distans vann Sarah Sjöström OS-guld i Rio de Janeiro 2016? → 100 meter fjärilsim
 spob-0815 [Svensk simning] På vilken distans vann Arne Borg OS-guld i Amsterdam 1928? → 1 500 m frisim
 spob-0816 [Svensk simning] Hur lång är huvudsträckan i Vansbrosimningen? → 3 000 meter
@@ -598,6 +1032,9 @@ spo-0166 [Svensk skidåkning] I vilken gren tog Anja Pärson OS-guld i Turin 200
 spo-0168 [Svensk skidåkning] Hur många världscupsegrar tog Ingemar Stenmark under sin karriär? → 86
 spo-0154 [Svensk tennis] Vilken svensk tennisspelare blev världsetta i singel i september 1988? → Mats Wilander
 spo-0155 [Svensk tennis] Vilken svensk vann 1983 som förste spelare alla fyra Grand Slam-turneringarna för juniorer samma år? → Stefan Edberg
+* spoc-0009 [Svensk tränare] Vilket landslag ledde Lars Lagerbäck vid fotbolls-VM 2010? → Nigeria
+* spoc-0150 [Svensk tränare] Vilket nordamerikanskt landslag var Sven-Göran Eriksson förbundskapten för? → Mexiko
+* spoc-0250 [Svensk tränare] Vilket nordiskt lands förbundskapten i fotboll blev Lars Lagerbäck 2017? → Norge
 var-0016 [Svenska idrottsprofiler] I vilken fjällby växte slalomåkaren Ingemar Stenmark upp? → Tärnaby
 var-0062 [Svenska idrottsprofiler] I vilken gren tog Stefan Holm OS-guld i Aten 2004? → Höjdhopp
 var-0063 [Svenska idrottsprofiler] Vem avgjorde OS-finalen i ishockey 1994 med en berömd straff? → Peter Forsberg
@@ -605,6 +1042,11 @@ var-0010 [Svenska lopp] Mellan vilka orter går Vasaloppet? → Sälen och Mora
 var-0046 [Svenska lopp] Vilket löplopp ingår i En svensk klassiker? → Lidingöloppet
 var-0047 [Svenska lopp] Vilket år kördes det första Vasaloppet? → 1922
 var-0064 [Svenska lopp] I vilken stad startar och slutar cykelloppet Vätternrundan? → Motala
+* spoc-0230 [Svenska mästare] Vilken klubb blev svensk mästare i fotboll för herrar 2025? → Mjällby AIF
+* spoc-0144 [Svenskar i Barcelona] Med vilken klubb vann Henrik Larsson Champions League? → FC Barcelona
+* spoc-0178 [Svenskar i England] I vilken engelsk klubb blev Freddie Ljungberg ligamästare två gånger? → Arsenal
+* spoc-0206 [Svenskar i England] Vilken engelsk klubb proffsade landslagskaptenen Glenn Hysén i? → Liverpool
+* spoc-0214 [Svenskar i England] I vilken engelsk klubb blev Olof Mellberg lagkapten efter flytten 2001? → Aston Villa
 spoa-0107 [Svenskar i NHL] I vilket NHL-lag spelade Börje Salming efter flytten till Kanada 1973? → Toronto Maple Leafs
 spoa-0108 [Svenskar i NHL] Vilken svensk blev 1989 den förste europé att väljas som nummer ett i NHL-draften? → Mats Sundin
 spoa-0109 [Svenskar i NHL] Vilken svensk back utsågs 2007 av The Hockey News till Tidernas europé i NHL? → Nicklas Lidström
@@ -613,6 +1055,9 @@ spoa-0111 [Svenskar i NHL] För vilket NHL-lag spelade centern Henrik Sedin frå
 spoa-0038 [Taktiktavlan] Vilket spelsätt med korta passningar förknippas med Spanien och FC Barcelona på 2000-talet? → Tiki-taka
 spoa-0039 [Taktiktavlan] Vad heter det defensiva italienska spelsystem som slog igenom på 1960-talet? → Catenaccio
 spoa-0040 [Taktiktavlan] Vilken förbundskapten införde totalfotbollen i Nederländernas landslag inför VM 1974? → Rinus Michels
+* spod-0072 [Teknik i sporten] Vad heter datorsystemet som följer bollens bana och avgör tveksamma linjedomslut i tennis? → Hawk-Eye
+* spod-0227 [Teknik i sporten] Vad gör ismaskinen med isen innan den lägger på nytt vatten? → Hyvlar den
+* spod-0228 [Teknik i sporten] Vad öppnades på en Formel 1-bil när föraren använde systemet DRS? → En del av bakvingen
 spo-0190 [Tennis] På vilket underlag spelas Franska öppna i tennis? → Grus
 spob-1028 [Tennis] Vilket land representerar tennisspelaren Novak Đoković? → Serbien
 spob-1034 [Tennis] Vem blev 2010 den första danska att toppa världsrankingen i tennis? → Caroline Wozniacki
@@ -622,6 +1067,7 @@ var-0073 [Tennis] Vad kallas ställningen 40 lika i tennis på engelska? → Deu
 var-0145 [Tennis] Vilket år spelades Wimbledonmästerskapen för första gången? → 1877
 var-0148 [Tennis] Hur räknas de första poängen i ett game i tennis? → 15, 30, 40
 spo-0052 [Tennisens ursprung] Vad kallade Walter Wingfield ursprungligen sitt nya spel, som blev tennis? → Sphairistikè
+* spoc-0210 [Tennishistoria] Vilken svensk vann Franska mästerskapen i tennis 1957? → Sven Davidson
 spob-0408 [Tennislegender] Vem besegrade Billie Jean King i den så kallade kampen mellan könen 1973? → Bobby Riggs
 spob-0409 [Tennislegender] Vem blev 1975 den förste svarte manlige spelaren att vinna Wimbledon? → Arthur Ashe
 spob-0412 [Tennislegender] I vilken stad är tennisstjärnan Roger Federer född? → Basel
@@ -629,32 +1075,64 @@ spob-0414 [Tennislegender] Vilken brittisk tennisspelare från 1930-talet grunda
 spob-1027 [Tennislegender] På vilken ö är tennisspelaren Rafael Nadal född? → Mallorca
 spo-0056 [Tennisstjärnor] Vem blev 1926 den första tennisspelaren att skriva på ett proffskontrakt? → Suzanne Lenglen
 spo-0191 [Tennisstjärnor] Hur gammal var Boris Becker när han vann Wimbledon 1985? → 17 år
+* spoc-0082 [Tennisstäder] I vilken stad växte Björn Borg upp? → Södertälje
+* spoc-0083 [Tennisstäder] I vilken stad föddes tennisstjärnan Stefan Edberg? → Västervik
+* spoc-0188 [Tennisstäder] På vilken ort spelas tennisturneringen Swedish Open på grus varje sommar? → Båstad
 spo-0058 [Tennistermer] Vad kallas noll poäng i tennis på engelska? → Love
 spo-0136 [Tennistermer] Vad kallas tennisens fyra största turneringar gemensamt? → Grand Slam
 spo-0137 [Tennistermer] Vad kallas ett tennisslag där bollen träffas innan den studsat? → Volley
 spo-0138 [Tennistermer] Vad kallas en serve i tennis som mottagaren inte ens når? → Ess
 spo-0218 [Tennistermer] Vad kallas det i tennis när en spelare samma år vinner alla fyra Grand Slam-turneringarna och OS-guld? → Golden Grand Slam
+* spod-0117 [Till sjöss] Vad kallas det stora, buktiga segel som används när vinden kommer bakifrån? → Spinnaker
+* spod-0118 [Till sjöss] Vilken liten, nästan fyrkantig enmansbåt lär sig många barn segla i? → Optimistjolle
+* spod-0119 [Till sjöss] Hur många personer finns i varje båt i jordenruntseglingen Vendée Globe? → En
+* spod-0120 [Till sjöss] Hur många båtar tävlar mot varandra i ett matchrace? → Två
+* spod-0121 [Till sjöss] Inför OS i vilken stad togs segelbåten finnjollen fram? → Helsingfors
 spob-0500 [Tour de France] På vilken gata i Paris avslutas Tour de France traditionellt sedan 1975? → Champs-Élysées
-spob-0504 [Tour de France] Vilken tidning startade Tour de France 1903 för att höja sin upplaga? → L'Auto
+spob-0504 [Tour de France] Vilken tidning startade Tour de France för att höja sin upplaga? → L'Auto
 spob-0505 [Tour de France] Vilken spanjor blev den förste att vinna Tour de France fem gånger i rad, 1991–1995? → Miguel Indurain
 spob-0506 [Tour de France] Vilket land representerade Eddy Merckx, femfaldig segrare i Tour de France? → Belgien
 spob-0507 [Tour de France] Vilken amerikansk cyklist fråntogs 2012 sina segrar i Tour de France på grund av dopning? → Lance Armstrong
 spob-0512 [Tour de France] Med hur liten marginal vann Greg LeMond Tour de France 1989? → Åtta sekunder
 spoa-0104 [Tre Kronor] Vid vilket VM användes namnet Tre Kronor för första gången för Sveriges ishockeylandslag? → 1938 i Prag
 spoa-0105 [Tre Kronor] Vilket land blev 2006 först med att vinna både OS-guld och VM-guld i herrishockey samma säsong? → Sverige
+* spoc-0028 [Tre Kronor] I vilken stad säkrade Sverige VM-guldet i ishockey 1957 genom 4–4 mot hemmalaget? → Moskva
+* spoc-0029 [Tre Kronor] I vilken stad vann Sverige högst oväntat ishockey-VM 1987? → Wien
+* spoc-0032 [Tre Kronor] Vilket land besegrades av Sverige med 5–1 i VM-finalen i ishockey på hemmaplan 2013? → Schweiz
+* spoc-0224 [Tre Kronor] Vilken förbundskapten ledde Tre Kronor till VM-guld både 2017 och 2018? → Rikard Grönborg
+* spoc-0238 [Tre Kronor] Vilken stad arrangerade ishockey-VM 1949, det år som kallats ishockeyns genombrottsår i Sverige? → Stockholm
+* spoc-0239 [Tre Kronor] Vid vilket VM vann Sverige för första gången över Kanada i en tävlingsmatch i ishockey? → 1962 i Colorado
 spob-0811 [Triathlon] Hur lång är cykeldelen i en Ironman-triathlon? → 180 km
 spob-0812 [Triathlon] Vilket år blev triathlon en gren vid olympiska spelen? → 2000
+* spoc-0100 [Trippeln 1999] Vem var Manchester Uniteds lagkapten i Champions League-finalen 1999, när Roy Keane var avstängd? → Peter Schmeichel
+* spoc-0101 [Trippeln 1999] Mot vilket lag vände Ole Gunnar Solskjær och Teddy Sheringham Champions League-finalen 1999? → Bayern München
+* spod-0102 [Trofékollen] I vilken sport tävlar herrlandslag om Thomas Cup? → Badminton
+* spod-0104 [Trofékollen] Vad är Karsten Solheim, som gett namn åt damgolfens Solheim Cup, känd för att ha designat? → Golfklubbor
+* spod-0219 [Trofékollen] Vad heter segerpokalen i världsmästerskapet i rugby? → Webb Ellis-pokalen
+* spod-0221 [Trofékollen] I vilken stad spelas finalen i den tyska fotbollscupen DFB-Pokal? → Berlin
 spob-0501 [Tröjornas färger] Vilken färg har poängtröjan i Tour de France? → Grön
 spob-0502 [Tröjornas färger] Vilken tröja bär ledaren i bergspristävlingen i Tour de France? → Den rödprickiga
 spob-0503 [Tröjornas färger] Hur gammal får man högst vara för att kunna bära den vita ungdomströjan i Tour de France? → Under 25 år
-spob-0508 [Tröjornas färger] Varför är ledartröjan i Tour de France gul? → Tidningen L'Auto trycktes på gult papper
+spob-0508 [Tröjornas färger] Varför har ledartröjan i Tour de France just den färg den har? → Tidningen L'Auto trycktes på gult papper
 spob-0905 [Tunga lyft] Vilka två lyft tävlar man i inom olympisk tyngdlyftning sedan 1972? → Ryck och stöt
 spob-1102 [Tunga lyft] Vilket tyngdlyft görs i ett enda moment från golvet till sträckta armar? → Ryck
+* spod-0018 [Udda idrotter] I vilket land lärde sig korfballens skapare Nico Broekhuysen den lek han byggde sporten på, år 1902? → Sverige
+* spod-0027 [Udda idrotter] Vad saknar sporten ultimate, som i stället bygger på principen spirit of the game? → Domare
+* spod-0028 [Udda idrotter] Vad heter sporten mugglar-quidditch sedan namnbytet 2022? → Quadball
+* spod-0029 [Udda idrotter] Vad inspirerades sporten schackboxning av? → Ett seriealbum
 spo-0009 [Under korgen] På vilken höjd sitter korgen i basket? → 305 cm
 spo-0010 [Under korgen] Vad hängde James Naismith upp som mål när han skapade basketen? → Fruktkorgar
 spo-0129 [Under korgen] Hur många poäng ger ett korgskott innanför trepoängslinjen i basket? → Två
+* spod-0030 [Under vattnet] Var sitter målen i undervattensrugby? → På bassängens botten
+* spod-0116 [Under vattnet] Vad klarar sig en fridykare utan? → Lufttuber
+* spoc-0055 [Ungdomsfotboll] Vilken sport spelas i Gothia Cup, en av världens största ungdomsturneringar? → Fotboll
 spo-0105 [Uppvisningsgren] Vilken sport var uppvisningsgren vid vinter-OS i Oslo 1952? → Bandy
+* spod-0230 [Ut och lek] Vad balanserar man på i slackline? → Ett spänt band
+* spod-0232 [Ut och lek] Vad användes den första paintballutrustningen till på 1950-talet? → Att markera träd
+* spod-0234 [Ut och lek] Hur för man bollen framåt i footgolf? → Med en spark
 spo-0012 [Uthållighet] Vilken gren avslutar oftast ett triathlon? → Löpning
+* spod-0177 [Uthållighet] Vilken gren kommer först i ett vanligt triathlon? → Simning
+* spod-0178 [Uthållighet] Vad har deltagarna i swimrun oftast på sig även när de simmar? → Skorna
 spo-0114 [VM i Sverige] Vilket land tog brons vid fotbolls-VM i Sverige 1958? → Frankrike
 spo-0063 [VM i siffror] Hur många lag deltog i VM-slutspelet i fotboll mellan 1998 och 2022? → 32
 spoa-0004 [VM-finaler] Vilket lag förlorade VM-finalen 1954 mot Västtyskland? → Ungern
@@ -668,9 +1146,16 @@ spoa-0002 [VM-historia] Vilket land drog sig ur fotbolls-VM 1938 efter att ha an
 spoa-0003 [VM-historia] Vilket land vann fotbolls-VM 1950 efter att ha slagit värdlandet Brasilien i sista matchen? → Uruguay
 spoa-0006 [VM-historia] Vilket land vann fotbolls-VM 1978 på hemmaplan? → Argentina
 spoa-0007 [VM-historia] Vilket land vann fotbolls-VM 1982 i Spanien? → Italien
+* spoc-0002 [VM-historia] Vilket land, då regerande världsmästare, förlorade med 2–3 mot Sverige vid fotbolls-VM 1950? → Italien
+* spoc-0211 [VM-historia] Vilken svensk domare dömde finalen vid fotbolls-VM 1934? → Ivan Eklind
+* spod-0222 [VM-maskotar] Vilket djur var Zakumi, maskoten vid fotbolls-VM i Sydafrika 2010? → Leopard
+* spod-0223 [VM-maskotar] Vilket djur var Fuleco, maskoten vid fotbolls-VM i Brasilien 2014? → Bältdjur
+* spod-0224 [VM-maskotar] Vilket djur var Zabivaka, maskoten vid fotbolls-VM i Ryssland 2018? → Varg
 spoa-0008 [VM-minnen] Mot vilket land gjorde Diego Maradona sitt omtalade handsmål vid VM 1986? → England
 spoa-0011 [VM-minnen] Vilket land tog brons vid fotbolls-VM 1998 i sitt allra första VM? → Kroatien
 spoa-0012 [VM-minnen] Vilken italiensk försvarare skallades av Zinedine Zidane i VM-finalen 2006? → Marco Materazzi
+* spoc-0104 [VM-skrällar] Vem avgjorde med en straff i 87:e minuten när Norge slog Brasilien med 2–1 vid fotbolls-VM 1998? → Kjetil Rekdal
+* spoc-0162 [VM-skrällar] Vilket land besegrades av Danmark med 6–1 i gruppspelet vid fotbolls-VM 1986? → Uruguay
 spoa-0019 [VM-statistik] Vilket land är det enda som har deltagit i samtliga fotbolls-VM för herrar fram till 2022? → Brasilien
 spoa-0021 [VM-statistik] Vid vilket fotbolls-VM utökades slutspelet för första gången till 24 lag? → 1982
 spo-0059 [VM-värdar] Vilka två länder arrangerade fotbolls-VM 2002? → Sydkorea och Japan
@@ -679,6 +1164,11 @@ spo-0084 [Vasaloppet] Vilket smeknamn hade Nils Karlsson, som dominerade Vasalop
 spo-0085 [Vasaloppet] Från vilket land kom den förste utländske segraren i Vasaloppet, 1954? → Finland
 spo-0086 [Vasaloppet] Under vilket namn åkte kung Carl XVI Gustaf Vasaloppet 1977? → Carl Bernadotte
 spo-0087 [Vasaloppet] Vilket år upphörde förbudet mot kvinnor i Vasaloppet? → 1981
+* spoc-0044 [Vasaloppet] Vem vann det allra första Vasaloppet 1922? → Ernst Alm
+* spoc-0047 [Vasaloppet] Vad kallas kvinnan som väntar vid Vasaloppets mål för att kransa segraren? → Kranskulla
+* spoc-0050 [Vasaloppet] Vad hade Jørgen Aukland inte på skidorna när han vann Vasaloppet 2013? → Fästvalla
+* spoc-0243 [Vasaloppet] I vilket landskap går skidloppet Vasaloppet? → Dalarna
+* spoc-0051 [Vasaloppshistoria] Vad heter Vasaloppets 30 kilometer långa lopp för enbart kvinnor från Oxberg till Mora? → Tjejvasan
 spo-0205 [Vid biljardbordet] Hur många röda bollar finns i snooker från början? → 15
 spob-0913 [Vid biljardbordet] Hur många poäng är den svarta bollen värd i snooker? → 7
 spob-0914 [Vid biljardbordet] Vem vann de första 15 världsmästerskapen i snooker, åren 1927–1946? → Joe Davis
@@ -687,12 +1177,11 @@ spoa-0150 [Vid nätet] Vad kallas volleybollens slag med sammansatta händer och
 spoa-0151 [Vid nätet] Vad kallas den specialspelare i volleyboll som bara får spela i baklinjen? → Libero
 spoa-0237 [Vid nätet] Hur många spelare har ett volleybollag på planen samtidigt? → Sex
 spoa-0238 [Vid nätet] Vad kallas volleybollens hårda anfallsslag med en hand? → Smash
-spoa-0239 [Vid nätet] Får en volleybollspelare röra nätet under spel? → Nej, aldrig
 spob-0401 [Vid nätet] I vilken Grand Slam-turnering infördes tiebreak först, år 1970? → US Open
 spob-0415 [Vid nätet] Vilket år vann Sverige Davis Cup för första gången? → 1975
 spob-0416 [Vid nätet] Vilka färger får officiella tennisbollar ha enligt Internationella tennisförbundet? → Vita eller gula
 spo-0102 [Vinter-OS] I vilken stad hölls olympiska vinterspelen 1984? → Sarajevo
-spo-0108 [Vinter-OS] Under vilket namn hölls vinterspelen i Chamonix 1924? → Internationella vintersportveckan
+spo-0108 [Vinter-OS] Under vilket namn hölls vinterspelen år 1924? → Internationella vintersportveckan
 spo-0152 [Vinter-OS] I vilken norsk stad hölls olympiska vinterspelen 1994? → Lillehammer
 spob-0122 [Vinter-OS] I vilken schweizisk ort hölls de andra olympiska vinterspelen, 1928? → Sankt Moritz
 spob-1002 [Vinter-OS] I vilket land hölls olympiska vinterspelen 2018? → Sydkorea
@@ -711,6 +1200,14 @@ spoa-0147 [Volleyboll] Hur många gånger får ett volleybollag röra bollen inn
 spoa-0148 [Volleyboll] Till hur många poäng spelas ett vanligt set i volleyboll? → 25
 spoa-0149 [Volleyboll] Hur högt sitter volleybollnätet för herrar? → 2,43 meter
 spoa-0215 [Volleyboll] Vilket år hölls det första världsmästerskapet i volleyboll för herrar? → 1949
+* spod-0042 [Världens fester] Vilka tre tävlingar ingår i Mongoliets Naadam? → Brottning, bågskytte och hästkapplöpning
+* spoc-0038 [WHA-eran] Vilken kanadensisk stjärna bildade kedjan Hotline med Anders Hedberg och Ulf Nilsson i Winnipeg Jets? → Bobby Hull
 spo-0115 [Wembley 1966] Vem gjorde tre mål i VM-finalen 1966? → Geoff Hurst
 spo-0053 [Wimbledon] Vem vann den allra första Wimbledonturneringen 1877? → Spencer Gore
 spo-0130 [Wimbledon] I vilken stad spelas tennisturneringen Wimbledon? → London
+* spoc-0084 [Wimbledonfinaler] Vilken västtysk mötte Stefan Edberg i tre raka Wimbledonfinaler 1988–1990? → Boris Becker
+* spoc-0018 [Zlatans karriär] I vilken stadsdel i Malmö växte Zlatan Ibrahimović upp? → Rosengård
+* spoc-0019 [Zlatans karriär] För vilken klubb i nordamerikanska MLS spelade Zlatan Ibrahimović 2018–2019? → Los Angeles Galaxy
+* spoc-0149 [Zlatans karriär] Vilken fransk klubb värvade Zlatan Ibrahimović 2012? → Paris Saint-Germain
+* spoc-0027 [Öknamn] Vilken Göteborgsklubb kallas Makrillarna efter sina grönsvartrandiga tröjor? → GAIS
+* spoc-0133 [Öknamn] Vilken svensk ishockeyspelare kallas Foppa? → Peter Forsberg

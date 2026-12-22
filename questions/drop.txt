@@ -82,3 +82,49 @@ sprb-0032  # same fact as sprb-0008 (Tok pisin in Papua New Guinea)
 vara-0127  # same fact as var-0140 (Lucia from Syracuse, Sicily)
 matb-0044  # not every pepper variety is green before ripening
 spr-0074  # same question as kul-0300 (Svenska Akademiens valspråk)
+sprc-0007  # both French and Spanish can use a bare infinitive
+sprc-0036  # Icelandic also lacks double definiteness
+kopc-0061  # second wind is not the same as steady state
+kopc-0122  # sweat glands are densest, not most numerous, on palms and soles
+kopc-0198  # deep sleep is also higher in children
+kopc-0223  # estimates of daily mucus vary several-fold
+varc-0072  # origin of the rocking chair is disputed
+varc-0226  # sodium bicarbonate was not available around 1700
+geoc-0106  # El Alto is larger than La Paz
+rymd-0089  # 1954 is not in the first half of the century, so the count is wrong
+rymd-0131  # Shapley overestimated the size of the Milky Way about threefold
+kund-0019  # number of regencies is counted differently in different sources
+vetd-0244  # source sentence is tagged as unsourced
+natc-0033  # total darkness is usually given as about 1,000 m, not 200 m
+djud-0038  # non-stop Sahara crossing is disputed
+spod-0048  # Izzy was deliberately an undefinable figure
+matd-0048  # Latin mortarium primarily meant mortar (the vessel)
+natd-0030  # Swedish whitebeam also grows wild in the Baltics
+spod-0091  # youth Olympics age range is now 15-18
+spod-0235  # same fact as sped-0241
+vard-0129  # same fact as kond-0180
+tvsd-0057  # same fact as litc-0218
+djud-0214  # same fact as dju-0021
+bard-0020  # same fact as bara-0191
+fdnc-0115  # same fact as fdnb-0202
+kopc-0053  # same fact as kop-0133
+kopc-0064  # same fact as kop-0144
+matd-0244  # same fact as var-0107
+matd-0204  # same fact as mata-0228
+matd-0234  # near-duplicate of mat-0149
+musd-0222  # same subject as mus-0027
+musc-0248  # same fact as noj-0057
+natd-0099  # same fact as nat-0102
+sprd-0167  # same fact as spra-0237
+tekc-0218  # near-duplicate of tekd-0141
+varc-0064  # near-duplicate of varc-0065
+vetd-0206  # same fact as veta-0090
+vetd-0114  # same fact as vetc-0021
+vetd-0160  # reversed copy of vetb-0019
+vetd-0246  # same fact as tekc-0213
+vetc-0187  # same fact as tekd-0148
+vetd-0095  # same fact as teka-0150
+vetd-0138  # time for natural verdigris varies widely
+kopd-0098  # white hair lacks pigment; the claim that it is light yellow is misleading
+vard-0152  # legend usually says vultures
+vard-0225  # origin of new year's resolutions is usually traced to antiquity

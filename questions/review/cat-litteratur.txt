@@ -1,3 +1,6 @@
+* litc-0051 [1800-talets romaner] Vilken av dessa romaner skrev Viktor Rydberg? → Singoalla
+* litc-0234 [1800-talets romaner] Vilken roman räknas som Emilie Flygare-Carléns litterära mästerverk? → Rosen på Tistelön
+* litc-0241 [1800-talets romaner] I vilken stad föddes Viktor Rydberg 1828? → Jönköping
 lita-0137 [1900-talets prosa] Vilket datum utspelar sig James Joyces roman Ulysses? → 16 juni 1904
 lita-0139 [1900-talets prosa] Vem skrev romanen Mrs Dalloway från 1925? → Virginia Woolf
 lita-0141 [1900-talets prosa] Vad händer med huvudpersonen en morgon i Virginia Woolfs roman Orlando? → Han har förvandlats till en kvinna
@@ -10,6 +13,7 @@ litb-0294 [Agent 007] Vilken brittisk underrättelsetjänst arbetar James Bond f
 litb-0304 [Agent 007] Med vilken bokstav kallas James Bonds chef? → M
 kul-0059 [Akademien] Vilken kung grundade Svenska Akademien? → Gustav III
 kul-0060 [Akademien] Hur många ledamöter har Svenska Akademien? → 18
+* litc-0067 [Akademiens folk] Vilken post fick Erik Axel Karlfeldt i Svenska Akademien 1913? → Ständige sekreterare
 lita-0161 [Albert Camus] Vad heter huvudpersonen i Albert Camus roman Främlingen? → Meursault
 lita-0162 [Albert Camus] I vilken stad utspelar sig Albert Camus roman Pesten? → Oran
 lita-0285 [Albert Camus] Vem skrev romanen Främlingen från 1942? → Albert Camus
@@ -18,6 +22,11 @@ lita-0173 [Amerikansk dramatik] Vad heter Stellas syster som dyker upp i Tenness
 lita-0206 [Amerikansk dramatik] I vilken stad hade Eugene O'Neills Lång dags färd mot natt världspremiär 1956? → Stockholm
 lita-0230 [Amerikansk dramatik] Vem skrev skådespelet Glasmenageriet, uppsatt första gången 1944? → Tennessee Williams
 lita-0231 [Amerikansk dramatik] Vem skrev pjäsen Vem är rädd för Virginia Woolf? från 1962? → Edward Albee
+* litd-0070 [Amerikansk dramatik] Vad heter det turbulenta äkta paret i Tennessee Williams Katt på hett plåttak? → Brick och Maggie
+* litd-0071 [Amerikansk dramatik] Vilken amerikansk dramatiker fick Nobelpriset i litteratur 1936? → Eugene O'Neill
+* litd-0072 [Amerikansk dramatik] Vilka förhör på 1950-talet speglas i Arthur Millers drama Häxkitteln? → McCarthyförhören
+* litd-0073 [Amerikansk dramatik] Vilken amerikansk författare fick Pulitzerpriset både för romanen San Luis bro och pjäsen Our Town? → Thornton Wilder
+* litd-0102 [Amerikansk dramatik] Vilken amerikansk dramatiker skrev komedin Omaka par? → Neil Simon
 litb-0189 [Amerikansk poesi] Vilken amerikansk poet gav ut diktsamlingen Leaves of Grass i flera omarbetade upplagor? → Walt Whitman
 litb-0190 [Amerikansk poesi] Vilken poet från Amherst fick färre än ett dussin av sina nära 1 800 dikter publicerade under sin livstid? → Emily Dickinson
 litb-0202 [Amerikansk poesi] Vilken litterär rörelse var Allen Ginsberg en av de mest kända gestalterna i? → Beatnikrörelsen
@@ -27,12 +36,24 @@ lita-0113 [Amerikansk prosa] I vilken stad lever Hester Prynne i Den eldröda bo
 lita-0153 [Amerikansk prosa] Vad heter huvudpersonen i J.D. Salingers Räddaren i nöden? → Holden Caulfield
 lita-0195 [Amerikansk prosa] Vilken roman från 1987 anses vara höjdpunkten i Toni Morrisons författarskap? → Älskade
 lita-0271 [Amerikansk prosa] Vem skrev romanen Moby Dick från 1851? → Herman Melville
+* litd-0225 [Amerikanska berättare] Vad är författaren Thomas Pynchon känd för, utöver sina romaner? → Att undvika offentligheten
+* litd-0226 [Amerikanska berättare] Vilken stad har gett namn åt Paul Austers genombrottstrilogi från 1985–1986? → New York
+* litd-0228 [Amerikanska berättare] I vilken stad föddes poeten och nobelpristagaren T.S. Eliot? → Saint Louis
 lita-0112 [Amerikanska klassiker] Vem skrev Den eldröda bokstaven (The Scarlet Letter) från 1850? → Nathaniel Hawthorne
-lita-0117 [Amerikanska klassiker] Vad heter valfångstfartyget som kapten Ahab för befäl över i Moby Dick? → Pequod
+lita-0117 [Amerikanska klassiker] Vad heter valfångstfartyget som kaptenen i Moby Dick för befäl över? → Pequod
 lita-0155 [Amerikanska klassiker] I vilken delstat ligger den fiktiva staden Maycomb i Harper Lees Dödssynden? → Alabama
 lita-0208 [Amerikanska klassiker] Vad heter det fiktiva county där många av William Faulkners romaner utspelar sig? → Yoknapatawpha
+* litc-0031 [Andeskådaren] Vilken fransk författare var en av dem som influerades av Emanuel Swedenborg? → Honoré de Balzac
+* litc-0247 [Andeskådaren] Vilket är Emanuel Swedenborgs mest kända teologiska verk, från 1758? → Himmel och helvete
 litb-0148 [Androider] Vilken film bygger på Philip K. Dicks roman Do Androids Dream of Electric Sheep? → Blade Runner
+* litd-0004 [Antik komedi] Vilken filosof drev Aristofanes med i komedin Molnen? → Sokrates
+* litd-0005 [Antik komedi] Vilken tragediförfattare satiriserade Aristofanes i komedin Grodorna? → Euripides
+* litd-0006 [Antik komedi] Vilka varelser bygger en stat uppe bland molnen i en komedi av Aristofanes från 414 f.Kr.? → Fåglar
 litb-0214 [Antik poesi] Från vilken ö kom den antika grekiska lyrikern Sapfo? → Lesbos
+* litd-0001 [Antik teater] Vilket sjöslag får perserna nyheten om i Aischylos tragedi Perserna? → Salamis
+* litd-0098 [Antik teater] Vilken av de nio muserna är tragedins beskyddarinna? → Melpomene
+* litd-0229 [Antik teater] Vem är Antigones far i den grekiska mytologin? → Oidipus
+* litd-0230 [Antik teater] Vad heter Elektras bror, som hämnas mordet på deras far? → Orestes
 lita-0001 [Antika epos] Vem dödar den trojanske prinsen Hektor i Iliaden? → Akilles
 lita-0003 [Antika epos] Vilken känsla hos Akilles är huvudtemat i Iliaden? → Vrede
 lita-0005 [Antika epos] Via vilken nordafrikansk stad når Aeneas Latium i Aeneiden? → Karthago
@@ -40,6 +61,7 @@ lita-0027 [Antika epos] Hos vilken nymf hålls Odysseus kvar i sju år i Odyssé
 kul-0011 [Antiken] Vem anses ha skrivit Iliaden och Odysséen? → Homeros
 kul-0101 [Antiken] Från vilken ö kom Odysseus? → Ithaka
 kul-0312 [Antiken] Vad hette Odysseus hustru? → Penelope
+* litc-0080 [Antiken i ny tappning] Vilken grekisk hjälte står i centrum i Eyvind Johnsons roman Strändernas svall? → Odysseus
 lita-0007 [Antikens teater] Vilken grekisk dramatiker skrev tragedi-trilogin Orestien? → Aischylos
 lita-0008 [Antikens teater] Vem skrev komedin Lysistrate från 411 f.Kr.? → Aristofanes
 lita-0009 [Antikens teater] Vilken grekisk tragediförfattare skrev dramat Medea? → Euripides
@@ -48,30 +70,63 @@ lita-0232 [Antikens teater] Hur många av Sofokles minst 120 dramer finns bevara
 lita-0127 [Anton Tjechov] Vilken stad drömmer systrarna om att återvända till i Tjechovs Tre systrar? → Moskva
 lita-0128 [Anton Tjechov] Vilket yrke hade dramatikern Anton Tjechov under större delen av sin karriär? → Läkare
 lita-0188 [Arabisk litteratur] I vilken stad utspelar sig de flesta av Naguib Mahfouz böcker? → Kairo
+* litc-0077 [Arbetarförfattare] Vilken självbiografisk roman från 1935 skrev Harry Martinson om sin barndom? → Nässlorna blomma
+* litc-0079 [Arbetarförfattare] Vilken självbiografisk romansvit gav Eyvind Johnson hans genombrott på 1930-talet? → Romanen om Olof
+* litc-0081 [Arbetarförfattare] På vilket torp nära Ösmo bodde Moa Martinson större delen av sitt liv? → Johannesdal
+* litc-0085 [Arbetarförfattare] Vad heter huvudpersonen i Jan Fridegårds självbiografiska romantrilogi från 1935–1936? → Lars Hård
+* litc-0176 [Arbetarförfattare] Vem skrev romanen Kvinnor och äppelträd från 1933? → Moa Martinson
 kul-0062 [Astrid Lindgren] Var i Småland föddes Astrid Lindgren? → Vimmerby
 lita-0131 [August Strindberg] Vad heter fastlänningen som kommer till ön i Strindbergs Hemsöborna? → Carlsson
 lita-0132 [August Strindberg] Vilken guds dotter stiger ner till jorden i Strindbergs Ett drömspel? → Indras
 lita-0250 [August Strindberg] På vilket språk skrev August Strindberg sin självbiografiska bok Inferno 1897? → Franska
 lita-0265 [August Strindberg] Vem skrev skärgårdsromanen Hemsöborna från 1887? → August Strindberg
+* litc-0096 [Augustpriset] Vilken roman av Per Olov Enquist från 1999 belönades med Augustpriset? → Livläkarens besök
+* litc-0097 [Augustpriset] Vilken roman av Kerstin Ekman fick Augustpriset 1993? → Händelser vid vatten
+* litc-0194 [Augustpriset] Vilken debutroman av Susanna Alakoski tilldelades Augustpriset? → Svinalängorna
+* litc-0225 [Augustpriset] I hur många kategorier delas Augustpriset ut sedan 1992? → Tre
+* litd-0133 [Australiska berättare] Vilken australisk författare skrev romanen Törnfåglarna? → Colleen McCullough
 litb-0002 [Baker Street] Vad heter Sherlock Holmes hyresvärdinna på Baker Street? → Mrs Hudson
 litb-0005 [Baker Street] I vilken tidskrift publicerades de första novellerna om Sherlock Holmes? → The Strand Magazine
 litb-0283 [Baker Street] Vilket instrument spelar Sherlock Holmes? → Fiol
+* litd-0173 [Bakom boken] I vilket nuvarande land föddes Rudyard Kipling? → Indien
+* litd-0174 [Bakom boken] Vad letade Jack London efter i sin ungdom, innan han blev författare? → Guld
+* litd-0175 [Bakom boken] Vilken uppgift hade Ernest Hemingway under första världskriget? → Ambulansförare
+* litd-0176 [Bakom boken] Vilket namn på 1920-talet i USA myntade F. Scott Fitzgerald? → Jazzåldern
+* litd-0177 [Bakom boken] Vilket uttryck myntade författaren Gertrude Stein? → Den förlorade generationen
+* litd-0178 [Bakom boken] Vilken funktionsnedsättning hade Jorge Luis Borges när han ledde Argentinas nationalbibliotek? → Han var blind
+* litd-0093 [Bakom kulisserna] Vad kallas den som viskar repliker till skådespelare som har glömt sin text? → Sufflör
+* litd-0094 [Bakom kulisserna] Varför har teatrar en järnridå mellan scenen och salongen? → För att hindra eldsvådor
+* litd-0095 [Bakom kulisserna] Vad kallas den sista repetitionen före en premiär? → Generalrepetition
+* litd-0096 [Bakom kulisserna] Vad kallas den allra första föreställningen någonsin av ett nyskrivet verk? → Urpremiär
+* litd-0134 [Bakom kulisserna] Vad kallas en person som medverkar på scen eller film i en liten och ofta stum roll? → Statist
+* litd-0135 [Bakom kulisserna] Vad kallas lösa föremål som skådespelare använder på scenen? → Rekvisita
 litb-0035 [Bakom pseudonymen] Vilka stod bakom deckarpseudonymen Ellery Queen? → Två kusiner
 litb-0038 [Bakom pseudonymen] Vad hette spionförfattaren John le Carré egentligen? → David John Moore Cornwell
 litb-0062 [Bakom pseudonymen] Vad hette deckarförfattaren Maria Lang egentligen? → Dagmar Lange
 litb-0065 [Bakom pseudonymen] Vilka döljer sig bakom deckarpseudonymen Lars Kepler? → Ett äkta par
 litb-0116 [Bakom pseudonymen] Under vilken pseudonym har Stephen King gett ut sju romaner? → Richard Bachman
-lita-0029 [Bardens värld] Till vilken ö beordras generalen Othello i Shakespeares pjäs? → Cypern
+* litc-0173 [Ballader] Från vilket språk kommer stoffet till Goethes ballad Erlkönig? → Danska
+lita-0029 [Bardens värld] Till vilken ö beordras generalen i Shakespeares tragedi om svartsjuka? → Cypern
 lita-0034 [Bardens värld] Vad heter älvkungen i En midsommarnattsdröm? → Oberon
 lita-0039 [Bardens värld] I vilken stad föddes William Shakespeare 1564? → Stratford-upon-Avon
 lita-0044 [Bardens värld] Vem dödas av Tybalt i Romeo och Julia? → Mercutio
+* litc-0071 [Barnens sekel] Vilket verk av Ellen Key från 1900 har översatts till 26 språk? → Barnets århundrade
 kul-0136 [Barnklassiker] Från vilket land kom Roald Dahls föräldrar? → Norge
 lita-0160 [Beatgenerationen] Vem skrev romanen På väg (On the Road) från 1957? → Jack Kerouac
+* litd-0079 [Belgisk dramatik] Från vilket land kom nobelpristagaren och dramatikern Maurice Maeterlinck? → Belgien
+* litc-0155 [Bellman och kungen] Vilken kung tog Carl Michael Bellman parti för vid statskuppen 1772? → Gustav III
+* litc-0154 [Bellmans stad] I vilken stad föddes och dog Carl Michael Bellman? → Stockholm
+* litc-0116 [Blixens rykte] Vilken nobelpristagare har sagt att Karen Blixen hade förtjänat priset mer än han? → Ernest Hemingway
 lita-0181 [Bokens dag] Vilket datum infaller Världsbokdagen, som bland annat hedrar Cervantes och Shakespeare? → 23 april
+* litc-0158 [Bokens fest] I vilken stad arrangeras den årliga Bokmässan, tidigare kallad Bok & Bibliotek? → Göteborg
+* litc-0199 [Bokens hus] Vad heter Sveriges nationalbibliotek, beläget i Humlegården i Stockholm? → Kungliga biblioteket
 lita-0168 [Borta med vinden] Under vilket krig utspelar sig Margaret Mitchells Borta med vinden? → Amerikanska inbördeskriget
 lita-0169 [Borta med vinden] Vilket förnamn gav Margaret Mitchell först Scarlett O'Hara? → Pansy
 litb-0159 [Brandmän] Vad syftar titeln Fahrenheit 451 på i Ray Bradburys roman? → Temperaturen då papper självantänds
 litb-0160 [Brandmän] Vilket yrke har Guy Montag i Ray Bradburys Fahrenheit 451? → Brandman
+* litd-0067 [Brittisk dramatik] Vilken brittisk dramatiker fick Nobelpriset i litteratur 2005? → Harold Pinter
+* litd-0068 [Brittisk dramatik] Vem skrev pjäsen Rosenkrantz och Gyllenstjerna är döda från 1967? → Tom Stoppard
+* litd-0069 [Brittisk dramatik] Vilken dramatiker blev med pjäsen Se dig om i vrede en budbärare för de arga unga männen? → John Osborne
 litb-0200 [Brittisk poesi] I vilket land föddes poeten Dylan Thomas? → Wales
 kul-0085 [Brittiska klassiker] Vem skrev Stolthet och fördom? → Jane Austen
 kul-0086 [Brittiska klassiker] Vad heter Mr Darcy i förnamn i Stolthet och fördom? → Fitzwilliam
@@ -79,9 +134,16 @@ kul-0087 [Brittiska klassiker] Vem skrev Svindlande höjder? → Emily Brontë
 kul-0112 [Brittiska klassiker] Vad heter huvudpersonen i Charles Dickens En julsaga? → Ebenezer Scrooge
 litb-0032 [Brittiska poliser] I vilken stad utspelar sig Ian Rankins böcker om kommissarie Rebus? → Edinburgh
 litb-0033 [Brittiska poliser] I vilken universitetsstad verkar Colin Dexters kommissarie Morse? → Oxford
-litb-0055 [Brott på svenska] Vilket yrke har Erica Falck i Camilla Läckbergs Fjällbackaserie? → Författare
+litb-0055 [Brott på svenska] Vilket yrke har Erica Falck i Camilla Läckbergs deckarserie? → Författare
 litb-0070 [Brott på svenska] Vilken deckarförfattare var professor i kriminologi vid Rikspolisstyrelsen? → Leif GW Persson
 litb-0307 [Brott på svenska] Vilken deckarförfattare debuterade 2003 med romanen Isprinsessan? → Camilla Läckberg
+* litd-0180 [Bästsäljare] Vilka djur är huvudpersoner i Richard Adams roman Den långa flykten (Watership Down)? → Kaniner
+* litd-0181 [Bästsäljare] Vilket sinne är onaturligt starkt hos huvudpersonen i Patrick Süskinds Parfymen? → Luktsinnet
+* litd-0182 [Bästsäljare] Vem skrev romanerna om Bridget Jones? → Helen Fielding
+* litd-0183 [Bästsäljare] Vem skrev romanen American Psycho? → Bret Easton Ellis
+* litd-0184 [Bästsäljare] Vem skrev Den hemliga historien och Steglitsan? → Donna Tartt
+* litd-0185 [Bästsäljare] Vem skrev debutromanen Trainspotting? → Irvine Welsh
+* litc-0178 [Bönder i Jerusalem] Vem skrev romanen Jerusalem, utgiven i två delar 1901–1902? → Selma Lagerlöf
 lita-0197 [Centraleuropa] I vilken stad utspelar sig Milan Kunderas Varats olidliga lätthet? → Prag
 lita-0198 [Centraleuropa] Vem skrev den satiriska romanen om den tappre soldaten Švejk? → Jaroslav Hašek
 lita-0199 [Centraleuropa] I vilken stad står bron i Ivo Andrićs roman Bron över Drina? → Višegrad
@@ -89,11 +151,20 @@ lita-0101 [Charles Dickens] Vad heter ledaren för ficktjuvsligan i Dickens Oliv
 lita-0103 [Charles Dickens] Vilken av Charles Dickens romaner är mest självbiografisk? → David Copperfield
 lita-0105 [Charles Dickens] Vilket var Charles Dickens första verk, publicerat som följetong 1836–1837? → Pickwickklubben
 lita-0294 [Charles Dickens] Vem skrev spökberättelsen En julsaga (A Christmas Carol)? → Charles Dickens
-litb-0015 [Christies värld] Vilken kapten är Hercule Poirots vän och berättare i flera av romanerna? → Arthur Hastings
+litb-0015 [Christies värld] Vilken kapten är vän och berättare i flera av Agatha Christies detektivromaner? → Arthur Hastings
 litb-0017 [Christies värld] Vilken pjäs av Agatha Christie har spelats längst tid i världen? → Råttfällan
 litb-0021 [Christies värld] Vilken roman räknas som världens mest sålda deckare? → Och så var de bara en
 litb-0305 [Christies värld] Vilken detektiv förlitar sig på sina "små grå celler"? → Hercule Poirot
 litb-0149 [Cyberpunk] Vem skrev cyberpunkromanen Neuromancer från 1984? → William Gibson
+* litc-0156 [Dalaskalden] I vilket landskap föddes skalden Erik Axel Karlfeldt? → Dalarna
+* litc-0206 [Danmarks krönika] På vilket språk skrev Saxo Grammaticus sin Danmarkshistoria Gesta Danorum? → Latin
+* litc-0229 [Danmarks krönika] Vad betyder tillnamnet Grammaticus hos krönikören Saxo Grammaticus? → Den lärde
+* litc-0226 [Dansk kultur] Vad kallas perioden i danskt kulturliv från omkring 1800 till 1850? → Guldåldern
+* litc-0244 [Dansk modernism] Med vilken roman fick Klaus Rifbjerg sitt genombrott 1958? → Den kroniske uskyld
+* litc-0028 [Dansk romantik] Vilken dikt från 1802 var Adam Oehlenschlägers första i högromantisk anda? → Guldhornene
+* litc-0118 [Darwin på danska] Vilken naturforskares verk översatte den danske författaren J.P. Jacobsen till danska? → Charles Darwin
+* litc-0090 [Debutanter] Med vilken diktsamling debuterade Karin Boye 1922? → Moln
+* litc-0094 [Debutanter] Med vilken diktsamling debuterade Tomas Tranströmer 1954? → 17 dikter
 litb-0016 [Deckardrottningen] Vad får tåget att stanna i Agatha Christies Mordet på Orientexpressen? → En snödriva
 litb-0018 [Deckardrottningen] Under vilken pseudonym skrev Agatha Christie kärleksromaner? → Mary Westmacott
 litb-0284 [Deckardrottningen] Vad heter Agatha Christies äldre ogifta detektiv från en liten engelsk by? → Miss Marple
@@ -101,6 +172,7 @@ kul-0009 [Deckare] I vilken stad arbetar kommissarie Kurt Wallander? → Ystad
 kul-0039 [Deckare] Vad heter den kvinnliga hackern i Stieg Larssons Millennium-serie? → Lisbeth Salander
 kul-0050 [Deckare] Vilket författarpar skrev romanerna om kommissarie Martin Beck? → Maj Sjöwall och Per Wahlöö
 kul-0051 [Deckare] I vilket bohuslänskt fiskeläge utspelar sig Camilla Läckbergs deckare? → Fjällbacka
+* litc-0125 [Deckare och pop] I vilket popband är deckarförfattaren Jo Nesbø sångare? → Di Derre
 litb-0006 [Deckarnas fäder] Vilket yrke var Arthur Conan Doyle utbildad till? → Läkare
 litb-0007 [Deckarnas fäder] I vilken stad föddes Sherlock Holmes skapare Arthur Conan Doyle? → Edinburgh
 litb-0009 [Deckarnas fäder] Vad heter Edgar Allan Poes detektiv, ofta kallad den första fiktiva detektiven? → Auguste Dupin
@@ -120,7 +192,9 @@ lita-0270 [Den store Gatsby] I vilken fiktiv by på Long Island bor Jay Gatsby? 
 lita-0102 [Dickens England] Vem lämnades som ung brud vid altaret i Dickens Lysande utsikter? → Miss Havisham
 lita-0104 [Dickens England] I vilka två städer utspelar sig Dickens roman Två städer? → London och Paris
 lita-0257 [Dickens England] Till vilken stad tar sig Oliver Twist till fots efter att ha rymt? → London
+* litc-0167 [Diktare som målade] Vilken svensk författare målade också symbolladdade skärgårdsmotiv i impressionistisk teknik? → August Strindberg
 litb-0169 [Djungel och Mars] Vilken djungelhjälte skapade Edgar Rice Burroughs? → Tarzan
+* litc-0210 [Djävulsbibeln] I vilken stad togs Djävulsbibeln, Codex Gigas, som svenskt krigsbyte 1648? → Prag
 lita-0061 [Don Quijote] Vad heter Don Quijotes gamla häst? → Rosinante
 lita-0062 [Don Quijote] Vad tror Don Quijote att väderkvarnarna han slåss mot är? → Jättar
 lita-0288 [Don Quijote] Från vilket landskap i Spanien kommer riddaren Don Quijote? → La Mancha
@@ -129,10 +203,18 @@ litb-0163 [Dystopier] Vilken rysk författare skrev den tidiga dystopin Vi på 1
 litb-0176 [Dystopier] Vad är kallocain i Karin Boyes roman med samma namn? → En drog
 litb-0301 [Dystopier] Vem skrev den dystopiska romanen Du sköna nya värld från 1932? → Aldous Huxley
 litb-0303 [Dystopier] Vem är Partiets ledare i George Orwells roman 1984? → Storebror
-litb-0003 [Elementärt!] I vilket schweiziskt vattenfall störtar Sherlock Holmes under kampen mot Moriarty? → Reichenbachfallet
+* litc-0001 [Eddans dikter] Vilken gud är det som talar i eddadikten Hávamál? → Oden
+litb-0003 [Elementärt!] I vilket schweiziskt vattenfall störtar Sherlock Holmes under en livsfarlig kamp? → Reichenbachfallet
 litb-0008 [Elementärt!] På vilka hedar i Devon härjar hunden i Baskervilles hund? → Dartmoor
+* litc-0086 [Elin Wägner] Vilken organisation var författaren Elin Wägner med och grundade 1919? → Rädda Barnen
+* litc-0087 [Elin Wägner] Vilken följetong i dagboksform, publicerad i Dagens Nyheter från 1907, skrev Elin Wägner? → Norrtullsligan
 lita-0045 [Elisabetansk teater] Vilken samtida till Shakespeare skrev The Tragical History of Doctor Faustus? → Christopher Marlowe
 lita-0282 [Elisabetansk teater] Under vilken drottnings regeringstid verkade dramatiker som Marlowe och Shakespeare? → Elizabeth I
+* litd-0034 [Elisabetansk teater] Vilket år brann Shakespeares Globe Theatre ner? → 1613
+* litd-0035 [Elisabetansk teater] Vad kallas den samlade utgåvan av Shakespeares pjäser som gavs ut 1623? → First Folio
+* litd-0036 [Elisabetansk teater] Vilken engelsk dramatiker skrev komedierna Volpone och The Alchemist? → Ben Jonson
+* litd-0037 [Elisabetansk teater] Vad hette William Shakespeares son, som dog 1596 vid elva års ålder? → Hamnet
+* litd-0150 [Elisabetansk teater] Vilka spelade kvinnorollerna på Shakespeares tid? → Tonårspojkar
 litb-0014 [Engelska deckare] Vem skapade den prästerlige amatördetektiven Fader Brown? → G.K. Chesterton
 lita-0078 [Engelska klassiker] Vem skrev romanen Tom Jones från 1749? → Henry Fielding
 lita-0196 [Engelska klassiker] Vilket land skildras i E.M. Forsters mest framgångsrika roman om öst och väst? → Indien
@@ -143,13 +225,47 @@ lita-0219 [Ernest Hemingway] Vilket evenemang i Pamplona besöker vännerna i He
 lita-0228 [Ernest Hemingway] Vad heter den gamle fiskaren i Hemingways Den gamle och havet? → Santiago
 lita-0284 [Ernest Hemingway] På vilken ö finns huset där Hemingway skrev Den gamle och havet? → Kuba
 lita-0290 [Ernest Hemingway] Vem skrev romanen Klockan klämtar för dig från 1940? → Ernest Hemingway
+* litd-0211 [Europeiska röster] Till vilket land flyttade den tjeckiske författaren Milan Kundera 1975? → Frankrike
+* litd-0212 [Europeiska röster] Från vilket land kom författaren Ismail Kadare? → Albanien
+* litd-0213 [Europeiska röster] Vilken feministisk klassiker skrev Simone de Beauvoir? → Det andra könet
+* litd-0215 [Europeiska röster] Vilket yrke hade författaren Primo Levi vid sidan av skrivandet? → Kemist
+* litd-0216 [Europeiska röster] Vilken fransk författare skrev romanen Älskaren från 1984? → Marguerite Duras
+* litd-0217 [Europeiska röster] Vilken fransk författare skrev romanen Underkastelse från 2015? → Michel Houellebecq
+* litd-0218 [Europeiska röster] Vad saknar mannen i titeln på Robert Musils mest kända roman? → Egenskaper
+* litd-0227 [Europeiska röster] Vilken författare skrev romanen Siddhartha från 1922? → Hermann Hesse
+* litc-0133 [Exil i Norden] I vilket land bodde Bertolt Brecht i fem år i exil, innan han kom till Sverige 1939? → Danmark
+* litc-0134 [Exil i Norden] Vilken tysk författare och satiriker bodde i Hindås utanför Göteborg på 1930-talet? → Kurt Tucholsky
+* litc-0119 [Existentialism] Vilket verk från 1843 inledde Søren Kierkegaards egentliga filosofkarriär? → Antingen–eller
+* litc-0120 [Existentialism] Vilken filosofisk riktning anses Søren Kierkegaard vara en av grundarna till? → Existentialismen
+* litc-0231 [Existentialism] Efter vad har Søren Kierkegaards släktnamn tagits? → En gård i Jylland
+* litd-0242 [Fantasivärldar] Vad liknar varelserna enter i Tolkiens värld Midgård? → Träd
 kul-0012 [Fantasy] Vilken trollkarl leder Ringens brödraskap i Sagan om ringen? → Gandalf
-kul-0093 [Fantasy] Vad heter Frodos trogne följeslagare i Sagan om ringen? → Sam Gamgi
+kul-0093 [Fantasy] Vad heter huvudpersonens trogne följeslagare i Sagan om ringen? → Sam Gamgi
 litb-0093 [Fantasy] Vilken tecknad serie är författaren Neil Gaiman känd för? → The Sandman
 litb-0095 [Fantasy] Vad bygger magin på i Ursula K. Le Guins böcker om Övärlden? → Att känna till sakers sanna namn
 litb-0096 [Fantasy] Från vilket land kommer Andrzej Sapkowski, som skrev böckerna om häxkarlen (The Witcher)? → Polen
 litb-0097 [Fantasy] Vad heter häxkarlen i Andrzej Sapkowskis böcker? → Geralt
 litb-0107 [Fantasy] Vem skrev romanen The Princess Bride från 1973? → William Goldman
+* litc-0037 [Faraos läkare] Under vilken farao utspelar sig Mika Waltaris roman Sinuhe egyptiern? → Echnaton
+* litc-0117 [Festmåltiden] På vilket språk skrev Karen Blixen ursprungligen berättelsen Babettes gästabud? → Engelska
+* litc-0153 [Festmåltiden] I vilket land utspelar sig Karen Blixens berättelse Babettes gästabud, till skillnad från filmen? → Norge
+* litc-0070 [Fiktiva städer] Vad heter den fiktiva stad där många av Hjalmar Bergmans romaner utspelar sig? → Wadköping
+* litc-0128 [Filosofins historia] Vad visar sig Sofie vara mot slutet av Jostein Gaarders Sofies värld? → En fiktiv person i en bok
+* litc-0211 [Finlands epos] I hur många sånger är Kalevala indelat? → 50
+* litc-0043 [Finlands flaggdagar] Vilken finländsk författares födelsedag är både flaggdag och jämställdhetens dag i Finland? → Minna Canth
+* litc-0220 [Finlands nationalroman] Var bor bröderna med sin mor i Aleksis Kivis Sju bröder? → Jukola
+* litc-0032 [Finlands nationalskald] I vilken stad föddes Johan Ludvig Runeberg 1804? → Jakobstad
+* litc-0033 [Finlands nationalskald] Vilken dikt av Runeberg handlar om en fattig bonde i Saarijärvi som trotsar år av missväxt? → Bonden Paavo
+* litc-0039 [Finlandssvensk modernism] I vilken stad föddes poeten Edith Södergran 1892? → Sankt Petersburg
+* litc-0034 [Finlandssvenskt] Vilken historisk romanserie räknas som Zacharias Topelius främsta? → Fältskärns berättelser
+* litc-0250 [Finlandssvenskt] I vilken österbottnisk ort föddes Zacharias Topelius 1818? → Nykarleby
+* litc-0035 [Finsk litteratur] Vad hette den finska nationalförfattaren Aleksis Kivi egentligen? → Alexis Stenvall
+* litc-0036 [Finsk litteratur] Vilken torparsläkt följer Väinö Linna i trilogin Här under polstjärnan? → Koskela
+* litc-0041 [Finska romaner] Vilken finländsk författare skrev romanen Harens år från 1975? → Arto Paasilinna
+* litc-0048 [Flykten 1851] Till vilket land flydde författaren Carl Jonas Love Almqvist 1851? → USA
+* litc-0240 [Flykten 1851] I vilken tysk stad dog Carl Jonas Love Almqvist 1866? → Bremen
+* litc-0135 [Flykten 1940] Vilken svensk författare hjälpte Nelly Sachs att fly till Sverige 1940? → Selma Lagerlöf
+* litc-0057 [Folkets pris] Vilken svensk författare hyllades 1912 med ett alternativt nobelpris, insamlat bland folket? → August Strindberg
 litb-0162 [Framtidsmardrömmar] Vilket pris fick Margaret Atwoods Gileads döttrar, uppföljaren till Tjänarinnans berättelse, 2019? → Bookerpriset
 litb-0171 [Framtidsmardrömmar] Vad heter slangspråket som Anthony Burgess uppfann för En apelsin med urverk? → Nadsat
 litb-0296 [Framtidsmardrömmar] Vem skrev romanen Tjänarinnans berättelse? → Margaret Atwood
@@ -161,6 +277,15 @@ lita-0056 [Fransk teater] Vem skrev komedin Tartuffe från 1664? → Molière
 lita-0057 [Fransk teater] Vad betecknar ordet tartuffe på franska och engelska efter Molières pjäs? → En hycklare
 lita-0058 [Fransk teater] Under en föreställning av vilken pjäs kollapsade Molière 1673, i titelrollen? → Den inbillade sjuke
 lita-0059 [Fransk teater] Vilken fransk dramatiker skrev tragedin Faidra (Phèdre)? → Jean Racine
+* litd-0039 [Fransk teater] Varför fick Molière enligt tidens lagar inte begravas i vigd jord? → Han var skådespelare
+* litd-0040 [Fransk teater] Vilken av Molières pjäser handlar om Alceste och hans hat mot mänskligheten? → Misantropen
+* litd-0042 [Fransk teater] Vilken fransk dramatiker skrev tragedin Le Cid från 1636? → Pierre Corneille
+* litd-0043 [Fransk teater] Vem skrev versdramat Cyrano de Bergerac från 1897? → Edmond Rostand
+* litd-0045 [Fransk teater] Vilket land tar Far Ubu över i Alfred Jarrys pjäs Kung Ubu från 1896? → Polen
+* litd-0046 [Fransk teater] I vilket land föddes absurdisten Eugène Ionesco? → Rumänien
+* litd-0047 [Franska dramatiker] Vilken var absurdisten Eugène Ionescos första pjäs, uppsatt 1950? → Den skalliga primadonnan
+* litd-0048 [Franska dramatiker] Var befinner sig de tre huvudpersonerna i Sartres pjäs Inför lyckta dörrar? → I helvetet
+* litd-0049 [Franska dramatiker] Vilket yrke hade Pierre de Beaumarchais, författaren till Barberaren i Sevilla, först? → Urmakare
 kul-0105 [Franska klassiker] Vem skrev romanen Les Misérables (Samhällets olycksbarn)? → Victor Hugo
 kul-0107 [Franska klassiker] Vem är huvudpersonen i Alexandre Dumas roman De tre musketörerna? → d'Artagnan
 lita-0076 [Franska klassiker] Vem skrev brevromanen Farliga förbindelser från 1782? → Choderlos de Laclos
@@ -172,12 +297,33 @@ lita-0223 [Franz Kafka] Vilket yrke utger sig K. för att ha i Kafkas roman Slot
 lita-0224 [Franz Kafka] I vilken stad föddes Franz Kafka 1883? → Prag
 lita-0267 [Franz Kafka] Vem skrev romanen Processen, utgiven postumt 1925? → Franz Kafka
 lita-0293 [Franz Kafka] Vad har Gregor Samsa förvandlats till när han vaknar i Kafkas Förvandlingen? → En jättelik insekt
-lita-0297 [Franz Kafka] På vilket språk skrev den Pragfödde författaren Franz Kafka? → Tyska
+lita-0297 [Franz Kafka] På vilket språk skrev författaren Franz Kafka? → Tyska
+* litc-0021 [Fredmans värld] Vilket yrke har titelpersonen i Bellmans Fredmans epistlar? → Urmakare
+* litc-0022 [Fredmans värld] Vilket smeknamn har Carl Michael Bellman fått, med syftning på en grekisk skald? → Nordens Anakreon
+* litc-0023 [Fredmans värld] Vilken av dessa gestalter förekommer i Carl Michael Bellmans sånger? → Ulla Winblad
+* litc-0024 [Fredmans värld] Vilken skald angrep Bellman i dikten Mina löjen men skrev senare förordet till Fredmans epistlar? → Johan Henric Kellgren
+* litc-0222 [Fredmans värld] Med vilken engelsk diktares betydelse har Bellmans betydelse för svensk litteratur jämförts? → William Shakespeare
+* litc-0088 [Fyrtiotalet] Med vilken roman debuterade Stig Dagerman 1945? → Ormen
+* litc-0092 [Fyrtiotalet] Vilken banbrytande diktsamling gav Erik Lindegren ut på eget förlag? → mannen utan väg
+* litc-0110 [Född i grannlandet] I vilket land föddes den norska författaren Sigrid Undset? → Danmark
+* litc-0060 [Författarhem] På vilken värmländsk gård föddes och dog Selma Lagerlöf? → Mårbacka
+* litc-0064 [Författarhem] På vilken gård i Östergötland dog Verner von Heidenstam 1940? → Övralid
+* litc-0224 [Författarhem] Vid vilket berg låg Ellen Keys hem Strand? → Omberg
+* litc-0248 [Författarhem] Till vilken norsk stad flyttade Sigrid Undset 1919? → Lillehammer
 lita-0063 [Författarliv] I vilket sjöslag 1571 skadades Miguel de Cervantes i vänstra armen? → Slaget vid Lepanto
 lita-0111 [Författarliv] Från vilket land härstammade författaren Joseph Conrads adelsfamilj? → Polen
 lita-0125 [Författarliv] Vart skickades Fjodor Dostojevskij på straffarbete sedan han benådats på avrättningsplatsen? → Sibirien
 lita-0183 [Författarliv] I vilken affär tog Émile Zola ställning med sitt öppna brev J'accuse 1898? → Dreyfusaffären
 lita-0184 [Författarliv] På vilket familjegods föddes Lev Tolstoj? → Jasnaja Poljana
+* litd-0161 [Författarliv] Vilket yrke hade Antoine de Saint-Exupéry, som skrev Lille prinsen? → Flygare
+* litd-0162 [Författarliv] Vilken roman ledde till att Irans ledare utfärdade en fatwa mot Salman Rushdie? → Satansverserna
+* litd-0163 [Författarliv] Mot vilket politiskt system kämpade Nadine Gordimer i sitt hemland? → Apartheid
+* litd-0164 [Författarliv] Vilka djur ägnade sig Vladimir Nabokov, författaren till Lolita, åt vetenskapligt? → Insekter
+* litd-0165 [Författarliv] Vilken författares manuskript räddade vännen Max Brod från att brännas? → Franz Kafkas
+* litd-0166 [Författarliv] Hur omkom Albert Camus 1960? → I en bilolycka
+* litc-0101 [Författarnas födelseorter] I vilket land föddes författaren Sven Delblanc 1931? → Kanada
+* litc-0078 [Författarpar] Vilken författare var gift med Harry Martinson från 1929? → Moa Martinson
+* litc-0016 [Gamla handskrifter] I vilket bibliotek förvaras den äldsta bevarade handskriften av Snorres Edda? → Uppsala universitetsbibliotek
 lita-0275 [Genrer och former] Vad kallas en roman som består av en samling fiktiva brev? → Brevroman
 lita-0279 [Genrer och former] Vad kallas berättargreppet att börja en historia mitt i handlingen? → In medias res
 lita-0300 [Genrer och former] Vad kallas en kort berättelse med förmänskligade djur och en sensmoral? → Fabel
@@ -189,10 +335,24 @@ litb-0112 [Gotisk skräck] Till vilken region reser Jonathan Harker för att tr�
 litb-0125 [Gotisk skräck] Vid vilken sjö tillbringade Mary Shelley sommaren 1816 med Lord Byron? → Genèvesjön
 litb-0128 [Gotisk skräck] Vem skrev romanen Fantomen på Operan från 1910? → Gaston Leroux
 litb-0300 [Gotisk skräck] Vem skrev kortromanen Dr Jekyll och mr Hyde från 1886? → Robert Louis Stevenson
+* litd-0002 [Grekiska dramatiker] I vilket slag mot perserna år 490 f.Kr. deltog tragediförfattaren Aischylos? → Marathon
+* litd-0003 [Grekiska dramatiker] Vilken grekisk tragediförfattare anses ha infört en tredje skådespelare på scenen? → Sofokles
+* litd-0009 [Grekiska tragedier] Vilken är den enda helt bevarade tragedi-trilogin från antikens Grekland? → Orestien
+* litd-0010 [Grekiska tragedier] Vem räddar Alkestis ur dödsriket i Euripides drama Alkestis? → Herakles
+* litd-0011 [Grekiska tragedier] Vem är Antigone trolovad med i Sofokles tragedi? → Haimon
+* litc-0105 [Grinig granne] Vilket bilmärke kör Ove i Fredrik Backmans roman En man som heter Ove? → Saab
+* litc-0216 [Grinig granne] Under vilken titel filmatiserades Fredrik Backmans En man som heter Ove i USA 2022? → A Man Called Otto
+* litc-0019 [Gustaviansk opera] Tillsammans med vilken kung skrev Johan Henric Kellgren texten till operan Gustaf Wasa? → Gustav III
 lita-0031 [Hamlet & co] Vilket smeknamn ges Macbeth ofta på brittiska teatrar av vidskepelse? → Den skotska pjäsen
 lita-0036 [Hamlet & co] Vad vill Shylock få skära ut om Antonio inte betalar i tid i Köpmannen i Venedig? → Ett skålpund kött
 lita-0041 [Hamlet & co] Vad hette kvinnan som William Shakespeare gifte sig med 1582? → Anne Hathaway
 lita-0268 [Hamlet & co] Vad heter Polonius dotter, som Hamlet har känslor för? → Ofelia
+* litc-0204 [Hamsuns år i USA] I vilket land tillbringade Knut Hamsun flera år i ungdomen, något han skildrade kritiskt i en bok 1889? → USA
+* litd-0106 [Hemliga namn] Vilken författare döljer sig bakom deckarpseudonymen Robert Galbraith? → J.K. Rowling
+* litd-0111 [Hemliga namn] I vilken italiensk stad växer väninnorna Elena och Lila upp hos Elena Ferrante? → Neapel
+* litd-0115 [Hemliga namn] Vilken fransk upplysningsfilosof hette egentligen François-Marie Arouet? → Voltaire
+* litd-0116 [Hemliga namn] Vad hette den franska författaren George Sand egentligen? → Aurore Dupin
+* litd-0119 [Hemliga namn] Under vilken pseudonym fick Romain Gary Goncourtpriset för andra gången? → Émile Ajar
 lita-0129 [Henrik Ibsen] På vilken italiensk ö skrev Ibsen större delen av Peer Gynt? → Ischia
 lita-0130 [Henrik Ibsen] Vad avslöjar badläkaren doktor Stockmann i Ibsens En folkefiende? → Förorenat vatten i kurbadet
 lita-0263 [Henrik Ibsen] Vem skrev versdramat Peer Gynt från 1867? → Henrik Ibsen
@@ -200,19 +360,34 @@ litb-0071 [Historiska deckare] Vilket årtal har Niklas Natt och Dag som titel p
 lita-0081 [Historiska romaner] Vem skrev den historiska äventyrsromanen Ivanhoe från 1819? → Walter Scott
 lita-0082 [Historiska romaner] Vem skrev Den siste mohikanen från 1826? → James Fenimore Cooper
 lita-0134 [Historiska romaner] Under vilken romersk kejsares styre utspelar sig Sienkiewicz roman Quo vadis? → Nero
+* litc-0111 [Historiska romaner] Under vilken tid utspelar sig Sigrid Undsets Kristin Lavransdotter? → Medeltiden
+* litc-0148 [Historiska romaner] Från vilket land kom Mika Waltari, författaren till Sinuhe egyptiern? → Finland
 lita-0002 [Hjältedikter] Med vilken händelse slutar Homeros Iliaden? → Hektors begravning
 lita-0004 [Hjältedikter] Vem skrev Aeneiden, det romerska nationaleposet? → Vergilius
 lita-0026 [Hjältedikter] Vad heter Odysseus son som letar efter sin far i Odysséen? → Telemachos
 lita-0241 [Hjältedikter] Vilken stad belägras i Homeros Iliaden? → Troja
+* litc-0006 [Hjältedikter] I vilket land ligger kungahallen Heorot i det fornengelska kvädet Beowulf? → Danmark
+* litc-0145 [Hjältedikter] Vad heter monstret som hemsöker kungahallen Heorot i kvädet Beowulf? → Grendel
+* litc-0207 [Hjältedikter] Vad heter danernas kung i det fornengelska kvädet Beowulf? → Hrothgar
 kul-0130 [Hjältesagor] På vilket språk skrevs hjältedikten Beowulf? → Fornengelska
+* litc-0202 [Hjältesagor] I vilket tyskt diktverk från omkring år 1200 finns en annan form av berättelsen i Völsungasagan? → Nibelungenlied
 litb-0077 [Hobbitar och alver] Vad heter draken som vaktar skatten i Tolkiens Bilbo – En hobbits äventyr? → Smaug
 litb-0081 [Hobbitar och alver] Vad hette Gollum ursprungligen i Tolkiens berättelser? → Sméagol
 litb-0085 [Hobbitar och alver] Vilket folk tillhör Legolas i Ringens brödraskap? → Alverna
 litb-0310 [Hobbitar och alver] Vilket folk representerar Gimli i Ringens brödraskap? → Dvärgarna
+* litc-0106 [Hockeyorten] Vilken sport betyder allt för den lilla orten i Fredrik Backmans roman Björnstad? → Ishockey
+* litd-0026 [Hos Shakespeare] Vilken stad är huvudpersonen i Shakespeares Stormen avsatt hertig av? → Milano
+* litd-0028 [Hos Shakespeare] Vilket kärlekspar tävlar i spydigheter i Shakespeares Mycket väsen för ingenting? → Beatrice och Benedikt
+* litd-0030 [Hos Shakespeare] Vem gifter sig med den trilskande Katarina i Så tuktas en argbigga? → Petruchio
+* litd-0032 [Hos Shakespeare] Vem befordrar Othello till löjtnant i Shakespeares tragedi? → Cassio
+* litd-0033 [Hos Shakespeare] Vilket slag står i centrum i Shakespeares krönikespel Henrik V? → Slaget vid Azincourt
+* litd-0086 [Hos Shakespeare] Vad heter Romeos släkt i Shakespeares Romeo och Julia? → Montague
 lita-0093 [Hugos Frankrike] Vilket brott döms Jean Valjean till straffarbete för i Samhällets olycksbarn? → Stöld av bröd
 lita-0182 [Hugos Frankrike] På vilken kanalö bodde Victor Hugo i slutet av sin landsflykt, efter Jersey? → Guernsey
 lita-0240 [Hugos Frankrike] Vem blir ärkediakonen Claude Frollo förälskad i, i Ringaren i Notre Dame? → Esmeralda
 lita-0171 [Hundar i litteraturen] Vad heter hunden som blir bortrövad i Jack Londons Skriet från vildmarken? → Buck
+* litc-0183 [Hundraåringens efterföljare] Vad heter Jonas Jonassons andra roman, efter Hundraåringen som klev ut genom fönstret och försvann? → Analfabeten som kunde räkna
+* litc-0182 [Hungerns stad] I vilken stad utspelar sig Knut Hamsuns roman Svält från 1890? → Kristiania
 litb-0010 [Hårdkokt] I vilken stad har Raymond Chandlers privatdetektiv Philip Marlowe sin bas? → Los Angeles
 litb-0011 [Hårdkokt] Vilken privatdetektiv är huvudperson i Dashiell Hammetts Riddarfalken från Malta? → Sam Spade
 kul-0001 [I bokhyllan] Vem skrev Utvandrarna? → Vilhelm Moberg
@@ -227,13 +402,51 @@ lita-0258 [I bokhyllan] Vem skrev äventyrsromanen De tre musketörerna? → Ale
 litb-0278 [I bokhyllan] Vem skrev Sagan om ringen? → J.R.R. Tolkien
 litb-0280 [I bokhyllan] Vem skrev deckaren Mordet på Orientexpressen? → Agatha Christie
 litb-0282 [I bokhyllan] Vilken författare skapade Sherlock Holmes? → Arthur Conan Doyle
+* litd-0186 [I bokhyllan] Vem skrev romanerna High Fidelity och Om en pojke? → Nick Hornby
+* litd-0187 [I bokhyllan] Vem skrev romanen Försoning (Atonement), som blev en Oscarsbelönad film? → Ian McEwan
+* litd-0188 [I bokhyllan] Vilken London-född författare slog igenom med Vita tänder år 2000? → Zadie Smith
+* litd-0189 [I bokhyllan] Från vilket land kommer Chimamanda Ngozi Adichie, författaren till En halv gul sol? → Nigeria
+* litd-0190 [I bokhyllan] Vem skrev Purpurfärgen (The Color Purple)? → Alice Walker
+* litd-0191 [I bokhyllan] Vem skrev Frukost på Tiffany's? → Truman Capote
 litb-0036 [I rättssalen] Vilket yrke har Erle Stanley Gardners romanfigur Perry Mason? → Försvarsadvokat
+* litd-0051 [Ibsen] Vilken var Henrik Ibsens sista pjäs skriven på vers? → Peer Gynt
+* litd-0052 [Ibsen] Ur vilken Ibsenpjäs kommer ordet livslögn? → Vildanden
+* litd-0053 [Ibsen] Vad heter Hedda Gabler i efternamn som gift, i Ibsens pjäs? → Tesman
+* litd-0054 [Ibsen] Vilket yrke har Torvald Helmer i Ibsens Ett dockhem? → Bankdirektör
+* litd-0055 [Ibsen] Vad erbjuds Peer Gynt att bli om han gifter sig med trollkungens dotter? → Ett troll
+* litc-0114 [Ibsens beundrare] Vilket språk lärde sig James Joyce av intresse för Henrik Ibsens verk? → Norska
+* litc-0141 [Ibsens kvinnor] Vad heter huvudpersonen i Henrik Ibsens pjäs Ett dockhem? → Nora
+* litc-0142 [Ibsens kvinnor] Vem skrev pjäsen Hedda Gabler från 1890? → Henrik Ibsen
+* litc-0143 [Ibsens kvinnor] Vad heter Peer Gynts mor i Ibsens versdrama? → Åse
+* litc-0205 [Ibsens kvinnor] I vilken stad spelades Ibsens Ett dockhem för första gången 1879? → Köpenhamn
+* litc-0113 [Ibsens liv] I vilken norsk stad föddes Henrik Ibsen 1828? → Skien
+* litc-0174 [Ibsens liv] Som vad började Henrik Ibsen arbeta i Grimstad som sextonåring? → Apotekarlärling
 lita-0218 [Indisk litteratur] Vem skrev De små tingens gud, som kom ut 1997? → Arundhati Roy
 lita-0012 [Indiska epos] På vilket språk skrevs det indiska eposet Mahabharata? → Sanskrit
 lita-0013 [Indiska epos] Vem tros ha nedtecknat det indiska eposet Ramayana? → Valmiki
 lita-0238 [Indiska epos] Vilken klassisk indisk diktare skrev ett drama om Shakuntala? → Kalidasa
+* litd-0063 [Irländsk teater] Vilken kost höll dramatikern George Bernard Shaw strängt fast vid? → Vegetarisk
+* litd-0064 [Irländsk teater] I vilken stad dog Oscar Wilde år 1900? → Paris
+* litd-0065 [Irländsk teater] På vilket språk skrevs I väntan på Godot ursprungligen? → Franska
+* litd-0066 [Irländsk teater] I vilken motståndsrörelse deltog Samuel Beckett under andra världskriget? → Den franska
 litb-0090 [Is och eld] Vad heter den första boken i Sagan om is och eld från 1996? → Kampen om järntronen
+* litc-0130 [Isländska deckare] Vad heter polisen i Arnaldur Indriðasons kriminalromaner från Reykjavik? → Erlendur Sveinsson
+* litc-0232 [Isländska deckare] Vad är den isländska deckarförfattaren Yrsa Sigurðardóttir utbildad till? → Ingenjör
+* litc-0129 [Isländska namn] Vad hette Halldór Laxness ursprungligen? → Halldór Guðjónsson
 lita-0253 [Isländska sagor] Var utspelar sig Njáls saga? → På Island
+* litc-0007 [Isländska sagor] Vilken norsk kung har skalden Egil Skallagrimsson en personlig fejd med i sin saga? → Erik Blodyx
+* litc-0008 [Isländska sagor] Vad heter gengångaren som Grette Asmundsson besegrar i sin saga? → Glam
+* litc-0009 [Isländska sagor] Hur går det för Njál och hans familj mot slutet av Njáls saga? → De bränns inne på sin gård
+* litc-0010 [Isländska sagor] Hur många gånger var Gudrun Osvifsdotter gift i Laxdalingarnas saga? → Fyra
+* litc-0012 [Isländska sagor] Under vilket århundrade började islänningasagorna skrivas ned på pergament? → 1200-talet
+* litc-0212 [Isländska sagor] Vilken av dessa är en isländsk släktsaga? → Hrafnkels saga
+* litc-0233 [Isländska sagor] Vilket tillnamn har Grette Asmundsson i sin saga? → Den starke
+* litd-0077 [Italiensk dramatik] På vilken ö föddes dramatikern Luigi Pirandello? → Sicilien
+* litd-0078 [Italiensk dramatik] Vilken italiensk dramatiker och skådespelare fick Nobelpriset i litteratur 1997? → Dario Fo
+* litd-0089 [Italiensk teater] Vilken figur ur commedia dell'arte bär en dräkt av brokiga lappar? → Harlekin
+* litd-0090 [Italiensk teater] Vad heter Harlekins flickvän i commedia dell'arte? → Colombina
+* litd-0091 [Italiensk teater] Vilken teaterfigur i vida vita kläder har stora knappar och mjölvitt ansikte? → Pierrot
+* litd-0092 [Italiensk teater] I vilken italiensk stad föddes komediförfattaren Carlo Goldoni? → Venedig
 lita-0200 [Italienska klassiker] Var utspelar sig Giuseppe Tomasi di Lampedusas roman Leoparden? → På Sicilien
 lita-0234 [Italienska klassiker] Vem skrev den italienska klassikern De trolovade från 1827? → Alessandro Manzoni
 lita-0079 [Jane Austen] Vad heter systrarna Elinor och Marianne i efternamn i Förnuft och känsla? → Dashwood
@@ -249,11 +462,12 @@ lita-0150 [John Steinbeck] Vad heter familjen som drivs från sitt hem i Steinbe
 lita-0151 [John Steinbeck] Mot vilken delstat söker sig den fattiga familjen i Steinbecks Vredens druvor? → Kalifornien
 lita-0152 [John Steinbeck] Vad heter Georges förståndshandikappade vän i Steinbecks Möss och människor? → Lennie
 lita-0287 [John Steinbeck] Vem skrev kortromanen Möss och människor från 1937? → John Steinbeck
-lita-0226 [Jorden runt] Vad heter Phileas Foggs franske betjänt i Jorden runt på 80 dagar? → Passepartout
+lita-0226 [Jorden runt] Vad heter den franske betjänten i Jorden runt på 80 dagar? → Passepartout
 lita-0295 [Jorden runt] Vem skrev romanen Jorden runt på 80 dagar? → Jules Verne
 litb-0152 [Jules Verne] Vad heter kaptenen på ubåten Nautilus i Jules Vernes En världsomsegling under havet? → Nemo
 litb-0154 [Jules Verne] Var tillverkades rammen till ubåten Nautilus enligt Jules Vernes roman? → Motala Verkstad
 litb-0291 [Jules Verne] Vem skrev En världsomsegling under havet från 1870? → Jules Verne
+* litc-0184 [Julklappsböcker] I vilket nordiskt land ges nya böcker traditionellt bort på julafton, i den så kallade julbokfloden? → Island
 litb-0213 [Kinesisk poesi] Vad försökte poeten Li Bai enligt legenden omfamna när han drunknade? → Månens spegelbild
 lita-0021 [Kinesiska klassiker] Vilken kinesisk klassiker skildrar munken Xuanzangs pilgrimsfärd mot väster? → Färden till Västern
 lita-0022 [Kinesiska klassiker] Vem anses ha skrivit de första 80 kapitlen av Drömmar om röda gemak? → Cao Xueqin
@@ -269,8 +483,12 @@ lita-0066 [Klassiska romaner] Vem skrev satiren Gullivers resor från 1726? → 
 lita-0067 [Klassiska romaner] Vad heter jättelandet som Gulliver besöker på sin andra resa? → Brobdingnag
 lita-0068 [Klassiska romaner] Vilka djur liknar houyhnhnmerna, härskarna i Gullivers sista resa? → Hästar
 lita-0292 [Klassiska romaner] Vad råkar Robinson Crusoe ut för innan han hamnar på sin ö? → Ett skeppsbrott
+* litc-0100 [Kolonin i stan] Vad heter elvaåringen som smiter från barnkolonin i P.C. Jersilds Barnens ö? → Reine
+* litc-0181 [Kommissariens debut] Vilken är den första romanen om Kurt Wallander, från 1991? → Mördare utan ansikte
+* litc-0126 [Kommissariens namn] Varifrån hämtade Henning Mankell namnet Kurt Wallander? → En telefonkatalog
 litb-0012 [Kommissarier] Vilken kommissarie skapade den belgiske författaren Georges Simenon? → Maigret
 litb-0041 [Kommissarier] På vilken ö utspelar sig Andrea Camilleris deckare om kommissarie Montalbano? → Sicilien
+* litc-0038 [Kommissarier] Vad heter Mika Waltaris kommissarie i tre detektivromaner? → Palmu
 litb-0030 [Konspirationer] I vilket museum begås mordet som inleder Dan Browns Da Vinci-koden? → Louvren
 litb-0031 [Konspirationer] Vad heter Dan Browns professor i religionssymbolik? → Robert Langdon
 litb-0297 [Konspirationer] Vem skrev thrillern Da Vinci-koden? → Dan Brown
@@ -281,12 +499,24 @@ lita-0203 [Krigsromaner] Vem skrev På västfronten intet nytt från 1929? → E
 lita-0273 [Krigsromaner] Vilket krig skildras i Remarques På västfronten intet nytt? → Första världskriget
 litb-0158 [Krigsromaner] Vilken händelse under andra världskriget står i centrum i Kurt Vonneguts Slakthus 5? → Bombningen av Dresden
 litb-0103 [Kung Artur] Vilken sagokung handlar T.H. Whites romansvit The Once and Future King om? → Kung Artur
+* litc-0004 [Kungasagor] Vad betyder orden Kringla heimsins, som gett Snorres Heimskringla dess namn? → Världens krets
+* litc-0169 [Kungasagor] Vilket lands kungar skildras främst i Snorre Sturlassons Heimskringla? → Norges
+* litc-0172 [Kungen i dikten] Vilken svensk kung förekommer i Lord Byrons berättande dikt Mazeppa från 1819? → Karl XII
+* litc-0059 [Kvinnor i Akademien] Vad blev Selma Lagerlöf den första kvinnan att bli ledamot av? → Svenska Akademien
+* litc-0050 [Kvinnors rätt] Vilken roman av Fredrika Bremer bidrog till att ogifta kvinnor 1858 fick rätt att bli myndiga? → Hertha
+* litc-0168 [Kända föräldrar] Vilka är föräldrar till den norska författaren Linn Ullmann? → Liv Ullmann och Ingmar Bergman
+* litd-0083 [Kända repliker] I vilken pjäs av Shakespeare finns monologen "Att vara eller inte vara"? → Hamlet
+* litd-0084 [Kända repliker] Till vem säger den döende Caesar "Även du" i en berömd pjäsreplik? → Brutus
+* litd-0085 [Kända repliker] Vad vill Shakespeares Richard III byta sitt kungarike mot på slagfältet? → En häst
 kul-0077 [Kända romaner] Vem skrev Den gamle och havet? → Ernest Hemingway
 kul-0099 [Kända romaner] Vem skrev Den store Gatsby? → F. Scott Fitzgerald
 kul-0100 [Kända romaner] Vad heter den fiktiva byn i Hundra år av ensamhet? → Macondo
 kul-0116 [Kända romaner] Vem skrev novellen Förvandlingen om Gregor Samsa? → Franz Kafka
 litb-0185 [Kärlekspoesi] Vilken kvinna ägnade Francesco Petrarca sina sonetter åt? → Laura
-lita-0191 [Latinamerika] Vilken verklig by inspirerade García Márquez fiktiva Macondo? → Aracataca
+* litc-0076 [Lagerkvists värld] I vilken roman från 1925 skildrar Pär Lagerkvist sin uppväxt och tonårens ångest? → Gäst hos verkligheten
+* litc-0228 [Lagerkvists värld] Var utspelar sig Pär Lagerkvists roman Dvärgen från 1944? → I renässansens Italien
+* litc-0223 [Lagerlöfs berättelser] Vem skrev Herr Arnes penningar från 1904? → Selma Lagerlöf
+lita-0191 [Latinamerika] Vilken verklig by var förebild till den fiktiva byn i García Márquez Hundra år av ensamhet? → Aracataca
 lita-0192 [Latinamerika] I vilken stad föddes författaren Jorge Luis Borges? → Buenos Aires
 lita-0193 [Latinamerika] Vad heter Isabel Allendes debutroman från 1982? → Andarnas hus
 lita-0194 [Latinamerika] Vad heter den mexikanske författaren Juan Rulfos enda roman? → Pedro Páramo
@@ -301,11 +531,16 @@ litb-0252 [Litteraturpriser] Vilket språks litteratur belönas med Cervantespri
 litb-0253 [Litteraturpriser] Vem blev den första kvinnan att vinna Bookerpriset två gånger, för Wolf Hall och dess uppföljare? → Hilary Mantel
 litb-0254 [Litteraturpriser] Vilken roman av Salman Rushdie har två gånger utsetts till den bästa Bookerprisvinnaren genom tiderna? → Midnattsbarnen
 kul-0061 [Litterära priser] Efter vilken författare har Augustpriset fått sitt namn? → August Strindberg
+* litc-0025 [Litterära priser] Vilken konstnär instiftade Bellmanpriset tillsammans med sin hustru 1920? → Anders Zorn
 lita-0274 [Litterära termer] Vad kallas en dramatisk genre som i regel har ett olyckligt slut? → Tragedi
 lita-0278 [Litterära termer] Vilken stilart, där det vardagliga blandas med det övernaturliga, förknippas med García Márquez? → Magisk realism
 lita-0299 [Litterära termer] Vad kallas en längre berättelse på vers om hjältar, som Iliaden? → Epos
 lita-0303 [Litterära termer] Vad kallas en uttrycksform som med humor och överdrifter kritiserar missförhållanden? → Satir
 lita-0309 [Litterära termer] Vad kallas en kort prosaberättelse? → Novell
+* litd-0179 [Livet före boken] Vilken sorts lokal drev Haruki Murakami i Tokyo innan han blev författare på heltid? → En jazzbar
+* litd-0192 [Livet före boken] Vilken berömd författare var barndomsvän med Truman Capote? → Harper Lee
+* litd-0235 [Livet före boken] Från vilket land kom äventyrsförfattaren Jules Verne? → Frankrike
+* litc-0177 [Luffarliv] Vem skrev romanen Vägen till Klockrike från 1948? → Harry Martinson
 lita-0018 [Läslistan] Hur många berättelser innehåller Boccaccios Decamerone? → 100
 lita-0054 [Läslistan] Vem är huvudpersonen i Miltons epos Det förlorade paradiset? → Satan
 lita-0158 [Läslistan] Vem skrev romanen Flugornas herre från 1954? → William Golding
@@ -322,6 +557,7 @@ litb-0240 [Med Nobelpris] Vilken filosof och matematiker fick Nobelpriset i litt
 litb-0246 [Med Nobelpris] Vem blev 1923 den förste irländare att få Nobelpriset i litteratur? → W.B. Yeats
 lita-0015 [Medeltida hjältar] Vilken kejsares arriärgarde leder Roland i Rolandssången? → Karl den store
 lita-0016 [Medeltida hjältar] Vem dödar hjälten Siegfried i Nibelungenlied? → Hagen av Tronje
+* litc-0014 [Medeltida krönikor] På vilket versmått är den medeltida Erikskrönikan skriven? → Knittel
 lita-0180 [Medeltiden] Vilken fransk författare räknas ofta som den första kvinna som försörjde sig på sitt skrivande? → Christine de Pizan
 litb-0075 [Midgård] I vilket ämne var J.R.R. Tolkien professor vid universitetet i Oxford? → Fornengelska
 litb-0079 [Midgård] I vilket berg måste härskarringen förstöras i Sagan om ringen? → Domedagsberget
@@ -331,28 +567,55 @@ litb-0051 [Millennium] Vilken är den första romanen i Stieg Larssons Millenniu
 litb-0052 [Millennium] Vad heter journalisten som är en av huvudpersonerna i Stieg Larssons Millennium-serie? → Mikael Blomkvist
 litb-0053 [Millennium] Vilket djur har Lisbeth Salander tatuerat på ryggen? → En drake
 litb-0286 [Millennium] Vem skrev deckarserien Millennium? → Stieg Larsson
+* litc-0127 [Millennium] Vilken tidskrift var Stieg Larsson chefredaktör för från 1999? → Expo
+* litc-0149 [Millennium] Vilken författare fick i uppdrag att skriva en fjärde del i Stieg Larssons Millennium-serie? → David Lagercrantz
+* litc-0171 [Millennium] Vilken av Astrid Lindgrens figurer räknas till förebilderna för Stieg Larssons hackerhjältinna? → Pippi Långstrump
+* litc-0083 [Moberg mot mörkret] Vilken historisk roman av Vilhelm Moberg från 1941 brukar läsas som ett ställningstagande mot nazismen? → Rid i natt!
+* litc-0242 [Mobergs soldater] Vad handlar Vilhelm Mobergs roman Raskens om? → En indelt soldat och hans familj
+* litd-0059 [Modern dramatik] Vilken dramatiker har gett namn åt principen att ett gevär på scenen också måste användas? → Anton Tjechov
+* litd-0060 [Modern dramatik] Vilken teater i Moskva var Konstantin Stanislavskij med och grundade? → Konstnärliga teatern
 lita-0211 [Moderna klassiker] Vilket djur delar Pi en båt med i 227 dagar i Yann Martels Berättelsen om Pi? → En bengalisk tiger
 lita-0213 [Moderna klassiker] I vilken stad utspelar sig Carlos Ruiz Zafóns Vindens skugga? → Barcelona
 lita-0215 [Moderna klassiker] I vilken stad föddes den turkiske författaren Orhan Pamuk? → Istanbul
 lita-0283 [Moderna klassiker] Från vilket land kommer Paulo Coelho, författaren till Alkemisten? → Brasilien
+* litd-0243 [Moderna romaner] Under vilken tid utspelar sig Jean M. Auels böcker om flickan Ayla? → Stenåldern
+* litd-0245 [Moderna romaner] Från vilket land kommer Sally Rooney, författaren till Normala människor? → Irland
+* litd-0246 [Moderna romaner] I vilket land hamnar tidsresenären Claire i Diana Gabaldons serie Outlander? → Skottland
+* litd-0247 [Moderna romaner] Från vilket land kommer Margaret Atwood? → Kanada
+* litd-0248 [Moderna romaner] Vilken sorts romaner var Barbara Cartland känd för? → Kärleksromaner
 litb-0133 [Moderna skräckromaner] Vem skrev romanen Rosemarys baby från 1967? → Ira Levin
 litb-0135 [Moderna skräckromaner] Vilken skräckfilm från 1987 bygger på Clive Barkers egen bok The Hellbound Heart? → Hellraiser
 litb-0140 [Moderna skräckromaner] Vem skrev romanen I Am Legend från 1954? → Richard Matheson
 litb-0192 [Modernism] Till vilken poet är T.S. Eliots Det öde landet dedicerad? → Ezra Pound
 lita-0136 [Modernismen] I hur många delar är Marcel Prousts romansvit På spaning efter den tid som flytt? → Sju
-lita-0138 [Modernismen] Vad heter huvudpersonen som vandrar genom Dublin i James Joyces Ulysses? → Leopold Bloom
+lita-0138 [Modernismen] Vad heter huvudpersonen som vandrar genom staden i James Joyces Ulysses? → Leopold Bloom
 lita-0140 [Modernismen] Hur lång tid utspelar sig handlingen i Virginia Woolfs Mrs Dalloway? → En dag
 lita-0225 [Modernismen] Vad heter James Joyces novellsamling från 1914? → Dublinbor
+* litc-0068 [Mord i dagboken] Vilket yrke har mannen som doktor Glas bestämmer sig för att mörda i Söderbergs roman? → Präst
 litb-0029 [Mord i klostret] Vem skrev den historiska deckaren Rosens namn? → Umberto Eco
+* litd-0238 [Mord och mysterier] Till vilken stad flyttade Donna Leon, som skriver deckare om kommissarie Brunetti? → Venedig
+* litd-0239 [Mord och mysterier] Vilken författare skapade den kringvandrande hjälten Jack Reacher? → Lee Child
+* litd-0240 [Mord och mysterier] Vad har agenten Jason Bourne förlorat när han hittas i havet? → Minnet
+* litd-0241 [Mord och mysterier] Vad heter Sherlock Holmes äldre bror? → Mycroft
 litb-0001 [Mästerdetektiven] Vad heter Sherlock Holmes ärkefiende? → Professor Moriarty
 litb-0004 [Mästerdetektiven] I vilken roman gjorde Sherlock Holmes entré 1887? → En studie i rött
 litb-0281 [Mästerdetektiven] Vad heter Sherlock Holmes följeslagare och levnadstecknare? → Doktor Watson
 kul-0007 [Mästerdetektiver] I vilken stad bor Sherlock Holmes? → London
-kul-0117 [Mästerdetektiver] Vilket land kommer Agatha Christies detektiv Hercule Poirot från? → Belgien
+kul-0117 [Mästerdetektiver] Vilket land kommer Agatha Christies mustaschprydde mästerdetektiv från? → Belgien
+* litd-0129 [Mästerdetektiver] Vilken detektiv skapade den brittiska författaren Dorothy L. Sayers? → Lord Peter Wimsey
+* litd-0130 [Mästerdetektiver] Vad röker kommissarie Maigret? → Pipa
+* litd-0131 [Mästerdetektiver] Vad betyder de två nollorna i James Bonds agentnummer 007? → Rätt att döda
+* litd-0156 [Mästerdetektiver] I vilket land utspelar sig Agatha Christies Döden på Nilen? → Egypten
+* litd-0236 [Mästerdetektiver] Vad ägnar sig P.D. James polis Adam Dalgliesh åt vid sidan av jobbet? → Han skriver poesi
+* litd-0237 [Mästerdetektiver] Vilket yrke har Patricia Cornwells romanfigur Kay Scarpetta? → Rättsläkare
 litb-0025 [Mästertjuvar] Vilken fransk författare skapade gentlemannatjuven Arsène Lupin? → Maurice Leblanc
 lita-0190 [Nationalhjältar] I vilket land är författaren José Rizal, som skrev Noli Me Tangere, nationalhjälte? → Filippinerna
 lita-0052 [Nationalskalder] Vilket lands nationalskald räknas Luís de Camões som? → Portugal
 litb-0212 [Nationalsånger] Vilka två länders nationalsånger skrev Rabindranath Tagore? → Indiens och Bangladeshs
+* litc-0217 [Nationalsånger] Vilken nobelpristagare skrev texten till Norges nationalsång Ja, vi elsker dette landet? → Bjørnstjerne Bjørnson
+* litc-0138 [Ner i vulkanen] Genom vilken isländsk vulkan tar sig resenärerna ned i Jules Vernes Till jordens medelpunkt? → Snæfellsjökull
+* litc-0063 [Nittiotalisterna] Med vilken diktsamling debuterade Verner von Heidenstam 1888? → Vallfart och vandringsår
+* litc-0239 [Nittiotalisterna] I vilket landskap föddes Verner von Heidenstam? → Närke
 kul-0006 [Nobelpriset] Vem blev 1909 den första kvinnan att få Nobelpriset i litteratur? → Selma Lagerlöf
 kul-0041 [Nobelpriset] Vilken svensk poet fick Nobelpriset i litteratur 2011? → Tomas Tranströmer
 kul-0069 [Nobelpriset] Vilket år delade Eyvind Johnson och Harry Martinson Nobelpriset i litteratur? → 1974
@@ -360,6 +623,12 @@ kul-0070 [Nobelpriset] Vilken svensk poet fick Nobelpriset i litteratur postumt 
 litb-0220 [Nobelpriset] Vilken institution utser vinnaren av Nobelpriset i litteratur? → Svenska Akademien
 litb-0221 [Nobelpriset] I vilken byggnad i Stockholm tillkännages Nobelpriset i litteratur? → Börshuset
 litb-0236 [Nobelpriset] Vilket års Nobelpris i litteratur delades ut i efterhand 2019, till Olga Tokarczuk? → 2018
+* litd-0204 [Nobelpriset] Vilken kärnkraftsolycka skriver Svetlana Aleksijevitj om i en av sina mest kända böcker? → Tjernobyl
+* litd-0205 [Nobelpriset] Från vilket land kommer László Krasznahorkai, nobelpristagare i litteratur 2025? → Ungern
+* litd-0206 [Nobelpriset] På vilket språk skrev nobelpristagaren Isaac Bashevis Singer? → Jiddisch
+* litd-0207 [Nobelpriset] Från vilket land kommer nobelpristagaren Elfriede Jelinek? → Österrike
+* litd-0208 [Nobelpriset] I vilken dåvarande tysk hamnstad, i dag polsk, föddes Günter Grass? → Danzig
+* litd-0209 [Nobelpriset] Vilken författare från Trinidad fick Nobelpriset i litteratur 2001? → V.S. Naipaul
 kul-0056 [Nobelpristagare] Vilken isländsk författare fick Nobelpriset i litteratur 1955? → Halldór Laxness
 kul-0071 [Nobelpristagare] Vem fick det allra första Nobelpriset i litteratur 1901? → Sully Prudhomme
 kul-0073 [Nobelpristagare] Vilken norsk författare fick Nobelpriset i litteratur 2023? → Jon Fosse
@@ -371,17 +640,32 @@ litb-0232 [Nobelpristagare] Vilken brittisk författare född i Nagasaki fick No
 litb-0238 [Nobelpristagare] Vad betyder Mo Yan, pseudonymen för Kinas nobelpristagare i litteratur 2012? → Tala inte
 litb-0242 [Nobelpristagare] Vilket land skildrade Pearl S. Buck i de romaner som gav henne Nobelpriset 1938? → Kina
 litb-0249 [Nobelpristagare] Vilken polsk poet fick Nobelpriset i litteratur 1996? → Wisława Szymborska
+* litc-0107 [Nobelpristagare] Vilken norsk författare fick Nobelpriset i litteratur 1903? → Bjørnstjerne Bjørnson
+* litc-0108 [Nobelpristagare] Vilka två danska författare delade Nobelpriset i litteratur 1917? → Pontoppidan och Gjellerup
+* litc-0112 [Nobelpristagare] Vilken dansk författare fick Nobelpriset i litteratur 1944? → Johannes V. Jensen
+* litc-0152 [Nobelpristagare] På vilken norsk skriftspråksform skriver Jon Fosse? → Nynorska
+* litd-0198 [Nobelpristagare] Från vilket land kom nobelpristagaren Mario Vargas Llosa? → Peru
+* litd-0199 [Nobelpristagare] Från vilket land kom nobelpristagaren Octavio Paz? → Mexiko
+* litd-0200 [Nobelpristagare] Från vilken karibisk önation kom nobelpristagaren Derek Walcott? → Saint Lucia
+* litd-0201 [Nobelpristagare] Vilken flod nämns i titeln på Michail Sjolochovs mest kända roman? → Don
+* litd-0202 [Nobelpristagare] På vilken ö föddes 2021 års nobelpristagare i litteratur, Abdulrazak Gurnah? → Zanzibar
+* litd-0203 [Nobelpristagare] I vilket land växte den tyskspråkiga nobelpristagaren Herta Müller upp? → Rumänien
+* litc-0026 [Nordens Molière] I vilken norsk stad föddes komediförfattaren Ludvig Holberg 1684? → Bergen
 litb-0046 [Nordic noir] Vilken sorts musik älskar Henning Mankells kommissarie Kurt Wallander? → Opera
 litb-0048 [Nordic noir] I vilket afrikanskt land bodde Henning Mankell under många år, växelvis med Sverige? → Moçambique
 litb-0056 [Nordic noir] Vad heter Jo Nesbøs norske polis i en rad kriminalromaner? → Harry Hole
 litb-0058 [Nordic noir] I vilken stad arbetar Jussi Adler-Olsens Carl Mørck med Avdelning Q? → Köpenhamn
 litb-0066 [Nordic noir] Vem skrev romanen Fröken Smillas känsla för snö? → Peter Høeg
 litb-0285 [Nordic noir] Vilken författare skapade kommissarie Kurt Wallander? → Henning Mankell
+* litd-0058 [Nordisk dramatik] Vilken komedi av Ludvig Holberg handlar om bondsonen Rasmus Berg som studerat i Köpenhamn? → Erasmus Montanus
 litb-0108 [Nordisk fantasy] Vem skrev den långa bokserien Sagan om Isfolket? → Margit Sandemo
 spr-0170 [Nordisk litteratur] Vilken författare formulerade Jantelagen? → Aksel Sandemose
 litb-0268 [Nordisk poesi] Vilken finlandssvensk modernistisk poet dog 1923 i Raivola på Karelska näset? → Edith Södergran
 litb-0274 [Nordisk poesi] Vilken matematisk talföljd bygger Inger Christensens diktverk Alfabet på? → Fibonaccis talföljd
 litb-0275 [Nordisk poesi] Vilken arbetarstadsdel i Köpenhamn skildrar Tove Ditlevsen i Barndomens gata? → Vesterbro
+* litc-0146 [Nordiska författare] Från vilket land kommer Karl Ove Knausgård? → Norge
+* litc-0147 [Nordiska författare] Från vilket land kommer Peter Høeg, författaren till Fröken Smillas känsla för snö? → Danmark
+* litc-0213 [Nordiska författare] Från vilket land kommer Jostein Gaarder, författaren till Sofies värld? → Norge
 kul-0042 [Nordiska klassiker] Vilken norsk författare skrev romanen Svält? → Knut Hamsun
 kul-0043 [Nordiska klassiker] Vem skrev romantrilogin Kristin Lavransdotter? → Sigrid Undset
 kul-0058 [Nordiska klassiker] Vem skrev filosofiromanen Sofies värld? → Jostein Gaarder
@@ -395,16 +679,34 @@ litb-0258 [Nordiska pristagare] Vilken roman av Knut Hamsun skildrar nybyggaren 
 litb-0259 [Nordiska pristagare] Vilken finländsk författare fick Nobelpriset i litteratur 1939? → Frans Eemil Sillanpää
 litb-0261 [Nordiska pristagare] Vilket år fick Pär Lagerkvist Nobelpriset i litteratur? → 1951
 litb-0262 [Nordiska pristagare] Vilken tysk-svensk poet, bosatt i Sverige från 1940, delade Nobelpriset i litteratur 1966? → Nelly Sachs
+* litc-0042 [Nordiska rådets pris] För vilken roman fick Sofi Oksanen Nordiska rådets litteraturpris 2010? → Utrensning
+* litc-0165 [Nordiska rådets pris] Vilken norsk författare fick Nordiska rådets litteraturpris 1964 för Is-slottet? → Tarjei Vesaas
+* litc-0243 [Nordiska rådets pris] För vilken roman fick Kjell Westö Nordiska rådets litteraturpris 2014? → Hägring 38
+* litc-0200 [Nordiskt 1800-tal] Vilken litterär period räknas dansken Georg Brandes som ideolog bakom? → Det moderna genombrottet
+* litc-0095 [Norrlandsromaner] Med vilken roman debuterade Sara Lidman 1953? → Tjärdalen
+* litc-0030 [Norrlandsskald] Vilken norsk präst och poet skrev Nordlands Trompet? → Petter Dass
+* litc-0029 [Norsk 1800-tal] Vilken norsk skald kämpade för att avskaffa judeparagrafen i Norges grundlag? → Henrik Wergeland
+* litc-0230 [Norska deckare] I vilken norsk stad växte deckarförfattaren Jo Nesbø upp? → Molde
+* litc-0166 [Norska romaner] Vilken norsk författare skrev Dinas bok, filmatiserad som Jag är Dina? → Herbjørg Wassmo
+* litd-0117 [Novellmästare] Vad är novellerna av den amerikanske författaren O. Henry mest kända för? → Överraskande slut
 lita-0210 [Nutida klassiker] Vilket yrke har berättaren Stevens i Kazuo Ishiguros Återstoden av dagen? → Butler
 lita-0212 [Nutida klassiker] I vilken stad växer Amir upp i Khaled Hosseinis Flyga drake? → Kabul
 lita-0214 [Nutida klassiker] Vad arbetar Santiago med i Paulo Coelhos Alkemisten? → Herde
 lita-0235 [Nutida klassiker] Vem skrev romanen Blindheten från 1995? → José Saramago
+* litc-0103 [Nutida romaner] Vilken romantrilogi gav Jonas Gardell ut 2012–2013? → Torka aldrig tårar utan handskar
+* litc-0164 [Nutida romaner] Med vilken roman debuterade Jonas Hassen Khemiri 2003? → Ett öga rött
+* litc-0245 [Nutida romaner] Vilken roman från 1992 hör till Jonas Gardells mest uppmärksammade? → En komikers uppväxt
+* litc-0219 [Nya svenskar] I vilket land föddes författaren Theodor Kallifatides? → Grekland
+* litd-0015 [Nya tolkningar] Vilken fransk dramatiker skrev en ny Antigone som uruppfördes i Paris 1944? → Jean Anouilh
+* litc-0203 [Ord från Island] Vilket ord för berättelse lånades på 1700-talet från isländskan in i många språk? → Saga
+* litc-0131 [Ord och toner] Åt vilken isländsk sångerska har författaren Sjón skrivit sångtexter? → Björk
 lita-0276 [Ordet är fritt] Vad kallas berättelsen som ramar in andra berättelser, som i Tusen och en natt? → Ramberättelse
 lita-0280 [Ordet är fritt] Vad kallas en episodisk roman om en kringresande skälm, som uppstod i 1500-talets Spanien? → Pikaresk
 lita-0301 [Ordet är fritt] Vad kallas en biografi där författaren skildrar sitt eget liv? → Självbiografi
 lita-0305 [Ordet är fritt] Vad kallas en berättelses huvudperson, med ett ord från grekiskan? → Protagonist
 lita-0109 [Oscar Wilde] Vad åldras i stället för Dorian Gray i Oscar Wildes roman? → Hans porträtt
 lita-0221 [Oscar Wilde] Vem skrev komedin Mister Ernest (The Importance of Being Earnest) från 1895? → Oscar Wilde
+* litc-0027 [Parodier] Vem parodierade den franskklassiska tragedin i pjäsen Kierlighed uden Strømper från 1772? → Johan Herman Wessel
 lita-0023 [Persisk diktning] Vem skrev Shahname, Kungaboken, Irans nationalepos? → Ferdousi
 litb-0139 [Poes skräck] Vad tycker sig berättaren höra i Edgar Allan Poes novell Det skvallrande hjärtat? → Ett hjärta som slår
 litb-0309 [Poes skräck] Vilken amerikansk författare skrev novellen Det skvallrande hjärtat? → Edgar Allan Poe
@@ -415,24 +717,45 @@ kul-0128 [Poesi] Vem skrev dikten Korpen (The Raven)? → Edgar Allan Poe
 kul-0302 [Poesi] Vilket lands nationalsång kommer från diktverket Fänrik Ståls sägner? → Finland
 kul-0303 [Poesi] Hur många sånger består rymdeposet Aniara av? → 103
 litb-0191 [Poesi på scen] Vilken musikal bygger på en diktsamling av T.S. Eliot? → Cats
-litb-0181 [Poeter i världen] Vilken japansk poet räknas som haikuns fader? → Matsuo Bashō
+* litc-0091 [Poeter i radio] Vilken poet var chef för Radioteatern 1936–1950? → Hjalmar Gullberg
+litb-0181 [Poeter i världen] Vilken poet räknas som haikuns fader? → Matsuo Bashō
 litb-0186 [Poeter i världen] Från vilket land kom poeten Pablo Neruda? → Chile
+* litc-0093 [Poeternas städer] I vilken stad föddes poeten Nils Ferlin 1898? → Karlstad
+* litc-0237 [Poeternas städer] I vilken stad dog Karin Boye 1941? → Alingsås
+* litc-0238 [Poeternas städer] I vilken stad föddes poeten Hjalmar Gullberg 1898? → Malmö
 litb-0201 [Poetpar] Vilken engelsk poet var Sylvia Plath gift med? → Ted Hughes
+* litc-0192 [Poetvänner] Vilken amerikansk poet var nära vän med Tomas Tranströmer? → Robert Bly
+* litd-0120 [Portugisiska författare] I vilken stad föddes och dog den portugisiske poeten Fernando Pessoa? → Lissabon
+* litd-0121 [Portugisiska författare] Vad kallade Fernando Pessoa de påhittade författare som han skrev genom? → Heteronymer
 litb-0177 [Postapokalyps] Vilken roman av Cormac McCarthy belönades med Pulitzerpriset? → Vägen
+* litc-0005 [Prinsen av Danmark] Vilket av Shakespeares dramer bygger på en berättelse i Saxo Grammaticus Gesta Danorum? → Hamlet
 litb-0224 [Prisade pennor] Till vilket lands folk skänkte Ernest Hemingway sitt Nobelpris? → Kuba
 litb-0229 [Prisade pennor] Vilken egyptisk författare, känd för Kairotrilogin, fick Nobelpriset i litteratur 1988? → Naguib Mahfouz
 litb-0233 [Prisade pennor] Från vilket land kommer Han Kang, som fick Nobelpriset i litteratur 2024? → Sydkorea
 litb-0239 [Prisade pennor] Vilken litterär form kallades Alice Munro mästare på när hon fick Nobelpriset 2013? → Novellen
 litb-0244 [Prisade pennor] Vilken chilensk poet fick Nobelpriset i litteratur 1945? → Gabriela Mistral
+* litd-0210 [Prisade pennor] Vilken sydafrikan blev den förste att vinna Bookerpriset två gånger? → J.M. Coetzee
 lita-0107 [Pseudonymer] Vad hette den brittiska författaren George Eliot egentligen? → Mary Anne Evans
 lita-0115 [Pseudonymer] Vad hette författaren Mark Twain egentligen? → Samuel Langhorne Clemens
 lita-0135 [Pseudonymer] Under vilken pseudonym skrev Eduard Douwes Dekker romanen Max Havelaar 1860? → Multatuli
 lita-0209 [Pseudonymer] Under vilken pseudonym gav Sylvia Plath ut sin roman Glaskupan 1963? → Victoria Lucas
 lita-0229 [Pseudonymer] Vad hette författaren George Orwell egentligen? → Eric Arthur Blair
+* litc-0072 [Pseudonymer] Under vilken pseudonym skrev Victoria Benedictsson? → Ernst Ahlgren
+* litc-0115 [Pseudonymer] Under vilken pseudonym är Karen Blixen känd i engelskspråkiga länder? → Isak Dinesen
+* litc-0189 [Pseudonymer] Vilken svensk deckarförfattare hyllas med förnamnet i pseudonymen Lars Kepler? → Stieg Larsson
+* litd-0038 [Pseudonymer] Vad hette den franske dramatikern Molière egentligen? → Jean-Baptiste Poquelin
+* litd-0050 [Pseudonymer] Under vilken pseudonym debuterade Henrik Ibsen med tragedin Catilina? → Brynjolf Bjarme
+* litd-0061 [Pseudonymer] Vad hette den ryske författaren Maksim Gorkij egentligen? → Aleksej Pesjkov
 lita-0077 [På franska] Vem skrev skådespelet Figaros bröllop, som Mozart sedan gjorde opera av? → Pierre de Beaumarchais
 lita-0099 [På franska] Vem är egentlig huvudperson i Balzacs roman Pappa Goriot, trots titeln? → Eugène de Rastignac
 lita-0118 [På franska] Vem skrev romanen Madame Bovary från 1856? → Gustave Flaubert
 lita-0120 [På franska] Vilken släkt följer Émile Zola i sin stora romanserie? → Rougon-Macquart
+* litd-0018 [På scen] Vilken vän till prinsen är den av huvudrollerna som överlever i Hamlet? → Horatio
+* litd-0021 [På scen] Vilken skog måste enligt häxorna röra sig mot Macbeths borg innan han kan besegras? → Birnams skog
+* litd-0023 [På scen] Av vilken metall är det skrin som Bassanio väljer rätt i Köpmannen i Venedig? → Bly
+* litd-0025 [På scen] Vad heter flickan som växer upp på en ö i Shakespeares Stormen? → Miranda
+* litd-0027 [På scen] Till vilken skog flyr Rosalind i Shakespeares Som ni behagar? → Ardennerskogen
+* litd-0029 [På scen] Vilket djur förtär ädlingen Antigonus i Shakespeares En vintersaga? → En björn
 kul-0015 [På teatern] Vem skrev pjäsen Ett dockhem? → Henrik Ibsen
 kul-0078 [På teatern] Vem skrev Fröken Julie? → August Strindberg
 kul-0236 [På teatern] Vem skrev pjäsen I väntan på Godot? → Samuel Beckett
@@ -441,32 +764,63 @@ lita-0072 [På tyska] Vem är Werther olyckligt förälskad i, i Goethes roman? 
 lita-0075 [På tyska] Vad handlar Lessings idédrama Nathan den vise om? → Religiös tolerans
 lita-0145 [På tyska] Vem skrev romanen Stäppvargen från 1927? → Hermann Hesse
 lita-0237 [På tyska] I vilken stad gjorde Goethe karriär vid hovet och dog 1832? → Weimar
+* litd-0122 [Påhittade platser] Vad heter Saurons mörka rike i Sagan om ringen? → Mordor
+* litd-0123 [Påhittade platser] I vilken roman av James Hilton från 1933 finns den mytomspunna platsen Shangri-La? → Bortom horisonten
+* litd-0124 [Påhittade platser] Vilket påhittat kungarike förekommer i äventyrsromanen Fången på Zenda? → Ruritanien
+* litd-0125 [Påhittade platser] Vilken fiktiv stad är hemort för Kalle Anka? → Ankeborg
+* litd-0126 [Påhittade platser] Vad är ovanligt med hobernas fötter i Tolkiens böcker? → De är lurviga
+* litd-0127 [Påhittade platser] Vilket jättelikt djur simmar genom rymden med Terry Pratchetts Skivvärld på ryggen? → En sköldpadda
+* litc-0049 [Ramberättelser] Inom vilken ramberättelse samlade Carl Jonas Love Almqvist en stor del av sin skönlitteratur? → Törnrosens bok
 lita-0046 [Renässansen] Vem skrev de burleska böckerna om jättarna Gargantua och Pantagruel? → François Rabelais
 lita-0047 [Renässansen] Vilken litterär genre populariserades av Michel de Montaigne? → Essän
 lita-0048 [Renässansen] Vem skrev den samhällskritiska boken Utopia omkring 1516? → Thomas More
 lita-0049 [Renässansen] Vad kan ordet Utopia, från Thomas Mores bok, översättas till? → Ingenstans
 lita-0050 [Renässansen] Vem skrev den satiriska essän Dårskapens lov från 1511? → Erasmus av Rotterdam
 lita-0051 [Renässansen] Vem skrev det italienska renässanseposet Den rasande Roland (Orlando furioso)? → Ludovico Ariosto
+* litc-0132 [Resor i Norden] Vilken brittisk författare skrev en reseskildring från Sverige, Norge och Danmark, utgiven 1796? → Mary Wollstonecraft
+* litc-0013 [Riddarromaner] Eufemiavisorna är uppkallade efter en drottning i vilket land? → Norge
 lita-0025 [Riddarsagor] Vem skrev Le Morte d'Arthur om kung Artur och hans riddare? → Thomas Malory
 lita-0030 [Ridå upp!] Vad blir Macbeth först enligt häxornas spådom, innan han blir kung? → Tegn av Cawdor
 lita-0035 [Ridå upp!] Utanför vilken stad ligger skogen där En midsommarnattsdröm utspelar sig? → Aten
 lita-0040 [Ridå upp!] Vilket år dog William Shakespeare? → 1616
 lita-0254 [Ridå upp!] Vem skrev tragedin Romeo och Julia? → William Shakespeare
+* litd-0031 [Ridån går upp] Vilken skrytsam adelsman göms i en tvättkorg i Muntra fruarna i Windsor? → Sir John Falstaff
+* litd-0087 [Ridån går upp] Vilket borttappat föremål blir ett falskt bevis för otrohet i Shakespeares Othello? → En näsduk
+* litd-0088 [Ridån går upp] Vad kallar sig Viola när hon klär ut sig till yngling i Shakespeares Trettondagsafton? → Cesario
+* litd-0147 [Ridån går upp] Vad försöker lady Macbeth förgäves tvätta bort från händerna när hon går i sömnen? → Inbillat blod
+* litc-0109 [Riktiga namn] Vad hette den norske författaren Knut Hamsun egentligen? → Knut Pedersen
 litb-0076 [Ringens väktare] I vilken litterär klubb i Oxford var Tolkien och C.S. Lewis båda medlemmar? → The Inklings
 litb-0080 [Ringens väktare] Vem smidde den härskarring som står i centrum i Sagan om ringen? → Sauron
 litb-0084 [Ringens väktare] Vem sammanställde Tolkiens Silmarillion, som gavs ut efter hans död? → Sonen Christopher Tolkien
 litb-0279 [Ringens väktare] Vilken hob ärver härskarringen av Bilbo i början av Sagan om ringen? → Frodo
 litb-0141 [Robotar] Vilken författare formulerade robotikens tre lagar? → Isaac Asimov
 litb-0172 [Robotar] I vilken pjäs använde Karel Čapek ordet robot om människolika maskiner? → R.U.R.
+* litd-0044 [Rollfigurer] Vem är Cyrano de Bergerac hemligt förälskad i, i pjäsen om honom? → Roxane
+* litc-0195 [Romaner bakom filmer] Vem skrev romanen Mitt liv som hund från 1983? → Reidar Jönsson
+* litd-0132 [Romanhjältar] Vad får läsaren aldrig veta om berättaren i Daphne du Mauriers Rebecca? → Hennes förnamn
+* litd-0157 [Romanhjältar] Vad heter huvudpersonen i George Orwells roman 1984? → Winston Smith
+* litd-0158 [Romanhjältar] Vilka djur tar makten på gården i George Orwells Djurfarmen? → Grisarna
+* litd-0159 [Romanhjältar] Vilken bokstav lämnar den maskerade hjälten Zorro som sitt märke? → Z
+* litd-0160 [Romanhjältar] Vad åt upp kapten Kroks avhuggna hand i berättelsen om Peter Pan? → En krokodil
+* litd-0231 [Romanhjältar] Vilka djur uppfostrar den föräldralöse Tarzan? → Apor
+* litd-0232 [Romanhjältar] Vilken färg har valen Moby Dick i Herman Melvilles roman? → Vit
+* litd-0233 [Romanhjältar] Vilken egenskap är Ebenezer Scrooge känd för i Dickens En julsaga? → Snålhet
+* litc-0089 [Romansviter] Vilken romansvit i sju böcker av Agnes von Krusenstjerna väckte en av sin tids stora kulturdebatter? → Fröknarna von Pahlen
 litb-0193 [Romantiska poeter] I vilket land dog Lord Byron 1824? → Grekland
 litb-0194 [Romantiska poeter] Hur dog poeten Percy Bysshe Shelley 1822? → Han drunknade
 litb-0195 [Romantiska poeter] I vilken stad dog den engelske poeten John Keats 1821? → Rom
 litb-0196 [Romantiska poeter] Vilket yrke utbildade sig poeten William Blake till? → Gravör
 litb-0197 [Romantiska poeter] Vem gav ut Lyrical Ballads 1798 tillsammans med William Wordsworth? → Samuel Taylor Coleridge
 litb-0198 [Romantiska poeter] Vilken dikt av Coleridge är inspirerad av staden Xanadu? → Kubla Khan
+* litd-0012 [Romersk teater] Vilken romersk stoiker och tragediförfattare var en tid lärare åt kejsar Nero? → Seneca den yngre
+* litd-0013 [Romersk teater] Vilken av Molières komedier bygger på Plautus pjäs Aulularia? → Den girige
+* litd-0014 [Romersk teater] Vilken Shakespearekomedi bygger på Plautus pjäs om tvillingbröderna Menaechmus? → Förvillelser
 lita-0011 [Romerska skalder] Vilken romersk skald skrev Metamorfoser, om förvandlingar i femton böcker? → Ovidius
 lita-0179 [Romerska skalder] Vart förvisades skalden Ovidius av kejsar Augustus år 8 e.Kr.? → Tomis
+* litc-0187 [Runosångernas samlare] Vilket yrke hade den finländske folkdiktsforskaren Elias Lönnrot? → Läkare
+* litc-0188 [Runosångernas samlare] Genom vilken region fotvandrade Kalevalas sammanställare 1828 för att samla runosånger? → Karelen
 litb-0175 [Rymdepos] Vad heter den allvetande maskinen ombord på rymdskeppet i Harry Martinsons Aniara? → Miman
+* litc-0227 [Rymdeposet] Till vilka planeter transporterar rymdskeppet Aniara emigranter i rymdeposet med samma namn? → Mars och Venus
 litb-0143 [Rymdodyssén] I vilket land bodde Arthur C. Clarke från 1956 fram till sin död? → Sri Lanka
 litb-0144 [Rymdodyssén] Vilken satellitbana kallas ibland Clarkebanan efter författaren Arthur C. Clarke? → Den geostationära banan
 litb-0289 [Rymdodyssén] Vem skrev romanen 2001 – En rymdodyssé? → Arthur C. Clarke
@@ -477,6 +831,7 @@ lita-0090 [Rysk litteratur] Vem skrev komedipjäsen Revisorn från 1836? → Nik
 lita-0123 [Rysk litteratur] Vad heter den gode, epilepsisjuke fursten i Dostojevskijs roman Idioten? → Mysjkin
 lita-0164 [Rysk litteratur] Vem skrev Mästaren och Margarita, publicerad långt efter författarens död? → Michail Bulgakov
 lita-0286 [Rysk litteratur] Vem skrev den historiska romanen Doktor Zjivago? → Boris Pasternak
+* litd-0062 [Ryska författare] Vilken rysk stad bar namnet Gorkij under sovjettiden, efter författaren? → Nizjnij Novgorod
 kul-0013 [Ryska klassiker] Vem skrev Brott och straff? → Fjodor Dostojevskij
 kul-0083 [Ryska klassiker] Vem skrev Krig och fred? → Lev Tolstoj
 lita-0087 [Ryska klassiker] Vem skrev versromanen Eugen Onegin? → Aleksandr Pusjkin
@@ -490,8 +845,14 @@ lita-0166 [Ryska romaner] Vem skrev lägerromanen En dag i Ivan Denisovitjs liv 
 kul-0054 [Sagatid] Vem skrev den isländska kungasagan Heimskringla? → Snorre Sturlasson
 kul-0057 [Sagatid] Vilket lands nationalepos är Kalevala? → Finland
 kul-0301 [Sagatid] Vem sammanställde nationaleposet Kalevala? → Elias Lönnrot
+* litc-0121 [Sagoberättaren] Vilken roman från 1835, om en ung författare i Italien, skrev H.C. Andersen? → Improvisatoren
+* litc-0122 [Sagoberättaren] Ungefär hur många sagor skrev H.C. Andersen? → Över 200
+* litc-0175 [Sagoberättaren] Vad drömde den unge H.C. Andersen om att bli? → Skådespelare
+* litc-0214 [Sagoberättaren] Vilken engelsk författare besökte H.C. Andersen 1857, ett besök som drog ut till fem veckor? → Charles Dickens
 kul-0131 [Sagor] Vad heter kvinnan som berättar sagorna i Tusen och en natt? → Scheherazade
-lita-0014 [Sagornas värld] För vilken kung berättar Scheherazade sagorna i Tusen och en natt? → Shahriâr
+* litc-0003 [Sagornas tid] Mot vilket lands kung hade Snorre Sturlasson stött ett uppror när han dödades 1241? → Norges
+lita-0014 [Sagornas värld] För vilken kung berättas sagorna i Tusen och en natt? → Shahriâr
+* litc-0140 [Sagornas ö] Vilken brittisk formgivare och författare reste regelbundet till Island för att studera sagalitteraturen? → William Morris
 kul-0232 [Scenkonst] Vilken dramatikers pjäser uruppfördes på Globe Theatre i London? → William Shakespeare
 kul-0235 [Scenkonst] Vem skrev tragedin Kung Oidipus? → Sofokles
 kul-0239 [Scenkonst] I vilket land uppstod teaterformen commedia dell'arte? → Italien
@@ -502,7 +863,7 @@ litb-0165 [Science fiction] Vad täcker nästan hela ytan på planeten i Stanis�
 litb-0166 [Science fiction] Vilken film av Andrej Tarkovskij bygger på en roman av bröderna Strugatskij? → Stalker
 litb-0167 [Science fiction] Vilken prisbelönt science fiction-roman är Orson Scott Card mest känd för? → Enders spel
 litb-0168 [Science fiction] Vilken kinesisk författare blev den första asiaten att få Hugopriset? → Liu Cixin
-lita-0133 [Selma Lagerlöf] I vilket landskap utspelar sig Selma Lagerlöfs Gösta Berlings saga? → Värmland
+lita-0133 [Selma Lagerlöf] I vilket landskap utspelar sig Selma Lagerlöfs debutroman? → Värmland
 lita-0247 [Selma Lagerlöf] Från vilken socken i Dalarna bröt de verkliga Jerusalemsfararna upp 1896? → Nås
 lita-0252 [Selma Lagerlöf] Vad heter torparen i Skrolycka i Selma Lagerlöfs Kejsarn av Portugallien? → Jan
 lita-0264 [Selma Lagerlöf] Vilken roman från 1891 var Selma Lagerlöfs debut? → Gösta Berlings saga
@@ -510,19 +871,33 @@ litb-0173 [Sf-priser] Efter vem har science fiction-priset Hugo fått sitt namn?
 kul-0113 [Shakespeare] I vilken stad utspelar sig Romeo och Julia? → Verona
 kul-0114 [Shakespeare] I vilken dansk stad ligger slottet där Shakespeares Hamlet utspelar sig? → Helsingör
 kul-0309 [Shakespeare] Vilken familj tillhör Julia i Shakespeares Romeo och Julia? → Capulet
-lita-0028 [Shakespeare] Vem är den intrigante sergeanten som gör Othello svartsjuk? → Jago
+lita-0028 [Shakespeare] Vem är den intrigante sergeanten som gör sin general svartsjuk i Shakespeares tragedi? → Jago
 lita-0033 [Shakespeare] Vad heter den avsatte hertigen och trollkarlen i Shakespeares Stormen? → Prospero
 lita-0038 [Shakespeare] I vilken italiensk stad bor Katarina i Så tuktas en argbigga? → Padua
 lita-0043 [Shakespeare] Vems skalle håller Hamlet i under dödgrävarscenen? → Yorick
 lita-0291 [Shakespeare] Vilken av Shakespeares gestalter kallas moren från Venedig? → Othello
+* litd-0016 [Shakespeare] Vid vilket universitet har prins Hamlet studerat när Shakespeares tragedi börjar? → Wittenberg
+* litd-0017 [Shakespeare] Vilken son kräver hämnd för Polonius död i Shakespeares Hamlet? → Laertes
+* litd-0019 [Shakespeare] Vilken kung mördar Macbeth för att själv ta Skottlands tron? → Duncan
+* litd-0020 [Shakespeare] Vem spås av häxorna bli far till kungar i Shakespeares Macbeth? → Banquo
+* litd-0022 [Shakespeare] Vad heter kung Lears två äldre döttrar? → Goneril och Regan
+* litd-0024 [Shakespeare] Vad förvandlas vävaren Bottens huvud till i En midsommarnattsdröm? → Ett åsnehuvud
+* litc-0186 [Shakespeare i nytt ljus] Vilket Shakespearedrama skrev Jo Nesbø om till en kriminalroman i Hogarth Shakespeare-projektet? → Macbeth
 lita-0032 [Shakespeares värld] Vad heter kung Lears yngsta och trofasta dotter? → Cordelia
 lita-0037 [Shakespeares värld] Vem övertalar Brutus att gå med i sammansvärjningen mot Caesar i Shakespeares pjäs? → Cassius
 lita-0042 [Shakespeares värld] Vad heter Hamlets farbror som har blivit kung av Danmark? → Claudius
-lita-0269 [Shakespeares värld] Vad heter Othellos hustru i Shakespeares tragedi? → Desdemona
+lita-0269 [Shakespeares värld] Vad heter den svartsjuke generalens hustru i Shakespeares tragedi? → Desdemona
+* litd-0146 [Shakespeares värld] Hur många häxor möter Macbeth på heden? → Tre
+* litd-0148 [Shakespeares värld] Hur många döttrar vill kung Lear dela upp sitt rike mellan? → Tre
+* litd-0149 [Shakespeares värld] Vem berättar för Hamlet att hans far har blivit mördad? → En vålnad
+* litc-0124 [Självbiografiskt] I hur många band är Karl Ove Knausgårds romansvit Min kamp? → Sex
+* litc-0015 [Skaldekonst] Vad kallas en poetisk omskrivning som Frejas tårar för guld, typisk för skaldediktningen? → Kenning
+* litc-0170 [Skaldekonst] Vad kallades de fornnordiska diktare som verkade vid kungars och hövdingars hov? → Skalder
+* litc-0017 [Skaldernas fader] Vilken skald har kallats den svenska skaldekonstens fader? → Georg Stiernhielm
 litb-0091 [Skivvärlden] Vad bär upp Terry Pratchetts platta Skivvärld? → Fyra elefanter
 litb-0092 [Skivvärlden] Vilken författare skrev romanen Goda omen tillsammans med Neil Gaiman? → Terry Pratchett
-litb-0218 [Skotsk poesi] Vilken världsberömd sång skrev den skotske nationalpoeten Robert Burns? → Auld Lang Syne
-litb-0219 [Skotsk poesi] Vilken roman av John Steinbeck inspirerades av Robert Burns dikt To a Mouse? → Möss och människor
+litb-0218 [Skotsk poesi] Vilken världsberömd sång skrev Robert Burns? → Auld Lang Syne
+litb-0219 [Skotsk poesi] Vilken roman av John Steinbeck inspirerades av dikten To a Mouse? → Möss och människor
 litb-0306 [Skotsk poesi] Vem räknas som Skottlands nationalpoet? → Robert Burns
 lita-0277 [Skrivarskolan] Vad kallas en berättelse där verkliga personer uppträder i lätt maskerad form? → Nyckelroman
 lita-0281 [Skrivarskolan] Vad kallas ett litterärt format mellan novell och roman? → Kortroman
@@ -539,23 +914,70 @@ litb-0111 [Skräckklassiker] Vem skrev skräckromanen Dracula från 1897? → Br
 litb-0124 [Skräckklassiker] I vilken stad studerar Victor Frankenstein i Mary Shelleys roman? → Ingolstadt
 litb-0127 [Skräckklassiker] Vem skrev The Legend of Sleepy Hollow från 1820? → Washington Irving
 litb-0132 [Skräckklassiker] Vad heter doktor Jekyll i förnamn i Robert Louis Stevensons kortroman? → Henry
+* litc-0074 [Skrönans mästare] Vilken var Fritiof Nilsson Piratens debutroman från 1932? → Bombi Bitt och jag
+* litc-0075 [Skrönans mästare] Vilket yrke hade Fritiof Nilsson Piraten vid sidan av författarskapet? → Advokat
+* litc-0196 [Skämttecknare] Vilken tecknare och författare skapade skämtfiguren Kolingen? → Albert Engström
+* litc-0040 [Skärgårdssommar] Vem skrev Sommarboken från 1972, om flickan Sophia och hennes farmor på en ö? → Tove Jansson
+* litd-0099 [Skådespelarkonst] Vilken lärare vid Actors Studio i New York förknippas med method acting? → Lee Strasberg
+* litd-0100 [Skådespelarkonst] Vilken konstform gjorde Marcel Marceau känd med sin figur Bip? → Pantomim
+* litd-0101 [Skådespelarkonst] Vad saknas i en föreställning med ren pantomim? → Ord
+* litc-0235 [Släktband] Vilken berömd författare var syster till deckarförfattaren Karin Alvtegens morfar? → Astrid Lindgren
+* litc-0002 [Snorres Edda] Som en handbok i vilken konst skrev Snorre Sturlasson sin Edda? → Skaldekonsten
+* litc-0123 [Snöspår] Varifrån kom Smillas mamma i Peter Høegs Fröken Smillas känsla för snö? → Grönland
 lita-0207 [Spansk dramatik] Vem skrev pjäsen Blodsbröllop (Bodas de sangre)? → Federico García Lorca
+* litd-0076 [Spansk dramatik] I vilken spansk provins föddes och dog Federico García Lorca? → Granada
+* litd-0103 [Spansk dramatik] Vilken stad nämns i titeln på den första skrivna berättelsen om Don Juan? → Sevilla
 lita-0060 [Spansk guldålder] Vem skrev pjäsen Livet en dröm från 1635? → Pedro Calderón de la Barca
+* litd-0128 [Spanska klassiker] Vad kallar Don Quijote kvinnan som han dyrkar? → Dulcinea
 litb-0037 [Spioner] Vilken underrättelseman förekommer i nio av John le Carrés romaner? → George Smiley
 kul-0119 [Spänning] Vem skapade James Bond? → Ian Fleming
 litb-0026 [Spänning] Vem skrev de fem romanerna om Tom Ripley? → Patricia Highsmith
 litb-0027 [Spänning] Vilket yrke har Thomas Harris seriemördare Hannibal Lecter? → Psykiater
 litb-0043 [Spänning] Vilken brittisk författare fick sitt genombrott med thrillern Schakalen? → Frederick Forsyth
 litb-0044 [Spänning] Vilken av Tom Clancys romanfigurer blir till slut USA:s president? → Jack Ryan
+* litd-0112 [Spänningsromaner] Vilket hemligt sällskap jagar Robert Langdon i Dan Browns Änglar och demoner? → Illuminati
+* litd-0113 [Spänningsromaner] Vilken utbildning har thrillerförfattaren John Grisham? → Jurist
+* litd-0114 [Spänningsromaner] Vem skrev thrillern Gone Girl från 2012? → Gillian Flynn
 litb-0138 [Spökhistorier] Vilken spökroman från 1959 räknas till Shirley Jacksons mest kända verk? → The Haunting of Hill House
+* litc-0084 [Statarskolan] Till vilken litterär skola räknas Ivar Lo-Johansson? → Statarskolan
+* litc-0236 [Statarskolan] Med vilken roman fick Ivar Lo-Johansson sitt stora genombrott 1933? → Godnatt, jord
+* litc-0179 [Stockholmsromaner] Vem skrev romanen Kungsgatan från 1935? → Ivar Lo-Johansson
+* litc-0180 [Stockholmsromaner] Vem skrev romanen Gentlemen från 1980? → Klas Östergren
 kul-0016 [Strindberg] Vilken Strindbergroman från 1879 handlar om den unge Arvid Falk i Stockholm? → Röda rummet
+* litd-0056 [Strindberg] Vilken svensk reformator är huvudperson i Strindbergs drama Mäster Olof? → Olaus Petri
+* litd-0057 [Strindberg] Vilken tonsättares pianosonat har gett namn åt Strindbergs kammarspel Spöksonaten? → Ludwig van Beethovens
+* litc-0054 [Strindbergs Stockholm] Vad kallas huset på Drottninggatan i Stockholm där August Strindberg bodde sina sista år? → Blå tornet
+* litc-0055 [Strindbergs Stockholm] Vilken teater startade August Strindberg 1907 tillsammans med August Falck? → Intima teatern
+* litc-0249 [Strindbergs Stockholm] I vilken stad föddes och dog August Strindberg? → Stockholm
+* litc-0201 [Strindbergs dramatik] Vem skrev tragedin Fadren från 1887? → August Strindberg
+* litc-0052 [Strindbergs liv] Vilken novellsamling av August Strindberg ledde till att han åtalades för hädelse? → Giftas
+* litc-0053 [Strindbergs liv] Vilken självbiografisk bok av Strindberg har en titel som syftar på att hans mor varit hushållerska? → Tjänstekvinnans son
+* litc-0058 [Strindbergs liv] Vilken skådespelerska gifte sig August Strindberg med 1901? → Harriet Bosse
+* litc-0056 [Strindbergs skärgård] Vilken skärgårdsö fick Strindberg inte återvända till efter att ha skrivit Hemsöborna? → Kymmendö
 kul-0142 [Superhjältar] Vad heter Spider-Man i vanliga livet? → Peter Parker
 kul-0143 [Superhjältar] Från vilken planet kommer Stålmannen? → Krypton
+* litc-0193 [Svensk komedi] Vem skrev komedin Swedenhielms från 1923? → Hjalmar Bergman
+* litc-0144 [Svensk naturalism] Under vilken natt utspelar sig Strindbergs Fröken Julie? → Midsommarnatten
+* litc-0190 [Svensk naturalism] Vilken litterär riktning är Strindbergs Fröken Julie den viktigaste pjäsen för? → Naturalismen
+* litc-0044 [Svensk romantik] I vilket stift var skalden Esaias Tegnér biskop från 1824? → Växjö
+* litc-0045 [Svensk romantik] Vilket litterärt sällskap, stiftat i Stockholm 1811, idealiserade hednatidens nordbor? → Götiska förbundet
+* litc-0046 [Svensk romantik] Vilket romantiskt verk skrev Per Daniel Amadeus Atterbom? → Lycksalighetens ö
+* litc-0047 [Svensk romantik] Vilken diktsamling gav Erik Johan Stagnelius ut i tre häften 1821? → Liljor i Saron
 litb-0109 [Svensk skräck] I vilken Stockholmsförort utspelar sig John Ajvide Lindqvists Låt den rätte komma in? → Blackeberg
 litb-0110 [Svensk skräck] Vilken sorts skräckroman är John Ajvide Lindqvists genombrott Låt den rätte komma in? → En vampyrroman
+* litc-0151 [Svensk skräck] Vilket slags varelser handlar John Ajvide Lindqvists roman Hanteringen av odöda om? → Zombier
+* litc-0137 [Svensk-amerikanskt] Tillsammans med vilken amerikansk författare skrev Liza Marklund thrillern Postcard Killers? → James Patterson
+* litc-0136 [Svensk-tysk dramatik] Vilken pjäs gav den tysk-svenske författaren Peter Weiss hans internationella genombrott? → Marat/Sade
 litb-0049 [Svenska deckare] Vilken är den första boken om Sjöwall och Wahlöös kommissarie Martin Beck? → Roseanna
 litb-0061 [Svenska deckare] I vilken fiktiv stad arbetar Håkan Nessers kommissarie Van Veeteren? → Maardam
 litb-0072 [Svenska deckare] I vilken ort i Stockholms skärgård utspelar sig Viveca Stens deckare? → Sandhamn
+* litc-0150 [Svenska deckare] Vad heter kommissarien i Lars Keplers deckarserie? → Joona Linna
+* litc-0160 [Svenska deckare] I vilken stad utspelar sig Mons Kallentofts böcker om kriminalinspektör Malin Fors? → Linköping
+* litc-0161 [Svenska deckare] På vilken ö utspelar sig Anna Janssons deckare om kriminalinspektör Maria Wern? → Gotland
+* litc-0162 [Svenska deckare] Vilket yrke har Patrik Hedström i Camilla Läckbergs Fjällbackaserie? → Polis
+* litc-0163 [Svenska deckare] Vilken av dessa är en romanfigur hos deckarförfattaren Leif GW Persson? → Evert Bäckström
+* litc-0218 [Svenska deckare] Vilket yrke har Sebastian Bergman i Hjorth och Rosenfeldts kriminalromaner? → Kriminalpsykolog
+* litc-0221 [Svenska deckare] I vilken stad växte deckarförfattaren Åsa Larsson upp? → Kiruna
 kul-0038 [Svenska klassiker] Vem skrev romanen Doktor Glas? → Hjalmar Söderberg
 kul-0044 [Svenska klassiker] Vem skrev den dystopiska romanen Kallocain? → Karin Boye
 lita-0246 [Svenska klassiker] Vem skrev romanen Barabbas från 1950? → Pär Lagerkvist
@@ -580,20 +1002,57 @@ lita-0084 [Systrarna Brontë] Under vilken pseudonym gavs Charlotte Brontës Jan
 lita-0085 [Systrarna Brontë] Vem har ett tragiskt kärleksförhållande med Catherine Earnshaw i Svindlande höjder? → Heathcliff
 lita-0086 [Systrarna Brontë] Vilken av systrarna Brontë skrev romanen Agnes Grey? → Anne Brontë
 lita-0261 [Systrarna Brontë] Vem skrev romanen Jane Eyre från 1847? → Charlotte Brontë
+* litc-0246 [Söderbergs Stockholm] Vad heter kvinnan som Arvid Stjärnblom älskar i romanen Den allvarsamma leken? → Lydia
+* litc-0069 [Söderbergs liv] I vilken stad dog författaren Hjalmar Söderberg 1941? → Köpenhamn
+* litc-0102 [Söders saga] Vem följer läsaren i Per Anders Fogelströms Mina drömmars stad? → Henning Nilsson
 lita-0174 [Teaterklassiker] Vad heter blomsterflickan som professor Higgins lär att tala fint i Shaws Pygmalion? → Eliza Doolittle
 lita-0175 [Teaterklassiker] Vem skrev pjäsen Sex roller söker en författare från 1921? → Luigi Pirandello
 lita-0176 [Teaterklassiker] Vem skrev texten till Tolvskillingsoperan från 1928? → Bertolt Brecht
 lita-0177 [Teaterklassiker] Under vilket krig utspelar sig Brechts Mor Courage och hennes barn? → Trettioåriga kriget
 lita-0306 [Teaterklassiker] Vad kallas de större delar som en teaterpjäs oftast delas in i? → Akter
 lita-0307 [Teaterklassiker] Vad kallas ett tal där en person ensam talar, till exempel en roll på scen? → Monolog
+* litd-0151 [Teaterklassiker] Vad händer med träden i slutet av Tjechovs pjäs Körsbärsträdgården? → De huggs ner
+* litd-0152 [Teaterklassiker] Vad gör huvudpersonen i slutet av Ibsens Ett dockhem? → Lämnar sin familj
+* litd-0153 [Teaterklassiker] Vad misstas huvudpersonen för i Gogols komedi Revisorn? → En statlig inspektör
+* litd-0154 [Teaterklassiker] Vilket utseendedrag är pjäshjälten Cyrano de Bergerac känd för? → Sin stora näsa
+* litd-0080 [Teaterkunskap] Till vilken teaterströmning räknas Beckett, Genet och Ionesco främst? → Absurd teater
+* litd-0081 [Teaterkunskap] Efter vem är det amerikanska teaterpriset Tony Award uppkallat? → Antoinette Perry
+* litd-0082 [Teaterkunskap] Vad kallas den osynliga vägg vid scenens framkant genom vilken publiken ser dramat? → Den fjärde väggen
+* litd-0139 [Teaterkunskap] Vad kallas en person som skriver teaterpjäser? → Dramatiker
+* litd-0140 [Teaterkunskap] Vilken scenkonst får en docka att se ut att prata på egen hand? → Buktaleri
+* litd-0141 [Teaterkunskap] Vad är utmärkande för improvisationsteater? → Den saknar manuskript
+* litd-0007 [Teaterns ursprung] Till vilken guds ära hölls festivalen Dionysia, där Atens tragedier uppfördes? → Dionysos
+* litd-0008 [Teaterns ursprung] Vilket grekiskt ord, som betyder rening, använde Aristoteles om tragedins verkan? → Katarsis
+* litd-0142 [Teaterns värld] Vad kallas en komedi som bygger på situationskomik och en lång rad förvecklingar? → Fars
+* litd-0143 [Teaterns värld] Vad kallas en underhållningsform med blandad sång, dans, sketcher och monologer? → Revy
+* litd-0144 [Teaterns värld] Hur styrs en marionett? → Med trådar
+* litd-0145 [Teaterns värld] Vilken sorts dockor används i kasperteater? → Handdockor
+* litd-0155 [Teaterns värld] Vad kallas det när ett teatersällskap reser runt och uppträder på olika orter? → Turné
+* litd-0214 [Teaterns värld] Vad kallas samlingen av pjäser som en teater framför med viss regelbundenhet? → Repertoar
+* litd-0249 [Teaterns värld] Vad kallas ett skådespel som förenar sorgligt och komiskt innehåll? → Tragikomedi
+* litd-0250 [Teaterns värld] Vad är det som räknas upp under rubriken Dramatis personae i en pjäs? → Rollerna
+* litd-0136 [Teaterord] Vad är en kuliss på en teater? → En del av dekoren
+* litd-0137 [Teaterord] Vad kallas konsten att utforma miljön på en teaterscen? → Scenografi
+* litd-0138 [Teaterord] Vad kallas den som håller i trådarna under en teaterföreställning, bakom scenen? → Inspicient
+* litd-0041 [Teaterscener] Vilken fransk nationalteater grundades 1680 på initiativ av Ludvig XIV? → Comédie-Française
+* litd-0097 [Teaterscener] I vilken stad har Royal Shakespeare Company sitt huvudsäte? → Stratford-upon-Avon
+* litc-0159 [Tempelriddaren] Vad heter tempelriddaren som är huvudperson i Jan Guillous medeltidstrilogi? → Arn Magnusson
+* litc-0018 [Tidig press] Vilken engelsk tidskrift var främsta förebilden för Olof von Dalins veckoskrift Then Swänska Argus? → The Spectator
+* litd-0118 [Tidiga debutanter] Vilken fransk författare slog igenom med Bonjour tristesse, skriven vid 18 års ålder? → Françoise Sagan
 kul-0082 [Till sjöss] Vad heter kaptenen som jagar valen i Moby Dick? → Ahab
 kul-0110 [Till sjöss] Vem leder myteriet i Robert Louis Stevensons Skattkammarön? → Long John Silver
 kul-0307 [Till sjöss] Vad heter värdshuset som Jim Hawkins föräldrar äger i Skattkammarön? → Amiral Benbow
 kul-0308 [Till sjöss] Vilket slags val är Moby Dick i Herman Melvilles roman? → Kaskelot
+* litc-0139 [Tolkiens källor] Vilket nationalepos ledde J.R.R. Tolkien till finskan, som sedan inspirerade hans alvspråk quenya? → Kalevala
 litb-0074 [Tolkiens värld] I vilket nuvarande land föddes J.R.R. Tolkien? → Sydafrika
 litb-0078 [Tolkiens värld] Vilket år publicerades Tolkiens The Hobbit (Bilbo) för första gången? → 1937
 litb-0082 [Tolkiens värld] Från vilken mytologi lånade Tolkien namnet Midgård? → Den fornnordiska
 litb-0087 [Tolkiens värld] Vems arvtagare är Aragorn i Sagan om ringen? → Isildurs
+* litc-0104 [Tornedalen] I vilken ort växte Mikael Niemi upp, författaren till Populärmusik från Vittula? → Pajala
+* litd-0074 [Tysk teater] Vilken teatergrupp i Berlin ledde Bertolt Brecht med Helene Weigel fram till sin död 1956? → Berliner Ensemble
+* litd-0075 [Tysk teater] Från vilket land kom dramatikern Friedrich Dürrenmatt? → Schweiz
+* litd-0104 [Tysk teater] Ur vilken musikteaterpjäs kommer visan om Mackie Kniven, Mack the Knife? → Tolvskillingsoperan
+* litd-0105 [Tysk teater] Vilken tysk författare, död vid 23 års ålder, skrev dramat Woyzeck? → Georg Büchner
 lita-0071 [Tyska klassiker] Vem skrev brevromanen Den unge Werthers lidanden från 1774? → Johann Wolfgang von Goethe
 lita-0074 [Tyska klassiker] Vem skrev pjäsen Rövarbandet (Die Räuber) från 1781? → Friedrich Schiller
 lita-0144 [Tyska klassiker] Vem skrev kortromanen Döden i Venedig från 1912? → Thomas Mann
@@ -601,12 +1060,28 @@ lita-0222 [Tyska klassiker] Vilken tysk diktare byggde ett av sina främsta skå
 lita-0073 [Tyskspråkigt] Vad heter djävulen i Goethes drama Faust? → Mefistofeles
 lita-0143 [Tyskspråkigt] I vilken stad bor köpmannafamiljen i Thomas Manns Huset Buddenbrook? → Lübeck
 lita-0204 [Tyskspråkigt] Vem skrev romanen Blecktrumman från 1959? → Günter Grass
+* litc-0215 [Uppfinnaren som diktade] Vem av dessa svenskar skrev, förutom poesi, skådespelet Nemesis? → Alfred Nobel
 lita-0069 [Upplysningen] Vem skrev den satiriska romanen Candide eller Optimismen från 1759? → Voltaire
 lita-0070 [Upplysningen] Vad heter Candides optimistiske lärare i Voltaires roman? → Pangloss
+* litd-0167 [Ur författarens liv] På vad för slags plats dog Lev Tolstoj 1910, efter att ha lämnat sitt hem? → En järnvägsstation
+* litd-0168 [Ur författarens liv] Vilken grupp av konstnärer och intellektuella tillhörde Virginia Woolf? → Bloomsburygruppen
+* litd-0169 [Ur författarens liv] I vilken brittisk koloni tjänstgjorde George Orwell som polis på 1920-talet? → Burma
+* litd-0170 [Ur författarens liv] Vilket krig deltog George Orwell i och skildrade i Hyllning till Katalonien? → Spanska inbördeskriget
+* litd-0171 [Ur författarens liv] Vilket yrke hade Agatha Christies andre make Max Mallowan? → Arkeolog
+* litd-0172 [Ur författarens liv] Hur länge var Agatha Christie försvunnen 1926 innan hon hittades på ett hotell? → Elva dagar
 litb-0295 [Urtidsdjur] Vilken författare och utbildad läkare skrev Jurassic Park-böckerna? → Michael Crichton
+* litc-0082 [Utvandrare] Till vilken amerikansk delstat utvandrar gestalterna i Vilhelm Mobergs Utvandrarserie? → Minnesota
+* litc-0157 [Utvandrare] Från vilket landskap utvandrar gestalterna i Vilhelm Mobergs Utvandrarserie? → Småland
 litb-0130 [Vampyrer] Vilken kortroman av Sheridan Le Fanu räknas som den första med en kvinnlig vampyr? → Carmilla
 litb-0131 [Vampyrer] Vilken vampyr handlar Anne Rices En vampyrs bekännelse (Interview with the Vampire) om? → Louis
 litb-0293 [Vampyrer] Vilket slags varelse är greve Dracula i Bram Stokers roman? → En vampyr
+* litc-0208 [Vampyrer i förorten] Vilken artists låt syftar titeln på John Ajvide Lindqvists Låt den rätte komma in på? → Morrissey
+* litd-0193 [Vem höll i pennan?] Vem skrev Garp och hans värld och Ciderhusreglerna? → John Irving
+* litd-0194 [Vem höll i pennan?] Vilken fabrikör handlar Thomas Keneallys Bookerprisade roman från 1982 om? → Oskar Schindler
+* litd-0195 [Vem höll i pennan?] Vilken roman är Margaret Mitchell berömd för? → Borta med vinden
+* litd-0196 [Vem höll i pennan?] Vem skrev Den engelske patienten? → Michael Ondaatje
+* litd-0197 [Vem höll i pennan?] Vilken tysk jurist skrev romanen Högläsaren från 1995? → Bernhard Schlink
+* litd-0234 [Vem höll i pennan?] Vilken genre är Stephen King främst förknippad med? → Skräck
 litb-0178 [Versmått] Vem skrev en berömd samling av 154 sonetter? → William Shakespeare
 litb-0179 [Versmått] Hur många rader har en klassisk sonett? → 14
 litb-0180 [Versmått] Vilket stavelsemönster har en traditionell haiku i västerländsk form? → 5-7-5
@@ -617,9 +1092,15 @@ lita-0092 [Victor Hugo] Vad heter den puckelryggige klockaren i Victor Hugos Rin
 lita-0094 [Victor Hugo] Vad heter polisen som envist jagar Jean Valjean i Samhällets olycksbarn? → Javert
 lita-0239 [Victor Hugo] Vad heter flickan som Jean Valjean tar hand om i Samhällets olycksbarn? → Cosette
 lita-0262 [Victor Hugo] Vem skrev den gotiska romanen Ringaren i Notre Dame från 1831? → Victor Hugo
+* litc-0020 [Vid tebordet] I vilken dikt från 1775 gisslar Anna Maria Lenngren skvallret bland damerna vid tebordet? → The-Conseillen
+* litc-0185 [Vikingafilm] Vilken film från 2022, om vikingaprinsen Amleth, skrev Sjón tillsammans med regissören Robert Eggers? → The Northman
+* litc-0073 [Vikingaromaner] Vem skrev vikingaromanen Röde Orm, utgiven i två delar 1941 och 1945? → Frans G. Bengtsson
+* litc-0209 [Vikingaromaner] Under vilken engelsk titel är vikingaromanen Röde Orm mest känd? → The Long Ships
 lita-0106 [Viktorianska romaner] Vem skrev den satiriska romanen Fåfängans marknad (Vanity Fair)? → William Thackeray
 lita-0108 [Viktorianska romaner] Vad kallade Thomas Hardy det sydvästengelska landskap där hans romaner utspelar sig? → Wessex
 lita-0251 [Vilhelm Moberg] Vad heter paret som utvandrar till Amerika i Vilhelm Mobergs Utvandrarserie? → Karl Oskar och Kristina
+* litc-0011 [Vinlandsfärder] Vad kallade nordborna Nordamerikas urinvånare i Grönlänningasagan? → Skrälingar
+* litc-0191 [Vinlandsfärder] Vilket land namngav Erik Rödes son enligt Grönlänningasagan? → Vinland
 kul-0014 [Visor] Vem skrev Fredmans epistlar? → Carl Michael Bellman
 lita-0201 [Vittnen] Till vilket läger deporterades Primo Levi 1944, vilket han skildrar i Är detta en människa? → Auschwitz
 lita-0202 [Vittnen] På vilket språk skrev Anne Frank sin dagbok? → Nederländska
@@ -638,10 +1119,27 @@ lita-0019 [Världslitteratur] Vem skrev Canterburysägner, berättelser på vers
 lita-0055 [Världslitteratur] Vem skrev den allegoriska romanen Kristens resa från 1678? → John Bunyan
 lita-0159 [Världslitteratur] Vad använder pojkarna Piggys glasögon till i Flugornas herre? → Att göra upp eld
 lita-0256 [Världslitteratur] Vem skrev romanen Oliver Twist? → Charles Dickens
+* litd-0219 [Världslitteratur] Från vilket land kom författaren Yukio Mishima? → Japan
+* litd-0220 [Världslitteratur] Från vilket land kom författaren Amos Oz? → Israel
+* litd-0221 [Världslitteratur] Vilken barnlek har gett titeln åt Julio Cortázars mest kända roman? → Hoppa hage
+* litd-0222 [Världslitteratur] Från vilket land kom författaren Ngũgĩ wa Thiong'o? → Kenya
+* litd-0223 [Världslitteratur] Vilket djur finns i titeln på Aravind Adigas Bookerprisade debutroman? → En vit tiger
+* litd-0224 [Världslitteratur] Under vilken epidemi utspelar sig García Márquez kärleksroman från 1985? → Kolera
+* litd-0244 [Världslitteratur] I vilket land föddes Jung Chang, som skrev den självbiografiska Vilda svanar? → Kina
+* litc-0098 [Värmlandsromaner] Vilken värmländsk ort återkommer i många av Göran Tunströms romaner, bland annat Juloratoriet? → Sunne
+* litc-0061 [Värmlandssagor] Vilket yrke hade Gösta Berling innan han avsattes, i Selma Lagerlöfs roman? → Präst
+* litc-0062 [Värmlandssagor] Vilken herrgård vid Fryken var förebild för Ekeby i Gösta Berlings saga? → Rottneros herrgård
+* litc-0065 [Värmlandsskald] Vilken var Gustaf Frödings första diktsamling, från 1891? → Guitarr och dragharmonika
+* litc-0066 [Värmlandsskald] Vilken dikt av Gustaf Fröding ledde till ett uppmärksammat åtal efter utgivningen 1896? → En morgondröm
+* litc-0099 [Västerbotten] Vilken roman från 1982 gav Torgny Lindgren hans stora genombrott? → Ormens väg på hälleberget
 kul-0126 [Äventyr] Vem slår vad om att han kan resa jorden runt på 80 dagar i Jules Vernes roman? → Phileas Fogg
 lita-0095 [Äventyrsromaner] Vad heter huvudpersonen i Alexandre Dumas Greven av Monte Cristo? → Edmond Dantès
 lita-0096 [Äventyrsromaner] Hur många år sitter Edmond Dantès oskyldigt fängslad i Greven av Monte Cristo? → 14
 lita-0097 [Äventyrsromaner] Vilken av dessa är en av de tre musketörerna hos Alexandre Dumas? → Porthos
+* litd-0107 [Äventyrsromaner] Under vilken händelse utspelar sig romanen Röda nejlikan? → Franska revolutionen
+* litd-0108 [Äventyrsromaner] Vilken baronessa skapade äventyrshjälten Röda nejlikan? → Emma Orczy
+* litd-0109 [Äventyrsromaner] Vilket folk tillhör Karl Mays romanhjälte Winnetou? → Apacherna
+* litd-0110 [Äventyrsromaner] Från vilket land kom Karl May, som skrev äventyrsböcker från Vilda Västern? → Tyskland
 litb-0146 [Ökenplaneten] Vad heter ökenplaneten i Frank Herberts roman Dune? → Arrakis
 litb-0147 [Ökenplaneten] Vad heter den dyrbara kryddan i Frank Herberts Dune? → Melange
 litb-0298 [Ökenplaneten] Vem skrev science fiction-romanen Dune? → Frank Herbert
@@ -649,3 +1147,5 @@ lita-0116 [Över Atlanten] Vem skrev romanen Onkel Toms stuga från 1852? → Ha
 lita-0154 [Över Atlanten] Vad heter advokaten och fadern i Harper Lees Dödssynden? → Atticus Finch
 lita-0205 [Över Atlanten] Vem skrev romanen Gökboet (One Flew Over the Cuckoo's Nest)? → Ken Kesey
 lita-0272 [Över Atlanten] Vem är det man först får följa som berättare i Melvilles Moby Dick? → Ismael
+* litc-0197 [Översättare] Vem översatte Sagan om ringen till svenska i den första utgåvan 1959–1961? → Åke Ohlmarks
+* litc-0198 [Översättare] Vem översatte Shakespeares samlade dramer till svenska 1847–1851? → Carl August Hagberg

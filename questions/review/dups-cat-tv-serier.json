@@ -1,62 +1,80 @@
-[
- {
-  "reword": "tvsa-0065",
-  "because_of": "fil-0095",
-  "note": "Says 'kemiläraren' (chemistry teacher), giving away the answer Kemi."
- },
- {
-  "reword": "tvsa-0250",
-  "because_of": "fil-0095",
-  "note": "Says 'kemiläraren Walter White', giving away the answer Kemi."
- },
- {
-  "reword": "tvsa-0011",
-  "because_of": "fil-0022",
-  "note": "Names the café Central Perk, which is the answer to fil-0022."
- },
- {
-  "reword": "tvsa-0157",
-  "because_of": "fil-0100",
-  "note": "Mentions 'tidsherrarna', giving away that the Doctor is a Time Lord."
- },
- {
-  "reword": "fil-0143",
-  "because_of": "noj-0017",
-  "note": "Says 'sedan starten 1960', giving away the answer 1960."
- },
- {
-  "reword": "tvsb-0060",
-  "because_of": "tvsb-0061",
-  "note": "Names CNN and the 1980 start, giving away the answer CNN."
- },
- {
-  "reword": "tvsb-0199",
-  "because_of": "tvsb-0032",
-  "note": "Names 'Sveriges mästerkock', the answer to tvsb-0032."
- },
- {
-  "reword": "tvsa-0049",
-  "because_of": "tvsa-0249",
-  "note": "Says 'familjen Addams', the answer to tvsa-0249."
- },
- {
-  "reword": "tvsa-0201",
-  "because_of": "tvsa-0230",
-  "note": "Calls Logan Roy 'mediemogulen', giving away the media empire answer."
- },
- {
-  "reword": "tvsb-0176",
-  "because_of": "tvsb-0177",
-  "note": "Names Rederiet, the answer to tvsb-0177."
- },
- {
-  "reword": "tvsb-0084",
-  "because_of": "tvsb-0082",
-  "note": "Names Benjamin Syrsa, the answer to tvsb-0082."
- },
- {
-  "reword": "tvsb-0074",
-  "because_of": "tvsb-0073",
-  "note": "Names Hylands hörna, the answer to tvsb-0073."
- }
-]
+{
+ "duplicates": [],
+ "giveaways": [
+  {
+   "reword": "tvsd-0242",
+   "because_of": "tvsd-0211",
+   "note": "Mästertjuv avslöjar att familjen Knyckertz är tjuvar"
+  },
+  {
+   "reword": "tvsc-0136",
+   "because_of": "tvsc-0246",
+   "note": "Texten säger Disney Channels tv-serie"
+  },
+  {
+   "reword": "tvsd-0113",
+   "because_of": "tvsb-0138",
+   "note": "Texten säger isländska LazyTown"
+  },
+  {
+   "reword": "tvsd-0219",
+   "because_of": "tvsb-0138",
+   "note": "Texten säger isländsk skapare av LazyTown"
+  },
+  {
+   "reword": "tvsb-0030",
+   "because_of": "tvsd-0090",
+   "note": "Texten säger BBC:s dansformat Strictly Come Dancing"
+  },
+  {
+   "reword": "tvsd-0245",
+   "because_of": "tvsd-0169",
+   "note": "Båda texterna säger nyhetsprogrammet; tvsd-0245 avslöjar även sitt eget svar"
+  },
+  {
+   "reword": "tvsd-0224",
+   "because_of": "tvsd-0159",
+   "note": "Texten säger SVT:s barnkanal"
+  },
+  {
+   "reword": "tvsd-0234",
+   "because_of": "tvsd-0124",
+   "note": "Texten visar att Myror i brallan handlade om djur"
+  },
+  {
+   "reword": "tvsc-0110",
+   "because_of": "tvsa-0083",
+   "note": "Texten säger intriganta Alexis i Dynastin"
+  },
+  {
+   "reword": "tvsc-0206",
+   "because_of": "tvsa-0154",
+   "note": "Texten ger startåret 1963"
+  },
+  {
+   "reword": "tvsc-0194",
+   "because_of": "fil-0022",
+   "note": "Texten säger Central Perk"
+  },
+  {
+   "reword": "tvsc-0052",
+   "because_of": "tvsa-0067",
+   "note": "Texten säger reklammannen Don Draper i Mad Men"
+  },
+  {
+   "reword": "tvsc-0205",
+   "because_of": "fil-0097",
+   "note": "Texten säger den mördade Laura Palmer"
+  },
+  {
+   "reword": "tvsc-0054",
+   "because_of": "tvsa-0069",
+   "note": "Flight och passagerare avslöjar flygolyckan"
+  },
+  {
+   "reword": "tvsc-0126",
+   "because_of": "tvsa-0196",
+   "note": "Texten säger oljemagnaten J.R. Ewing"
+  }
+ ]
+}

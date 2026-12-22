@@ -1,0 +1,250 @@
+mytc-0001 [Runda bordet] Vilken kung skulle Isolde gifta sig med i sagan om Tristan och Isolde? | 0) Kung Uther / 1) Kung Leodegraunce / 2) Kung Mark / 3) Kung Artur
+mytc-0002 [Kärlekssagor] Isolde i den medeltida sagan om Tristan och Isolde var dotter till kungen av vilket land? | 0) Wales / 1) Bretagne / 2) Irland / 3) Norge
+mytc-0003 [Riddare kring bordet] Vilken släktrelation hade riddaren Gawain till kung Artur? | 0) Halvbror / 1) Farbror / 2) Systerson / 3) Svärson
+mytc-0004 [Riddarromaner] Vilken av kung Arturs riddare möter den gröne riddaren i en berömd engelsk riddarroman? | 0) Lancelot / 1) Gawain / 2) Galahad / 3) Percival
+mytc-0005 [Riddare kring bordet] Vem var enligt Arturlegenden far till riddaren Galahad? | 0) Lancelot / 1) Tristan / 2) Percival / 3) Gawain
+mytc-0006 [Arturs värld] Vilken borg i Cornwall förknippas i legenden med kung Arturs mor Igraine? | 0) Camelot / 1) Tintagel / 2) Glastonbury / 3) Caerleon
+mytc-0007 [Arturs värld] Vems gestalt antog Uther Pendragon med Merlins hjälp för att komma in till Igraine? | 0) Sir Ector / 1) Kung Lot / 2) Kung Leodegraunce / 3) Hertig Gorlois
+mytc-0008 [Arturs värld] Vem stängde enligt legenden in trollkarlen Merlin för evigt med en besvärjelse? | 0) Guinevere / 1) Viviane / 2) Elaine / 3) Igraine
+mytc-0009 [Runda bordet] I vilken engelsk stad hänger ett stort runt ekbord som länge setts som kung Arturs runda bord? | 0) Canterbury / 1) York / 2) Winchester / 3) Salisbury
+mytc-0010 [Runda bordet] Hur fick kung Artur det runda bordet enligt sägnen? | 0) Som gåva när han gifte sig / 1) Som krigsbyte från saxarna / 2) I arv från påven i Rom / 3) Ur Damen i sjöns händer
+mytc-0011 [Graalsägnen] Vem förde enligt legenden den heliga graal till Britannien? | 0) Maria Magdalena / 1) Josef av Arimathea / 2) Aposteln Petrus / 3) Sankt Patrik
+mytc-0012 [Graalsägnen] Vilken fransk 1100-talsförfattare lämnade efter sig en ofullbordad graalroman om Perceval? | 0) Chrétien de Troyes / 1) Jean Froissart / 2) Robert Wace / 3) Marie de France
+mytc-0013 [Sagornas öar] Vilken frukt tros namnet på den mytiska ön Avalon vara besläktat med? | 0) Päron / 1) Plommon / 2) Äpple / 3) Körsbär
+mytc-0014 [Sagornas öar] Vid vilken engelsk ort menar många att den mytiska ön Avalon låg? | 0) Tintagel / 1) Canterbury / 2) Glastonbury / 3) Dover
+mytc-0015 [Kung Arturs saga] Vilket slag mot saxarna daterar Wales annaler till år 516? | 0) Slaget vid Bannockburn / 1) Slaget vid Badon / 2) Slaget vid Hastings / 3) Slaget vid Camlann
+mytc-0016 [Stråtrövarlegender] Vad hade Robin Hoods kamrat Broder Tuck för bakgrund enligt legenden? | 0) Förrymd munk / 1) Bortjagad smed / 2) Avhoppad riddare / 3) Avsatt sheriff
+mytc-0017 [Stråtrövarlegender] Varifrån kom Robin Hood enligt legenden? | 0) Huntingdon / 1) Lincoln / 2) Canterbury / 3) Locksley
+mytc-0018 [Fredlösa hjältar] Vilken adelstitel fick Robin Hood i Anthony Mundays dramer från 1590-talet? | 0) Hertig av York / 1) Earl av Huntingdon / 2) Earl av Warwick / 3) Hertig av Lancaster
+mytc-0019 [Fredlösa hjältar] I vilket 1300-talsverk av William Langland förekommer Robin Hood? | 0) Piers Plowman / 1) Beowulf / 2) Canterburysägner / 3) Le Morte d'Arthur
+mytc-0020 [Franska legender] Under vilket årtionde härjade Odjuret från Gévaudan i södra Frankrike? | 0) 1760-talet / 1) 1660-talet / 2) 1860-talet / 3) 1560-talet
+mytc-0021 [Stadslegender] Vad var Sawa, som enligt folklegenden gav Warszawa dess namn tillsammans med fiskaren Wars? | 0) En flodsiren / 1) En häxa / 2) En svan / 3) En prinsessa
+mytc-0022 [Isländska sagor] Vad kastade Islands förste nordiske nybyggare överbord för att låta gudarna välja plats för hans gård? | 0) Sitt svärd / 1) En levande korp / 2) En guldring / 3) Sina högsätesstolpar
+mytc-0023 [Moderna sägner] Vilken svensk folklivsforskare skrev boken Råttan i pizzan om moderna vandringssägner? | 0) Jan-Öjvind Swahn / 1) Ebbe Schön / 2) Carl-Herman Tillhagen / 3) Bengt af Klintberg
+mytc-0024 [Moderna sägner] Vem brukar huvudpersonen i en vandringssägen sägas vara? | 0) Berättaren själv / 1) En känd skådespelare / 2) Berättarens farfar / 3) En vän till en vän
+mytc-0025 [Jättar] Vad kallades i svensk folktro de stora stenblock som man trodde att jättar hade slungat? | 0) Jättekast / 1) Bautastenar / 2) Offerstenar / 3) Trollstenar
+mytc-0026 [Julens folktro] Vad sades djuren kunna göra på julnatten enligt gammal nordisk folktro? | 0) Bli osynliga / 1) Tala / 2) Gå på vattnet / 3) Flyga
+mytc-0027 [Julens legender] Vilken jultradition räknas Franciskus av Assisi som upphovsman till? | 0) Julkrubban / 1) Adventsljusstaken / 2) Julgranen / 3) Julbocken
+mytc-0028 [Riddarsånger] Vem förråder Roland och den frankiska eftertruppen i Rolandssången? | 0) Olivier / 1) Turpin / 2) Mordred / 3) Ganelon
+mytc-0029 [Riddarsånger] I vilken flod sänks nibelungaskatten i det medeltida hjälteeposet Nibelungenlied? | 0) Main / 1) Rhen / 2) Elbe / 3) Donau
+mytc-0030 [Skyddshelgon] Vilket helgon utsåg påven Paulus VI till Europas skyddshelgon? | 0) Benedikt av Nursia / 1) Franciskus av Assisi / 2) Martin av Tours / 3) Bonifatius
+mytc-0031 [Helgonens beskydd] Vilka är Sankt Hubertus skyddshelgon för? | 0) Sjömännen / 1) Fiskarna / 2) Smederna / 3) Jägarna
+mytc-0032 [Julens folktro] I vilket land delar häxan Befana ut gåvor till barnen på trettondagsafton? | 0) Portugal / 1) Italien / 2) Spanien / 3) Grekland
+mytc-0033 [Julens folktro] Vad får stygga barn av Befana, häxan som rider på kvast på trettondagsafton? | 0) Sand / 1) Lök / 2) Kol / 3) Sten
+mytc-0034 [Svanriddaren] Vad fick Elsa av Brabant inte fråga riddaren Lohengrin om? | 0) Hans namn och härkomst / 1) Var han gömt sin skatt / 2) Hur gammal han var / 3) Varför han bar rustning
+mytc-0035 [Fabeldjur] Vad betyder namnet basilisk, efter grekiskans basiliskos? | 0) Giftig orm / 1) Stenöga / 2) Liten kung / 3) Eldödla
+mytc-0036 [Helgonlegender] Vad förvandlades brödet till när Elisabet av Ungern öppnade sin påse inför sin man, enligt legenden? | 0) Stenar / 1) Liljor / 2) Rosor / 3) Guld
+mytc-0037 [Slaviska sägner] Var har Kosjtjej den odödlige gömt sin död enligt de ryska sagorna? | 0) I ett hjärta av sten / 1) I en flaska på havets botten / 2) I en ring på sitt finger / 3) I en nål inuti ett ägg
+mytc-0038 [Arturs värld] Vad krävde Merlin som pris för att hjälpa Uther Pendragon in till Igraine? | 0) Uthers krona / 1) Svärdet Excalibur / 2) En borg i Cornwall / 3) Barnet som skulle födas
+mytc-0039 [Drakar och ormar] Vilket ord användes förr på svenska om en drake, något som lever kvar i ordet sjöorm? | 0) Ras / 1) Orm / 2) Ulv / 3) Vål
+mytc-0040 [Småkryp i folktron] Vad trodde man i svensk folktro att nyckelpigan, gullhönan, kunde spå? | 0) Giftermål / 1) Vädret / 2) Dödsfall / 3) Skörden
+mytc-0041 [Helgon och länder] Vilket av dessa länder har Sankt Nikolaus som skyddshelgon? | 0) Ryssland / 1) Polen / 2) Portugal / 3) Irland
+mytc-0042 [Julens folktro] Vad försöker kallikantzaroi i grekisk folktro såga ner under jorden större delen av året? | 0) Månens stege / 1) Trädet som bär upp jorden / 2) Bron till dödsriket / 3) Kyrkornas klocktorn
+mytc-0043 [Fredlösa hjältar] Vilket lands folkhjälte är 1700-talets stråtrövare Juraj Jánošík, ofta kallad dess Robin Hood? | 0) Slovenien / 1) Slovakien / 2) Kroatien / 3) Rumänien
+mytc-0044 [Stråtrövarlegender] Hur bestämdes enligt legenden platsen för Robin Hoods grav? | 0) Där hans häst stannade / 1) Under en ek han själv planterat / 2) Där hans sista pil landade / 3) Där Lille John stupade
+mytc-0045 [Stråtrövarlegender] Vilken färg har Robin Hoods kläder traditionellt i avbildningar? | 0) Brun / 1) Grön / 2) Röd / 3) Blå
+mytc-0046 [Engelska spöken] Vad växer ur huvudet på spöket Herne the Hunter i Windsorskogen enligt engelsk folktro? | 0) Taggar / 1) Ormar / 2) Hjorthorn / 3) Lågor
+mytc-0047 [Kung Arturs saga] Vems grav påstod sig munkarna i ett engelskt kloster ha funnit år 1191? | 0) Kung Artur och hans drottning / 1) Lancelot och Elaine / 2) Tristan och Isolde / 3) Robin Hood och Lille John
+mytc-0048 [Engelska legender] Vad gjorde unge John Lambton en söndag i stället för att gå i kyrkan, när han fick upp den så kallade Lambtonormen? | 0) Fiskade / 1) Spelade tärning / 2) Jagade / 3) Sov
+mytc-0049 [Engelska spöken] Vilket slags spökdjur är Black Shuck i folktron i East Anglia? | 0) En häst / 1) En svart hund / 2) En svart katt / 3) En korp
+mytc-0050 [Walesiska seder] Vad är Mari Lwyd, som bärs runt i södra Wales vid jultid? | 0) En halmdocka i en kärra / 1) En brinnande tunna / 2) En hästskalle på en stång / 3) En mask av ett vildsvin
+mytc-0051 [Helgon och under] Vad delade Sankt Martin av Tours enligt legenden med en frusen tiggare? | 0) Sin häst / 1) Sin sista slant / 2) Sin mantel / 3) Sitt bröd
+mytc-0052 [Helgon och reliker] Till vilken italiensk stad fördes Sankt Nikolaus reliker från Lykien? | 0) Palermo / 1) Neapel / 2) Venedig / 3) Bari
+mytc-0053 [Martyrlegender] Vad kastade Sankt Nikolaus enligt legenden in till en fattig mans tre döttrar, tre nätter i rad? | 0) En väska med guld / 1) En brinnande lykta / 2) Ett par nya skor / 3) Ett nybakat bröd
+mytc-0054 [Helgon i konsten] Vilket helgon avbildas ofta bundet vid ett träd och genomborrat av pilar? | 0) Sankt Göran / 1) Sebastian / 2) Stefanus / 3) Laurentius
+mytc-0055 [Helgonlegender] Med vilket redskap skulle Katarina av Alexandria avrättas innan ett underverk räddade henne? | 0) En sträckbänk / 1) Ett hjul / 2) Ett bål / 3) En galge
+mytc-0056 [Helgon och reliker] Vid vilket berg fann man på 700-talet kvarlevor som ansågs vara Katarina av Alexandrias? | 0) Sinai / 1) Ararat / 2) Athos / 3) Karmel
+mytc-0057 [Helgon och under] Hur många jungfrur ska enligt legenden ha följt Sankta Ursula i döden? | 0) 1 100 / 1) 7 000 / 2) 3 000 / 3) 11 000
+mytc-0058 [Martyrlegender] I vilken stad dödades Sankta Ursula och hennes följe av hunnerna enligt legenden? | 0) Mainz / 1) Trier / 2) Aachen / 3) Köln
+mytc-0059 [Sjöfarande munkar] Vilket slags båt färdades den irländske munken Brendan i enligt berättelsen om hans sjöfärd? | 0) En vassflotte / 1) Ett vikingaskepp / 2) En urholkad stock / 3) En läderbåt
+mytc-0060 [Sjöfarande munkar] På vilken skotsk ö gick den irländske munken Columba i land år 563 och grundade sitt kloster? | 0) Iona / 1) Arran / 2) Lewis / 3) Skye
+mytc-0061 [Helgon och reliker] I vilken stads katedral förvaras flaskor med helgonet Januarius blod, som sägs bli flytande? | 0) Rom / 1) Milano / 2) Neapel / 3) Palermo
+mytc-0062 [Skyddshelgon] Vilket lands skyddshelgon är hertig Wenzel, som mördades år 935? | 0) Österrike / 1) Tjeckien / 2) Ungern / 3) Polen
+mytc-0063 [Nordiska helgon] Över vilka öar var helgonet Magnus Erlendsson jarl i början av 1100-talet? | 0) Orkneyöarna / 1) Shetlandsöarna / 2) Hebriderna / 3) Färöarna
+mytc-0064 [Nordiska helgon] Biskop Henrik, som enligt legenden dräptes på 1150-talet, räknas som apostel och skyddshelgon för vilket land? | 0) Island / 1) Estland / 2) Finland / 3) Norge
+mytc-0065 [Nordiska helgon] Hur tog sig bonden Lalli i kapp biskop Henrik enligt den finländska legenden? | 0) På skidor / 1) Till häst / 2) Med båt / 3) Med släde
+mytc-0066 [Svenska helgon] Vilken hednisk kung lät enligt legenden stena missionären Sankt Eskil till döds? | 0) Stenkil / 1) Blot-Sven / 2) Olof Skötkonung / 3) Anund Jakob
+mytc-0067 [Helgon i Sverige] Vilken socken söder om Stockholm har fått sitt namn efter helgonet Botvid? | 0) Huddinge / 1) Tyresö / 2) Botkyrka / 3) Salem
+mytc-0068 [Svenska helgon] Vilket stift räknas missionären Sigfrid traditionellt som förste biskop i? | 0) Växjö stift / 1) Linköpings stift / 2) Lunds stift / 3) Strängnäs stift
+mytc-0069 [Helgon i Sverige] Vilket västgötskt lokalhelgon avbildas med en bok på vilken hennes avhuggna finger ligger? | 0) Katarina av Vadstena / 1) Ingrid av Skänninge / 2) Elin av Skövde / 3) Heliga Birgitta
+mytc-0070 [Helgonlegender] Var lät helgonet Barbaras far enligt Legenda aurea spärra in henne? | 0) I ett kloster / 1) I ett torn / 2) I en källare / 3) I en grotta
+mytc-0071 [Kyrkofäder] Vilket helgon översatte Bibeln till latin i den översättning som kallas Vulgata? | 0) Ambrosius / 1) Augustinus / 2) Gregorius / 3) Hieronymus
+mytc-0072 [Helgon och under] Vad avbildades enligt legenden på Veronikas svetteduk? | 0) Ett kors / 1) Jesu ansikte / 2) En vit duva / 3) Jungfru Maria
+mytc-0073 [Helgondagar] Vilken yrkesgrupp firar sedan 2009 sin dag i Ryssland på Sankta Veronikas helgondag? | 0) Fotografer / 1) Brandmän / 2) Bagare / 3) Sjuksköterskor
+mytc-0074 [Martyrlegender] Vad heter den samling helgonlegender som Jacobus de Voragine sammanställde omkring 1260? | 0) Codex Gigas / 1) Speculum historiale / 2) Gesta Romanorum / 3) Legenda aurea
+mytc-0075 [Helgonlegender] För vilka djur predikade Franciskus av Assisi enligt en berömd legend? | 0) Fåglar / 1) Får / 2) Fiskar / 3) Hundar
+mytc-0076 [Riksvapen och helgon] Vilket lands riksvapen innehåller en bild av Sankt Göran? | 0) Georgien / 1) Portugal / 2) Irland / 3) England
+mytc-0077 [Irlands helgon] Hur kom Sankt Patrik första gången till Irland enligt traditionen? | 0) Som skeppsbruten munk / 1) Som bortrövad slav / 2) Som köpman / 3) Som romersk soldat
+mytc-0078 [Sovande helgon] I vilken stad levde de sju sovarna enligt legenden? | 0) Alexandria / 1) Korint / 2) Antiochia / 3) Efesos
+mytc-0079 [Folktro och almanacka] Vad händer enligt folktron med den som sover länge på sjusovardagen? | 0) Får en rik skörd / 1) Förlorar sin skugga / 2) Blir trött ett helt år / 3) Ser framtiden i drömmen
+mytc-0080 [Missionärer] Vilken anglosaxisk missionär från Wessex kallas Tysklands apostel? | 0) Willibrord / 1) Columbanus / 2) Alkuin / 3) Bonifatius
+mytc-0081 [Julens legender] Vad gjorde den stekta tuppen på kung Herodes bord i legenden om Sankt Staffan? | 0) Föll ner på golvet / 1) Förvandlades till guld / 2) Flög ut genom fönstret / 3) Reste sig och gol
+mytc-0082 [Nordiska helgon] Hur helgonförklarades den isländske biskopen Torlak år 1198, på ett sätt som är unikt i kyrkans historia? | 0) Genom ett parlamentsbeslut / 1) Genom en folkomröstning / 2) Genom lottdragning / 3) Genom ett kungligt dekret
+mytc-0083 [Svenska helgon] Vad rann enligt legenden upp på platsen där Erik den heliges blod först flöt? | 0) En eldslåga / 1) En rosenbuske / 2) En lind / 3) En källa
+mytc-0084 [Nordiska helgon] Vilket vapen håller Sankt Olof i som helgonattribut? | 0) En stridsyxa / 1) Ett spjut / 2) En stridsklubba / 3) En pilbåge
+mytc-0085 [Vattenväsen] Vilket djur översattes med ordet för näcken i fornnordisk litteratur? | 0) Gädda / 1) Flodhäst / 2) Val / 3) Säl
+mytc-0086 [Vattenväsen] Vad gjorde man när man enligt ett gammalt talesätt ”slog näcken”? | 0) Hällde mjölk i bäcken / 1) Kastade en sten i vattnet utan stänk / 2) Slog en spik i båtrelingen / 3) Ringde i en klocka vid stranden
+mytc-0087 [Vattenväsen] Vad hände med bäckahästens rygg ju fler barn som klev upp på den? | 0) Den blev genomskinlig / 1) Den blev längre / 2) Den började glöda / 3) Den blev hal som is
+mytc-0088 [Vattenväsen] Vad kallas vattenhästen i skotsk folktro, som motsvarar den nordiska bäckahästen? | 0) Banshee / 1) Boggart / 2) Selkie / 3) Kelpie
+mytc-0089 [Skogens väsen] Vad har skogsrået eller huldran oftast, som avslöjar henne, i Dalarnas fäbodtrakter? | 0) En kosvans / 1) Gröna ögon / 2) Fiskfjäll på armarna / 3) Horn i pannan
+mytc-0090 [Skogens väsen] Vad skulle man enligt småländsk folktro göra med tröjan om skogsrået lockat en vilse? | 0) Bränna upp den / 1) Knyta den runt en sten / 2) Hänga den i en gran / 3) Vända den ut och in
+mytc-0091 [Underjordiska] Vad hände enligt norrländsk folktro om man byggde sitt hus rakt på ett vitterstråk? | 0) Elden i spisen slocknade / 1) Vittra gick med boskapen genom huset / 2) Taket blåste av vid jul / 3) Huset sjönk ner i myren
+mytc-0092 [Spöken och gastar] Vilket yrke hade lyktgubben haft i livet enligt vissa folktraditioner? | 0) Präst / 1) Mjölnare / 2) Lantmätare / 3) Fogde
+mytc-0093 [Spöken och gastar] I vilken djurgestalt uppträder spökväsendet gloson i sydsvensk folktro? | 0) En svart hund / 1) En gris / 2) En get / 3) En katt
+mytc-0094 [Kyrkans väktare] Var begravdes enligt sägnen kyrkogrimen, djuret som skulle vakta kyrkan? | 0) I klocktornet / 1) Under en hörnsten / 2) Under altaret / 3) Vid kyrkogårdsgrinden
+mytc-0095 [Tomtar och nissar] Vem ansågs gårdstomten ofta vara enligt folktron? | 0) Gårdens förste odlare / 1) En drunknad sjöman / 2) En bortbyting från trollen / 3) En fallen ängel
+mytc-0096 [Tomtar och nissar] Vad heter gårdstomten på finska, i ett ord som är lånat från svenskan? | 0) Ahti / 1) Tapio / 2) Tonttu / 3) Ukko
+mytc-0097 [Husandar] Vad kallas husanden i skotsk folktro som motsvarar den nordiska gårdstomten? | 0) Pixie / 1) Leprechaun / 2) Brownie / 3) Banshee
+mytc-0098 [Husandar] Vad kallas husanden i rysk folktro som motsvarar den nordiska gårdstomten? | 0) Vodjanoj / 1) Leshij / 2) Rusalka / 3) Domovoj
+mytc-0099 [Bland troll] Vilket ljud ansågs skrämma bort trollen i nordisk folktro? | 0) Barnskrik / 1) Hundskall / 2) Gökens rop / 3) Kyrkklockor
+mytc-0100 [Bland troll] Vilken metall fruktade trollen enligt folktron, så att en kniv var bra att ha i skogen? | 0) Stål / 1) Bly / 2) Koppar / 3) Tenn
+mytc-0101 [Bland troll] Vad kallas i folktron ett trollbarn som i hemlighet bytts ut mot ett människobarn? | 0) Vätteunge / 1) Bortbyting / 2) Pyssling / 3) Myling
+mytc-0102 [Bergtagna] I vilket svenskt berg sover enligt sägnen riddare som en dag ska rädda landet? | 0) Omberg / 1) Hunneberg / 2) Ålleberg / 3) Kinnekulle
+mytc-0103 [Havets väsen] Vad har den norska sjödraugen enligt vissa skildringar i stället för huvud? | 0) En slocknad lykta / 1) En fiskskalle / 2) Ett rostigt ankare / 3) En tångruska
+mytc-0104 [Havets väsen] Vad förebådade det om man såg sjörået hänga tvätt på stranden? | 0) En rik fiskefångst / 1) Ett bröllop / 2) Ett dödsfall / 3) Oväder
+mytc-0105 [Isländsk folktro] Vilka skyddsväsen från isländsk folktro håller skölden i Islands statsvapen? | 0) Valkyrior / 1) Landvättar / 2) Nornor / 3) Dvärgar
+mytc-0106 [Isländsk folktro] Vad måste enligt äldre isländsk lag tas ned innan ett långskepp närmade sig land? | 0) Seglet / 1) Sköldarna längs relingen / 2) Drakhuvudet i stäven / 3) Masten
+mytc-0107 [Underjordiska] Vad skulle man enligt folktron undvika att hälla på marken för att inte reta vättarna? | 0) Öl / 1) Saltvatten / 2) Mjölk / 3) Hett vatten
+mytc-0108 [Folktrons ord] Vad kallas i nordisk folktro samlingsnamnet för små övernaturliga väsen som vättar och pysslingar? | 0) Oknytt / 1) Asafolk / 2) Huldrefolk / 3) Vitterfolk
+mytc-0109 [Samisk folktro] Vad för slags gestalt är Stalo i samisk folktro? | 0) En havsgudinna / 1) En schaman / 2) En renvaktande ande / 3) En jätte
+mytc-0110 [Svenska sägner] Vem kände igen gruvdrängen Fet-Mats när hans välbevarade kropp hittades i Falu gruva 1719? | 0) Kyrkoherden / 1) Hans mor / 2) Hans bror / 3) Hans trolovade
+mytc-0111 [Svenska sägner] Vad gjorde Gotland enligt Gutasagan innan Tjelvar kom dit med elden? | 0) Sjönk i havet om dagen / 1) Låg täckt av is / 2) Flöt omkring i havet / 3) Låg i ständigt mörker
+mytc-0112 [Jättar] Vilken domkyrka byggde jätten Finn enligt sägnen? | 0) Lunds domkyrka / 1) Skara domkyrka / 2) Uppsala domkyrka / 3) Linköpings domkyrka
+mytc-0113 [Skogens väsen] På vilken ö hör skogsväsendet Bysen hemma i folktron? | 0) Gotland / 1) Öland / 2) Ven / 3) Åland
+mytc-0114 [Nordiska sägner] Vilken ö plöjde Gefjon enligt Snorres Edda loss från kung Gylfes rike? | 0) Själland / 1) Fyn / 2) Gotland / 3) Bornholm
+mytc-0115 [Jättar] Vad hette jätten som enligt legenden skapade Visingsö? | 0) Ymer / 1) Vist / 2) Finn / 3) Starkodder
+mytc-0116 [Sagosvärd] Vad skulle enligt dvärgarnas förbannelse hända varje gång svärdet Tirfing drogs? | 0) Det skulle slockna / 1) Det skulle börja åska / 2) Det skulle bli en mans död / 3) Det skulle sjunga
+mytc-0117 [Kalevala] Vilket rike härskar Louhi över i det finska eposet Kalevala? | 0) Tuonela / 1) Ingermanland / 2) Karelen / 3) Pohjola
+mytc-0118 [Vilda jakten] Vilket väsen jagade den vilda jakten genom skogarna enligt svensk folktro? | 0) Lindormen / 1) Skogsrået / 2) Näcken / 3) Bäckahästen
+mytc-0119 [Vilda jakten] Vilken känd sång bygger på en amerikansk variant av sägnen om den vilda jakten? | 0) Riders on the Storm / 1) Ghost Riders in the Sky / 2) The Wild Rover / 3) Hotel California
+mytc-0120 [Bland troll] Vad kokade en mor gröt i för att få ett misstänkt trollbarn att avslöja sig, enligt sagan? | 0) Ett valnötsskal / 1) En sked / 2) Ett äggskal / 3) En fingerborg
+mytc-0121 [Drakar och ormar] Hur förflyttade sig den onda lindormen enligt sydsvensk och dansk folktro? | 0) Gled fram på isen / 1) Rullade som ett hjul / 2) Grävde sig under jorden / 3) Hoppade som en groda
+mytc-0122 [Fornminnen och folktro] Vad kallas bronsålderns skålgropar i folktron? | 0) Älvkvarnar / 1) Trollgrytor / 2) Jättegrytor / 3) Vättehål
+mytc-0123 [Havsmonster] Vilket slags djur framträder sjöodjuret Kraken främst som? | 0) En jättehaj / 1) En jättekrabba / 2) En jättebläckfisk / 3) En jättelik sjöorm
+mytc-0124 [Havsmonster] Vilken dansk teolog beskrev havsmonstret Kraken utförligt i ett naturhistoriskt verk 1752–53? | 0) Erik Pontoppidan / 1) Thomas Bartholin / 2) Ole Worm / 3) Olaus Magnus
+mytc-0125 [Danska hjältar] Vilken kejsare kämpade Holger Danske först mot och sedan vid sidan av, enligt legenden? | 0) Fredrik Barbarossa / 1) Ludvig den fromme / 2) Karl den store / 3) Otto den store
+mytc-0126 [Nattens väsen] Var ska en påle av trä drivas in för att döda en vampyr enligt populärkulturen? | 0) Genom hjärtat / 1) I nacken / 2) I magen / 3) Genom huvudet
+mytc-0127 [Nattens väsen] Vad tål vampyrer enligt många berättelser inte, vilket gör dem nattaktiva? | 0) Solljus / 1) Kyla / 2) Regn / 3) Höga ljud
+mytc-0128 [Nattens väsen] Vilken valakisk furste delar namn med romanvampyren greve Dracula? | 0) Mihai den tappre / 1) Mircea den äldre / 2) Vlad III / 3) Stefan den store
+mytc-0129 [Varulvar] Vad kallas förvandlingen från människa till varg, med ett ord bildat av grekiska ord för varg och människa? | 0) Lykantropi / 1) Atavism / 2) Metamorfos / 3) Mimikry
+mytc-0130 [Varulvar] Hur kunde man i en del trakter känna igen en varulv i vargskepnad? | 0) Den hade vit päls / 1) Den hade gröna ögon / 2) Den linkade på tre ben / 3) Den gick baklänges
+mytc-0131 [Drakar] Vad ruvar drakar på i många sägner och berättelser? | 0) Glödande kol / 1) Skatter / 2) Stulna barn / 3) Ägg av guld
+mytc-0132 [Drakar] Vad får den som äter ett drakhjärta enligt europeisk tradition? | 0) Stor visdom / 1) Evig ungdom / 2) Förmågan att flyga / 3) Eldsprutande andedräkt
+mytc-0133 [Sagodjur] Den grekiske läkaren Ktesias trodde på 400-talet f.Kr. att enhörningen levde i vilket land? | 0) Persien / 1) Egypten / 2) Etiopien / 3) Indien
+mytc-0134 [Fabeldjur] Ur vad kläcks basilisken enligt de medeltida bestiarierna? | 0) Ett svanägg / 1) Ett drakägg / 2) Ett tuppägg / 3) Ett ormägg
+mytc-0135 [Irländsk folktro] Vilket hantverk utövar leprechaunen ofta i irländsk folktro? | 0) Skomakare / 1) Krukmakare / 2) Skräddare / 3) Smed
+mytc-0136 [Irländsk folktro] Vilken färg har leprechaunens kläder oftast i avbildningar? | 0) Röda / 1) Svarta / 2) Gröna / 3) Blå
+mytc-0137 [Älvor och feer] Vad orsakar i själva verket de ringar i gräset som i folktron kallas älvringar? | 0) Rådjur som trampar runt / 1) En svampart som växer i ring / 2) Blixtnedslag i marken / 3) Myror som bygger stackar
+mytc-0138 [Älvor och feer] Hur slutar det för Herr Olof i den medeltida balladen sedan han vägrat dansa med älvorna? | 0) Han blir bergtagen / 1) Han förvandlas till sten / 2) Han dör kort därefter / 3) Han gifter sig med älvdrottningen
+mytc-0139 [Älvor och feer] Vilket redskap kunde enligt folktron bota den som ”fått älvorna”? | 0) En blåsbälg / 1) En kvast / 2) En spinnrock / 3) En slipsten
+mytc-0140 [Godnattsagor] Vad stänker John Blund i barnens ögon för att de ska somna? | 0) Sand / 1) Socker / 2) Salt / 3) Mjöl
+mytc-0141 [Judisk folktro] Vilket hebreiskt ord, som betyder sanning, skrevs enligt en version i golemens panna? | 0) Emet / 1) Amen / 2) Torah / 3) Shalom
+mytc-0142 [Tyska sägner] Varför hämnades råttfångaren på staden Hameln enligt sägnen? | 0) Borgmästaren hånade honom / 1) Han vägrades betalning / 2) Hans flöjt blev stulen / 3) Han blev utvisad som tjuv
+mytc-0143 [Tyska sägner] Vilka barn kom tillbaka till Hameln enligt bröderna Grimms version av sägnen? | 0) Ett blint och ett stumt barn / 1) Inga barn alls / 2) Borgmästarens två söner / 3) Tre föräldralösa flickor
+mytc-0144 [Tyska sägner] Vad gjorde älvan Lorelei uppe på klippan medan hon förtrollade sjöfararna? | 0) Spelade harpa / 1) Spann guldtråd / 2) Vävde ett nät / 3) Kammade sitt hår
+mytc-0145 [Tyska sägner] I vilka berg håller bergsanden Rübezahl till i tysk folktro? | 0) Schwarzwald / 1) Riesengebirge / 2) Harz / 3) Erzgebirge
+mytc-0146 [Armborstskytten] Vad vägrade Wilhelm Tell att buga för enligt sägnen? | 0) Biskopens kors / 1) Habsburgarnas fana / 2) Fogdens hatt på en påle / 3) Kejsarens staty
+mytc-0147 [Armborstskytten] Vad var Wilhelm Tells andra pil till för, enligt hans svar till fogden Gessler? | 0) Den var avsedd för fogden / 1) Den var en gåva till sonen / 2) Den var en reserv om han missade / 3) Den var till för äpplet
+mytc-0148 [Engelska legender] Vad ville Lady Godiva enligt legenden att hennes make skulle göra? | 0) Bygga en katedral / 1) Frige sina livegna / 2) Sänka skatterna / 3) Sluta kriga
+mytc-0149 [Engelska legender] Hur straffades enligt sägnen ”Peeping Tom”, den ende som kikade på Lady Godivas ritt? | 0) Med dövhet / 1) Med blindhet / 2) Med landsflykt / 3) Med stupstocken
+mytc-0150 [Engelska legender] Vilket djur följde med Dick Whittington till London enligt legenden? | 0) En korp / 1) En get / 2) En katt / 3) En hund
+mytc-0151 [Engelska legender] Vad fick Dick Whittington att vända tillbaka till London enligt legenden? | 0) En dröm om sin katt / 1) En spåkvinnas råd / 2) Ett brev från kungen / 3) Klockorna från St Mary-le-Bow
+mytc-0152 [Irländsk folktro] Vad belönas den med som kysser Blarneystenen på Irland? | 0) God hälsa / 1) Tur i kärlek / 2) Evig ungdom / 3) Talets gåva
+mytc-0153 [Irländsk folktro] Vad kallas den irländske sagogestalten Oisín i Skottland? | 0) Oscar / 1) Ossian / 2) Fingal / 3) Angus
+mytc-0154 [Tyska sägner] Vad hände med påvens stav tre dagar efter att han vägrat riddaren Tannhäuser förlåtelse? | 0) Den brast i två delar / 1) Den började brinna / 2) Den slog ut i gröna knoppar / 3) Den förvandlades till en orm
+mytc-0155 [Franska legender] Vilken veckodag förvandlades Melusinas nedre kroppshalva enligt legenden? | 0) Söndag / 1) Onsdag / 2) Lördag / 3) Fredag
+mytc-0156 [Slaviska sägner] Vilken stad grundade den legendariska tjeckiska drottningen Libuše enligt sägnen? | 0) Brno / 1) Prag / 2) Kraków / 3) Bratislava
+mytc-0157 [Slaviska sägner] Vad kallades rövaren som Ilja Muromets fångade på vägen till Kiev, känd för sina djurläten? | 0) Ugglan / 1) Vargen / 2) Korpen / 3) Näktergalen
+mytc-0158 [Slaviska sägner] Vad är en rusalka i slavisk mytologi? | 0) En skogsjätte / 1) En eldfågel / 2) En husande / 3) En vattennymf
+mytc-0159 [Ryska sagor] Vad får prins Ivan i utbyte mot att släppa eldfågeln fri i den ryska sagan? | 0) En gyllene fjäder / 1) En magisk ring / 2) Ett gyllene äpple / 3) Tre önskningar
+mytc-0160 [Nationalepos] Vilket lands nationalepos är Kalevipoeg? | 0) Litauen / 1) Finland / 2) Estland / 3) Lettland
+mytc-0161 [Spanska hjältar] Vad gjorde El Cids hustru enligt legenden efter hans död? | 0) Gick i kloster i Toledo / 1) Band fast hans kropp på hästen inför strid / 2) Flydde med hans skatt till Afrika / 3) Brände hans svärd
+mytc-0162 [Spanska hjältar] Vad betyder El Cid, tillnamnet på den spanske härföraren Rodrigo Díaz? | 0) Herren / 1) Svärdet / 2) Lejonet / 3) Korsfararen
+mytc-0163 [Skälmar] Vad för slags figur är Till Eulenspiegel i tyska folkberättelser? | 0) En drakdödare / 1) En rövarhövding / 2) En upptågsmakare / 3) En helig eremit
+mytc-0164 [Medeltida myter] Vilket land blev till slut allmänt ansett som den mytiske kungen Johannes Prästens rike? | 0) Armenien / 1) Abessinien / 2) Persien / 3) Egypten
+mytc-0165 [Medeltida myter] Vilken mytisk gestalt sägs i medeltida krönikor ha suttit på påvestolen på 800-talet? | 0) Katarina av Siena / 1) Påvinnan Johanna / 2) Heliga Birgitta / 3) Hildegard av Bingen
+mytc-0166 [Julens legender] I vilken katedral förvaras de påstådda relikerna efter de tre vise männen? | 0) Notre-Dame i Paris / 1) Aachens domkyrka / 2) Kölnerdomen / 3) Peterskyrkan i Rom
+mytc-0167 [Julens legender] Vilket av dessa namn bär en av de tre vise männen i västlig tradition? | 0) Lazarus / 1) Nikodemus / 2) Melchior / 3) Gabriel
+mytc-0168 [London och legender] Vad ska enligt legenden hända om korparna lämnar Towern i London? | 0) Pesten återvänder / 1) Temsen svämmar över / 2) Kronjuvelerna försvinner / 3) Riket faller
+mytc-0169 [London och legender] Enligt gammal tradition ska det alltid finnas minst hur många korpar på Towern i London? | 0) Nio / 1) Tolv / 2) Sex / 3) Tre
+mytc-0170 [Arturs värld] Från vilket land lät Merlin enligt en medeltida krönika flytta stenarna i Stonehenge? | 0) Skottland / 1) Bretagne / 2) Wales / 3) Irland
+mytc-0171 [Helgon och under] Vad betyder troligen namnet Longinus, som legenden gav soldaten vid Jesu kors? | 0) Lans / 1) Lång / 2) Ryttare / 3) Stjärna
+mytc-0172 [Spökskepp] Vad heter kaptenen på Den flygande holländaren i den holländska versionen av legenden? | 0) Piet Hein / 1) Abel Tasman / 2) Jan van Riebeeck / 3) Willem van der Decken
+mytc-0173 [Spökskepp] Hur länge är kaptenen på Den flygande holländaren dömd att segla på världshaven? | 0) Tills skeppet sjunker / 1) I tusen år / 2) I hundra år / 3) Till domens dag
+mytc-0174 [Stråtrövarlegender] Vilket vapen var Robin Hood en mästare på enligt legenden? | 0) Svärd / 1) Pilbåge / 2) Slunga / 3) Spjut
+mytc-0175 [Nattens väsen] Vilket djur tros vampyrer ofta kunna förvandla sig till? | 0) En uggla / 1) En fladdermus / 2) En råtta / 3) En svart katt
+mytc-0176 [Drakar] Vad kan den västerländska draken ofta spruta enligt sägnerna? | 0) Sand / 1) Is / 2) Eld / 3) Vatten
+mytc-0177 [Sagodjur] Vilken färg har enhörningen oftast i avbildningar? | 0) Vit / 1) Grå / 2) Svart / 3) Brun
+mytc-0178 [Havets väsen] Vad lockade sjöjungfrun enligt folktron ofta sjömän i fördärvet med? | 0) Sin vackra sång / 1) Ett ljus i dimman / 2) Ett rop på hjälp / 3) Glittrande guld
+mytc-0179 [Bland troll] Var bodde trollen enligt mellansvensk folktro? | 0) I berg och under flyttblock / 1) Under isen på sjöar / 2) I trädkronorna / 3) I kyrktornen
+mytc-0180 [Tomtar och nissar] Vad vakade gårdstomten framför allt över enligt folktron? | 0) Skogen kring gården / 1) Brunnen på gården / 2) Djuren i stall och ladugård / 3) Barnen i vaggan
+mytc-0181 [Tomtar och nissar] Vilken färg hade gårdstomtens kläder ofta enligt den äldre folktron? | 0) Grå / 1) Grön / 2) Blå / 3) Röd
+mytc-0182 [Stråtrövarlegender] Legenden om stråtrövaren Robin Hood utspelar sig i vilket land? | 0) Wales / 1) England / 2) Skottland / 3) Irland
+mytc-0183 [Kung Arturs saga] Mot vilka inkräktare ledde kung Artur enligt legenden kelternas försvar? | 0) Anglosaxarna / 1) Normanderna / 2) Romarna / 3) Vikingarna
+mytc-0184 [Tyska sägner] Råttfångaren från Hameln är en medeltida sägen och folksaga från vilket land? | 0) Nederländerna / 1) Tyskland / 2) Österrike / 3) Schweiz
+mytc-0185 [Sjöodjur] Vilket förhistoriskt djur har en teori föreslagit att Loch Ness-odjuret skulle kunna vara? | 0) En trilobit / 1) En megalodon / 2) En pterodaktyl / 3) En svanödla
+mytc-0186 [Riddarsånger] I vilket bergspass stupade riddaren Roland år 778 enligt Rolandssången? | 0) Roncesvalles / 1) Sankt Bernhardspasset / 2) Brennerpasset / 3) Simplonpasset
+mytc-0187 [Riddarsånger] Vilken historisk hunnerkung motsvarar kung Etzel i Nibelungenlied? | 0) Odoaker / 1) Geiserik / 2) Attila / 3) Alarik
+mytc-0188 [Martyrlegender] I vilken stad föddes helgonet Antonius av Padua? | 0) Padua / 1) Assisi / 2) Sevilla / 3) Lissabon
+mytc-0189 [Helgonens beskydd] Mot vilken åkomma anropas Sankt Blasius traditionellt? | 0) Ryggont / 1) Tandvärk / 2) Huvudvärk / 3) Halsont
+mytc-0190 [Skyddshelgon] Vilken konstform är Sankta Cecilia skyddshelgon för? | 0) Poesi / 1) Kyrkomusik / 2) Måleri / 3) Skulptur
+mytc-0191 [Drakdödare] Vad hände enligt legenden när djävulen i drakskepnad svalde Sankta Margareta? | 0) Han förvandlades till sten / 1) Han brann upp inifrån / 2) Han somnade för alltid / 3) Han kastade upp henne
+mytc-0192 [Franska legender] Hur övertygade ärkeängeln Mikael enligt legenden Aubert om att bygga klostret på Mont-Saint-Michel? | 0) Gav honom en gyllene nyckel / 1) Förde honom dit på sina vingar / 2) Lät det regna eld över halvön / 3) Gjorde ett hål i hans panna med tummen
+mytc-0193 [Drömländer] Vad heter sagolandet där man får allt utan ansträngning och lättja är en dygd? | 0) Utopia / 1) Eldorado / 2) Schlaraffenland / 3) Lilliput
+mytc-0194 [Fabeldjur] Vilka två djur är fabeldjuret hippogriffen en avkomma av? | 0) Ett lejon och ett sto / 1) En örn och en ko / 2) En drake och en hind / 3) En grip och ett häststo
+mytc-0195 [Elementarandar] Vilket element förknippades salamandern med som elementarande i medeltidens folktro? | 0) Luften / 1) Elden / 2) Vattnet / 3) Jorden
+mytc-0196 [Alkemins väsen] Vilken alkemist påstod sig ha tillverkat en homunculus, en konstgjord liten människa? | 0) Nostradamus / 1) Nicolas Flamel / 2) Paracelsus / 3) John Dee
+mytc-0197 [Tandfén] Var brukar barnet lägga sin tappade mjölktand för tandfén? | 0) Under huvudkudden / 1) Under mattan / 2) I fönstret / 3) I en sko
+mytc-0198 [Tandfén] Vad var en ”tandfe” i Skandinavien innan engelskans tooth fairy blev känd? | 0) Ett smycke av mjölktänder / 1) En vaggvisa om tänder / 2) En gåva för barnets första tand / 3) En älva som stal tänder
+mytc-0199 [Vikingasagor] Vad betyder tillnamnet Lodbrok, som Ragnar fick enligt sagorna? | 0) Blodig sköld / 1) Ludna byxor / 2) Ormöga / 3) Järnhand
+mytc-0200 [Sagohjältar] Hur flydde smeden Völund från kung Niduds fångenskap enligt kvädet? | 0) Han flög med egentillverkade vingar / 1) Han förklädde sig till kvinna / 2) Han rodde bort i en båt av guld / 3) Han grävde en tunnel
+mytc-0201 [Sagohjältar] Vilken italiensk stad avses med Bern i namnet på sagohjälten Didrik av Bern? | 0) Verona / 1) Milano / 2) Ravenna / 3) Rom
+mytc-0202 [Helgonens beskydd] Mot vilken sjukdom åberopades Sankt Vitus från 1400-talet? | 0) Kolera / 1) Spetälskan / 2) Danssjukan / 3) Pesten
+mytc-0203 [Helgon i konsten] Vilket djur brukar Sankta Agnes avbildas med, som en anspelning på hennes namn? | 0) En fisk / 1) Ett lamm / 2) En duva / 3) Ett lejon
+mytc-0204 [Helgon i konsten] Vilket djur avbildas ofta tillsammans med pesthelgonet Rochus? | 0) En hund / 1) En hjort / 2) En åsna / 3) En korp
+mytc-0205 [Skyddshelgon] Vilket land har Sankta Brigid av Kildare som ett av sina tre skyddshelgon? | 0) Island / 1) Skottland / 2) Wales / 3) Irland
+mytc-0206 [Ökenfäder] Vilket land kom eremiten och ökenfadern Antonius den store från? | 0) Syrien / 1) Grekland / 2) Italien / 3) Egypten
+mytc-0207 [Havsmonster] På vilken karta från 1539 avbildade Olaus Magnus den stora havsormen? | 0) Carta marina / 1) Hereford-kartan / 2) Atlas Maior / 3) Tabula Rogeriana
+mytc-0208 [Gruvans väsen] Vad kunde gruvrået göra om hon var på riktigt gott humör? | 0) Visa var malmen fanns / 1) Släcka alla bränder / 2) Ge gruvdrängarna guld / 3) Sjunga i gruvgångarna
+mytc-0209 [Häxor och trolldom] Vad använde häxan bjäran till enligt svensk folktro? | 0) Att flyga till Blåkulla / 1) Att förgifta brunnar / 2) Att stjäla mjölk från grannarnas kor / 3) Att spionera på prästen
+mytc-0210 [Skyddsandar] Vad betyder ordet fylgja, namnet på en skyddsande i nordisk folktro? | 0) Sköldmö / 1) Spåkvinna / 2) Väktarinna / 3) Följeslagerska
+mytc-0211 [Samisk folktro] Vilket redskap använde den samiske nåjden särskilt vid spådom? | 0) En spegel / 1) En harpa / 2) En lur / 3) En trumma
+mytc-0212 [Svenska sägner] Vilken fiende besegrade Blenda och Värends kvinnor enligt Blendasägnen? | 0) En tysk här / 1) En norsk här / 2) En rysk här / 3) En dansk här
+mytc-0213 [Pestens gestalter] Vilka två redskap bar pestgumman Pesta i norsk folktro? | 0) En spade och en hacka / 1) En kvast och en kratta / 2) En lykta och en nyckel / 3) En spinnrock och en sax
+mytc-0214 [Tomtar och nissar] Vilka arbetares klädsel bär den klassiska trädgårdstomten, enligt tysk tradition? | 0) Sjömäns / 1) Bagares / 2) Gruvarbetares / 3) Skogshuggares
+mytc-0215 [Kalevala] Vem väckte den finske hjälten Lemminkäinen till liv igen med sin magi? | 0) Hans syster / 1) Hans far / 2) Hans hustru / 3) Hans mor
+mytc-0216 [Alpernas folktro] Vilken tid på året förknippas Perchta med i österrikisk och sydtysk folktradition? | 0) Midsommarnatten / 1) Valborgsnatten / 2) Fastlagen / 3) Mellan jul och trettondagen
+mytc-0217 [Spöken och gastar] Vilken by i Jämtland är känd för sin spökprästgård och sin ”spökpräst”? | 0) Frösön / 1) Bräcke / 2) Hammarstrand / 3) Borgvattnet
+mytc-0218 [Helgonens beskydd] Vilka är Sankt Kristoffer skyddshelgon för? | 0) Studenterna / 1) De vägfarande / 2) Sjuksköterskorna / 3) Bagarna
+mytc-0219 [Helgon och orter] Vilken amerikansk storstad är uppkallad till Franciskus av Assisis ära? | 0) San Diego / 1) Los Angeles / 2) Sacramento / 3) San Francisco
+mytc-0220 [Armborstskytten] Vilket vapen var Wilhelm Tell känd för att hantera? | 0) Hillebard / 1) Spjut / 2) Slunga / 3) Armborst
+mytc-0221 [Sagodjur] Vilken förmåga tillskrevs enhörningens horn under medeltiden? | 0) Att göra bäraren osynlig / 1) Att förvandla bly till guld / 2) Att väcka de döda / 3) Att neutralisera gifter
+mytc-0222 [Jättar] Vad skulle munken förlora om han inte fick reda på jätten Finns namn i tid? | 0) Sin röst / 1) Sitt huvud / 2) Sina ögon / 3) Sin själ
+mytc-0223 [Godnattsagor] Vad heter John Blund i H.C. Andersens saga på danska? | 0) Ole Lukøie / 1) Hans Klodrian / 2) Klumpe-Dumpe / 3) Lille Claus
+mytc-0224 [Vattenväsen] Vad krävde en fångad bäckahäst när den användes som arbetshäst, enligt folktron? | 0) Ett offer varje fullmåne / 1) Bara saltvatten / 2) Varken mat eller vila / 3) En silversko
+mytc-0225 [Skogens väsen] Vad kunde skogsrået göra med en jägares bössa genom att blåsa ner i pipan? | 0) Få den att skjuta silver / 1) Göra den osynlig / 2) Få den att aldrig missa / 3) Få den att slå klick för evigt
+mytc-0226 [Drakar och ormar] Vad är lindormen egentligen i folksagor som den om kung Lindorm? | 0) En förklädd häxa / 1) En förstenad jätte / 2) En förtrollad prins / 3) En fallen ängel
+mytc-0227 [Slaviska sägner] Vilket yrke hade Přemysl, som den legendariska drottningen Libuše gifte sig med? | 0) Smed / 1) Riddare / 2) Bonde / 3) Präst
+mytc-0228 [Nordiska sägner] Vem dödade enligt sägnen den danske kungen Harald Hildetand i Bråvallaslaget? | 0) Oden / 1) Tyr / 2) Tor / 3) Frej
+mytc-0229 [Samisk folktro] Vad är en sejte i samisk tradition? | 0) En schamans sång / 1) En renskötares sommarkåta / 2) En slädhund / 3) En helig sten med ovanlig form
+mytc-0230 [Sjöfolkstro] När överger klabautermannen, skeppstomten i lågtysk sjöfolkstro, sitt skepp? | 0) När kaptenen dör / 1) När det når hemmahamnen / 2) Strax innan det går under / 3) När någon visslar ombord
+mytc-0231 [Heliga källor] Åt vilket väderstreck skulle vattnet helst rinna i en läkande trefaldighetskälla? | 0) Norr / 1) Väster / 2) Öster / 3) Söder
+mytc-0232 [Helgon i konsten] Vilket djur är evangelisten Markus symbol? | 0) En oxe / 1) En duva / 2) En örn / 3) Ett lejon
+mytc-0233 [Irländska sagor] Till vilka djur förvandlades Lirs barn i 900 år enligt den irländska legenden? | 0) Sälar / 1) Hjortar / 2) Laxar / 3) Svanar
+mytc-0234 [Drakar] Vad lurades Wawelsdraken i Kraków att äta enligt den äldsta versionen av legenden? | 0) Ett förgiftat bröd / 1) Ett glödande svärd / 2) En oxhud fylld med svavel / 3) En sövd prinsessa
+mytc-0235 [Sjunkna städer] Vilken sagostad vid Östersjöns södra strand sägs ha översvämmats som straff för invånarnas hädelse? | 0) Vineta / 1) Ys / 2) Kitezj / 3) Lyonesse
+mytc-0236 [Roliga historier] Vem är huvudperson i de klassiska roliga historierna där han tävlar mot en tysk och en dansk? | 0) Gustav Vasa / 1) Lasse-Maja / 2) Bellman / 3) Karl XII
+mytc-0237 [Folktrons ord] Vad kallas i folktron ett väsen som råder och vakar över en viss plats, som ett berg eller en sjö? | 0) En mara / 1) Ett rå / 2) En fylgja / 3) En vätte
+mytc-0238 [Nordiska helgon] Vilken stads skyddshelgon är Sankt Hallvard? | 0) Bergen / 1) Oslo / 2) Trondheim / 3) Stavanger
+mytc-0239 [Helgon i Sverige] Vad heter heliga Birgittas centrala verk, som fick stor spridning i Europa? | 0) Guds stad / 1) Kristi efterföljelse / 2) Himmelska uppenbarelser / 3) Bekännelser
+mytc-0240 [Helgonlegender] Var föddes Sankt Patrik enligt traditionen? | 0) I Gallien / 1) I Britannien / 2) I Irland / 3) I Rom
+mytc-0241 [Spöken och gastar] Vad kallades i folktron en drunknad person som gick igen vid stranden? | 0) Strandvaskare / 1) Myling / 2) Lyktgubbe / 3) Bortbyting
+mytc-0242 [Fåglar i folktron] Hur fick rödhaken sitt röda bröst enligt en legend om korsfästelsen? | 0) En bloddroppe föll på det / 1) Den badade i solnedgången / 2) En ängel målade det / 3) Den åt av korsets röda bär
+mytc-0243 [Fåglar i folktron] Vad vägrade torparhustrun Gertrud ge Herren i den norska sägnen, innan hon förvandlades till en hackspett? | 0) Bröd / 1) Husrum / 2) Vatten / 3) Mjölk
+mytc-0244 [Småkryp i folktron] Vems hjälpreda var nyckelpigan enligt den tradition som gett den dess namn? | 0) Sankta Lucias / 1) Jungfru Marias / 2) Heliga Birgittas / 3) Sankta Annas
+mytc-0245 [Djävulens spel] Vem spelade enligt sägnen upp till dans på Hårgaberget så att ungdomarna inte kunde sluta? | 0) Bergakungen / 1) Skogsrået / 2) Tomten / 3) Hin Håle
+mytc-0246 [Sagokungar] Vad kunde sagokungen Erik Väderhatt göra genom att vrida på sin hatt? | 0) Tala med djuren / 1) Styra vindarna / 2) Bli osynlig / 3) Förvandla sig till örn
+mytc-0247 [Helgon och martyrer] Vilket område är Johannes Nepomuk, som kastades i Moldau 1393, nationalhelgon för? | 0) Bayern / 1) Böhmen / 2) Polen / 3) Ungern
+mytc-0248 [Svenska helgon] Vilket landskap har de tre kvinnliga helgonen Magnhild, Sissela och Tora? | 0) Gotland / 1) Skåne / 2) Uppland / 3) Västergötland
+mytc-0249 [Havets väsen] Hur kan man enligt skotska sägner tvinga en selkie, en sälkvinna, att stanna på land? | 0) Ropa hennes namn tre gånger / 1) Ge henne en guldring / 2) Klippa av hennes hår / 3) Stjäla och gömma hennes sälskinn
+mytc-0250 [Jättar] Vad heter jätten som enligt sägnen härskar på Åreskutan om nätterna? | 0) Rut i Skut / 1) Vist / 2) Finn / 3) Jätt i Spjätt

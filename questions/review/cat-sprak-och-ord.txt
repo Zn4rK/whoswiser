@@ -1,3 +1,9 @@
+* sprd-0150 [Afrikas namn] Vilket afrikanskt lands namn kommer av det latinska ordet för fri? → Liberia
+* sprd-0151 [Afrikas namn] Efter vilken amerikansk president har Liberias huvudstad fått sitt namn? → James Monroe
+* sprd-0152 [Afrikas namn] Vad är Kenya uppkallat efter? → Ett berg
+* sprd-0153 [Afrikas namn] Vad betyder namnet Nairobi ungefär på massajernas språk? → Kallt vatten
+* sprd-0154 [Afrikas namn] Vad betyder uttrycket på shona som gett Zimbabwe dess namn? → Stenhus
+* sprd-0155 [Afrikas namn] Vilken nigeriansk storstad fick sitt namn efter en stad i portugisiska Algarve? → Lagos
 spr-0130 [Akronymer] Vad står L:et för i akronymen laser? → Light
 spr-0131 [Akronymer] Vad står S:et för i dykarordet scuba? → Self-contained
 spr-0189 [Akronymer] Vilken klubbs namn är en akronym för Göteborgs Atlet- & Idrottssällskap? → Gais
@@ -16,17 +22,48 @@ spr-0076 [Alfabetet] Hur många bokstäver har det svenska alfabetet? → 29
 spr-0077 [Alfabetet] Vilken bokstav räknas sedan SAOL:s upplaga 2006 som en egen bokstav i svenskan? → W
 spr-0091 [Alfabetet] Hur många bokstäver har det ryska alfabetet? → 33
 spr-0179 [Alfabetet] Hur många bokstäver har det engelska alfabetet? → 26
+* sprc-0235 [Alfabetet] Vilken bokstav är den tjugoåttonde i det svenska alfabetet? → Ä
+* sprc-0245 [Alfabetet] Vilken bokstav uttalas som ks i svenskan? → X
+* sprc-0246 [Alfabetet] Hur många av det svenska alfabetets bokstäver är latinska bokstäver med diakritiska tecken? → Tre
+* sprc-0090 [Alla bokstäverna] Vilket djur hoppar över den lata hunden i det kända engelska pangrammet? → En räv
+* sprc-0091 [Alla bokstäverna] Vilka fåglar söker hwila på mjuka tuvor i ett klassiskt svenskt pangram? → Bäckasiner
+* sprc-0092 [Alla bokstäverna] Vad kallas en mening som innehåller alfabetets alla bokstäver? → Pangram
+* sprc-0093 [Alla bokstäverna] Vad kallas ett pangram där ingen bokstav förekommer mer än en gång? → Perfekt pangram
 spra-0240 [Almanackan förr] Vad kallades oktober förr i Sverige? → Slaktmånad
 spra-0242 [Almanackan förr] Vad kallades maj förr i Sverige? → Blomstermånad
+* sprd-0143 [Amerikanska städer] Vilken amerikansk storstad är uppkallad efter en indianhövding? → Seattle
+* sprd-0144 [Amerikanska städer] Vilken titel hade den blivande Jakob II, som New York fick sitt namn efter? → Hertig av York
+* sprd-0145 [Amerikanska städer] Efter vilken brittisk politiker, senare premiärminister, är Pittsburgh uppkallat? → William Pitt
+* sprd-0146 [Amerikanska städer] Vad betyder det franska stadsnamnet Baton Rouge? → Röda käppen
+* sprd-0137 [Amerikas namn] Vilken amerikansk delstat har fått sitt namn efter det spanska ordet för rödfärgad? → Colorado
+* sprd-0138 [Amerikas namn] Vilken amerikansk delstats namn kommer av franskans ord för grönt berg? → Vermont
+* sprd-0139 [Amerikas namn] Efter vilken fransk kung är Louisiana uppkallat? → Ludvig XIV
+* sprd-0140 [Amerikas namn] Vilken delstat är namngiven efter Henrietta Maria, drottning av England? → Maryland
+* sprd-0141 [Amerikas namn] Vilken delstat har ett namn som på senecafolkets språk betyder ”vacker flod”? → Ohio
+* sprd-0142 [Amerikas namn] Vad betyder delstatsnamnet Oklahoma på choctaw? → Rött folk
+* sprd-0240 [Amerikas namn] Vilken stat i USA har ett namn som betyder ungefär indianernas land? → Indiana
 sprb-0136 [Antikens ord] Vad betyder nekropol? → De dödas stad
 sprb-0143 [Antikens ord] Vad betyder det grekiska ordet evangelium? → Glatt budskap
 sprb-0149 [Antikens ord] Vad betyder ordet metafor ordagrant? → Överföring
 sprb-0253 [Antikens ord] Vad betyder grekiskans potamos i ordet hippopotamus? → Flod
+* sprd-0099 [Arabiska namn] Vad betyder det arabiska namnet Muhammed? → Lovvärd
+* sprd-0100 [Arabiska namn] Vad betyder mansnamnet Karim på arabiska? → Generös
 spra-0107 [Armbågen] Hur menat är ett erbjudande om man ”bjuder med armbågen”? → Inte uppriktigt
+* sprd-0156 [Asiens namn] Vilken asiatisk stad har ett namn som betyder ”den doftande hamnen”? → Hongkong
+* sprd-0157 [Asiens namn] Vad betyder efterledet -stan i namn som Afghanistan? → Plats
+* sprd-0158 [Asiens namn] Vilken planet, som var på uppgång när staden grundades, har gett Kairo dess namn? → Mars
 spra-0102 [Ax och limpa] Vad betyder ”från ax till limpa”? → Från första idé till färdig produkt
+* sprc-0083 [Baklängesdatum] Vilket av dessa datum är en palindrom i formatet ÅÅÅÅ-MM-DD? → 2020-02-02
+* sprc-0084 [Baklängesnamn] Vilken svensk artist har ett namn som är en palindrom? → Ola Salo
+* sprc-0077 [Baklängesord] På vilket språk finns saippuakivikauppias, ett av världens längsta palindromord i dagligt bruk? → Finska
+* sprc-0078 [Baklängesord] Vad betyder palindromordet saippuakivikauppias? → Täljstenshandlare
+* sprc-0080 [Baklängesord] Hur slutar palindromen ”Mus rev inuits öra, sa röst i …”? → universum
+* sprc-0082 [Baklängesord] Vilket svenskt ord nämns på Wikipedia som en fonetisk palindrom? → Kattattack
 spra-0089 [Bakom vagnen] Hur är den som är ”tappad bakom en vagn”? → Trögtänkt
 spra-0113 [Bananskal] Hur har den som ”halkat in på ett bananskal” hamnat där? → Av ren slump
 spra-0066 [Bara på skoj] Varför gör man något ”på pin kiv”? → Bara för att retas
+* sprd-0133 [Barn nummer åtta] Vilket namn gavs i Sverige förr ofta åt åttonde barnet, eftersom det liknade siffran? → Otto
+* sprc-0071 [Berömda tal] Vilken stilfigur använde Franklin D. Roosevelt när han slutade flera meningar med ”without warning”? → Epifor
 spr-0022 [Bevingade ord] Vilken skald skrev ”det dunkelt sagda är det dunkelt tänkta”? → Esaias Tegnér
 spr-0116 [Bevingade ord] Vem formulerade satsen ”Cogito, ergo sum” – jag tänker, alltså finns jag? → René Descartes
 spr-0119 [Bevingade ord] Vilken dramatiker satte orden ”Et tu, Brute?” i Caesars mun? → William Shakespeare
@@ -38,9 +75,17 @@ spra-0092 [Bevingat] Ur vilket verk kommer uttrycket ”tänka på refrängen”
 spra-0137 [Bevingat] Vilken skald skrev versen som ordspråket ”Bättre lyss till den sträng som brast …” är en förvanskning av? → Verner von Heidenstam
 spra-0139 [Bevingat] Vilken kung förkunnade att i hans land fick var och en bli salig på sin fason? → Fredrik II av Preussen
 spra-0142 [Bevingat] I vems tal finns den latinska förlagan till ”Det är mänskligt att fela”? → Cicero
+* sprd-0093 [Bibliska namn] Vad betyder det arameiska ord som ligger bakom namnet Tomas? → Tvilling
+* sprd-0094 [Bibliska namn] Vad betyder ordet ’adâmâh, som namnet Adam härleds från? → Jord
+* sprd-0095 [Bibliska namn] Vilket bibliskt namn betyder ”han skrattar” på hebreiska? → Isak
+* sprd-0096 [Bibliska namn] Vad betyder det bibliska namnet Immanuel? → Gud med oss
+* sprd-0097 [Bibliska namn] Vilken kunglig titel motsvarar betydelsen av det semitiska namnet Sara? → Prinsessa
+* sprd-0098 [Bibliska namn] Vilket bibliskt mansnamn betyder ”den älskade”? → David
+* sprd-0113 [Bibliska namn] Vilken betydelse har det latinska ordet angelus, som gett namnet Angela? → Ängel
 spra-0084 [Bibliskt] Vad är den som ”sätter sitt ljus under skäppan”? → Alltför blygsam
 spra-0098 [Bibliskt] Ur vilket evangelium kommer uttrycket ”kasta pärlor för svin”? → Matteusevangeliet
 spra-0099 [Bibliskt] Vems huvud begärde Salome på ett fat, enligt bakgrunden till uttrycket? → Johannes Döparens
+* sprc-0116 [Bildgåtor] Vad kallas en ordgåta där ord eller meningar återges med bilder och symboler? → Rebus
 spr-0002 [Bildligt talat] Vad betyder det att ”lägga lök på laxen”? → Göra ont värre
 spr-0007 [Bildligt talat] Ur vilken av Astrid Lindgrens böcker kommer uttrycket ”åt pipsvängen”? → Ronja Rövardotter
 spr-0010 [Bildligt talat] Vad betyder det att ”glida in på en räkmacka”? → Att inte möta något motstånd
@@ -49,10 +94,17 @@ spra-0001 [Bildligt talat] Vad gör den som ”anar ugglor i mossen”? → Miss
 spra-0018 [Bildligt talat] Hur känner man sig om man är ”femte hjulet under vagnen”? → Överflödig
 spra-0029 [Bildligt talat] Hur är den som är ”het på gröten”? → Ivrig att sätta igång
 spra-0058 [Bildligt talat] Vad gör den som ”målar fan på väggen”? → Överdriver riskerna i förväg
+* sprc-0073 [Bildspråk] Vilken stilfigur jämför två saker med hjälp av orden ”som” eller ”liksom”? → Liknelse
+* sprc-0231 [Bildspråk] Vad kallas det när ett ting eller ett abstrakt begrepp framställs som en person? → Personifikation
+* sprc-0233 [Bildspråk] Vad kallas ett bildligt uttryck där ett begrepp byts ut mot ett annat som liknar det, utan ordet ”som”? → Metafor
 spra-0104 [Blandspråk] Vilka två språk kombineras i uttrycket ”anno dazumal”? → Latin och tyska
 spra-0194 [Bodar och plattor] Efter vilken bostadsminister har friggeboden fått sitt namn? → Birgit Friggebo
 spra-0195 [Bodar och plattor] Vilken minister fick ge namn åt de husgrunder som göts i hast i slutet av 2006? → Mats Odell
 spr-0092 [Bokstavera mera] Vilket kodord står för bokstaven Q i Natos bokstaveringsalfabet? → Quebec
+* sprc-0244 [Bokstavsfrekvens] Vilken fras bildades av bokstäverna i frekvensordning på linotypemaskinerna? → Etaoin shrdlu
+* sprd-0225 [Bokstavsjakt] I vilket av dessa språk används bokstaven ł, ett l med ett snett streck genom? → Polska
+* sprd-0226 [Bokstavsjakt] Vilken reformator införde de flesta av tjeckiskans bokstäver med hakar och accenter? → Jan Hus
+* sprd-0238 [Bokstavsjakt] Vilket alfabet används för att skriva ukrainska? → Kyrilliska
 sprb-0047 [Bokstavsläran] Hur många bokstäver har det nuvarande grekiska alfabetet? → 24
 sprb-0051 [Bokstavsläran] Hur många bokstäver har det hebreiska alfabetet? → 22
 sprb-0085 [Bokstavsläran] Vilket asiatiskt språk skrivs i dag med latinska bokstäver och diakritiska tecken för tonerna? → Vietnamesiska
@@ -67,15 +119,44 @@ sprb-0079 [Bokstäver] Vad kallas det lilla tecknet under c i franskans ç? → 
 sprb-0080 [Bokstäver] Vad kallas tecknet över n i spanskans ñ? → Tilde
 sprb-0081 [Bokstäver] Vad betyder det tyska ordet Umlaut, som används om prickarna i ä, ö och ü? → Omljud
 sprb-0082 [Bokstäver] Vilket nordiskt språk använder fortfarande bokstaven þ (thorn)? → Isländska
+* sprc-0194 [Bokstäver och ljud] Vilken av dessa bokstäver betecknar en vokal i det svenska alfabetet? → Y
+* sprc-0195 [Bokstäver och ljud] Vilka tre vokaler är de vanligaste i världens språk? → I, a och u
+* sprc-0196 [Bokstäver och ljud] Hur uttalas bokstaven C i svenskan när den följs av en mjuk vokal, som i cykel? → Som S
+* sprc-0197 [Bokstäver och ljud] Vilka två bokstäver används generellt inte i det svenska ordförrådet, utom i lånord och namn? → Q och W
+* sprc-0241 [Bokstäver och ljud] Vilket äldre svenskt ord betyder vokal? → Självljud
+* sprc-0120 [Bokstävernas historia] Vilka två bokstäver bildade ursprungligen det fornsvenska ä? → A och E
+* sprc-0121 [Bokstävernas historia] Vilket tryckt verk från 1541 spred bruket av tyskans ä i stället för æ i svensk skrift? → Gustav Vasas bibel
+* sprc-0122 [Bokstävernas historia] Vad placerades ovanför bokstaven a när å skapades i början av 1500-talet? → Ett litet o
 spra-0106 [Bonden ber] Vad gör den som ”ber för sin sjuka mor”? → Ber om något åt någon annan men vill ha det själv
 spra-0121 [Bordsskick] Var åt man när någon uppmanades att ”hålla sig på sin kant”, enligt uttryckets troliga bakgrund? → Från samma fat
 spra-0108 [Bråttom] Hur är läget när det ”brinner i knutarna”? → Det är mycket bråttom
 spra-0103 [Bullar] Vad väntar när det blir ”andra bullar”? → En strängare ordning
 spo-0210 [Byggklossar] Vad betyder namnet Lego, som kommer från danska? → Lek gott
 spra-0197 [Byxmode] Vad är ”gällivarehäng”? → Löst hängande byxor
+* sprc-0034 [Böjningsformer] Vilka två svenska pluralformer är rester av den gamla dualisböjningen för par? → Ögon och öron
+* sprc-0217 [Böjningsformer] Vad heter flera hus på svenska, i obestämd form plural? → Hus
+* sprc-0219 [Böjningsformer] Vad heter plural av smörgås? → Smörgåsar
 spra-0100 [Bönder och latin] Vilken skald skrev dikten som gett uttrycket ”tala med bönder på bönders vis”? → Erik Axel Karlfeldt
+* sprc-0138 [Citattecken] Hur skiljer sig vanliga svenska citattecken i tryckt text från engelska? → Samma tecken används före och efter
+* sprc-0139 [Citattecken] Vad är den typografiska facktermen för dubbla vinkelcitattecken som » «? → Gåsögon
+* sprc-0174 [Dalmål] I vilka två dalasocknar, som ursprungligen var norska, talas en dialekt som påminner om norska? → Särna och Idre
+* sprc-0123 [Danskt och norskt] Fram till vilket år skrev man aa i stället för å i danskan? → 1948
 spra-0063 [Det osar] Vad menar man när man säger att ”det osar katt”? → Att något misstänkt är på gång
 spr-0072 [Dialekter] I vilket landskap talas älvdalska? → Dalarna
+* sprc-0173 [Dialekter i norr] Vad kallar jämtarna själva sitt mål? → Jamska
+* sprc-0175 [Dialekter i norr] Ur vilken norsk dialekt har de härjedalska dialekterna utvecklats? → Tröndska
+* sprc-0180 [Dialekter i norr] Vad kallas Piteås stadsdialekt, till skillnad från det traditionella pitemålet på landsbygden? → Pitefint
+* sprc-0157 [Dialektkartan] I hur många större dialektområden delas svenska dialekter traditionellt in? → Sex
+* sprc-0222 [Dialektkartan] Vilket dialektområde har Uppland som centrum? → Sveamål
+* sprc-0169 [Dialektord] Vad betyder götamålsordet ”möe”? → Mycket
+* sprc-0170 [Dialektord] Hur låter ordet kaka i stora delar av Halland? → Kaga
+* sprc-0113 [Dikt och bokstäver] Vad kallas en dikt där radernas första bokstäver tillsammans bildar ett ord? → Akrostikon
+* sprd-0083 [Djuriska namn] Vilket kvinnonamn är bildat av det latinska ordet för björnhona? → Ursula
+* sprd-0088 [Djuriska namn] Vilket djur betyder det fornnordiska mansnamnet Ulf? → Varg
+* sprd-0089 [Djuriska namn] Vilket mansnamn betyder på forntyska stark som en björn? → Bernhard
+* sprd-0090 [Djuriska namn] Vilket djur betyder det hebreiska namn som Jonas är en variant av? → Duva
+* sprd-0091 [Djuriska namn] Vilken insekt betyder både det hebreiska Debora och det grekiska Melissa? → Bi
+* sprd-0092 [Djuriska namn] Vilket djur betyder både Leo på latin och Singh på punjabi? → Lejon
 spra-0057 [Djuriska uttryck] Vilket djur står namnet Olle för i uttrycket ”mota Olle i grind”? → Tjuren
 spra-0052 [Djurkroppen] Var på ett fyrfota djur sitter manken, som i uttrycket ”lägga manken till”? → Främre delen av ryggen
 spr-0159 [Djurnamn] Vad betyder de malajiska orden som gett orangutangen dess namn? → Skogens människa
@@ -88,6 +169,28 @@ sprb-0101 [Döda språkets ord] Vad betyder mea culpa? → Jag är ansvarig
 sprb-0111 [Döda språkets ord] Vilken yrkesgrupps grundprincip är primum non nocere – ”för det första, gör ingen skada”? → Läkare
 sprb-0126 [Döda språkets ord] Vad betyder ab ovo, som används om att börja från allra första början? → Från ägget
 sprb-0265 [Döda språkets ord] Vem ska gynnas vid tvivel enligt rättsprincipen in dubio pro reo? → Den tilltalade
+* sprd-0018 [Dövas historia] I vilken stad beslutade en internationell kongress för dövlärare 1880 att teckenspråk skulle bort ur undervisningen? → Milano
+* sprd-0019 [Dövas historia] I vilken stad ligger Gallaudet University, vars undervisning främst riktar sig till döva och hörselskadade? → Washington D.C.
+* sprd-0022 [Dövas historia] I vilket land utvecklade döva skolbarn själva ett helt nytt teckenspråk under 1970- och 1980-talen? → Nicaragua
+* sprd-0190 [Efternamn i världen] Vad betyder det skotska efternamnet MacDonald? → Donalds son
+* sprd-0191 [Efternamn i världen] I vilket land är Nguyen det vanligaste efternamnet? → Vietnam
+* sprd-0192 [Efternamn i världen] Bland vilket folk bär nästan hälften något av familjenamnen Kim, Lee eller Park? → Koreaner
+* sprd-0193 [Efternamn i världen] Vad betyder det japanska efternamnet Yamamoto? → Foten av berget
+* sprd-0194 [Efternamn i världen] Vilken del av namnet Mao Zedong är familjenamnet? → Mao
+* sprd-0195 [Efternamn i världen] Vad betyder efternamnet Klein på tyska? → Liten
+* sprd-0196 [Efternamn i världen] Vilken grupp i det gamla Israel antyder efternamnet Cohen härstamning från? → Prästerna
+* sprd-0197 [Efternamn i världen] Vad betyder titeln khan, som också blivit ett vanligt efternamn? → Furste
+* sprd-0184 [Efternamn och yrken] Vilket yrke ligger bakom det engelska efternamnet Smith? → Smed
+* sprd-0185 [Efternamn och yrken] Vilket yrke betyder det tyska efternamnet Müller? → Mjölnare
+* sprd-0186 [Efternamn och yrken] Vilket yrke gömmer sig i formel 1-föraren Michael Schumachers efternamn? → Skomakare
+* sprd-0187 [Efternamn och yrken] Vilket yrke betyder det tyska efternamnet Zimmermann? → Snickare
+* sprd-0188 [Efternamn och yrken] Vad tillverkade den som ursprungligen bar det engelska yrkesnamnet Cooper? → Tunnor
+* sprd-0189 [Efternamn och yrken] Vilken yrkesgrupp syftade det engelska efternamnet Clark på? → Klerker
+* sprc-0182 [Eget språk?] Vilket svenskt folkmål erkändes 2015 som ett eget språk av SIL International? → Älvdalska
+* sprc-0043 [Elakt sagt] Vad kallas en medvetet nedsättande omskrivning, som ”dumburk” för tv? → Dysfemism
+* sprc-0189 [En eller ett] Vilka är de obestämda artiklarna i svenskan? → En och ett
+* sprc-0218 [En eller ett] Vilket av dessa substantiv är ett ett-ord? → Tak
+* sprc-0032 [En eller ett?] Vilket genus har svenska ett-ord? → Neutrum
 sprb-0241 [Engelska ord] Vilket engelskt pronomen har lånats in från fornnordiskan? → They
 sprb-0242 [Engelska ord] Vilken händelse år 1066 gav engelskan tusentals franska lånord? → Den normandiska invasionen
 sprb-0243 [Engelska ord] Vad betyder franskans lieu tenant, som gett oss ordet löjtnant? → Ställföreträdare
@@ -99,23 +202,46 @@ sprb-0131 [Etymologi] Vad betyder det grekiska ordet atomos, som gett atomen des
 sprb-0133 [Etymologi] Vilket djur har gett Arktis dess namn, via grekiskan? → Björnen
 sprb-0163 [Etymologi] Vad betyder ordet amen ungefär? → Sannerligen
 sprb-0190 [Etymologi] Vad betyder franskans restaurer, som gett oss ordet restaurang? → Vederkvicka
+* sprd-0159 [Europas namn] Vilken klippa har ett arabiskt namn som betyder ”Tariqs berg”? → Gibraltar
+* sprd-0166 [Europas namn] Vilket lands namn betyder rent etymologiskt ”gränsland”? → Ukraina
+* sprd-0167 [Europas namn] Vad betydde det germanska ord som gett Wales dess engelska namn? → Främling
+* sprd-0168 [Europas namn] Efter vilken germansk stam kallar fransmännen Tyskland för Allemagne? → Alemannerna
 spr-0079 [Europas språk] Vilket europeiskt språk saknar känt släktskap med något annat språk? → Baskiska
 spr-0080 [Europas språk] Vilket av EU:s officiella språk är ett semitiskt språk? → Maltesiska
 spr-0081 [Europas språk] I vilket land är rätoromanska ett av de officiella språken? → Schweiz
+* sprd-0169 [Europas städer] Vad syftar vadstället i det engelska stadsnamnet Oxford på? → Oxar
+* sprd-0170 [Europas städer] Vilken huvudstads namn kommer av de iriska orden för svart och göl? → Dublin
+* sprd-0171 [Europas städer] Vilka har gett München dess namn? → Munkar
+* sprd-0172 [Europas städer] Vilken gudom gav namn åt den antika grekiska kolonin Nikaia, dagens Nice? → Nike
+* sprd-0173 [Europas städer] Vilken nordisk gud har gett namn åt den danska staden Odense? → Oden
+* sprd-0174 [Europas städer] Vad betyder det tyska namnet Königsberg, som staden Kaliningrad bar förr? → Kungsberg
+* sprd-0175 [Europas städer] Efter vilken apostel är Sankt Petersburg döpt? → Petrus
+* sprd-0248 [Europas städer] Vems hage syftar Haags fullständiga nederländska namn på? → Grevens
+* sprd-0218 [Europeiska tungomål] Vilket språk är flamländska en variant av? → Nederländska
+* sprd-0219 [Europeiska tungomål] Vilket världsspråk kallas också kastilianska? → Spanska
 spra-0003 [Fasta uttryck] Vad betyder det att ”bära hundhuvudet”? → Att få bära skulden för något
 spra-0017 [Fasta uttryck] Vad händer med ett ärende som ”faller mellan stolarna”? → Ingen tar tag i det
 spra-0031 [Fasta uttryck] Vad menar man när man säger att något är ”hugget som stucket”? → Att det inte är någon skillnad
+* sprc-0106 [Fel ord] Vad kallas det när ett ord byts ut mot ett liknande ord med helt annan betydelse, gärna med komisk effekt? → Malapropism
+* sprc-0104 [Felhört] Vad kallas en felhörd sångtext som skapar en ny mening? → Mondegreen
+* sprc-0105 [Felhört] I vilken psalm har många hört ”trygga räkan”? → Tryggare kan ingen vara
 spr-0171 [Felsägningar] Vad kallas det när man byter plats på ljud mellan två ord, efter en präst i Oxford? → Spoonerism
+* sprd-0007 [Filmspråk] Vem skapade språket na'vi till James Camerons film Avatar? → Paul Frommer
+* sprd-0008 [Filmspråk] Vilket Shakespearedrama har getts ut i sin helhet på klingonska? → Hamlet
 geo-0090 [Finland] Vad heter den finska staden Turku på svenska? → Åbo
 spra-0216 [Finlandssvenskt] Vad kallar finlandssvenskar den svenska semlan? → Fastlagsbulle
 spra-0219 [Finlandssvenskt] Vilket instrument kallas hajdare på finlandssvenska? → Dragspel
 spra-0222 [Finlandssvenskt] Vad heter frivilligt gemensamt arbete, på norska dugnad, på finlandssvenska? → Talko
+* sprd-0205 [Finska namn] Vad betyder virta, som det finska efternamnet Virtanen är bildat av? → Ström
 spra-0123 [Fjärilar] Hur känner man sig om man har ”fjärilar i magen”? → Nervös
 spra-0109 [Flötet] Hur är den som är ”bakom flötet”? → Oförstående
+* sprd-0064 [Folk och språk] Vad betyder ordet ainu på ainufolkets eget språk? → Människa
 spra-0128 [Folkvisdom] Vilka syftar ”nya kvastar” på i ordspråket ”Nya kvastar sopar bäst”? → Nyanställda
 spra-0132 [Folkvisdom] Vad är egen härd värd, enligt ordspråket? → Guld
 spra-0136 [Folkvisdom] Hur slutar ordspråket ”Alla goda ting är …”? → tre
 spra-0143 [Folkvisdom] Vad saknar den fattige när det regnar manna, enligt ordspråket? → En sked
+* sprd-0052 [Forntida skrift] På vad skrevs kilskrift oftast? → Lertavlor
+* sprd-0041 [Forntida språk] Vilket språk är en sen form av fornegyptiskan? → Koptiska
 spr-0046 [Franska ord] Vad betyder förkortningen RSVP på en inbjudan? → Var vänlig svara
 spr-0048 [Franska ord] Efter vilken form har croissanten fått sitt namn? → Halvmåne
 spr-0154 [Franska ord] Vad betyder ordet renässans? → Pånyttfödelse
@@ -146,9 +272,15 @@ sprb-0202 [Förkortningar] Vad står ”so” i ordet sonar för? → Sound
 sprb-0208 [Förkortningar] Vilket ord står B:et för i ISBN? → Book
 sprb-0214 [Förkortningar] Vilken stad står T:et för i bilmärket Fiat? → Turin
 sprb-0220 [Förkortningar] Vad betyder curriculum vitae, förkortat CV, ordagrant? → Livets lopp
+* sprc-0112 [Förkortningar] Vad kallas en förkortning av begynnelsebokstäver som uttalas som ett ord, som Ikea? → Akronym
+* sprc-0212 [Förkortningar] Vad står förkortningen S:t för, som i S:t Eriksgatan? → Sankt
+* sprc-0213 [Förkortningar] Vad står förkortningen jfr för? → Jämför
+* sprc-0220 [Förkortningar] Hur kan ordet cirka förkortas med ett skiljetecken inuti förkortningen? → c:a
+* sprc-0221 [Förkortningar] Vad står förkortningen t.ex. för? → Till exempel
 spra-0152 [Förr i världen] Vad betyder ”stryk” i liknelsen ”ful som stryk”? → Kringstrykande människor
 spra-0185 [Förr i världen] Vad var en rotehjon i det gamla bondesamhället? → En fattig som flyttades mellan gårdarna
 spra-0191 [Förr i världen] Vad var kramvaror? → Varor av ringa värde
+* sprc-0152 [Gamla bokstäver] Vad kallades bokstaven æ i fornengelskan? → Ash
 spra-0239 [Gamla månader] Vad kallades juli förr i Sverige? → Hömånad
 spra-0241 [Gamla månader] Vad kallades januari förr i Sverige? → Torsmånad
 spra-0243 [Gamla månader] Vad kallades november förr i Sverige? → Vintermånad
@@ -171,16 +303,26 @@ spra-0023 [Gammal grammatik] Vilken gammal kasusform är ”huse” i uttrycket 
 spra-0244 [Gammal stavning] Hur stavades ordet kväll ofta före 1889? → Qväll
 spra-0245 [Gammal stavning] Vilken ecklesiastikminister drev igenom stavningsreformen 1906? → Fridtjuv Berg
 spra-0246 [Gammal stavning] Vilken skånsk ort har gett namn åt företaget Ifö, med gammal stavning? → Ivö
+* sprc-0031 [Gammal svenska] Vilket hjälpverb användes förr i pluskvamperfekt för rörelseverb, som i ”Hon … gången”? → Vara
 spra-0122 [Geniknölar] Vad gör den som ”gnuggar geniknölarna”? → Anstränger sig mentalt
 spra-0042 [Getöga] Vad gör den som ”kastar ett getöga” på något? → Håller lite uppsikt
-var-0153 [Godisskålen] Vilken stad står 'bo' för i godismärket Haribo? → Bonn
+* sprc-0164 [Gnällbältet] Vilket ord, som betyder tråkigt eller segt, är typiskt för gnällbältet? → Träligt
+* sprc-0165 [Gnällbältet] Invånare i vilka två städer brukar hävda att den andra stadens dialekt är gnälligast? → Eskilstuna och Örebro
+* sprc-0176 [Gotländskt] Vilken nordisk varietet talas i olika varianter på Gotland och Fårö? → Gutamål
 spr-0096 [Grammatik] Vilken ordklass är fort i meningen ”Han springer fort”? → Adverb
 spr-0097 [Grammatik] Vad kallas verbformen ropat i ”jag har ropat”? → Supinum
 spr-0098 [Grammatik] Vad kallas verb som böjs med vokalväxling, som springa – sprang? → Starka verb
 spr-0099 [Grammatik] Vilken ordklass tillhör utrop som aj, usch och oj? → Interjektioner
 spr-0102 [Grammatik] Vad kallas ord som låter som det de betecknar, till exempel pang och mjau? → Ljudhärmande ord
 spr-0105 [Grammatik] Vilken komparationsgrad uttrycks med ordet mest, som i ”mest intressant”? → Superlativ
+* sprc-0003 [Grammatik i världen] Hur många ordklasser räknar kinesiska grammatiker traditionellt med? → Två
+* sprc-0118 [Grannalfabet] Vilken bokstav står sist i det danska och norska alfabetet? → Å
+* sprc-0119 [Grannalfabet] Vilken bokstav i danska och norska motsvarar svenskans ö? → Ø
+* sprc-0151 [Grannalfabet] I vilka nutida nordiska skriftspråk används bokstaven ð? → Isländska och färöiska
 spra-0212 [Grannspråk] Vad betyder ordet by på danska? → Stad
+* sprc-0026 [Grannspråk] Hur många participformer har finskans verb? → Sex
+* sprc-0129 [Grannspråk] Vilka språk använder fortfarande stavningar med hv- och -dt, som svenskan slopade 1906? → Norska och danska
+* sprc-0190 [Grannspråk] Vilket språk saknar både grammatiskt genus och bestämd och obestämd form? → Finska
 spra-0060 [Granskning] Vad gör den som ”nagelfar” något? → Granskar det in i minsta detalj
 spr-0125 [Grekiska myter] Vad menas med någons akilleshäl? → Svaga punkt
 sprb-0061 [Grekiska ord] Vad betyder det grekiska ordet bakom hieroglyfer? → Heliga tecken
@@ -200,13 +342,38 @@ sprb-0252 [Grekiskt arv] Vad betyder grekiskans ge, förleden i geografi? → Jo
 sprb-0258 [Grekiskt arv] Vad betyder grekiskans mikros, som i mikroskop? → Litet
 spra-0199 [Grodor] Vad kallas ett dumt eller grovt felaktigt yttrande? → En groda
 spra-0115 [Grön kvist] Hur har den det som har kommit ”på grön kvist”? → Gott ställt ekonomiskt
+* sprd-0135 [Gröna öns namn] Vilket namn betyder vacker födelse, från iriskans Caoimhín? → Kevin
+* sprd-0045 [Gåtfull skrift] Vilket språk visade sig den mykenska skriften Linear B återge när den dechiffrerades 1952? → Grekiska
+* sprd-0046 [Gåtfull skrift] Vilket yrke hade Michael Ventris, som löste gåtan med skriften Linear B? → Arkitekt
+* sprd-0047 [Gåtfull skrift] Vilken svensk diplomat tolkade 1802 alla egennamn i Rosettestenens demotiska text? → Johan David Åkerblad
+* sprd-0048 [Gåtfull skrift] Var användes det förmodade skriftsystemet rongorongo? → Påskön
+* sprd-0049 [Gåtfull skrift] Under vilket århundrade skrevs det gåtfulla Voynichmanuskriptet, på ett okänt språk eller chiffer? → 1400-talet
+* sprd-0086 [Hellas gåvor] Vilka två grekiska ord har bildat namnet Teodor? → Gud och gåva
+* sprd-0087 [Hellas gåvor] Vilka två grekiska ord har bildat namnet Nikolaus? → Seger och folk
+* sprd-0108 [Hellas gåvor] Vad betyder namnet Kristoffer på grekiska? → Kristusbärare
+* sprd-0109 [Hellas gåvor] Vad betydde det grekiska namnet Stefanos, som gett oss Stefan? → Bekransad
+* sprd-0249 [Hellas gåvor] Vilket grekiskt namn betyder ungefär ”männens försvarare”? → Alexander
 spr-0011 [Hemliga språk] Från vilket hemligt språk kommer uttrycket ”lacka ur”? → Månsing
 spr-0073 [Hemliga språk] I vilka böcker blev rövarspråket populärt? → Kalle Blomkvist
 spra-0232 [Hemliga språk] Vilka kringresande handlare använde förr det hemliga språket månsing? → Knallarna
 spra-0234 [Hemliga språk] Vad betyder slangordet tjacka, som kommer från månsing? → Köpa
 spra-0236 [Hemliga språk] Vilket ord har enligt NE:s ordbok via fikonspråket gett svenskan ordet fimp? → Stump
+* sprc-0098 [Hemliga språk] Vilken vokal läggs till efter varje konsonant i rövarspråket, innan konsonanten upprepas? → O
+* sprc-0099 [Hemliga språk] Hur blir ordet sax på rövarspråket? → Sosakoksos
+* sprc-0100 [Hemliga språk] Vad kallas den franska slangen där stavelserna i ett ord kastas om? → Verlan
 spra-0166 [Het gröt] Vad gör den som ”går som katten kring het gröt”? → Undviker att säga vad den menar
+* sprc-0107 [Hopslagna ord] Vad kallas ett ord som bildats av början av ett ord och slutet av ett annat, som flextid? → Teleskopord
+* sprc-0108 [Hopslagna ord] Vad kallas teleskopord vanligen på engelska? → Portmanteau
+* sprc-0109 [Hopslagna ord] Vilka två bestick har slagits ihop i ordet skaffel? → Sked och gaffel
+* sprc-0110 [Hopslagna ord] Vilka två ord har enligt Wikipedia smält samman i ordet tefat? → Tekopp och fat
+* sprc-0111 [Hopslagna ord] Vilka två ord har bildat genrebeteckningen faktion? → Fakta och fiktion
 spra-0256 [Högsommar] Vad kallas rötmånaden också? → Hunddagarna
+* sprd-0106 [I almanackan] Vilken romersk krigsgud har gett namn åt Martin? → Mars
+* sprd-0107 [I almanackan] Vad betyder namnet Paulus, som gett oss Paul, Pål och Paula? → Den lille
+* sprd-0111 [I almanackan] Vilket träd har gett namn åt Olivia? → Olivträdet
+* sprd-0010 [I bokhyllan] I vilken roman talas det förenklade språket nyspråk, på engelska Newspeak? → 1984
+* sprd-0215 [I bokhyllan] Vad betyder namnet Tarzan på det apspråk som Edgar Rice Burroughs hittade på? → Vitt skinn
+* sprd-0216 [I bokhyllan] Vad är Juronjaure i Lappland, som gett Ronja Rövardotter hennes namn? → En sjö
 spr-0129 [I datorn] Vad står www för? → World Wide Web
 spra-0056 [I förtroende] Hur pratar man om man pratar ”mellan skål och vägg”? → I förtroende
 kul-0258 [I kalendern] Vilken veckodag har fått sitt namn efter guden Oden? → Onsdag
@@ -217,6 +384,8 @@ spra-0004 [I överförd mening] Vad är en ”black om foten”? → Ett svårt 
 spra-0021 [I överförd mening] Vad får den som ”får sina fiskar varma”? → Stark kritik
 spra-0030 [I överförd mening] Vad gör den som ”hoppar i galen tunna”? → Gör ett felaktigt val
 spra-0062 [I överförd mening] Vad har man gjort om man har fått något ”om bakfoten”? → Missuppfattat det
+* sprc-0155 [Ihop eller isär] Vad kallas felaktiga särskrivningar på nederländska? → Engelska sjukan
+* sprc-0156 [Ihop eller isär] Vad kallas motsatsen till särskrivning? → Sammanskrivning
 sprb-0195 [Initialer] Vad står F:et i UFO för? → Flying
 sprb-0201 [Initialer] Vad står R:et i början av ordet radar för? → Radio
 sprb-0207 [Initialer] Vad står PIN i PIN-kod för? → Personal identification number
@@ -228,25 +397,53 @@ spra-0254 [Inlånat] Från vilket språk lånade svenskan titeln fröken? → Me
 spra-0015 [Inte bokstavligt] Vad gör den som ”eldar för kråkorna”? → Slösar med värme
 spra-0026 [Inte bokstavligt] Vad har man med någon när man har ”en gås oplockad”? → Något otalt
 spra-0044 [Inte bokstavligt] Vad får den som får ”klä skott”? → Stå till svars för något
+* sprc-0153 [Isländska] I vilket språk räknas bokstäver med akut accent, som ó, som egna bokstäver i alfabetet? → Isländska
 spra-0260 [Jaktord] Vilka djur gav namn åt harskramlan, som drevkarlar förr använde vid jakt? → Harar
 spr-0043 [Japanska ord] Vad betyder ”e” i det japanska ordet emoji? → Bild
 spr-0176 [Japanska ord] Vilken japansk fras är sifferpusslet sudoku en förkortning av? → Siffrorna måste vara ensamma
 mat-0104 [Japanskt] Från vilket språk kommer ordet tempura? → Portugisiska
+* sprd-0068 [Judiska språk] Vilket språk talas traditionellt av sefardiska judar? → Ladino
 spra-0009 [Juletid] Vad betyder det att ”det lackar mot jul”? → Julafton närmar sig
 spra-0074 [Juridiska ord] Vad gör den som ”sitter i orubbat bo”? → Behåller boet utan arvskifte
+* sprc-0187 [Jämförelser] Vad är komparativformen av adjektivet ”bra”? → Bättre
+* sprc-0188 [Jämförelser] Vilka ändelser får de flesta svenska adjektiv i komparativ och superlativ? → -are och -ast
 spra-0150 [Jämförelsevis] Vilken fisk är man pigg som, enligt liknelsen? → Mört
 spra-0159 [Jämförelsevis] Hur fortsätter liknelsen ”Säkert som …”, om något som ofelbart kommer att ske? → Amen i kyrkan
 spra-0163 [Jämförelsevis] Vad är man tjock som, enligt liknelsen? → En julegris
 spra-0040 [Kalla kårar] Vad är ”kalla kårar”? → Rysningar
+* sprd-0147 [Kanadas namn] Vad betyder algonkinordet Odawa, som gett Ottawa dess namn? → Handel
+* sprd-0148 [Kanadas namn] I vilket land ligger staden som gett kapten George Vancouver hans efternamn? → Nederländerna
+* sprd-0239 [Kanadas namn] Vad betyder algonkinordet som gett Québec dess namn? → Avsmalning
 spra-0096 [Kappan] Vad gör den som ”vänder kappan efter vinden”? → Rättar sina åsikter efter andra
+* sprc-0038 [Kasus] Vilket kasus används vid tilltal, som i den gamla psalmformen ”o Jesu mild”? → Vokativ
+* sprc-0039 [Kasus] Vilket kasus betecknar ursprungligen det varifrån något skiljs? → Ablativ
+* sprd-0233 [Keltiska språk] Vilket keltiskt språk, återupplivat efter att ha dött ut, hör hemma i Cornwall? → Korniska
+* sprd-0234 [Keltiska språk] Vilken ögrupp är den skotska gaeliskans starkaste fäste? → Hebriderna
+* sprd-0058 [Kilskriftens gåta] Vilken brittisk officer var först med att översätta fornpersisk kilskrift, med hjälp av Behistuninskriften? → Henry Rawlinson
 sprb-0227 [Kinesiska] Vilket kinesiskt språk talas främst i södra Kina och i Hongkong? → Kantonesiska
+* sprd-0057 [Kinesiska tecken] Vilka två områden har behållit de traditionella kinesiska tecknen trots att de inlemmats i Folkrepubliken Kina? → Hongkong och Macao
 spra-0091 [Klaveret] Vad gör den som ”trampar i klaveret”? → Begår ett klumpigt misstag
 spra-0112 [Klubban] Vad händer med något som ”går under klubban”? → Det säljs på auktion
+* sprc-0023 [Kluriga verb] Vad kallas verb som andas och hoppas, som ser passiva ut men har aktiv betydelse? → Deponensverb
+* sprc-0027 [Kluriga verb] Vilken gammal stark preteritumform av simma har ersatts av ”simmade”? → Sam
+* sprc-0028 [Kluriga verb] Vad kallas de starka verbens böjningsmönster i traditionell svensk grammatik? → Fjärde konjugationen
+* sprc-0029 [Kluriga verb] Vad kallas hjälpverb som vilja och kunna, som uttrycker avsikt eller möjlighet? → Modala hjälpverb
+* sprc-0030 [Kluriga verb] Var ligger betoningen i ett partikelverb som ”ge upp”? → På partikeln
 spra-0082 [Knapra tider] Vad gör den som ”suger på ramarna”? → Har det knappt
+* sprc-0101 [Kodspråk] Vilken ändelse läggs till i engelska barns kodspråk Pig Latin, efter att första konsonanterna flyttats sist? → -ay
 spra-0111 [Konkurs] Vad har ett företag gjort om det har ”slagit vantarna i bordet”? → Gått i konkurs
 spr-0078 [Konstgjorda språk] Vem skapade planspråket esperanto? → L.L. Zamenhof
 sprb-0022 [Konstgjorda språk] Vem konstruerade det klingonska språket för filmen Star Trek III? → Marc Okrand
 sprb-0223 [Konstgjorda språk] Vad betyder pseudonymen Doktoro Esperanto, som gett språket esperanto dess namn? → En doktor som hoppas
+* sprc-0114 [Konstiga meningar] Vilket ord förekommer åtta gånger i rad i en känd, grammatiskt korrekt engelsk mening? → Buffalo
+* sprc-0115 [Konstiga meningar] Vilken språkforskare konstruerade den meningslösa men grammatiska satsen ”colorless green ideas sleep furiously”? → Noam Chomsky
+* sprd-0121 [Kort och gott] Vilket kvinnonamn är Greta, Rita och Margot alla former av? → Margareta
+* sprd-0122 [Kort och gott] Vilket längre namn är Lars en kortform av? → Laurentius
+* sprd-0123 [Kort och gott] Vilket namn är Bengt en svensk förkortning av? → Benedictus
+* sprd-0124 [Kort och gott] Vilket helgonnamn är Nils en nordisk kortform av? → Nikolaus
+* sprc-0124 [Korta ord] Vilken bokstav är också ett svenskt ord för ett mindre vattendrag? → Å
+* sprc-0125 [Korta ord] Vilken gammal preposition lever kvar i uttryck som ”å ena sidan” och ”å mina vägnar”? → Å
+* sprc-0227 [Korta ord] I vilken dansk tidning skapades förkortningen ”bil” för automobil år 1902? → Politiken
 sprb-0127 [Kortformer] Vad står förkortningen e.g. för på latin? → Exempli gratia
 sprb-0199 [Kortformer] Vad står U:et i fotbollsförbundet Uefa för? → Union
 sprb-0205 [Kortformer] Vad står D:et i LED, engelskans namn på lysdioden, för? → Diode
@@ -257,6 +454,14 @@ sprb-0109 [Kända citat] Var stod enligt traditionen sentensen ”Känn dig sjä
 sprb-0113 [Kända citat] Vilken filosof förknippas med uppmaningen sapere aude – ”våga veta”? → Immanuel Kant
 sprb-0115 [Kända citat] Vilken romersk fältherre sa enligt traditionen ”att segla är nödvändigt, att leva är inte nödvändigt”? → Pompejus
 sprb-0120 [Kända citat] Vilket folk fruktar man ”även när de kommer med gåvor”, enligt Vergilius? → Grekerna
+* sprd-0024 [Kända ordböcker] Vem gav 1755 ut A Dictionary of the English Language, Englands främsta ordbok i över ett sekel? → Samuel Johnson
+* sprd-0025 [Kända ordböcker] Vems ordbok från 1828 kom att standardisera amerikansk engelska? → Noah Webster
+* sprd-0026 [Kända ordböcker] Vad skiljer Oxford English Dictionarys stavning från den vanligaste brittiska? → Suffixet -ize i stället för -ise
+* sprd-0027 [Kända ordböcker] Vilket yrke hade William C. Minor, en av de största bidragsgivarna till Oxford English Dictionary? → Militärläkare
+* sprd-0028 [Kända ordböcker] Vilket språk handlar ordboken Duden om? → Tyska
+* sprd-0032 [Kända ordböcker] Vilket år blev Svenska Akademiens ordbok, SAOB, färdig, sedan första häftet kommit 1893? → 2023
+* sprd-0033 [Kända ordböcker] Vilket år kom Svenska Akademiens grammatik ut, fast den planerats redan när akademien grundades 1786? → 1999
+* sprd-0034 [Kända ordböcker] Till hur många fastställde den kinesiska Kangxi-ordboken antalet radikaler, teckendelarna som tecknen sorteras efter? → 214
 spra-0012 [Kärnfullt] Vad betyder det att ”dra något i långbänk”? → Att förhala något
 spra-0027 [Kärnfullt] Vad gör den som har ”tummen i ögat” på någon? → Övervakar personen noga
 spra-0059 [Kärnfullt] Vad har den som har ”många strängar på sin lyra”? → Många talanger
@@ -273,6 +478,9 @@ sprb-0099 [Latin för alla] Vad betyder post mortem? → Efter döden
 sprb-0107 [Latin för alla] Vilket latinskt uttryck betyder en ej önskad eller icke välkommen person? → Persona non grata
 sprb-0123 [Latin för alla] Vad betyder casus belli? → Krigsorsak
 sprb-0263 [Latin för alla] Vad är en lapsus linguae? → En felsägning
+* sprc-0050 [Latin i retoriken] Vad betyder latinets pars pro toto, ett vanligt slags synekdoke? → Delen i stället för det hela
+* sprd-0149 [Latinamerikas namn] Efter vilka fick Perus huvudstad Lima namnet Kungarnas stad? → De tre vise männen
+* sprc-0200 [Latinets grammatik] Hur många kasus har latinet? → Sex
 sprb-0093 [Latinlektionen] Vad betyder quid pro quo? → Något för något
 sprb-0100 [Latinlektionen] Vad betyder ad infinitum? → I det oändliga
 sprb-0108 [Latinlektionen] Vilket latinskt uttryck betyder ”oförändrat förhållande eller sakläge”? → Status quo
@@ -287,6 +495,8 @@ sprb-0096 [Latinska citat] Vad betyder ad hoc ordagrant? → För detta
 sprb-0103 [Latinska citat] Vad betyder sic transit gloria mundi? → Så förgår all världens härlighet
 sprb-0117 [Latinska citat] Vad betyder panem et circenses? → Bröd och skådespel
 sprb-0260 [Latinska citat] Vad betyder pro forma? → För formens skull
+* sprc-0102 [Lekspråk] Vad blir ordet knasig på allspråket, i den vanligaste varianten? → Asigknall
+* sprc-0103 [Lekspråk] Vilka sjöng ”Bi, bi, viti limm” på i-språket på 1970-talet? → Trazan och Banarne
 spra-0233 [Lekspråk och slang] Vad betydde viting på månsing? → En tioöring
 spra-0235 [Lekspråk och slang] Hur blir ordet kaffe på fikonspråket? → Fiffe kakon
 spra-0149 [Lika som bär] Vad är man lugn som, enligt den vardagliga liknelsen? → En filbunke
@@ -296,12 +506,14 @@ spra-0147 [Liknelser] Vad är man fattig som, enligt liknelsen? → En kyrkrått
 spra-0155 [Liknelser] Vilken yrkesgrupp nämns när man svär eller ljuger väldigt mycket i den gamla liknelsen? → Borstbindare
 spra-0160 [Liknelser] Vilket djur står mellan två hötappar i liknelsen om den som inte kan välja? → Åsna
 spra-0164 [Liknelser] Vad är man frisk som, enligt liknelsen? → En nötkärna
+* sprc-0178 [Ljudlära] Vad kallas ett vokalljud som glider mellan två klangfärger i samma stavelse, som i paus? → Diftong
 spra-0086 [Lova och svära] Vad gör den som ”tar gift på” något? → Försäkrar att det är sant
 sprb-0091 [Lärda uttryck] Vart når man genom svårigheter, enligt talesättet per aspera ad astra? → Till stjärnorna
 sprb-0098 [Lärda uttryck] Vad betyder terra incognita? → Okänt land
 sprb-0106 [Lärda uttryck] Vad betyder fiat lux, från bibelns skapelseberättelse? → Varde ljus
 sprb-0121 [Lärda uttryck] Vad betyder memento mori? → Kom ihåg att du är dödlig
 sprb-0262 [Lärda uttryck] Vad betyder primus inter pares? → Den främste bland likar
+* sprc-0081 [Läs baklänges] Vilket motto är en palindrom på ordnivå? → En för alla, alla för en
 spra-0075 [Lätt som en plätt] Vad gör den som ”skakar något ur ärmen”? → Gör det med lätthet
 spra-0114 [Låda] Vad gör den som ”håller låda”? → Pratar länge och oavbrutet
 spra-0010 [Lånade uttryck] Uttrycket ”dra alla över en kam” bygger på en felöversättning – ur vilket språk? → Tyskan
@@ -319,10 +531,17 @@ sprb-0235 [Lånord] Från vilket språk kommer ordet anorak? → Inuktitut
 sprb-0236 [Lånord] Från vilket språk kommer ordet tabu? → Tonganska
 sprb-0237 [Lånord] Från vilket språkområde kommer ordet tatuering? → Polynesien
 sprb-0238 [Lånord] Vad betyder apartheid ordagrant? → Åtskildhet
+* sprc-0215 [Låter som] Vilken svensk hiphopgrupp har ett namn som uttalas som ”just det”? → Just D
+* sprc-0216 [Låter som] Vilken engelsk fras bygger namnet på chattprogrammet ICQ på? → I seek you
+* sprc-0228 [Låter som] Vilken engelsk avskedsfras står förkortningen CU för i sms och chatt? → See you
 spra-0070 [Matsäcken] Vad gör den som ”rättar munnen efter matsäcken”? → Anpassar sig efter sina resurser
 spra-0005 [Med andra ord] Vad gör den som plötsligt ”byter fot”? → Ändrar åsikt
 spra-0025 [Med andra ord] Vad gör den som ”gör en höna av en fjäder”? → Blåser upp något obetydligt
 spra-0038 [Med andra ord] Vad är man inte om man ”inte är född i farstun”? → Bortkommen
+* sprc-0154 [Med andra ord] Vad kallas mellanslaget också i IT-kretsar, ett ord som är belagt sedan år 2000? → Blanksteg
+* sprc-0208 [Med andra ord] Vad kallas medurs också på svenska? → Högervarv
+* sprc-0210 [Med andra ord] Vilket ord var det vanligaste för pojke innan svenskan lånade ordet pojke från finskan? → Gosse
+* sprc-0211 [Med andra ord] Vilket av dessa ord är en synonym till flicka? → Tös
 spr-0086 [Minoritetsspråk] Vad betyder namnet på minoritetsspråket meänkieli? → Vårt språk
 sprb-0006 [Modersmål] Vilka två levande språk utgör de baltiska språken? → Lettiska och litauiska
 sprb-0013 [Modersmål] Vilket språk är hinduismens främsta liturgiska språk? → Sanskrit
@@ -333,35 +552,83 @@ spra-0069 [Moraliskt] Vad har den som har ”råg i ryggen”? → Moralisk styr
 spr-0094 [Morse] Hur låter nödsignalen SOS i morse? → Tre korta, tre långa, tre korta
 sprb-0063 [Morse] Vad var Samuel Morse, som gett namn åt morsealfabetet, egentligen till yrket? → Konstnär
 sprb-0064 [Morse] Vilken bokstav inleder frekvenslistan för engelska och fick därför en av morsealfabetets kortaste koder? → E
+* sprc-0064 [Motsatser] Vad kallas ord med motsatt betydelse, som varm och kall? → Antonymer
+* sprc-0065 [Motsatser] Vad kallas ett ord som kan betyda sin egen motsats, som damma – både sprida och torka bort damm? → Autoantonym
+* sprc-0066 [Motsatser] Vilket svenskt verb kan betyda både gråta och skratta? → Grina
+* sprc-0205 [Motsatser] Vad kallas motsatsen till en utopi, alltså en mörk samhällsvision? → Dystopi
+* sprc-0206 [Motsatser] Vad är motsatsen till konkav, alltså utåtbuktande? → Konvex
+* sprc-0207 [Motsatser] Vilken livssyn beskrivs på Wikipedia som motsatsen till optimism? → Pessimism
+* sprc-0054 [Motsägelser] Vad kallas ett uttryck av två led som motsäger varandra, som ”talande tystnad”? → Oxymoron
 spra-0045 [Mytiskt uttryck] Vad gör den som ”knyter Hymens band”? → Gifter sig
 spra-0201 [Möbelord] Vad är en pigtittare? → En liten lådspegel
+* sprd-0075 [Namn från grekiskan] Vilket kvinnonamn kommer från grekiskans ord för fred? → Irene
+* sprd-0076 [Namn från grekiskan] Vad betyder det grekiska namn som gett oss Peter och Petrus? → Klippa
+* sprd-0077 [Namn från grekiskan] Vilket djur ingår i betydelsen av det grekiska namnet Filip? → Häst
+* sprd-0080 [Namn från grekiskan] Vad betyder det grekiska ord som namnet Sofia kommer från? → Vishet
+* sprd-0081 [Namn från latinet] Vad betyder det latinska ord som gett oss namnet Stella? → Stjärna
+* sprd-0082 [Namn från latinet] Vad betyder det latinska namnet Viktor? → Segrare
+* sprd-0084 [Namn från latinet] Vilken titel är namnet Regina ordet för på latin? → Drottning
+* sprd-0101 [Namn från latinet] Vad betyder namnet Aurora på latin? → Morgonrodnad
+* sprd-0112 [Namn och högtider] Vilken högtid syftar det latinska uttrycket bakom namnet Natalia på? → Julen
+* sprd-0078 [Namn och yrken] Vilket yrke syftar namnet Georg på i grekiskan? → Bonde
 spra-0208 [Namn på kartan] Vad betydde -löv i skånska ortnamn som Eslöv och Arlöv ursprungligen? → Arvedel
 spra-0210 [Namn på kartan] Vilket gammalt verb ligger bakom ortnamnslederna -ryd och -röd? → Röja
 spra-0214 [Namn på kartan] Vad betyder namnet Alvastra sannolikt? → Ål-fiskeplats
+* sprd-0134 [Namn på modet] Vilken kortform av namn på -lind, som Belinda och Rosalinda, blev ett eget kvinnonamn? → Linda
 spr-0032 [Namn på märken] Vilken kung har gett namn åt den trådlösa tekniken Bluetooth? → Harald Blåtand
 spr-0034 [Namn på märken] Vilket efternamn översattes till latin och blev bilmärket Audi? → Horch
 spr-0036 [Namn på märken] Vad står godisnamnet Haribo för? → Hans Riegel Bonn
 spr-0134 [Namn på märken] Vad står E och A för i Ikea? → Elmtaryd och Agunnaryd
-nat-0057 [Naturfenomen] Från vilket språk kommer ordet gejser? → Isländska
+* sprd-0114 [Namn på nordiska] Vilket vapen syftar det fornnordiska mansnamnet Orvar på? → Pil
+* sprd-0115 [Namn på nordiska] Vilket trädslag syftar det fornnordiska namnet Embla troligen på? → Alm
+* sprd-0116 [Namn på nordiska] Vilket finskt kvinnonamn skapade Elias Lönnrot, Kalevalas författare? → Aino
+* sprd-0214 [Namn på nordiska] Vad betydde det fornnordiska ordet som gett oss namnet Sven? → Ung man
+* sprd-0129 [Namn på resa] Vilket namn motsvarar det spanska Pablo? → Paul
+* sprd-0130 [Namn på resa] Vilket namn är italienskans Giovanni en form av? → Johannes
+* sprd-0131 [Namn på resa] Vilket namn motsvaras av Miguel på spanska och Mikko på finska? → Mikael
+* sprd-0212 [Namn på resande fot] Vad betyder mansnamnet Pierre som vanligt ord på franska? → Sten
+* sprd-0213 [Namn på resande fot] Vilket svenskt mansnamn motsvarar det franska Jean? → Johan
+* sprd-0198 [Namnkunskap] Vad kallas ett tillnamn som är bildat av faderns förnamn? → Patronymikon
+* sprd-0199 [Namnkunskap] Vilket namn sorteras islänningar efter i alfabetiska register? → Förnamnet
+* sprd-0200 [Namnkunskap] Vad står mellan förnamnet och efternamnet i en ryss fullständiga namn? → Ett fadersnamn
+* sprd-0201 [Namnkunskap] Hur många namn hade romerska män från den högre klassen alltid? → Tre
 nat-0092 [Naturkrafter] Vad betyder det japanska ordet tsunami? → Hamnvåg
+* sprd-0176 [Nere på södra halvklotet] Vad betyder det grekiska ord som gett Antarktis dess namn? → Motsatsen till Arktis
+* sprd-0177 [Nere på södra halvklotet] Vilken post hade lord Sydney, som fick ge namn åt Australiens storstad? → Inrikesminister
+* sprd-0242 [Nere på södra halvklotet] Vilken titel hade Adelaide, som den australiska staden är uppkallad efter? → Drottning
 spra-0168 [Noaord] Vad betyder ordet björn ursprungligen? → Den bruna
 spra-0170 [Noaord] Vad är Jorum ett folkligt noaord för? → Döden
-spra-0173 [Noaord] Vad betyder namnet Hin håle, ett noaord för Satan, ungefär? → Den där hårde
+spra-0173 [Noaord] Vad betyder namnet Hin håle ungefär? → Den där hårde
 spra-0041 [Noll och intet] Vad får den som ”kammar noll”? → Ingenting
+* sprd-0179 [Nordens namn] Vad betyder ordet aros, som ingick i Uppsalas och Västerås gamla namn? → Åmynning
+* sprd-0180 [Nordens namn] Vilket träd ingår i betydelsen av det finska namnet Haparanda? → Asp
+* sprd-0181 [Nordens namn] Vilken fågel har gett Kiruna dess namn, via finskan och samiskan? → Fjällripan
+* sprd-0182 [Nordens namn] Vad betyder förleden vi i ortnamnet Visby? → Helig plats
+* sprd-0183 [Nordens namn] Vilken svensk stad har fått sitt namn efter en bro vid en grusbank? → Örebro
 sprb-0239 [Nordiska ord] Från vilket språk kommer ordet fjord ytterst? → Fornnordiska
 sprb-0240 [Nordiska ord] Vad betyder fornnordiskans berserkr, som gett ordet bärsärk? → Björnskjorta
 sprb-0042 [Nordiska språk] Vilket språk har skriven färöiska många likheter med? → Isländska
+* sprd-0035 [Norska] Vilken språkforskare skapade landsmålet, det skriftspråk som i dag kallas nynorska? → Ivar Aasen
+* sprd-0247 [Norska] Hur många officiella skriftvarianter har norskan? → Två
 spra-0081 [Notan] Vad gör den som ”står för fiolerna”? → Betalar kostnaderna
 spr-0062 [Nya ord] Vilket år togs pronomenet hen med i Svenska Akademiens ordlista? → 2015
 spra-0202 [Nya ord] I vilket radioprogram myntades ordet hemester? → Spanarna
 spra-0203 [Nya ord] Vilket ord ströks ur Språkrådets nyordslista 2013 efter påtryckningar från Google? → Ogooglebar
 spra-0204 [Nya ord] Vad hette Karl XII:s hund, som gett namn åt nyordet pompekunskap? → Pompe
+* sprc-0052 [Nya ord] Vad kallas ett ord som ”akustisk gitarr”, skapat i efterhand för att skilja det gamla från något nytt? → Retronym
+* sprc-0053 [Nya ord] Sedan vilket år finns ordet ”nyord” belagt i svensk skrift? → 1914
+* sprc-0234 [Nya ord] Vad kallas den vanligaste formen av ordbildning i svenskan, som när hand och väska blir handväska? → Sammansättning
 spra-0083 [Oenighet] Vad gör den som ”sår split”? → Skapar oenighet
 sprb-0222 [Officiella språk] Vilket av dessa är ett av FN:s officiella språk? → Ryska
 sprb-0225 [Officiella språk] Vilka två officiella språk har Kanada? → Engelska och franska
 sprb-0247 [Officiella språk] I vilket land talas flamländska? → Belgien
 sprb-0249 [Officiella språk] Vilket är det officiella språket i Iran? → Persiska
 spra-0093 [Ogjort väder] Vad gör den som är ”ute i ogjort väder”? → Gör något utan anledning
+* sprc-0087 [Omkastade bokstäver] Vilket ord frågar Google skämtsamt om man menade, när man söker på ”anagram”? → Magarna
+* sprc-0088 [Omkastade bokstäver] Vilken rockstjärna gömde ett anagram av sitt namn, ”Mr. Mojo Risin’”, i låten L.A. Woman? → Jim Morrison
+* sprc-0089 [Omkastade bokstäver] Vilken svensk komiker blir ”Fin tysk herrchef” som anagram? → Henrik Schyffert
+* sprc-0247 [Omkastade bokstäver] Vilken japansk stad har ett namn som är ett anagram av Tokyo? → Kyoto
+* sprc-0045 [Onödiga ord] Vad kallas ord som kan strykas utan att innebörden ändras, som i ”känd sedan tidigare”? → Pleonasm
 spra-0255 [Ord om ord] Vad kallas ord som har funnits i språket sedan urminnes tider, till skillnad från lånord? → Arvord
 spr-0026 [Ord på resa] Från vilket språk har engelskan lånat ordet smörgåsbord? → Svenska
 spr-0028 [Ord på resa] I vilket land myntades ordet moped? → Sverige
@@ -382,6 +649,13 @@ sprb-0132 [Ordens ursprung] Vad syftar grekiskans galaxias, som gett oss ordet g
 sprb-0134 [Ordens ursprung] Vilka två grekiska ord bildar ordet helikopter? → Spiral och vinge
 sprb-0189 [Ordens ursprung] Vilken fransk soldat från Napoleonkrigen har gett namn åt ordet chauvinism? → Nicolas Chauvin
 sprb-0194 [Ordens ursprung] I vilken stad har ordet getto sitt ursprung? → Venedig
+* sprc-0005 [Ordens ursprung] Vad betyder latinets pro nomen, som gett ordklassen pronomen dess namn? → I stället för namn
+* sprc-0025 [Ordens ursprung] Vad betyder latinets particeps, som gett namn åt grammatikens particip? → Deltagande
+* sprc-0033 [Ordens ursprung] Vad betyder latinets uter, som gett namn åt genuset utrum? → Endera av två
+* sprc-0040 [Ordens ursprung] Vad betyder latinets casus, som gett grammatiken ordet kasus? → Fall
+* sprc-0225 [Ordens ursprung] Vad betyder latinets infinitus, som gett namn åt verbformen infinitiv? → Oändlig
+* sprc-0060 [Ordens väg] Vad kallas det när ett lånord omformas efter kända ord, som när hangmat blev hängmatta? → Folketymologi
+* sprc-0061 [Ordens väg] Vad betyder tyskans Fuchsschwanz, som blev namnet på sågen fogsvans? → Rävsvans
 spr-0057 [Ordets rötter] Hur många dagar syftade ordet karantän ursprungligen på? → 40
 spr-0064 [Ordets rötter] Vad betyder det lågtyska ord som gett oss ordet apelsin? → Kinaäpple
 spr-0067 [Ordets rötter] Vad betyder ordet paraply ordagrant på franska? → Mot regn
@@ -395,10 +669,20 @@ spra-0033 [Ordets ursprung] Vad är ”häcken” i uttrycket ”ha häcken full
 spra-0054 [Ordets ursprung] Vad avser ”stick” i uttrycket ”lämna någon i sticket”? → Stickvapen
 spra-0184 [Ordets ursprung] Efter vilken biblisk gestalt är ordet lasarett bildat? → Lasaros
 spra-0189 [Ordets ursprung] Vilket latinskt ord, med betydelsen vetemjöl, har gett namn åt semlan? → Simila
+* sprc-0014 [Ordföljd] Vilket germanskt språk är inte ett V2-språk, där verbet ska stå på andra plats i satsen? → Engelska
+* sprc-0002 [Ordklasser] Vilken ordklass skilde antikens greker och romare inte från substantiven, eftersom de böjdes likadant? → Adjektiv
+* sprc-0004 [Ordklasser] Vilken ordklass räknas som sluten, alltså en som sällan får nya medlemmar? → Pronomen
+* sprc-0006 [Ordklasser] Vad kallas ordet att i uttrycket ”att springa”? → Infinitivmärke
+* sprc-0183 [Ordklasser] Vilken ordklass hör ord som ”på”, ”till” och ”från” till? → Prepositioner
+* sprc-0224 [Ordklasser] Vilken ordklass hör ”och”, ”men” och ”eller” till? → Konjunktioner
+* sprc-0076 [Ordkonstnärer] Vilken svensk humorist blev känd för ordlekar som ”Utan tvivel är man inte riktigt klok”? → Tage Danielsson
 spr-0180 [Ordkunskap] Vad kallas ett ord som har samma eller snarlik betydelse som ett annat ord? → Synonym
 spr-0188 [Ordkunskap] Vad kallas ord som uttalas likadant men betyder helt olika saker? → Homonymer
 spr-0100 [Ordlekar] Vad kallas ett ord som bildats genom att man kastat om bokstäverna i ett annat ord? → Anagram
 spr-0101 [Ordlekar] Vad kallas ett ord som är likadant när man läser det baklänges, som kajak? → Palindrom
+* sprc-0067 [Ordlekar] Vilket ord upprepas tre gånger i den svenska frågan om huruvida djuret föder lamm? → Får
+* sprc-0086 [Ordlekar i DNA] I vilken kromosom finns åtta långa palindromer som är nästan likadana framlänges och baklänges? → Y-kromosomen
+* sprc-0068 [Ordlära] Vad kallas ord som stavas likadant men kan uttalas olika? → Homografer
 spr-0018 [Ordspråk] Hur fortsätter ordspråket ”Den som gräver en grop åt andra …”? → faller ofta själv däri
 spr-0020 [Ordspråk] Var dansar råttorna när katten är borta, enligt ordspråket? → På bordet
 spr-0023 [Ordspråk] Hur slutar ordspråket ”Tala är silver …”? → tiga är guld
@@ -421,8 +705,12 @@ sprb-0230 [Ortnamn] Vad betyder namnet Montenegro? → Svarta berget
 sprb-0231 [Ortnamn] Vad betyder spanskans La Florida, namnet som Juan Ponce de León gav området? → Blommigt land
 sprb-0232 [Ortnamn] Efter vad har Sierra Leone fått sitt namn? → Lejonbergen
 dju-0080 [Ortnamn i Norden] Vilket djur har enligt Färingasagan gett Färöarna deras namn? → Får
+* sprc-0079 [Palindromer] Vilken grekisk satiriker anges ofta som upphovet till palindromen? → Sotades
+* sprc-0085 [Palindromer] Vilket språk talar man bra, enligt den kända svenska palindromen ”Ni talar bra …”? → Latin
+* sprc-0140 [Parenteser] Vad kallas klammerparenteser, { }, i vardagligt tal? → Måsvingar
 spra-0071 [Pengar på fickan] Varför sägs det minsta beloppet vara ”ett rött öre”? → De minsta mynten var av koppar
 spra-0079 [Pengar på fickan] Vad har den som är ”stadd vid kassa”? → Gott om kontanter
+* sprd-0079 [Persiska rötter] Vad betyder det persiska ord som ligger bakom namnet Margareta? → Pärla
 spra-0073 [Psalmdiktare] Vilken psalmdiktare skrev raden som gett uttrycket ”sent ska syndarna vakna”? → Frans Michael Franzén
 spr-0093 [Punktskrift] Av hur många punkter består en cell i punktskrift? → Sex
 spra-0151 [På dialekt] Vilken fågel är en alika, som i ”full som en alika”? → Kaja
@@ -431,10 +719,10 @@ spra-0229 [På dialekt] Vad kallas lokala traditionella dialekter i vardagligt t
 spra-0231 [På dialekt] Vad är en kont? → En korg som bärs som ryggsäck
 spr-0158 [På engelska] Vilken skämtsam felstavning anses ordet OK enligt de flesta uppslagsverk komma från? → Oll korrect
 spr-0161 [På engelska] Vad heter nyckelpiga på amerikansk engelska? → Ladybug
+* sprd-0012 [På engelska] Hur många grundord har förenklingen Basic English, som C.K. Ogden utarbetade på 1920-talet? → 850
 spra-0215 [På finlandssvenska] Vad kallas en kanelbulle på finlandssvenska? → Örfil
 spra-0218 [På finlandssvenska] Vad säger man på finlandssvenska i stället för syssling? → Småkusin
 spra-0221 [På finlandssvenska] Vad kallar finlandssvenskar de svenskar som bor i Sverige? → Rikssvenskar
-spr-0087 [På finska] Vad heter Åbo på finska? → Turku
 spr-0104 [På finska] Hur många kasus har finskan? → 15
 spr-0167 [På finska] Vad heter Sverige på finska? → Ruotsi
 spr-0186 [På finska] Vad betecknar det finländska begreppet sisu? → Seg uthållighet och kampvilja
@@ -455,6 +743,7 @@ spra-0226 [På göteborgska] Vilket genus har ordet apelsin i äldre göteborgsk
 spr-0038 [På hawaiiska] Vad betyder det hawaiiska ordet wiki? → Snabb
 spr-0039 [På hawaiiska] Vad betyder instrumentnamnet ukulele ungefär på hawaiiska? → Hoppande loppa
 sprb-0162 [På hebreiska] Vad betyder det hebreiska ordet shalom? → Fred
+* sprd-0070 [På isländska] Vad betyder det isländska ordet för teater, leikhús, ordagrant? → Spelhus
 spr-0052 [På italienska] Vad betyder al dente ordagrant? → Till tanden
 spr-0053 [På italienska] Vad betyder a cappella ordagrant? → I kapellets stil
 spr-0054 [På italienska] Vad betyder den venetianska fras som hälsningen ciao kommer från? → (Jag är) din slav
@@ -473,6 +762,8 @@ sprb-0158 [På japanska] Vad kallas japanska tecknade serier? → Manga
 sprb-0250 [På japanska] Vad kallas japanska skrivet med latinska bokstäver? → Romaji
 sprb-0159 [På kinesiska] Vad betyder feng shui bokstavligen? → Vind och vatten
 sprb-0160 [På kinesiska] Vad betyder kinesiskans kung fu ungefär? → Skicklighet genom hårt arbete
+* sprd-0073 [På kinesiska] Vad betyder putonghua, det kinesiska namnet på standardkinesiska? → Gemensamt tal
+* sprd-0074 [På kinesiska] Kring vilken stad talas den mandarindialekt som standardkinesiskan bygger på? → Peking
 spr-0106 [På latin] Vad betyder carpe diem? → Fånga dagen
 spr-0108 [På latin] Vad betyder de olympiska spelens paroll Citius, altius, fortius? → Snabbare, högre, starkare
 spr-0110 [På latin] Vad betyder Q.E.D. i slutet av ett matematiskt bevis? → Vilket skulle bevisas
@@ -484,6 +775,7 @@ sprb-0095 [På latin] Vad betyder alma mater, som används om det lärosäte man
 sprb-0102 [På latin] Vad betyder quo vadis? → Vart går du?
 sprb-0116 [På latin] Vad gör tiden enligt latinets tempus fugit? → Flyr
 sprb-0259 [På latin] Vad betyder per capita? → Per huvud
+* sprd-0036 [På nätet] Vilken sorts uttryck samlar webbuppslagsverket Urban Dictionary? → Slanguttryck
 spr-0146 [På portugisiska] Vad betyder stadsnamnet Rio de Janeiro? → Januarifloden
 spra-0011 [På ren svenska] Vad vill man när man säger åt någon att dra ”dit pepparn växer”? → Att personen ska försvinna
 spra-0024 [På ren svenska] Vad gör den som ”går över ån efter vatten”? → Krånglar till något i onödan
@@ -514,16 +806,35 @@ spr-0149 [På tyska] Vem myntade det tyska ordet Kindergarten? → Friedrich Fr�
 spr-0151 [På tyska] Vad menas med det tyska ordet Schadenfreude? → Glädje över andras motgångar
 spr-0163 [På tyska] Vad heter fjäril på tyska? → Schmetterling
 spra-0257 [På vägen] Vad är en färist? → Ett galler i vägen som stoppar betesdjur
+* sprd-0001 [Påhittade språk] Vad står de fem uddarna i esperantorörelsens gröna stjärna för? → Fem världsdelar
+* sprd-0002 [Påhittade språk] I vilken fransk stad hölls esperantos första världskongress år 1905? → Boulogne-sur-Mer
+* sprd-0003 [Påhittade språk] Vad betyder namnet på det konstgjorda språket volapük? → Världsspråket
+* sprd-0004 [Påhittade språk] Vilket konstgjort språk är en reformerad variant av esperanto, framlagd 1908? → Ido
+* sprd-0011 [Påhittade språk] Hur många ord hade det minimalistiska konstruerade språket toki pona ursprungligen? → 120
 spra-0118 [Påsarna] Vad föreslår den som vill ”slå sina påsar ihop”? → Att börja samarbeta
+* sprc-0166 [R-ljud] Vad avgör götaregeln i bland annat västgötsk dialekt? → Hur r uttalas
+* sprc-0167 [R-ljud] Hur kan ordet räv låta i delar av Östergötland och nordöstra Småland? → Oäv
+* sprc-0168 [R-ljud] Vad kallas det skorrande r-ljud som görs med bakre delen av tungan? → Tungrots-r
 spra-0064 [Rakt på sak] Vad betyder ”pang på rödbetan”? → Rakt på sak
 spra-0262 [Relationsord] Vad kallas en partner i ett parförhållande som man inte bor ihop med? → Särbo
 spra-0198 [Retorik] Vad är ett västgötaklimax? → En stegring som slutar i ett antiklimax
+* sprd-0136 [Riddarnamn] Vilken drottning ur Arthursagan har gett oss namnet Jennifer? → Guinevere
+* sprc-0051 [Rim och ramsor] Vad kallas det när flera ord i följd börjar med samma ljud, som i ”en grön grangren”? → Allitteration
+* sprc-0229 [Rim och ramsor] Vad gör bagare Bengtsson bakom berget, enligt den svenska ramsan? → Bakar bara brända bullar
+* sprc-0230 [Rim och ramsor] Vad kallas rim där orden slutar med samma ljud, som sol och stol? → Slutrim
+* sprd-0221 [Romanska språk] Vilken italiensk regions dialekter bygger dagens standarditalienska till stor del på? → Toscana
+* sprd-0230 [Romanska språk] Vad kallas det folkliga talspråk som de romanska språken utvecklades ur? → Vulgärlatin
+* sprd-0231 [Romanska språk] Vilken stad har de romanska språken fått sitt namn efter? → Rom
 sprb-0090 [Romarnas språk] Vad finns i vinet enligt det latinska talesättet in vino veritas? → Sanningen
 sprb-0097 [Romarnas språk] Vilket latinskt uttryck är motsatsen till de facto, ”i praktiken”? → De jure
 sprb-0105 [Romarnas språk] Vad varnade inskriptionen cave canem för vid ingången till romerska hus? → Hunden
 sprb-0119 [Romarnas språk] Vilken politisk grundsats heter divide et impera på latin? → Söndra och härska
 sprb-0261 [Romarnas språk] Vad betyder hic et nunc? → Här och nu
 spra-0051 [Romerska rötter] Vilken romersk historieskrivare ligger bakom uttrycket ”lysa med sin frånvaro”? → Tacitus
+* sprd-0102 [Romerska rötter] Vad betyder den latinska ordstammen bakom namnet Felix? → Lycklig
+* sprd-0103 [Romerska rötter] Vad betydde det latinska namnet Franciskus ursprungligen? → Fransmannen
+* sprd-0104 [Romerska rötter] Vilket namn är bildat av latinets ord för skog och betyder ungefär skogsman? → Sylvester
+* sprd-0105 [Romerska rötter] Vilket namn kommer från latinets máximus, den störste? → Maximilian
 spra-0116 [Rova] Vad gör den som ”sätter en rova”? → Ramlar plötsligt och tungt
 spra-0068 [Rubbet] Vad betyder ”rubb och stubb”? → Allt
 spr-0185 [Runor] Hur många tecken har den yngre futharken, vikingatidens runrad? → 16
@@ -533,20 +844,43 @@ sprb-0012 [Runt jorden] Vilket språk var sannolikt Jesus modersmål? → Aramei
 sprb-0019 [Runt jorden] Vilket språk är det officiella språket i Pakistan, vid sidan av engelska? → Urdu
 sprb-0030 [Runt jorden] På vilket språk är jiddisch i grunden baserat? → Tyska
 sprb-0043 [Runt jorden] Vilket språk är det officiella språket i Etiopien och är, efter arabiska, det mest utbredda semitiska språket? → Amhariska
+* sprd-0085 [Ryska namn] Vad betyder Nadezjda, det ryska namn som Nadja är en förkortad form av? → Hopp
+* sprd-0132 [Ryska namn] Vilket kvinnonamn betyder egentligen ljus på ryska? → Svetlana
 sprb-0170 [Ryska ord] Vilket ryskt flicknamn har gett namn åt matrjosjkadockorna? → Matrjona
 sprb-0172 [Ryska ord] Vad betyder det ryska ordet kreml? → Borg
 sprb-0174 [Ryska ord] Vad betyder perestrojka, namnet på Gorbatjovs reformer? → Ombyggnad
 sprb-0176 [Ryska ord] Vad betyder förleden samo i det ryska ordet samovar? → Själv
 sprb-0178 [Ryska ord] Vad är ordet gulag ursprungligen? → En förkortning
+* sprc-0008 [Räkneord] Vad kallas räkneord som första, andra och tredje? → Ordningstal
+* sprc-0009 [Räkneord] Vilka två svenska ordningstal saknar samband med motsvarande grundtal? → Första och andra
+* sprc-0010 [Räkneord] Vilket av dessa ord räknas grammatiskt som substantiv och inte som räkneord? → Dussin
 spr-0063 [Rätt och fel] Vad kallas det när ett sammansatt ord felaktigt skrivs som två ord? → Särskrivning
 spra-0145 [Sa han] Vad kallas ett ordstäv också, efter en romanfigur hos Charles Dickens? → Wellerism
 spra-0146 [Sa han] Vilket djur klipps i ordstävet ”Mycket skrik för lite ull”? → Grisen
 spra-0050 [Sagofigurer] Vilken sagofigur förknippas med att ”lyfta sig själv i håret”? → Baron von Münchhausen
 spra-0072 [Saken är klar] Vad menar man med att ”saken är biff”? → Att saken är avgjord
 spra-0213 [Samiska namn] Vad betyder förledet i Arvidsjaur, från umesamiskans Arviesjávvrrie? → Rikt givande
+* sprd-0125 [Samma namn] Vilket namn är det svenska Göran en form av? → Georg
+* sprd-0126 [Samma namn] Vilket namn motsvaras av Ivan på ryska och Ian i Skottland? → Johannes
+* sprd-0127 [Samma namn] Vilket bibliskt namn är James den engelska varianten av? → Jakob
+* sprd-0128 [Samma namn] Vilket svenskt namn motsvarar det engelska och franska Charles? → Karl
+* sprc-0015 [Satsdelar] Vilken satsdel är ”henne” i meningen ”Jag serverade henne maten”? → Indirekt objekt
+* sprc-0016 [Satsdelar] Vilken satsdel är ”lat” i meningen ”Han förefaller lat”? → Predikativ
+* sprc-0017 [Satsdelar] Vilken satsdel är den enda i uppmaningen ”Ät!”? → Predikat
+* sprc-0237 [Satsdelar] Vilken satsdel är ”katten” i satsen ”hunden jagar katten”? → Objekt
+* sprc-0238 [Satsdelar] Vilket betydelsetomt ord sätter svenskan som subjekt i väderverb som ”… regnar”? → Det
+* sprc-0011 [Satslära] Vad kallas ord som ”eftersom”, ”att” och ”när”, som inleder bisatser? → Subjunktion
+* sprc-0012 [Satslära] Vad kallas en sats som inte själv kan utgöra en mening? → Bisats
+* sprc-0013 [Satslära] Vad står B:et för i grammatikens BIFF-regel? → Bisats
+* sprc-0135 [Siffror och tecken] Vilket tecken används som decimaltecken i svenska? → Kommatecken
+* sprc-0136 [Siffror och tecken] Hur ska man enligt Språkrådet skriva tio procent med siffror och tecken? → 10 %
+* sprc-0137 [Siffror och tecken] Av vilken bokstav, skriven två gånger, är paragraftecknet § bildat? → S
+* sprc-0147 [Siffror och tecken] Vad betyder utropstecknet inom matematiken, som i 5!? → Fakultet
 spra-0206 [Sista kostymen] Vad är en träfrack i slangen? → En likkista
 spra-0043 [Sista suckar] Vad betyder det att ”kasta veven”? → Att dö
 spra-0117 [Sju för tu] Vad gör den som ”ger sju för tu”? → Ger rejält igen
+* sprc-0057 [Skaldekonst] Vad syftar den fornnordiska poetiska omskrivningen ”valens väg” på? → Havet
+* sprc-0058 [Skaldekonst] Vad kallas en poetisk synonym som ”springare” för häst, till skillnad från en kenning? → Heiti
 spr-0088 [Skiljetecken] Vad kallas tecknet # ofta på svenska? → Brädgård
 spr-0089 [Skiljetecken] Från vilket latinskt ord kommer tecknet &? → et – och
 spr-0090 [Skiljetecken] Vad betyder ordet asterisk, som används om tecknet *? → Liten stjärna
@@ -556,7 +890,21 @@ sprb-0073 [Skiljetecken] Vad heter skiljetecknet ‽, en kombination av frågete
 sprb-0074 [Skiljetecken] I vilket språk skriver man mellanslag innanför citattecknen, som i « mot »? → Franska
 sprb-0075 [Skiljetecken] Vilket tecken används som frågetecken på grekiska? → Semikolon
 sprb-0078 [Skiljetecken] Vad kallas skrivtecknet ’, som bland annat markerar att bokstäver har utelämnats? → Apostrof
+* sprc-0074 [Skiljetecken] Vem uppfann på 1580-talet ett särskilt frågetecken för retoriska frågor? → Henry Denham
+* sprc-0144 [Skiljetecken] Vilka skiljetecken räknas som stora skiljetecken, eftersom de avgränsar meningar? → Punkt, frågetecken och utropstecken
+* sprc-0145 [Skiljetecken] Vem uppfann det moderna semikolonet år 1494? → Aldus Manutius
+* sprc-0146 [Skiljetecken] Vilket skiljetecken består av två lodrätt satta punkter? → Kolon
+* sprc-0148 [Skiljetecken] Vad kallas tre punkter, …, som visar att något har utelämnats eller avbrutits? → Uteslutningstecken
 spra-0105 [Skogen] Vad menar man om ”det barkar åt skogen”? → Att det kommer att gå illa
+* sprc-0184 [Skolans ramsor] Hur slutar minnesramsan ”Substantiv är namn på ting, till exempel …”? → boll och ring
+* sprc-0185 [Skolans ramsor] Hur slutar minnesramsan ”Verb är något du kan göra, till exempel …”? → se och höra
+* sprc-0186 [Skolans ramsor] Hur slutar minnesramsan ”Adjektiven sedan lär, hurudana tingen är, till exempel …”? → sur och tvär
+* sprd-0054 [Skrift i Afrika] Vilket berberfolk har bevarat den gamla alfabetiska skriften tifinagh? → Tuaregerna
+* sprd-0055 [Skrift i Afrika] Vilket språk skrivs med den etiopiska skriften ge'ez? → Amhariska
+* sprd-0044 [Skrift i Asien] Hur många tecken består det koreanska alfabetet hangul av? → 24
+* sprd-0056 [Skrift i Asien] Vilken japansk skrift kallades förr ”kvinnohand”, eftersom den användes i många kvinnors litterära verk? → Hiragana
+* sprd-0244 [Skrift i Asien] Hur många olika skrifter blandas i vanlig japansk text, romerska bokstäver oräknade? → Tre
+* sprd-0245 [Skrift i Asien] Vilket alfabet är urduns skrift en variant av? → Det arabiska
 sprb-0050 [Skriftens historia] Ur vilket folks skrift utvecklades sannolikt det grekiska alfabetet? → Fenicierna
 sprb-0058 [Skriftens historia] Vilken cherokes skapade en egen stavelseskrift för sitt språk på 1800-talet? → Sequoyah
 sprb-0062 [Skriftens historia] Vilken fransk blindlärare skapade punktskriften? → Louis Braille
@@ -569,17 +917,31 @@ sprb-0056 [Skriftsystem] Vad betyder det japanska ordet kanji? → Kinesiska tec
 sprb-0065 [Skriftsystem] Vilken skrift skrivs lodrätt och med kolumnerna i ordning från vänster till höger? → Mongolisk skrift
 sprb-0068 [Skriftsystem] Vad heter det dominerande systemet för att återge standardkinesiskt uttal med latinska bokstäver? → Pinyin
 sprb-0070 [Skriftsystem] Vad kallas ett skrivtecken som står för ett helt ord eller morfem, som de kinesiska tecknen? → Logogram
+* sprd-0050 [Skriftsystem] Vad kallas ett skriftsystem som huvudsakligen bara skriver ut konsonanterna? → Abjad
+* sprd-0051 [Skriftsystem] Vilket djur syftar ordet bustrofedon på, om skrift där varannan rad går åt motsatt håll? → Oxe
+* sprd-0061 [Skriftsystem] Vilken skrift använder många inuitspråk i Kanada, till skillnad från grönländskan? → Inuitisk stavelseskrift
+* sprc-0037 [Skrivregler] Vilken genitivändelse får ett namn som slutar på x, som Marx, i modern svensk skrift? → Ingen ändelse alls
+* sprc-0191 [Skrivregler] Hur skrivs genitiv av namnet Anna enligt svenska skrivregler? → Annas
+* sprc-0192 [Skrivregler] Vilket tecken skrivs före ändelsen i förkortningar som tv:n och FN:s? → Kolon
+* sprc-0193 [Skrivregler] Hur skrivs genitiv av Nato enligt svenska skrivregler? → Natos
 sprb-0052 [Skrivriktning] Åt vilket håll skrivs det hebreiska alfabetet? → Från höger till vänster
 spra-0110 [Skrot och korn] Vad menas med att några är ”av samma skrot och korn”? → De är av samma dåliga sort
 spra-0088 [Skägget] Vad gör den som ”talar ur skägget”? → Säger tydligt vad den tycker
 spra-0119 [Skägget] Var har man skägget när man har försatt sig själv i en svår situation? → I brevlådan
+* sprc-0075 [Skämt och vitsar] Vad kallas ordvitsar ibland i Sverige, efter en stad? → Göteborgsvitsar
 spra-0095 [Skåpet] Vad gör den som ”visar var skåpet ska stå”? → Bestämmer
 spra-0238 [Slang] Vad betyder slangordet deg? → Pengar
+* sprd-0117 [Smeknamn] Vilket engelskt mansnamn är Bill en kortform av? → William
+* sprd-0118 [Smeknamn] Vilket engelskt mansnamn är Dick ett smeknamn för? → Richard
+* sprd-0119 [Smeknamn] Vilket namn är Harry ett traditionellt engelskt smeknamn för? → Henry
+* sprd-0120 [Smeknamn] Vilket namn är det irländska Liam en kortform av? → William
 spra-0076 [Sminkat] Vad gör den som ”sminkar grisen”? → Försöker få något dåligt att se bättre ut
 spra-0077 [Små grytor] Vilka syftar ”små grytor” på i uttrycket ”små grytor har också öron”? → Barn
 spra-0259 [Småbarn] Varför kallas småbarnsåren för koltåldern? → Barnen bar förr kolt, ett klänningsliknande plagg
 spra-0101 [Smör i Småland] Hur slutar uttrycket ”Inte för allt smör i …”, alltså inte till något pris? → Småland
+* sprd-0053 [Snabbskrift] Vilken engelsman publicerade 1837 ett stenografisystem som spreds över hela den engelskspråkiga världen? → Isaac Pitman
 spra-0153 [Snabbt och flinkt] Till vilket redskap hör den skottspole som nämns i ”snabb som en skottspole”? → Vävstolen
+* sprc-0041 [Snällt sagt] Vad kallas en förskönande omskrivning för något obehagligt eller tabubelagt? → Eufemism
 spra-0130 [Som det heter] Vad får man göra om man har tagit fan i båten, enligt ordspråket? → Ro honom i land
 spra-0134 [Som det heter] Vad är svårt att lära en gammal hund, enligt ordspråket? → Att sitta
 spra-0140 [Som det heter] Vilken yrkesman är var och en, enligt ordspråket om den egna lyckan? → Smed
@@ -590,27 +952,99 @@ spra-0165 [Som en …] Vad darrar man som, enligt liknelsen? → Ett asplöv
 spra-0006 [Som man säger] Vad betyder det att ”bära syn för sägen”? → Att bevisa något som påståtts
 spra-0019 [Som man säger] Vad är det man inte får när man inte får ”en syl i vädret”? → Tillfälle att yttra sig
 spra-0035 [Som man säger] Vad betyder det att något händer ”i grevens tid”? → I sista stund
+* sprd-0065 [Språk i Afrika] Vilket västafrikanskt språk, med flest talare i Nigeria, räknas till tchadspråken? → Hausa
+* sprd-0235 [Språk i Asien] Hur många floder syftar namnet på regionen Punjab och språket punjabi på? → Fem
+* sprc-0035 [Språk i Europa] Vilket romanskt språk anger, liksom svenskan, bestämd form med en ändelse på ordet? → Rumänska
+* sprc-0198 [Språk i Europa] Vilket språk har de bestämda artiklarna der, das och die? → Tyska
+* sprc-0199 [Språk i Europa] Hur många genus har franskan? → Två
+* sprd-0066 [Språk i Europa] Vilket språk är enligt Irlands konstitution landets första officiella språk? → Iriska
+* sprd-0067 [Språk i Europa] Vilket språk blev 1984 officiellt språk i Luxemburg, jämte tyska och franska? → Luxemburgiska
+* sprd-0069 [Språk i Europa] Vilket västslaviskt minoritetsspråk talas i Lausitz i östligaste Tyskland? → Sorbiska
+* sprd-0224 [Språk i Europa] Vilket av de slaviska språken är det största? → Ryska
+* sprd-0236 [Språk i Europa] Vilket är det officiella språket i Monaco? → Franska
+* sprd-0227 [Språk i Norden] Vilken biskop i Åbo har kallats det finska skriftspråkets fader? → Mikael Agricola
+* sprc-0242 [Språk i världen] Vilket av dessa språk saknar helt kopula i presens, så att ”Jag är brevbärare” blir ”Jag brevbärare”? → Ryska
+* sprc-0243 [Språk i världen] Vad kallas språk där ett pronomen som subjekt ofta kan utelämnas? → Pro-drop-språk
+* sprd-0220 [Språk i världen] Vilket är världens folkrikaste spanskspråkiga land? → Mexiko
+* sprd-0222 [Språk i världen] Vilket europeiskt språk dominerar i både Angola och Moçambique? → Portugisiska
+* sprd-0223 [Språk i världen] Vilket språk är världens mest talade, räknat i antal modersmålstalare? → Kinesiska
+* sprd-0228 [Språk i världen] Vilket är det officiella språket i Bangladesh? → Bengali
+* sprd-0229 [Språk i världen] Vilket språk är officiellt i Kenya, Tanzania och Uganda? → Swahili
+* sprd-0237 [Språk i världen] Vilket språk talas av nästan alla i Argentina? → Spanska
+* sprd-0243 [Språk i världen] Vilket språk är i modern tid lingua franca, alltså gemensamt hjälpspråk, i större delen av världen? → Engelska
+* sprd-0037 [Språk på eget språk] Vilket språk heter magyar på det egna språket? → Ungerska
+* sprd-0038 [Språk på eget språk] Vilket språk kallas euskara av sina talare? → Baskiska
+* sprd-0060 [Språk på eget språk] Vilket språk heter kalaallisut på det egna språket? → Grönländska
+* sprd-0029 [Språkakademier] Vad kallas ledamöterna i Franska akademien? → De odödliga
+* sprd-0030 [Språkakademier] Vilken kardinal stiftade Franska akademien år 1635? → Richelieu
+* sprd-0031 [Språkakademier] Vilken institution var förebild när Spaniens språkakademi Real Academia Española grundades 1713? → Franska akademien
 spr-0183 [Språkfamiljer] Till vilken språkgrupp hör samiskan? → Finsk-ugriska
 sprb-0002 [Språkfamiljer] Språket på Madagaskar har många gemensamma ord med ett språk som talas på vilken ö? → Borneo
 sprb-0009 [Språkfamiljer] I vilket land är guaraní officiellt språk och talas av omkring 80 procent av befolkningen? → Paraguay
 sprb-0016 [Språkfamiljer] Vilket är det enda officiella språket i Andorra? → Katalanska
 sprb-0027 [Språkfamiljer] Till vilken språkfamilj hör tamil, malayalam och telugu? → Dravidiska språk
 sprb-0039 [Språkfamiljer] Vilket av dessa språk är ett keltiskt språk? → Bretonska
+* sprd-0039 [Språkfamiljer] Vilket språk hör, liksom finskan, till den östersjöfinska språkgruppen? → Estniska
+* sprd-0040 [Språkfamiljer] Vilket centralasiatiskt språk räknas ofta som en varietet av persiska? → Tadzjikiska
+* sprd-0042 [Språkfamiljer] Vilket av dessa språk är ett indoeuropeiskt språk? → Persiska
+* sprd-0043 [Språkfamiljer] Till vilken språkfamilj hör georgiskan? → Kartvelska språk
+* sprd-0059 [Språkfamiljer] Till vilken språkfamilj hör maori, språket hos Nya Zeelands ursprungsbefolkning? → Austronesiska språk
+* sprd-0062 [Språkfamiljer] Vilket språk är ett av thailändskans närmaste släktspråk? → Laotiska
+* sprd-0063 [Språkfamiljer] Vilket språk har överlägset flest talare i den austroasiatiska språkfamiljen? → Vietnamesiska
+* sprd-0232 [Språkfamiljer] Vilket av dessa språk är ett germanskt språk? → Engelska
+* sprc-0059 [Språkfel] Vad kallas en sammanblandning av två uttryck, som ”råda bukt på”? → Kontamination
+* sprc-0042 [Språkforskare] Vilken språkforskare förknippas med uttrycket ”the euphemism treadmill”? → Steven Pinker
+* sprd-0071 [Språkforskare] Vilken dansk språkforskare formulerade tidigt den ljudlag som senare kom att kallas Grimms lag? → Rasmus Rask
 spra-0247 [Språkhistoria] Vilket år räknas nysvenskan börja, då Nya testamentet för första gången översattes till svenska? → 1526
 sprb-0004 [Språkkartan] Vilket europeiskt språk utgör en egen gren i den indoeuropeiska språkfamiljen? → Albanska
 sprb-0011 [Språkkartan] Vilket språk talades i aztekernas rike? → Nahuatl
 sprb-0018 [Språkkartan] Vilket av dessa språk är ett av Singapores fyra officiella språk? → Tamil
 sprb-0029 [Språkkartan] I vilket land har språket romani sitt ursprung? → Indien
 sprb-0041 [Språkkartan] Vilket språk är det officiella språket på Grönland sedan 2009? → Grönländska
+* sprd-0072 [Språknamn] Vad betyder det turkiska ord som gett språket urdu dess namn? → Läger
+* sprd-0005 [Språkuppfinnare] Vilken dansk språkforskare skapade planspråket novial 1928? → Otto Jespersen
+* sprd-0006 [Språkuppfinnare] Vad bygger det franska planspråket solresol från 1800-talet sina ord på? → Musiknoter
+* sprd-0013 [Språkuppfinnare] Vilken medeltida kvinna skapade det påhittade språket Lingua ignota? → Hildegard av Bingen
+* sprd-0014 [Språkuppfinnare] Vilken språkgrupp har gett planspråket interlingua största delen av dess ordförråd? → Romanska språk
 sprb-0033 [Språkvetenskap] Från vilket engelskt ord, uttalat på kinesiskt vis, kommer ordet pidgin? → Business
 sprb-0034 [Språkvetenskap] Vad betyder lingua franca ordagrant? → Frankisk tunga
 sprb-0035 [Språkvetenskap] Vad kallas ett språk som inte har några kända besläktade språk? → Isolatspråk
 sprb-0036 [Språkvetenskap] Vad kallas ett pidginspråk som har fått egna modersmålstalare? → Kreolspråk
 sprb-0037 [Språkvetenskap] Vad kallas en person som behärskar många språk? → Polyglott
+* sprc-0201 [Språkvetenskap] Vad kallas läran om ordens inre struktur och byggstenar? → Morfologi
+* sprc-0202 [Språkvetenskap] Vad kallas satsläran, läran om hur ord sätts samman till fraser och satser, också? → Syntax
+* sprc-0203 [Språkvetenskap] Vad kallas det vetenskapliga studiet av språklig betydelse? → Semantik
+* sprc-0204 [Språkvetenskap] Vad kallas läran om skriftspråket och rättstavningen? → Ortografi
 spra-0048 [Spådomskonst] Vad smälte man i en stöpslev vid gamla tiders spådomar? → Bly
 spra-0200 [Statistik] Vad kallas de fall, till exempel brott, som inträffar men aldrig syns i statistiken? → Mörkertal
-spr-0074 [Svenska Akademien] Vilket är Svenska Akademiens valspråk? → Snille och smak
+* sprc-0130 [Stavningens historia] Vem gav 1801 ut ”Afhandling om svenska stafsättet” på uppdrag av Svenska Akademien? → Carl Gustaf af Leopold
+* sprc-0126 [Stavningsreformer] Vilken bokstavskombination ersattes av t eller tt i stavningsreformen 1906, som när godt blev gott? → dt
+* sprc-0127 [Stavningsreformer] Vad kallades stavningsreformen 1906 nedsättande när den genomdrevs? → Stafningsukasen
+* sprc-0128 [Stavningsreformer] Hur stavades ordet älg före 1889? → Elg
+* sprc-0046 [Stilfigurer] Vilken stilfigur, där ord utelämnas för att de förstås ändå, beskrivs som pleonasmens motsats? → Ellips
+* sprc-0049 [Stilfigurer] Vilken stilfigur används när ”Bryssel” får stå för Europeiska unionen? → Metonymi
+* sprc-0056 [Stilfigurer] Efter vilken grekisk bokstav har stilfiguren kiasm fått sitt namn? → Chi
+* sprc-0072 [Stilfigurer] Vilken stilfigur används i ”Han tog flickan i armen och bussen till centrum”? → Zeugma
+* sprc-0181 [Stockholmska] Vilken konstnär dokumenterade tidigt söderstockholmarnas talspråk i sin skämttidning Strix? → Albert Engström
+* sprc-0131 [Stora och små] Vad kallas alfabetets stora bokstäver i typografin? → Versaler
+* sprc-0132 [Stora och små] Varför kallas stora bokstäver ”upper case” på engelska? → De låg i den övre typkasten
+* sprc-0133 [Stora och små] Vid vilken härskares hov skapades den första minuskelskriften, med små bokstäver i löptexten? → Karl den store
+* sprc-0134 [Stora och små] I vilket språk ska varje substantiv alltid börja med stor bokstav? → Tyska
+* sprc-0141 [Streck och streck] Vad kallas tankstrecket också, när det inleder repliker? → Pratminus
+* sprc-0142 [Streck och streck] Vilket annat namn har bindestrecket? → Divis
+* sprc-0143 [Streck och streck] Vilket ord ersätter snedstrecket i en blankett som frågar ”gift/ogift”? → Eller
+* sprc-0239 [Streck och streck] Vilket av dessa streck är kortast? → Bindestreck
+* sprc-0240 [Streck och streck] Vad betyder snedstrecket i hastigheten 220 km/h? → Per
 spr-0075 [Svenska Akademien] Sedan vilket år ger Svenska Akademien ut sin ordlista SAOL? → 1874
+* sprc-0158 [Svenska dialekter] Vilket landskap räknas som centrum för de sydsvenska målen? → Skåne
+* sprc-0159 [Svenska dialekter] Vilket landskap räknas som centrum för götamålen? → Västergötland
+* sprc-0160 [Svenska dialekter] Till vilket dialektområde räknas de svenska dialekterna i Finland och Estland? → Östsvenska mål
+* sprc-0161 [Svenska dialekter] Vilken dansk ö har dialekter som hör till samma språkgemenskap som skånskan? → Bornholm
+* sprc-0172 [Svenska dialekter] Vilket landskaps dialekter låg till grund för standardsvenskan, tillsammans med högstatusmål i Östergötland och Södermanland? → Upplands
+* sprc-0223 [Svenska dialekter] Vilket landskaps dialekter räknas till götamålen men intar i flera avseenden en särställning? → Värmlands
+* sprd-0202 [Svenska efternamn] Vilka bar från början efternamn som Rask, Dolk, Sköld och Svärd? → Soldater
+* sprd-0203 [Svenska efternamn] Vilket efternamn gick 2012 om Johansson som Sveriges vanligaste? → Andersson
+* sprd-0204 [Svenska efternamn] Vad betyder Petri i reformatorn Olaus Petris namn? → Son till Petrus
 spr-0001 [Svenska idiom] Vad betyder det att ”göra en pudel”? → Be om ursäkt offentligt
 spr-0003 [Svenska idiom] Vilken tid på året syftar uttrycket ”mellan hägg och syren” på? → Försommaren
 spr-0009 [Svenska idiom] Vilken filmstjärna syftar uttrycket ”spela Allan” på? → Alan Ladd
@@ -619,6 +1053,14 @@ spr-0017 [Svenska idiom] Vad syftade uttrycket ”gå av stapeln” ursprunglige
 spra-0002 [Svenska uttryck] Vad betyder det att få ”avsked på grått papper”? → Att få sparken på ett snöpligt sätt
 spra-0013 [Svenska uttryck] Vad gör den som ”drar öronen åt sig”? → Anar oråd
 spra-0028 [Svenska uttryck] Vad menades med att ”hamna på överblivna kartan”? → Att inte bli gift
+* sprc-0162 [Svenskbygder] I vilket land ligger Gammalsvenskby, där en gammal svensk dialekt har talats? → Ukraina
+* sprc-0163 [Svenskbygder] Från vilken ö i nuvarande Estland kom Gammalsvenskbys befolkning ursprungligen? → Dagö
+* sprc-0094 [Svårt att säga] Vad kallas en fras som är konstruerad för att vara svår att uttala? → Tungvrickare
+* sprc-0095 [Svårt att säga] Vilka sköter de sju sjösjuka sjömännen på skeppet Shanghai, i den kända svenska ramsan? → Sju sköna sjuksköterskor
+* sprc-0096 [Svårt att säga] Vad ligger i laxasken, enligt den svenska ramsan? → Sex laxar
+* sprc-0097 [Svårt att säga] Vad säljer hon vid stranden i den engelska ramsan som börjar ”She sells …”? → Snäckskal
+* sprc-0062 [Synonymer] Vilket av dessa ord är en synonym till skog? → Lund
+* sprc-0063 [Synonymer] Vilket av dessa ord är en synonym till glad? → Munter
 spr-0005 [Så säger man] Från vilken sport kommer uttrycket ”kasta in handduken”? → Boxning
 spr-0012 [Så säger man] Vilket djurs påstådda beteende ligger bakom uttrycket ”sticka huvudet i sanden”? → Strutsens
 spr-0016 [Så säger man] Vad kallas det när någon ger ett svar som inte alls hänger ihop med frågan? → Goddag yxskaft
@@ -629,35 +1071,60 @@ spra-0171 [Tabuord] Vad kallade säljägare sälarna för att inte förstöra ja
 sprb-0007 [Talat språk] Från vilket europeiskt språk har afrikaans utvecklats? → Nederländska
 sprb-0014 [Talat språk] Vem återupplivade hebreiskan som vardagsspråk och skrev den första ordboken i modern hebreiska? → Eliezer Ben-Jehuda
 sprb-0021 [Talat språk] Vilken tysk präst skapade planspråket volapük, som offentliggjordes 1879? → Johann Martin Schleyer
-sprb-0032 [Talat språk] Vad heter det engelskbaserade kreolspråk som är lingua franca i Papua Nya Guinea? → Tok pisin
 sprb-0045 [Talat språk] Vilket språk är grunden för filipino, Filippinernas officiella språk? → Tagalog
+* sprc-0055 [Talekonst] Vilken stilfigur har spegelformen A B B A, som i ”fråga inte vad ditt land kan göra för dig”? → Kiasm
+* sprc-0070 [Talekonst] Vad kallas stilfiguren när samma ord upprepas i början av flera satser i följd? → Anafor
+* sprc-0232 [Talekonst] Vilken stilfigur bygger på en skillnad mellan vad som sägs och vad som egentligen är fallet? → Ironi
+* sprc-0236 [Talekonst] Vad kallas en fråga som ställs så att svaret redan är givet? → Retorisk fråga
 spr-0004 [Talesätt] Vad gör den som ”drar timmerstockar”? → Snarkar
 spr-0006 [Talesätt] Från vilken sport är uttrycket ”ända in i kaklet” hämtat? → Simning
 spr-0014 [Talesätt] Hur är man klädd om man är ”i bara mässingen”? → Inte alls – man är naken
 spra-0008 [Talesätt] Vad är ”det fina i kråksången”? → Poängen med något
 spra-0022 [Talesätt] Vad betyder det att ”få ändan ur vagnen”? → Att komma igång efter en lat period
 spra-0037 [Talesätt] Vad menar man med att något ”inte går av för hackor”? → Att det är ovanligt bra
+* sprc-0149 [Tecken och prickar] Vad kallas ett tecken som bildats genom att två bokstäver skrivits ihop, som æ? → Ligatur
+* sprc-0150 [Tecken och prickar] Vad kallas tilläggstecknet ¨, de två prickarna över en bokstav? → Trema
+* sprc-0226 [Tecken och prickar] Vad anger akut accent i svenska lånord som armé och idé? → Var betoningen ligger
 sam-0109 [Tecken och symboler] Vad kallas tecknet @ vanligen på svenska? → Snabel-a
 sprb-0072 [Tecken och symboler] På nederländska kallas tecknet @ apenstaartje. Vad betyder det? → Apsvans
 sprb-0076 [Tecken och symboler] Vad kallas det typografiska tecknet ¶, som markerar början på ett nytt stycke? → Alinea
 sprb-0077 [Tecken och symboler] Vad kallas divisionstecknet ÷ också? → Obelus
+* sprc-0248 [Tecken på tangentbordet] Vad kallas tecknet _, som ofta ersätter mellanslag i användarnamn och filnamn? → Understreck
+* sprc-0249 [Tecken på tangentbordet] Vad kallas tecknet | på svenska? → Lodstreck
+* sprc-0250 [Tecken på tangentbordet] Vad kallas det omvända snedstrecket, \, också på svenska? → Bakstreck
+* sprd-0015 [Teckenspråk] Vilket år erkände Sveriges riksdag teckenspråk som dövas modersmål? → 1981
+* sprd-0016 [Teckenspråk] Vem skapade det svenska handalfabetet år 1808? → Pär Aron Borg
+* sprd-0017 [Teckenspråk] Vilket land i södra Europa har nästan samma handalfabet som Sverige, sedan en svensk dövlärare grundade en skola där på 1820-talet? → Portugal
+* sprd-0020 [Teckenspråk] Vilket teckenspråk har amerikanskt teckenspråk, ASL, störst likheter med? → Franskt teckenspråk
+* sprd-0021 [Teckenspråk] Vilket teckenspråk är nära besläktat med brittiskt teckenspråk, BSL? → Australiskt teckenspråk
+* sprd-0023 [Teckenspråk] Vilket teckenspråk bygger isländskt teckenspråk på? → Danskt teckenspråk
 spr-0168 [Teleskopord] Vilka två engelska ord har slagits ihop till smog? → Smoke och fog
 spr-0169 [Teleskopord] Vilka två måltider har gett namn åt brunch? → Frukost och lunch
 sprb-0057 [Tidig skrift] Vem uppfann det armeniska alfabetet år 405, tillsammans med patriarken Isak den store? → Mesrop Masjtots
 sprb-0059 [Tidig skrift] Vilket tidigmedeltida alfabet kallas ibland ”det keltiska träalfabetet”? → Ogam
 sprb-0066 [Tidig skrift] Vilket är det äldsta kända slaviska alfabetet, skapat av bröderna Kyrillos och Methodios? → Glagolitiska alfabetet
 spra-0080 [Till sjöss] Från vilket område kommer uttrycket ”stick i stäv”? → Segling
+* sprc-0209 [Till sjöss] Vad kallas den sida varifrån vinden blåser – motsatsen till lä? → Lovart
+* sprd-0178 [Till sjöss] Vad betyder det nederländska ordet Kattegatt? → Katthål
+* sprd-0241 [Till sjöss] Vilket ord ingår i Ålands namn, enligt den vanliga tolkningen av den gamla formen Ahvaland? → Vatten
+* sprc-0001 [Ting och tankar] Vad kallas substantiv som betecknar sådant man inte kan ta på, som kärlek och fred? → Abstrakta substantiv
 spra-0225 [Tionde vokalen] Vilket tecken används ofta för att återge ”svenskans tionde vokal”, som i gôtt? → O med cirkumflex
+* sprd-0009 [Tolkiens språk] Efter vilket verkligt språk modellerade Tolkien alvspråket sindarin? → Walesiska
+* sprd-0217 [Tolkiens språk] Vilket nordiskt språk var en av Tolkiens förebilder för alvspråket quenya? → Finska
 spra-0261 [Trivselord] Vad är ett smultronställe i överförd betydelse? → En plats där man trivs särskilt
 sprb-0003 [Tungomål] Vilken grupp av språk tillhör swahili? → Bantuspråk
 sprb-0010 [Tungomål] Vilket språk var det officiella språket i Inkariket? → Quechua
 sprb-0017 [Tungomål] Vilka två officiella språk har Haiti? → Franska och haitisk kreol
 sprb-0028 [Tungomål] Vilket av dessa språk är nära besläktat med turkiska? → Azerbajdzjanska
 sprb-0040 [Tungomål] På vilken ö talas det keltiska språket manx? → Isle of Man
+* sprc-0214 [Tunnelbanan] Vad betyder ”3 min.” med punkt på Stockholms tunnelbaneskyltar, till skillnad från ”3 min”? → Tiden gäller enligt tidtabell
 spr-0103 [Tyska ord] Hur många kasus har tyskan? → Fyra
 spr-0150 [Tyska ord] Vad betyder det tyska ordet Zeitgeist? → Tidsandan
 spr-0152 [Tyska ord] Vad betyder det tyska ordet poltergeist ungefär? → Bullrande ande
 spra-0120 [Ullstrumpor] Vad gör den som ”går på i ullstrumporna”? → Fortsätter utan att låta sig hejdas
+* sprc-0047 [Underdrifter] Vad kallas en medveten underdrift, som när man säger ”det var inte dåligt” om något bra? → Litotes
+* sprc-0179 [Ungdomsspråk] Vilken språkforskare beskrev 1988 rinkebysvenska hos ungdomar i Rinkeby och Flemingsberg? → Ulla-Britt Kotsinas
+* sprc-0117 [Upp och ner] Vad kallas ett ord som är skrivet så att det går att läsa även upp och ner eller spegelvänt? → Ambigram
 spr-0139 [Uppkallat efter] Efter vilken amerikansk president är teddybjörnen uppkallad? → Theodore Roosevelt
 spr-0140 [Uppkallat efter] Vem har gett namn åt smörgåsen sandwich? → En earl av Sandwich
 spr-0141 [Uppkallat efter] Efter vilken svensk botaniker är dahlian uppkallad? → Anders Dahl
@@ -671,11 +1138,15 @@ spra-0154 [Ur gamla tider] Vad är en smäck, som i ”det sitter som en smäck�
 spra-0186 [Ur gamla tider] Vad förvarade man i en fatabur? → Kläder och dyrbar egendom
 spra-0192 [Ur gamla tider] Vad betydde ordet gubbe från början? → Liten klump
 spra-0046 [Ur tysk dramatik] Vilken tysk diktares drama har gett uttrycket ”känna sina pappenheimare”? → Friedrich Schiller
+* sprc-0177 [Urnordiska drag] Vilket urnordiskt ljuddrag, som i stain för sten, är karakteristiskt för gutamålet? → Diftonger
 spra-0055 [Utskällning] Vad gör den som ”läser lusen av” någon? → Skäller ut personen
 spr-0166 [Uttal] Vad kallas ljudet i början av ordet sju? → Sj-ljudet
+* sprc-0069 [Uttal] Vad kallas svenskans ordaccent 2, som hörs i ord med både huvudbetoning och bibetoning? → Grav accent
+* sprc-0171 [Uttal] Vilka två vokaler sammanfaller i uppländskan, så att skepp och läpp får samma vokalljud? → E och ä
 spra-0007 [Uttryckets ursprung] Vilket djur dansade till pipan i det troliga ursprunget till uttrycket ”dansa efter någons pipa”? → Björnen
 spra-0032 [Uttryckets ursprung] Vilken matta syftade ”hålla sig på mattan” ursprungligen på? → Hallmattan
 spra-0061 [Uttryckets ursprung] Vad syftade ”kritan” på i uttrycket ”när det kommer till kritan”? → Det som köpts på kredit
+* sprd-0110 [Vad heter du?] Vilket namn syftade på den som talar ett obegripligt språk? → Barbara
 spr-0112 [Vad står det för?] Vad betyder nota bene, förkortat N.B.? → Märk väl
 spr-0127 [Vad står det för?] Vad står Nato för på engelska? → North Atlantic Treaty Organization
 spr-0132 [Vad står det för?] Vilket ord saknas: United Nations Educational, Scientific and … Organization (Unesco)? → Cultural
@@ -687,16 +1158,28 @@ sprb-0204 [Vad står det för?] Vad står P:et i filformatet PDF för? → Porta
 sprb-0210 [Vad står det för?] Vilken plats står G:et för i tidsbeteckningen GMT? → Greenwich
 sprb-0216 [Vad står det för?] Från vilken bokserie kommer namnet på elchockvapnet Taser? → Tom Swift
 sprb-0244 [Vad står det för?] Vad står internetslangen LOL för? → Laughing out loud
+* sprd-0206 [Vad är det kort för?] Vilket engelskt namn är Jimmy vanligen ett smeknamn för? → James
+* sprd-0207 [Vad är det kort för?] Vilket engelskt namn är Tony en kortform av? → Anthony
+* sprd-0208 [Vad är det kort för?] Vilket kvinnonamn är Sandra en kortform av? → Alexandra
+* sprd-0209 [Vad är det kort för?] Vilket namn är Sasja ett ryskt smeknamn för? → Aleksandr
+* sprd-0210 [Vad är det kort för?] Vilket äldre namn är Mats en svensk kortform av? → Mattias
+* sprd-0211 [Vad är det kort för?] Vilket dubbelnamn har dragits ihop till Marlene? → Maria Magdalena
+* sprd-0246 [Vad är det kort för?] Vilket kvinnonamn är Kate en kortform av? → Katarina
+* sprd-0250 [Vad är det kort för?] Vilket kvinnonamn är Fanny en engelsk kortform av? → Franciska
 spra-0020 [Varifrån kommer det?] Från vilket rikes sedvänjor kommer uttrycket ”få silkessnöret”? → Det osmanska riket
 spra-0034 [Varifrån kommer det?] Vad användes lera blandad med halm till, enligt bakgrunden till ”hänga ihop som ler och långhalm”? → Byggmaterial
 spra-0087 [Varifrån kommer det?] Vilken typ av spel tros uttrycket ”ta sin Mats ur skolan” komma från? → Ett tyskt kortspel
-spr-0031 [Varumärken] Vad betyder de danska orden ”leg godt”, som gett Lego dess namn? → Lek bra
 spr-0033 [Varumärken] Vad betyder bilmärket Volvo på latin? → Jag rullar
 spr-0035 [Varumärken] Vilken latinsk fras har gett namn åt sportmärket Asics? → Anima sana in corpore sano
 spr-0037 [Varumärken] Vilket ord för en etta följd av hundra nollor gav Google dess namn? → Googol
 spr-0068 [Veckans dagar] Vad gjorde man traditionellt på lördagen, enligt dagens namn? → Badade
-spr-0069 [Veckans dagar] Efter vilken fornnordisk gud är onsdagen uppkallad? → Oden
 spr-0070 [Veckans dagar] Efter vilken fornnordisk gud är tisdagen uppkallad? → Tyr
+* sprc-0021 [Verbens modus] Vilket modus står verbet i, i den stelnade frasen ”Leve Sverige!”? → Konjunktiv
+* sprc-0022 [Verbens modus] Vad kallas det verbmodus som används för uppmaningar, som ”Spring!”? → Imperativ
+* sprc-0018 [Verbens tider] Vilket tempus är verbet i ”hade köpt”? → Pluskvamperfekt
+* sprc-0019 [Verbens tider] Vad kallades tempuset preteritum, som i ”köpte”, förr i skolgrammatiken? → Imperfekt
+* sprc-0020 [Verbens tider] Vilket tempus används i ”på tisdag äter jag tidig lunch”, trots att det handlar om framtiden? → Presens
+* sprc-0024 [Verbformer] Vad kallas verbformen ”repande” av verbet repa? → Presens particip
 spra-0258 [Verktygslådan] Vad kallas en syl med kantigt tvärsnitt? → Pryl
 spra-0067 [Vid gavel] Hur står en dörr som står ”på vid gavel”? → Vidöppen
 spra-0158 [Väderlek] Vad står ”som spön i backen”? → Regnet
@@ -713,7 +1196,15 @@ spra-0065 [Ålderdomligt] Vad är efterkälken i ”på efterkälken” ursprung
 spra-0182 [Ålderdomligt] Vad betydde ordet piga ursprungligen? → Flicka
 spra-0190 [Ålderdomligt] Vad är en åldfru vid ett slott? → En husföreståndare
 spr-0071 [Årets månader] Vilken månad i ordningen var oktober i den äldre romerska kalendern? → Den åttonde
+* sprd-0160 [Öar med historia] Vilket djur har gett Kanarieöarna deras namn? → Hund
+* sprd-0161 [Öar med historia] Vad betyder önamnet Madeira på portugisiska? → Trä
+* sprd-0162 [Öar med historia] Vilken grekisk ö har fått sitt namn av det antika ordet för ros? → Rhodos
+* sprd-0163 [Öar med historia] Vilken ö har ett latinskt namn som betyder att den är större än grannön? → Mallorca
+* sprd-0164 [Öar med historia] Vilken österrikisk kejsare är en rysk ögrupp i Arktis uppkallad efter? → Frans Josef I
+* sprd-0165 [Öar med historia] Vem är huvudorten Longyearbyen på Svalbard uppkallad efter? → En amerikansk gruvägare
+* sprc-0044 [Öknamn] Vilken svensk stad har fått det nedsättande öknamnet Fjollträsk? → Stockholm
 spra-0090 [Öronen] Hur är den som är ”torr bakom öronen”? → Erfaren och mogen
 spra-0217 [Österut] Vad heter tomtebloss på finlandssvenska? → Sprakasticka
 spra-0220 [Österut] Vilket språk har gett finlandssvenskan ordet tjinuski för kola? → Ryskan
 spra-0223 [Österut] Vad kallas en carport på finlandssvenska? → Biltak
+* sprc-0048 [Överdrifter] Vilken stilfigur används i ”Väskan väger ett ton” om en väska på fem kilo? → Hyperbol

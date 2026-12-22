@@ -1,7 +1,15 @@
+* kopc-0097 [Aj i ryggen] Vad heter ryggskott med ett medicinskt ord? → Lumbago
+* kopc-0156 [Aj i ryggen] Ungefär hur stor andel av alla människor drabbas av ryggsmärta någon gång i livet? → 80 procent
+* kopd-0216 [Aj, aj, aj] Vad är inflammerat vid bronkit? → Luftrören
+* kopd-0218 [Aj, aj, aj] Vad drabbas av inflammation vid artrit? → Lederna
+* kopd-0220 [Aj, aj, aj] Vad är inflammerat vid halsfluss? → Halsmandlarna
 kopa-0067 [Allergi] Vilket ämne frisätts från mastcellerna vid en allergisk reaktion? → Histamin
 kopa-0068 [Allergi] Vilken klass av antikroppar binder till mastceller och kan framkalla allergiska reaktioner? → IgE
 kopa-0190 [Allergi] Vad kallas ett ämne som ger en allergisk reaktion? → Allergen
-kopb-0214 [Anatomins historia] Vilket år gav Andreas Vesalius ut sitt banbrytande anatomiska verk De humani corporis fabrica? → 1543
+* kopc-0151 [Alltid trött] Vad kallas sömnstörningen med överdriven dagtrötthet eller behov av onormalt lång nattsömn? → Hypersomni
+kopb-0214 [Anatomins historia] Vilket år gavs det banbrytande anatomiska verket De humani corporis fabrica ut? → 1543
+* kopc-0168 [Andas in, andas ut] Ungefär hur många andetag per minut tar en frisk vuxen i vila? → 12–20
+* kopc-0242 [Andas lugnt] Från vilket land kommer qigong, en metod med andning, koncentration och enkla rörelser? → Kina
 kop-0154 [Andningen] Vilken gas avger vi som restprodukt när vi andas ut? → Koldioxid
 kopa-0038 [Andningen] Vilken muskel är den viktigaste för att vi ska kunna andas? → Mellangärdet
 kopa-0226 [Andningen] Ungefär hur mycket luft andas en människa under ett dygn? → 10–20 kubikmeter
@@ -12,6 +20,9 @@ kopa-0036 [Ansiktet] Vad heter den kraftiga tuggmuskel som går från kindknotan
 kopa-0215 [Ansiktet] Vilket ben bildar kindknotan? → Okbenet
 kopb-0161 [Antibiotika] Vilket antibiotikum, använt mot tuberkulos, upptäcktes genom Selman Waksmans studier av jordens mikrober? → Streptomycin
 kopb-0183 [Antibiotika] Mot vad verkar antibiotika? → Bakterier
+* kopd-0029 [Antibiotika] Vilket enzym med antibiotisk effekt upptäckte Alexander Fleming år 1921? → Lysozym
+* kopd-0030 [Antibiotika] Vad hade upptäckaren av penicillinet lämnat odiskat när han åkte på semester 1928? → En bakterieodling
+* kopd-0032 [Antibiotika] Vad står M:et för i namnet på den antibiotikaresistenta bakterien MRSA? → Meticillin
 kopb-0153 [Antik läkekonst] Vad handlar Edwin Smith-papyrusen om, den äldsta bevarade skriften i sitt ämne? → Kirurgi
 kopb-0154 [Antik läkekonst] Vilken egyptisk arkitekt är också historiens första läkare som är känd vid namn? → Imhotep
 kopb-0155 [Antik läkekonst] Vad kallas ingreppet att öppna ett hål i skallbenet, som förekom redan under stenåldern? → Trepanation
@@ -19,8 +30,13 @@ kopb-0215 [Antik läkekonst] I vilken stad föddes den grekiske läkaren Galenos
 kopb-0239 [Antik läkekonst] På vilken grekisk ö föddes Hippokrates? → Kos
 kop-0080 [Antikens läkare] Vilken grekisk läkare, verksam i Rom, förblev medicinens främsta auktoritet ända fram till 1500-talet? → Galenos
 kop-0081 [Antikens läkare] Enligt antikens lära om kroppsvätskorna fanns blod, slem, gul galla och vilken fjärde vätska? → Svart galla
+* kopc-0016 [Antikens läkekonst] Vilket livsmedel rekommenderade Hippokrates mot nattblindhet? → Lever
+* kopd-0144 [Antikens medicin] Vilket organ trodde antikens läkare producerade den svarta gallan? → Mjälten
+* kopd-0145 [Antikens medicin] Vilket temperament ansågs förr bero på för mycket gul galla? → Koleriskt
+* kopd-0190 [Antikens medicin] Under vilket krig drabbades Aten av en svår farsot omkring år 430 f.Kr.? → Peloponnesiska kriget
+* kopd-0193 [Antikens medicin] Vilka patienter hade läkaren Galenos hand om i sin hemstad från år 157? → Gladiatorer
 kopb-0211 [Arbetsliv] Vad var Hawthorne, som gett namn åt Hawthorneeffekten? → En fabrik
-kopa-0030 [Armmusklerna] Vilken muskel på överarmens baksida rätar ut armen och är bicepsens motspelare? → Triceps
+kopa-0030 [Armmusklerna] Vilken muskel på överarmens baksida rätar ut armbågen? → Triceps
 kopa-0165 [Armmusklerna] Vad kallas muskler som verkar åt motsatt håll, som biceps och triceps? → Antagonister
 kopa-0225 [Armmusklerna] Vilken muskel på överarmens framsida har som främsta uppgift att böja armbågen? → Biceps
 kop-0092 [Arvet] Vilken kvävebas binder alltid till adenin i DNA-molekylen? → Tymin
@@ -36,34 +52,51 @@ kopa-0124 [Arvsmassan] Vad kallas en av flera alternativa varianter av samma gen
 kopa-0192 [Arvsmassan] Vad kallas förändringar i cellernas arvsmassa, till exempel efter kopieringsfel? → Mutationer
 kopa-0196 [Arvsmassan] Vad kallas en organisms samtliga gener med ett fackord? → Genom
 vrl-0146 [Arvsmassan] Vilka könskromosomer har en man normalt? → XY
+* kopc-0109 [Atjo!] Vad kallas säsongsbunden allergisk snuva som orsakas av pollen i vardagligt tal? → Hösnuva
 kopa-0033 [Axeln] Vilken muskel omger axeln och är skuldrans starkaste muskel? → Deltamuskeln
 kopa-0034 [Axeln] Vad kallas gruppen av fyra muskler som håller överarmsbenets huvud på plats i axelleden? → Rotatorkuffen
+* kopd-0015 [Bakterier] Vilken bakterie orsakar kolera? → Vibrio cholerae
 kopb-0034 [Balans] Vilken del av innerörat registrerar huvudets rörelser och ger yrsel när man snurrat länge? → Båggångarna
 kopb-0099 [Barnets utveckling] Jean Piaget, en av utvecklingspsykologins giganter, var psykolog från vilket land? → Schweiz
 kopb-0100 [Barnets utveckling] Vilken sovjetisk psykolog är känd för begreppet den proximala utvecklingszonen? → Lev Vygotskij
 kopb-0101 [Barnets utveckling] Erik H. Eriksons teori om utvecklingen genom hela livet består av hur många faser? → Åtta
 kopb-0103 [Barnets utveckling] Vilken teori om barns band till sina vårdnadshavare var den brittiske psykiatern John Bowlby en pionjär inom? → Anknytningsteorin
+* kopd-0172 [Barnsjukdomar] Vad är det som svullnar vid påssjuka? → Spottkörtlarna
+* kopd-0173 [Barnsjukdomar] Vad kallas infektionssjukdomen rubella på svenska? → Röda hund
+* kopd-0174 [Barnsjukdomar] Vilken sorts smittämne orsakar kikhosta? → En bakterie
+* kopd-0175 [Barnsjukdomar] Vilka bakterier orsakar scharlakansfeber? → Streptokocker
 kopb-0142 [Bedövning] Vilket bedövningsmedel visade den skotske läkaren James Young Simpson användbarheten av 1847? → Kloroform
 kopb-0218 [Bedövning] Med vilket medel bedövades tandläkaren Horace Wells när en kollega drog ut en av hans tänder 1844? → Lustgas
 kopa-0175 [Befruktningen] Vad kallas den första cell som bildas när ett ägg och en spermie förenas? → Zygot
 kopa-0238 [Befruktningen] Vad kallas könsceller, som ägg och spermier, med ett fackord? → Gameter
-kopb-0208 [Behov] Vilket behov ligger högst upp i Maslows behovstrappa? → Självförverkligande
+* kopd-0222 [Behandlingar] Vilket organs arbete ersätts vid dialys? → Njurarna
+* kopd-0223 [Behandlingar] Vad sticks in i kroppen vid akupunktur? → Nålar
+* kopd-0224 [Behandlingar] Mot vilken sjukdom ges cellgifter? → Cancer
+kopb-0208 [Behov] Vilket behov ligger högst upp i den psykologiska behovstrappan? → Självförverkligande
 kopa-0011 [Benbyggarna] Vilka celler bryter ned benvävnad i skelettet? → Osteoklaster
+* kopc-0020 [Benen mjuknar] Vad kallas benvävsuppmjukning hos vuxna med ett medicinskt ord? → Osteomalaci
 kopa-0001 [Benknäckare] Vilket är människokroppens minsta ben? → Stigbygeln
 kopa-0031 [Benmusklerna] Vad heter den fyrhövdade muskeln på lårets framsida? → Quadriceps
 kopa-0032 [Benmusklerna] Var på kroppen sitter hamstringsmusklerna? → På lårets baksida
 kopa-0041 [Benmusklerna] Var sitter muskeln gastrocnemius? → På underbenets baksida
 kopa-0010 [Benmärgen] Vilken sorts benmärg ersätter med åldern den röda benmärgen i armarnas och benens rörben? → Gul benmärg
 kopa-0170 [Benmärgen] Var bildas de röda blodkropparna hos en vuxen människa? → I benmärgen
+* kopd-0049 [Berömda doktorer] Vilken kompositörs orgelverk var läkaren och missionären Albert Schweitzer en framstående tolkare av? → Johann Sebastian Bach
+* kopd-0060 [Berömda doktorer] Vid vilken drottnings två sista förlossningar var narkosläkaren John Snow förlossningsläkare? → Drottning Victoria
+* kopd-0128 [Berömda doktorer] Från vilket land kom fysiologen Frederick Banting? → Kanada
+* kopd-0195 [Berömda doktorer] Vilken fågels häckning studerade vaccinpionjären Edward Jenner noggrant? → Gökens
+* kopd-0206 [Berömda doktorer] Vilka djurs sjukdomar undersökte Louis Pasteur från 1865 för att rädda en fransk industri? → Silkesmaskars
 kopb-0105 [Beteende] Vad kallas inlärningen som Konrad Lorenz beskrev, där unga djur snabbt lär sig hur arten ser ut? → Prägling
 kopa-0085 [Binjurarna] Vilket hormon från binjurebarken höjer blodtrycket genom att njurarna tar upp mer natrium? → Aldosteron
 kopa-0093 [Blindtarmen] Var i buken sitter blindtarmen vanligen? → Nedre högra delen
+* kopc-0013 [Blodbrist] Brist på vilket vitamin ligger bakom perniciös anemi? → B12-vitamin
 kopa-0042 [Blodet] Vilken metall sitter i hemoglobinets hemgrupp och binder syret? → Järn
 kopa-0146 [Blodet] Vad kallas blodbrist med ett fackord? → Anemi
 kopa-0180 [Blodet] Vad kallas vätskan som blir kvar när blodet har fått levra sig och koaglet tagits bort? → Serum
 kopa-0224 [Blodet] Vad kallas blodets vätska när blodkropparna har tagits bort? → Blodplasma
 vet-0027 [Blodet] Vilken blodgrupp brukar kallas universell givare? → 0 negativ
 vet-0028 [Blodet] Vilken österrikisk läkare upptäckte människans blodgrupper? → Karl Landsteiner
+* kopd-0146 [Blodets väg] Mellan vilka djur lyckades Richard Lower föra över blod i Oxford år 1665? → Hundar
 kopa-0047 [Blodgrupper] Personer med vilken blodgrupp saknar antikroppar inom AB0-systemet? → AB
 kopa-0048 [Blodgrupper] På vilket språk står O:et i blodgruppssystemet AB0 för 'utan antigen'? → Tyska
 kopa-0045 [Blodkroppar] Ungefär hur många röda blodkroppar finns i en kubikmillimeter blod? → Omkring fem miljoner
@@ -79,12 +112,15 @@ kopa-0245 [Blodomloppet] Vad kallas blodets väg från hjärtats vänstra kammar
 vrl-0142 [Blodomloppet] Vad kallas de blodkärl som leder blodet till hjärtat? → Vener
 vrl-0143 [Blodomloppet] Vad heter huvudpulsådern, som för ut syrerikt blod från hjärtat till kroppen? → Aortan
 kopa-0244 [Blodprov] Vad mäter man när man tar ett blodvärde, Hb? → Halten hemoglobin i blodet
-kopa-0182 [Blodsocker] Vilket hormon kan bukspottkörteln inte bilda tillräckligt av vid typ 1-diabetes? → Insulin
 kopa-0237 [Blodsocker] Vad kallas låg blodsockerhalt med ett fackord? → Hypoglykemi
+* kopc-0092 [Blodsocker] Ungefär hur stor andel av alla diabetesfall är typ 2-diabetes? → Cirka 90 procent
 kopa-0049 [Blodtrycket] I vilken enhet mäts blodtryck traditionellt? → Millimeter kvicksilver
 kopa-0050 [Blodtrycket] Vad kallas det övre värdet vid en blodtrycksmätning, trycket när hjärtat drar ihop sig? → Systoliskt tryck
+* kopc-0158 [Blodtrycket] Vad betyder det medicinska ordet hypertoni? → Högt blodtryck
 kopa-0102 [Blåmärken] Vilket ämne ger blåmärken som håller på att försvinna deras gula färg? → Bilirubin
 kopa-0167 [Blåmärken] Vilka blodkärl brister när man får ett blåmärke? → Kapillärer
+* kopc-0236 [Blås ut!] Vad betyder ordet spirometri, en vanlig lungfunktionsundersökning, ordagrant? → Att mäta andningen
+* kopc-0002 [Bristsjukdomar] Pellagra är vanlig i länder där man lever på ensidig kost av vilken gröda? → Majs
 kopa-0019 [Brosk] Varför har brosk mycket dålig förmåga att läka? → Det saknar blodkärl
 kopa-0040 [Bröstet] Vilken är den största muskeln på överkroppens framsida? → Stora bröstmuskeln
 kopa-0006 [Bröstkorgen] Vad kallas de två nedersta revbensparen, som inte fäster i bröstkorgens framsida? → Flytande revben
@@ -92,6 +128,7 @@ kopa-0007 [Bröstkorgen] Hur många par revben fäster direkt i bröstbenet och 
 kopa-0081 [Bukspottkörteln] Vad kallas cellklustren i bukspottkörteln som bildar insulin och glukagon? → Langerhanska öarna
 kopa-0101 [Bukspottkörteln] Bukspottkörteln skickar sina matsmältningsenzymer till vilken del av tarmen? → Tolvfingertarmen
 kopa-0024 [Bäckenet] Vilket ben utgör den breda, övre delen av höftbenet? → Tarmbenet
+* kopc-0126 [C-vitaminkoll] Vilket av dessa livsmedel innehåller höga halter av C-vitamin? → Svarta vinbär
 kopa-0193 [Cellbiologi] Vad kallas de ospecialiserade celler som kan mogna till flera olika celltyper? → Stamceller
 kopa-0200 [Cellbiologi] Vad kallas cellens innehåll av cytosol och organeller innanför cellmembranet? → Cytoplasman
 kopa-0118 [Celldelning] Vad heter vanlig celldelning, där en cell blir två likadana dotterceller? → Mitos
@@ -105,17 +142,57 @@ kopa-0194 [Cellens liv] Vad kallas programmerad celldöd? → Apoptos
 kop-0096 [Celler] Vilka delar av cellen brukar beskrivas som cellens kraftstationer? → Mitokondrierna
 kop-0109 [Celler] Vilken molekyl spelar en central roll i alla cellers energihantering? → ATP
 kopb-0159 [Celler] Vilken latinsk sats, om att varje cell uppstår ur en annan cell, förknippas med Rudolf Virchow? → Omnis cellula e cellula
+* kopd-0104 [Covid-19] Vilket virus orsakar sjukdomen covid-19? → Sars-cov-2
+* kopd-0105 [Covid-19] Vilka två läkemedelsbolag utvecklade covid-19-vaccinet Comirnaty? → Biontech och Pfizer
+* kopd-0106 [Covid-19] Vilket land utvecklade covid-19-vaccinet Sputnik V? → Ryssland
+* kopc-0062 [Dagen efter] Hur lång tid efter en ovan ansträngning brukar träningsvärken framträda? → 24–72 timmar
+* kopc-0094 [Dansträning] Vilken av dessa rytmer är en av de fyra grundrytmerna i zumba? → Merengue
 kopb-0015 [Delad hjärna] Vad upptäckte Roger Sperry, som fick Nobelpriset 1981, genom att studera patienter med avskuren hjärnbalk? → Att hjärnhalvorna har olika funktioner
+* kopc-0135 [Det bränner] Vad orsakar halsbränna? → Magsaft som når matstrupen
+* kopc-0081 [Det sover!] Vad är den medicinska termen för domningar och nedsatt känsel? → Hypoestesi
+* kopc-0040 [Dieter] Vad står förkortningen LCHF för? → Low Carb High Fat
+* kopc-0119 [Dieter] Vad kallas kosten som ska efterlikna vad människan åt som jägare och samlare? → Stenålderskost
+* kopc-0120 [Dieter] Vilket näringsämne begränsas framför allt i Atkinsdieten? → Kolhydrater
+* kopc-0210 [Dieter] Vilken kost kännetecknas av mycket grönsaker, bönor, olivolja och fisk men lite rött kött? → Medelhavskost
+* kopc-0005 [Djur och vitaminer] Vilket vanligt husdjur kan, liksom människan, inte tillverka sitt eget C-vitamin? → Marsvinet
 kopb-0059 [Drömmar] Vad kallas det när man är medveten om att man drömmer, mitt i drömmen? → Klardrömmande
 kopb-0066 [Drömmar] Vad hette Sigmund Freuds grundläggande bok från 1900 om drömmar och det omedvetna? → Drömtydning
 kopb-0178 [Drömmar] Från vilket folktroväsen kommer ordet mardröm? → Maran
+* kopc-0137 [Drömsömn] Hur många gånger per natt brukar man ha en period av REM-sömn? → Fyra eller fem
 kopa-0211 [Dubbelspiralen] Vilket socker ingår i DNA-molekylens byggstenar? → Deoxiribos
 kopb-0062 [Dygnet runt] Vad betyder det latinska uttryck som gett namn åt de cirkadiska rytmerna? → Ungefär en dag
 kopb-0063 [Dygnet runt] Vad kallas tröttheten som uppstår när man snabbt reser över flera tidszoner? → Jetlag
 kopb-0064 [Dygnet runt] Åt vilket håll tycker de flesta att det är svårast att resa när det gäller jetlag? → Österut
+* kopc-0058 [Energi i vila] Vad kallas den energi som kroppen gör av med i vila, bara för att organen ska fungera? → Basalomsättning
+* kopc-0127 [Energikällor] Vilka två näringsämnen ger kroppen energi förutom kolhydrater? → Fett och protein
 kopb-0143 [Epidemier] Vilken sjukdoms utbrott i London 1854 spårade läkaren John Snow till en vattenpump? → Kolera
 kopb-0244 [Epidemier] Vilket organ drabbar tuberkulos framför allt? → Lungorna
 kopb-0245 [Epidemier] Vilken sorts smittämne orsakade smittkoppor? → Ett virus
+* kopd-0003 [Epidemier] Vilket år spred sig epidemin engelska svetten från England över kontinenten och nådde även Sverige? → 1529
+* kopd-0012 [Epidemier] Vilken virussjukdom hos nötkreatur förklarade FN officiellt som utrotad år 2011? → Boskapspest
+* kopd-0023 [Epidemier] Vilken sorts organism orsakar malaria? → Encelliga parasiter
+* kopd-0164 [Epidemier] I vilken amerikansk delstat ligger Tulare, som gett harpesten namnet tularemi? → Kalifornien
+* kopd-0123 [Fackord] Vad heter lunginflammation med ett fackord? → Pneumoni
+* kopd-0124 [Fackord] Vad kallas blindtarmsinflammation med ett fackord? → Appendicit
+* kopd-0001 [Farsoter] Efter vilken bysantinsk kejsare har pesten som härjade i östra Medelhavsområdet på 540-talet fått sitt namn? → Justinianus I
+* kopd-0004 [Farsoter] I vilken stad gjordes 1494–1495 de första skriftliga anteckningarna om en syfilisepidemi i Europa? → Neapel
+* kopd-0014 [Farsoter] Vilket år drabbades Sverige för första gången av kolera? → 1834
+* kopd-0130 [Farsoter] Vilket år påträffades ebolaviruset för första gången? → 1976
+* kopd-0176 [Farsoter] Vad kallades den medeltida sjukdom som ofta orsakades av giftet i mjöldryga? → Antoniuseld
+* kopc-0125 [Fasta] Vad bestämmer periodisk fasta, till skillnad från de flesta dieter? → När man ska äta
+* kopc-0214 [Fasta] Vad innebär 5:2-dieten? → Man äter mycket lite två dagar i veckan
+* kopc-0147 [Fet fisk] Vilka livsmedel är särskilt rika på D-vitamin? → Fet fisk som lax och sill
+* kopc-0031 [Fett i blodet] I vad hittade man först kolesterol, vilket också syns i ämnets namn? → Gallstenar
+* kopc-0032 [Fett i blodet] Varifrån kommer den största delen av kroppens kolesterol? → Den tillverkas i kroppen
+* kopc-0116 [Fett i köket] Vilket av dessa fetter består till omkring 93 procent av mättat fett? → Kokosfett
+* kopc-0233 [Fett på djupet] Vad kallas det fett som samlas runt organen i bukhålan och runt tarmarna? → Visceralt fett
+* kopc-0033 [Fettets hemligheter] Vid vilken industriell behandling av fetter och oljor bildas transfett? → Delvis härdning
+* kopc-0034 [Fettets hemligheter] Vad syftar ordet omega på i namnet omega-3-fettsyra? → Den sista kolatomen i kedjan
+* kopc-0217 [Fettets hemligheter] Vad kallas fett vars fettsyror har minst två dubbelbindningar? → Fleromättat
+* kopc-0220 [Fettets hemligheter] Vilket fett har högst smältpunkt, mättat eller omättat? → Mättat fett
+* kopd-0089 [Fingeravtryck] Har enäggstvillingar likadana fingeravtryck? → Nej, inte ens enäggstvillingar har det
+* kopd-0090 [Fingeravtryck] Vilken brittisk antropolog vidareutvecklade 1892 metoden att identifiera människor med fingeravtryck? → Francis Galton
+* kopc-0104 [Flåset] Vad kallas kroppens förmåga att orka arbeta länge, på slang även kondis eller flåset? → Kondition
 kopb-0092 [Fobier] Vad är man rädd för om man lider av klaustrofobi? → Att bli instängd
 kopb-0093 [Fobier] Vad kallas fobin för offentliga platser, ibland kallad torgskräck? → Agorafobi
 kopb-0094 [Fobier] Vilket tal är man rädd för om man lider av triskaidekafobi? → 13
@@ -126,22 +203,55 @@ kopa-0014 [Foten] Vilket är det största av fotrotens ben? → Hälbenet
 kopb-0067 [Freud] Vilken möbel fick Sigmund Freuds patienter ligga på medan de berättade fritt? → En soffa
 kopb-0068 [Freud] Sigmund Freud avled 1939 – i vilken stad? → London
 kopb-0114 [Freud] Vad hette Sigmund Freuds dotter som blev en känd barnpsykoanalytiker i England? → Anna Freud
+* kopd-0158 [Frisk luft] Vad betyder det latinska ord som gett namn åt sanatorium? → Bota
+* kopd-0231 [Frisyrer] Vad kallas munkarnas rakade hjässa? → Tonsur
+* kopd-0232 [Frisyrer] Vad fick Ludvig XIV att börja använda peruk som 19-åring? → Håravfall
+* kopd-0233 [Frisyrer] Vilket djurs fett ingick i 1700- och 1800-talens pomada för håret? → Björnens
+* kopd-0234 [Frisyrer] På vilken ö finns avbildningar av dreadlocks som är omkring 3 600 år gamla? → Kreta
+* kopd-0235 [Frisyrer] Vilka idrottare har gett namn åt frisyren med kort lugg och långt hår i nacken? → Ishockeyspelare
+* kopd-0236 [Frisyrer] Vad betyder det franska ord som gett oss ordet polisonger? → Tjuvpojke
+* kopc-0170 [Frukt och medicin] Vilken frukts juice visade sig i början av 1990-talet öka koncentrationen av flera läkemedel i blodet? → Grapefrukt
 vet-0105 [Fysikens giganter] För vilken upptäckt fick Albert Einstein Nobelpriset i fysik? → Fotoelektriska effekten
+* kopc-0015 [Färgat vitamin] Vilket vitamin används som gult livsmedelsfärgämne med E-nummer 101? → Riboflavin
 kopb-0030 [Färgblindhet] Vilken kemist skrev 1794 den första vetenskapliga avhandlingen om färgblindhet, som han själv hade? → John Dalton
 kopb-0031 [Färgblindhet] Vilken är den vanligaste formen av färgblindhet? → Röd-grönblindhet
 kopb-0088 [Färgseende] Vilka färger får efterbilden när man stirrat länge på en färgad bild och sedan tittar på en vit yta? → Komplementfärger
+* kopd-0126 [Fästingar] Vilken sorts smittämne orsakar borreliainfektion? → En bakterie
+* kopd-0127 [Fästingar] Vad kallas den fästingburna sjukdomen TBE också i Sverige, efter ett kustområde norr om Stockholm? → Roslagssjukan
+* kopd-0203 [Födelsemyter] Vilken romare sägs i en seglivad sägen ha fötts med kejsarsnitt? → Julius Caesar
 kopa-0141 [Före födseln] Ungefär hur många veckor varar en genomsnittlig graviditet? → 40 veckor
 kopa-0142 [Före födseln] Vad är naveln ett ärr efter? → Navelsträngen
 kopa-0143 [Före födseln] Vad heter moderkakan på latin? → Placenta
 kopa-0149 [Före födseln] Vad kallas vätskan som omger fostret i livmodern? → Fostervatten
-kopa-0150 [Före födseln] Vad består fostervattnet till största delen av senare under graviditeten? → Fostrets urin
+kopa-0150 [Före födseln] Vad består vätskan inne i fosterhinnorna till största delen av senare under graviditeten? → Fostrets urin
 kopa-0158 [Före födseln] Ungefär hur många veckor efter befruktningen börjar ett människoembryo kallas foster? → 8–9 veckor
-kopb-0173 [Förväntningar] Vad kallas motsatsen till placeboeffekten, när negativa förväntningar förvärrar symtomen? → Noceboeffekten
+* kopc-0222 [Förkortningar] Vad står förkortningen RDI för i samband med vitaminer och mineraler? → Rekommenderat dagligt intag
+* kopd-0057 [Förlossning] Vilka bedöms med den poängskala som läkaren Virginia Apgar introducerade 1953? → Nyfödda barn
+* kopd-0131 [Förr i tiden] Vad kallas lepra också på svenska? → Spetälska
+* kopd-0133 [Förr i tiden] Vilken sjukdom kallades förr bland annat lungsot och tvinsot? → Tuberkulos
+* kopd-0169 [Förr i tiden] Vilken sjukdom kallades förr nervfeber? → Tyfoidfeber
+* kopc-0231 [Första mjölken] Vad kallas den mjölk som bildas de första dagarna efter en förlossning? → Råmjölk
+* kopd-0191 [Första patienten] Vad arbetade Albert Alexander som, den förste som fick penicillin insprutat 1941? → Polis
+* kopd-0192 [Första patienten] Vilken medicin fick trettonåringen Leonard Thompson som förste patient i januari 1922? → Insulin
+* kopc-0221 [Förstadier] Vad kallas ett förstadium som kroppen kan omvandla till ett verksamt vitamin? → Provitamin
+* kopc-0018 [Försöksdjuren] Vilka djur blev förlamade när läkaren Christiaan Eijkman fodrade dem med polerat ris på 1890-talet? → Höns
+kopb-0173 [Förväntningar] Vad kallas det när negativa förväntningar förvärrar symtomen? → Noceboeffekten
 kopb-0174 [Förväntningar] Vad betyder det latinska ordet placebo? → Jag ska behaga
+* kopc-0234 [Fötterna] Vad kallas det när fotvalvet är sänkt? → Plattfot
+* kopc-0235 [Fötterna] Vilken kroppsdel står snett vid hallux valgus? → Stortån
 kopa-0091 [Gallan] Vilket organ tömmer ut galla i tolvfingertarmen när vi äter? → Gallblåsan
 kopa-0092 [Gallan] Vad gör gallsalterna med fettet i maten? → Emulgerar det
 kopa-0230 [Gallan] Vilken form brukar gallblåsan beskrivas ha? → Päronformad
 kopa-0236 [Gallan] Vilken färg har galla? → Gul- eller grönaktig
+* kopd-0150 [Gamla apoteket] Vilken drog var den verksamma ingrediensen i den gamla medicinen laudanum? → Opium
+* kopd-0188 [Gamla apoteket] Vad malde europeiska apotekare förr till medicinen mumia? → Mumier
+* kopc-0091 [Gamla ord] Vilken sjukdom kallades förr i dagligt tal för sockersjuka? → Diabetes
+* kopd-0062 [Gamla sjukdomsnamn] Vad kallade Georges Gilles de la Tourette ursprungligen det syndrom som senare fick hans namn? → Tics-sjukan
+* kopd-0132 [Gamla sjukdomsnamn] Vad kallas polio med ett äldre svenskt namn? → Barnförlamning
+* kopd-0168 [Gamla sjukdomsnamn] Vilken sjukdom kallades förr rödsot? → Dysenteri
+* kopd-0170 [Gamla sjukdomsnamn] Vilken sjukdom har kallats stryparsjukan? → Difteri
+* kopc-0017 [Gammal huskur] Vilket livsmedel blev på 1800-talet vanligt för att behandla engelska sjukan? → Fiskleverolja
+* kopd-0182 [Gammal läkekonst] Vad kallas den gamla behandlingen där man tappade patienten på blod? → Åderlåtning
 kopb-0157 [Gammal medicin] Vilka djur användes förr inom medicinen vid åderlåtning? → Blodiglar
 kop-0094 [Gener och DNA] Vilken brittisk forskares röntgenstudier bidrog till att visa att DNA har formen av en dubbelspiral? → Rosalind Franklin
 kop-0095 [Gener och DNA] Vad hette fåret som 1996 blev det första däggdjur som klonats från en cell från ett vuxet djur? → Dolly
@@ -149,6 +259,10 @@ kop-0100 [Gener och DNA] Vid vilket svenskt universitet gjorde Emmanuelle Charpe
 kop-0146 [Gener och DNA] Vilken metod för att mångfaldiga DNA fick Kary Mullis Nobelpriset i kemi 1993 för? → PCR
 kopa-0120 [Genetiska koden] Av hur många kvävebaser består ett kodon i den genetiska koden? → Tre
 kopa-0121 [Genetiska koden] Vad står bokstaven U för bland kvävebaserna i RNA? → Uracil
+* kopd-0149 [Gift och bot] Till vad användes curare av ursprungsfolk i Sydamerika? → Pilgift
+* kopc-0030 [Glutenfritt] Vilken del av matsmältningskanalen får skadad slemhinna vid celiaki? → Tunntarmen
+* kopc-0161 [God morgon] När på dygnet är halten av hormonet kortisol normalt som högst? → Vid uppvaknandet
+* kopc-0149 [Goda bakterier] Vad kallas kost eller kosttillskott med levande bakterier som sägs vara bra för hälsan? → Probiotika
 kopb-0241 [Grekiska ord] Vad betyder ordet nostalgi ordagrant, av grekiskans nostos och algos? → Smärtan av hemlängtan
 kopa-0137 [Grekiska rötter] Det grekiska ordet hepar syftar på vilket organ? → Levern
 kopa-0138 [Grekiska rötter] Vilket organ heter gaster på grekiska? → Magsäcken
@@ -157,6 +271,10 @@ kopb-0040 [Grundsmaker] Vilken grundsmak är känd under sitt japanska namn? →
 kopb-0041 [Grundsmaker] Vilken japansk kemist slog 1908 fast vad som ger grundsmaken umami? → Kikunae Ikeda
 kopb-0131 [Grå celler] Den så kallade grå substansen har en annan färg i en levande hjärna – vilken? → Rosa
 kopb-0171 [Grå celler] Vad kallas nervsystemets förmåga att förändras som svar på det som händer i och omkring oss? → Neuroplasticitet
+* kopc-0048 [Gympasset] Vad kallade Joseph Pilates själv den träningsform som i dag bär hans namn? → Contrology
+* kopc-0049 [Gympasset] Från vilket land kom Joseph Pilates, som skapade träningsformen pilates? → Tyskland
+* kopc-0093 [Gympasset] Vad kallas helkroppsövningen där man från stående hukar sig, hoppar bakåt till armhävningsläge och sedan hoppar upp igen? → Burpee
+* kopc-0112 [Gympasset] Vilken del av kroppen tränar man främst med övningen knäböj? → Nedre delen av kroppen
 kopa-0059 [Halsen] Vilka artärer, en på var sida av halsen, försörjer hjärnan och ansiktet med syresatt blod? → Halsartärerna
 kopa-0073 [Halsen] Vad heter halsmandlarna på fackspråk? → Tonsiller
 kopa-0177 [Halsen] Var i kroppen sitter sköldkörteln? → I halsen
@@ -164,6 +282,12 @@ kopa-0012 [Handen] Hur många ben finns det i en människohand? → 27
 kopa-0013 [Handen] Av hur många små ben är handloven uppbyggd? → Åtta
 kopa-0157 [Handen] Hur många falanger, alltså små rörben, har vart och ett av fingrarna utom tummen? → Tre
 kopa-0217 [Handen] Vad skiljer tummen från de andra fingrarna? → Den är motsättlig
+* kopc-0115 [Hela kornet] Vilka tre delar av sädeskornet ska finnas med för att något ska räknas som fullkorn? → Kli, frövita och grodd
+* kopd-0187 [Helgon] Mot vilket besvär åkallas helgonet Apollonia? → Tandvärk
+* kopc-0132 [Het sommar] Vad kallas det livsfarliga tillstånd då kroppstemperaturen på kort tid blir onormalt hög, till exempel i stark hetta? → Värmeslag
+* kopc-0079 [Hick!] Vad är det som ger upphov till själva ljudet när man hickar? → Stämbanden slår ihop
+* kopc-0174 [Hick!] Hos vilka kan man med ultraljud se att hicka förekommer? → Hos foster
+* kopd-0134 [Hiv och aids] Vilket tillstånd leder en obehandlad hivinfektion slutligen till? → Aids
 kop-0051 [Hjärnan] Vad heter det band av nervfibrer som förbinder hjärnans två halvor? → Hjärnbalken
 kop-0052 [Hjärnan] Ungefär hur mycket väger en vuxen människas hjärna? → 1,2–1,4 kilo
 kop-0061 [Hjärnan] Vad kallas nervceller som är aktiva både när man själv utför en handling och när man ser någon annan utföra den? → Spegelneuroner
@@ -174,7 +298,9 @@ kopb-0002 [Hjärnan] Ungefär hur många nervceller finns i en vuxen människas 
 kopb-0003 [Hjärnan] Vad heter hjärnstammens nedersta del, som ligger närmast ryggmärgen? → Förlängda märgen
 kopb-0004 [Hjärnan] Vilken del av hjärnan, belägen under talamus, kopplar ihop hjärnan med kroppens hormonsystem? → Hypotalamus
 kopb-0005 [Hjärnan] Vilken tysk läkare har gett namn åt hjärnans centrum för språkförståelse? → Carl Wernicke
+* kopd-0227 [Hjärnan] Vilket organ skadas vid Creutzfeldt–Jakobs sjukdom? → Hjärnan
 vet-0110 [Hjärnan] Vilken del av hjärnan har framför allt hand om balans och koordination av rörelser? → Lillhjärnan
+* kopd-0051 [Hjärnan mäts] Vilken metod för att registrera hjärnans elektriska aktivitet utvecklade tysken Hans Berger? → EEG
 kopb-0011 [Hjärnans gåtor] Vad drevs rakt igenom huvudet på järnvägsarbetaren Phineas Gage 1848, som han överlevde? → En järnstång
 kopb-0012 [Hjärnans gåtor] Vilken förmåga förlorade patienten Henry Molaison efter att delar av hans hippocampus opererats bort 1953? → Att lagra nya minnen
 kopb-0120 [Hjärnans gåtor] Vilken neurolog skrev boken Mannen som förväxlade sin hustru med en hatt? → Oliver Sacks
@@ -199,7 +325,9 @@ kopa-0056 [Hjärtat] Vad kallas de blodkärl som försörjer själva hjärtmuske
 kopa-0057 [Hjärtat] Vad kallas den hinna som omsluter hjärtat? → Hjärtsäcken
 kopa-0060 [Hjärtat] I vilken av hjärtats kamrar är muskelväggen tjockast? → Vänster kammare
 kopa-0188 [Hjärtat] Vad kallas hjärtats två övre hjärtrum? → Förmak
-kopa-0061 [Hjärtats el] Vilken del av hjärtats retledningssystem tar emot impulsen direkt efter sinusknutan? → AV-knutan
+* kopd-0138 [Hjärtat byts] Vilken kirurg utförde världens första hjärttransplantation på en människa 1967? → Christiaan Barnard
+* kopd-0139 [Hjärtat byts] I vilken stad gjordes Sveriges första hjärttransplantation 1984? → Göteborg
+kopa-0061 [Hjärtats el] Vilken del av hjärtats retledningssystem fördröjer impulsen mellan förmaken och kamrarna? → AV-knutan
 kopa-0195 [Hjärtats el] Vad registrerar man med ett EKG? → Hjärtats elektriska aktivitet
 kopa-0246 [Hjärtslaget] Vad kallas hjärtats fyllnadsfas, när blodet strömmar in i kamrarna? → Diastole
 kop-0005 [Hormoner] Vilket grundämne behöver sköldkörteln för att kunna bilda sina hormoner? → Jod
@@ -211,10 +339,23 @@ kopa-0075 [Hormoner] Vilket hormon från bukspottkörteln höjer blodsockret och
 kopa-0079 [Hormoner] Vilket av sköldkörtelns viktigaste hormoner förkortas T4? → Tyroxin
 kopa-0080 [Hormoner] I vilket organ bildas hormonet erytropoetin, EPO, som styr bildningen av röda blodkroppar? → Njurarna
 kopa-0156 [Hormoner] Vilket av kroppens organsystem insöndrar hormoner? → Endokrina systemet
+* kopc-0232 [Hormoner] Under inverkan av vilket hormon produceras bröstmjölk? → Prolaktin
 vet-0097 [Hormoner] I vilket organ bildas hormonet insulin? → Bukspottkörteln
+* kopd-0181 [Hos barberaren] Vad står det röda för i barberarens traditionella röd- och vitrandiga stång? → Blod
+* kopd-0165 [Hos grannarna] Vad heter sorkfeber på norska? → Musepest
+* kopc-0130 [Hos läkaren] Vad händer med benet när läkaren ger ett lätt slag strax under knäskålen? → Det sträcks ut
 kopa-0134 [Hos tandläkaren] Vad kallas läran om tänder? → Odontologi
 kopa-0135 [Hos tandläkaren] Vilken bakterie är en av de främsta orsakerna till karies? → Streptococcus mutans
 kopa-0173 [Hos tandläkaren] Vad bildas när plack på tänderna förkalkas? → Tandsten
+* kopd-0073 [Hos tandläkaren] Vad kallas läran om tandreglering? → Ortodonti
+* kopd-0077 [Hos tandläkaren] Vad heter tandköttet på fackspråk? → Gingiva
+* kopd-0082 [Hos tandläkaren] Vad kallas tandlossning med ett fackord? → Parodontit
+* kopc-0144 [Hostattack] Vad kallas det när mat eller dryck hamnar fel i luftvägarna så att man börjar hosta? → Felsväljning
+* kopd-0239 [Hudbesvär] Vilken växt har gett namn åt de kliande utslag som kallas urtikaria? → Brännässla
+* kopd-0240 [Hudbesvär] Vad orsakar ringorm? → En svamp
+* kopd-0241 [Hudbesvär] Var på kroppen får man oftast liktornar? → På fötterna
+* kopd-0242 [Hudbesvär] Smittar psoriasis? → Nej
+* kopd-0243 [Hudbesvär] Vad kallas en ansamling av var under huden? → Böld
 kop-0041 [Huden] Vilket protein utgör grunden i hår och naglar? → Keratin
 kop-0043 [Huden] Vilket pigment är viktigast för att bestämma hudens färg? → Melanin
 kop-0118 [Huden] Vad kallas de små åsar i huden som bildar fingeravtryckens mönster? → Papillarlinjer
@@ -226,16 +367,47 @@ kopa-0129 [Huden] Vilka celler i huden bildar pigmentet melanin? → Melanocyter
 kopa-0131 [Huden] Ungefär hur stor yta har huden hos en vuxen människa? → Mellan 1,5 och 2 kvadratmeter
 kopa-0208 [Huden] Vilket av hudens tre huvudskikt består mestadels av fett? → Underhuden
 kopa-0249 [Huden] I hur många huvudskikt brukar huden delas in? → Tre
+* kopd-0083 [Huden] Vad heter hud på latin? → Cutis
+* kopd-0088 [Huden] Vad kallas de små bruna prickar på huden som ofta blir fler och mörkare i solen? → Fräknar
+* kopd-0135 [Huden] Vad kallas de små öppningar i huden där svett och talg kommer ut? → Porer
+* kopd-0244 [Huden] Vad kallas den ojämna hud som också går under namnet apelsinhud? → Celluliter
+* kopd-0245 [Huden] Vad är ett naevus i vardagligt tal? → Ett födelsemärke
 vrl-0145 [Huden] Vad kallas hudens yttersta lager? → Överhuden
+* kopd-0085 [Hudsjukdomar] Vilken autoimmun sjukdom gör att huden och håret förlorar sitt pigment i fläckar? → Vitiligo
+* kopd-0087 [Hudsjukdomar] Vad kallas den farligaste formen av hudcancer? → Malignt melanom
+* kopd-0092 [Hudsjukdomar] Vilken sjukdom måste man ha haft för att kunna få bältros? → Vattkoppor
+* kopd-0094 [Hudsjukdomar] Vad orsakar den kliande hudsjukdomen skabb? → Ett kvalster
 kopa-0082 [Hungerhormon] Vilket hormon, som bildas i magsäcken, stimulerar aptiten och ökar före måltider? → Ghrelin
+* kopc-0047 [Hur jobbigt?] Mellan vilka tal går den klassiska skalan för upplevd ansträngning, RPE-skalan? → 6 och 20
 kopa-0105 [Huvudet] Vad kallas hålrummen i skallbenet runt näsan, som kan bli inflammerade vid förkylning? → Bihålor
+* kopc-0114 [Huvudvärk] Vad betyder det grekiska ord som ordet migrän kommer från? → Halva huvudet
 kopb-0069 [Hypnos] Från det grekiska ordet för vad kommer ordet hypnos? → Sömn
 kopb-0070 [Hypnos] Efter vilken tysk läkare på 1700-talet har mesmerism fått sitt namn? → Franz Mesmer
+* kopc-0186 [Hälsokost] Vilken gröt förknippas med den finlandssvenske hälsoförespråkaren Are Waerland? → Kruska
+* kopc-0187 [Hälsokost] Vilken amerikansk förespråkare för vegetarisk kost har gett namn åt grahamsmjöl? → Sylvester Graham
+* kopd-0076 [Hål i tänderna] Vilken syra bildar bakterierna som ger karies? → Mjölksyra
 kopa-0227 [Hård träning] Vilken syra bildas i musklerna vid syrebrist och ansågs förr orsaka muskelsmärta vid hård ansträngning? → Mjölksyra
 kopa-0130 [Håret] Ungefär hur många hårstrån tappar man normalt per dag? → Upp till 100
 kopa-0145 [Håret] Ungefär hur mycket växer håret på huvudet på en månad? → Ungefär 1 centimeter
+* kopd-0097 [Håret] Vad kallas den del i huden som omger hårets rot? → Hårsäck
+* kopd-0099 [Håret] Vad kallas det tunna hår som bland annat finns hos foster och spädbarn? → Lanugo
+* kopd-0102 [Håret] Vilket hormon anses få hårsäckarna att krympa vid manligt håravfall? → Dihydrotestosteron
+* kopd-0120 [Håret] Vad består mjäll i håret av? → Döda hudceller
+* kopd-0247 [Håret] Vad gör den som lider av trikotillomani? → Rycker ut sitt hår
+* kopd-0098 [Hårfina frågor] Vilken färg har grått eller vitt hår egentligen? → Ljust gul
+* kopd-0101 [Hårfina frågor] Vad kallas håravfall med ett fackord? → Alopeci
+* kopd-0103 [Hårfina frågor] Ungefär hur lång tid tar det för en ögonfrans att växa ut? → 4–8 veckor
+* kopd-0137 [Hårfina frågor] Varför blir håret grått eller vitt? → Det förlorar sitt pigment
+* kopd-0100 [Hårfärg] Vilket pigment finns det mycket av i rött hår? → Feomelanin
+* kopc-0051 [Högintensivt] Från vilket land kom forskaren som gett namn åt den korta högintensiva intervallträningen tabata? → Japan
+* kopc-0052 [Högintensivt] Hur lång vila har man mellan de 20 sekunder långa arbetsintervallerna i ett typiskt tabatapass? → 10 sekunder
+* kopc-0076 [Högt upp] Från ungefär vilken höjd över havet kan höjdsjuka börja uppstå? → 2 500 meter
+* kopc-0188 [Högt upp] Över vilken höjd anges ofta att den så kallade dödszonen börjar, där syret inte räcker för att upprätthålla liv? → 8 000 meter
+* kopc-0239 [Högt upp] Skyddar god kondition mot höjdsjuka? → Nej, det hänger inte direkt ihop
 kopb-0083 [Hörselvillor] Vad kallas effekten när det vi ser av en talares läppar ändrar det ljud vi tycker oss höra? → McGurk-effekten
 kopb-0222 [Hörselvillor] Vilket ord hörde många i stället för Yanny i den omtalade ljudillusionen från 2018? → Laurel
+* kopd-0246 [I ansiktet] Vad är ögonbrynens huvuduppgift? → Hålla svett och regn borta från ögonen
+* kopd-0199 [I badrumsskåpet] Vad var munvattnet Listerine tänkt som när det togs fram på 1800-talet? → Desinfektionsmedel vid operationer
 kop-0008 [I blodet] Ungefär hur länge lever en röd blodkropp hos en vuxen människa? → Cirka 120 dagar
 kop-0009 [I blodet] Vad saknar människans mogna röda blodkroppar, till skillnad från de flesta andra celler? → Cellkärna
 kop-0010 [I blodet] Vilka små cellfragment i blodet täpper igen sår och hejdar blödningar? → Blodplättar
@@ -247,18 +419,40 @@ kopa-0044 [I blodådrorna] Ungefär hur stor del av blodets volym utgörs av rö
 kop-0030 [I halsen] Vad heter det som fälls ner när vi sväljer, så att maten inte hamnar i luftstrupen? → Struplocket
 kop-0031 [I halsen] I vilken del av halsen sitter stämbanden? → Struphuvudet
 kop-0032 [I halsen] Vilket brosk bildar det utskott på halsen som kallas adamsäpple? → Sköldbrosket
+* kopc-0129 [I kastrullen] Vilken sorts vitaminer lakas lätt ur med kokvattnet när man kokar grönsaker? → De vattenlösliga
+* kopc-0203 [I köttdisken] Vilket sorts kött är särskilt rikt på B1-vitaminet tiamin? → Fläskkött
+* kopd-0065 [I läkarväskan] Vilket instrument för att se stämbanden uppfann sångpedagogen Manuel García år 1854? → Laryngoskopet
+* kopd-0068 [I läkarväskan] Vad mäter man med en febertermometer? → Kroppstemperaturen
+* kopd-0070 [I läkarväskan] Vad används en defibrillator till? → Att ge elstötar vid hjärtstillestånd
 kop-0104 [I magen] Vilket enzym i saliven börjar bryta ner stärkelse redan i munnen? → Amylas
 kop-0105 [I magen] Vilken syra finns i magsaften? → Saltsyra
 kop-0106 [I magen] Ungefär hur lång är en människas tunntarm normalt? → 3–5 meter
 kop-0107 [I magen] Vad kallas de rytmiska muskelsammandragningar som för maten framåt genom tarmen? → Peristaltik
 kop-0108 [I magen] Vilket enzym bryter ner mjölksockret laktos? → Laktas
+* kopc-0215 [I magen] Vad kallas samlingsnamnet för de bakterier och andra mikroorganismer som lever naturligt i tarmen? → Tarmflora
+* kopc-0095 [I motionsspåret] Vad kallas ett belyst motionsspår i skogen, där det ofta dras skidspår på vintern? → Elljusspår
 kopa-0096 [I munnen] Människans saliv kommer främst från hur många par stora spottkörtlar? → Tre
 kopa-0097 [I munnen] Till ungefär hur stor del består saliv av vatten? → 99,5 procent
+* kopd-0072 [I munnen] Vilka av människans tänder har det längsta rotfästet? → De övre hörntänderna
+* kopd-0075 [I munnen] Vad kallas tandens innersta del, som har blodkärl och nerver? → Pulpan
+* kopd-0230 [I munnen] Vilket gummiliknande material brukar användas vid rotfyllning? → Guttaperka
+* kopc-0145 [I näsan] Vilken nytta gör snoret för luften vi andas in? → Det fungerar som ett luftfilter
+* kopc-0195 [I räcket] Vilka muskler aktiveras främst när man drar sig upp i ett räcke (pull-up)? → Breda ryggmuskeln och biceps
+* kopd-0095 [I solen] Vad står förkortningen SPF för på solskyddsmedel? → Sun protection factor
+* kopd-0136 [I solen] Vilken sorts strålning gör att huden blir solbränd? → Ultraviolett strålning
+* kopd-0238 [I solen] Vilken modeskapare bidrog till att göra solbränna modernt på 1920-talet? → Coco Chanel
 kopa-0087 [I tarmen] Vad heter den första delen av tunntarmen, direkt efter magsäcken? → Tolvfingertarmen
 kopa-0088 [I tarmen] Tunntarmen består av tolvfingertarmen, tomtarmen och vilken tredje del? → Krumtarmen
 kopa-0094 [I tarmen] Ungefär hur lång är tjocktarmen hos en människa? → 1,5 meter
 kopa-0154 [I tarmen] Vilken är matsmältningskanalens längsta del? → Tunntarmen
 kopa-0221 [I tarmen] Vad är en av tjocktarmens viktigaste uppgifter? → Att ta upp vatten och natrium
+* kopd-0113 [I vården] Vilken yrkesgrupp bistår och övervakar den födande vid en förlossning? → Barnmorskor
+* kopd-0118 [I vården] Vad kallas apparaten som hjälper patienter att andas genom att pressa in luft i lungorna? → Respirator
+* kopc-0074 [I örat] I vilka två sorter finns människans öronvax? → Vått och torrt
+* kopc-0098 [Idrottsskador] På vilken sida av armbågen sitter smärtan vid tennisarmbåge? → Utsidan
+* kopc-0099 [Idrottsskador] Var i kroppen gör det ont vid benhinneinflammation, en vanlig löparskada? → I underbenen
+* kopc-0179 [Idrottsskador] Vad kallas de små sprickor i ett ben som uppstår av upprepad överbelastning, till exempel hos löpare? → Stressfraktur
+* kopc-0196 [Idrottsskador] Vad kallas skadan när flera muskelfibrer i en muskel går sönder? → Muskelbristning
 kop-0068 [Immunförsvaret] Vilken bokstav liknar antikropparna i vårt immunförsvar till formen? → Y
 kop-0069 [Immunförsvaret] Vilka vita blodceller bildar antikroppar? → B-celler
 kop-0070 [Immunförsvaret] I vilket organ, som gett dem deras namn, mognar immunförsvarets T-celler? → Brässen (tymus)
@@ -266,20 +460,43 @@ kop-0151 [Immunförsvaret] Vilka celler i blodet ingår i immunförsvaret och sk
 kopa-0062 [Immunförsvaret] Vad kallas det när en cell i immunförsvaret omsluter och äter upp en bakterie? → Fagocytos
 kopa-0066 [Immunförsvaret] Vad kallas ett kroppsfrämmande ämne som framkallar en reaktion hos immunförsvaret och får kroppen att bilda antikroppar? → Antigen
 kopa-0203 [Immunförsvaret] Vad kallas sjukdomar där kroppen bildar antikroppar mot sina egna friska vävnader? → Autoimmuna sjukdomar
+* kopc-0216 [Inbyggt element] Vilken typ av fettvävnad har som främsta uppgift att producera värme och finns främst hos nyfödda? → Brunt fett
 kopa-0072 [Infektioner] Vad består var, alltså pus, huvudsakligen av? → Vita blodkroppar
 kopa-0069 [Inflammation] Vad betyder dolor, ett av inflammationens klassiska latinska kännetecken? → Smärta
+* kopd-0215 [Inflammerat] Vilket organ är inflammerat vid hepatit? → Levern
+* kopd-0217 [Inflammerat] Vad är gastrit? → Magkatarr
+* kopd-0219 [Inflammerat] Vad är meningit? → Hjärnhinneinflammation
+* kopd-0249 [Inflammerat] Vilken del av kroppen drabbas vid astma? → Luftvägarna
 kopb-0199 [Inlärning] Vad kallas inlärning där beteenden förstärks eller släcks ut beroende på sina konsekvenser? → Operant betingning
 kop-0001 [Inre organ] Vilket är människokroppens största körtel? → Levern
 kop-0002 [Inre organ] Vilka organ bildar urin? → Njurarna
 kop-0003 [Inre organ] Vilket organ i buken bryter ner gamla blodkroppar och bildar vita blodkroppar till immunförsvaret? → Mjälten
+* kopd-0064 [Instrument] Vilken kroppsdel tittar man i med ett otoskop? → Öronen
+* kopd-0066 [Instrument] Av vilket material var det allra första stetoskopet från 1816? → Trä
+* kopd-0069 [Instrument] Vad kallas den lilla raka kniven med utbytbart blad som används inom kirurgin? → Skalpell
+* kopd-0157 [Instrument] Vilken del av ögat undersöker läkaren med ett oftalmoskop? → Ögonbotten
 kopb-0116 [Intelligens] Vilket värde är medelvärdet på en IQ-skala? → 100
 kopb-0117 [Intelligens] Efter arbeten av vilken tysk psykolog har begreppet intelligenskvot, IQ, kommit till? → William Stern
 kopb-0118 [Intelligens] Vad kallas tendensen att resultaten på intelligenstester under lång tid har blivit högre för varje år? → Flynneffekten
 kopb-0119 [Intelligens] Vilken psykolog lanserade 1983 teorin om multipla intelligenser? → Howard Gardner
+* kopc-0050 [Intervaller] Vilken del av passet är det egentligen som har gett intervallträningen dess namn? → Viloperioderna
+* kopc-0090 [Jogga och plocka] Vad gör man under ploggning, förutom att jogga? → Plockar upp skräp
 kopb-0065 [Kaffe och sömn] Vilken tröttande signalsubstans blockerar koffein i hjärnan? → Adenosin
+* kopc-0142 [Kaffepaus] Vilket är världens mest konsumerade psykoaktiva ämne? → Koffein
+* kopc-0131 [Kall vinter] Vilka kroppsdelar drabbas oftast av förfrysning? → Fingrar och tår
+* kopc-0152 [Kalla händer] Vilken färg får fingrarna vid Raynauds fenomen? → Vita
+* kopc-0241 [Kallt dopp] Vad kallas den farliga reaktion med hjärtrytmrubbning som personer med hjärtproblem riskerar vid vinterbad? → Köldchock
+* kopc-0035 [Kalorikoll] Ungefär hur många kilokalorier ger ett gram alkohol? → Cirka 7 kcal
+* kopc-0036 [Kalorikoll] Ungefär hur många kilokalorier ger ett gram protein? → Cirka 4 kcal
+* kopc-0037 [Kalorikoll] Vad menar man oftast i vardagligt tal när man säger att maten innehåller en viss mängd kalorier? → Kilokalorier
+* kopc-0004 [Kemiska namn] Vilket vitamin har det kemiska namnet askorbinsyra? → C-vitamin
+* kopc-0007 [Kemiska namn] Vilket vitamin kallas alfa-tokoferol? → E-vitamin
+* kopc-0014 [Kemiska namn] Vilket vitamin kallades tidigare för vitamin H? → Biotin
 kopb-0156 [Kirurgi] Vad införde Ambroise Paré vid amputationer i stället för att bränna med glödjärn? → Underbindning av artärerna
 kopb-0220 [Kirurgi] Vilket ämne införde Joseph Lister för att desinficera kirurgiska instrument och sår? → Karbolsyra
+* kopc-0100 [Kittlig?] Vad kallas den kraftigare sortens kittling, den som framkallar skratt? → Gargalesis
 kopa-0210 [Kloner] Vilka människor är naturliga kloner av varandra? → Enäggstvillingar
+* kopc-0153 [Klämd nerv] I vilken del av kroppen sitter karpaltunneln? → Handleden
 kop-0034 [Knepigt för knoppen] Vad kallas effekten att det tar längre tid att säga vilken färg ett ord är skrivet i när ordet betyder en annan färg? → Stroopeffekten
 kop-0045 [Knepigt för knoppen] Vad kallas fenomenet att man ser ansikten i till exempel moln eller vardagsföremål? → Pareidoli
 kop-0046 [Knepigt för knoppen] Vad heter ansiktsblindhet, en ovanligt svag förmåga att känna igen ansikten, på fackspråk? → Prosopagnosi
@@ -289,24 +506,32 @@ kop-0128 [Knepigt för knoppen] Vad kallas fenomenet att något man nyss lärt s
 kopa-0008 [Knät] Vilket ben är kroppens största sesamben, alltså ett ben som sitter inbäddat i en sena? → Knäskålen
 kopa-0018 [Knät] Vad heter de C-formade broskskivorna som dämpar stötar i knäleden? → Menisker
 kopa-0205 [Knät] I vilken led sitter korsbanden? → Knäleden
+* kopc-0205 [Kostexperten] Vad kallas den yrkesskyddade titeln för den som ger nutritionsbehandling och kostrådgivning? → Dietist
+* kopc-0044 [Kostmodeller] Vad döptes den svenska kostcirkeln om till år 1991? → Matcirkeln
+* kopc-0176 [Kosttillskott] Vilket ämne, som finns naturligt i kött och fisk, säljs också som kosttillskott för att hjälpa musklerna med energi? → Kreatin
+* kopd-0063 [Krigssjukvård] Vad skapade Napoleons militärkirurg Dominique Jean Larrey för att plocka upp sårade på slagfältet? → En ambulansvagn
 kopa-0125 [Kromosomer] Vilken kromosom finns i tre exemplar vid Downs syndrom? → Kromosom 21
 kopa-0176 [Kromosomer] Hur många kromosomer finns det i en mänsklig äggcell? → 23
 kopa-0212 [Kromosomer] Vad kallas de strukturer i cellen som innehåller långa trådar av DNA? → Kromosomer
 kop-0055 [Kropp och känsla] Vilken mandelformad struktur djupt inne i hjärnan är central för förmågan att känna rädsla? → Amygdala
 kop-0131 [Kropp och känsla] Vad kallas vetenskapen om skratt och dess effekter på kroppen? → Gelotologi
-kop-0028 [Kroppen på latin] Vad heter knäskålen på latin? → Patella
+kop-0028 [Kroppen på latin] Vad heter det lilla benet framför knäleden på latin? → Patella
 kop-0029 [Kroppen på latin] Vilket ben heter clavicula på latin? → Nyckelbenet
 kop-0162 [Kroppen på latin] Vad heter gomspenen, den lilla fliken längst bak i gommen, på latin? → Uvula
 kopa-0151 [Kroppens balans] Vad kallas kroppens förmåga att hålla ett stabilt inre tillstånd, till exempel jämn temperatur? → Homeostas
 kopa-0214 [Kroppens balans] Vad kallas kroppens reglering av sin egen temperatur? → Termoreglering
 vet-0117 [Kroppens delar] Vilken sena förbinder vadmuskeln med hälen? → Hälsenan
 vet-0146 [Kroppens delar] Vilket organ pumpar runt blodet i kroppens kretslopp? → Hjärtat
+* kopc-0003 [Kroppens egen fabrik] Från vilken aminosyra kan kroppen själv bilda vitaminet niacin? → Tryptofan
 kop-0042 [Kroppens kemi] Vilket fiberprotein utgör ungefär en tredjedel av allt protein hos däggdjur? → Kollagen
 kop-0103 [Kroppens kemi] Vilken energienhet definierades ursprungligen som den energi som krävs för att värma ett gram vatten en grad Celsius? → Kalori
 kop-0137 [Kroppens kemi] Vilken sockerart kallas inom medicinen blodsocker? → Glukos
 kop-0141 [Kroppens kemi] Vilken svensk kemist var den förste att använda namnet protein? → Jöns Jacob Berzelius
 kop-0155 [Kroppens kemi] Var i kroppen finns nästan allt vårt kalcium? → I skelettet
 kopa-0155 [Kroppens kemi] Vad kallas de proteiner som påskyndar kemiska reaktioner i kroppen? → Enzymer
+* kopc-0070 [Kroppens klocka] I vilken del av hjärnan ligger den suprachiasmatiska kärnan, som styr dygnsrytmen? → Hypotalamus
+* kopc-0184 [Kroppens klocka] Vad kallas yttre signaler, som dagsljus, som ställer om kroppens inre klocka? → Zeitgebers
+* kopc-0219 [Kroppens konserveringsmedel] Vilket vitamin skyddar kroppens fleromättade fettsyror mot härskning? → E-vitamin
 kop-0004 [Kroppens kuriosa] Vad är det som drar ihop sig ofrivilligt när man har hicka? → Mellangärdet
 kop-0047 [Kroppens kuriosa] Ungefär hur stor andel av alla människor är vänsterhänta? → Cirka 10 procent
 kop-0124 [Kroppens kuriosa] Vilken är den ovanligaste naturliga hårfärgen hos människor? → Rött
@@ -316,9 +541,12 @@ kop-0158 [Kroppens kuriosa] Vad kallas en person som är lika skicklig med båda
 kopa-0100 [Kroppens latin] Vad heter ändtarmen på latin? → Rectum
 kopa-0248 [Kroppens latin] Vad heter skallen på latin? → Cranium
 kopa-0144 [Kroppens rekord] Vilken cell brukar räknas som människans största? → Äggcellen
+* kopc-0082 [Kroppens termostat] I vilken del av hjärnan finns det temperaturcentrum som framför allt reglerar kroppstemperaturen? → Mellanhjärnan
+* kopc-0141 [Kroppens vatten] Ungefär hur stor del av ett nyfött barns kropp består av vatten? → 70 procent
 kopa-0071 [Kroppstemperatur] Över vilken kroppstemperatur brukar man räkna att en person har feber? → 38 °C
 kopa-0147 [Kroppstemperatur] Vad kallas det när kroppstemperaturen blir för låg? → Hypotermi
 kopa-0148 [Kroppstemperatur] Vad gör kroppen för att öka sin värmeproduktion när den börjar bli nedkyld? → Huttrar
+* kopd-0177 [Kungligt] Hur trodde man förr att engelska och franska kungar kunde bota skrofler? → Genom beröring
 kop-0019 [Kända experiment] Vad ville Stanley Milgram undersöka med sina berömda experiment som inleddes 1961? → Lydnad mot auktoriteter
 kop-0020 [Kända experiment] Vilken psykolog ledde Stanfordexperimentet 1971, där studenter fick spela fångar och fångvaktare? → Philip Zimbardo
 kop-0021 [Kända experiment] Vad fick försökspersonerna jämföra i Solomon Aschs klassiska experiment om grupptryck? → Längden på linjer
@@ -330,7 +558,7 @@ kopb-0102 [Kända experiment] Av vilket material var den konstgjorda mamma som H
 kopb-0104 [Kända experiment] Vad kallas Mary Ainsworths metod för att bedöma små barns anknytning? → Främmandesituationen
 kopb-0125 [Kända experiment] Vilka var försökspersoner i Muzafer Sherifs Robbers Cave-experiment om vänskap och fiendskap mellan grupper? → Pojkar på sommarläger
 kopb-0209 [Kända experiment] Vad var sant om elchockerna i Milgrams lydnadsexperiment? → Inga stötar delades ut på riktigt
-kopb-0210 [Kända experiment] Det ursprungliga Rorschachtestet består av hur många tavlor med bläckplumpar? → Tio
+kopb-0210 [Kända experiment] Det ursprungliga Rorschachtestet består av hur många tavlor? → Tio
 kopb-0051 [Kända öden] Vad hette lärarinnan som lärde den dövblinda Helen Keller att kommunicera? → Anne Sullivan
 kopb-0052 [Kända öden] Vad blev Helen Keller först i världen med som dövblind? → Att avlägga en akademisk examen
 kopb-0115 [Kändisbröder] Vilken känd författare var bror till psykologen William James? → Henry James
@@ -344,23 +572,29 @@ kopb-0192 [Känslor] Vem skrev 1872 en bok om känslouttryck där rodnaden kalla
 kopb-0242 [Känslor] Vad kallas det att hjälpa andra utan att önska något i gengäld? → Altruism
 kopb-0246 [Känslor] Vilken amerikansk psykolog är känd för sin forskning om sambandet mellan känslor och ansiktsuttryck? → Paul Ekman
 kopb-0247 [Känslor] Vilka två känslor är de flesta forskare överens om räknas som grundkänslor? → Ilska och rädsla
+* kopc-0160 [Kärlen] Vad kallas åderförkalkning med ett medicinskt ord? → Ateroskleros
 kop-0121 [Körtlar] I vilken körtel bildas tillväxthormon? → Hypofysen
 kopa-0076 [Körtlarna] Hur många bisköldkörtlar sitter vanligen vid en människas sköldkörtel? → Fyra
 kopa-0077 [Körtlarna] Vilken körtel på hjärnans undersida styr många av kroppens andra hormonkörtlar? → Hypofysen
 kopa-0209 [Körtlarna] Vad kallas det när sköldkörteln är förstorad? → Struma
+* kopc-0010 [Lager i levern] Vilket vattenlösligt vitamin kan lagras i levern i upp till flera år? → B12-vitamin
 kopa-0015 [Leder] Vilken är människokroppens rörligaste led? → Axelleden
 kopa-0016 [Leder] Vilken sorts led ger bara rörelse kring en axel, ungefär som en dörr? → Gångjärnsled
 kopa-0017 [Leder] Vad kallas de band av bindväv som håller ihop ben med andra ben i en led? → Ledband
 kopa-0204 [Leder] Vad kallas den vanliga ledsjukdom där brosket i lederna bryts ned? → Artros
+* kopd-0021 [Lepra] På vilken hawaiisk ö vårdade den belgiske missionären fader Damien leprasjuka? → Molokai
 kopa-0058 [Levern] Vilken stor ven för blod från matsmältningsorganen till levern? → Portådern
 kopa-0189 [Levern] Var i kroppen sitter levern? → Högst upp i buken på höger sida
 kopb-0072 [Litterära minnen] Vilken kaka väcker barndomsminnen hos berättaren i Marcel Prousts På spaning efter den tid som flytt? → Madeleinekaka
 kopb-0037 [Ljud] Efter vilken uppfinnare är måttet decibel uppkallat? → Alexander Graham Bell
 kopb-0169 [Ljud] Vad kallas ljud med en frekvens under 20 hertz, som människan mest uppfattar som vibrationer? → Infraljud
+* kopc-0078 [Luft i magen] Vilka två gaser utgör huvuddelen av tarmgaserna som kommer ut vid en fis? → Kvävgas och koldioxid
+* kopc-0143 [Luft i magen] Varifrån kommer luften som pyser ut när man rapar? → Från magsäcken
 kopa-0103 [Luftvägarna] Vilken form har broskringarna som håller luftstrupen öppen? → Hästskoformade
 kopa-0162 [Luftvägarna] Vad kallas de stora luftrör som förgrenar sig från luftstrupens nedre ände? → Bronker
 kopa-0174 [Luftvägarna] Vad kallas de hårliknande utskotten i luftstrupen som för bort slem och partiklar? → Flimmerhår
 kopa-0239 [Luftvägarna] Vad kallas luftvägarnas minsta förgreningar, som slutar i lungblåsorna? → Bronkioler
+* kopc-0191 [Lugnt tempo] Vad kallas lätt löpning i lugnt tempo, för motion eller som uppvärmning? → Joggning
 kopa-0104 [Lungorna] Vad kallas den hinna som omsluter lungorna? → Lungsäcken
 kopa-0106 [Lungorna] Vad kallas den luftmängd man kan blåsa ut efter en maximal inandning? → Vitalkapacitet
 kopa-0202 [Lungorna] Varför är vänster lunga något mindre än den högra? → Hjärtat tar plats
@@ -368,6 +602,12 @@ kopb-0108 [Lycka och olycka] Vilket begrepp myntade Martin Seligman 1967 efter e
 kopb-0109 [Lycka och olycka] Vilket begrepp, om att gå helt upp i en uppgift, är psykologen Mihaly Csikszentmihalyi mest känd för? → Flow
 kopa-0191 [Lymfsystemet] Var i kroppen finns stora ansamlingar av lymfknutor? → I armhålorna och ljumskarna
 kopa-0216 [Lymfsystemet] Vad kallas den färglösa vätska som läcker ut ur blodet och förs tillbaka i lymfkärlen? → Lymfa
+* kopd-0048 [Läkare] I vilket nuvarande land grundade läkaren Albert Schweitzer sitt sjukhus i Lambaréné? → Gabon
+* kopd-0058 [Läkare] Vilken alternativmedicinsk lära grundade den tyske läkaren Samuel Hahnemann? → Homeopatin
+* kopd-0061 [Läkare] Vid vilket sjukhus i Paris var neurologen Jean-Martin Charcot professor? → La Salpêtrière
+* kopd-0147 [Läkare] Vilken tysk läkare och politiker kallas ibland patologins fader? → Rudolf Virchow
+* kopd-0205 [Läkare] Vilken tysk bakteriolog fick Nobelpriset i medicin 1905? → Robert Koch
+* kopd-0056 [Läkare i litteraturen] Vilken berömd romandetektiv inspirerades av läkaren Joseph Bells legendariska observationsförmåga? → Sherlock Holmes
 kop-0147 [Läkarlatin] Vad kallas en läkare som är specialist på hjärtat? → Kardiolog
 kop-0148 [Läkarlatin] Vad kallas en läkare som är specialist på huden och dess sjukdomar? → Dermatolog
 kop-0149 [Läkarlatin] Vad kallas en barnläkare med ett annat ord? → Pediatriker
@@ -377,14 +617,32 @@ kopa-0140 [Läkarlatin] Vilken del av kroppen heter thorax på latin? → Bröst
 kopb-0141 [Läkekonst] Vad kallas den ed som traditionellt avläggs av läkare och som tillskrivs en grekisk läkare? → Hippokrates ed
 kopb-0152 [Läkekonst] Vilken läkare och alkemist från 1500-talet hette egentligen Theophrastus Bombastus von Hohenheim? → Paracelsus
 kopb-0191 [Läkekonst] Akupunktur är en central del av den traditionella medicinen i vilket land? → Kina
+* kopd-0059 [Läkekonstens gudar] Vilken grekisk gudinna, dotter till Asklepios, har gett namn åt ordet hygien? → Hygieia
 kop-0073 [Läkekonstens pionjärer] Vilken ungersk läkare visade på 1840-talet att handtvätt kunde minska barnsängsfebern drastiskt? → Ignaz Semmelweis
 kop-0079 [Läkekonstens pionjärer] Vilken läkare från Bryssel räknas ofta som grundaren av den moderna anatomin? → Andreas Vesalius
 kop-0082 [Läkekonstens pionjärer] Vilken persisk läkare och filosof skrev den inflytelserika medicinska encyklopedin Kanon? → Avicenna
 kopb-0139 [Läkekonstens symboler] Vad ringlar sig kring asklepiosstaven, läkekonstens internationella symbol? → En orm
+* kopd-0005 [Läkemedel] Vilket läkemedel mot syfilis utvecklade den tyske forskaren Paul Ehrlich år 1910? → Salvarsan
+* kopd-0031 [Läkemedel] Vad användes Prontosil till innan dess antibakteriella egenskaper upptäcktes 1932? → Färgämne för textilier
+* kopd-0151 [Läkemedel] Vilken substans fanns i läkemedlet Neurosedyn, som gav svåra fosterskador? → Talidomid
+* kopd-0152 [Läkemedel] Mot vilket besvär var Viagra tänkt att verka från början? → Kärlkramp
+* kopd-0153 [Läkemedel] Vilken sorts organism producerar nervgiftet i Botox? → En bakterie
+* kopd-0154 [Läkemedel] Vilken amerikansk biolog ledde på 1950-talet forskningen som gav p-pillret? → Gregory Pincus
+* kopc-0157 [Långsamma rörelser] Vilken kinesisk stridskonst, som ofta utövas som motion, kännetecknas av långsamma rörelser? → Tai chi
+* kopc-0113 [Långsamt hjärta] Vad kallas det med ett fackord när hjärtat slår ovanligt långsamt? → Bradykardi
+* kopc-0230 [Löparens historia] Vilket motionsredskap uppfanns 1818 av den engelske ingenjören William Cubitt? → Löpbandet
+* kopc-0045 [Löpträning] Vad kallas den löpträning där man springer i fritt varierande fart, från jogg till nära max? → Fartlek
+* kopc-0134 [Magsjuka] Vilken grupp av virus orsakar vinterkräksjuka? → Calicivirus
 kopa-0089 [Magsäcken] Vad kallas magsäckens utgång, som leder vidare till tolvfingertarmen? → Nedre magmunnen
 kopa-0090 [Magsäcken] Vilket enzym i magsäcken bryter ned proteiner från födan? → Pepsin
 kopa-0086 [Matsmältningen] Ungefär hur lång är en vuxen människas matstrupe? → 25 centimeter
 vrl-0144 [Matsmältningen] Vilket organ bildar gallan? → Levern
+* kopc-0105 [Med eller utan?] Vad betyder det att träning är aerob? → Den sker med tillgång till syre
+* kopc-0136 [Med stavar] I vilket land uppfanns stavgång, som en del av skidlöparnas sommarträning? → Finland
+* kopd-0179 [Medeltida vård] Vilka sjuka vårdades på medeltidens svenska hospital? → Leprasjuka
+* kopd-0180 [Medeltida vård] Vilken yrkesgrupp började under medeltiden även arbeta som kirurger? → Barberare
+* kopd-0194 [Medeltida vård] I vilken italiensk stad låg medeltidens berömda läkarskola, där även kvinnor undervisade? → Salerno
+* kopd-0050 [Medeltidens läkare] Vilken persisk läkare och filosof är känd i latinska texter som Rhazes? → Al-Razi
 kop-0072 [Medicinens historia] Vilket ämne använde tandläkaren William Morton när han sövde en patient inför publik i Boston 1846? → Eter
 kop-0077 [Medicinens historia] Vilket år förklarade WHO att smittkopporna var utrotade i världen? → 1980
 kop-0085 [Medicinens historia] Efter vilket växtsläkte, med salicylsyra i barken, har acetylsalicylsyran i aspirin fått sitt namn? → Pil (Salix)
@@ -398,6 +656,11 @@ vrl-0167 [Medicinens historia] Mot vilken sjukdom utvecklade Louis Pasteur ett v
 kopb-0149 [Medicinsk teknik] Vilket skivbolag, rikt tack vare The Beatles, satsade på den första datortomografen? → EMI
 kopb-0217 [Medicinsk teknik] Vilken sjukdom gjorde att många barn behövde en järnlunga för att kunna andas? → Polio
 kopb-0148 [Medicinska milstolpar] Louise Brown blev världens första barn efter IVF-behandling – vilket år föddes hon? → 1978
+* kopd-0114 [Medicinska ämnen] Vad kallas läran om immunförsvaret? → Immunologi
+* kopd-0115 [Medicinska ämnen] Vad kallas läran om läkemedel och hur de påverkar kroppen? → Farmakologi
+* kopd-0116 [Medicinska ämnen] Vad kallas läran om hur sjukdomar sprids och fördelar sig i befolkningen? → Epidemiologi
+* kopd-0117 [Medicinska ämnen] Vilken sorts undersökning var radiologi från början läran om? → Röntgenundersökning
+* kopc-0023 [Metaller i kroppen] Vilken metall samlas i levern och hjärnan vid den ärftliga Wilsons sjukdom? → Koppar
 kopb-0076 [Minnesknep] Vad kallas det att gruppera information, till exempel siffror, i block för att minnas den lättare? → Chunking
 kopb-0248 [Minnesknep] Vad kallas det motoriska minnet för kroppens rörelser i vardagligt tal? → Muskelminne
 kopb-0249 [Minnesknep] Ungefär hur länge kan korttidsminnet hålla kvar information? → Cirka 30 sekunder
@@ -409,7 +672,16 @@ kopb-0073 [Minnet] Vad kallas minnesförlust då man inte kan lagra nya minnen f
 kopb-0074 [Minnet] Före ungefär vilken ålder kan de flesta vuxna inte minnas sina upplevelser? → Tre år
 kopb-0075 [Minnet] Hur många saker brukar man enligt en klassisk tumregel kunna hålla i korttidsminnet samtidigt? → 7 ± 2
 kopb-0077 [Minnet] Vilken amerikansk psykolog är känd för sina studier om falska minnen? → Elizabeth Loftus
+* kopc-0103 [Mjölk i magen] Hur vanligt är det att vuxna människor i världen är laktosintoleranta? → Det gäller majoriteten
+* kopd-0080 [Mjölktänder] Vilka tänder brukar komma fram först hos ett spädbarn? → Två framtänder i underkäken
+* kopc-0138 [Morgonpigg?] Vad kallas en morgonpigg och kvällstrött person i indelningen av människors dygnsrytm? → A-människa
 kopa-0070 [Mot virus] Vilket protein bildar kroppens celler som svar på angrepp av virus? → Interferon
+* kopc-0173 [Motion på recept] I vilket land utvecklades metoden fysisk aktivitet på recept, FaR, år 2001? → Sverige
+* kopd-0081 [Munnen] Vad är halitos? → Dålig andedräkt
+* kopc-0055 [Muskelbygge] Vad kallas det med en medicinsk term när en vävnad, till exempel en muskel, växer genom att cellerna blir större? → Hypertrofi
+* kopc-0146 [Muskelfibrer] Vilka muskelfibrer får sin energi främst via syre från blodet? → De långsamma (typ I)
+* kopc-0084 [Muskelkoll] Ungefär hur många skelettmuskler finns det i människokroppen? → Cirka 640
+* kopc-0139 [Muskelkoll] Vad kallas det när en muskel eller annan vävnad förtvinar, till exempel för att den inte används? → Atrofi
 kopa-0039 [Muskelkraft] Vilket protein svarar tillsammans med aktin för att musklerna kan dra ihop sig? → Myosin
 kop-0012 [Musklerna] Vilken är människokroppens längsta muskel? → Skräddarmuskeln
 kop-0040 [Musklerna] Vad kallas de sega band av bindväv som fäster musklerna vid skelettet? → Senor
@@ -417,6 +689,9 @@ kop-0123 [Musklerna] Vilken är människokroppens minsta skelettmuskel? → Stig
 kop-0152 [Musklerna] Vilken muskel står oftast för den största delen av överarmens omfång? → Triceps
 kopa-0029 [Musklerna] Vilken typ av muskelvävnad styrs inte av viljan och finns i väggarna på till exempel matstrupen och tarmarna? → Glatt muskulatur
 kopa-0241 [Musklerna] Vad kallas de ringformade slutarmuskler som reglerar till exempel urinens utflöde? → Sfinktrar
+* kopc-0165 [Myt eller fakta?] Är det farligt att väcka någon som går i sömnen? → Nej, det finns inga belägg för det
+* kopc-0201 [Myt eller fakta?] Kan man avgöra om en förkylning beror på bakterier eller virus på snorets färg? → Nej, färgen avslöjar inte det
+* kopc-0208 [Myt eller fakta?] Förbättrar morötter synen hos den som redan ser bra? → Nej
 vet-0010 [Människokroppen] Vilket är människokroppens största organ? → Huden
 vet-0011 [Människokroppen] Ungefär hur många ben har en vuxen människas skelett? → 206
 vet-0012 [Människokroppen] Var i kroppen sitter stigbygeln? → I örat
@@ -426,13 +701,20 @@ kopb-0194 [Märkliga syndrom] Vad sägs kunna utlösa Stendhals syndrom, med hj�
 kopb-0195 [Märkliga syndrom] Vilka turister drabbas oftast av det så kallade Parissyndromet? → Japanska turister
 kopb-0196 [Märkliga syndrom] Vad är en person med Capgras syndrom övertygad om? → Att en närstående ersatts av en kopia
 kopb-0197 [Märkliga syndrom] Vad kallas det när framgångsrika personer ändå är övertygade om att de är bluffar? → Bluffsyndromet
+* kopc-0117 [Mättnad] I vilken vävnad bildas hormonet leptin, som påverkar hunger och mättnad? → Fettvävnaden
 kopb-0080 [Månen lurar] Var på himlen ser månen ut att vara som störst? → Nära horisonten
+* kopd-0167 [Namnen bakom] Vad arbetade D. E. Salmon som, mannen som gett namn åt salmonella? → Veterinär
+* kopc-0096 [Natt och dag] Vad skiljer nattskräck från en mardröm? → Man minns ingen obehaglig dröm efteråt
+* kopc-0200 [Nattens arbete] Vilket organ har under REM-sömnen högre ämnesomsättning än i vaket tillstånd? → Hjärnan
 kopb-0056 [Nattens gåtor] Vad kallas det när man vaknar men tillfälligt inte kan röra sig eller tala? → Sömnparalys
 kopb-0057 [Nattens gåtor] Vad är det medicinska ordet för sömngång? → Somnambulism
 kopb-0058 [Nattens gåtor] Vilka drabbas framför allt av nattskräck? → Små barn
 kopb-0060 [Nattens gåtor] Vilken sjukdom kännetecknas av obetvingliga sömnattacker mitt på dagen? → Narkolepsi
 kopb-0177 [Nattens gåtor] Vad kallas det att tala i sömnen? → Somnilogi
 kopb-0252 [Nattens gåtor] Vad kallas de plötsliga förlusterna av muskelspänning vid starka känslor som ofta följer med narkolepsi? → Kataplexi
+* kopc-0068 [Nattliga ljud] Vad är bruxism? → Tandgnissling
+* kopc-0166 [Nattliga ljud] I vilket sovläge förvärras snarkning ofta? → Ryggläge
+* kopc-0164 [Nattvandrare] Under vilken del av natten inträffar sömngång vanligen? → Under första tredjedelen
 kopb-0129 [Nervcellen] Vad kallas nervcellens förgrenade utskott som tar emot nervsignaler? → Dendriter
 kopb-0130 [Nervcellen] Vad bildar en bunt axoner från flera nervceller tillsammans? → En nerv
 kopb-0013 [Nervcellens pionjärer] Vem delade Nobelpriset 1906 med Camillo Golgi för studier av nervsystemets struktur? → Santiago Ramón y Cajal
@@ -458,17 +740,26 @@ kopb-0047 [Nobelpriset] Med vilken forskare delade svensken Torsten Wiesel Nobel
 kopb-0144 [Nobelpriset] Vilken sjukdom studerade Ronald Ross vid indiska sjukhus, forskning som gav honom Nobelpriset 1902? → Malaria
 kopb-0189 [Nobelpriset] Vilken kinesisk forskare fick Nobelpriset 2015 för ett nytt läkemedel mot malaria? → Tu Youyou
 kopb-0223 [Nobelpriset] Vilket havsdjur studerade Eric Kandel för att förstå hur inlärning och minne fungerar? → Havssnigeln Aplysia
+* kopd-0035 [Nobelpriset] Vad lyckades Alexis Carrel sy ihop, ett arbete som ledde till Nobelpriset 1912? → Blodkärl
+* kopd-0037 [Nobelpriset] För arbete med vilken avbildningsteknik fick Allan Cormack och Godfrey Hounsfield Nobelpriset 1979? → Datortomografi
+* kopd-0039 [Nobelpriset] Vilken italiensk neurobiolog upptäckte nervernas tillväxtfaktor NGF och fick Nobelpriset 1986? → Rita Levi-Montalcini
+* kopd-0041 [Nobelpriset] Vilket slags djur klonade britten John Gurdon år 1958? → En groda
 vet-0155 [Nobelpriset] Vilken svensk nobelpristagare i fysiologi eller medicin var far till Svante Pääbo? → Sune Bergström
 vrl-0115 [Nobelpriset] Vem fick Nobelpriset 1923 tillsammans med John Macleod för upptäckten av insulin? → Frederick Banting
 kopa-0161 [Nordisk forskning] Vilken dansk läkare publicerade upptäckten av människans lymfsystem före svensken Olof Rudbeck? → Thomas Bartholin
 kopb-0162 [Nordisk medicin] Vilken dansk läkare uppfann på 1880-talet en metod för att färga bakterier som fortfarande används? → Christian Gram
 kopb-0163 [Nordisk medicin] Med vad behandlade dansken Niels Finsen hudtuberkulos, vilket gav honom Nobelpriset 1903? → Ljus
 kopb-0164 [Nordisk medicin] Vad upptäckte norrmännen May-Britt och Edvard Moser, som fick Nobelpriset 2014? → Hjärnans positioneringssystem
+* kopc-0043 [Nordisk märkning] Vilka länder har sedan 2009 gemensamma regler med Sverige för nyckelhålsmärkning av mat? → Norge och Danmark
 kop-0088 [Nordiska forskare] Vilken sjukdoms bakterie observerade norrmannen Gerhard Armauer Hansen för första gången 1873? → Lepra
-kop-0089 [Nordiska forskare] Varför fick K-vitaminet, som dansken Henrik Dam upptäckte, just bokstaven K? → Efter ordet koagulation
+kop-0089 [Nordiska forskare] Varför fick det vitamin som dansken Henrik Dam upptäckte just sin bokstav? → Efter ordet koagulation
 kop-0142 [Nordiska forskare] Vad handlade polarforskaren Fridtjof Nansens doktorsavhandling från 1888 om? → Nervsystemet
 kopb-0048 [Nordiska pristagare] Nobelpristagaren Ragnar Granit, som forskade om synsinnet, föddes i vilket land? → Finland
 kopa-0009 [Nyfödd] Vad kallas de mjuka, bindvävstäckta luckorna i ett nyfött barns kranium? → Fontaneller
+* kopc-0180 [Nyfödd] Ungefär hur mycket gråter ett friskt nyfött barn per dag? → 1–3 timmar
+* kopc-0185 [Nyfödd] Vilket vitamin ges till nyfödda barn för att förebygga en blödningssjukdom? → K-vitamin
+* kopd-0226 [Nyfödd] Vad kallas ett barn som är fött före graviditetsvecka 37? → Prematurt
+* kopc-0171 [Nyttigt fett] Vilken sorts fettsyror är fet fisk, valnötter och rapsolja kända källor till? → Omega-3
 kop-0102 [Näringslära] Vilka byggstenar består proteiner av? → Aminosyror
 kop-0150 [Näringslära] Vilken sorts näringsämne är stärkelse? → Kolhydrat
 kop-0163 [Näringslära] Vilket av de energigivande näringsämnena innehåller mest energi per gram? → Fett
@@ -477,21 +768,33 @@ kop-0165 [Näringslära] Vilken sockerart kallas i dagligt tal fruktsocker? → 
 kopb-0038 [Näsan] Vilka två forskare fick Nobelpriset 2004 för att ha visat hur luktsinnet fungerar? → Richard Axel och Linda Buck
 kopb-0039 [Näsan] Ungefär hur många olika lukter kan en människa skilja på? → Cirka 10 000
 kopb-0135 [Näsan] Vilket sinne har man förlorat om man har anosmi? → Luktsinnet
+* kopc-0154 [Ont i hälen] Vad är en hälsporre? → En liten kalkutväxt på hälbenet
+* kopc-0228 [Ont i leden] Vilket ämne bildar kristaller i lederna vid gikt? → Urinsyra
+* kopc-0073 [Ont i sidan] Vad kallas håll, värken under revbenen vid ansträngning, med ett annat svenskt ord? → Mjälthugg
 kopa-0005 [Ord från myterna] Efter vilken gestalt i grekisk mytologi har den översta halskotan fått sitt namn? → Atlas
-kopa-0242 [Ord från myterna] Efter vilken grekisk hjälte har hälsenan fått sitt andra namn? → Akilles
+kopa-0242 [Ord från myterna] Efter vilken grekisk hjälte har en sena vid foten fått sitt andra namn? → Akilles
 kopa-0028 [Ordets ursprung] Vad betyder det latinska ordet musculus, som gett oss ordet muskel? → Liten mus
 kopa-0063 [Ordets ursprung] Vad betyder makrofag, namnet på en cell i immunförsvaret? → Storätare
 kopa-0078 [Ordets ursprung] Vad betyder det grekiska ord som gett namn åt hormonerna? → Som sätter i rörelse
 kopa-0183 [Ordets ursprung] Vad betyder det grekiska ord som gett namn åt anatomin? → Skära upp
+* kopc-0006 [Ordets ursprung] Vilken del av ögat har gett namn åt vitaminet retinol? → Näthinnan
+* kopc-0029 [Ordets ursprung] Vilken kroppsdel syftar det grekiska ord som gett namn åt sjukdomen celiaki på? → Buken
+* kopc-0086 [Ordets ursprung] I vilket land myntades ordet vegan, när en förening för veganer bildades 1944? → Storbritannien
 kopa-0228 [Organens plats] Var i bukhålan sitter mjälten? → Till vänster, under revbenen
 kopa-0229 [Organens plats] Bukspottkörteln ligger i buken bakom vilket organ? → Magsäcken
 kopa-0235 [Organens plats] Var i kroppen sitter brässen? → Bakom bröstbenet
 kopa-0250 [Organens plats] Var i bröstkorgen sitter hjärtat? → Mellan lungorna, något åt vänster
+* kopc-0177 [Otillåtet] Vilket manligt könshormon är anabola steroider syntetiska varianter av? → Testosteron
 kopb-0136 [Pandemier] Vilken sorts sjukdom var spanska sjukan 1918–1920? → Influensa
 kopb-0137 [Pandemier] Varför fick spanska sjukan sitt namn, trots att den inte uppstod i Spanien? → Den fick först stor pressbevakning där
 kopb-0138 [Pandemier] Vilken bakterie orsakade digerdöden? → Yersinia pestis
 kopb-0237 [Pandemier] Vad kallas en epidemi som sprids över stora delar av världen? → Pandemi
-kopb-0160 [Penicillin] Med vilka delade Alexander Fleming Nobelpriset 1945 för penicillinet? → Howard Florey och Ernst Chain
+* kopd-0016 [Pandemier] Vilken influensapandemi bröt ut 1968? → Hongkonginfluensan
+* kopd-0017 [Pandemier] Vilken subtyp av influensavirus orsakade svininfluensan 2009? → H1N1
+* kopd-0018 [Pandemier] I vilken kinesisk stad startade utbrottet av covid-19 i december 2019? → Wuhan
+* kopd-0019 [Pandemier] Vilken månad 2020 meddelade WHO att spridningen av covid-19 skulle klassas som en pandemi? → Mars
+* kopd-0159 [Pandemier] Vilken region syftar bokstäverna ME på i sjukdomsnamnet Mers? → Mellanöstern
+kopb-0160 [Penicillin] Vilka två forskare delade 1945 års Nobelpris i medicin för penicillinet? → Howard Florey och Ernst Chain
 kopb-0182 [Penicillin] Vilken sorts organism alstrar penicillin? → En mögelsvamp
 kopb-0081 [Perception] Vilken psykologisk inriktning menar att människan uppfattar saker som helheter snarare än som delar? → Gestaltpsykologi
 kopb-0082 [Perception] Vad upptäckte Max Wertheimer 1912, en skenbar rörelse mellan två ljus som tänds växelvis? → Phi-fenomenet
@@ -499,7 +802,21 @@ kopb-0084 [Perception] Vad kallas förmågan att uppfatta sitt eget namn i sorle
 kopb-0089 [Perception] Vilken tysk forskare grundade psykofysiken med verket Elemente der Psychophysik 1860? → Gustav Fechner
 kopb-0106 [Personlighet] Vilken akronym används ofta för att minnas de fem personlighetsdragen i femfaktormodellen? → OCEAN
 kopb-0198 [Personlighet] På vems teorier om psykologiska typer bygger personlighetstestet Myers-Briggs? → Carl Gustav Jung
+* kopd-0024 [Pest] I vilken stad isolerade läkaren Alexandre Yersin pestbakterien år 1894? → Hongkong
+* kopd-0013 [Pesten i Stockholm] Till vilken stad i Bergslagen flydde hovet när pesten härjade i Stockholm 1710? → Sala
+* kopd-0178 [Pestens tid] Vad smorde pestläkarna ofta in sina långa rockar med? → Vax
+* kopd-0204 [Pestens tid] Vad slog flagellanterna varandra med under digerdöden? → Gissel
+* kopd-0084 [Pigment] Vad kallas det ärftliga tillstånd där kroppen saknar färgpigment, så att hud och hår blir mycket ljusa? → Albinism
 kopb-0158 [Pionjärer] Vem räknas som den första kvinnliga läkaren i både USA och Storbritannien? → Elizabeth Blackwell
+* kopd-0036 [Prisad forskning] Vilket försöksdjur använde genetikern Thomas Hunt Morgan i sina berömda experiment? → Bananflugan
+* kopd-0038 [Prisad forskning] Vilken gröda studerade genetikern Barbara McClintock, nobelpristagare 1983? → Majs
+* kopd-0040 [Prisad forskning] Vilka sjukdomsalstrande proteiner upptäckte Stanley Prusiner, vilket gav honom Nobelpriset 1997? → Prioner
+* kopd-0042 [Prisad forskning] Vilken rysk fysiolog fick Nobelpriset 1908 för forskning som ökade förståelsen av människans immunitet? → Ilja Metjnikov
+* kopc-0080 [Prosit!] Var lämnar huvuddelen av luften kroppen vid en nysning? → Genom munnen
+* kopc-0178 [Proteinpulver] Vilket mjölkprotein, som blir kvar i vasslen vid ostframställning, säljs ofta som pulver till kroppsbyggare? → Vassleprotein
+* kopc-0038 [Proteinpusslet] Hur många aminosyror räknas som essentiella för vuxna, alltså sådana som måste komma från maten? → Nio
+* kopc-0175 [Proteinpusslet] Vad kallas en kedja av färre än 50 aminosyror, i stället för protein? → Peptid
+* kopc-0229 [Proteinpusslet] Vilken aminosyra kan kroppen inte omvandla som den ska vid den ärftliga sjukdomen fenylketonuri, PKU? → Fenylalanin
 kopb-0121 [Pseudovetenskap] Vad trodde anhängarna av frenologin att man kunde läsa ut av skallens form? → Personens karaktär
 kopb-0112 [Psykoanalys] Vilken del av psyket betecknar samvetet enligt psykoanalysen? → Överjaget
 kopb-0113 [Psykoanalys] Vilket begrepp förknippas främst med Alfred Adler, grundaren av individualpsykologin? → Mindervärdeskomplex
@@ -518,17 +835,44 @@ kop-0025 [Psykologins historia] Vilken psykologisk inriktning förespråkade den
 kop-0026 [Psykologins historia] Vilken amerikansk psykolog presenterade 1943 den modell av människans behov som brukar kallas behovstrappan? → Abraham Maslow
 kop-0027 [Psykologins historia] Vilken sorts inlärning upptäckte Ivan Pavlov när han forskade om matsmältningen hos hundar? → Klassisk betingning
 kop-0056 [Psykologins historia] Vilken fransk psykolog anses ha skapat det första intelligenstestet? → Alfred Binet
+* kopc-0169 [Pumpen] Ungefär hur mycket blod pumpar hjärtat per minut vid hårt fysiskt arbete? → Cirka 20 liter
+* kopd-0143 [På akuten] Vad betyder det franska ord som gett namn åt triage? → Sortera
 kopa-0095 [På fackspråk] Vad heter svalget på fackspråk? → Farynx
 kopa-0207 [På fackspråk] Vad heter struphuvudet på fackspråk? → Larynx
+* kopc-0237 [På fingret] Vad mäter en pulsoximeter, som oftast sätts på ett finger? → Syremättnaden i blodet
+* kopc-0193 [På golvet] Vad kallas övningen där man med bara handflator och tår mot golvet häver kroppen upp tills armarna är raka? → Armhävning
+* kopc-0194 [På golvet] Vad kallas den gymnastiska övningen där man fäller upp kroppen från liggande till sittande? → Situps
+* kopd-0171 [På grekiska] Vad betyder det grekiska ord som gett difteri dess namn? → Läder
+* kopd-0214 [På grekiska] Vilken kroppsdel ingår i det grekiska ursprunget till ordet kiropraktik? → Handen
+* kopd-0221 [På grekiska] Vad betyder ordet leukemi ordagrant? → Vitt blod
+* kopc-0192 [På gymmet] Vad kallas det korta träningsredskapet med tyngder i båda ändarna, som man håller i en hand? → Hantel
+* kopc-0226 [På gymmet] Hur mycket väger en tävlingsstång för herrar inom styrkelyft och tyngdlyftning, utan vikter? → 20 kg
+* kopc-0247 [På gymmet] Vad kallas den cirka två meter långa stålstången där man sätter viktskivor i båda ändarna? → Skivstång
 kopa-0020 [På latin] Vilket ben heter tibia på latin? → Skenbenet
 kopa-0021 [På latin] Vilket ben heter humerus på latin? → Överarmsbenet
 kopa-0022 [På latin] Vad heter bröstbenet på latin? → Sternum
-kopa-0164 [På latin] Vad heter lårbenet på latin? → Femur
+kopa-0164 [På latin] Vad heter benet mellan höft och knä på latin? → Femur
+* kopc-0085 [På menyn] Vad kallas den som avstår från alla djurprodukter, även mjölk, ägg och läder? → Vegan
+* kopc-0087 [På menyn] Vad kallas den som oftast äter vegetariskt men ibland även äter kött eller fisk? → Flexitarian
+* kopc-0088 [På menyn] Vad kallas en vegetarisk kost som inte innehåller kött men gärna både mjölk och ägg? → Lakto-ovo-vegetarisk
+* kopc-0211 [På menyn] Vad kallas den som äter vegetarisk kost men även fisk? → Pescetarian
 kop-0071 [På mottagningen] Vilket instrument konstruerade den franske läkaren René Laënnec för att lyssna på hjärta och lungor? → Stetoskopet
 kop-0084 [På mottagningen] Vad står MR för i MR-kamera? → Magnetresonans
+* kopd-0148 [På slagfältet] Vilken sorts skador fick den franske kirurgen Ambroise Paré 1537 ett bättre sätt att behandla? → Skottsår
+* kopd-0155 [På slagfältet] Vilken sorts utrustning för sårade soldater ordnade Marie Curie under första världskriget? → Röntgenanläggningar
+* kopc-0244 [På svenska] Vad heter BMI på svenska? → Kroppsmasseindex
+* kopc-0042 [På tallriken] Hur många delar består den svenska tallriksmodellen av? → Tre
+* kopc-0102 [På tallriken] Vilket näringsämne är kött, fisk, ägg och baljväxter särskilt rika på? → Protein
 kopb-0042 [På tungan] Vad stämmer om den gamla tungkartan, där olika delar av tungan känner olika smaker? → Den är en missuppfattning
 kopb-0043 [På tungan] Ungefär hur många smaklökar har en vuxen människa? → 5 000–10 000
 kopb-0202 [På tungan] Vad kallas oförmågan att känna någon smak alls? → Ageusi
+* kopd-0110 [På vårdcentralen] Vad kallas en läkare som är specialist på tumörsjukdomar? → Onkolog
+* kopd-0112 [På vårdcentralen] Vad kallas läran om åldrandets sjukdomar? → Geriatrik
+* kopd-0208 [På vårdcentralen] Vad hjälper en logoped människor med? → Tal och språk
+* kopd-0210 [På vårdcentralen] Vad kallas undersökningen av en död kropp? → Obduktion
+* kopd-0212 [På vårdcentralen] Med vilket äldre ord kallas en fysioterapeuts verksamhet? → Sjukgymnastik
+* kopc-0197 [Reflexer] Vad kallas reflexen som utlöses när något rör vid den bakre svalgväggen eller tungans bas? → Kräkreflex
+* kopd-0140 [Reservdelar] Vilka leksaker gav idén till de första ögonproteserna av glas på 1830-talet? → Dockor
 kopa-0178 [Ryggen] Vad kallas det platta, triangulära benet på bröstkorgens baksida, vid axeln? → Skulderbladet
 kopa-0186 [Ryggen] Vad kallas det när ryggraden är krökt åt sidan? → Skolios
 kopa-0197 [Ryggen] Vilken muskel kallas breda ryggmuskeln? → Latissimus dorsi
@@ -542,6 +886,9 @@ kop-0057 [Rädslor] Vad är man rädd för om man lider av araknofobi? → Spind
 kopb-0233 [Rädslor] Vad är man rädd för om man lider av hemofobi? → Blod
 kopb-0234 [Rädslor] Vad är man rädd för om man lider av aerofobi? → Att flyga
 kopa-0037 [Röda muskler] Vilket syrebindande protein i muskelvävnaden ger kött mycket av dess röda färg? → Myoglobin
+* kopc-0027 [Salt med tillsats] Vilket grundämne tillsätts i bordssalt i Sverige för att minska risken för brist? → Jod
+* kopc-0024 [Salter i blodet] Vilket ämne har man för låga halter av i blodet vid hypokalemi? → Kalium
+* kopd-0237 [Sant eller falskt] Vad händer med hårets tjocklek när man rakar sig? → Ingenting
 kopb-0133 [Signalsubstanser] Vilken signalsubstans var den första som Otto Loewi identifierade, en upptäckt som gav honom Nobelpriset 1936? → Acetylkolin
 kop-0037 [Sinnena] Vad kallas fenomenet där sinnen är sammankopplade, så att man till exempel kan höra färger eller se ljud? → Synestesi
 kopb-0127 [Sinnena] Syn och hörsel räknas till de traditionella sinnena – hur många är de sammanlagt? → Fem
@@ -553,6 +900,12 @@ kopb-0018 [Sjukdomshistoria] Efter vilken idrottsman kallas sjukdomen ALS ofta i
 kopb-0186 [Sjukdomsnamn] Vad har sjukdomen ebola fått sitt namn efter? → En flod
 kopb-0187 [Sjukdomsnamn] Efter vilken sorts sammankomst har legionärssjukan fått sitt namn? → Ett konvent för krigsveteraner
 kopb-0140 [Sjuksköterskor] Florence Nightingale fick sitt förnamn efter sin födelsestad – vilken? → Florens
+* kopd-0043 [Sjuksköterskor] Vad kallas den sortens cirkulära diagram som Florence Nightingale utvecklade för att visa soldaters dödlighet? → Rosdiagram
+* kopd-0044 [Sjuksköterskor] Vilket smeknamn fick Florence Nightingale? → Damen med lampan
+* kopd-0045 [Sjuksköterskor] Från vilken karibisk ö kom sjukvårdaren Mary Seacole, som vårdade brittiska soldater på 1850-talet? → Jamaica
+* kopd-0046 [Sjuksköterskor] Vilken organisation grundade den amerikanska sjuksköterskan Clara Barton? → Amerikanska Röda korset
+* kopd-0047 [Sjuksköterskor] I vilket land avrättades den brittiska sjuksköterskan Edith Cavell år 1915? → Belgien
+* kopd-0067 [Självförsök] Vad gjorde 1600-talsläkaren Santorio Santorio under 30 år för att studera kroppen? → Vägde sig själv och allt han åt och drack
 kopa-0247 [Skador] Vad kallas en stukning med ett fackord? → Distorsion
 kopa-0002 [Skallen] Vilket av skallens ben sitter rörligt med en led, så att vi kan tugga? → Underkäken
 kopa-0218 [Skallen] Vad kallas de styva, sicksackformade lederna som håller ihop skallens ben? → Suturer
@@ -568,14 +921,62 @@ kopa-0243 [Skelettet] Vad kallas ett benbrott med ett fackord? → Fraktur
 vet-0121 [Skelettet] Vilket är människokroppens längsta ben? → Lårbenet
 vet-0157 [Skelettet] Hur många halskotor har människan, liksom de flesta andra däggdjur? → Sju
 vrl-0147 [Skelettet] Ungefär hur många ben har ett nyfött barn? → Cirka 300
+* kopc-0059 [Skidkungar] Vilken svensk längdskidåkare sägs ha mätt en maximal syreupptagning på hela 91 ml/kg/min? → Gunde Svan
+* kopc-0128 [Skydd mot oxidation] Vad kallas föreningar som motverkar oxidering, till exempel C-vitamin? → Antioxidanter
 kopb-0185 [Smittbärare] Vilken sjukdom spred Mary Mallon, den första kända symtomfria smittbäraren i USA? → Tyfoidfeber
+* kopd-0007 [Smittkoppor] Vilken farao, död 1157 f.Kr., är kanske det tidigaste kända fallet av smittkoppor? → Ramses V
+* kopd-0008 [Smittkoppor] Av vilken sjukdom dog drottning Ulrika Eleonora år 1741? → Smittkoppor
+* kopd-0009 [Smittkoppor] Vilken blivande svensk kung lät variolisera sig mot smittkoppor 1769, tillsammans med sina syskon? → Gustav III
+* kopd-0010 [Smittkoppor] Vilket år blev det obligatoriskt att vaccinera alla små barn mot smittkoppor i Sverige? → 1816
+* kopd-0011 [Smittkoppor] I vilket land noterades det sista fallet av smittkoppor år 1977? → Somalia
+* kopd-0002 [Smittor genom tiderna] I vilket rike härjade den så kallade antoninska pesten mellan år 165 och 180? → Romarriket
+* kopd-0006 [Smittor genom tiderna] Vilken läkare kunde redan 1881 visa att gula febern sprids med myggor, men fick ingen större tilltro? → Carlos Finlay
+* kopd-0020 [Smittor genom tiderna] Vilket år upptäcktes sjukdomen aids? → 1981
+* kopd-0163 [Smittor genom tiderna] Vilken kroppsdel angriper sjukdomen trakom? → Ögonen
+* kopd-0189 [Smittor genom tiderna] I vilken stad kunde mängder av människor inte sluta dansa sommaren 1518? → Strasbourg
+* kopc-0063 [Smittsamt] Vilket beteende tenderar, precis som skratt och gäspningar, att vara socialt smittsamt? → Gråt
+* kopd-0121 [Smittsamt] Vad orsakar influensa? → Virus
+* kopd-0122 [Smittsamt] Var finns bakterien som orsakar stelkramp? → I jord och smuts
+* kopd-0125 [Smittsamt] Vad kallas körtelfeber i vardagligt tal, eftersom den sprids via saliv? → Kyssjuka
+* kopd-0129 [Smittsamt] Hur smittas människor oftast av rabies? → Genom hund- eller kattbett
 kopb-0184 [Smittskydd] Vad kallas det indirekta skydd som uppstår när en stor andel av befolkningen är immun mot en sjukdom? → Flockimmunitet
 kopb-0216 [Smittskydd] Hur många dagar syftar ordet karantän ursprungligen på? → Fyrtio
 kopb-0238 [Smittskydd] Vad kallas sjukdomar som sprids naturligt från djur till människa? → Zoonoser
+* kopd-0160 [Smittvägar] I vilken europeisk huvudstad upptäcktes mpox 1958, hos försöksapor? → Köpenhamn
+* kopd-0161 [Smittvägar] Vilka insekter sprider sjukdomen flodblindhet? → Knott
+* kopd-0162 [Smittvägar] Hur får människor i sig parasiten guineamask? → Genom dricksvatten
+* kopd-0166 [Smittvägar] Vilka djur sprider sorkfeber i Sverige? → Skogssorkar
+* kopd-0228 [Smittvägar] Vilka djur sprider denguefeber? → Myggor
 kopb-0085 [Smärta] Vad kallas smärta som upplevs komma från en kroppsdel som har amputerats? → Fantomsmärta
+* kopc-0101 [Små men viktiga] Vad kallas de livsnödvändiga ämnen som kroppen behöver i små mängder men inte kan tillverka tillräckligt av själv? → Vitaminer
+* kopc-0249 [Små men viktiga] Vad skiljer vitaminer från mineraler som järn och kalium? → Vitaminer är organiska ämnen
+* kopc-0148 [Små mängder] Vad kallas näringsämnen som vitaminer och mineraler, som kroppen bara behöver i väldigt små mängder? → Mikronutrienter
+* kopc-0218 [Små mängder] Vad står förkortningen I.E. för när man anger mängden av ett vitamin? → Internationell enhet
+* kopc-0039 [Snabba kolhydrater] Vad är glykemiskt index (GI) ett mått på? → Livsmedels effekt på blodsockret
+* kopd-0196 [Snilleblixtar] Vad från charkdisken använde Willem Kolff när han byggde sin första dialysapparat 1943? → Korvskinn
+* kopd-0198 [Snilleblixtar] Vems hand syns på Wilhelm Röntgens berömda bild från 1895? → Hans hustrus
+* kopd-0201 [Snilleblixtar] Vad ersatte John Gibbons maskin tillfälligt under en öppen operation 1953? → Hjärtat och lungorna
+* kopc-0110 [Snuva] Vilken sorts virus är den vanligaste orsaken till förkylning? → Rhinovirus
+* kopc-0202 [Snuva] Inom hur lång tid brukar symtomen vid en vanlig förkylning försvinna? → Sju till tio dagar
 kopb-0124 [Socialpsykologi] Vad kallas fenomenet att ju fler åskådare som finns, desto mindre troligt är det att någon hjälper ett offer? → Åskådareffekten
 kopb-0126 [Socialpsykologi] Vilket begrepp, myntat av Irving Janis, beskriver när en grupps strävan efter enighet går före kritiskt tänkande? → Grupptänkande
 kopb-0212 [Socialpsykologi] Ungefär hur många stabila sociala relationer kan en människa ha enligt Dunbars tal? → 150
+* kopc-0028 [Sockerkemi] Vilka byggstenar består en molekyl maltsocker (maltos) av? → Två glukosmolekyler
+* kopc-0240 [Sockerkemi] Vilket socker tas upp snabbast av kroppen, glukos eller vanligt strösocker (sackaros)? → Glukos
+* kopc-0250 [Sockerkemi] Vad kallas sockerarter som laktos och sackaros, som består av två sockerenheter? → Disackarider
+* kopc-0021 [Solvitaminet] Vilket ämne bildar levern och njurarna av D-vitamin, som den biologiskt aktiva slutprodukten? → Kalcitriol
+* kopc-0199 [Sov gott] Vilken del av sömnen beskrivs som särskilt viktig för immunförsvaret och kroppens fysiska återhämtning? → Djupsömnen
+* kopd-0109 [Specialister] Vad kallas en kvinnoläkare med ett fackord? → Gynekolog
+* kopd-0111 [Specialister] Vad kallas en läkare som är specialist på urinvägarnas sjukdomar? → Urolog
+* kopd-0207 [Specialister] Vad är en ortoped specialist på? → Skelett och leder
+* kopd-0209 [Specialister] Vem provar ut hörapparater? → Audionom
+* kopd-0211 [Specialister] Vad är en hematolog specialist på? → Blodets sjukdomar
+* kopd-0213 [Specialister] Vad arbetar en tandhygienist främst med? → Förebyggande tandvård
+* kopc-0162 [Sportdryck] Vad kallas de salter som en sportdryck ska ersätta när man har svettats mycket? → Elektrolyter
+* kopc-0167 [Spring!] Vad skiljer löpning från gång, rent rörelsemässigt? → Båda fötterna är ibland i luften samtidigt
+* kopc-0054 [Starkt hjärta] Vad kallas det förstorade hjärta som regelbunden hård träning kan ge? → Idrottshjärta
+* kopc-0213 [Steg för steg] Vad kallas mätinstrumentet som räknar hur många steg man tar, även kallat pedometer? → Stegräknare
+* kopc-0150 [Stilla men tungt] Vad kallas styrketräning där musklerna hålls stilla under belastning, som i övningen plankan? → Statisk träning
 kop-0074 [Stora upptäckter] Vilken sjukdoms bakterie upptäckte tysken Robert Koch år 1882? → Tuberkulos
 kop-0075 [Stora upptäckter] I vilket land genomfördes världens första hjärttransplantation på en människa 1967? → Sydafrika
 kop-0076 [Stora upptäckter] Vem utvecklade 1955 det första poliovaccinet? → Jonas Salk
@@ -583,6 +984,8 @@ kop-0078 [Stora upptäckter] Vilken nederländsk naturforskare, som byggde omkri
 kopa-0084 [Stresshormoner] Vilken japansk kemist var först med att isolera hormonet adrenalin, år 1901? → Jokichi Takamine
 kopa-0213 [Stresshormoner] Vilket hormon gör kroppen redo att fly eller kämpa när den hotas av fara? → Adrenalin
 kopa-0220 [Stresshormoner] Vilket stresshormon har i lätt förhöjda nivåer en inflammationshämmande effekt? → Kortisol
+* kopc-0133 [Svart för ögonen] Ungefär hur stor del av befolkningen beräknas svimma någon gång i livet? → 40–50 procent
+* kopc-0041 [Svensk export] I vilket land introducerades matpyramiden år 1974? → Sverige
 kopa-0074 [Svensk forskning] Vid vilket lärosäte upptäcktes immunförsvarets NK-celler i mitten av 1970-talet? → Karolinska institutet
 kopa-0083 [Svensk forskning] Vilken svensk läkarstudent beskrev bisköldkörtlarna hos människan på 1870-talet? → Ivar Sandström
 kop-0086 [Svensk medicin] Vem blev Sveriges första kvinnliga läkare? → Karolina Widerström
@@ -590,22 +993,40 @@ kop-0087 [Svensk medicin] Vilken metall upptäckte svensken Per-Ingvar Brånemar
 kop-0140 [Svensk medicin] Vilket sjukhus i Stockholm, öppnat 1752, var Sveriges första sjukhus? → Serafimerlasarettet
 kop-0143 [Svensk medicin] Vad finns på taket till Gustavianum, Uppsala universitets äldsta bevarade byggnad? → En anatomisk teater
 kopb-0165 [Svensk medicin] Karolinska Institutet grundades 1810 bland annat för att utbilda fler av vilka? → Fältskärer
-kopb-0166 [Svensk medicin] Vilken massageform, i dag den mest spridda i västvärlden, utvecklades av Pehr Henrik Ling? → Svensk massage
+kopb-0166 [Svensk medicin] Vilken massageform är i dag den mest spridda i västvärlden? → Svensk massage
 kopb-0167 [Svensk medicin] Vilket instrument utvecklade neurokirurgen Lars Leksell för hjärnkirurgi utan att skallbenet behöver öppnas? → Strålkniven
 kopb-0188 [Svensk medicin] Botanikern Carl von Linné arbetade 1738–1741 i Stockholm – i vilket yrke? → Läkare
 kopb-0193 [Svensk medicin] Vilken svensk fysiolog, son till en nobelpristagare i kemi, fick själv Nobelpriset i medicin 1970? → Ulf von Euler
+* kopd-0033 [Svensk medicin] Vilket lokalbedövningsmedel köpte Astra rättigheterna till 1943, en affär som blev bolagets viktigaste? → Xylocain
+* kopd-0034 [Svensk medicin] Vilket blodförtunnande ämne klarlade Erik Jorpes vid Karolinska Institutet på 1930-talet? → Heparin
 vet-0084 [Svensk medicin] Vilken apparat opererades 1958 för första gången in helt i en människa, vid Karolinska institutet i Solna? → Pacemaker
 vet-0085 [Svensk medicin] Olof Rudbeck den äldre var en av pionjärerna i studiet av vilka kärl i kroppen? → Lymfkärlen
 kop-0112 [Svensk motion] Vilken svensk psykolog har gett namn åt den skala som används världen över för att uppskatta upplevd ansträngning? → Gunnar Borg
 kop-0113 [Svensk motion] Vilken svensk fysiolog har gett namn åt ett klassiskt konditionstest på cykel från 1954? → Per-Olof Åstrand
 kop-0114 [Svensk motion] Vem grundade Gymnastiska centralinstitutet i Stockholm och kallas den svenska gymnastikens fader? → Pehr Henrik Ling
 kop-0115 [Svensk motion] Vad kallar Friskis & Svettis den motionsgymnastik som föreningen började med 1978? → Jympa
+* kopc-0206 [Svensk märkning] Vilken svensk myndighet står bakom symbolen nyckelhålet på mat? → Livsmedelsverket
+* kopc-0022 [Svensk sjukdom] Vilken ärftlig sjukdom, där kroppen lagrar för mycket järn, kallas även jämtlandssjuka? → Hemokromatos
+* kopd-0107 [Svensk smittskydd] Vem var statsepidemiolog i Sverige under covid-19-pandemin? → Anders Tegnell
+* kopd-0108 [Svensk smittskydd] Vilken myndighet bildades 2014 genom en sammanslagning av Smittskyddsinstitutet och Statens folkhälsoinstitut? → Folkhälsomyndigheten
+* kopd-0078 [Svensk tandvård] Vilket år bildades Folktandvården i Sverige? → 1938
 kopa-0171 [Svensk vardag] Hur mycket blod rymmer varje påse vid en vanlig blodgivning i Sverige? → 4,5 deciliter
 kopa-0035 [Svenska kroppsord] Vilken muskel i övre delen av ryggen kallas även kappmuskeln? → Trapezius
 kopa-0160 [Svenska kroppsord] Vad kallas skenbenet även i vardagligt svenskt tal? → Smalbenet
 kopa-0206 [Svenska kroppsord] Vad är sendrag ett folkligt ord för? → Kramp
+* kopc-0069 [Svenska läkare] Vilken svensk neurolog införde begreppet restless legs i sin doktorsavhandling 1945? → Karl-Axel Ekbom
+* kopd-0052 [Svenska läkare] Vilken svensk läkare beskrev kronisk alkoholförgiftning som en egen sjukdom i verket Alcoholismus chronicus? → Magnus Huss
+* kopd-0053 [Svenska läkare] Vem blev Sveriges första kvinnliga professor vid en statlig högskola? → Nanna Svartz
+* kopd-0054 [Svenska sjuksköterskor] Vilken svensk krigssjuksköterska blev känd som Sibiriens ängel? → Elsa Brändström
+* kopd-0055 [Svenska sjuksköterskor] Vem var Sveriges första medicinskt utbildade yrkessjuksköterska? → Emmy Rappe
+* kopc-0046 [Svenska tränare] Vilken svensk utvecklade på 1930-talet en löpträning där löparen själv varierar farten efter känsla och terräng? → Gösta Holmér
 kopa-0128 [Svettigt] Var på kroppen finns det inga svettkörtlar alls? → På läpparna
 kopa-0169 [Svettigt] Vad är det som egentligen ger svett dess dåliga lukt? → Mikrober som bryter ned svetten
+* kopc-0123 [Svettigt] Ungefär hur mycket vätska kan svettkörtlarna avge per timme vid hård aktivitet i värme? → Cirka två liter
+* kopc-0209 [Svettigt] Vad kallas det när kroppen fortsätter att svettas en stund efter att man har slutat anstränga sig? → Eftersvettning
+* kopc-0243 [Svettigt] Vilken är svettningens främsta uppgift? → Att hålla nere kroppstemperaturen
+* kopc-0159 [Svullet] Vad kallas svullnad som beror på att vätska samlats i vävnaderna? → Ödem
+* kopd-0119 [Symtom] Vilken del av ögat blir gulaktig vid gulsot? → Ögonvitorna
 kopb-0090 [Synen] Vad kallas förmågan att bedöma avstånd genom att använda båda ögonen samtidigt? → Djupseende
 kopb-0203 [Synen] Brist på vilket vitamin är den vanligaste orsaken till nattblindhet? → A-vitamin
 kopb-0227 [Synen] Vad heter skelning på fackspråk? → Strabism
@@ -621,6 +1042,8 @@ kop-0130 [Synvillor] Vad kallas effekten att förändringar i ett ansikte är sv
 kopb-0078 [Synvillor] Vilka figurer bygger den klassiska Müller-Lyer-illusionen på? → Pilar
 kopb-0079 [Synvillor] Vad kallas det snedbyggda rum som från ingången ser ut att vara kubformat, en klassisk synvilla? → Ames rum
 kopb-0087 [Synvillor] I vilken illusion tycker man sig se en vit triangel som egentligen inte finns? → Kanizsas triangel
+* kopc-0140 [Syrebrist] Vad kallas det med en medicinsk term när kroppens vävnader lider brist på syre? → Hypoxi
+* kopc-0060 [Syreslukare] Vilka idrottare har ofta de högsta absoluta värdena av syreupptagning, tack vare sin stora muskelmassa? → Roddare
 kopa-0166 [Sårläkning] Vilket protein bildar ett nätverk av trådar när blodet levrar sig i ett sår? → Fibrin
 kop-0066 [Sömn och dröm] Vad syftar REM på i ordet REM-sömn, den fas då vi oftast drömmer? → Snabba ögonrörelser
 kop-0067 [Sömn och dröm] Vad hade Jeffrey Hall, Michael Rosbash och Michael Young forskat om när de fick Nobelpriset i fysiologi eller medicin 2017? → Dygnsrytmen
@@ -630,23 +1053,38 @@ kopb-0054 [Sömnen] I hur många stadier delas den sömn som inte är REM-sömn,
 kopb-0055 [Sömnen] Vad händer med de viljestyrda musklerna under REM-sömnen? → De är förlamade
 kopb-0061 [Sömnen] Vad kallas andningsuppehåll under sömnen? → Sömnapné
 kopb-0134 [Sömnen] Vad är den medicinska termen för sömnlöshet? → Insomni
+* kopc-0066 [Sömnens kraft] Vad kallas den kraft som byggs upp medan vi är vakna och som till slut får oss att somna? → Sömntryck
+* kopc-0072 [Sömnlabbet] Vad undersöker man med metoden polysomnografi? → Sömnen
+* kopc-0183 [Sötsaker] Vad kallas energi från till exempel rent socker, som saknar vitaminer och mineraler, i dagligt tal? → Tomma kalorier
+* kopc-0212 [Sött utan socker] Vad kallas samlingsnamnet för ämnen som ger sötma utan att vara socker? → Sötningsmedel
+* kopc-0064 [Ta pulsen] Mellan vilka värden brukar en vuxen persons vilopuls ligga? → 55 och 80 slag per minut
+* kopc-0107 [Ta pulsen] Var på kroppen brukar man oftast känna efter pulsen med fingrarna? → Vid handleden eller halsen
+* kopd-0079 [Tandborsten] Vilket material hade borststråna på den tandborste som lanserades i USA i februari 1938? → Nylon
 kopb-0122 [Tankefällor] Vad kallas fenomenet att den med lite kunskap ofta överskattar sin egen förmåga? → Dunning–Kruger-effekten
 kopb-0123 [Tankefällor] Vad kallas tesen att elever presterar bättre när lärarna har höga förväntningar på dem? → Pygmalioneffekten
 kopb-0180 [Tankefällor] Vad kallas tendensen att mest lägga märke till information som bekräftar det man redan tror? → Konfirmeringsbias
 kopb-0181 [Tankefällor] Vad kallas en falsk förutsägelse som går i uppfyllelse just för att folk tror på den? → Självuppfyllande profetia
 kopa-0098 [Tarmfloran] Ungefär hur mycket väger tarmbakterierna hos en vuxen människa? → Drygt ett kilo
 kopa-0099 [Tarmfloran] Vilket vitamin bidrar kolibakterierna i tarmen till att bilda? → K-vitamin
+* kopd-0096 [Tatueringar] Vad hade ismannen Ötzi på kroppen, som tros ha varit avsett att bota värk? → Tatueringar
 kopb-0243 [Terapi] Vad står förkortningen KBT för? → Kognitiv beteendeterapi
 kopb-0145 [Till sjöss] Vad visade sig bäst mot skörbjugg i James Linds berömda försök med sjömän 1747? → Citrusfrukter
 kop-0133 [Toppform] Varför tränar många uthållighetsidrottare på hög höjd? → För att kroppen ska bilda fler röda blodkroppar
 kop-0135 [Toppform] Vilka två klättrare nådde 1978, som de första, toppen av Mount Everest utan syrgastuber? → Reinhold Messner och Peter Habeler
 kop-0136 [Toppform] Vilket amerikanskt universitets idrottslag har gett namn åt sportdrycken Gatorade? → Florida Gators
+* kopc-0121 [Trampa på] Vad kallas gruppträning på motionscykel till musik, oftast ledd av en instruktör? → Spinning
 kopb-0213 [Transplantationer] I vilken stad gjordes den första framgångsrika njurtransplantationen 1954? → Boston
 kop-0110 [Träningslära] Vilket energilager i lever och muskler tar slut när en långdistanslöpare går in i väggen? → Glykogen
 kop-0111 [Träningslära] Vad mäter man med måttet VO2 max? → Maximal syreupptagningsförmåga
 kop-0116 [Träningslära] I vilket land föddes idén att alla borde gå 10 000 steg om dagen, inför ett OS på 1960-talet? → Japan
 kop-0132 [Träningslära] Vilken typ av muskelarbete, där musklerna bromsar en rörelse, ger oftast mest träningsvärk? → Excentriskt
 kop-0134 [Träningslära] Hur länge springer man i Coopers konditionstest? → 12 minuter
+* kopc-0181 [Träningsvideor] Vilken amerikansk skådespelerska gjorde aerobics populärt med träningsvideor på 1980-talet? → Jane Fonda
+* kopc-0065 [Trött bakom ratten] Vad kallas sekundkort, omedveten sömn som ofta orsakas av sömnbrist? → Mikrosömn
+* kopc-0246 [Trött?] Vad är en gäspning? → En djup reflexmässig inandning med öppen mun
+* kopc-0182 [Tunga lyft] Vilka tre lyft ingår i idrotten styrkelyft? → Knäböj, bänkpress och marklyft
+* kopc-0111 [Tunga vikter] Från vilket land kommer den traditionella träningsvikten kettlebell? → Ryssland
+* kopc-0053 [Tunn luft] Vad bildar kroppen fler av när en idrottare bor och tränar på hög höjd? → Röda blodkroppar
 kopb-0086 [Tvetydiga figurer] Vilken fågel kan man se i den tvetydiga figuren som också kan föreställa en hare? → En anka
 kopb-0219 [Tvetydiga figurer] Vad kan man se i stället för en vas i den kända figuren Rubins vas? → Två ansikten i profil
 kopb-0221 [Tvetydiga figurer] Vad kallas den trådkub som kan uppfattas med två olika sidor vända framåt? → Neckers kub
@@ -656,18 +1094,64 @@ vet-0079 [Tänder] Vilket är det hårdaste ämnet i människokroppen? → Tande
 kopa-0132 [Tänderna] I vilken ålder brukar visdomständerna komma fram? → Mellan 18 och 26 år
 kopa-0133 [Tänderna] Vilket nummer har visdomstanden, räknat från mitten av käken? → Åtta
 kopa-0201 [Tänderna] Vad kallas de bakre kindtänderna med ett fackord? → Molarer
+* kopd-0071 [Tänderna] Hur många framtänder har en vuxen människa sammanlagt? → Åtta
+* kopd-0074 [Tänderna] Vad är tandrötterna klädda med, som håller fast tanden i käkbenet? → Tandcement
+* kopd-0229 [Tänderna] Vad är odontofobi? → Tandläkarskräck
+* kopd-0250 [Tänderna] Hur många visdomständer kan en människa normalt ha? → Fyra
 vrl-0148 [Tänderna] Vilken vävnad utgör största delen av tandkronan? → Dentin
+* kopd-0183 [Tändernas historia] Vilket yrke hade Alexis Duchâteau, som uppfann tandprotesen i Frankrike 1774? → Apotekare
+* kopd-0184 [Tändernas historia] Av vilket material var den tandtråd som en tandläkare i New Orleans rekommenderade 1819? → Vaxat silke
+* kopd-0185 [Tändernas historia] Vilken fransman kallas den moderna tandvårdens fader? → Pierre Fauchard
+* kopd-0186 [Tändernas historia] Av vilket material tror många felaktigt att George Washingtons löständer var gjorda? → Trä
+* kopd-0248 [Tändernas historia] Vilken köksrest krossade egyptierna och blandade i sitt tandpulver för tusentals år sedan? → Äggskal
+* kopc-0083 [Tårar] Vad kallas de tårar som kommer av något irriterande, som lök eller tårgas? → Reflextårar
+* kopc-0207 [Töj ut] Vad kallas träning som görs för att förlänga musklerna och öka smidigheten? → Stretching
+* kopc-0108 [Törstig kropp] Vad kallas det med ett fackord när kroppen har ett underskott av vatten? → Dehydrering
+* kopd-0086 [Under lupp] Vad kallas finnar med ett fackord? → Akne
+* kopd-0091 [Under lupp] Vilket virus orsakar vårtor? → Humant papillomvirus
+* kopd-0093 [Under lupp] Vad kallas hudinfektionen impetigo på svenska? → Svinkoppor
 kopa-0116 [Under mikroskopet] Vem myntade ordet cell år 1665, efter att ha studerat kork i mikroskop? → Robert Hooke
 kopa-0117 [Under mikroskopet] Vilka två forskare formulerade cellteorin 1838–1839? → Matthias Schleiden och Theodor Schwann
+* kopc-0077 [Under ytan] Vad händer med hjärtat när dykreflexen sätts igång under vattnet? → Det slår långsammare
+* kopc-0189 [Under ytan] Vad bildas inuti kroppen vid dykarsjuka, när trycket sjunker för snabbt? → Gasbubblor
+* kopc-0190 [Under ytan] Inandning av vilken gas under högt tryck orsakar djupberusning hos dykare? → Kväve
+* kopc-0225 [Under ytan] Vad händer med dykreflexen när vi blir äldre? → Den mattas av
 kopa-0023 [Underarmen] Vilket av underarmens två ben sitter på tummens sida? → Strålbenet
 kopa-0027 [Underbenet] Vilket är det smalare och yttre av underbenets två långa ben? → Vadbenet
+* kopd-0225 [Undersökningar] Vilken del av kroppen undersöks vid en gastroskopi? → Magsäcken
+* kopc-0118 [Upp och ner] Vad kallas det när man upprepade gånger går ner i vikt genom bantning och sedan upp igen? → Jojobantning
+* kopd-0156 [Uppfinnare] Vilken svensk konstruerade den pacemaker som opererades in i en människa 1958? → Rune Elmqvist
+* kopd-0197 [Uppfinnare] Vilket gummiföretag gjorde på kirurgen William Halsteds begäran tunna sjukhushandskar? → Goodyear
+* kopd-0200 [Uppfinnare] Vilken metall var fransmannen Charles Pravaz injektionsnål på 1800-talet gjord av? → Silver
+* kopd-0202 [Uppfinnare] Vilken sorts förgiftning användes järnlungan från början mot? → Gasförgiftning
 kopb-0091 [Uppmärksamhet] Vad kallas det när man inte lägger märke till en ganska stor och uppenbar förändring i det man ser? → Förändringsblindhet
+* kopc-0019 [Upptäcktsresande] Vad gav indianerna Jacques Cartiers skörbjuggssjuka män under vintern i Kanada 1540? → Avkok av blad från vintergröna träd
+* kopc-0012 [Ur grönsakslådan] Ur vilken grönsak isolerades folsyra för första gången år 1941? → Spenat
+* kopc-0227 [Ur led] Vad kallas det med ett medicinskt ord när en led har hoppat ur led? → Luxation
+* kopc-0106 [Utan syre] Vad kallas den förbränning i musklerna som sker när de arbetar utan tillräcklig syretillförsel? → Anaerob
+* kopd-0141 [Utryckning] Vad betydde ordet ambulans ursprungligen? → Ett flyttbart sjukhus
+* kopd-0142 [Utryckning] Varför skrivs ordet ambulans ibland spegelvänt på bilens front? → Så att det går att läsa i backspegeln
 kopb-0150 [Vaccin] Vem utvecklade ett poliovaccin som ges genom munnen, ett så kallat oralt vaccin? → Albert Sabin
 kopb-0151 [Vaccin] Vilken engelsk adelsdam verkade för ympning mot smittkoppor efter att ha sett metoden i Turkiet? → Mary Wortley Montagu
 kopb-0190 [Vaccin] Vilken typ av vaccin möjliggjordes av upptäckter som gav Katalin Karikó och Drew Weissman Nobelpriset 2023? → mRNA-vaccin
+* kopd-0022 [Vaccin] Efter vilka två franska forskare har tuberkulosvaccinet BCG fått sitt namn? → Calmette och Guérin
+* kopd-0025 [Vaccin] Mot vilka tre sjukdomar skyddar kombinationsvaccinet MPR? → Mässling, påssjuka och röda hund
+* kopd-0026 [Vaccin] Vilken läkare låg bakom den artikel i The Lancet 1998 som felaktigt kopplade MPR-vaccin till autism? → Andrew Wakefield
+* kopd-0027 [Vaccinets historia] Vilken engelsk bonde ympade 1774 sin familj med kokoppor som skydd mot smittkoppor, drygt 20 år före Jenner? → Benjamin Jesty
+* kopd-0028 [Vaccinets historia] Vad hette i efternamn den åttaårige pojke som Edward Jenner ympade med kokoppor 1796? → Phipps
+* kopc-0245 [Vaken för länge] Vilken är en akut effekt av sömnbrist? → Försämrad koncentration
+* kopc-0071 [Vaken och hungrig] Vilka ämnen i hjärnan, även kallade hypokretin, stimulerar både aptiten och vakenheten? → Orexin
 kopb-0240 [Vanor] Vad kallas vanemässigt uppskjutande av planerade uppgifter och beslut? → Prokrastinering
+* kopc-0025 [Vatten i överflöd] Vad kallas tillståndet när halten av natrium i blodet är för låg, till exempel efter att man druckit väldigt mycket vatten? → Hyponatremi
 kopa-0184 [Vetenskapen] Vad studerar man inom fysiologin? → Hur levande organismer fungerar
 kopa-0185 [Vetenskapen] Vad kallas läran om celler? → Cytologi
+* kopc-0163 [Vid magsjuka] Vad innehåller vätskeersättning, förutom vatten? → Salt och socker
+* kopc-0155 [Vid skrivbordet] Vilken typ av arbete förknippas främst med besvären som kallas musarm? → Datorarbete
+* kopc-0056 [Vikt och längd] Hur räknar man ut BMI? → Vikten delad med längden i kvadrat
+* kopc-0057 [Vikt och längd] Vem skapade måttet BMI på 1800-talet? → Adolphe Quetelet
+* kopc-0124 [Vikt och längd] Över vilket BMI-värde räknas en vuxen ha fetma? → 30
+* kopc-0067 [Vila en stund] Vad kallas en kort vila som avbryts innan djupsömnen hinner börja? → Tupplur
+* kopc-0248 [Vintervila] Vad tränar roddare ofta på när klimatet inte tillåter rodd på vattnet? → Roddmaskin
 kopa-0064 [Vita blodkroppar] Vilken sorts vita blodkroppar är vanligast och utgör omkring 60 procent av alla vita blodkroppar? → Neutrofiler
 kopa-0065 [Vita blodkroppar] Var finns de allra flesta av kroppens vita blodkroppar? → I vävnaderna utanför blodkärlen
 kop-0090 [Vitaminer] Hur många vitaminer räknar man med att människan behöver? → 13
@@ -678,20 +1162,31 @@ kopb-0146 [Vitaminer] Vilket kemiskt ord ingår i ordet vitamin, som myntades av
 kopb-0147 [Vitaminer] Genom studier av vilken bristsjukdom blev Christiaan Eijkman en av vitaminlärans grundläggare? → Beriberi
 vet-0111 [Vitaminer] Brist på vilket vitamin orsakar skörbjugg? → C-vitamin
 vet-0112 [Vitaminer] Vilket vitamin bildas i huden när den utsätts för solens UV-strålning? → D-vitamin
+* kopc-0172 [Vitaminhistoria] Vilket vitamin fann amerikanerna McCollum och Davis i vissa fetter genom försök på råttor? → A-vitamin
+* kopc-0001 [Vitaminjakten] Brist på vilket vitamin orsakar sjukdomen pellagra? → Niacin (B3)
+* kopc-0008 [Vitaminjakten] Vilka fyra vitaminer räknas som fettlösliga? → A, D, E och K
+* kopc-0009 [Vitaminjakten] Hur många olika B-vitaminer räknar man med? → Åtta
+* kopc-0011 [Vitaminjakten] Vilket B-vitamin visade sig på 1990-talet kunna förebygga ryggmärgsbråck hos foster? → Folsyra
+* kopc-0026 [Världens brister] Vilket är enligt WHO världens vanligaste bristtillstånd efter proteinbrist? → Järnbrist
 kopa-0232 [Vävnader] Hur många grundläggande typer av vävnad brukar man klassiskt dela in människokroppen i? → Fyra
 kopa-0233 [Vävnader] Vad kallas den typ av vävnad som täcker kroppens ytor? → Epitel
+* kopc-0089 [Yogamattan] Vad kallas de kroppsställningar som man utför inom yoga? → Asana
+* kopc-0204 [Yogamattan] Från vilket land härstammar yoga? → Indien
 kopb-0175 [Yrken] Vad kallas en läkare som är specialiserad på psykiska sjukdomar? → Psykiater
 kopb-0176 [Yrken] Vad kallas en läkare med specialistkompetens i ögonsjukdomar? → Oftalmolog
 kopb-0235 [Yrken] Vad kallas en läkare som är specialist på narkos och bedövning? → Anestesiolog
 kopb-0236 [Yrken] Vad kallas en läkare som är specialist på nervsystemets sjukdomar? → Neurolog
+* kopc-0238 [Ämnesomsättning] Vad är ett annat ord för metabolism? → Ämnesomsättning
 kopa-0168 [Ärftlighet] Via vilken kromosom ärvs blödarsjuka, hemofili? → X-kromosomen
 kopa-0222 [Ärftlighet] Vad kallas ett anlag som bara visar sig om man har ärvt det från båda föräldrarna? → Recessivt
 kopa-0223 [Ärftlighet] Vad kallas en individ som har två likadana alleler av en gen? → Homozygot
 vrl-0166 [Ärftlighet] Vem räknas som genetikens fader, efter sina korsningsförsök med ärtor? → Gregor Mendel
+* kopc-0075 [Åksjuka] Vilka två sinnen ger hjärnan motstridig information vid åksjuka, enligt den vanliga förklaringen? → Synen och balanssinnet
+* kopc-0224 [Åksjuka] Vilka är generellt känsligast för rörelsesjuka, barn eller vuxna? → Barn
 kop-0117 [Ögat] Vad heter närsynthet på fackspråk? → Myopi
 kop-0159 [Ögat] Vilken är tårvätskans viktigaste uppgift? → Att hålla hornhinnan fuktig
 kopb-0019 [Ögat] Vilka synceller i näthinnan behövs för att vi ska kunna se färger? → Tapparna
-kopb-0020 [Ögat] Människans näthinna har tappar för färgseendet – hur många sorter finns det? → Tre
+kopb-0020 [Ögat] Hur många sorters färgkänsliga celler har människans näthinna? → Tre
 kopb-0021 [Ögat] Vad kallas stället på näthinnan där nervtrådarna samlas och bildar synnerven? → Blinda fläcken
 kopb-0022 [Ögat] Vad kallas området på näthinnan där vi ser skarpast? → Gula fläcken
 kopb-0025 [Ögat] Vilken del av ögat står för ungefär två tredjedelar av ljusets brytning? → Hornhinnan

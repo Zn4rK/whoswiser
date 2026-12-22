@@ -1,0 +1,250 @@
+natc-0001 [Sjöar i världen] Vilken flod är Bajkalsjöns enda utflöde? | 0) Amur / 1) Angara / 2) Lena / 3) Selenga
+natc-0002 [Sjöar i världen] Vilken sjö är världens största sötvattensjö räknat i volym? | 0) Övre sjön / 1) Tanganyikasjön / 2) Bajkalsjön / 3) Victoriasjön
+natc-0003 [Dödlig sjö] Vilken gas vällde 1986 upp ur Nyossjön i Kamerun och dödade över 1 700 människor? | 0) Svavelväte / 1) Kolmonoxid / 2) Koldioxid / 3) Metan
+natc-0004 [Saltsjöar] Vilken sjö, som oftast är torr, utgör Australiens lägst liggande område? | 0) Eyresjön / 1) Gairdnersjön / 2) Torrenssjön / 3) Lake Hillier
+natc-0005 [Under isen] Vad heter den största av de sjöar som ligger dolda under Antarktis inlandsis? | 0) Vostoksjön / 1) Ellsworthsjön / 2) Whillanssjön / 3) Concordiasjön
+natc-0006 [Högt belägen] Vilken sjö är världens högst belägna sjö med reguljär båttrafik? | 0) Poopósjön / 1) Namtso / 2) Titicacasjön / 3) Issyk-Kul
+natc-0007 [Färgglada sjöar] Vilken färg är sjön Lake Hillier i Western Australia känd för? | 0) Gul / 1) Svart / 2) Rosa / 3) Turkos
+natc-0008 [Sjöar i världen] Vilken är Nya Zeelands till ytan största insjö? | 0) Te Anausjön / 1) Wakatiposjön / 2) Tauposjön / 3) Rotoruasjön
+natc-0009 [Evolutionens sjö] Vilken grupp av fiskar har utvecklats till hundratals endemiska arter i Malawisjön? | 0) Ciklider / 1) Malar / 2) Karpfiskar / 3) Laxfiskar
+natc-0010 [Salt, saltare] Ungefär hur många gånger saltare än vanligt havsvatten är Döda havet? | 0) Omkring 9 gånger / 1) Omkring 4 gånger / 2) Omkring 20 gånger / 3) Omkring 2 gånger
+natc-0011 [Salt, saltare] I vilket land ligger saltsjön Assalsjön, med en salthalt på upp till 40 procent? | 0) Eritrea / 1) Etiopien / 2) Djibouti / 3) Somalia
+natc-0012 [Vattnets vetenskap] Vad kallas läran om sjöar, vattendrag och andra inlandsvatten? | 0) Limnologi / 1) Speleologi / 2) Oceanografi / 3) Glaciologi
+natc-0013 [Under ytan] Vad kallas skiktet i en sjö eller ett hav där temperaturen ändras mycket snabbt med djupet? | 0) Termoklin / 1) Epilimnion / 2) Haloklin / 3) Hypolimnion
+natc-0014 [Sjötyper] Vad kallas en näringsfattig sjö med klart vatten och stort siktdjup? | 0) Eutrof / 1) Oligotrof / 2) Meromiktisk / 3) Hypertrof
+natc-0015 [Flodens former] Vad kallas en bågformad sjö som bildas när ett meandrande vattendrag skär av en av sina slingor? | 0) Korvsjö / 1) Kärr / 2) Dödisgrop / 3) Lagun
+natc-0016 [Spår av isen] Vad kallas en sänka som uppstått där ett kvarlämnat block av glaciäris har smält bort? | 0) Jättegryta / 1) Dödisgrop / 2) Korvsjö / 3) Drumlin
+natc-0017 [Gungande vatten] Vad kallas en stående våg som får vattnet att svänga fram och tillbaka i en långsmal sjö eller havsvik? | 0) Seiche / 1) Dyning / 2) Tsunami / 3) Tidvattenvåg
+natc-0018 [Sjötyper] Vad kallas en sjö som saknar naturligt utlopp, som Döda havet och Kaspiska havet? | 0) Oligotrof sjö / 1) Endorheisk sjö / 2) Kratersjö / 3) Meromiktisk sjö
+natc-0019 [Vulkaniska sjöar] Vilken är världens största vulkaniska sjö? | 0) Tobasjön / 1) Tauposjön / 2) Crater Lake / 3) Bolsenasjön
+natc-0020 [Flodens former] Vad kallas ett vattendrag som mynnar i ett annat, större vattendrag? | 0) Biflod / 1) Kanal / 2) Delta / 3) Estuarium
+natc-0021 [Flodens former] Vad kallas gränsen mellan två avrinningsområden? | 0) Vattendelare / 1) Fallinje / 2) Tröskel / 3) Strandlinje
+natc-0022 [Där älven möter havet] Vad kallas en flodmynning eller vik där sötvatten gradvis blandas med saltvatten? | 0) Fjord / 1) Estuarium / 2) Lagun / 3) Delta
+natc-0023 [Vattnets vetenskap] Vad kallas läran om vattenförhållandena på jorden? | 0) Meteorologi / 1) Limnologi / 2) Geodesi / 3) Hydrologi
+natc-0024 [Vågen i floden] Vad kallas en brytande tidvattenvåg som vid flod rusar uppför mynningen av till exempel Amazonfloden? | 0) Bore / 1) Dyning / 2) Seiche / 3) Tsunami
+natc-0025 [Amazonas bifloder] Vad betyder namnet på Amazonflodens stora biflod Rio Negro? | 0) Breda floden / 1) Svarta floden / 2) Kalla floden / 3) Djupa floden
+natc-0026 [Naturliga kanaler] Vilka två stora flodsystem förbinds av den naturliga kanalen Casiquiare i Venezuela? | 0) Orinoco och Amazonfloden / 1) Amazonfloden och Paraná / 2) Paraná och Orinoco / 3) Orinoco och Magdalena
+natc-0027 [Flodens färg] Vad ger Gula floden i Kina dess färg? | 0) Gula alger / 1) Lössjord / 2) Järnockra / 3) Svavel
+natc-0028 [Floden utan hav] Vad är ovanligt med floden Okavango i södra Afrika? | 0) Den rinner åt två håll / 1) Den fryser varje vinter / 2) Den rinner under jord / 3) Den rinner inte ut i havet
+natc-0029 [Under jorden] I vilket land finns världsarvet Puerto Princesa, med en åtta kilometer lång underjordisk flod? | 0) Malaysia / 1) Indonesien / 2) Vietnam / 3) Filippinerna
+natc-0030 [Vattenfall] Vid vilken flod ligger Khonefallen, som ofta räknas som världens bredaste vattenfall? | 0) Irrawaddy / 1) Chao Phraya / 2) Saluen / 3) Mekong
+natc-0031 [På djupet] Ungefär hur djupa är världshaven i genomsnitt? | 0) Cirka 1 200 meter / 1) Cirka 9 000 meter / 2) Cirka 3 700 meter / 3) Cirka 6 500 meter
+natc-0032 [Ljus under ytan] Vilken färg i solljuset tar slut först när man dyker ned i havet? | 0) Violett / 1) Röd / 2) Blå / 3) Grön
+natc-0033 [Ljus under ytan] Under ungefär vilket djup är haven i princip helt mörka? | 0) 2 000 meter / 1) 6 000 meter / 2) 200 meter / 3) 20 meter
+natc-0034 [Salt i havet] Vilken engelsk astronom föreslog redan 1715 att havet blivit salt av salter som floderna fört dit? | 0) Robert Hooke / 1) Isaac Newton / 2) Edmond Halley / 3) William Herschel
+natc-0035 [Havets zoner] Vilken havszon, mellan cirka 200 och 1 000 meters djup, kallas skymningszonen? | 0) Epipelagiska zonen / 1) Batypelagiska zonen / 2) Abyssopelagiska zonen / 3) Mesopelagiska zonen
+natc-0036 [Vid strandkanten] Vad kallas strandzonen mellan hög- och lågvattenstånden? | 0) Pelagialen / 1) Litoralzon / 2) Bentalen / 3) Abyssalen
+natc-0037 [Livet i havet] Vad kallas de organismer som mest driver passivt med havets strömmar? | 0) Nekton / 1) Plankton / 2) Neuston / 3) Bentos
+natc-0038 [Livet i havet] Vad kallas havsdjur som aktivt simmar, som valar, bläckfiskar och fiskar, till skillnad från plankton? | 0) Bentos / 1) Nekton / 2) Pleuston / 3) Neuston
+natc-0039 [Livet i havet] Hur många av jordens 33 djurstammar har representanter i haven? | 0) 12 / 1) 32 / 2) 20 / 3) 26
+natc-0040 [Havens namn] Efter vilken titan i grekisk mytologi har Atlanten fått sitt namn? | 0) Atlas / 1) Kronos / 2) Okeanos / 3) Prometheus
+natc-0041 [Längst från land] Vad kallas punkten i södra Stilla havet som ligger längst från allt land? | 0) Point Nemo / 1) Bouvetön / 2) Challengerdjupet / 3) Kap Horn
+natc-0042 [Döda vatten] Vilken giftig gas gör att inget djurliv finns i Svarta havets djupare vatten? | 0) Svavelväte / 1) Ammoniak / 2) Koldioxid / 3) Metan
+natc-0043 [Vårt innanhav] Vad kallas vattnet i Östersjön, en blandning av salt havsvatten och sötvatten från floder? | 0) Bräckt vatten / 1) Mjukt vatten / 2) Hårt vatten / 3) Tungt vatten
+natc-0044 [Vårt innanhav] Ungefär hur djup är Östersjön på sitt djupaste ställe? | 0) 1 459 meter / 1) 59 meter / 2) 459 meter / 3) 3 059 meter
+natc-0045 [Havsströmmar] Vilken kall havsström flyter längs Sydamerikas västkust, från södra Chile till norra Peru? | 0) Humboldtströmmen / 1) Kaliforniaströmmen / 2) Brasilianska strömmen / 3) Benguelaströmmen
+natc-0046 [Havsströmmar] Vad betyder kuroshio, det japanska namnet på den stora havsströmmen förbi Japan? | 0) Södra strömmen / 1) Varma strömmen / 2) Svarta strömmen / 3) Snabba strömmen
+natc-0047 [Havsströmmar] Vilken havsström räknas som världens största? | 0) Humboldtströmmen / 1) Kuroshio / 2) Antarktiska cirkumpolarströmmen / 3) Golfströmmen
+natc-0048 [Havsströmmar] Vilken kall havsström för på våren med sig isberg från Grönland söderut förbi Newfoundland? | 0) Labradorströmmen / 1) Norska strömmen / 2) Golfströmmen / 3) Kanarieströmmen
+natc-0049 [Havsströmmar] Genom vilket sund strömmar Golfströmmen ut från Mexikanska golfen? | 0) Monapassagen / 1) Windwardpassagen / 2) Floridasundet / 3) Yucatánkanalen
+natc-0050 [Havsströmmar] Vad kallas Golfströmmens fortsättning mot nordost, som når Västeuropas kuster? | 0) Benguelaströmmen / 1) Nordatlantiska driften / 2) Östgrönlandsströmmen / 3) Labradorströmmen
+natc-0051 [Med strömmen] Vad kallas den långsamma vattencirkulationen i världshavens djup, ibland liknad vid ett transportband? | 0) Ekmantransport / 1) Termohalin cirkulation / 2) Uppvällning / 3) Corioliseffekten
+natc-0052 [Svensk havsforskning] Vilken svensk oceanograf har gett namn åt spiralen som beskriver hur vinden vrider havsströmmar mot djupet? | 0) Carl-Gustaf Rossby / 1) Otto Pettersson / 2) Vilhelm Bjerknes / 3) Walfrid Ekman
+natc-0053 [Drivgods] Vilken last spolades 1992 överbord i norra Stilla havet och har sedan dess flutit runt i världshaven? | 0) Plastflaskor / 1) Fotbollar / 2) Badleksaker av plast / 3) Tennisbollar
+natc-0054 [Väderfenomen] Vad kallas motsatsen till El Niño, när passadvindarna över Stilla havet blir starkare än vanligt? | 0) La Corriente / 1) La Niña / 2) El Diablo / 3) La Tormenta
+natc-0055 [Näringsrikt djupvatten] Vad kallas det när kallt, näringsrikt vatten från djupet strömmar upp till ytan vid en kust? | 0) Stormflod / 1) Nedvällning / 2) Uppvällning / 3) Springflod
+natc-0056 [Snö under ytan] Vad kallas partiklarna av dött organiskt material som ständigt sjunker ned mot havsbottnen? | 0) Havsskum / 1) Sjögräs / 2) Marin snö / 3) Mareld
+natc-0057 [Havets gröna motor] Ungefär hur stor del av världens fotosyntes står växtplankton för? | 0) En tiondel / 1) Hälften / 2) Nio tiondelar / 3) En fjärdedel
+natc-0058 [Ebb och flod] Vad kallas det när skillnaden mellan ebb och flod blir mindre än vanligt, vid halvmåne? | 0) Springflod / 1) Stormflod / 2) Nipflod / 3) Högvatten
+natc-0059 [Ebb och flod] Hur stort är solens bidrag till tidvattnet jämfört med månens? | 0) Dubbelt så stort / 1) Tio gånger större / 2) Ungefär lika stort / 3) Knappt hälften så stort
+natc-0060 [Kraft ur havet] I vilket land ligger tidvattenkraftverket La Rance? | 0) Storbritannien / 1) Frankrike / 2) Kanada / 3) Nederländerna
+natc-0061 [Vågor] Var mättes 1995 för första gången en monstervåg, vilket bekräftade att fenomenet finns? | 0) På en oljeplattform i Nordsjön / 1) På en fyr utanför Irland / 2) Från ett kryssningsfartyg vid Kap Horn / 3) Vid en boj i Biscayabukten
+natc-0062 [Vågor] Vad kallas långa, rundade vågor som har lämnat det område där vinden skapade dem? | 0) Dyning / 1) Bränning / 2) Brottsjö / 3) Krabb sjö
+natc-0063 [Land ur havet] Vad kallas ett markområde som vunnits genom invallning och torrläggning, särskilt i Nederländerna? | 0) Polder / 1) Marsk / 2) Hed / 3) Delta
+natc-0064 [Vårtecken] Vad kallas det när isen på älvar och sjöar bryts upp på våren? | 0) Kalvning / 1) Tjällossning / 2) Islossning / 3) Isläggning
+natc-0065 [Is på havet] Vad händer med det mesta av saltet när havsvatten fryser till is? | 0) Det pressas ut ur isen / 1) Det sjunker till botten som sten / 2) Det samlas i isens yta / 3) Det binds som kristaller i isen
+natc-0066 [Frusna förråd] Var finns jordens största förråd av sötvatten? | 0) I grundvattnet / 1) I sjöar och floder / 2) I glaciärer och inlandsisar / 3) I atmosfären
+natc-0067 [Från snö till is] Vad kallas grovkornig, delvis hoppackad snö som är ett mellanstadium mellan snö och glaciäris? | 0) Firn / 1) Kramsnö / 2) Skare / 3) Pudersnö
+natc-0068 [Isens landskap] Vad kallas en sidodal som mynnar högt uppe i väggen på en djupare glaciärdal? | 0) Kar / 1) Kanjon / 2) Ravin / 3) Hängande dal
+natc-0069 [Isens landskap] Vad kallas repor i berghällar som ristats av stenar infrusna i en glaciärs botten? | 0) Jättegrytor / 1) Sprickdalar / 2) Isräfflor / 3) Hällristningar
+natc-0070 [Isens landskap] Vad kallas en släthyvlad, rundad berghäll eller bergkulle som slipats av inlandsisen? | 0) Drumlin / 1) Nunatak / 2) Rundhäll / 3) Flyttblock
+natc-0071 [Världens glaciärer] Vilken glaciär i Östantarktis räknas som världens längsta och största? | 0) Lambertglaciären / 1) Beardmoreglaciären / 2) Byrdglaciären / 3) Thwaitesglaciären
+natc-0072 [Is på havet] Vilken är världens största shelfis? | 0) Larsen shelfis / 1) Amerys shelfis / 2) Filchner shelfis / 3) Ross shelfis
+natc-0073 [Världens glaciärer] I vilken region i Sydamerika ligger den berömda glaciären Perito Moreno? | 0) Gran Chaco / 1) Amazonas / 2) Atacama / 3) Patagonien
+natc-0074 [Is över hela jorden] Vad kallas hypotesen att hela jorden var täckt av is under en istid för mer än 540 miljoner år sedan? | 0) Yngre dryas / 1) Weichselistiden / 2) Lilla istiden / 3) Snöbollsjorden
+natc-0075 [Klimat i isen] Hur långt tillbaka i tiden kan iskärnor från Antarktis ge uppgifter om klimatet? | 0) Omkring 80 000 år / 1) Omkring 8 miljoner år / 2) Omkring 8 000 år / 3) Omkring 800 000 år
+natc-0076 [Om isen smälter] Ungefär hur mycket skulle havsytan stiga om hela Grönlands inlandsis smälte? | 0) Cirka 70 meter / 1) Cirka 7 meter / 2) Cirka 0,5 meter / 3) Cirka 25 meter
+natc-0077 [Efter istiden] För ungefär hur länge sedan hade isen från den senaste istiden smält bort helt från Skandinavien? | 0) Cirka 25 000 år sedan / 1) Cirka 100 000 år sedan / 2) Cirka 2 500 år sedan / 3) Cirka 9 700 år sedan
+natc-0078 [Vattnets vetenskap] Vad kallas läran om glaciärer och andra isfenomen? | 0) Glaciologi / 1) Speleologi / 2) Limnologi / 3) Seismologi
+natc-0079 [Östersjöns historia] Vid vilket berg i Västergötland tömdes Baltiska issjön, så att ytan sjönk 25 meter på drygt ett år? | 0) Kinnekulle / 1) Billingen / 2) Omberg / 3) Hunneberg
+natc-0080 [Östersjöns historia] Efter vilket djur har Littorinahavet, ett tidigt stadium av Östersjön, fått sitt namn? | 0) Strandkrabba / 1) Hjärtmussla / 2) Blåmussla / 3) Strandsnäcka
+natc-0081 [Vid kusten] Vad kallas en smal landtunga av sand och grus som förbinder en ö med fastlandet? | 0) Tombolo / 1) Lagun / 2) Skär / 3) Udde
+natc-0082 [Klippkuster] Vilket världsarv på Englands sydkust vid Dorset är känt för klippor och fossil från mesozoikum? | 0) Lizard Point / 1) Seven Sisters / 2) Land's End / 3) Jurassic Coast
+natc-0083 [Klippkuster] Av vilken bergart består Dovers vita klippor? | 0) Granit / 1) Sandsten / 2) Krita / 3) Marmor
+natc-0084 [Västkustens fjord] Vilken fjord i Bohuslän är Sveriges mest utpräglade tröskelfjord? | 0) Byfjorden / 1) Idefjorden / 2) Brofjorden / 3) Gullmarn
+natc-0085 [Vid kusten] Vad kallas ett grunt vatten som skilts från havet av smala landremsor eller korallrev? | 0) Fjord / 1) Delta / 2) Sund / 3) Lagun
+natc-0086 [Korallrev] Vad kallas korallrev som löper längs en kust men en bit ut i havet, med en lagun innanför? | 0) Barriärrev / 1) Atoll / 2) Kantrev / 3) Fläckrev
+natc-0087 [Livets äldsta spår] I vilken australisk bukt upptäcktes de första levande stromatoliterna på 1950-talet? | 0) Moreton Bay / 1) Shark Bay / 2) Port Phillip / 3) Botany Bay
+natc-0088 [Sandöar] Vilken ö utanför Queensland i Australien är världens största sandö? | 0) Kangaroo Island / 1) K'gari / 2) Magnetic Island / 3) Moreton Island
+natc-0089 [Gamla stränder] Vad kallas fält av rundslipade stenar som vågorna format på stränder som landhöjningen sedan lyft upp? | 0) Moränfält / 1) Rullstensåsar / 2) Blockhav / 3) Klapperstensfält
+natc-0090 [Lysande hav] Vad kallas det turkosa skenet som ibland syns i havsvattnet nattetid, orsakat av plankton? | 0) Mareld / 1) Norrsken / 2) Sankt Elmseld / 3) Irrbloss
+natc-0091 [Hål i kalkberget] Vad kallas ett djupt, vattenfyllt slukhål i kalkberget, typiskt för Yucatánhalvön? | 0) Atoll / 1) Cenote / 2) Gejser / 3) Lagun
+natc-0092 [Vatten i öknen] Vad kallas ett grönskande område i en öken, där grundvatten når markytan? | 0) Savann / 1) Oas / 2) Wadi / 3) Stäpp
+natc-0093 [Vatten i öknen] Vad kallas en uttorkad flodbädd i öknen som bara ibland fylls med vatten? | 0) Oas / 1) Wadi / 2) Fjord / 3) Delta
+natc-0094 [Under marken] Vad kallas vattnet som bildas när nederbörd sakta tränger ned genom marken och samlas under jord? | 0) Ytvatten / 1) Smältvatten / 2) Kondensvatten / 3) Grundvatten
+natc-0095 [Från hav till moln] Vad får vattnet i haven att avdunsta och sätter igång vattnets väg via moln och regn tillbaka till havet? | 0) Solens värme / 1) Jordens inre värme / 2) Havsströmmarna / 3) Månens dragningskraft
+natc-0096 [Från hav till moln] Ungefär hur länge stannar avdunstat vatten i atmosfären innan det faller ned igen? | 0) Cirka 9 dagar / 1) Cirka 9 år / 2) Cirka 9 månader / 3) Cirka 9 timmar
+natc-0097 [Allt vatten] Vad kallas samlingsnamnet på allt vatten på jorden, i hav, sjöar, is, grundvatten och luft? | 0) Biosfären / 1) Hydrosfären / 2) Atmosfären / 3) Litosfären
+natc-0098 [Regnets väg] Vad kallas regn- och smältvatten som rinner av ovanpå markytan i stället för att sjunka ned? | 0) Perkolation / 1) Ytavrinning / 2) Infiltration / 3) Transpiration
+natc-0099 [Brunnar] Efter vilken fransk provins har artesiska brunnar fått sitt namn? | 0) Anjou / 1) Auvergne / 2) Artois / 3) Alsace
+natc-0100 [Havsgrottor] På vilken italiensk ö ligger havsgrottan Grotta Azzurra, Blå grottan? | 0) Sardinien / 1) Capri / 2) Sicilien / 3) Elba
+natc-0101 [Sjöar och odling] Vad kallas det när man sänker vattenytan i en sjö för att vinna ny odlingsmark? | 0) Sjösänkning / 1) Bevattning / 2) Muddring / 3) Invallning
+natc-0102 [Träskmarker] Vilket kräldjur är träskområdet Everglades i Florida mest känt för? | 0) Anakonda / 1) Leguan / 2) Alligator / 3) Jättesköldpadda
+natc-0103 [Myrar i Norden] Vilket naturreservat i Lappland är Sveriges största myrområde? | 0) Muddus / 1) Vindelfjällen / 2) Sjaunja / 3) Padjelanta
+natc-0104 [Fågelsjöar] Vilken grund sjö i Östergötland räknas som en av Nordeuropas främsta fågelsjöar? | 0) Hornborgasjön / 1) Tåkern / 2) Kvismaren / 3) Getteröns vik
+natc-0105 [Myrar] Vad kallas en flytande matta av växter och torv som breder ut sig över vattnet från en strand? | 0) Tuva / 1) Gungfly / 2) Flark / 3) Lagg
+natc-0106 [Turkosa sjöar] Vad ger Moraine Lake i Kanada dess klarblå färg? | 0) Blågröna alger / 1) Kalk från korallrev / 2) Små partiklar från glaciärer / 3) Koppar i berggrunden
+natc-0107 [Heta källor] Vad ger Grand Prismatic Spring i Yellowstone dess färger, från grönt till rött? | 0) Järnhaltig lera / 1) Mikroorganismer / 2) Ljusbrytning i ångan / 3) Svavelkristaller
+natc-0108 [Våtmarker] I vilket land ligger staden som har gett namn åt Ramsarkonventionen från 1971? | 0) Egypten / 1) Iran / 2) Indien / 3) Turkiet
+natc-0109 [Saltsjöar] I vilket land ligger sodasjön Natronsjön, i Östafrikanska riftdalen? | 0) Etiopien / 1) Tanzania / 2) Rwanda / 3) Uganda
+natc-0110 [Salt i havet] Vilket salt utgör den allra största delen av saltet i havsvatten? | 0) Magnesiumklorid / 1) Natriumklorid / 2) Kalciumkarbonat / 3) Kaliumsulfat
+natc-0111 [Världshaven] Hur många världshav blir det om man räknar med både Norra ishavet och Antarktiska oceanen? | 0) Tre / 1) Fyra / 2) Fem / 3) Sju
+natc-0112 [Salt i havet] Vilket av dessa hav är saltast? | 0) Östersjön / 1) Medelhavet / 2) Svarta havet / 3) Atlanten
+natc-0113 [Sött och salt] Hur stor del av allt vatten på jorden är sötvatten? | 0) Omkring 10 procent / 1) Mindre än 3 procent / 2) Omkring hälften / 3) Omkring 25 procent
+natc-0114 [Där älven möter havet] Vad kallas den del av en flod där den rinner ut i ett hav, en sjö eller en annan flod? | 0) Fåra / 1) Meander / 2) Källflöde / 3) Mynning
+natc-0115 [Olja i havet] Vilken oljeplattform exploderade 2010 i Mexikanska golfen och orsakade ett enormt oljeutsläpp? | 0) Deepwater Horizon / 1) Torrey Canyon / 2) Exxon Valdez / 3) Piper Alpha
+natc-0116 [Svenska sjöar] Ungefär hur många sjöar större än en hektar finns det i Sverige? | 0) Omkring 9 600 / 1) Omkring 30 000 / 2) Omkring 400 000 / 3) Omkring 96 000
+natc-0117 [Svenska sjöar] Vilket är det vanligaste sjönamnet i Sverige, med över 600 sjöar? | 0) Svarttjärnen / 1) Långtjärnen / 2) Stora sjön / 3) Mjösjön
+natc-0118 [Flytande byar] I vilket land ligger Inlesjön, känd för flytande byar och trädgårdar? | 0) Myanmar / 1) Thailand / 2) Laos / 3) Kambodja
+natc-0119 [På djupet] Ungefär hur djupt är världshavet på sitt allra djupaste ställe? | 0) Cirka 7 000 meter / 1) Cirka 4 000 meter / 2) Cirka 20 000 meter / 3) Cirka 11 000 meter
+natc-0120 [På djupet] Vilken filmregissör dök i mars 2012 ned i Marianergraven och hämtade prover från botten? | 0) Ridley Scott / 1) Luc Besson / 2) James Cameron / 3) Steven Spielberg
+natc-0121 [Träskmarker] Vad heter det väldiga träsket i Sydsudan som bildas av Vita Nilen? | 0) Kafue / 1) Bangweulu / 2) Okavango / 3) Sudd
+natc-0122 [Is på havet] Vilken del av Larsens shelfis i Antarktis kollapsade på bara 35 dagar år 2002? | 0) Larsen B / 1) Larsen A / 2) Larsen C / 3) Larsen D
+natc-0123 [Liv utan sol] Vilken process använder bakterierna vid hydrotermala källor på havsbotten för att få energi? | 0) Kemosyntes / 1) Fotolys / 2) Jäsning / 3) Fotosyntes
+natc-0124 [Ljud i havet] Ungefär hur många gånger snabbare färdas ljud i havsvatten än i luft? | 0) Två gånger / 1) Hundra gånger / 2) Tio gånger / 3) Fyra gånger
+natc-0125 [Kallt på djupet] Ungefär vilken temperatur har havsvattnet under 1 000 meters djup, utanför polartrakterna? | 0) Omkring 15 °C / 1) Omkring 25 °C / 2) Omkring −10 °C / 3) Omkring 4 °C
+natc-0126 [Strömmande vatten] Vad kallas en sträcka av ett vattendrag där bädden lutar brant och vattnet strömmar snabbt och virvlar kring stenar? | 0) Fors / 1) Delta / 2) Sel / 3) Meander
+natc-0127 [Stigande hav] Vilka två processer gör att den globala uppvärmningen höjer havsnivån? | 0) Starkare tidvatten och stormar / 1) Landhöjning och erosion / 2) Värmeutvidgning och smältande landisar / 3) Mer regn och mindre avdunstning
+natc-0128 [Havsbottnen] Vad kallas ett berg som reser sig från havsbotten men inte når upp till ytan, ofta en gammal undervattensvulkan? | 0) Nunatak / 1) Djuphavsberg / 2) Skär / 3) Atoll
+natc-0129 [Havsbottnen] Vad kallas de långa, djupa sänkorna i havsbotten som bildas där en platta pressas ned under en annan? | 0) Mittoceaniska ryggar / 1) Djuphavsgravar / 2) Kontinentalsocklar / 3) Abyssalslätter
+natc-0130 [Havsbottnen] Vilken är jordens längsta bergskedja om man räknar med bergen på havsbotten? | 0) Himalaya / 1) Klippiga bergen / 2) De mittoceaniska ryggarna / 3) Anderna
+natc-0131 [Havsbottnen] Vad kallas den grunda havsbotten närmast kontinenterna, i genomsnitt omkring 130 meter djup? | 0) Djuphavsgrav / 1) Mittoceanisk rygg / 2) Abyssalslätt / 3) Kontinentalsockel
+natc-0132 [Landhöjningens vikar] Vad kallas havsvikar i olika stadier av att snöras av från Östersjön genom landhöjningen? | 0) Kärr och mossar / 1) Flador och glosjöar / 2) Fjordar och sund / 3) Laguner och atoller
+natc-0133 [Sommar i Östersjön] Vilka organismer, tidigare kallade blågröna alger, bildar de stora sommarblomningarna i Östersjön? | 0) Dinoflagellater / 1) Grönalger / 2) Kiselalger / 3) Cyanobakterier
+natc-0134 [Vattnets vetenskap] Vad kallas läran om haven? | 0) Limnologi / 1) Glaciologi / 2) Oceanografi / 3) Hydrologi
+natc-0135 [Havens lag] Vad heter den FN-konvention från 1982 som reglerar ländernas rättigheter och skyldigheter till haven? | 0) Kyotoprotokollet / 1) Bonnkonventionen / 2) Ramsarkonventionen / 3) Havsrättskonventionen
+natc-0136 [Isens tjocklek] Hur tjock är Antarktis inlandsis på sina tjockaste ställen? | 0) Över 480 meter / 1) Över 12 000 meter / 2) Över 4 800 meter / 3) Över 1 500 meter
+natc-0137 [Sjötyper] Vad kallas en sjö som har bildats i en vulkans krater eller kaldera? | 0) Korvsjö / 1) Dödissjö / 2) Fjällsjö / 3) Kratersjö
+natc-0138 [Uppdämda sjöar] Vad kallas en konstgjord sjö bakom en fördämning, som lagrar vatten för kraftverk eller dricksvatten? | 0) Akvifer / 1) Polder / 2) Estuarium / 3) Vattenmagasin
+natc-0139 [Is på sjön] Vad kallas den klara is som bildas i rent vatten och växer nedåt, till skillnad från snöis? | 0) Kravis / 1) Packis / 2) Grundis / 3) Kärnis
+natc-0140 [Blöta skogar] Vad kallas skog som växer på fuktiga marker som låglänta stränder, våtmarker och myrar? | 0) Tallhed / 1) Sumpskog / 2) Molnskog / 3) Ädellövskog
+natc-0141 [Nordiska vattenfall] Vilket av dessa vattenfall ligger i Norge? | 0) Vøringsfossen / 1) Gullfoss / 2) Dettifoss / 3) Njupeskär
+natc-0142 [Nordiska vattenfall] Vad utgjorde en gång klipporna som det isländska vattenfallet Skógafoss faller ned från? | 0) En glaciärfront / 1) Kustlinjen / 2) En kraterkant / 3) En ändmorän
+natc-0143 [Farligt vid stranden] Vad kallas en smal, stark ström som drar vatten från stranden rakt ut genom bränningarna? | 0) Malström / 1) Dyning / 2) Ribbström / 3) Tidvattenström
+natc-0144 [Klippkuster] I vilket land står kalkstenspelarna De tolv apostlarna utanför kusten? | 0) Sydafrika / 1) Irland / 2) Australien / 3) Nya Zeeland
+natc-0145 [Korallrev] Vad kallas havsområdet kring Indonesien, Filippinerna och Papua Nya Guinea, med minst 500 arter revbyggande koraller? | 0) Eldringen / 1) Sundasockeln / 2) Wallacelinjen / 3) Koralltriangeln
+natc-0146 [Regnets väg] Vad kallas det när regnvatten tränger ned genom markytan? | 0) Transpiration / 1) Kondensation / 2) Sublimering / 3) Infiltration
+natc-0147 [Floder norrut] Vilken av dessa stora floder rinner huvudsakligen norrut? | 0) Ganges / 1) Nilen / 2) Mississippi / 3) Donau
+natc-0148 [Korallrev] Ungefär hur lång sträcka täcker Stora barriärrevet? | 0) Cirka 900 kilometer / 1) Cirka 2 600 kilometer / 2) Cirka 8 000 kilometer / 3) Cirka 260 kilometer
+natc-0149 [Öar i floden] Vilken stor ö ligger i Amazonflodens mynning och är nästan lika stor som Schweiz? | 0) Bananal / 1) Fernando de Noronha / 2) Marajó / 3) Ilha Grande
+natc-0150 [Arktisk is] Ungefär hur stor del av Svalbard täcks av glaciärer? | 0) 30 procent / 1) 10 procent / 2) 90 procent / 3) 60 procent
+natc-0151 [Svenska vatten] Vad kallas ett vattendrag som i allmänhet är större än en bäck men mindre än en älv? | 0) Å / 1) Sel / 2) Fåra / 3) Göl
+natc-0152 [Svenska vatten] Vad kallas en liten, naturligt bildad skogssjö som, till skillnad från en göl, saknar torvstränder? | 0) Tjärn / 1) Vik / 2) Damm / 3) Flada
+natc-0153 [Vattenfall] I vilket land ligger Kaieteurfallen, ett av världens mäktigaste vattenfall med ett enda fritt fall? | 0) Surinam / 1) Venezuela / 2) Guyana / 3) Brasilien
+natc-0154 [Vågor] Vad kallas en framrullande våg som bryts mot en kust eller ett grund? | 0) Dyning / 1) Bränning / 2) Seiche / 3) Tsunami
+natc-0155 [Under marken] Vad kallas en plats där vatten ständigt rinner fram ur marken? | 0) Damm / 1) Tjärn / 2) Göl / 3) Källa
+natc-0156 [Isens landskap] Vad kallas en slätt av sand och grus som glaciärälvar har avsatt nedanför en glaciär, typiskt för Island? | 0) Hed / 1) Sandur / 2) Blockhav / 3) Tundra
+natc-0157 [Is på sjön] Vad kallas en kraftig spricka i en sjös istäcke? | 0) Vak / 1) Råk / 2) Kravis / 3) Stöt
+natc-0158 [Vattenfall] Vad kallas ett vattenfall som faller utför en serie terrassvis liggande klippor? | 0) Fors / 1) Hängande dal / 2) Katarakt / 3) Kaskad
+natc-0159 [Salt till Östersjön] Genom vilka vatten strömmar salt vatten in i Östersjön när Kattegatt står högre? | 0) Kielkanalen och Göta kanal / 1) Bälthavet och Öresund / 2) Ålands hav och Kvarken / 3) Finska viken och Rigabukten
+natc-0160 [Sjöarnas forskare] Vilken sjö studerade schweizaren François-Alphonse Forel i sina banbrytande sjöstudier på 1800-talet? | 0) Comosjön / 1) Vierwaldstättersjön / 2) Bodensjön / 3) Genèvesjön
+natc-0161 [Sjöar i världen] Vilka två länder delar större delen av Tanganyikasjön mellan sig? | 0) Kenya och Uganda / 1) Kongo-Kinshasa och Tanzania / 2) Rwanda och Burundi / 3) Malawi och Moçambique
+natc-0162 [Låga sjöar] Vilken sjö är världens lägst belägna sötvattensjö? | 0) Eyresjön / 1) Döda havet / 2) Assalsjön / 3) Gennesaretsjön
+natc-0163 [Strömmande vatten] Vad kallas måttet på hur stort vattenflöde ett vattendrag har, till exempel i kubikmeter per sekund? | 0) Avrinningsområde / 1) Vattenföring / 2) Fallhöjd / 3) Vattenstånd
+natc-0164 [Vatten under öknen] Vilket väldigt grundvattenmagasin är den enda sötvattenkällan i stora delar av Australiens inland? | 0) Murray–Darlingbäckenet / 1) Nullarborslätten / 2) Eyresjön / 3) Stora artesiska bassängen
+natc-0165 [Träskmarker] I vilket land ligger huvuddelen av de mesopotamiska träskmarkerna, där omkring 90 procent dränerades före 2003? | 0) Jordanien / 1) Syrien / 2) Irak / 3) Saudiarabien
+natc-0166 [Vågen i floden] Vad kallar lokalbefolkningen världens största tidvattenvåg, som rusar uppför Qiantangfloden i Kina? | 0) Vita fenixen / 1) Gula tigern / 2) Silverdraken / 3) Jadeormen
+natc-0167 [Virvlar] Utanför vilket lands kust ligger Corryvreckan, med en av världens största tidvattenvirvlar? | 0) Wales / 1) Skottland / 2) Norge / 3) Irland
+natc-0168 [Sött eller salt] Vilken av dessa stora sjöar har sött vatten? | 0) Victoriasjön / 1) Stora Saltsjön / 2) Döda havet / 3) Kaspiska havet
+natc-0169 [Flodens former] Vad kallas en slätt längs en flod som regelbundet översvämmas? | 0) Flodslätt / 1) Platå / 2) Pampas / 3) Sandur
+natc-0170 [Isländska stränder] Vad är stranden Reynisfjara på södra Island mest känd för? | 0) Svart sand / 1) Rosa sand / 2) Grön olivinsand / 3) Vit korallsand
+natc-0171 [Floder i Afrika] Vilken är den enda stora flod som korsar ekvatorn två gånger? | 0) Amazonfloden / 1) Nilen / 2) Kongofloden / 3) Niger
+natc-0172 [Klippkuster] Vad för slags naturformation är Durdle Door på Englands sydkust? | 0) En fristående klippstapel / 1) En naturlig kalkstensbåge / 2) En havsgrotta / 3) En sanddyn
+natc-0173 [Med strömmen] Vilken havsström, uppkallad efter en ögrupp, flyter söderut längs Nordvästafrikas kust till Senegal? | 0) Floridaströmmen / 1) Benguelaströmmen / 2) Guineaströmmen / 3) Kanarieströmmen
+natc-0174 [Med strömmen] Vilken havsström flyter norrut längs Afrikas sydvästra kust och bidrar till Namiböknens torka? | 0) Benguelaströmmen / 1) Agulhasströmmen / 2) Kanarieströmmen / 3) Moçambiqueströmmen
+natc-0175 [Där älven börjar] Vad kallas det område där ett vattendrag börjar, till exempel en källa, en myr eller en smältande glaciär? | 0) Delta / 1) Mynning / 2) Källflöde / 3) Biflöde
+natc-0176 [Undervattensängar] Vilken blomväxt bildar gräsliknande ängar på havsbottnen längs Skandinaviens kuster? | 0) Ålgräs / 1) Sågtång / 2) Kelp / 3) Blåstång
+natc-0177 [Snö i fjällen] Vad kallas en snöfläck i fjällen där snön ligger kvar långt in på sommaren? | 0) Snöskavel / 1) Jökel / 2) Snölega / 3) Drivbank
+natc-0178 [Under marken] Vad kallas gränsen mellan grundvattnet och markvattnet ovanför? | 0) Strandlinjen / 1) Språngskiktet / 2) Vattendelaren / 3) Grundvattenytan
+natc-0179 [Myrar] I vilka två huvudtyper delas myrar in i Sverige? | 0) Mossar och kärr / 1) Sumpskogar och strandängar / 2) Flador och glon / 3) Tjärnar och gölar
+natc-0180 [Vågor] Vad är det enda som egentligen transporteras med vågorna över havsytan? | 0) Vatten / 1) Sand / 2) Salt / 3) Energi
+natc-0181 [Is på havet] Vad kallas lösbrutna isstycken som driver med havsströmmarna, till exempel från polarhaven? | 0) Fastis / 1) Drivis / 2) Grundis / 3) Kärnis
+natc-0182 [Myrar] Ungefär hur stor del av nygrävd råtorv består av vatten? | 0) Omkring 50 procent / 1) Omkring 30 procent / 2) Omkring 90 procent / 3) Omkring 10 procent
+natc-0183 [Om isen smälter] Ungefär hur mycket skulle havsytan stiga om all is på Antarktis smälte? | 0) Cirka 2 meter / 1) Cirka 200 meter / 2) Cirka 15 meter / 3) Cirka 58 meter
+natc-0184 [Floden som vänder] Vad är speciellt med floden Tonle Sap i Kambodja? | 0) Den fryser varje vinter / 1) Den byter riktning under året / 2) Den rinner under jord / 3) Den saknar mynning
+natc-0185 [Heta källor] I vilket land ligger kurorten Beppu, med över 3 000 varma källor? | 0) Turkiet / 1) Japan / 2) Island / 3) Nya Zeeland
+natc-0186 [Sjöar i världen] Mellan vilka två länder ligger Kivusjön? | 0) Kongo-Kinshasa och Uganda / 1) Burundi och Tanzania / 2) Uganda och Rwanda / 3) Kongo-Kinshasa och Rwanda
+natc-0187 [Vårt innanhav] Var finns det saltaste vattnet i Östersjön? | 0) I ytvattnet / 1) Jämnt fördelat från yta till botten / 2) I ett lager närmast botten / 3) Närmast stränderna
+natc-0188 [Ljud i havet] Vad kallas skiktet i havet där ljud fångas och kan färdas mycket långa sträckor? | 0) Haloklinen / 1) Ekmanspiralen / 2) SOFAR-kanalen / 3) Termoklinen
+natc-0189 [Havsbottnen] Vad kallas ett undervattensberg med platt topp, en gammal vulkanö som eroderats vid havsytan och sedan sjunkit? | 0) Kaldera / 1) Nunatak / 2) Atoll / 3) Guyot
+natc-0190 [Namn på vatten] Efter vem har Victoriasjön i Afrika fått sitt namn? | 0) Drottning Viktoria / 1) Kejsarinnan Victoria av Tyskland / 2) Hertiginnan Victoria av Kent / 3) Den romerska segergudinnan Victoria
+natc-0191 [Vintertecken] Vad kallas det när sjöar och vattendrag får ett stadigvarande istäcke på vintern? | 0) Tjällossning / 1) Islossning / 2) Isläggning / 3) Kalvning
+natc-0192 [Sjötyper] Vad kallas en sjö vars vatten färgas av humusämnen från omgivande skog och myr? | 0) Kratersjö / 1) Brunvattensjö / 2) Saltsjö / 3) Klarvattensjö
+natc-0193 [Sjörika delstater] Vilken amerikansk delstat kallas The Land of 10,000 Lakes? | 0) Minnesota / 1) Wisconsin / 2) Alaska / 3) Michigan
+natc-0194 [Heta källor] I vilket land ligger Frying Pan Lake, en av världens största heta källor? | 0) Nya Zeeland / 1) Chile / 2) Japan / 3) Island
+natc-0195 [Saltsjöar] Vilken amerikansk insjö har kallats Amerikas Döda hav? | 0) Lake Mead / 1) Stora Saltsjön / 2) Salton Sea / 3) Mono Lake
+natc-0196 [Surare hav] Ungefär hur stor del av människans koldioxidutsläpp tas upp av haven? | 0) Cirka 3 procent / 1) Cirka 90 procent / 2) Cirka 30 procent / 3) Cirka 60 procent
+natc-0197 [Outforskat djup] Hur stor del av havens djupa delar hade enligt en undersökning 2025 setts med mänskliga ögon eller kamera? | 0) 5 procent / 1) 25 procent / 2) 0,1 procent / 3) 0,001 procent
+natc-0198 [Blöt mark] Vad kallas mark där vatten stora delar av året finns nära under, i eller strax över markytan? | 0) Hed / 1) Tundra / 2) Stäpp / 3) Våtmark
+natc-0199 [Skärgården] Vad kallas en större, öppen del av en skärgård, avgränsad av öar, holmar och fastland? | 0) Fjärd / 1) Flada / 2) Sund / 3) Kobbe
+natc-0200 [Skärgården] Vad kallas en liten, vanligen obebodd ö, till exempel i en skärgård? | 0) Holme / 1) Udde / 2) Vik / 3) Näs
+natc-0201 [Flodens former] Vad kallas en djup dalgång mellan höga klippväggar som skurits ut av ett vattendrag? | 0) Fjord / 1) Kanjon / 2) Hängande dal / 3) Kar
+natc-0202 [Vid stranden] Vad kallas en del av en strand med höga gräs och örter, i zonen som översvämmas vid högvatten? | 0) Klapperstensfält / 1) Strandäng / 2) Alvar / 3) Hed
+natc-0203 [Sjön på hösten] Vad händer i en skiktad sjö på hösten när ytvattnet kyls ned och blir tyngre? | 0) Bottenvattnet avdunstar / 1) Sjön blir saltare / 2) Språngskiktet blir skarpare / 3) Vattnet blandas om
+natc-0204 [Folk vid havet] Ungefär hur stor del av jordens befolkning bor i närheten av havet? | 0) Omkring 10 procent / 1) Omkring 70 procent / 2) Omkring 40 procent / 3) Omkring 90 procent
+natc-0205 [Korallrev] Vilka små organismer har byggt upp Stora barriärrevet? | 0) Kiselalger / 1) Musslor / 2) Korallpolyper / 3) Svampdjur
+natc-0206 [Is på havet] Vad kolliderade oceanångaren Titanic med när den sjönk 1912? | 0) Ett annat fartyg / 1) En undervattensklippa / 2) Ett isberg / 3) Ett korallrev
+natc-0207 [Surare hav] Vilken svag syra bildas när koldioxid löses i havsvatten? | 0) Kolsyra / 1) Svavelsyra / 2) Saltsyra / 3) Myrsyra
+natc-0208 [På botten] Vad kallas material som sjunker genom vattnet och samlas på havs- och sjöbottnar? | 0) Sediment / 1) Humus / 2) Lava / 3) Magma
+natc-0209 [Med strömmen] Åt vilket håll drivs de stora havsströmmarna på norra halvklotet runt, på grund av corioliseffekten? | 0) Medurs / 1) Rakt norrut / 2) Rakt västerut / 3) Moturs
+natc-0210 [Havets zoner] Vad kallas den fria vattenmassan i havet som inte har kontakt med kust eller havsbotten? | 0) Bentalen / 1) Litoralen / 2) Neritiska zonen / 3) Pelagialen
+natc-0211 [Med strömmen] Vid vilka fiskrika bankar utanför Kanada möter Golfströmmen en kall havsström från norr? | 0) Georges bank / 1) Stora bankarna / 2) Doggers bank / 3) Rockallbanken
+natc-0212 [Sjörika länder] Varför har länder som Kanada, Sverige och Finland så många sjöar? | 0) De har mycket vulkanisk aktivitet / 1) De ligger under havsnivån / 2) De har ovanligt mycket regn / 3) De har varit nedisade
+natc-0213 [Myrar] Vad kan torv med tiden omvandlas till under långa geologiska tidsrymder? | 0) Olja och naturgas / 1) Grafit och diamant / 2) Brunkol och stenkol / 3) Kalksten och marmor
+natc-0214 [Vatten i kranen] Vilket av dessa områden har naturligt hårt grundvatten? | 0) Norrbotten / 1) Gotland / 2) Härjedalen / 3) Bohuslän
+natc-0215 [Vågor] Hur rör sig vattenpartiklarna i en våg på djupt vatten? | 0) I sicksack / 1) Bara upp och ned / 2) I cirklar / 3) Rakt framåt med vågen
+natc-0216 [Vågor] Vad avgör, förutom vindens hastighet och hur länge den blåser, hur höga vindvågorna blir? | 0) Vattnets temperatur / 1) Sträckan vinden blåser över vattnet / 2) Vattnets salthalt / 3) Månens fas
+natc-0217 [Ebb och flod] Vad gör friktionen från tidvattnet med jordens rotation? | 0) Den bromsas, så att dygnet blir längre / 1) Den påverkas inte alls / 2) Den snabbas upp / 3) Den byter riktning
+natc-0218 [Under marken] Vad kallas en geologisk bildning som lagrar grundvatten och släpper igenom det så väl att det kan utvinnas? | 0) Akvifer / 1) Kapillärzon / 2) Artesisk brunn / 3) Akvedukt
+natc-0219 [Kustens krafter] Vad kallas vågornas nötande verkan på kuster och stränder, en form av erosion? | 0) Vittring / 1) Deflation / 2) Sedimentation / 3) Abrasion
+natc-0220 [Södra havet] Vad kallas zonen kring 50–60 grader syd där kallt antarktiskt vatten möter varmare havsströmmar? | 0) Intertropiska konvergenszonen / 1) Antarktiska konvergensen / 2) Ekmanzonen / 3) Hästbreddgraderna
+natc-0221 [Frusna hav] Vad kallas ett litet isberg som sticker upp mindre än en meter över vattnet? | 0) Drivbank / 1) Shelfis / 2) Growler / 3) Packis
+natc-0222 [Säker på isen] Vilket redskap använder man för att ta sig upp om man har gått genom isen? | 0) Isdubbar / 1) Isborr / 2) Broddar / 3) Pimpelspö
+natc-0223 [Vid kusten] Vad kallas en utfyllnad av sten som byggts för att skydda en hamn från havets vågor? | 0) Kaj / 1) Torrdocka / 2) Vågbrytare / 3) Sluss
+natc-0224 [Vid kusten] Vad kallas ett smalt farvatten mellan två landområden? | 0) Sund / 1) Delta / 2) Udde / 3) Lagun
+natc-0225 [Landet i vattnet] Vad kallas en mindre halvö eller landspets som sticker ut i vattnet? | 0) Fjärd / 1) Holme / 2) Udde / 3) Sund
+natc-0226 [Landet i vattnet] Vad kallas en smal landremsa med vatten på båda sidor som förenar två större landområden? | 0) Näs / 1) Udde / 2) Sund / 3) Klint
+natc-0227 [Vintertecken] Vad kallas en nedåthängande spets av is som bildas när droppande vatten fryser? | 0) Rimfrost / 1) Skare / 2) Istapp / 3) Kärnis
+natc-0228 [Vatten på åkern] Vad kallas det när man på konstgjord väg tillför vatten till torra åkrar? | 0) Bevattning / 1) Invallning / 2) Dränering / 3) Muddring
+natc-0229 [Bort med vattnet] Vad kallas en grävd ränna som leder bort överskottsvatten från till exempel åkrar och vägar? | 0) Sluss / 1) Akvedukt / 2) Vall / 3) Dike
+natc-0230 [Temadagar] Vad uppmärksammar FN med en internationell temadag den 22 mars varje år? | 0) Berg / 1) Öknar / 2) Vatten / 3) Vulkaner
+natc-0231 [Havsforskning] Vilket fartyg gjorde 1872–1876 en expedition som lade grunden för oceanografin? | 0) HMS Endeavour / 1) HMS Challenger / 2) HMS Beagle / 3) HMS Bounty
+natc-0232 [Frusna hav] Vad kallas en vak i havsisen som hålls öppen hela vintern av starka strömmar? | 0) Nunatak / 1) Polynia / 2) Growler / 3) Firn
+natc-0233 [Under ytan] Vad är det som skiljer vattenmassorna åt på var sin sida om en haloklin? | 0) Strömriktningen / 1) Färgen / 2) Syrehalten / 3) Salthalten
+natc-0234 [Forntida hav] Vilket forntida hav är Medelhavet, Svarta havet och Kaspiska havet rester av? | 0) Tethyshavet / 1) Yoldiahavet / 2) Panthalassa / 3) Iapetushavet
+natc-0235 [Klart vatten] Vad mäter man genom att sänka ned en secchiskiva i en sjö? | 0) Temperaturen / 1) Syrehalten / 2) Strömhastigheten / 3) Siktdjupet
+natc-0236 [Mäta vatten] Vad mäter en pegel i en sjö eller ett hav? | 0) Vattnets surhet / 1) Vattenståndet / 2) Vågornas hastighet / 3) Salthalten
+natc-0237 [Vårt innanhav] I vilken av dessa delar av Östersjön är vattnet minst salt? | 0) Bottenviken / 1) Öresund / 2) Hanöbukten / 3) Kielbukten
+natc-0238 [Säker på isen] Vad kallas en öppning i istäcket på en frusen sjö? | 0) Sel / 1) Tjäle / 2) Skare / 3) Vak
+natc-0239 [Landet i vattnet] Vad kallas ett landområde som omges av vatten på tre av fyra sidor? | 0) Sund / 1) Holme / 2) Atoll / 3) Halvö
+natc-0240 [Öar i mängd] Vad är en arkipelag? | 0) En stenig strand / 1) En djup havsvik / 2) En stor ögrupp / 3) Ett korallrev
+natc-0241 [Grävda vatten] Vad kallas en grävd vattenväg för fartyg och båtar? | 0) Meander / 1) Fjärd / 2) Kanal / 3) Sund
+natc-0242 [Världens glaciärer] Vilken är den enda kontinent som saknar glaciärer? | 0) Europa / 1) Afrika / 2) Sydamerika / 3) Australien
+natc-0243 [Norrländska älvar] Vad kallas de höga sandbranterna längs älvar som Ångermanälven? | 0) Drumliner / 1) Nipor / 2) Raukar / 3) Flarkar
+natc-0244 [Norrländska älvar] Vad kallas en del av en älv där den blir bredare och vattnet flyter lugnt? | 0) Rännil / 1) Sel / 2) Fors / 3) Nipa
+natc-0245 [Vatten i stan] Vad kallas regn- och smältvatten som tillfälligt rinner av från gator och tak? | 0) Processvatten / 1) Grundvatten / 2) Gråvatten / 3) Dagvatten
+natc-0246 [Stigande hav] Ungefär hur mycket steg havsytan under 1900-talet? | 0) Cirka 60 centimeter / 1) Cirka 1 centimeter / 2) Cirka 16 centimeter / 3) Cirka 160 centimeter
+natc-0247 [Brunnar] Vad kallas ett grävt eller borrat hål i marken som man hämtar upp vatten ur? | 0) Sluss / 1) Dike / 2) Cistern / 3) Brunn
+natc-0248 [Från hav till moln] Vilken sorts vatten består regn och snö av? | 0) Sötvatten / 1) Tungt vatten / 2) Saltvatten / 3) Bräckt vatten
+natc-0249 [På sjökortet] Vad kallas en trafikled till sjöss, ofta utmärkt med bojar och prickar? | 0) Djupränna / 1) Farled / 2) Strandlinje / 3) Kölvatten
+natc-0250 [Isens landskap] Vad kallas en skålformad fördjupning i ett berg som en liten glaciär har gröpt ur? | 0) Rullstensås / 1) Glaciärnisch / 2) Rundhäll / 3) Drumlin

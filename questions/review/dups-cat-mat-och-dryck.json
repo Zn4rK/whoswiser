@@ -1,32 +1,136 @@
-[
- {
-  "reword": "mata-0023",
-  "because_of": "mata-0022",
-  "note": "Names Auguste Escoffier, which is the answer to mata-0022."
- },
- {
-  "reword": "mata-0024",
-  "because_of": "mata-0022",
-  "note": "Names Auguste Escoffier, which is the answer to mata-0022."
- },
- {
-  "reword": "mat-0080",
-  "because_of": "matb-0128",
-  "note": "Says 'mjölksockret laktos', giving away the answer (Laktos) to matb-0128."
- },
- {
-  "reword": "matb-0214",
-  "because_of": "mata-0117",
-  "note": "Calls kaiserschmarrn 'den österrikiska pannkaksrätten', giving away the answer (Österrike) to mata-0117."
- },
- {
-  "reword": "matb-0052",
-  "because_of": "mat-0008",
-  "note": "Says 'emmentalerosten', giving away the answer (Emmentaler) to mat-0008."
- },
- {
-  "reword": "mata-0161",
-  "because_of": "matb-0149",
-  "note": "Names rakfisk, which is the answer to matb-0149."
- }
-]
+{
+ "duplicates": [
+  {
+   "keep": "var-0107",
+   "drop": "matd-0244",
+   "note": "phở hör till Vietnam, omvänd fråga"
+  },
+  {
+   "keep": "mata-0228",
+   "drop": "matd-0204",
+   "note": "gari = inlagd ingefära till sushi, omvänd"
+  },
+  {
+   "keep": "mat-0149",
+   "drop": "matd-0234",
+   "note": "popcorn görs av majs; nya frågan säger det och frågar bara sorten"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "mat-0036",
+   "because_of": "matd-0219",
+   "note": "\"koffeinfritt rött örtte\" och \"rooibosbusken\" ger \"röd buske\""
+  },
+  {
+   "reword": "matc-0209",
+   "because_of": "matc-0049",
+   "note": "säger att laxen gravas i salt och socker"
+  },
+  {
+   "reword": "matc-0151",
+   "because_of": "mata-0234",
+   "note": "ordet buffé står i frågan"
+  },
+  {
+   "reword": "matc-0152",
+   "because_of": "mata-0234",
+   "note": "ordet buffé står i frågan"
+  },
+  {
+   "reword": "matc-0058",
+   "because_of": "matb-0141",
+   "note": "säger att semlan har mandelmassa"
+  },
+  {
+   "reword": "matc-0113",
+   "because_of": "matb-0148",
+   "note": "säger att kardemumma är vanlig i nordiska bullar"
+  },
+  {
+   "reword": "matc-0233",
+   "because_of": "mat-0094",
+   "note": "säger att salmiak är ammoniumklorid"
+  },
+  {
+   "reword": "matc-0202",
+   "because_of": "matb-0142",
+   "note": "nämner lakritsroten"
+  },
+  {
+   "reword": "matc-0094",
+   "because_of": "mat-0082",
+   "note": "säger att fårikål hör till Norge"
+  },
+  {
+   "reword": "matd-0020",
+   "because_of": "mata-0087",
+   "note": "kallar espagnole den bruna grundsåsen"
+  },
+  {
+   "reword": "matd-0041",
+   "because_of": "matd-0030",
+   "note": "\"digestivo efter maten\" ger digestif"
+  },
+  {
+   "reword": "matd-0212",
+   "because_of": "matc-0020",
+   "note": "säger att kaffe såldes i Sverige på 1600-talet"
+  },
+  {
+   "reword": "matd-0070",
+   "because_of": "mat-0033",
+   "note": "säger att grönt te inte får oxidera"
+  },
+  {
+   "reword": "matd-0092",
+   "because_of": "var-0203",
+   "note": "säger matchapulver"
+  },
+  {
+   "reword": "matd-0221",
+   "because_of": "matb-0171",
+   "note": "nämner St. Louis 1904"
+  },
+  {
+   "reword": "matd-0226",
+   "because_of": "matb-0091",
+   "note": "nämner kombucha under kategorin Jäst te"
+  },
+  {
+   "reword": "matd-0154",
+   "because_of": "mata-0220",
+   "note": "nämner Maxim's i Paris vid sekelskiftet"
+  },
+  {
+   "reword": "mata-0235",
+   "because_of": "matd-0165",
+   "note": "säger att köksmästaren leder köket"
+  },
+  {
+   "reword": "matd-0199",
+   "because_of": "mata-0085",
+   "note": "säger att man confiterar i fett"
+  },
+  {
+   "reword": "matd-0201",
+   "because_of": "mata-0239",
+   "note": "\"kinesiska eldgrytan\" ger Eldgryta"
+  },
+  {
+   "reword": "matc-0084",
+   "because_of": "matb-0118",
+   "note": "säger att surströmming jäser"
+  },
+  {
+   "reword": "matc-0088",
+   "because_of": "var-0100",
+   "note": "säger skånsk spettekaka"
+  },
+  {
+   "reword": "matc-0073",
+   "because_of": "mata-0035",
+   "note": "namnet Bocuse d'Or ger Paul Bocuse"
+  }
+ ]
+}

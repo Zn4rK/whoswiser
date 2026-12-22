@@ -1,129 +1,76 @@
-[
- {
-  "keep": "var-0140",
-  "drop": [
-   "vara-0127"
-  ],
-  "why": "Both ask where St Lucy is from (Syracuse on Sicily); same fact."
- },
- {
-  "reword": "varb-0250",
-  "because_of": "sam-0019",
-  "note": "Wording says 'FN:s barnfond Unicef', giving away that Unicef's Swedish name is FN:s barnfond."
- },
- {
-  "reword": "varb-0091",
-  "because_of": "sam-0129",
-  "note": "Names Unesco, giving away the answer to which UN body keeps the World Heritage list."
- },
- {
-  "reword": "sam-0011",
-  "because_of": "varb-0214",
-  "note": "Names WHO, giving away the answer to the UN health organisation question."
- },
- {
-  "reword": "varb-0246",
-  "because_of": "varb-0095",
-  "note": "Names UNHCR / FN:s flyktingkommissariat, giving away the answer to the Nobel question."
- },
- {
-  "reword": "sam-0024",
-  "because_of": "sam-0125",
-  "note": "Mentions 'röda halvmånen', giving away that answer."
- },
- {
-  "reword": "vara-0078",
-  "because_of": "vara-0252",
-  "note": "Mentions palmsöndagen, giving away the answer."
- },
- {
-  "reword": "vara-0081",
-  "because_of": "vara-0250",
-  "note": "Mentions askonsdagen, giving away the answer."
- },
- {
-  "reword": "vara-0003",
-  "because_of": "vara-0205",
-  "note": "Mentions 'renen Rudolf', giving away the answer."
- },
- {
-  "reword": "vara-0008",
-  "because_of": "vara-0032",
-  "note": "Mentions Sinterklaas, giving away the answer."
- },
- {
-  "reword": "vara-0211",
-  "because_of": "vara-0014",
-  "note": "Mentions Boxing Day, giving away the answer."
- },
- {
-  "reword": "vara-0055",
-  "because_of": "vara-0056",
-  "note": "Mentions the red envelope, giving away the answer 'Rött'."
- },
- {
-  "reword": "vara-0051",
-  "because_of": "vara-0050",
-  "note": "Mentions Hogmanay, giving away the answer."
- },
- {
-  "reword": "vara-0154",
-  "because_of": "vrl-0098",
-  "note": "Mentions chanukka, giving away the answer."
- },
- {
-  "reword": "vara-0152",
-  "because_of": "vrl-0099",
-  "note": "Mentions rosh ha-shana, giving away the answer."
- },
- {
-  "reword": "vara-0138",
-  "because_of": "vrl-0085",
-  "note": "Mentions ramadan, giving away the answer."
- },
- {
-  "reword": "vrl-0084",
-  "because_of": "vrl-0081",
-  "note": "Mentions Mecka, giving away the answer."
- },
- {
-  "reword": "vara-0173",
-  "because_of": "vara-0253",
-  "note": "Mentions Black Friday, giving away the answer."
- },
- {
-  "reword": "vara-0085",
-  "because_of": "vara-0196",
-  "note": "Mentions Venedig's carnival, giving away the answer."
- },
- {
-  "reword": "vara-0125",
-  "because_of": "var-0141",
-  "note": "Mentions 'vappen', giving away the answer."
- },
- {
-  "reword": "vara-0045",
-  "because_of": "var-0168",
-  "note": "Says it was moved to a Saturday, giving away the answer 'Lördag'."
- },
- {
-  "reword": "varb-0070",
-  "because_of": "varb-0171",
-  "note": "Says warning signs are not triangular, giving away 'Triangel'."
- },
- {
-  "reword": "varb-0129",
-  "because_of": "var-0157",
-  "note": "Mentions 112, giving away the answer."
- },
- {
-  "reword": "varb-0147",
-  "because_of": "varb-0243",
-  "note": "Mentions Schweiz, giving away the answer."
- },
- {
-  "reword": "varb-0178",
-  "because_of": "varb-0086",
-  "note": "Mentions Nationernas förbund, giving away the answer."
- }
-]
+{
+ "duplicates": [
+  {
+   "keep": "vara-0183",
+   "drop": "vard-0190",
+   "note": "Namnsdag firades i stället för födelsedag"
+  },
+  {
+   "keep": "varc-0065",
+   "drop": "varc-0064",
+   "note": "Kemtvättens lösningsmedel"
+  }
+ ],
+ "giveaways": [
+  {
+   "reword": "vard-0114",
+   "because_of": "vard-0113",
+   "note": "nämner morgongåva"
+  },
+  {
+   "reword": "varc-0219",
+   "because_of": "varc-0157",
+   "note": "nämner bindi och beskriver den"
+  },
+  {
+   "reword": "varc-0178",
+   "because_of": "varc-0100",
+   "note": "nämner poncho"
+  },
+  {
+   "reword": "vard-0085",
+   "because_of": "vard-0084",
+   "note": "nämner sotare som tursymbol"
+  },
+  {
+   "reword": "vard-0007",
+   "because_of": "vard-0006",
+   "note": "nämner tisdagsskrock den 13"
+  },
+  {
+   "reword": "vard-0083",
+   "because_of": "vard-0082",
+   "note": "nämner svala som sjömanstatuering"
+  },
+  {
+   "reword": "vard-0042",
+   "because_of": "vard-0040",
+   "note": "nämner A-brunnar"
+  },
+  {
+   "reword": "vard-0050",
+   "because_of": "vard-0049",
+   "note": "nämner klagomål på 13 hos flygbolag"
+  },
+  {
+   "reword": "vard-0061",
+   "because_of": "vard-0060",
+   "note": "nämner hartassar"
+  },
+  {
+   "reword": "vard-0081",
+   "because_of": "vard-0080",
+   "note": "nämner ensam skata"
+  },
+  {
+   "reword": "vard-0220",
+   "because_of": "vard-0219",
+   "note": "nämner frieri från kvinna under skottår"
+  },
+  {
+   "reword": "vard-0239",
+   "because_of": "vard-0238",
+   "note": "nämner möhippa"
+  }
+ ]
+}

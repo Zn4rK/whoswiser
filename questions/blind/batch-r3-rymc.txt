@@ -1,0 +1,250 @@
+rymc-0001 [Raketpionjärer] Vilken tysk raket blev 1944 det första konstgjorda föremålet att nå ut i rymden? | 0) V-1 / 1) Redstone / 2) V-2 / 3) R-7
+rymc-0002 [Raket i Småland] I vilket svenskt landskap kraschade en tysk V-2-testraket i juni 1944? | 0) Skåne / 1) Småland / 2) Gotland / 3) Blekinge
+rymc-0003 [Raketpionjärer] Vem lade 1923 fram principerna för raketdrift i rymdens vakuum i skriften Die Rakete zu den Planetenräumen? | 0) Konstantin Tsiolkovskij / 1) Hermann Oberth / 2) Robert Goddard / 3) Wernher von Braun
+rymc-0004 [Sputnik] Ungefär hur stor diameter hade Sputnik 1, världens första satellit? | 0) 15 centimeter / 1) 58 centimeter / 2) 1,5 meter / 3) 4 meter
+rymc-0005 [Sputnik] Ungefär hur länge stannade Sputnik 1 i omloppsbana innan den brann upp? | 0) Tre år / 1) Tre dagar / 2) Trettio år / 3) Tre månader
+rymc-0006 [Sovjetiska raketer] Vilken sovjetisk robot användes i modifierad form för att skjuta upp Sputnik 1 år 1957? | 0) R-7 Semjorka / 1) Proton / 2) N1 / 3) Energija
+rymc-0007 [Kinas raketer] Vilken historisk händelse har gett namn åt Kinas raketserie Chang Zheng? | 0) Boxarupproret / 1) Den långa marschen / 2) Kulturrevolutionen / 3) Det stora språnget
+rymc-0008 [Kosmonauter] Ungefär hur länge kretsade German Titov runt jorden med Vostok 2 år 1961? | 0) 25 timmar / 1) 5 timmar / 2) Tre dygn / 3) 108 minuter
+rymc-0009 [Kosmonauter] Vad flög besättningen på Voschod 1 år 1964 för första gången utan? | 0) Fallskärmar / 1) Radio / 2) Fönster / 3) Rymddräkter
+rymc-0010 [Rymdpromenader] Varför hade Aleksej Leonov svårt att ta sig in i luftslussen efter den första rymdpromenaden 1965? | 0) Rymddräkten hade expanderat / 1) Syrgasen hade tagit slut / 2) Luckan hade frusit fast / 3) Livlinan hade trasslat in sig
+rymc-0011 [Rymdpromenader] Vem gjorde USA:s första rymdpromenad, under Gemini 4 år 1965? | 0) Buzz Aldrin / 1) James McDivitt / 2) Edward White / 3) Gus Grissom
+rymc-0012 [Geminiprogrammet] Vad lyckades Gemini 8 med Neil Armstrong ombord göra för första gången 1966? | 0) Göra en rymdpromenad / 1) Flyga runt månen / 2) Docka två farkoster i rymden / 3) Skjuta upp en satellit
+rymc-0013 [Mercuryprogrammet] Vad hette kapseln som Alan Shepard flög i 1961? | 0) Aurora 7 / 1) Friendship 7 / 2) Liberty Bell 7 / 3) Freedom 7
+rymc-0014 [Mercuryprogrammet] Vad hette John Glenns Mercurykapsel, som kretsade runt jorden 1962? | 0) Faith 7 / 1) Friendship 7 / 2) Freedom 7 / 3) Sigma 7
+rymc-0015 [Mercuryprogrammet] Ungefär hur länge varade Alan Shepards rymdfärd 1961, en kastbanefärd? | 0) 5 timmar / 1) 108 minuter / 2) 15 minuter / 3) Ett dygn
+rymc-0016 [Mercuryprogrammet] Hur många astronauter ingick i NASA:s första astronautgrupp, som presenterades 1959? | 0) Tolv / 1) Fem / 2) Tio / 3) Sju
+rymc-0017 [NASA] Vilken amerikansk organisation för flygforskning uppgick i NASA när rymdstyrelsen bildades 1958? | 0) DARPA / 1) NACA / 2) NOAA / 3) FAA
+rymc-0018 [Apolloprogrammet] Vilket Apollouppdrag blev det första som sköts upp med besättning, 1968? | 0) Apollo 4 / 1) Apollo 7 / 2) Apollo 8 / 3) Apollo 1
+rymc-0019 [Apolloprogrammet] Varför kunde Apollo 10:s besättning inte ha landat på månen och sedan åkt hem igen? | 0) Landaren saknade landningsben / 1) Landarens uppstigningssteg var inte fulltankat / 2) Rymddräkterna var inte gjorda för månen / 3) Landaren saknade radio
+rymc-0020 [Apolloprogrammet] Vilken obemannad sond besökte Apollo 12:s astronauter på månen 1969 för att ta med delar hem? | 0) Ranger 7 / 1) Lunar Orbiter 1 / 2) Surveyor 3 / 3) Luna 9
+rymc-0021 [Apollo 13] Vad exploderade i servicemodulen på Apollo 13 i april 1970? | 0) En syretank / 1) En bränslecell / 2) Ett batteri / 3) Raketmotorn
+rymc-0022 [Apollo 13] Vilken del av farkosten använde Apollo 13:s besättning som livbåt efter explosionen 1970? | 0) Räddningstornet / 1) Raketens tredje steg / 2) Servicemodulen / 3) Månlandaren
+rymc-0023 [Apollo 13] Hur löd egentligen det berömda anropet från Apollo 13 till markkontrollen 1970? | 0) Houston, do you copy? / 1) Houston, we are in trouble / 2) Houston, we have a problem / 3) Houston, we've had a problem
+rymc-0024 [Apolloprogrammet] Vad var Apollo 17 i december 1972 NASA:s första av sitt slag? | 0) Landning på månens baksida / 1) Färd med fyra astronauter / 2) Nattuppskjutning / 3) Uppskjutning från Kalifornien
+rymc-0025 [Månlandningen] Vilket datum landade Apollo 11 på månen 1969? | 0) 20 juli / 1) 24 juli / 2) 16 juli / 3) 4 juli
+rymc-0026 [Apolloprogrammet] Hur många av Apolloprogrammets sju bemannade försök att landa på månen lyckades? | 0) Fem / 1) Fyra / 2) Sex / 3) Sju
+rymc-0027 [Bygget i omloppsbana] Vilket land står bakom modulerna och robotarmen Kibō på Internationella rymdstationen? | 0) Japan / 1) Kanada / 2) Italien / 3) Ryssland
+rymc-0028 [Livet på ISS] Vad blev kosmonauten Jurij Malentjenko först med att göra medan han var ombord på ISS? | 0) Gifta sig / 1) Spela in ett musikalbum / 2) Fira sin 50-årsdag / 3) Klippa håret
+rymc-0029 [Miljonärer i rymden] Ungefär hur mycket betalade rymdturisten Dennis Tito för sin resa till ISS? | 0) 20 miljoner dollar / 1) 2 miljoner dollar / 2) 200 000 dollar / 3) 2 miljarder dollar
+rymc-0030 [Stationen Mir] Vilket år störtade rymdstationen Mir avsiktligt i Stilla havet? | 0) 1996 / 1) 2001 / 2) 2006 / 3) 1991
+rymc-0031 [Skylab] Hur många olika besättningar bodde ombord på Skylab 1973–1974? | 0) En / 1) Tre / 2) Två / 3) Sex
+rymc-0032 [Skylab] Vad byggdes USA:s rymdstation Skylab av? | 0) En utrangerad ubåt / 1) Delar av en rymdfärja / 2) Ett raketsteg från Saturn V / 3) En flygplanskropp
+rymc-0033 [Kinas rymdfart] Vad betyder namnet Tiangong, som Kina har gett sina rymdstationer? | 0) Den röda draken / 1) Den stora muren / 2) Morgonstjärnan / 3) Det himmelska palatset
+rymc-0034 [Kosmonauter] Vilken kosmonaut omkom 1967 när fallskärmarna till Sojuz 1 trasslade ihop sig? | 0) Pavel Beljajev / 1) Jurij Gagarin / 2) Vladimir Komarov / 3) German Titov
+rymc-0035 [Kosmonauter] Varför förolyckades besättningen på Sojuz 11 vid hemfärden från Saljut 1 år 1971? | 0) Luften läckte ut ur kapseln / 1) Värmeskölden brann upp / 2) Kapseln landade i havet / 3) Fallskärmen vecklades inte ut
+rymc-0036 [Kosmonauter] Vilken kosmonaut befann sig ombord på Mir när Sovjetunionen upplöstes? | 0) Gennadij Padalka / 1) Sergej Krikaljov / 2) Valerij Poljakov / 3) Aleksej Leonov
+rymc-0037 [Kvinnor i rymden] Vem blev 2007 den första kvinnliga befälhavaren på Internationella rymdstationen? | 0) Sunita Williams / 1) Christina Koch / 2) Peggy Whitson / 3) Eileen Collins
+rymc-0038 [Kvinnor i rymden] Vem blev 1992 den första afroamerikanska kvinnan i rymden? | 0) Kalpana Chawla / 1) Sally Ride / 2) Eileen Collins / 3) Mae Jemison
+rymc-0039 [Astronauter] Vem blev 1983 den förste afroamerikanen i rymden? | 0) Frederick Gregory / 1) Ronald McNair / 2) Guion Bluford / 3) Charles Bolden
+rymc-0040 [Kvinnor i rymden] Vad studerade Sally Ride och blev senare professor i? | 0) Astronomi / 1) Fysik / 2) Geologi / 3) Medicin
+rymc-0041 [Valentina Teresjkova] Vad betyder Tjajka, Valentina Teresjkovas anropsnamn under rymdfärden 1963? | 0) Duvan / 1) Svalan / 2) Måsen / 3) Örnen
+rymc-0042 [Valentina Teresjkova] Vilken hobby bidrog till att Valentina Teresjkova antogs som kosmonaut? | 0) Dykning / 1) Fallskärmshoppning / 2) Bergsklättring / 3) Segelflyg
+rymc-0043 [Jurij Gagarin] Hur omkom Jurij Gagarin år 1968? | 0) Hans plan havererade på en övningsflygning / 1) I en bilolycka / 2) Hans kapsel störtade vid landning / 3) En raket exploderade på startplattan
+rymc-0044 [Jurij Gagarin] Vilken rysk stad bytte 1968 namn till Gagarin för att hedra rymdpionjären? | 0) Gzjatsk / 1) Kaluga / 2) Smolensk / 3) Saratov
+rymc-0045 [Kvinnor i rymden] Vad arbetade Chiaki Mukai, Japans första kvinnliga rymdfarare, som innan hon blev astronaut? | 0) Pilot / 1) Lärare / 2) Läkare / 3) Journalist
+rymc-0046 [Världens astronauter] Vilket lands första rymdfarare blev Yi So-yeon år 2008? | 0) Vietnams / 1) Malaysias / 2) Taiwans / 3) Sydkoreas
+rymc-0047 [Rymdfärjeolyckor] Vilket yrke hade Christa McAuliffe, som omkom med rymdfärjan Challenger 1986? | 0) Journalist / 1) Pilot / 2) Lärare / 3) Läkare
+rymc-0048 [Världens astronauter] Ilan Ramon, som omkom med rymdfärjan Columbia 2003, var den förste rymdfararen från vilket land? | 0) Egypten / 1) Israel / 2) Indien / 3) Saudiarabien
+rymc-0049 [Kinas rymdfart] Vem blev år 2003 den förste kinesen i rymden? | 0) Liu Yang / 1) Zhai Zhigang / 2) Yang Liwei / 3) Nie Haisheng
+rymc-0050 [Kvinnor i rymden] Vem blev 1999 den första kvinnan att föra befälet på en rymdfärja? | 0) Sally Ride / 1) Eileen Collins / 2) Mae Jemison / 3) Peggy Whitson
+rymc-0051 [Astronauter] Vem var den ende av de sju första amerikanska astronauterna som flög i både Mercury, Gemini och Apollo? | 0) Gus Grissom / 1) Gordon Cooper / 2) Wally Schirra / 3) Alan Shepard
+rymc-0052 [Månfararna] Vilken astronaut var med på både Apollo 8 och Apollo 13? | 0) Fred Haise / 1) Jack Swigert / 2) Jim Lovell / 3) Frank Borman
+rymc-0053 [Rymden på film] Vem spelade astronauten Jim Lovell i filmen Apollo 13 från 1995? | 0) Bill Paxton / 1) Ed Harris / 2) Tom Hanks / 3) Kevin Bacon
+rymc-0054 [Markkontrollen] Vilken NASA-flygledare är mest känd för att ha lett räddningen av Apollo 13:s besättning? | 0) Chris Kraft / 1) James Webb / 2) Gene Kranz / 3) Wernher von Braun
+rymc-0055 [Rymdfärjan] Vem var befälhavare på den allra första rymdfärjeflygningen år 1981? | 0) Neil Armstrong / 1) John Young / 2) Robert Crippen / 3) Alan Shepard
+rymc-0056 [Kanadas rymdfart] Vilken före detta kanadensisk astronaut blev landets utrikesminister år 2021? | 0) Chris Hadfield / 1) Marc Garneau / 2) Julie Payette / 3) Roberta Bondar
+rymc-0057 [Världens astronauter] I vilket land föddes NASA-astronauten Kalpana Chawla? | 0) Indien / 1) Storbritannien / 2) Sri Lanka / 3) Pakistan
+rymc-0058 [Svenskar i rymden] Vilket ämne är Christer Fuglesang docent i? | 0) Meteorologi / 1) Medicin / 2) Astronomi / 3) Partikelfysik
+rymc-0059 [Svenskar i rymden] Med vilken rymdfärja flög Christer Fuglesang ut i rymden 2006? | 0) Endeavour / 1) Columbia / 2) Atlantis / 3) Discovery
+rymc-0060 [Svenskar i rymden] Vilket annat medborgarskap har den svenske astronauten Marcus Wandt? | 0) Danskt / 1) Finskt / 2) Tyskt / 3) Norskt
+rymc-0061 [Svenskar i rymden] Vad arbetar den svenske astronauten Marcus Wandt som i flygvapnet? | 0) Flygledare / 1) Stridspilot / 2) Flygläkare / 3) Meteorolog
+rymc-0062 [Rymdbasen i Kiruna] Vilken europeisk organisation byggde rymdbasen Esrange utanför Kiruna 1964? | 0) ESRO / 1) Cern / 2) NASA / 3) Eumetsat
+rymc-0063 [Rymdbasen i Kiruna] Vad invigdes vid Esrange i januari 2023? | 0) En astronautskola / 1) Ett radioteleskop / 2) En anläggning för satellituppskjutningar / 3) Ett rymdmuseum
+rymc-0064 [Svensk rymdfart] Vad heter Svenska rymdaktiebolaget, i folkmun Rymdbolaget, sedan 2011? | 0) Nordic Space Company / 1) Esrange Space Group / 2) Swedish Space Corporation / 3) Swedish Space Agency
+rymc-0065 [Svensk rymdfart] Var sköt Sverige från 1961 upp sina första forskningsraketer för att studera nattlysande moln? | 0) Esrange / 1) Kiruna / 2) Kronogård / 3) Älvsbyn
+rymc-0066 [Svenska satelliter] Vad hette Sveriges första satellit, som sköts upp 1986? | 0) Astrid / 1) Freja / 2) Viking / 3) Odin
+rymc-0067 [Svenska satelliter] Från vilket land sköts den svenska forskningssatelliten Freja upp 1992? | 0) Indien / 1) Ryssland / 2) Japan / 3) Kina
+rymc-0068 [Svensk rymdfart] Vilket svenskt bolag utvecklade ESA:s månsond SMART-1, uppskjuten 2003? | 0) Rymdbolaget / 1) Ericsson / 2) Hasselblad / 3) Volvo Aero
+rymc-0069 [Norsk rymdfart] Vad orsakade en norsk forskningsraket från Andøya i januari 1995? | 0) En stor skogsbrand / 1) En jordbävning / 2) Ett norrsken över Oslo / 3) Larmberedskap i Ryssland
+rymc-0070 [Finsk rymdfart] Vilka byggde Finlands första satellit Aalto-1, uppskjuten 2017? | 0) Nokia / 1) Universitetsstudenter / 2) ESA / 3) Finlands flygvapen
+rymc-0071 [Rymdorganisationer] Vilka två organisationer slogs ihop och bildade ESA? | 0) ESRO och Eumetsat / 1) ELDO och Cern / 2) ESRO och ELDO / 3) CERN och ESO
+rymc-0072 [Rymdorganisationer] I vilket land ligger ESA:s största anläggning, det tekniska centret ESTEC? | 0) Tyskland / 1) Frankrike / 2) Nederländerna / 3) Belgien
+rymc-0073 [NASA] I vilken stad har NASA sitt högkvarter? | 0) Houston / 1) Washington, D.C. / 2) Pasadena / 3) Cape Canaveral
+rymc-0074 [NASA] Vilken amerikansk president skrev 1958 under lagen som skapade NASA? | 0) John F. Kennedy / 1) Lyndon B. Johnson / 2) Harry S. Truman / 3) Dwight D. Eisenhower
+rymc-0075 [NASA] I vilken kalifornisk stad ligger NASA:s Jet Propulsion Laboratory? | 0) Pasadena / 1) San Francisco / 2) San Diego / 3) Sacramento
+rymc-0076 [NASA] Nära vilken stad i Alabama ligger NASA:s Marshall Space Flight Center, där Wernher von Braun verkade? | 0) Birmingham / 1) Mobile / 2) Huntsville / 3) Montgomery
+rymc-0077 [Uppskjutningsplatser] Vad hette Cape Canaveral i Florida mellan 1963 och 1973? | 0) Cape Eisenhower / 1) Cape Apollo / 2) Cape Kennedy / 3) Cape Liberty
+rymc-0078 [Uppskjutningsplatser] Vilken rysk kosmodrom i Amur oblast gjorde sin första uppskjutning 2016? | 0) Bajkonur / 1) Kapustin Jar / 2) Vostotjnyj / 3) Plesetsk
+rymc-0079 [Månsonder] Vilken sovjetisk sond blev 1959 den första farkosten att nå månen, när den kraschade på ytan? | 0) Sputnik 3 / 1) Luna 9 / 2) Luna 2 / 3) Luna 1
+rymc-0080 [Månsonder] Vad fotograferade den sovjetiska sonden Luna 3 för första gången 1959? | 0) Månens baksida / 1) Venus moln / 2) Solens korona / 3) Jorden från månen
+rymc-0081 [Månsonder] Vad förde den sovjetiska sonden Luna 16 hem till jorden 1970? | 0) Bilder på film / 1) Ett markprov från månen / 2) Ett meteoritfragment / 3) En död månbil
+rymc-0082 [Marssonder] Ungefär hur länge sände den sovjetiska landaren Mars 3 från Mars yta 1971 innan kontakten bröts? | 0) Cirka 15 sekunder / 1) Cirka 15 timmar / 2) Cirka 15 dygn / 3) Cirka 15 minuter
+rymc-0083 [Venussonder] Vilken sovjetisk sond sände 1975 de första bilderna från Venus yta? | 0) Venera 9 / 1) Vega 1 / 2) Mariner 10 / 3) Venera 4
+rymc-0084 [Venussonder] Vilka två himlakroppar har gett namn åt de sovjetiska rymdsonderna Vega 1 och Vega 2? | 0) Venus och Halleys komet / 1) Venus och månen / 2) Vega och Halleys komet / 3) Stjärnan Vega och Venus
+rymc-0085 [Marssonder] Vilken rymdsond blev 1971 den första att gå in i omloppsbana runt en annan planet? | 0) Mars 3 / 1) Viking 1 / 2) Venera 9 / 3) Mariner 9
+rymc-0086 [Rymdsonder] Vad skulle rymdsonderna Voyager 1 och 2 ha hetat från början? | 0) Viking 3 och 4 / 1) Pioneer 12 och 13 / 2) Explorer 1 och 2 / 3) Mariner 11 och 12
+rymc-0087 [Rymdsonder] Vilken planet flög rymdsonden Mariner 10 förbi tre gånger 1974–1975? | 0) Jupiter / 1) Merkurius / 2) Venus / 3) Mars
+rymc-0088 [Rymdsonder] Vilken rymdsond blev på 1970-talet den första att färdas genom asteroidbältet? | 0) Pioneer 10 / 1) Galileo / 2) Mariner 9 / 3) Voyager 1
+rymc-0089 [Voyager] Vilken rymdsond sköts upp 20 augusti 1977, några veckor före sin tvilling? | 0) Voyager 1 / 1) Galileo / 2) Voyager 2 / 3) Pioneer 11
+rymc-0090 [Marsbilar] Roveren Opportunity planerades för 90 dagar på Mars. Ungefär hur länge fungerade den? | 0) Över femton år / 1) Tre år / 2) Åtta år / 3) Ett halvår
+rymc-0091 [Marsbilar] Vad hette tvillingroveren till Opportunity, som landade på Mars i januari 2004? | 0) Curiosity / 1) Sojourner / 2) Spirit / 3) Perseverance
+rymc-0092 [Mot Mars] Var på Mars landade NASA:s landare Phoenix år 2008? | 0) På Olympus Mons / 1) I Valles Marineris / 2) Nära nordpolen / 3) Vid ekvatorn
+rymc-0093 [Mot Mars] Vilket instrument var det centrala på NASA:s marslandare InSight från 2018? | 0) En borr för vatten / 1) En seismometer / 2) Ett teleskop / 3) En helikopter
+rymc-0094 [Marsbilar] I vilken krater landade NASA:s rover Perseverance i februari 2021? | 0) Gale / 1) Endeavour / 2) Jezero / 3) Gusev
+rymc-0095 [Marsbilar] Hur fick NASA:s marsrover Perseverance sitt namn? | 0) Efter en amerikansk president / 1) Efter en Star Trek-farkost / 2) Efter en dikt av Walt Whitman / 3) Genom en namntävling
+rymc-0096 [Marssonder] Varför fick ESA:s marssond Mars Express sitt namn? | 0) Den sände bilder i realtid / 1) Den sponsrades av ett kortföretag / 2) Den döptes efter ett expresståg / 3) Den byggdes snabbare än liknande sonder
+rymc-0097 [Marssonder] Vad hände med ESA:s marslandare Schiaparelli år 2016? | 0) Den hittade vatten / 1) Den fastnade i en sandstorm / 2) Den kraschade på ytan / 3) Den landade på Fobos
+rymc-0098 [Marsbilar] Efter vilken forskare är ESA:s marsrover i ExoMarsprogrammet uppkallad? | 0) Ada Lovelace / 1) Rosalind Franklin / 2) Lise Meitner / 3) Marie Curie
+rymc-0099 [Marssonder] Vilket land skickade marssonden Mangalyaan i omloppsbana runt Mars 2014? | 0) Kina / 1) Japan / 2) Indien / 3) Förenade Arabemiraten
+rymc-0100 [Månsonder] Vad hette landaren i Indiens Chandrayaan-3, som landade på månen 2023? | 0) Vikram / 1) Ganesh / 2) Pragyan / 3) Aryabhata
+rymc-0101 [Månsonder] Vad betyder Yutu, namnet på Kinas första månrover från 2013? | 0) Den gyllene tigern / 1) Silverdraken / 2) Månfågeln / 3) Jadekaninen
+rymc-0102 [Kometsonder] Vad samlade NASA:s sond Stardust in och skickade hem till jorden 2006? | 0) Månsten / 1) Solvind / 2) Marsdamm / 3) Partiklar från en komet
+rymc-0103 [Asteroidsonder] Från vilken asteroid hämtade NASA:s sond OSIRIS-REx ett prov som landade på jorden 2023? | 0) Eros / 1) Itokawa / 2) Bennu / 3) Ryugu
+rymc-0104 [Asteroidsonder] På vilken asteroid landade NEAR Shoemaker 2001, som första rymdsond på en asteroid? | 0) Gaspra / 1) Vesta / 2) Eros / 3) Ceres
+rymc-0105 [Asteroidsonder] Vad är speciellt med asteroiden 16 Psyche, målet för en NASA-sond? | 0) Den har en egen atmosfär / 1) Den består till stor del av metall / 2) Den är helt av is / 3) Den har ringar
+rymc-0106 [Kuiperbältet] Vilket objekt i Kuiperbältet, av pressen kallat Ultima Thule, passerade New Horizons på nyårsdagen 2019? | 0) Makemake / 1) Sedna / 2) Arrokoth / 3) Eris
+rymc-0107 [Merkurius] Vilken NASA-sond blev 2011 den första att gå i omloppsbana runt Merkurius? | 0) Messenger / 1) BepiColombo / 2) Mariner 10 / 3) Magellan
+rymc-0108 [Solsonder] Vilken planets dragningskraft använder Parker Solar Probe för att ta sig allt närmare solen? | 0) Venus / 1) Mars / 2) Jordens måne / 3) Merkurius
+rymc-0109 [Venussonder] Vilken planet kartlade rymdsonden Magellan, som sköts ut från rymdfärjan Atlantis 1989? | 0) Mars / 1) Venus / 2) Merkurius / 3) Jupiter
+rymc-0110 [Misstag i rymden] Varför förstördes NASA:s sond Mars Climate Orbiter vid ankomsten till Mars? | 0) Solpanelerna fälldes aldrig ut / 1) Den träffades av en meteorit / 2) Den kolliderade med Fobos / 3) Olika team räknade i olika måttenheter
+rymc-0111 [Mot Mars] Vilket datum landade Mars Pathfinder på Mars 1997? | 0) 20 juli / 1) 25 december / 2) 4 juli / 3) 1 januari
+rymc-0112 [Rymdord] Vad kallas det när en rymdfarare vistas utanför sin farkost ute i rymden? | 0) Dockning / 1) Återinträde / 2) Kastbanefärd / 3) Rymdpromenad
+rymc-0113 [Rymdord] Vad kallas uttjänta satelliter, raketsteg och fragment som kretsar runt jorden? | 0) Rymdgrus / 1) Stjärnstoft / 2) Meteorer / 3) Rymdskrot
+rymc-0114 [Raketteknik] Vad kallas en raket som stöter bort tomma delar allt eftersom bränslet tar slut? | 0) Hybridraket / 1) Sondraket / 2) Jonraket / 3) Flerstegsraket
+rymc-0115 [Rymdord] Vad kallas det när två rymdfarkoster låses ihop med varandra ute i rymden? | 0) Dockning / 1) Separation / 2) Uppskjutning / 3) Rymdpromenad
+rymc-0116 [Rymdord] Vad skyddar en rymdkapsel mot hettan när den åker in i atmosfären på väg hem? | 0) En värmesköld / 1) En solpanel / 2) En luftsluss / 3) En fallskärm
+rymc-0117 [Rymdord] Vad kallas en uppskjutningsplats för rymdraketer på ryska? | 0) Raketodrom / 1) Kosmonaut / 2) Planetarium / 3) Kosmodrom
+rymc-0118 [Ordets ursprung] Vad betyder ordet astronaut ungefär, utifrån grekiskan? | 0) Himmelsflygare / 1) Rymdvandrare / 2) Månresenär / 3) Stjärnfarare
+rymc-0119 [Raketteknik] Vad kallas en rymdfärd där farkosten inte får fart nog för en omloppsbana utan faller tillbaka? | 0) Förbiflygning / 1) Geostationär färd / 2) Gravitationsslunga / 3) Kastbanefärd
+rymc-0120 [Rymdsondernas knep] Vad kallas manövern där en rymdsond utnyttjar en planets dragningskraft för att ändra fart och riktning? | 0) Gravitationsslunga / 1) Dockning / 2) Kastbanefärd / 3) Aerobromsning
+rymc-0121 [Raketteknik] Vad kallas en forskningsraket som bara gör en kort färd upp till några hundra kilometers höjd? | 0) Sondraket / 1) Bärraket / 2) Flerstegsraket / 3) Jonraket
+rymc-0122 [Tyngdlöst] Varför svävar astronauterna fritt inne i en rymdstation i omloppsbana runt jorden? | 0) Luften är tunnare där / 1) Stationen befinner sig i fritt fall / 2) Stationen roterar snabbt / 3) Det finns ingen gravitation där uppe
+rymc-0123 [Raketer] I vilket land användes raketer i krig redan omkring år 1230? | 0) Mongoliet / 1) Persien / 2) Indien / 3) Kina
+rymc-0124 [Satelliter] Ungefär hur långa är sidorna på en kubsatellit, en så kallad CubeSat? | 0) 10 meter / 1) 1 meter / 2) 1 centimeter / 3) 10 centimeter
+rymc-0125 [Satelliter] Vad heter SpaceX:s nätverk av tusentals satelliter för internetuppkoppling? | 0) Galileo / 1) Iridium / 2) Skynet / 3) Starlink
+rymc-0126 [Rymdjuridik] Vad får ingen stat göra enligt det internationella rymdfördraget från 1967? | 0) Bedriva forskning i rymden / 1) Göra anspråk på territorium i rymden / 2) Skicka upp satelliter / 3) Landa farkoster på månen
+rymc-0127 [Framtidens rymdfart] Vad kallas det tänkta bygget där last ska färdas längs en kabel från jordytan ut i rymden? | 0) Rymdbro / 1) Rymdfärja / 2) Rymdkanon / 3) Rymdhiss
+rymc-0128 [Djur i rymden] Vilket djur var Ham, som flög ut i rymden 1961 inom Mercuryprogrammet? | 0) En hund / 1) En schimpans / 2) En katt / 3) En rhesusapa
+rymc-0129 [Djur i rymden] Vilka djur blev 1947 de första som avsiktligt skickades upp i rymden, med en V2-raket? | 0) Hundar / 1) Fruktflugor / 2) Apor / 3) Möss
+rymc-0130 [Rymdfärjan] Hur många rymdfärjor användes för uppdrag i rymden i NASA:s rymdfärjeprogram? | 0) Sju / 1) Tre / 2) Fyra / 3) Fem
+rymc-0131 [Rymdfärjan] Vad hände med rymdfärjans två startraketer med fast bränsle efter starten? | 0) De föll ner i fallskärm och återanvändes / 1) De följde med upp i omloppsbana / 2) De brann upp i atmosfären / 3) De lämnades kvar vid ISS
+rymc-0132 [Rymdfärjan] Var landade rymdfärjorna när de kom tillbaka från rymden? | 0) På en flytande pråm / 1) På en landningsbana, som ett flygplan / 2) På stäppen i Kazakstan / 3) I havet med fallskärmar
+rymc-0133 [Rymdfärjeolyckor] Vad orsakade att rymdfärjan Columbia förolyckades 2003? | 0) En explosion i bränsletanken / 1) Isoleringsskum som lossnade vid starten / 2) En kollision med rymdskrot / 3) Ett fel i datorerna
+rymc-0134 [Rymdfärjeolyckor] Vad låg bakom Challengerolyckan 1986, enligt utredningen? | 0) En blixt som slog ned / 1) En tätningsring som stelnat i kylan / 2) En bit lossnat isoleringsskum / 3) En kollision med en fågel
+rymc-0135 [Rymdfärjan] Vilken rymdfärja genomförde det sista uppdraget i rymdfärjeprogrammet 2011? | 0) Endeavour / 1) Columbia / 2) Discovery / 3) Atlantis
+rymc-0136 [Rymdfärjan] Vilken rymdfärja placerade Hubbleteleskopet i omloppsbana 1990? | 0) Endeavour / 1) Challenger / 2) Discovery / 3) Atlantis
+rymc-0137 [Sovjetisk rymdfärja] Vad betyder Buran, namnet på Sovjetunionens rymdfärja? | 0) Snöstorm / 1) Stjärna / 2) Örn / 3) Gryning
+rymc-0138 [Rymdturister] Vilken 90-årig skådespelare flög ut i rymden med Blue Origin 2021? | 0) Harrison Ford / 1) Patrick Stewart / 2) Morgan Freeman / 3) William Shatner
+rymc-0139 [Månfararna] Vilket yrke hade Neil Armstrong innan han blev astronaut? | 0) Testpilot / 1) Läkare / 2) Fysiker / 3) Geolog
+rymc-0140 [Månfararna] Från vilket land kommer Buzz Aldrins efternamn ursprungligen? | 0) Skottland / 1) Nederländerna / 2) Tyskland / 3) Sverige
+rymc-0141 [Månfararna] Vad heter Buzz Aldrin egentligen i förnamn? | 0) Eugene / 1) Everett / 2) Edwin / 3) Edward
+rymc-0142 [Raketpionjärer] Vad hette det amerikanska programmet som 1945 förde tyska raketforskare som Wernher von Braun till USA? | 0) Manhattanprojektet / 1) Operation Overlord / 2) Operation Paperclip / 3) Operation Barbarossa
+rymc-0143 [Jurij Gagarin] Hur landade Jurij Gagarin efter sin rymdfärd 1961? | 0) Kapseln landade med raketmotorer / 1) Han hoppade ut och landade i fallskärm / 2) Kapseln landade i havet / 3) Han landade på en landningsbana
+rymc-0144 [Apolloprogrammet] Vilken högtid inföll när Apollo 8 kretsade runt månen i december 1968? | 0) Nyårsafton / 1) Thanksgiving / 2) Lucia / 3) Julafton
+rymc-0145 [Kvinnor i rymden] Vad blev Samantha Cristoforetti först med att brygga och dricka på ISS 2015? | 0) Espresso / 1) Champagne / 2) Te / 3) Varm choklad
+rymc-0146 [Artemisprogrammet] Vad heter NASA:s nya månprogram, vars första obemannade färd sköts upp 2022? | 0) Constellation / 1) Gemini / 2) Orion / 3) Artemis
+rymc-0147 [Artemisprogrammet] Vad heter rymdkapseln som ska föra astronauterna i NASA:s Artemisprogram? | 0) Starliner / 1) Apollo / 2) Orion / 3) Dragon
+rymc-0148 [Artemisprogrammet] Vilket land utöver USA har en astronaut i Artemis II-besättningen, som presenterades 2023? | 0) Tyskland / 1) Storbritannien / 2) Kanada / 3) Japan
+rymc-0149 [Lastfarkoster] Efter vilken författare fick ESA:s första obemannade lastfarkost till ISS sitt namn? | 0) Jules Verne / 1) Isaac Asimov / 2) Arthur C. Clarke / 3) H.G. Wells
+rymc-0150 [Uppskjutningsplatser] I vilket land ligger raket- och vapenprovplatsen Woomera? | 0) Chile / 1) Australien / 2) Sydafrika / 3) Kanada
+rymc-0151 [Uppskjutningsplatser] I vilket land ligger rymdbasen i Alcântara? | 0) Brasilien / 1) Mexiko / 2) Portugal / 3) Argentina
+rymc-0152 [Uppskjutningsplatser] I vilket land ligger rymdhamnen Tanegashima Space Center, öppnad 1969? | 0) Taiwan / 1) Sydkorea / 2) Japan / 3) Filippinerna
+rymc-0153 [Rymdturister] Från vilken amerikansk delstat flyger Virgin Galactic sina rymdturister? | 0) New Mexico / 1) Kalifornien / 2) Texas / 3) Florida
+rymc-0154 [Rymdturister] Hur tar sig Virgin Galactics rymdplan SpaceShipTwo upp innan dess egen raketmotor tänds? | 0) Det skjuts upp med en Falcon 9 / 1) Det lyfter som en helikopter / 2) Det lyfts av en ballong / 3) Det släpps från ett moderplan i luften
+rymc-0155 [Privat rymdfart] Vad blev SpaceX:s kapsel Dragon 2012 den första privata farkosten att göra? | 0) Landa på Mars / 1) Ta turister till rymden / 2) Docka med en rymdstation / 3) Flyga runt månen
+rymc-0156 [Privat rymdfart] Vad var ett av huvudmålen med den privata rymdfärden Polaris Dawn 2024? | 0) Att flyga förbi Mars / 1) Att landa på månen / 2) Att docka med Tiangong / 3) Att genomföra en rymdpromenad
+rymc-0157 [Östblocket i rymden] Vad hette det sovjetledda programmet som tog kosmonauter från östblocksländer ut i rymden? | 0) Saljutprogrammet / 1) Interkosmos / 2) Vostokprogrammet / 3) Energija
+rymc-0158 [Månbilen] Ungefär vilken topphastighet hade Apolloprogrammets eldrivna månbil? | 0) 13 km/h / 1) 50 km/h / 2) 100 km/h / 3) 3 km/h
+rymc-0159 [Svensk rymdfart] Vad heter den svenska statliga myndigheten för rymdverksamhet? | 0) Rymdverket / 1) Svenska rymdakademien / 2) Statens rymdinstitut / 3) Rymdstyrelsen
+rymc-0160 [Svensk rymdfart] Vilket statligt forskningsinstitut har sitt huvudkontor i Kiruna? | 0) SMHI / 1) Institutet för rymdfysik / 2) Rymdstyrelsen / 3) Polarforskningssekretariatet
+rymc-0161 [Norsk rymdfart] I vilket land ligger raketbasen Andøya Space? | 0) Sverige / 1) Finland / 2) Island / 3) Norge
+rymc-0162 [Satelliter] Vad kallas satelliter som samlar in data som ligger till grund för väderprognoser? | 0) Vädersatelliter / 1) Kommunikationssatelliter / 2) Spionsatelliter / 3) Navigeringssatelliter
+rymc-0163 [Världens astronauter] Vilket land kommer astronauten Chris Hadfield från? | 0) Australien / 1) Kanada / 2) Irland / 3) Storbritannien
+rymc-0164 [Starship] Vad heter det första steget i SpaceX:s jätteraket Starship? | 0) Falcon Heavy / 1) Big Booster / 2) Super Heavy / 3) Raptor
+rymc-0165 [Starship] Hur togs Starships första steg Super Heavy emot när det kom tillbaka i oktober 2024? | 0) Det landade på en pråm / 1) Det fångades av armar på tornet / 2) Det landade i fallskärm / 3) Det föll i havet
+rymc-0166 [Uppskjutningsplatser] Varför är Kourou i Franska Guyana en bra plats för raketuppskjutningar? | 0) Det är alltid molnfritt där / 1) Den ligger högt över havet / 2) Den ligger nära ekvatorn / 3) Den ligger nära Europa
+rymc-0167 [Livet i rymden] Vad använder en rymdtoalett i stället för tyngdkraften för att samla in avfallet? | 0) Vattentryck / 1) Centrifugalkraft / 2) Luftflöden / 3) Magneter
+rymc-0168 [Rymdorganisationer] Vilket land har rymdmyndigheten CNES, grundad 1961? | 0) Schweiz / 1) Kanada / 2) Belgien / 3) Frankrike
+rymc-0169 [Rymdorganisationer] Vilket land har rymdmyndigheten DLR, med huvudkontor i Köln? | 0) Schweiz / 1) Nederländerna / 2) Tyskland / 3) Österrike
+rymc-0170 [Satelliter] Vad tar satelliterna i Landsatprogrammet, som startade 1972? | 0) Mätningar av solvinden / 1) Bilder av jordytan / 2) Bilder av månen / 3) Bilder av fjärran galaxer
+rymc-0171 [Månlandningen] I vilket hav landade Apollo 11:s kommandomodul när besättningen kom hem 1969? | 0) Atlanten / 1) Stilla havet / 2) Mexikanska golfen / 3) Indiska oceanen
+rymc-0172 [Månlandningen] Vilken president välkomnade Apollo 11:s besättning ombord på hangarfartyget USS Hornet? | 0) Gerald Ford / 1) Richard Nixon / 2) John F. Kennedy / 3) Lyndon B. Johnson
+rymc-0173 [Bygget i omloppsbana] Varifrån får Internationella rymdstationen sin elektricitet? | 0) Bränsleceller / 1) Solceller / 2) En kärnreaktor / 3) Batterier från jorden
+rymc-0174 [Livet på ISS] Vilka två språk måste alla i besättningen på ISS tala flytande? | 0) Ryska och tyska / 1) Engelska och japanska / 2) Engelska och ryska / 3) Engelska och franska
+rymc-0175 [Rymdstationer] Vilken farkost var åren närmast efter 2011 den enda som kunde föra människor till och från ISS? | 0) Orion / 1) Buran / 2) Shenzhou / 3) Sojuz
+rymc-0176 [Raketer] Vad måste en raketmotor ha med sig som en jetmotor kan hämta ur luften? | 0) Vatten / 1) Koldioxid / 2) Kväve / 3) Syre
+rymc-0177 [Raketer] Vilket land är det enda som själv utvecklat en bärraket för satelliter och sedan övergett tekniken? | 0) Kanada / 1) Australien / 2) Frankrike / 3) Storbritannien
+rymc-0178 [Mot Mars] Ungefär hur lång tid tog Mars Pathfinders resa från jorden till Mars? | 0) Sju dagar / 1) Sju månader / 2) Sju år / 3) Sju veckor
+rymc-0179 [Ur fysikboken] Vad kallas den fart ett föremål behöver för att lämna en himlakropp utan att dras tillbaka av dess gravitation? | 0) Ljushastighet / 1) Omloppshastighet / 2) Ljudhastighet / 3) Flykthastighet
+rymc-0180 [Raketteknik] Vad kallas lasten, till exempel en satellit, som en bärraket ska föra upp? | 0) Nyttolast / 1) Barlast / 2) Motvikt / 3) Bränslelast
+rymc-0181 [Livet i rymden] Var sover astronauterna på Internationella rymdstationen? | 0) I sina rymddräkter / 1) I hängmattor i taket / 2) I den dockade kapseln / 3) I små sovkabiner
+rymc-0182 [Räknekonst] Vilken NASA-matematiker bad John Glenn om att för hand kontrollera hans bana runt jorden 1962? | 0) Katherine Johnson / 1) Grace Hopper / 2) Margaret Hamilton / 3) Ada Lovelace
+rymc-0183 [Rymdpromenader] Vad blev Bruce McCandless först med under en rymdfärjeflygning 1984? | 0) Att gå på månen / 1) Att sova i rymddräkt / 2) Att reparera Hubble / 3) Att sväva fritt utan livlina
+rymc-0184 [Rymdpromenader] Vad var speciellt med rymdpromenaden som Christina Koch gjorde från ISS i oktober 2019? | 0) Den första på natten / 1) Den längsta i historien / 2) Den första med enbart kvinnor / 3) Den första utan livlina
+rymc-0185 [Månsonder] Vad har NASA:s månsond Lunar Reconnaissance Orbiter fotograferat sedan 2009? | 0) Månens kärna / 1) Vatten som flödar på ytan / 2) Spår av liv / 3) Apollolandningarnas platser
+rymc-0186 [Asteroidsonder] Vad heter ESA:s rymdsond som 2024 skickades till asteroiden som NASA:s DART krockade med? | 0) Lucy / 1) Juno / 2) Hera / 3) Psyche
+rymc-0187 [Framtidens rymdfart] Vad heter den planerade rymdstationen som ska kretsa runt månen? | 0) Freedom / 1) Tiangong / 2) Mir-2 / 3) Lunar Gateway
+rymc-0188 [Brittisk rymdfart] För vilket godisföretag arbetade kemisten Helen Sharman innan hon 1991 blev Storbritanniens första rymdfarare? | 0) Cadbury / 1) Nestlé / 2) Mars / 3) Rowntree
+rymc-0189 [Indisk rymdfart] Vem blev 1984 den förste indiern i rymden? | 0) Shubhanshu Shukla / 1) Vikram Sarabhai / 2) Kalpana Chawla / 3) Rakesh Sharma
+rymc-0190 [Voyager] Varför flög Voyager 1 aldrig förbi Uranus och Neptunus? | 0) Planeterna låg på andra sidan solen / 1) Den styrdes om för att passera Titan / 2) Den saknade bränsle / 3) Den förlorade kontakten med jorden
+rymc-0191 [Bygget i omloppsbana] Vilket år sköts den första modulen till Internationella rymdstationen upp? | 0) 1998 / 1) 1993 / 2) 1986 / 3) 2003
+rymc-0192 [Bygget i omloppsbana] Vad är Canadarm2 på Internationella rymdstationen? | 0) En dockningsport / 1) En robotarm / 2) En solpanel / 3) Ett teleskop
+rymc-0193 [Månraketen] Hur många raketsteg hade månraketen Saturn V? | 0) Fem / 1) Tre / 2) Två / 3) Fyra
+rymc-0194 [Raketföretag] Från vilket land skjuter Rocket Lab upp sina Electron-raketer från halvön Māhia? | 0) Australien / 1) Nya Zeeland / 2) Chile / 3) Japan
+rymc-0195 [Europeiska raketer] Vilket år gjorde den europeiska raketen Ariane 6 sin första uppskjutning? | 0) 2028 / 1) 2020 / 2) 2024 / 3) 2016
+rymc-0196 [Europeiska raketer] Vilket land leder och betalar största delen av den europeiska raketen Vega? | 0) Frankrike / 1) Spanien / 2) Tyskland / 3) Italien
+rymc-0197 [Svenska satelliter] Vad skulle Sveriges första satellit Viking främst utforska? | 0) Havsisen / 1) Solfläckar / 2) Ozonlagret / 3) Norrsken
+rymc-0198 [Svenska satelliter] Efter vilken gud i fornnordisk mytologi är den svenska forskningssatelliten från 2001 uppkallad? | 0) Frej / 1) Balder / 2) Tor / 3) Oden
+rymc-0199 [Svenskar i rymden] Vad har Christer Fuglesang skrivit vid sidan av sin forskning? | 0) Deckare / 1) Barnböcker / 2) Diktsamlingar / 3) Kokböcker
+rymc-0200 [Rymdbasen i Kiruna] Vad släpps förutom sondraketer upp från Esrange för forskning? | 0) Drakar / 1) Stratosfärsballonger / 2) Vädervimplar / 3) Brevduvor
+rymc-0201 [Danmark i rymden] Med vilket rymdföretags farkost flög dansken Andreas Mogensen till ISS 2023? | 0) SpaceX / 1) Boeing / 2) Blue Origin / 3) Roskosmos
+rymc-0202 [Norsk rymdfart] Vad heter Norges myndighet för rymdfart? | 0) Norsk Polarinstitutt / 1) Andøya Space / 2) Norsk Romsenter / 3) Kongsberg
+rymc-0203 [Nordiska satelliter] Vad hette Nordens första tele- och datakommunikationssatellit, uppskjuten 1989? | 0) Thor / 1) Sirius / 2) Viking / 3) Tele-X
+rymc-0204 [Djur i rymden] Vilket djur var Félicette, som Frankrike skickade upp i rymden 1963? | 0) En katt / 1) En sköldpadda / 2) En hund / 3) En apa
+rymc-0205 [Miljonärer i rymden] Vilket operativsystem står rymdturisten Mark Shuttleworth, som flög till ISS 2002, bakom? | 0) Windows / 1) Ubuntu / 2) macOS / 3) Android
+rymc-0206 [Miljonärer i rymden] Vilka program var rymdturisten Charles Simonyi med och ledde utvecklingen av på Microsoft? | 0) Outlook och Teams / 1) Windows och DOS / 2) Word och Excel / 3) Paint och Solitaire
+rymc-0207 [Rymden på film] Vad brukar Fritz Langs stumfilm Frau im Mond från 1929 anges vara först med? | 0) Nedräkning före en raketuppskjutning / 1) Filmade modellraketer / 2) Ljud i film / 3) Färgfilm
+rymc-0208 [Raketpionjärer] Under vilket krig användes den tyska V-2-raketen som vapen? | 0) Koreakriget / 1) Första världskriget / 2) Vietnamkriget / 3) Andra världskriget
+rymc-0209 [Stationen Mir] Vilken rymdstation blev den första att vara permanent bemannad? | 0) Saljut 1 / 1) Mir / 2) ISS / 3) Skylab
+rymc-0210 [Ryska ord] Vad betyder det ryska ordet Sojuz, namnet på de ryska rymdfarkosterna? | 0) Förbund / 1) Stjärna / 2) Resa / 3) Morgon
+rymc-0211 [Ryska ord] Vad betyder Zarja, namnet på Internationella rymdstationens första modul? | 0) Frihet / 1) Gryning / 2) Vänskap / 3) Hopp
+rymc-0212 [Vostokprogrammet] Hur många bemannade färder gjordes i Sovjetunionens Vostokprogram 1961–1963? | 0) Sex / 1) Tjugo / 2) Tolv / 3) Två
+rymc-0213 [Lastfarkoster] Vad heter de obemannade ryska rymdfarkoster som förser rymdstationer med förnödenheter? | 0) Progress / 1) Kosmos / 2) Buran / 3) Zond
+rymc-0214 [Interkosmos] Från vilket land kom Vladimír Remek, som 1978 blev den förste rymdfararen som varken var amerikan eller sovjetmedborgare? | 0) Polen / 1) Tjeckoslovakien / 2) Östtyskland / 3) Ungern
+rymc-0215 [Rymdturister] Vad heter Blue Origins återanvändbara raket som tar turister upp till rymdens gräns? | 0) New Shepard / 1) SpaceShipTwo / 2) New Glenn / 3) Falcon 9
+rymc-0216 [Artemisprogrammet] Vilken raket är Artemisprogrammets huvudsakliga bärraket? | 0) Saturn V / 1) Space Launch System / 2) Falcon Heavy / 3) Starship
+rymc-0217 [Marsbilar] Varför kunde marsroveren Spirit fungera mycket längre än de planerade 90 dagarna? | 0) Vindar blåste rent solcellerna / 1) Den laddades av en kärnreaktor / 2) Astronauter reparerade den / 3) Den sov i ett skyddat grottsystem
+rymc-0218 [Venussonder] Efter vilken upptäcktsresande fick NASA:s venussond Magellan sitt namn? | 0) James Cook / 1) Christofer Columbus / 2) Ferdinand Magellan / 3) Vasco da Gama
+rymc-0219 [Namn i rymden] Efter vem är NASA:s Johnson Space Center i Houston uppkallat? | 0) Lyndon B. Johnson / 1) Katherine Johnson / 2) Kelly Johnson / 3) Andrew Johnson
+rymc-0220 [Namn i rymden] Vem var James E. Webb, som James Webb-teleskopet har fått sitt namn efter? | 0) Astronom / 1) Astronaut / 2) Raketingenjör / 3) Chef för NASA
+rymc-0221 [Myter] Vad använde ryssarna i stället, enligt den kända myten om NASA:s dyra rymdpenna? | 0) Kritor / 1) Reservoarpennor / 2) Skrivmaskiner / 3) Blyertspennor
+rymc-0222 [Ryska rymdstäder] Vad hette staden Koroljov utanför Moskva, centrum för rysk rymdindustri, innan den bytte namn 1996? | 0) Sverdlovsk / 1) Kaliningrad / 2) Stalingrad / 3) Leningrad
+rymc-0223 [Kinas rymdfart] Vilken sång spelade Kinas första satellit Dong Fang Hong 1 från 1970? | 0) Internationalen / 1) Jasminblomman / 2) Östern är röd / 3) De frivilligas marsch
+rymc-0224 [Satelliter] Vilket land blev det tredje i världen att skjuta upp en satellit med egen raket? | 0) Japan / 1) Kina / 2) Frankrike / 3) Storbritannien
+rymc-0225 [Svenskar i rymden] Vilken rymdorganisations astronautgrupp ingår svensken Marcus Wandt i? | 0) NASA / 1) Roskosmos / 2) ESA / 3) JAXA
+rymc-0226 [Rymdbasen i Kiruna] Vilken sorts forskning används sondraketerna från Esrange numera främst till? | 0) Väderprognoser / 1) Forskning i tyngdlöshet / 2) Militära provskott / 3) Satellit-tv
+rymc-0227 [Svensk rymdfart] Vem äger Swedish Space Corporation, tidigare kallat Rymdbolaget? | 0) Svenska staten / 1) Kiruna kommun / 2) ESA / 3) Saab
+rymc-0228 [Privat rymdfart] Vad döptes den Crew Dragon-kapsel till som 2020 förde Doug Hurley och Bob Behnken till ISS? | 0) Freedom / 1) Endeavour / 2) Resilience / 3) Discovery
+rymc-0229 [Privat rymdfart] Med vilken farkost kom Butch Wilmore och Sunita Williams till slut hem 2025, efter sin planerade åttadagarsfärd med Starliner? | 0) SpaceX:s Crew-9 / 1) Rymdfärjan Atlantis / 2) En rysk Sojuz / 3) Boeings Starliner
+rymc-0230 [Jurij Gagarin] Vilket datum 1961 gjorde Jurij Gagarin sin rymdfärd med Vostok 1? | 0) 20 juli / 1) 12 april / 2) 1 maj / 3) 4 oktober
+rymc-0231 [Stationen Mir] Vad var den sovjetiska rymdstationen Mirs huvudsakliga uppgift? | 0) Att övervaka USA militärt / 1) Att vara ett vetenskapligt laboratorium / 2) Att tanka månraketer / 3) Att vara ett rymdhotell
+rymc-0232 [Kosmonauter] Vad var Aleksej Leonov, mannen bakom den första rymdpromenaden, också verksam som? | 0) Kompositör / 1) Författare / 2) Konstnär / 3) Skådespelare
+rymc-0233 [Mercuryprogrammet] Vilken politisk post hade John Glenn när han flög ut i rymden igen 1998? | 0) Senator / 1) Guvernör / 2) Försvarsminister / 3) NASA-chef
+rymc-0234 [Satellitbanor] Ungefär på vilken höjd över ekvatorn ligger den geostationära banan? | 0) Cirka 3 600 km / 1) Cirka 360 000 km / 2) Cirka 400 km / 3) Cirka 36 000 km
+rymc-0235 [Satellitbanor] Vad står förkortningen LEO för inom rymdfarten? | 0) Landning efter omloppsbana / 1) Låg omloppsbana / 2) Långt elliptiskt omlopp / 3) Ljusets ekvatorsbana
+rymc-0236 [Jupitersonder] Vad släppte rymdsonden Galileo ner i Jupiters atmosfär när den nådde planeten 1995? | 0) En ballong / 1) En rover / 2) En mätsond / 3) Ett teleskop
+rymc-0237 [Kometsonder] Vad skilde ESA:s sond Rosetta från tidigare kometsonder som Giotto och Stardust? | 0) Den var bemannad / 1) Den sköts upp från månen / 2) Den följde med kometen i stället för att flyga förbi / 3) Den drevs med segel
+rymc-0238 [Kuiperbältet] Vilket rekord satte New Horizons vid uppskjutningen 2006? | 0) Tyngsta rymdsonden / 1) Första sonden med solsegel / 2) Dyraste rymdsonden / 3) Snabbaste rymdsonden direkt efter start
+rymc-0239 [Rymden på tv] I vilken tv-serie gjorde astronauten Mae Jemison ett gästframträdande? | 0) Battlestar Galactica / 1) The X-Files / 2) Star Trek: The Next Generation / 3) Doctor Who
+rymc-0240 [Rymddräkten] Varför är rymddräkterna för rymdpromenader vita? | 0) För att vara lätta att tvätta / 1) För att reflektera värme och synas bra / 2) För att skydda mot radiovågor / 3) Av tradition från flygvapnet
+rymc-0241 [Rymddräkten] Hur kyls en astronaut i rymddräkt, när värme är svår att bli av med i vakuum? | 0) Med vätskekylda underkläder / 1) Genom att dräkten släpper ut ånga / 2) Med isbitar i fickor / 3) Med små fläktar i hjälmen
+rymc-0242 [Tyngdlöst] Vilket ord används i vetenskapliga sammanhang i stället för tyngdlöshet? | 0) Nollvikt / 1) Svävning / 2) Mikrogravitation / 3) Antigravitation
+rymc-0243 [Rymdkapplöpningen] Hur lång tid tog det att rita, bygga och skjuta upp USA:s första satellit Explorer 1? | 0) Ungefär ett år / 1) Mindre än tre månader / 2) Fem år / 3) Tio år
+rymc-0244 [Japans rymdfart] Vilket smeknamn fick den japanska månlandaren SLIM för sin extremt precisa landning 2024? | 0) Moon Sniper / 1) Moon Rabbit / 2) Lunar Arrow / 3) Moon Samurai
+rymc-0245 [Privat rymdfart] Från samma startplatta som vilket berömt uppdrag sköts Falcon Heavy upp första gången 2018? | 0) Vostok 1 / 1) Gemini 4 / 2) Apollo 11 / 3) Sputnik 1
+rymc-0246 [Geminiprogrammet] Hur nära varandra kom Gemini 6A och Gemini 7 när de flög i formation i december 1965? | 0) Cirka 3 meter / 1) Cirka 30 centimeter / 2) Cirka 30 meter / 3) Cirka 3 kilometer
+rymc-0247 [Skylab] Med vilka farkoster reste besättningarna till och från rymdstationen Skylab? | 0) Geminikapslar / 1) Sojuzkapslar / 2) Apollofarkoster / 3) Rymdfärjor
+rymc-0248 [Världens astronauter] Vad kallas franska rymdfarare ibland, med ett ord som bygger på franskans ord för rymd? | 0) Vyomanauter / 1) Taikonauter / 2) Spationauter / 3) Kosmonauter
+rymc-0249 [Djur i rymden] Vilka djur färdades 1968 med sovjetiska Zond 5 runt månen, före de första människorna? | 0) Hundar / 1) Sköldpaddor / 2) Schimpanser / 3) Möss
+rymc-0250 [Satelliter] Vad hette Frankrikes första satellit, som sköts upp 1965? | 0) Véronique / 1) Astérix / 2) Diamant / 3) Ariane

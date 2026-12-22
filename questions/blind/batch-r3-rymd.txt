@@ -1,0 +1,250 @@
+rymd-0001 [Precession] Vilken stjärnbild motsvarar i dag stjärntecknet Väduren, på grund av jordaxelns precession? | 0) Vattumannen / 1) Fiskarna / 2) Stenbocken / 3) Oxen
+rymd-0002 [Antik astronomi] På vilket museum finns i dag den egyptiska Dendera-zodiaken? | 0) Louvren / 1) Metropolitan Museum of Art / 2) British Museum / 3) Egyptiska museet i Kairo
+rymd-0003 [Djurkretsen] Med vilket stjärntecken börjar zodiaken traditionellt, vid vårdagjämningen? | 0) Vattumannen / 1) Stenbocken / 2) Väduren / 3) Fiskarna
+rymd-0004 [Stjärnhopar] Vilken V-formad stjärnhop ligger mitt i stjärnbilden Oxen? | 0) Dubbelhopen / 1) Bikupan / 2) Plejaderna / 3) Hyaderna
+rymd-0005 [Stjärnnamn] Vad betyder det arabiska stjärnnamnet Aldebaran? | 0) Tjurens horn / 1) Den efterföljande / 2) Den ensamma / 3) Den röda
+rymd-0006 [Nebulosor] I vilken stjärnbild ligger Krabbnebulosan? | 0) Tvillingarna / 1) Orion / 2) Oxen / 3) Kusken
+rymd-0007 [Tvillingarna] Vad kallade naturforskaren John Hill på 1700-talet en liten asterism i Tvillingarna, för att håna alla nya stjärnbilder? | 0) Loppan / 1) Snigeln / 2) Myggan / 3) Daggmasken
+rymd-0008 [Herakles på himlen] Vilken stjärnbild i djurkretsen sägs föreställa djuret som Hera skickade för att störa Herakles kamp mot hydran? | 0) Kräftan / 1) Skorpionen / 2) Lejonet / 3) Väduren
+rymd-0009 [Stjärnhopar] I vilken stjärnbild finns den öppna stjärnhopen Praesepe, även kallad Bikupan? | 0) Oxen / 1) Kräftan / 2) Tvillingarna / 3) Lejonet
+rymd-0010 [Asterismer] Vad kallas asterismen av stjärnor som bildar Lejonets huvud och man? | 0) Kronan / 1) Bågen / 2) Skäran / 3) Kroken
+rymd-0011 [Stjärnnamn] Vad betyder stjärnnamnet Spica? | 0) Sädesax / 1) Jungfru / 2) Spjutspets / 3) Ljusbärare
+rymd-0012 [Stjärnbilder] Vilken är den största av alla stjärnbilder på himlen? | 0) Eridanus / 1) Stora björnen / 2) Jungfrun / 3) Vattenormen
+rymd-0013 [Djurkretsen] Vilken är den största stjärnbilden i djurkretsen? | 0) Jungfrun / 1) Lejonet / 2) Fiskarna / 3) Skorpionen
+rymd-0014 [Romerska stjärnbilder] Vilken stjärnbild i djurkretsen skapade romarna av det som tidigare var Skorpionens klor? | 0) Kräftan / 1) Vågen / 2) Skytten / 3) Jungfrun
+rymd-0015 [Sumerisk astronomi] Vilken blandvarelse kallade redan sumererna den stjärnbild som vi kallar Stenbocken? | 0) Fiskmannen / 1) Skorpionmannen / 2) Getfisken / 3) Den bevingade tjuren
+rymd-0016 [Gudar och stjärnor] Vilka två gestalter förvandlade sig enligt myten till de fiskar som blev stjärnbilden Fiskarna? | 0) Zeus och Hera / 1) Poseidon och Amfitrite / 2) Kastor och Polydeukes / 3) Venus och Cupido
+rymd-0017 [Gudar och stjärnor] Vilken gud från antikens mytologi anses stjärnbilden Ormbäraren föreställa? | 0) Apollon / 1) Asklepios / 2) Hermes / 3) Poseidon
+rymd-0018 [Stjärnhimlen] Vad kallas stjärnbilder nära himmelspolen som aldrig går ner under horisonten? | 0) Ekliptiska / 1) Ekvatoriella / 2) Cirkumpolära / 3) Zenitala
+rymd-0019 [Södra stjärnhimlen] Var arbetade den franske astronomen Lacaille 1750–1754 när han kartlade södra stjärnhimlen? | 0) Godahoppsudden / 1) Eldslandet / 2) Java / 3) Madagaskar
+rymd-0020 [Södra stjärnhimlen] Vilken stjärnbild är uppkallad efter ett platåberg i Sydafrika, där Lacaille gjorde många observationer? | 0) Ugnen / 1) Oktanten / 2) Altaret / 3) Taffelberget
+rymd-0021 [Försvunna stjärnbilder] Vilken stor antik stjärnbild har delats upp i Kölen, Akterskeppet och Seglet? | 0) Skeppet Argo / 1) Valfisken / 2) Vattenormen / 3) Kentauren
+rymd-0022 [Glömda stjärnbilder] Efter vilken nedlagd stjärnbild har meteorskuren kvadrantiderna fått sitt namn? | 0) Oktanten / 1) Sextanten / 2) Murkvadranten / 3) Kompassen
+rymd-0023 [Himlar i andra kulturer] Vilken fågel ser flera australiska urinvånarkulturer i Vintergatans mörka stoftmoln? | 0) En kakadua / 1) En emu / 2) En pelikan / 3) En kasuar
+rymd-0024 [Karlavagnen] Vad kallades Karlavagnen i Skandinavien under vikingatiden? | 0) Freys vagn / 1) Friggs vagn / 2) Tors vagn / 3) Odens vagn
+rymd-0025 [Karlavagnen] Vad kallas Karlavagnen ofta i Storbritannien? | 0) Sleven / 1) Plogen / 2) Harven / 3) Kastrullen
+rymd-0026 [Stjärnhimlen] Vilken av dessa stjärnbilder går aldrig ner under horisonten sett från Europa? | 0) Lejonet / 1) Orion / 2) Skorpionen / 3) Stora björnen
+rymd-0027 [Polstjärnan] Vilken svensk orden har Polstjärnan som symbol, med devisen nescit occasum? | 0) Nordstjärneorden / 1) Svärdsorden / 2) Serafimerorden / 3) Vasaorden
+rymd-0028 [Polstjärnan] Vad kallas Polstjärnan på samiska, i översättning? | 0) Vandrarstjärnan / 1) Renens öga / 2) Himlaspiken / 3) Nordens lykta
+rymd-0029 [Lilla björnen] Vilken grekisk tänkare står för det första omnämnandet av Lilla björnen i grekiska texter? | 0) Platon / 1) Thales / 2) Aristoteles / 3) Anaximenes
+rymd-0030 [Cassiopeja] Vilken amerikansk astronaut gav en stjärna i Cassiopeja smeknamnet Navi, sitt mellannamn Ivan baklänges? | 0) Alan Shepard / 1) John Glenn / 2) Scott Carpenter / 3) Virgil Grissom
+rymd-0031 [Variabla stjärnor] Stjärnan Algol i Perseus var den första upptäckta av vilken sorts stjärna? | 0) Vit dvärg / 1) Pulsar / 2) Förmörkelsevariabel / 3) Neutronstjärna
+rymd-0032 [Forna polstjärnor] Vilken stjärna i stjärnbilden Draken var polstjärna under årtusendena fram till omkring 1800 f.Kr.? | 0) Thuban / 1) Deneb / 2) Vega / 3) Alkaid
+rymd-0033 [Stjärnbilder] Vilken lång och smal stjärnbild slingrar sig mellan Stora och Lilla björnen? | 0) Giraffen / 1) Ormen / 2) Draken / 3) Lodjuret
+rymd-0034 [Stjärnhistoria] Vilken stjärna blev den första att fotograferas, bortsett från solen? | 0) Vega / 1) Sirius / 2) Polstjärnan / 3) Arcturus
+rymd-0035 [Stjärnor och myter] Vilken ljusstark stjärna i Kusken förknippas med en get i grekisk mytologi? | 0) Aldebaran / 1) Capella / 2) Castor / 3) Arcturus
+rymd-0036 [På latin] Vad betyder egentligen det latinska stjärnbildsnamnet Bootes, på svenska Björnvaktaren? | 0) Bågskytten / 1) Björnjägaren / 2) Väktaren / 3) Oxdrivaren
+rymd-0037 [Klara stjärnor] Vilken är den ljusstarkaste stjärnan på norra stjärnhimlen? | 0) Capella / 1) Polstjärnan / 2) Arcturus / 3) Vega
+rymd-0038 [Stjärnbildsmyter] Vilken kretensisk prinsessas krona blev enligt myten stjärnbilden Norra kronan? | 0) Pasifaë / 1) Faidra / 2) Europa / 3) Ariadne
+rymd-0039 [Himmelska drottningar] Vilken stjärnbild symboliserar en egyptisk drottnings offrade hår? | 0) Berenikes hår / 1) Andromeda / 2) Jungfrun / 3) Kassiopeja
+rymd-0040 [Vinterhimlen] Vad kallas den stora asterism av sex klara vinterstjärnor som man hittar genom att utgå från Orion? | 0) Stora kvadraten / 1) Vintersexhörningen / 2) Sommartriangeln / 3) Vintertriangeln
+rymd-0041 [Stjärnnamn] Vad betyder stjärnnamnet Fomalhaut? | 0) Fiskens stjärt / 1) Fiskens fena / 2) Fiskens öga / 3) Fiskens mun
+rymd-0042 [Södra korset] Till vilken stjärnbild räknades Södra korsets stjärnor när Ptolemaios listade stjärnbilderna? | 0) Kentauren / 1) Skorpionen / 2) Skeppet Argo / 3) Vattenormen
+rymd-0043 [Södra korset] Varför går Södra korset inte längre upp över horisonten i Europa? | 0) Jordens avtagande rotation / 1) Kontinentaldriften / 2) Precessionen / 3) Stjärnornas egenrörelse
+rymd-0044 [Södra stjärnhimlen] I vilken stjärnbild ligger den svaga stjärna som räknas som södra himlens polstjärna? | 0) Kentauren / 1) Oktanten / 2) Södra korset / 3) Taffelberget
+rymd-0045 [Stjärnbildsnamn] Varför gav Johannes Hevelius en ljussvag stjärnbild namnet Lodjuret? | 0) Stjärnorna liknar ett lodjurs öron / 1) Lodjuret var hans vapendjur / 2) Den ligger bredvid Lejonet / 3) Man behöver så god syn som ett lodjur
+rymd-0046 [Södra stjärnhimlen] Vilken mörk nebulosa syns för blotta ögat som en svart fläck i Vintergatan bredvid Södra korset? | 0) Kolsäcken / 1) Hästhuvudnebulosan / 2) Svanklyftan / 3) Örnnebulosan
+rymd-0047 [Stjärnbildsmyter] Vilken stjärnbild förknippas med havsmonstret i myten om Perseus? | 0) Vattenormen / 1) Valfisken / 2) Delfinen / 3) Södra fisken
+rymd-0048 [Stjärnfall] Vilken meteorskur har sitt maximum kring den 3–4 januari varje år? | 0) Geminiderna / 1) Lyriderna / 2) Kvadrantiderna / 3) Ursiderna
+rymd-0049 [Meteorskurar] Vilket meteorregn har sitt maximum kring den 22–23 april? | 0) Orioniderna / 1) Lyriderna / 2) Draconiderna / 3) Leoniderna
+rymd-0050 [Meteorskurar] Vilken komet ligger bakom både Eta-aquariderna i maj och orioniderna i oktober? | 0) Enckes komet / 1) Swift–Tuttles komet / 2) Tempel–Tuttles komet / 3) Halleys komet
+rymd-0051 [Meteorskurar] Vilken meteorsvärm har sitt maximum kring den 22–23 december? | 0) Ursiderna / 1) Perseiderna / 2) Leoniderna / 3) Geminiderna
+rymd-0052 [Stjärnfall] Med ungefär hur många års mellanrum ger leoniderna särskilt spektakulära skurar? | 0) 76 år / 1) 11 år / 2) 33 år / 3) 19 år
+rymd-0053 [Stjärnfall] Vilket helgons tårar har perseiderna kallats i Europa? | 0) Sankt Erik / 1) Sankt Göran / 2) Sankt Lars / 3) Sankt Olof
+rymd-0054 [Stjärnfall] Vad kallas punkten på himlen som meteorerna i ett meteorregn tycks stråla ut från? | 0) Radiant / 1) Zenit / 2) Nadir / 3) Apex
+rymd-0055 [Skymning] Vad kallas skymningen när solen står 12–18 grader under horisonten? | 0) Nautisk skymning / 1) Astronomisk skymning / 2) Blå timmen / 3) Borgerlig skymning
+rymd-0056 [Skymning] Vilken skymning har fått sitt namn av att horisonten då fortfarande kan urskiljas till havs? | 0) Astronomisk skymning / 1) Borgerlig skymning / 2) Gyllene timmen / 3) Nautisk skymning
+rymd-0057 [Ljus på himlen] Vad orsakar zodiakalljuset, det svaga ljuskägla som syns längs ekliptikan? | 0) Partiklar från solvinden som träffar atmosfären / 1) Ljusföroreningar från städer / 2) Solljus som reflekteras från stoftpartiklar / 3) Ljus från avlägsna stjärnhopar
+rymd-0058 [Ljus på himlen] Vad kallas den mycket svaga ljusglöden som ibland syns på natthimlen rakt mittemot solen? | 0) Zodiakalljus / 1) Gegenschein / 2) Luftsken / 3) Gröna blixten
+rymd-0059 [Planeter på himlen] Vad kallas läget när en yttre planet står mitt emot solen på himlen och syns hela natten? | 0) Kvadratur / 1) Konjunktion / 2) Elongation / 3) Opposition
+rymd-0060 [Synvillor] Vad kallas den synvilla som får månens storlek att tyckas variera med var på himlen den står? | 0) Månillusionen / 1) Libration / 2) Jordsken / 3) Supermåne
+rymd-0061 [Stjärnljus] Vad innebär ett lägre magnitudvärde för en stjärna? | 0) Att den är kallare / 1) Att den ligger närmare / 2) Att den är yngre / 3) Att den är ljusstarkare
+rymd-0062 [Stjärnljus] Vilken stjärna sattes som referens med magnituden +2 när skenbar magnitud infördes 1856? | 0) Sirius / 1) Arcturus / 2) Polstjärnan / 3) Vega
+rymd-0063 [Tid och himmel] Ungefär hur långt är ett stjärndygn, alltså jordens rotation räknat mot stjärnorna? | 0) 23 timmar, 30 minuter / 1) 23 timmar, 56 minuter / 2) 24 timmar exakt / 3) 24 timmar, 4 minuter
+rymd-0064 [Precession] Ungefär hur lång tid tar det för vårdagjämningspunkten att vandra ett helt varv runt himlen? | 0) 25 800 år / 1) 2 600 år / 2) 258 000 år / 3) 1 000 år
+rymd-0065 [Vändkretsar] Varför kallas norra vändkretsen för Kräftans vändkrets? | 0) Solen stod i Kräftan vid sommarsolståndet under antiken / 1) Solen stod i Kräftan vid vintersolståndet / 2) Stjärnbilden Kräftan står rakt ovanför den / 3) Kusten där är känd för sina kräftor
+rymd-0066 [Vändkretsar] I vilken stjärnbild står solen numera vid vintersolståndet? | 0) Vattumannen / 1) Skytten / 2) Skorpionen / 3) Stenbocken
+rymd-0067 [Dagjämning] Ungefär vilket datum infaller vårdagjämningen? | 0) 1 april / 1) 1 mars / 2) 13 mars / 3) 20 eller 21 mars
+rymd-0068 [Dagjämning] Varför blir dagen något längre än natten även vid dagjämningen? | 0) Månen drar i jorden / 1) Jordbanan är elliptisk / 2) Solstrålarna bryts i atmosfären / 3) Jordaxeln lutar
+rymd-0069 [Solens bana] Vilken form har ett analemma, kurvan som visar solens läge vid samma klockslag under ett år? | 0) En åtta / 1) En cirkel / 2) En rät linje / 3) En spiral
+rymd-0070 [Tid och himmel] Vad kallas skillnaden mellan sann soltid och medelsoltid? | 0) Tidszonen / 1) Tidsekvationen / 2) Skottsekunden / 3) Stjärntiden
+rymd-0071 [Himlavalvet] Vad kallas den punkt på himlavalvet som ligger rakt ovanför betraktaren? | 0) Nadir / 1) Horisont / 2) Zenit / 3) Meridian
+rymd-0072 [Solnedgång] Vilken färg får solens kant för ett ögonblick vid det sällsynta fenomen som kallas blixten vid solnedgången? | 0) Blå / 1) Vit / 2) Violett / 3) Grön
+rymd-0073 [Polarnatt] Hur länge varar polarnatten vid själva Nordpolen? | 0) Från höstdagjämning till vårdagjämning / 1) En månad kring vintersolståndet / 2) Från november till januari / 3) Hela året
+rymd-0074 [Vintergatan] Vad kallas Vintergatan i översättning på bland annat finska, estniska och litauiska? | 0) Gudavägen / 1) Fågelvägen / 2) Vintervägen / 3) Mjölkvägen
+rymd-0075 [Norrskenets färger] Vilken färg har norrsken som bildas högt upp, över cirka 200 kilometers höjd? | 0) Grönt / 1) Gult / 2) Rött / 3) Blått
+rymd-0076 [Norrskenets färger] Vilket ämne ger upphov till de sällsynta blå och violetta tonerna i norrsken? | 0) Väte / 1) Helium / 2) Neon / 3) Kväve
+rymd-0077 [Norrsken] Vad kallas det ringformade område runt den magnetiska polen där norrsken syns nästan varje klar natt? | 0) Polarvirveln / 1) Magnetopausen / 2) Norrskensovalen / 3) Van Allen-bältet
+rymd-0078 [Norrsken] Över ungefär vilken svensk orts latitud ligger norrskensovalen oftast? | 0) Umeå / 1) Luleå / 2) Östersund / 3) Kiruna
+rymd-0079 [Norrsken i folktron] Vad förebådade starka och sprakande norrsken enligt svensk folktro? | 0) En mild vinter / 1) Krig och onda tider / 2) En god skörd / 3) Ett kungligt bröllop
+rymd-0080 [Norrsken i folktron] Vad trodde man längre söderut i Sverige att norrskenet kunde vara en spegling av? | 0) Stora sillstim / 1) Isberg i Ishavet / 2) Skogsbränder i Norge / 3) Vulkaner på Island
+rymd-0081 [Norrskensforskning] Hur bestämde norrmannen Carl Størmer 1910 norrskenets höjd? | 0) Genom att jämföra färgerna i ett spektroskop / 1) Med drakar som bar mätinstrument / 2) Med fotografier tagna samtidigt från två platser / 3) Genom att mäta ljudet från norrskenet
+rymd-0082 [Rymdväder] Vad orsakar oftast en geomagnetisk storm, som kan ge norrsken långt söderut? | 0) En supernova / 1) En koronamassutkastning / 2) Ett nedslag på månen / 3) Ett meteorregn
+rymd-0083 [Solstormen 1859] Vilken brittisk astronom observerade den stora solfacklan 1859, som följdes av en historisk geomagnetisk storm? | 0) William Huggins / 1) Norman Lockyer / 2) John Herschel / 3) Richard Carrington
+rymd-0084 [Solstormen 1859] Vad började gruvarbetare i Klippiga bergen göra mitt i natten under det starka norrskenet 1859? | 0) Laga frukost / 1) Ringa i kyrkklockor / 2) Fly ner i gruvorna / 3) Gå till jobbet
+rymd-0085 [Ögonskydd] Vilket av dessa skydd räcker inte för att titta på solen under en solförmörkelse? | 0) Särskilda förmörkelseglasögon / 1) En bild projicerad genom ett litet hål / 2) Svetsglasögon / 3) Vanliga solglasögon
+rymd-0086 [Förmörkelseknep] Vilken princip gör att ljusfläckarna under ett lövträd visar formen på en förmörkad sol? | 0) Hålkamera / 1) Prisma / 2) Spegelteleskop / 3) Polarisation
+rymd-0087 [Solförmörkelser] Vad kallas en solförmörkelse som är total längs en del av sin väg och ringformig längs resten? | 0) Dubbel solförmörkelse / 1) Partiell solförmörkelse / 2) Hybrid solförmörkelse / 3) Halvskuggeförmörkelse
+rymd-0088 [Svenska förmörkelser] Ungefär hur ofta kan man i genomsnitt se en partiell solförmörkelse från Sverige? | 0) Varje år / 1) Vart tredje år / 2) Vart tionde år / 3) Vart femtionde år
+rymd-0089 [Svenska förmörkelser] Hur många solförmörkelser under 1900-talets första hälft kunde ses som totala från någon del av Sverige? | 0) Fyra / 1) Två / 2) Sju / 3) En
+rymd-0090 [Svenska förmörkelser] I vilken landsdel kan Sveriges nästa två totala solförmörkelser ses? | 0) På Gotland / 1) Svealand / 2) Norrland / 3) Götaland
+rymd-0091 [Månförmörkelser] Vems skugga förmörkar månen vid en månförmörkelse? | 0) Venus / 1) Solens / 2) Månens egen / 3) Jordens
+rymd-0092 [Månförmörkelser] Vad kallas en månförmörkelse där månen bara passerar jordens halvskugga? | 0) Partiell månförmörkelse / 1) Halvskuggeförmörkelse / 2) Ringformig månförmörkelse / 3) Hybrid månförmörkelse
+rymd-0093 [Förmörkelser] Vad kallas det när både solen och den förmörkade månen syns på himlen samtidigt? | 0) Selenelion / 1) Ockultation / 2) Syzygi / 3) Libration
+rymd-0094 [Förmörkelser] Varifrån kan man se en månförmörkelse, till skillnad från en solförmörkelse? | 0) Bara längs en smal bana / 1) Från jordens hela nattsida / 2) Bara nära ekvatorn / 3) Bara från norra halvklotet
+rymd-0095 [Förmörkelser] Vad kan göra en total månförmörkelse ovanligt mörk, nästan grå? | 0) Ett solfläcksmaximum / 1) Ett meteorregn / 2) Ett stort vulkanutbrott / 3) En supermåne
+rymd-0096 [Förmörkelser i historien] Vilket himlafenomen förutsade Columbus 1504 för att få fortsatt proviant av Jamaicas invånare? | 0) En komet / 1) En solförmörkelse / 2) Ett meteorregn / 3) En månförmörkelse
+rymd-0097 [Förmörkelser i historien] Vilken filosof ska enligt Herodotos ha förutsagt solförmörkelsen som avbröt slaget vid Halys 585 f.Kr.? | 0) Anaximandros / 1) Herakleitos / 2) Pythagoras / 3) Thales
+rymd-0098 [Antikens astronomer] Vilken antik grek upptäckte jordaxelns precession? | 0) Eratosthenes / 1) Ptolemaios / 2) Hipparchos / 3) Aristarchos
+rymd-0099 [Antikens astronomer] Hur många storleksklasser, magnituder, hade antikens skala för stjärnornas ljusstyrka? | 0) Tio / 1) Sex / 2) Tre / 3) Fyra
+rymd-0100 [Antikens astronomer] I vilket kloster förvarades den palimpsest där delar av en berömd antik stjärnkatalog hittades 2022? | 0) Katarinaklostret / 1) Montecassino / 2) Athosklostret / 3) Rilaklostret
+rymd-0101 [Antikens astronomer] I vilken stad var Klaudios Ptolemaios verksam när han skrev Almagest? | 0) Rhodos / 1) Aten / 2) Rom / 3) Alexandria
+rymd-0102 [Antikens astronomer] Vilken grekisk filosof hävdade på 400-talet f.Kr. att månen är en stor sten som reflekterar solens ljus? | 0) Parmenides / 1) Demokritos / 2) Anaxagoras / 3) Empedokles
+rymd-0103 [Islamisk astronomi] Vilken persisk astronom beskrev Stora magellanska molnet redan på 900-talet? | 0) As-Sufi / 1) Al-Battani / 2) Ulug Beg / 3) Al-Biruni
+rymd-0104 [Islamisk astronomi] I vilken stad lät Timur Lenks sonson Ulug Beg bygga ett stort observatorium på 1420-talet? | 0) Buchara / 1) Samarkand / 2) Bagdad / 3) Isfahan
+rymd-0105 [Kalenderreformer] Vilken persisk poet och astronom ledde arbetet med Jalal-kalendern på 1000-talet? | 0) Avicenna / 1) Rumi / 2) Firdausi / 3) Omar Khayyam
+rymd-0106 [Kinesisk astronomi] Vilken kinesisk vetenskapsman byggde 1093 en tolv meter hög vattendriven astronomisk klocka i Kaifeng? | 0) Shen Kuo / 1) Zhang Heng / 2) Su Song / 3) Guo Shoujing
+rymd-0107 [Observatorier] Vad är Jantar Mantar i bland annat Jaipur och Delhi? | 0) Palats / 1) Observatorier / 2) Tempel / 3) Trappbrunnar
+rymd-0108 [Copernicus] Med vilken metod kunde Copernicus kvarlevor identifieras år 2008? | 0) DNA-teknik / 1) Fingeravtryck / 2) Kol 14-datering / 3) Tandjournaler
+rymd-0109 [Tycho Brahe] Vilken nationalitet hade astronomen Tycho Brahe? | 0) Svensk / 1) Dansk / 2) Norsk / 3) Tysk
+rymd-0110 [Tycho Brahe] Vilken kung gav Tycho Brahe den ö där han byggde sitt observatorium? | 0) Johan III / 1) Erik XIV / 2) Frederik II / 3) Kristian IV
+rymd-0111 [Tycho Brahe] Vad visade Tycho Brahe om den nya stjärnan 1572, i sin bok De Nova Stella? | 0) Att den var en ny planet / 1) Att den låg i jordens atmosfär / 2) Att den var en komet / 3) Att den låg längre bort än månen
+rymd-0112 [Tycho Brahe] Vilken teori om Tycho Brahes död kunde avskrivas när graven öppnades 2010? | 0) Kvicksilverförgiftning / 1) Drunkning / 2) Pest / 3) Duellskador
+rymd-0113 [Tycho Brahe] Vad kallas i Sverige en dag då allt går åt skogen, efter en berömd astronom? | 0) En Tycho Brahe-dag / 1) En Galileidag / 2) En Celsiusdag / 3) En Kopernikusdag
+rymd-0114 [Kepler] Vilken nationalitet hade astronomen Johannes Kepler? | 0) Dansk / 1) Tysk / 2) Nederländsk / 3) Österrikisk
+rymd-0115 [Kepler] Vad handlar Johannes Keplers postumt utgivna verk Somnium om? | 0) En solförmörkelse / 1) Världens skapelse / 2) En resa till månen / 3) En kometjakt
+rymd-0116 [Kepler] Med vilka geometriska kroppar försökte den unge Kepler förklara avstånden mellan planeternas sfärer? | 0) Fem arkimediska kroppar / 1) Koncentriska kuber / 2) Dubbla pyramider / 3) De fem platonska kropparna
+rymd-0117 [Kepler] Volymen av vad beräknade Kepler i ett geometriskt arbete från 1615? | 0) Kanonkulor / 1) Vinfat / 2) Kyrkklockor / 3) Brunnar
+rymd-0118 [Galileo] Vilken vetenskapsman ställdes 1633 inför inkvisitionen för att ha försvarat att jorden kretsar kring solen? | 0) Galileo Galilei / 1) Tycho Brahe / 2) Johannes Kepler / 3) Giordano Bruno
+rymd-0119 [Galileo] Vad hette boken från 1610 där Galileo presenterade sina upptäckter på himlen? | 0) Principia / 1) Astronomia nova / 2) De revolutionibus / 3) Sidereus Nuncius
+rymd-0120 [Galileo] Vad såg Galileo att Vintergatans töckniga band bestod av? | 0) Stoft från kometer / 1) Iskristaller / 2) Enskilda stjärnor / 3) Glödande gasmoln
+rymd-0121 [Martyrer för vetenskapen?] Vilken italiensk filosof, som hävdade att universum har oändligt många världar, avrättades i Rom år 1600? | 0) Tommaso Campanella / 1) Marsilio Ficino / 2) Giordano Bruno / 3) Pico della Mirandola
+rymd-0122 [Hevelius] Vilket yrke hade astronomen Johannes Hevelius i Danzig vid sidan av astronomin? | 0) Boktryckare / 1) Apotekare / 2) Guldsmed / 3) Bryggare
+rymd-0123 [Halley] Till vilken ö reste Edmond Halley 1676 för att kartlägga södra stjärnhimlen? | 0) Ascension / 1) S:t Helena / 2) Teneriffa / 3) Madagaskar
+rymd-0124 [Astronomer] Vilket fenomen förklarade James Bradley 1727 när han studerade stjärnornas positioner? | 0) Ljusets aberration / 1) Rödförskjutning / 2) Stjärnornas parallax / 3) Jordens precession
+rymd-0125 [Herschel] Vilket yrke hade William Herschel innan han blev astronom? | 0) Präst / 1) Urmakare / 2) Musiker / 3) Läkare
+rymd-0126 [Messier] Hur många objekt omfattar Messiers katalog i dag? | 0) 150 / 1) 110 / 2) 88 / 3) 103
+rymd-0127 [Kvinnor i astronomin] Vilken amerikansk astronom fick en guldmedalj av Danmarks kung för upptäckten av en komet 1847? | 0) Williamina Fleming / 1) Annie Jump Cannon / 2) Caroline Herschel / 3) Maria Mitchell
+rymd-0128 [Kvinnor i astronomin] Vad arbetade Annie Jump Cannon med att klassificera? | 0) Stjärnors spektrum / 1) Månens kratrar / 2) Galaxers former / 3) Kometers banor
+rymd-0129 [Kvinnor i astronomin] Vad trodde man att solen huvudsakligen bestod av innan Cecilia Payne 1925 visade att den mest är väte? | 0) Järn / 1) Syre / 2) Kol / 3) Kisel
+rymd-0130 [Stjärnornas diagram] Vilken dansk astronom har gett namn åt HR-diagrammet tillsammans med amerikanen Henry Norris Russell? | 0) Bengt Strömgren / 1) Ejnar Hertzsprung / 2) Niels Bohr / 3) Ole Rømer
+rymd-0131 [Vintergatan] Vilken astronom gav i början av 1900-talet ett någorlunda korrekt värde på Vintergatans storlek? | 0) Edwin Hubble / 1) Heber Curtis / 2) Harlow Shapley / 3) Vesto Slipher
+rymd-0132 [Svenska astronomer] Inom vilket annat ämne var 1700-talsastronomen Pehr Wargentin en pionjär? | 0) Botanik / 1) Psalmdiktning / 2) Kartografi / 3) Statistik
+rymd-0133 [Svenska astronomer] Vilken svensk astronom föreslog först att Vintergatan roterar, med långsammare stjärnor längre ut? | 0) Bertil Lindblad / 1) Carl Charlier / 2) Knut Lundmark / 3) Hannes Alfvén
+rymd-0134 [Svenska observatorier] Varför flyttade Stockholms observatorium 1931 från Observatoriekullen till Saltsjöbaden? | 0) En brand / 1) Platsbrist / 2) Vibrationer från spårvagnar / 3) Ljusföroreningar
+rymd-0135 [Nordiska astronomer] Vilken finländsk astronom upptäckte 128 asteroider och var med och grundade föreningen Ursa 1921? | 0) Karl Sundman / 1) Gustaf Järnefelt / 2) Yrjö Väisälä / 3) Anders Donner
+rymd-0136 [Födelsetecken] Vilket stjärntecken har den som är född på julafton? | 0) Skytten / 1) Stenbocken / 2) Vattumannen / 3) Fiskarna
+rymd-0137 [Stjärntecken] Vilket stjärntecken har den som är född på alla hjärtans dag? | 0) Väduren / 1) Vattumannen / 2) Stenbocken / 3) Fiskarna
+rymd-0138 [Födelsetecken] Vilket stjärntecken har den som är född på halloween? | 0) Vågen / 1) Skytten / 2) Jungfrun / 3) Skorpionen
+rymd-0139 [Stjärntecken] Vilket stjärntecken har den som är född på USA:s nationaldag? | 0) Lejonet / 1) Jungfrun / 2) Kräftan / 3) Tvillingarna
+rymd-0140 [Horoskop] Vilket stjärntecken har den som är född på luciadagen? | 0) Skytten / 1) Skorpionen / 2) Stenbocken / 3) Vattumannen
+rymd-0141 [Stjärntecken] Vilket stjärntecken kommer direkt efter Lejonet? | 0) Kräftan / 1) Vågen / 2) Jungfrun / 3) Skorpionen
+rymd-0142 [Astrologi] Hur många grader av himlen omfattar vart och ett av de tolv stjärntecknen? | 0) 24 grader / 1) 30 grader / 2) 12 grader / 3) 36 grader
+rymd-0143 [På svenska] Vad kallas zodiaken med ett svenskt ord? | 0) Djurkretsen / 1) Stjärnringen / 2) Himlabågen / 3) Solvägen
+rymd-0144 [Astrologi] Vad kallas astrologiska förutsägelser som bygger på de tolv stjärntecknen? | 0) Almanackor / 1) Efemerider / 2) Kalendarier / 3) Horoskop
+rymd-0145 [Himlens läror] Vad kallas den förmenta konsten att ur himlakropparnas lägen dra slutsatser om människors öden? | 0) Numerologi / 1) Astrologi / 2) Astronomi / 3) Kiromanti
+rymd-0146 [Himlens läror] Vad kallas vetenskapen om himlakropparna och universum? | 0) Astronomi / 1) Meteorologi / 2) Astrologi / 3) Geologi
+rymd-0147 [Himlens djur] Vilket djur föreställer stjärnbilden Delphinus? | 0) En val / 1) En säl / 2) En delfin / 3) En haj
+rymd-0148 [På latin] Vilken stjärnbild heter Ursa Major på latin? | 0) Stora hunden / 1) Björnvaktaren / 2) Lilla björnen / 3) Stora björnen
+rymd-0149 [Fabeldjur på himlen] Vilket fabeldjur föreställer stjärnbilden Monoceros? | 0) En fenix / 1) En drake / 2) En grip / 3) En enhörning
+rymd-0150 [Himlens djur] Vilket djur föreställer stjärnbilden Musca? | 0) En mus / 1) En mygga / 2) En fluga / 3) En geting
+rymd-0151 [På latin] Vilket djur föreställer stjärnbilden Camelopardalis? | 0) En kamel / 1) En giraff / 2) En leopard / 3) En antilop
+rymd-0152 [Fåglar på himlen] Vilken fågel föreställer stjärnbilden Pavo? | 0) En påfågel / 1) En fasan / 2) En kalkon / 3) En papegoja
+rymd-0153 [Himlens djur] Vilket djur föreställer stjärnbilden Taurus? | 0) En björn / 1) En häst / 2) En tjur / 3) En bagge
+rymd-0154 [Natthimlen] Vilket är det ljusaste objektet på himlen näst efter solen? | 0) Venus / 1) Månen / 2) Jupiter / 3) Sirius
+rymd-0155 [Natthimlen] Vad kallas det när överflödig konstgjord belysning gör natthimlen ljus och skymmer stjärnorna? | 0) Dis / 1) Ljusbrytning / 2) Luftsken / 3) Ljusförorening
+rymd-0156 [Natthimlen] Vad kallas det diffusa ljusa band av stjärnor som syns över en mörk natthimmel? | 0) Vintergatan / 1) Ekliptikan / 2) Norrskensovalen / 3) Zodiakalljuset
+rymd-0157 [Natthimlen] Ungefär hur många stjärnor är sammanlagt synliga för blotta ögat på hela himlen? | 0) 60 000–100 000 / 1) 600–1 000 / 2) Över en miljon / 3) 6 000–10 000
+rymd-0158 [Natthimlen] Vad kallas en kupolformad byggnad där stjärnhimlen visas med en projektor? | 0) Akvarium / 1) Observatorium / 2) Planetarium / 3) Panorama
+rymd-0159 [Asterismer] Vad kallas ett stjärnmönster som inte räknas som en officiell stjärnbild? | 0) Asterism / 1) Nebulosa / 2) Konstellation / 3) Stjärnhop
+rymd-0160 [Asterismer] Vilken av dessa är en asterism och inte en stjärnbild? | 0) Svanen / 1) Sommartriangeln / 2) Lyran / 3) Örnen
+rymd-0161 [Stjärnor] Varför tindrar stjärnorna på himlen? | 0) Stjärnorna pulserar / 1) Förändringar i luftens täthet / 2) Stjärnorna roterar snabbt / 3) Rymdstoft passerar framför dem
+rymd-0162 [Gamla instrument] Vilket instrument användes förr för att mäta himlakroppars höjd och ur den beräkna latituden? | 0) Kronometer / 1) Hygrometer / 2) Planetarium / 3) Astrolabium
+rymd-0163 [Månfaser] Vad kallas månen när hela den sida som vetter mot jorden är upplyst av solen? | 0) Fullmåne / 1) Månskära / 2) Halvmåne / 3) Nymåne
+rymd-0164 [Månfaser] När på dygnet syns en nytänd månskära bäst? | 0) På morgonen / 1) Mitt i natten / 2) På kvällen / 3) Mitt på dagen
+rymd-0165 [Månfaser] Vad kallas tidsintervallet från en nymåne till nästa? | 0) Nutation / 1) Libration / 2) Lunation / 3) Saros
+rymd-0166 [Månen] Hur stor del av månens yta kan man med tiden se från jorden, tack vare librationen? | 0) 41 procent / 1) 59 procent / 2) 75 procent / 3) 50 procent
+rymd-0167 [Månen] Hur lång är månens sideriska omloppstid, alltså ett varv runt jorden räknat mot stjärnorna? | 0) Drygt 27 dygn / 1) Drygt 29 dygn / 2) Drygt 30 dygn / 3) Knappt 25 dygn
+rymd-0168 [Svenska månar] Vad kallas augustimånen ibland i Sverige, efter en svensk sedvänja? | 0) Skördemåne / 1) Surströmmingsmåne / 2) Höstmåne / 3) Kräftmåne
+rymd-0169 [Kalendern] Hur många dagar har ett skottår? | 0) 365 / 1) 364 / 2) 366 / 3) 367
+rymd-0170 [Årstider] Vad kallas den tidpunkt som ger norra halvklotet årets längsta dag? | 0) Höstdagjämningen / 1) Vårdagjämningen / 2) Midsommarafton / 3) Sommarsolståndet
+rymd-0171 [Årstider] Kring vilket datum infaller vintersolståndet på norra halvklotet? | 0) Cirka 21–23 december / 1) Cirka 13 december / 2) Cirka 1–3 januari / 3) Cirka 24–26 december
+rymd-0172 [Årstider] Vad har årets längsta natt, vid vintersolståndet, kallats på svenska? | 0) Mörkernatten / 1) Höknatten / 2) Tomtenatten / 3) Vargnatten
+rymd-0173 [Kalendern] Ungefär hur många månvarv går det på ett solår? | 0) 12 / 1) 24 / 2) 52 / 3) 6
+rymd-0174 [Månkalendrar] Vilken sorts kalender är den muslimska kalendern? | 0) En lunisolarkalender / 1) En stjärnkalender / 2) En solkalender / 3) En månkalender
+rymd-0175 [Kalendertyper] Vad kallas en kalender som, liksom den judiska och den kinesiska, följer både månen och solen? | 0) Solkalender / 1) Lunisolarkalender / 2) Stjärnkalender / 3) Månkalender
+rymd-0176 [Månkalendrar] Vad visar enligt Koranen tidpunkten då plikter som ramadanfastan ska börja? | 0) Solens uppgång / 1) Venus första synlighet / 2) Månens nytändning / 3) Fullmånen
+rymd-0177 [Kalendertyper] Vad kallas den extra månad som läggs in i lunisolarkalendrar som den judiska? | 0) Skottmånad / 1) Månvecka / 2) Mellanmånad / 3) Fastemånad
+rymd-0178 [Gregorianska kalendern] Hur långt är den gregorianska kalenderns år i genomsnitt? | 0) 365,2422 dagar / 1) 365,25 dagar / 2) 365,2425 dagar / 3) 365,24 dagar
+rymd-0179 [Egyptisk astronomi] Vilken stjärnas första synliga uppgång på året låg till grund för den egyptiska kalendern? | 0) Canopus / 1) Polstjärnan / 2) Aldebaran / 3) Sirius
+rymd-0180 [Kinesisk kalender] Vid vilken nymåne efter vintersolståndet brukar det kinesiska nyåret infalla? | 0) Den fjärde / 1) Den andra / 2) Den första / 3) Den tredje
+rymd-0181 [Tideräkning] Från vilket år räknar astronomernas julianska dagnummer sina dygn? | 0) 753 f.Kr. / 1) 3761 f.Kr. / 2) 46 f.Kr. / 3) 4713 f.Kr.
+rymd-0182 [Mayakalendern] Vilken planets cykler byggde mayafolkets kalendrar delvis på, vid sidan av solen och månen? | 0) Jupiter / 1) Venus / 2) Mars / 3) Saturnus
+rymd-0183 [Forntida observatorier] Mot vilken soluppgång är Stonehenges nordöstra öppning riktad? | 0) Fullmånens uppgång / 1) Vårdagjämningens soluppgång / 2) Midsommarsolens uppgång / 3) Höstdagjämningens soluppgång
+rymd-0184 [Runstaven] Vad användes gyllentalen på en runstav till att hålla reda på? | 0) Nytändningen, månens första skära / 1) Skottåren / 2) Solens upp- och nedgång / 3) Tidvattnet
+rymd-0185 [Mitt på dagen] Vad kan man se på himlen mitt på dagen under en total solförmörkelse? | 0) De ljusstarkaste stjärnorna och planeterna / 1) Regnbågar / 2) Månens baksida / 3) Norrsken
+rymd-0186 [Solförmörkelser] Vad kallas den vanligaste solförmörkelsen man får se, när månen bara täcker en del av solen? | 0) Total solförmörkelse / 1) Partiell solförmörkelse / 2) Hybrid solförmörkelse / 3) Ringformig solförmörkelse
+rymd-0187 [Norrsken] Varför ser man inte norrsken på dagen, fast det alltid finns polarsken på himlen? | 0) Det bildas bara på natten / 1) Solen drar till sig partiklarna / 2) Det är för ljust / 3) Molnen är tjockare på dagen
+rymd-0188 [Norrsken i folktron] Vad ansågs norrskenet vara i nordisk mytologi? | 0) Elden i Muspelheim / 1) Bifrösts färger / 2) Gnistor från Tors hammare / 3) Ljus från valkyriornas rustningar och sköldar
+rymd-0189 [Svensk astronomihistoria] Vad låg egentligen bakom de svenska landskapsstjärnorna som utsågs 1997? | 0) En tävling för skolbarn / 1) En omröstning i radio / 2) Ett riksdagsbeslut / 3) Ett skämt av astronomer i Lund
+rymd-0190 [Stjärntecken] Vilket stjärntecken har den som är född den 1 april? | 0) Vattumannen / 1) Oxen / 2) Väduren / 3) Fiskarna
+rymd-0191 [Födelsetecken] Vilket stjärntecken har den som är född den 1 mars? | 0) Vattumannen / 1) Fiskarna / 2) Stenbocken / 3) Väduren
+rymd-0192 [Stjärnbildsnamn] Vilken stjärnbild har fått sitt namn efter ett stränginstrument från antiken? | 0) Lyran / 1) Bägaren / 2) Pilen / 3) Kompassen
+rymd-0193 [Himmelska drottningar] Vilken drottning, mor till Andromeda, sattes enligt myten på himlen för att hon skrutit om sin skönhet? | 0) Leda / 1) Ariadne / 2) Hera / 3) Kassiopeia
+rymd-0194 [Gudar och stjärnor] Vilken jordbruksgudinna brukar stjärnbilden Jungfrun oftast sägas föreställa? | 0) Demeter / 1) Artemis / 2) Athena / 3) Hera
+rymd-0195 [Stjärnbildsmyter] Vilken stjärnbild sägs ibland symbolisera tjuren som blev far till Minotauros? | 0) Kentauren / 1) Oxen / 2) Väduren / 3) Enhörningen
+rymd-0196 [Hitta på himlen] Vilka stjärnor i Karlavagnen använder man för att hitta Polstjärnan? | 0) Den mittersta i draget / 1) De tre i vagnens drag / 2) De två bakersta i själva vagnen / 3) De två främsta i draget
+rymd-0197 [Himlavalvet] Vad kallas punkten rakt under betraktaren, motsatsen till zenit? | 0) Meridian / 1) Nadir / 2) Azimut / 3) Apex
+rymd-0198 [Veckodagar] Vilken veckodag hette dies Martis, Mars dag, på latin? | 0) Måndag / 1) Onsdag / 2) Tisdag / 3) Fredag
+rymd-0199 [Himlafenomen] Vad kallas det när månen passerar framför och tillfälligt döljer en stjärna eller planet? | 0) Ockultation / 1) Opposition / 2) Konjunktion / 3) Libration
+rymd-0200 [Planeter på himlen] Vilket år stod Jupiter och Saturnus närmare varandra på himlen än någon gång sedan 1623? | 0) 2024 / 1) 2012 / 2) 2000 / 3) 2020
+rymd-0201 [Månen] Vad kallas den punkt i månens bana där den är närmast jorden? | 0) Perigeum / 1) Aphelium / 2) Apogeum / 3) Perihelium
+rymd-0202 [Skymning] Vad kallas den stämningsfulla stunden i gryning och skymning när himlen är djupt blå? | 0) Vita natten / 1) Blå timmen / 2) Grå stunden / 3) Gyllene timmen
+rymd-0203 [Planetarier] Vad heter planetariet vid Naturhistoriska riksmuseet i Stockholm? | 0) Stellarium / 1) Vintergatan / 2) Universeum / 3) Cosmonova
+rymd-0204 [Kinesisk zodiak] Hur många år omfattar den kinesiska kalenderns cykel med djurnamn? | 0) 10 / 1) 28 / 2) 12 / 3) 7
+rymd-0205 [Nordiska astronomer] Vilket ämbete fick den danske astronomen Ole Rømer i Köpenhamn år 1705? | 0) Hovpredikant / 1) Polis- och borgmästare / 2) Riksskattmästare / 3) Universitetsrektor
+rymd-0206 [Kalenderreformer] Vilket år införde Danmark och Norge den gregorianska kalendern, med astronomen Ole Rømer som drivande? | 0) 1753 / 1) 1582 / 2) 1712 / 3) 1700
+rymd-0207 [Nordisk stjärnmyt] Vad gjorde Oden eller Tor med jätten Tjatses ögon enligt den nordiska myten? | 0) Gömde dem i Mimers brunn / 1) Begravde dem under Yggdrasil / 2) Kastade upp dem på himlavalvet / 3) Gav dem till Skade som smycke
+rymd-0208 [Stjärnbilder] Vad gäller oftast för stjärnorna i en och samma stjärnbild? | 0) De ligger på mycket olika avstånd från oss / 1) De bildades samtidigt / 2) De är ungefär lika stora / 3) De kretsar runt varandra
+rymd-0209 [Stjärnbilder] Varför förändras stjärnbildernas mönster långsamt under årtusendenas lopp? | 0) Ljusföroreningar / 1) Månens dragningskraft / 2) Jordens rotation / 3) Stjärnornas egenrörelse
+rymd-0210 [Stjärnnamn] Från vilket språk kommer de flesta av stjärnornas egennamn? | 0) Arabiska / 1) Grekiska / 2) Hebreiska / 3) Latin
+rymd-0211 [Månförmörkelser] Ungefär hur länge kan den totala fasen av en månförmörkelse vara som längst? | 0) Ett helt dygn / 1) Högst sju minuter / 2) Över en och en halv timme / 3) Ungefär en kvart
+rymd-0212 [Månförmörkelser] Vilken sorts total förmörkelse kan man se oftast från en och samma plats på jorden? | 0) Total solförmörkelse / 1) Total månförmörkelse / 2) Total venuspassage / 3) Total ockultation av Jupiter
+rymd-0213 [Norrskenets former] Vad kallas norrsken som fladdrar som en ridå i vinden? | 0) Draperier / 1) Bågar / 2) Korona / 3) Pulserande fläckar
+rymd-0214 [Meteorregn] Vad kallas det när en meteorskur under vissa år blir ovanligt intensiv? | 0) Bolidregn / 1) Kometsvärm / 2) Stjärnstorm / 3) Meteorstorm
+rymd-0215 [Södra stjärnhimlen] Vilket samlingsnamn har stjärnbilderna Tukanen, Påfågeln, Tranan och ytterligare en ibland fått? | 0) Paradisets fåglar / 1) De sydliga fåglarna / 2) Magellans fåglar / 3) Tropikernas flock
+rymd-0216 [Kikare och teleskop] Vad anger den andra siffran i en kikarbeteckning som 10x50? | 0) Vikten i gram / 1) Synfältet i grader / 2) Objektivets diameter i millimeter / 3) Förstoringen
+rymd-0217 [Kikare och teleskop] Vad kallas ett teleskop som är uppbyggt av linser i stället för speglar? | 0) Reflektor / 1) Refraktor / 2) Interferometer / 3) Koronagraf
+rymd-0218 [Solförmörkelser] Över vilka nordliga ögrupper var solförmörkelsen den 20 mars 2015 total? | 0) Shetland och Orkney / 1) Island och Grönland / 2) Lofoten och Vesterålen / 3) Färöarna och Svalbard
+rymd-0219 [Asterismer] Vad kallas asterismen i Lilla björnen, som liknar en känd asterism i miniatyr? | 0) Lilla korset / 1) Lilla sleven / 2) Lilla karlavagnen / 3) Lilla plogen
+rymd-0220 [Meteorregn] Efter vilken stjärnbild har decembermeteorerna geminiderna fått sitt namn? | 0) Tvillingarna / 1) Lilla björnen / 2) Kusken / 3) Oxen
+rymd-0221 [Kalendern] Vilken sorts kalender är den gregorianska kalender som används i Sverige? | 0) En stjärnkalender / 1) En månkalender / 2) En solkalender / 3) En lunisolarkalender
+rymd-0222 [Jordens år] Ungefär hur många dagar tar det för jorden att gå ett varv runt solen? | 0) Cirka 354 / 1) Cirka 365,24 / 2) Exakt 366 / 3) Exakt 360
+rymd-0223 [Rymdväder] Vad kan en kraftig geomagnetisk storm orsaka här på jorden, förutom norrsken långt söderut? | 0) Jordbävningar / 1) Tsunamier / 2) Vulkanutbrott / 3) Stora elavbrott
+rymd-0224 [Horoskop] Vilket stjärntecken har den som är född på Sveriges nationaldag? | 0) Tvillingarna / 1) Kräftan / 2) Lejonet / 3) Oxen
+rymd-0225 [Himlavalvet] Vad kallas jordens ekvator projicerad ut på himlen? | 0) Ekliptikan / 1) Horisonten / 2) Himmelsekvatorn / 3) Meridianen
+rymd-0226 [Norrskensresor] Vilken lappländsk by med Aurora Sky Station räknas som en av världens bästa platser för norrsken? | 0) Haparanda / 1) Abisko / 2) Arjeplog / 3) Jokkmokk
+rymd-0227 [Norrsken] Under vilken del av året kan man se norrsken i Abisko nationalpark? | 0) Bara på sommaren / 1) Bara kring midsommar / 2) Året runt, även mitt på dagen / 3) Under vinterhalvåret
+rymd-0228 [Solförmörkelser] Vilket sydeuropeiskt land korsades av totalitetszonen vid solförmörkelsen den 12 augusti 2026? | 0) Spanien / 1) Frankrike / 2) Grekland / 3) Italien
+rymd-0229 [Solförmörkelser] Vilket nordiskt land, förutom Grönland, fick total solförmörkelse den 12 augusti 2026? | 0) Island / 1) Finland / 2) Norge / 3) Sverige
+rymd-0230 [Månsken] Varför ser månen rödare ut när den står nära horisonten? | 0) Månen är närmare jorden då / 1) Den speglar havets färg / 2) Ljuset passerar genom mer av atmosfären / 3) Månens yta är rödare på den sidan
+rymd-0231 [Kikare och teleskop] Vad kallas linsen som man tittar i på ett teleskop? | 0) Kondensor / 1) Prisma / 2) Objektiv / 3) Okular
+rymd-0232 [Vinterhimlen] Vilken stjärnbild, uppkallad efter ett djur, ligger direkt söder om Orion? | 0) Enhörningen / 1) Haren / 2) Räven / 3) Duvan
+rymd-0233 [Himlavalvet] Vad kallas den himmelskoordinat som anger hur många grader norr eller söder om himmelsekvatorn ett objekt står? | 0) Azimut / 1) Deklination / 2) Elongation / 3) Rektascension
+rymd-0234 [Solförmörkelser] I vilket land kunde man den 21 augusti 2017 se en total solförmörkelse från Stillahavskusten till Atlantkusten? | 0) USA / 1) Brasilien / 2) Kanada / 3) Mexiko
+rymd-0235 [Klara stjärnor] Vilken är den ljusstarkaste stjärnan i stjärnbilden Orion? | 0) Bellatrix / 1) Alnilam / 2) Betelgeuse / 3) Rigel
+rymd-0236 [Polstjärnan] Ungefär vilken plats har Polstjärnan på listan över natthimlens ljusstarkaste stjärnor? | 0) 5:e / 1) 1:a / 2) 48:a / 3) 200:e
+rymd-0237 [Årstider] I vilken månad infaller vintersolståndet på södra halvklotet? | 0) Mars / 1) Juni / 2) September / 3) December
+rymd-0238 [Fåglar på himlen] Vilken fågel föreställer stjärnbilden Cygnus? | 0) En stork / 1) En gås / 2) En svan / 3) En örn
+rymd-0239 [Kejserliga astronomer] Hos vilken kejsare var Johannes Kepler hovastronom från 1601? | 0) Maximilian II / 1) Ferdinand II / 2) Karl V / 3) Rudolf II
+rymd-0240 [Planetjakt] Vilken planet fick Johannes Kepler i uppgift att observera när han kom till Prag år 1600? | 0) Mars / 1) Venus / 2) Jupiter / 3) Saturnus
+rymd-0241 [Variabla stjärnor] Vilken röd stjärna i Valfisken blev den första periodiska variabla stjärnan som upptäcktes? | 0) Antares / 1) Aldebaran / 2) Algol / 3) Mira
+rymd-0242 [Djurkretsen] Vilken av dessa stjärnbilder ligger i djurkretsen? | 0) Orion / 1) Herkules / 2) Skytten / 3) Pegasus
+rymd-0243 [Nordisk stjärnmyt] Vad kallade nordborna planeten Venus, efter en gudinna? | 0) Friggjarstjärna / 1) Idunsljuset / 2) Freyjas lykta / 3) Sagas öga
+rymd-0244 [Nordisk stjärnmyt] Vilken kroppsdel hos Aurvandil kastade Tor upp på himlen, där den blev en stjärna? | 0) Ögat / 1) Tån / 2) Hjärtat / 3) Fingret
+rymd-0245 [Rymdväder] Vad kallas de ständigt skiftande förhållandena i rymden kring jorden, som bland annat ger norrsken? | 0) Väderfront / 1) Klimat / 2) Jetström / 3) Rymdväder
+rymd-0246 [Rymdväder] Vad kan högenergetiska partiklar från solen orsaka i datorerna ombord på satelliter? | 0) Programkrascher / 1) Överhettade solpaneler / 2) Läckande bränsletankar / 3) Isbildning på antenner
+rymd-0247 [Vintergatan] Vad kallas de täta, klotrunda samlingar av gamla stjärnor som finns i Vintergatans utkanter? | 0) Öppna stjärnhopar / 1) Klotformiga stjärnhopar / 2) Dvärggalaxer / 3) Planetariska nebulosor
+rymd-0248 [Totalitet] Vad orsakar Bailys pärlor, ljuspunkterna i månens kant strax före och efter en total solförmörkelse? | 0) Solfläckar / 1) Moln i jordens atmosfär / 2) Berg och dalar längs månens kant / 3) Ljusbrytning i månens atmosfär
+rymd-0249 [Totalitet] Vad kallas effekten när en enda ljuspunkt lyser i månens kant, som en sten i en ring, vid en solförmörkelse? | 0) Glorian / 1) Gröna blixten / 2) Diamantringen / 3) Pärlbandet
+rymd-0250 [Rymdväder] Vilket år inträffade de kraftiga solstormarna den 10–13 maj, under solcykel 25? | 0) 2021 / 1) 2024 / 2) 2022 / 3) 2025

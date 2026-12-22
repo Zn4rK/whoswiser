@@ -1,0 +1,250 @@
+vetd-0001 [Under diskbänken] Vilket ämne är hushållsblekmedel av typen Klorin en vattenlösning av? | 0) Natriumhydroxid / 1) Natriumkarbonat / 2) Natriumhypoklorit / 3) Natriumperkarbonat
+vetd-0002 [Kemi i hemmet] Klorblekmedel kallas på franska eau de Javel efter en stadsdel i vilken stad? | 0) Paris / 1) Lyon / 2) Marseille / 3) Bryssel
+vetd-0003 [Under diskbänken] Vilket starkt basiskt ämne används ofta i propplösare för avlopp? | 0) Natriumhydroxid / 1) Natriumklorid / 2) Citronsyra / 3) Ättiksyra
+vetd-0004 [Kemi i hemmet] Varför känns natronlut hal som tvålvatten när man får den på händerna? | 0) Den löser upp hudens salter / 1) Den bildar en hinna av kalk / 2) Den gör om hudens fett till tvål / 3) Den drar ut vatten ur huden
+vetd-0005 [Silverputs] Vilket material lägger man silver mot i ett hett sodabad för att få bort svärtan? | 0) Kopparplåt / 1) Bakplåtspapper / 2) Plastfolie / 3) Aluminiumfolie
+vetd-0006 [Tvål och såpa] Vilken lut används när man kokar såpa i stället för vanlig tvål? | 0) Natronlut / 1) Kalilut / 2) Kalkvatten / 3) Ammoniak
+vetd-0007 [Tvål och såpa] Vilket ämne bildas vid sidan av tvål när fett kokas med lut? | 0) Glycerol / 1) Etanol / 2) Glukos / 3) Metanol
+vetd-0008 [I badrumsskåpet] Vilket lösningsmedel finns ofta i borttagningsmedel för nagellack? | 0) Toluen / 1) Glykol / 2) Terpentin / 3) Aceton
+vetd-0009 [I garaget] Vilket ämne används främst som frostskydd i bilars kylarvätska? | 0) Metanol / 1) Etylenglykol / 2) Glycerol / 3) Aceton
+vetd-0010 [I garaget] Ungefär vilken fryspunkt får en blandning av hälften vatten och hälften glykol? | 0) −10 °C / 1) −20 °C / 2) −40 °C / 3) −70 °C
+vetd-0011 [Farliga ämnen] Vilken alkohol kallas även träsprit? | 0) Etanol / 1) Propanol / 2) Butanol / 3) Metanol
+vetd-0012 [Farliga ämnen] Vilket ämne fungerar som motgift mot metanol, eftersom kroppens enzym hellre bryter ner det? | 0) Aktivt kol / 1) Etanol / 2) Glykol / 3) Natriumbikarbonat
+vetd-0013 [Svenska klassiker] Vilken alkohol utgör huvuddelen av den rosa tekniska spriten T-Röd? | 0) Etanol / 1) Metanol / 2) Isopropanol / 3) Glykol
+vetd-0014 [I garderoben] Vilket ämne användes förr för att tillverka malkulor? | 0) Naftalen / 1) Bensen / 2) Toluen / 3) Styren
+vetd-0015 [I badrumsskåpet] Vilken metall ingår i de salter som gör att antiperspiranter minskar svettningen? | 0) Aluminium / 1) Järn / 2) Kalcium / 3) Natrium
+vetd-0016 [Tvättstugan] Vilket blekande ämne frigörs när natriumperkarbonat i tvättmedel löses i vatten? | 0) Klorgas / 1) Väteperoxid / 2) Ozon / 3) Ammoniak
+vetd-0017 [Ljus och färg] Vilken färg uppstår när rött och blått ljus blandas? | 0) Cyan / 1) Gult / 2) Brunt / 3) Magenta
+vetd-0018 [Ljus och färg] Vad blir resultatet när rött, grönt och blått ljus blandas med balanserad styrka? | 0) Vitt ljus / 1) Svart / 2) Brunt / 3) Grått
+vetd-0019 [Svensk färgforskning] Hur många elementarfärger utgår det svenska färgsystemet NCS från? | 0) Tre / 1) Fyra / 2) Åtta / 3) Sex
+vetd-0020 [Ljus och färg] Efter vilket mineral har fenomenet fluorescens fått sitt namn? | 0) Kalcit / 1) Fluorit / 2) Kvarts / 3) Apatit
+vetd-0021 [Tvättstugan] Vilken del av solljuset utnyttjar optiska vitmedel för att få tvätt att se renare ut? | 0) Infrarött ljus / 1) Ultraviolett ljus / 2) Grönt ljus / 3) Polariserat ljus
+vetd-0022 [Kallt ljus] Vad kallas det när sockerbitar som gnids mot varandra i mörker avger svagt ljus? | 0) Bioluminiscens / 1) Triboluminiscens / 2) Fosforescens / 3) Elektroluminiscens
+vetd-0023 [Kallt ljus] Vad får en lysstav att börja lysa när man böjer den? | 0) Ett litet batteri / 1) En kemisk reaktion mellan två vätskor / 2) Radioaktiv strålning / 3) Friktion mot glaset
+vetd-0024 [Kallt ljus] Vilket ämne används inom kriminaltekniken för att påvisa blodspår, eftersom det lyser blått i kontakt med hemoglobin? | 0) Luminol / 1) Fluorescein / 2) Fenolftalein / 3) Jod
+vetd-0025 [Kallt ljus] Vad kallas enzymet som får ljusreaktionen hos eldflugor och andra självlysande organismer att ske? | 0) Luciferas / 1) Lysozym / 2) Amylas / 3) Katalas
+vetd-0026 [Färgpigment] Vilken vit förening har använts som färgämne i godis och tandkräm med E-numret E 171? | 0) Zinkoxid / 1) Titandioxid / 2) Kalciumkarbonat / 3) Magnesiumoxid
+vetd-0027 [Färgpigment] Vilket giftigt vitt pigment var länge mycket vanligt i både konst- och byggnadsmåleri? | 0) Titanvitt / 1) Zinkvitt / 2) Kritvitt / 3) Blyvitt
+vetd-0028 [Färgpigment] Vilket blått färgämne färgades jeans ursprungligen med? | 0) Berlinerblått / 1) Ultramarin / 2) Koboltblått / 3) Indigo
+vetd-0029 [Färgpigment] Vilket grundämne ger jordpigmentet ockra dess gula och röda nyanser? | 0) Koppar / 1) Mangan / 2) Krom / 3) Järn
+vetd-0030 [Färgpigment] Vilken metall ingår i det antika pigmentet egyptiskt blått? | 0) Kobolt / 1) Koppar / 2) Järn / 3) Bly
+vetd-0031 [Ljus och färg] Vad är polariserande solglasögon särskilt bra på att släcka ut? | 0) Ultraviolett strålning / 1) Reflexer från vatten och is / 2) Infraröd värmestrålning / 3) Ljus från lysrör
+vetd-0032 [Ljus och färg] Vilken effekt gör att avgaserna från en tvåtaktsmotor kan se blåaktiga ut? | 0) Dopplereffekten / 1) Leidenfrosteffekten / 2) Comptoneffekten / 3) Tyndalleffekten
+vetd-0033 [Himlens färger] Varför blir solen rödare och rödare när den går ner? | 0) Solens yta svalnar på kvällen / 1) Havsytan speglar rött ljus / 2) Ozonlagret blir tjockare / 3) Ljuset går en längre väg genom atmosfären
+vetd-0034 [Ljudets fysik] Hur förändras ljudets hastighet i luft när temperaturen stiger? | 0) Den minskar / 1) Den påverkas inte / 2) Den ökar / 3) Den minskar först och ökar sedan
+vetd-0035 [Till sjöss] Vilken typ av vågor använder ett ekolod på en båt för att mäta djupet? | 0) Radiovågor / 1) Ultraljud / 2) Infraröda vågor / 3) Mikrovågor
+vetd-0036 [Ljudets fysik] Hur många gånger större effekt innebär en ökning med 10 decibel? | 0) 2 gånger / 1) 3 gånger / 2) 100 gånger / 3) 10 gånger
+vetd-0037 [Musikens fysik] Vad avgör främst klangfärgen, som gör att en flöjt och en fiol låter olika på samma ton? | 0) Grundtonens frekvens / 1) Ljudstyrkan / 2) Tonens längd / 3) Övertonerna
+vetd-0038 [Musikens fysik] Varför är en stämgaffel bra för att ge en referenston? | 0) Den ger efter en stund bara en frekvens / 1) Den är ljudare än alla instrument / 2) Den låter likadant i alla temperaturer / 3) Den ger ifrån sig många övertoner
+vetd-0039 [Hörlurar] Hur fungerar aktiv brusreducering i hörlurar? | 0) Tjock isolering stänger ute bullret / 1) Ultraljud maskerar bullret / 2) Ljud i motfas tar ut bullret / 3) Hörluren sänker lufttrycket i örat
+vetd-0040 [Gaser i vardagen] Varför får man en ljus Kalle Anka-röst av att andas in helium? | 0) Ljudet går fortare i helium / 1) Stämbanden kyls ned / 2) Helium gör luftstrupen smalare / 3) Helium lyfter struphuvudet
+vetd-0041 [När åskan går] Varför mullrar åskan i stället för att låta som en enda smäll? | 0) Molnen ekar som en trumma / 1) Regnet dämpar de höga tonerna / 2) Ljudet från olika delar av blixten når fram vid olika tider / 3) Blixten slår ned flera gånger i samma punkt
+vetd-0042 [Vattnets gåtor] Vad kallas det när vatten som fryser spränger sin behållare, till exempel ett vattenrör? | 0) Tjällyftning / 1) Kavitation / 2) Kondensation / 3) Frostsprängning
+vetd-0043 [Smältande is] Hur mycket energi krävs för att smälta 1 kg is som håller 0 °C till vatten? | 0) 334 kJ / 1) 4,2 kJ / 2) 33 kJ / 3) 3 340 kJ
+vetd-0044 [Vattnets gåtor] Vilket ämne kallas ofta ”det universella lösningsmedlet”? | 0) Vatten / 1) Etanol / 2) Aceton / 3) Bensin
+vetd-0045 [Vattnets gåtor] Ungefär hur stor är vinkeln mellan de två väteatomerna i en vattenmolekyl? | 0) 90° / 1) 120° / 2) 104,5° / 3) 180°
+vetd-0046 [Vattnets gåtor] Vad kallas en molekyl som vatten, där ena änden är svagt negativt laddad och den andra svagt positivt? | 0) Opolär / 1) Jonisk / 2) Polär / 3) Metallisk
+vetd-0047 [Vattnets gåtor] Vad kallas det när vatten fortfarande är flytande fast temperaturen är under fryspunkten? | 0) Sublimering / 1) Överhettning / 2) Underkylning / 3) Kondensation
+vetd-0048 [Vattnets gåtor] Ungefär hur mycket mer väger tungt vatten än vanligt vatten? | 0) Cirka 1 procent / 1) Cirka 10 procent / 2) Cirka 50 procent / 3) Dubbelt så mycket
+vetd-0049 [Rent vatten] Vilken metod, där vatten pressas genom ett halvgenomsläppligt membran, gör dricksvatten av havsvatten? | 0) Elektrolys / 1) Flockning / 2) Sedimentering / 3) Omvänd osmos
+vetd-0050 [Kemi i köket] Med hjälp av vilken sorts organism framställs numera det mesta av all citronsyra? | 0) En jästsvamp / 1) En mjölksyrabakterie / 2) En grönalg / 3) En mögelsvamp
+vetd-0051 [Vinterväglag] Vad gör salt med vattnets fryspunkt? | 0) Höjer den / 1) Sänker den / 2) Påverkar den inte / 3) Höjer den bara i havsvatten
+vetd-0052 [Väder och vatten] Vad kallas den temperatur där luftens vattenånga börjar kondensera på kalla ytor? | 0) Daggpunkt / 1) Kokpunkt / 2) Mättnadspunkt / 3) Fryspunkt
+vetd-0053 [Värme] Vilket material isolerar mot elektricitet men leder ändå värme bättre än koppar? | 0) Diamant / 1) Glas / 2) Porslin / 3) Gummi
+vetd-0054 [Spegel, spegel] Vad vänder en spegel egentligen, enligt fysiken? | 0) Fram och bak / 1) Höger och vänster / 2) Upp och ner / 3) Både höger-vänster och upp-ner
+vetd-0055 [Spegel, spegel] Med vilken metall började man på 1800-talet belägga speglar genom kemisk utfällning? | 0) Guld / 1) Silver / 2) Tenn / 3) Krom
+vetd-0056 [Gaser i vardagen] Varför luktar hushålls- och fordonsgas illa, fast metan i sig är luktfri? | 0) Man tillsätter illaluktande svavelföreningar / 1) Gasen förorenas av rör av koppar / 2) Metan bildar ammoniak med luften / 3) Gasen innehåller rester av ruttna växter
+vetd-0057 [Gaser i vardagen] Vilka djur står för en stor del av metanutsläppen genom sin matsmältning? | 0) Höns och andra hönsfåglar / 1) Grisar och vildsvin / 2) Hästar och åsnor / 3) Kor och andra idisslare
+vetd-0058 [Avfall blir energi] Vad kallas processen där mikroorganismer bryter ned matavfall utan syre så att biogas bildas? | 0) Kompostering / 1) Förbränning / 2) Rötning / 3) Pyrolys
+vetd-0059 [Läsk och bubbel] Vad består bubblorna i en kolsyrad dryck egentligen av? | 0) Syrgas / 1) Kvävgas / 2) Koldioxid / 3) Vätgas
+vetd-0060 [Magneter] Vilken av dessa metaller dras till en vanlig magnet? | 0) Koppar / 1) Aluminium / 2) Silver / 3) Järn
+vetd-0061 [Magneter] Av vilket mineral består de flesta naturligt förekommande magneter? | 0) Hematit / 1) Pyrit / 2) Magnetit / 3) Kvarts
+vetd-0062 [Miljögifter] Vilken sjukdom bekämpas fortfarande med DDT, som då sprejas på husväggar inomhus? | 0) Kolera / 1) Malaria / 2) Tuberkulos / 3) Polio
+vetd-0063 [Miljögifter] Vad användes PCB till när det lanserades 1929, som ett brandsäkert alternativ till olja? | 0) Isolering i transformatorer och kondensatorer / 1) Drivmedel i flygplan / 2) Kylmedel i kylskåp / 3) Konservering av trä
+vetd-0064 [Miljögifter] I vilket byggmaterial kan miljögiftet PCB finnas i hus byggda eller renoverade 1956–1973? | 0) Tegelstenar / 1) Takpapp / 2) Fönsterglas / 3) Mjukfogar
+vetd-0065 [Miljögifter] Vilket ämne orsakade Minamatasjukan, som upptäcktes i Japan 1956? | 0) Kvicksilver / 1) Kadmium / 2) Bly / 3) Arsenik
+vetd-0066 [Miljöhistoria] I vilken stad hölls FN:s första miljökonferens år 1972? | 0) Stockholm / 1) Genève / 2) Rio de Janeiro / 3) New York
+vetd-0067 [Miljöhistoria] Vilken dag beslutade FN:s miljökonferens i Stockholm 1972 skulle bli Världsmiljödagen? | 0) 22 april / 1) 16 september / 2) 10 december / 3) 5 juni
+vetd-0068 [Hållbarhet] Vilket begrepp gjordes globalt känt av FN-rapporten Vår gemensamma framtid från 1987? | 0) Cirkulär ekonomi / 1) Hållbar utveckling / 2) Växthuseffekt / 3) Ekologiskt fotavtryck
+vetd-0069 [Hållbarhet] Hur många planetära gränser ingår i ramverket som Johan Rockströms forskargrupp presenterade 2009? | 0) Fem / 1) Nio / 2) Sju / 3) Tolv
+vetd-0070 [Sura sjöar] Vad strör man ut över försurade sjöar för att återställa deras pH-värde? | 0) Salt / 1) Kalk / 2) Sand / 3) Aska
+vetd-0071 [Evighetskemikalier] Vilken produkt har varit en stor källa till PFAS-föroreningar runt flygplatser och brandövningsplatser? | 0) Avisningsvätska / 1) Flygbränsle / 2) Brandskum / 3) Gummidäck
+vetd-0072 [Evighetskemikalier] I vilken kommun förorenades dricksvattnet med PFAS från brandövningar vid flygflottiljen F 17? | 0) Luleå / 1) Lidköping / 2) Uppsala / 3) Ronneby
+vetd-0073 [Bilkemi] Vilken amerikansk kemist, som också tog fram blyad bensin, syntetiserade freon 1928? | 0) Wallace Carothers / 1) Leo Baekeland / 2) Thomas Midgley / 3) Linus Pauling
+vetd-0074 [Bilkemi] Vad mäter en bensins oktantal? | 0) Hur mycket energi den innehåller / 1) Hur mycket kol den innehåller / 2) Hur bra den motstår att självantändas / 3) Hur snabbt den avdunstar
+vetd-0075 [Bilkemi] Vilket år förbjöds tillsatsen tetraetylbly i bensin i Sverige? | 0) 1975 / 1) 1995 / 2) 1985 / 3) 2005
+vetd-0076 [Ozonlagret] Vilket grundämne, som frigörs ur freoner, är det som bryter ned ozonet över Antarktis? | 0) Fluor / 1) Kväve / 2) Svavel / 3) Klor
+vetd-0077 [Ozonlagret] Under vilken antarktisk årstid är ozonhålet som störst? | 0) Sommaren / 1) Hösten / 2) Vintern / 3) Våren
+vetd-0078 [Het mat] Vad lindrar bäst hettan i munnen efter stark chili? | 0) Isvatten / 1) Mjölk / 2) Kolsyrat vatten / 3) Varmt te
+vetd-0079 [Svenska skafferiet] Hur stark är ättiksprit, den vanliga ättikan i svenska kök? | 0) 1 procent / 1) 35 procent / 2) 12 procent / 3) 60 procent
+vetd-0080 [Sol och skydd] Vad anger solskyddsfaktorn på en solkräm? | 0) Hur många timmar krämen sitter kvar / 1) Hur stor del av värmen som stängs ute / 2) Hur mycket D-vitamin huden kan bilda / 3) Hur många gånger längre man kan vara i solen
+vetd-0081 [Sol och skydd] Vilken typ av strålning från solen absorberas nästan helt av atmosfären? | 0) UVC / 1) UVA / 2) UVB / 3) Synligt ljus
+vetd-0082 [Metaller] Vilken metall leder elektrisk ström allra bäst? | 0) Koppar / 1) Guld / 2) Silver / 3) Aluminium
+vetd-0083 [Återvinning] Hur stor del av energin går åt när aluminium görs av skrot, jämfört med ur bauxit? | 0) Cirka 5 procent / 1) Cirka 25 procent / 2) Cirka 50 procent / 3) Cirka 80 procent
+vetd-0084 [Papper] Vilken sorts kemiska bindningar håller ihop fibrerna i ett pappersark? | 0) Jonbindningar / 1) Metallbindningar / 2) Vätebindningar / 3) Ett tillsatt lim
+vetd-0085 [Papper] Vilket ämne från veden gör att papper av mekanisk massa gulnar i ljus? | 0) Cellulosa / 1) Kåda / 2) Stärkelse / 3) Lignin
+vetd-0086 [Luftfärder] Vilken princip förklarar varför en luftballong lyfter? | 0) Arkimedes princip / 1) Bernoullis princip / 2) Pascals princip / 3) Newtons första lag
+vetd-0087 [Luftfärder] Vilken av dessa fyllnadsgaser ger störst lyftkraft per kubikmeter i en ballong? | 0) Helium / 1) Vätgas / 2) Varmluft / 3) Stadsgas
+vetd-0088 [Plastens värld] Hur upptäcktes plasten polyeten, både 1898 och 1933? | 0) I en pristävling / 1) Av misstag / 2) På beställning av militären / 3) Genom studier av spindelnät
+vetd-0089 [Plastens värld] Av vilken gas framställs plasten polyeten? | 0) Eten / 1) Metan / 2) Propan / 3) Acetylen
+vetd-0090 [Ädelt värre] Vilken metall kan ge vitguld en svagt gul ton, men används inte längre i svenskt vitguld? | 0) Platina / 1) Palladium / 2) Nickel / 3) Silver
+vetd-0091 [Ädelt värre] Vilken dyr ädelmetall skulle vitguld ersätta i smycken när det utvecklades på 1920-talet? | 0) Silver / 1) Rodium / 2) Iridium / 3) Platina
+vetd-0092 [Plastens värld] Vilken brandfarlig plast användes förr i biograffilm och har även använts i pingisbollar? | 0) Celluloid / 1) Bakelit / 2) Polyeten / 3) Plexiglas
+vetd-0093 [Prassligt värre] Vilket naturligt ämne från växter är råvaran till cellofan? | 0) Stärkelse / 1) Latex / 2) Kåda / 3) Cellulosa
+vetd-0094 [I garderoben] Vad har viskostyg, som görs av cellulosa, traditionellt kallats? | 0) Konstsilke / 1) Konstull / 2) Konstlinne / 3) Konstsammet
+vetd-0095 [I garderoben] Hur kan goretextyg stänga ute regn men ändå släppa ut fukt från kroppen? | 0) Porerna släpper bara igenom vattenånga / 1) Tyget suger upp all fukt i en gel / 2) Fibrerna sväller och tätar när det regnar / 3) Kroppsvärmen torkar tyget inifrån
+vetd-0096 [I garderoben] Vilken plast, även känd från stekpannor, består membranet i goretex av? | 0) Nylon / 1) Polyester / 2) Teflon / 3) Silikon
+vetd-0097 [Limmat och klart] Vad måste blandas i epoxiharts för att plasten ska stelna? | 0) Vatten / 1) Aceton / 2) Kalk / 3) Härdare
+vetd-0098 [Limmat och klart] Vad försökte Harry Coover ta fram 1942 när han i stället kom på ämnet i superlim? | 0) Lim till skosulor / 1) Hinna för fotografisk film / 2) Tätning för ubåtar / 3) Klar plast till vapensikten
+vetd-0099 [Metaller] Vad kallas metoden där aluminium får ett tjockare oxidskikt med hjälp av ström i ett syrabad? | 0) Eloxering / 1) Galvanisering / 2) Emaljering / 3) Härdning
+vetd-0100 [Metaller med minne] Vilka två metaller ingår i minnesmetallen nitinol? | 0) Nickel och titan / 1) Nickel och tenn / 2) Niob och tantal / 3) Natrium och titan
+vetd-0101 [Metaller med minne] Vad är speciellt med en så kallad minnesmetall? | 0) Den kan lagra datafiler / 1) Den kan återta sin ursprungliga form / 2) Den ändrar färg när den rostar / 3) Den blir hårdare av solljus
+vetd-0102 [Starka fibrer] Vilken nackdel har kolfiber jämfört med glasfiber? | 0) Den är tyngre / 1) Den är mjukare / 2) Den tål slag sämre / 3) Den rostar lättare
+vetd-0103 [Metaller] Vad kallas det när tennföremål får grå, upphöjda fläckar av att förvaras kallt? | 0) Tennrost / 1) Tennpest / 2) Tennfeber / 3) Tennmögel
+vetd-0104 [Metaller] Vilken metall ger ifrån sig ett knastrande ”skrik” när en gjuten stång av den böjs? | 0) Bly / 1) Koppar / 2) Aluminium / 3) Tenn
+vetd-0105 [Söta smaker] Ur vilken råvara från barrträd kan man framställa smakämnet vanillin? | 0) Lignin / 1) Terpentin / 2) Harpiks / 3) Cellulosa
+vetd-0106 [Kemi i köket] Vilken krydda får sin gula färg av ämnet kurkumin? | 0) Saffran / 1) Senapsfrö / 2) Gurkmeja / 3) Ingefära
+vetd-0107 [Kemi i köket] Vilket livsmedel är den främsta källan till det röda färgämnet lykopen? | 0) Rödbetor / 1) Tomater / 2) Hallon / 3) Rödkål
+vetd-0108 [Kemi i köket] Vad händer med åtkomsten av lykopen när man kokar tomater till sås? | 0) Den minskar kraftigt / 1) Den påverkas inte / 2) Allt lykopen förstörs / 3) Den ökar
+vetd-0109 [Naturens färglåda] Vad heter färgämnena som gör blåbär och blåklint blå? | 0) Karotenoider / 1) Klorofyller / 2) Betalainer / 3) Antocyaniner
+vetd-0110 [Torrt och kallt] Vad händer med isen i maten när den frystorkas? | 0) Den smälter och rinner av / 1) Den pressas ut som slask / 2) Den blir ånga utan att först smälta / 3) Den binds av tillsatt salt
+vetd-0111 [Tvättstugan] Vad gör tensiderna i tvätt- och diskmedel med vattnet? | 0) Höjer kokpunkten / 1) Tar bort syret / 2) Sänker ytspänningen / 3) Ökar densiteten
+vetd-0112 [Flyt eller inte] Vad kallas egenskapen att en vätska som ketchup blir mer lättflytande när den skakas? | 0) Tixotropi / 1) Kapillaritet / 2) Osmos / 3) Kavitation
+vetd-0113 [Ljus och färg] Vilka tre grundfärger används oftast, förutom svart, vid färgtryck? | 0) Rött, grönt och blått / 1) Rött, gult och blått / 2) Cyan, magenta och gult / 3) Orange, grönt och lila
+vetd-0114 [Tredimensionellt] Vad uppfann den ungerske fysikern Dennis Gabor 1947, vilket gav honom Nobelpriset 1971? | 0) Radarn / 1) Holografin / 2) Transistorn / 3) Atomuret
+vetd-0115 [Tredimensionellt] Vilken uppfinning från 1960 gjorde att hologrammen fick sitt genomslag? | 0) Datorn / 1) Lysdioden / 2) Lasern / 3) Fiberoptiken
+vetd-0116 [Genom tuben] Vad bildar de regelbundna mönstren i ett kalejdoskop? | 0) Prismor / 1) Speglar / 2) Linser / 3) Magneter
+vetd-0117 [Genom tuben] Vad betyder ordet kalejdoskop, ur grekiskan? | 0) Många små färger / 1) Roterande spegel / 2) Se genom ljuset / 3) Betrakta vackra former
+vetd-0118 [I vindens tecken] Ungefär hur stor del av vindens energi kan ett vindkraftverk som mest ta ut, enligt Betz lag? | 0) 59 procent / 1) 29 procent / 2) 79 procent / 3) 95 procent
+vetd-0119 [Energi] Vilken av dessa råvaror kan biodiesel tillverkas av? | 0) Råolja / 1) Rapsolja / 2) Stenkol / 3) Uran
+vetd-0120 [Energi] Vilken sorts naturligt kol har högst kolhalt, 92–98 procent, och brinner med blå, rökfri låga? | 0) Brunkol / 1) Stenkol / 2) Torv / 3) Antracit
+vetd-0121 [Hållbarhet] Vad markerar dagen som på engelska heter Earth Overshoot Day? | 0) Jorden är närmast solen / 1) Ozonhålet är som störst / 2) Årets naturresurser är förbrukade / 3) Havsisen är som minst
+vetd-0122 [Stadsluft] Vilken gas skyddar oss högt uppe i atmosfären men är skadlig för växter och djur nära marken? | 0) Ozon / 1) Kväve / 2) Argon / 3) Helium
+vetd-0123 [Miljökatastrofer] I vilket land inträffade den kemiska Sevesokatastrofen 1976? | 0) Spanien / 1) Schweiz / 2) Italien / 3) Argentina
+vetd-0124 [Kemisk förkortning] Vilket hormonstörande ämne i hårdplast förkortas BPA? | 0) Bisfenol A / 1) Butylparaben A / 2) Bensofenon A / 3) Polyakrylat A
+vetd-0125 [Söta smaker] Ungefär hur många gånger sötare än socker är sötningsmedlet aspartam? | 0) Cirka 2 / 1) Cirka 200 / 2) Cirka 20 / 3) Cirka 20 000
+vetd-0126 [Rent och fint] Vad gör att aktivt kol är så bra på att fånga upp föroreningar i till exempel vatten? | 0) Starkt magnetfält / 1) Hög halt av klor / 2) Enorm yta i små porer / 3) Extremt låg temperatur
+vetd-0127 [Rent och fint] Vilket av dessa material kan användas för att framställa aktivt kol? | 0) Snäckskal / 1) Kvartssand / 2) Järnmalm / 3) Kokosnötskal
+vetd-0128 [I ljusets sken] Vad framställs paraffin till ljus vanligen av? | 0) Bivax / 1) Talg / 2) Petroleum / 3) Kåda
+vetd-0129 [I ljusets sken] Vad är stearin, rent kemiskt? | 0) En blandning av sockerarter / 1) Ett salt av natrium / 2) En blandning av fettsyror / 3) Ett smält mineral
+vetd-0130 [I trädgården] Vad behöver en fungerande kompost god tillgång på, till skillnad från en biogasanläggning? | 0) Syre / 1) Solljus / 2) Salt / 3) Koldioxid
+vetd-0131 [Iskall fysik] Vilken metall var den första som visade sig bli supraledande, vid 4,2 kelvin? | 0) Bly / 1) Guld / 2) Kvicksilver / 3) Koppar
+vetd-0132 [Iskall fysik] Hur stort elektriskt motstånd har en supraledare? | 0) Hälften av koppars / 1) Inget alls / 2) Lika stort som silvers / 3) Oändligt stort
+vetd-0133 [Fysik i vardagen] Vad kallas det när en droppe karamellfärg sprids av sig själv i ett glas stillastående vatten? | 0) Diffusion / 1) Destillation / 2) Sublimering / 3) Induktion
+vetd-0134 [Retroprylar] Vilket ämne används för att bleka gulnade datorer av ljus plast från 1980-talet? | 0) Aceton / 1) Ammoniak / 2) Väteperoxid / 3) Saltsyra
+vetd-0135 [I gymmet] Vad består det vita pulver som gymnaster och klättrare har på händerna vanligen av? | 0) Talk / 1) Kalciumsulfat / 2) Potatismjöl / 3) Magnesiumkarbonat
+vetd-0136 [Hemliga budskap] Hur får man fram ett meddelande som skrivits med citronsaft som osynligt bläck? | 0) Man fryser papperet / 1) Man värmer papperet / 2) Man blåser på papperet / 3) Man stryker på salt
+vetd-0137 [Penna och papper] Vad blandades med lim och vatten till det äldsta bläcket i Kina och Egypten? | 0) Blod / 1) Sot / 2) Krita / 3) Rost
+vetd-0138 [Grönt tak] Ungefär hur lång tid tar det minst innan koppar får ett heltäckande lager naturlig ärg? | 0) 50 år / 1) 5 år / 2) 1 år / 3) 500 år
+vetd-0139 [Rostigt värre] Varför skyddar inte rost järnet under mot att rosta vidare? | 0) Rosten är porös / 1) Rosten är magnetisk / 2) Rosten är vattentät / 3) Rosten leder värme
+vetd-0140 [Metaller] Vilken metall ger nysilver dess silverliknande färg, trots att legeringen saknar silver? | 0) Tenn / 1) Nickel / 2) Krom / 3) Bly
+vetd-0141 [På röntgen] Varför är väggarna i röntgenrum ofta klädda med bly? | 0) Bly dämpar maskinens buller / 1) Bly håller rummet svalt / 2) Bly stoppar röntgenstrålningen / 3) Bly dödar bakterier
+vetd-0142 [Hur varmt är det?] Vad kan den ofarliga metallegeringen galinstan ersätta i termometrar? | 0) Alkohol / 1) Glas / 2) Kvicksilver / 3) Neon
+vetd-0143 [I garderoben] Vad heter det klibbiga ämne som håller ihop de två fibrerna i en silkestråd? | 0) Keratin / 1) Sericin / 2) Kollagen / 3) Elastin
+vetd-0144 [I garderoben] Varför kan ullfibrer tovas ihop till filt? | 0) De är ihåliga / 1) De är täckta av små fjäll / 2) De smälter lätt av värme / 3) De är magnetiska
+vetd-0145 [Ute på camping] Varför fungerar ren butangas dåligt i campingkök på vintern? | 0) Den blir explosiv i kyla / 1) Den fryser till is i slangen / 2) Den förblir flytande under noll grader / 3) Den slutar innehålla kol
+vetd-0146 [Fysik i vardagen] Vad gör tvål eller diskmedel med vattnet så att man kan blåsa såpbubblor? | 0) Fyller det med kolsyra / 1) Gör det tyngre än luft / 2) Gör ytskiktet mer elastiskt / 3) Tar bort all luft ur det
+vetd-0147 [Fysik i vardagen] Vad är skum, enligt fysiken? | 0) Gasbubblor i en vätska eller ett fast ämne / 1) Vätskedroppar i en gas / 2) Fasta korn i en vätska / 3) Ånga som har frusit
+vetd-0148 [Eld och lågor] Vad är det i en stearinljuslåga som lyser gult? | 0) Brinnande syre / 1) Glödande sotpartiklar / 2) Smält veke / 3) Förångat vatten
+vetd-0149 [Eld och lågor] Vilket grundämne består sot till största delen av? | 0) Svavel / 1) Kväve / 2) Kol / 3) Kisel
+vetd-0150 [Eld och lågor] Vilken sorts brand är brandsläckare i klass F avsedda för? | 0) Brinnande metall / 1) Brinnande gas / 2) Brinnande papper / 3) Brinnande matolja
+vetd-0151 [Färgpigment] Vilket gift gjorde 1800-talets populära färg schweinfurtergrönt farlig? | 0) Arsenik / 1) Bly / 2) Kvicksilver / 3) Cyanid
+vetd-0152 [Kemi i färg] Vilken färg har kopparsulfat när det innehåller kristallvatten? | 0) Gul / 1) Röd / 2) Svart / 3) Blå
+vetd-0153 [Kemi i färg] Vilket gammalt växtfärgämne har gett kemikalien anilin dess namn? | 0) Krapp / 1) Indigo / 2) Saffran / 3) Henna
+vetd-0154 [Kemi i färg] Vilken svart, tjock restprodukt från kol blev på 1800-talet en källa till anilin? | 0) Kimrök / 1) Stenkolstjära / 2) Flygaska / 3) Beck
+vetd-0155 [Kemi i färg] Varför betar man tyg innan det färgas? | 0) För att tyget ska krympa / 1) För att döda mal / 2) För att ta bort glansen / 3) För att färgen ska fästa
+vetd-0156 [Vad betyder namnet?] Vad betyder pigmentnamnet ultramarin? | 0) Bortom havet / 1) Djupaste blå / 2) Himlens sten / 3) Ur havets djup
+vetd-0157 [Vad betyder namnet?] Vilket halogenämne har fått sitt namn efter det grekiska ordet för violett? | 0) Jod / 1) Brom / 2) Klor / 3) Fluor
+vetd-0158 [Vad betyder namnet?] Vad betyder det grekiska ord som gett grundämnet brom dess namn? | 0) Stank / 1) Eld / 2) Rost / 3) Skugga
+vetd-0159 [Vad betyder namnet?] Vad betyder det grekiska ord som gett ädelgasen krypton dess namn? | 0) Lat / 1) Främmande / 2) Gömd / 3) Ny
+vetd-0160 [Vad betyder namnet?] Vilken färg syftar det grekiska namnet på grundämnet klor på? | 0) Blåviolett / 1) Rosenröd / 2) Gulgrön / 3) Snövit
+vetd-0161 [Kemi i labbet] I vad förvarar man ren kaliummetall så att den inte reagerar med luft och vatten? | 0) Saltvatten / 1) Sprit / 2) Olja / 3) Ättika
+vetd-0162 [Miljögifter] Vilken tungmetall orsakade itai-itai-sjukan i Japan, vars namn betyder ungefär ”aj-aj”? | 0) Bly / 1) Kadmium / 2) Krom / 3) Nickel
+vetd-0163 [Från fält till tallrik] I vilket baslivsmedel kan arsenik hamna genom vattnet på fälten där det odlas? | 0) Potatis / 1) Ris / 2) Majs / 3) Vete
+vetd-0164 [Gaser i vardagen] Ungefär hur kall är torris när den övergår till gas? | 0) −18 °C / 1) −196 °C / 2) −78 °C / 3) −40 °C
+vetd-0165 [Atomer] Vad heter den radioaktiva väteisotopen med två neutroner i kärnan? | 0) Tritium / 1) Deuterium / 2) Protium / 3) Helium-3
+vetd-0166 [Kallt ljus] Vad är skillnaden mellan fosforescens och fluorescens? | 0) Fluorescerande ämnen lyser bara vid gnidning / 1) Fosforescerande ämnen måste värmas / 2) Fluorescerande ämnen lyser utan energi / 3) Fosforescerande ämnen lyser en stund efteråt
+vetd-0167 [Plastens värld] Av vilken råvara görs ofta PLA, en populär plast i 3D-skrivare? | 0) Råolja / 1) Majsstärkelse / 2) Stenkol / 3) Mjölkprotein
+vetd-0168 [Plastens värld] Vad kännetecknar bioplast, till skillnad från vanlig plast? | 0) Den görs av biologiska råvaror / 1) Den tål inte vatten / 2) Den innehåller levande bakterier / 3) Den görs bara av återvunnen plast
+vetd-0169 [Stadsluft] Under vilken årstid uppstår främst industriell smog? | 0) Våren / 1) Vintern / 2) Sommaren / 3) Hösten
+vetd-0170 [Stadsluft] I vilken stad var läkaren som anses ha myntat ordet smog bosatt? | 0) Los Angeles / 1) London / 2) Manchester / 3) New York
+vetd-0171 [Miljöhistoria] I vilken stad släcktes lamporna för den allra första Earth Hour, år 2007? | 0) Toronto / 1) San Francisco / 2) Sydney / 3) Amsterdam
+vetd-0172 [Miljöhistoria] Vad uppmanas människor att göra under kampanjen Earth Hour? | 0) Plocka skräp / 1) Stänga av kranen / 2) Släcka belysningen / 3) Ställa bilen
+vetd-0173 [Strålande] Vad händer med ljudet från en geigermätare när strålningen blir starkare? | 0) Tonen blir mörkare / 1) Ljudet försvinner / 2) Tonen blir ljusare / 3) Knäppandet blir tätare
+vetd-0174 [Rent vatten] Vilka tre steg ingår i ett traditionellt avloppsreningsverk? | 0) Termisk, optisk och magnetisk rening / 1) Mekanisk, biologisk och kemisk rening / 2) Kokning, frysning och filtrering / 3) Elektrisk, manuell och kemisk rening
+vetd-0175 [Rent vatten] Vilka två metaller måste grundvatten ofta renas från innan det blir kranvatten? | 0) Järn och mangan / 1) Koppar och zink / 2) Guld och silver / 3) Tenn och nickel
+vetd-0176 [Bilkemi] Vilken sorts motorer sitter partikelfilter främst på? | 0) Elmotorer / 1) Dieselmotorer / 2) Gasturbiner / 3) Ångmaskiner
+vetd-0177 [Bilkemi] Vad minskar en trevägskatalysator i bilavgaserna, utöver kolväten och kolmonoxid? | 0) Kväveoxider / 1) Koldioxid / 2) Vattenånga / 3) Kvävgas
+vetd-0178 [Kemi i labbet] Vad kallas formaldehyd när det är löst i vatten? | 0) Formiat / 1) Glycerin / 2) Formalin / 3) Formamid
+vetd-0179 [Måla rätt] Vad utvinns terpentin främst ur? | 0) Råolja / 1) Barrträd / 2) Oliver / 3) Sockerrör
+vetd-0180 [Måla rätt] Vad görs lacknafta av, till skillnad från äkta terpentin? | 0) Tallkåda / 1) Linfrö / 2) Rapsolja / 3) Petroleum
+vetd-0181 [Måla rätt] Varför bör trasor med linolja inte slängas direkt i soporna? | 0) De luktar i flera år / 1) De blir giftiga i mörker / 2) De kan självantända / 3) De drar till sig råttor
+vetd-0182 [Fysik i köket] Vad händer om man slår hastigt på en tjock blandning av majsstärkelse och vatten? | 0) Den beter sig som ett fast ämne / 1) Den börjar koka / 2) Den blir tunnare än vatten / 3) Den ändrar färg
+vetd-0183 [Fysik i köket] Vad tillsätts ofta florsocker för att det inte ska klumpa sig? | 0) Bikarbonat / 1) Majsstärkelse / 2) Gelatin / 3) Vetemjöl
+vetd-0184 [Syrligt] Hos vilken frukt är vinsyra särskilt vanlig? | 0) Bananer / 1) Avokado / 2) Meloner / 3) Vindruvor
+vetd-0185 [Syrligt] Vad omvandlas vinets skarpa äppelsyra till vid malolaktisk jäsning? | 0) Citronsyra / 1) Vinsyra / 2) Mjölksyra / 3) Ättiksyra
+vetd-0186 [Syrligt] Vilken svensk kemist upptäckte mjölksyran 1780? | 0) Jöns Jacob Berzelius / 1) Carl Wilhelm Scheele / 2) Torbern Bergman / 3) Svante Arrhenius
+vetd-0187 [Syrligt] Vad motverkar konserveringsmedlet sorbinsyra, E 200, i ost och bröd? | 0) Uttorkning / 1) Solblekning / 2) Mögel och jäst / 3) Klumpar
+vetd-0188 [Från havet] Från vilka organismer kommer alginat, som tandläkare gör avtryck med? | 0) Koraller / 1) Musslor / 2) Brunalger / 3) Svampdjur
+vetd-0189 [Het mat] Vilket ämne ger svartpeppar dess brännande smak? | 0) Kapsaicin / 1) Allicin / 2) Piperin / 3) Mentol
+vetd-0190 [Doften av vardag] Vad får sin typiska lukt av ämnet geosmin? | 0) Nyklippt gräs / 1) Jord / 2) Ruttna ägg / 3) Nybryggt kaffe
+vetd-0191 [Doften av vardag] Vad kallas den jordiga doft som känns när det regnar på torr mark? | 0) Petrichor / 1) Miasma / 2) Ambrosia / 3) Sillage
+vetd-0192 [Doften av vardag] Vad betyder ichor, senare delen av ordet petrichor, i grekisk mytologi? | 0) Himlens tårar / 1) Jordens andedräkt / 2) Nymfernas källa / 3) Gudarnas blod
+vetd-0193 [Doften av vardag] Vilken lukt förknippas gasen trimetylamin med? | 0) Bittermandel / 1) Gammal fisk / 2) Ruttna ägg / 3) Nybakat bröd
+vetd-0194 [Musikens fysik] Vad kallas det när två nästan lika höga toner tillsammans hörs öka och minska i styrka? | 0) Efterklang / 1) Resonans / 2) Svävning / 3) Rundgång
+vetd-0195 [Musikens fysik] Vad kallas ljudet som dröjer kvar och tonar ut i en kyrka när musiken har tystnat? | 0) Svävning / 1) Överton / 2) Brum / 3) Efterklang
+vetd-0196 [Ljudets fysik] Med hur många decibel ska ljudet ha minskat när man mäter ett rums efterklangstid? | 0) 60 / 1) 10 / 2) 30 / 3) 100
+vetd-0197 [Fram med pipan] Vad gör den lilla kulan i en domarpipa? | 0) Gör tonen mörkare / 1) Hindrar saliv / 2) Dämpar volymen / 3) Ger ljudet en drill
+vetd-0198 [Ljudets fysik] Vad används känsliga mikrofoner för infraljud till att övervaka runt om i världen? | 0) Valjakt / 1) Trafikköer / 2) Kärnvapentester / 3) Flygplansmotorer
+vetd-0199 [Värme] Vilken form av värmeöverföring fungerar även genom tomma rymden? | 0) Ledning / 1) Konvektion / 2) Kondensation / 3) Strålning
+vetd-0200 [Värme] Vilken sorts strålning gör en värmekamera om till en bild? | 0) Infraröd / 1) Ultraviolett / 2) Röntgen / 3) Radiovågor
+vetd-0201 [Fysik i köket] Vad kan hända med vatten som värms i en helt slät behållare? | 0) Det fryser i botten / 1) Det blir överhettat utan att bubbla / 2) Det delas i väte och syre / 3) Det blir surt
+vetd-0202 [Energi] Vilken gas består fossilgas, eller naturgas, huvudsakligen av? | 0) Propan / 1) Kolmonoxid / 2) Metan / 3) Vätgas
+vetd-0203 [Djupt nere i berget] Vad kallas metoden där skiffer spräcks med vatten under högt tryck för att få ut gas? | 0) Pyrolys / 1) Sprängborrning / 2) Frackning / 3) Flotation
+vetd-0204 [Iskall fysik] Ungefär hur kall måste naturgas bli för att kunna transporteras i flytande form? | 0) −20 °C / 1) −60 °C / 2) −160 °C / 3) −270 °C
+vetd-0205 [Ute på mossen] Varför har torv i mossar inte förmultnat helt? | 0) Det är för varmt / 1) Det är för salt / 2) Det saknas vatten / 3) Det är brist på syre
+vetd-0206 [Atomer] Vad görs i fusionsenergi för att frigöra energi? | 0) Tunga atomkärnor klyvs / 1) Väte brinner i syre / 2) Lätta atomkärnor slås ihop / 3) Elektroner bromsas in
+vetd-0207 [Atomer] Ungefär hur stor del av naturligt uran är den klyvbara isotopen uran-235? | 0) 0,7 procent / 1) 7 procent / 2) 35 procent / 3) 99 procent
+vetd-0208 [Klimatet] Vad anger måttet koldioxidekvivalenter? | 0) Hur mycket syre ett träd ger / 1) Luftens halt av sot / 2) Olika växthusgasers klimatpåverkan / 3) Havets förmåga att lagra värme
+vetd-0209 [Fysik i köket] Vad är det vita molnet ovanför en kastrull med kokande vatten egentligen? | 0) Små vattendroppar / 1) Vattenånga / 2) Rök / 3) Syrgas
+vetd-0210 [Fysik i köket] Vad finns i bubblorna när vatten kokar? | 0) Koldioxid / 1) Vattenånga / 2) Vätgas / 3) Ingenting
+vetd-0211 [Fysik i köket] Vad har en vätska som är hydrofob, som olja, svårt för? | 0) Att brinna / 1) Att bli varm / 2) Att lösa sig i vatten / 3) Att rinna nedåt
+vetd-0212 [Vad betyder namnet?] Vad betyder de två ord som bildar namnet petroleum? | 0) Svart och guld / 1) Eld och vatten / 2) Jord och blod / 3) Klippa och olja
+vetd-0213 [Fysik i vardagen] Vad är det som får nytvättat, torrt hår att resa sig när man kammar det? | 0) Magnetism / 1) Statisk elektricitet / 2) Ytspänning / 3) Undertryck
+vetd-0214 [Fysik i vardagen] Vilken sorts lins sitter i ett förstoringsglas? | 0) Konkav / 1) Plan / 2) Cylindrisk / 3) Konvex
+vetd-0215 [Hårt eller mjukt?] Vad är det vita som fastnar i vattenkokaren där vattnet är hårt? | 0) Salt / 1) Kalk / 2) Socker / 3) Klor
+vetd-0216 [Fysik i vardagen] Varför stiger drycken i ett sugrör när man suger? | 0) Röret drar till sig vatten / 1) Drycken blir lättare än luft / 2) Tungan värmer röret / 3) Det blir undertryck i röret
+vetd-0217 [Glasklart] Vad skiljer glas från de flesta andra fasta ämnen? | 0) Det saknar kristallstruktur / 1) Det kan inte smälta / 2) Det är magnetiskt / 3) Det väger ingenting i vatten
+vetd-0218 [Glasklart] Vad kallas materialet om sandkornen är större än två millimeter? | 0) Silt / 1) Lera / 2) Mull / 3) Grus
+vetd-0219 [I vindens tecken] Varifrån kommer egentligen energin i vinden? | 0) Månen / 1) Solen / 2) Jordens inre / 3) Havsströmmarna
+vetd-0220 [Energi] Vilken av dessa energikällor räknas inte som förnybar? | 0) Bioenergi / 1) Vindkraft / 2) Vattenkraft / 3) Fossilgas
+vetd-0221 [Energi] Vilken förnybar energikälla kommer inte ursprungligen från solens energi? | 0) Vindkraft / 1) Bioenergi / 2) Vattenkraft i älvar / 3) Tidvattenkraft
+vetd-0222 [I skokartongen] Vad gör de små påsarna med kiselgel som följer med skor och elektronik? | 0) Dödar insekter / 1) Suger upp fukt / 2) Sprider doft / 3) Alstrar värme
+vetd-0223 [Plastens värld] Vilket grundämne är silikon uppbyggt kring? | 0) Kol / 1) Kväve / 2) Svavel / 3) Kisel
+vetd-0224 [Kemi i köket] Vad kallas ren, koncentrerad ättiksyra eftersom den stelnar redan vid 16–17 grader? | 0) Vinterättika / 1) Frostättika / 2) Snösyra / 3) Isättika
+vetd-0225 [Kemi i köket] Vilken gas gör att en brustablett fräser i vatten? | 0) Syrgas / 1) Vätgas / 2) Koldioxid / 3) Ammoniak
+vetd-0226 [Eld och lågor] Vilket bakmedel finns i släckpulvret i vissa brandsläckare? | 0) Jäst / 1) Bikarbonat / 2) Hjorthornssalt / 3) Vinsten
+vetd-0227 [Eld och lågor] Hur släcker en kolsyresläckare en eld? | 0) Den täcker elden med sand / 1) Den dränker elden i vatten / 2) Den tränger undan syret och kyler / 3) Den blåser ut elden med ljud
+vetd-0228 [Gaser i vardagen] Var i ett rum samlas koldioxid lättast, eftersom gasen är tyngre än luft? | 0) Vid taket / 1) Vid golvet / 2) Mitt i rummet / 3) Vid lamporna
+vetd-0229 [Ordet bakom] Vad betyder det latinska ord som gelatin och gelé går tillbaka på? | 0) Frusen / 1) Darrande / 2) Genomskinlig / 3) Klibbig
+vetd-0230 [Metaller] Vilket grundämne är den vanligaste metallen i jordskorpan? | 0) Järn / 1) Koppar / 2) Aluminium / 3) Magnesium
+vetd-0231 [I luften] Vad kallas det när små partiklar eller droppar svävar i en gas, som i rök och dimma? | 0) Emulsion / 1) Aerosol / 2) Amalgam / 3) Gel
+vetd-0232 [Ordet bakom] Vad betydde det grekiska ordet bakom kristall, förutom bergkristall? | 0) Eld / 1) Is / 2) Ljus / 3) Stjärna
+vetd-0233 [På nöjesfältet] Vilken enda råvara, utöver färg och smak, görs sockervadd av? | 0) Majs / 1) Bomull / 2) Socker / 3) Äggvita
+vetd-0234 [Limmat och klart] Vad kokade man traditionellt lim av? | 0) Kåda och bivax / 1) Djurhudar och fiskskinn / 2) Äggskal och aska / 3) Havssalt och krita
+vetd-0235 [Vinterväglag] Vid ungefär vilken temperatur slutar vanligt vägsalt att vara effektivt? | 0) −1 till −2 °C / 1) −20 till −25 °C / 2) −35 till −40 °C / 3) −6 till −10 °C
+vetd-0236 [Vinterväglag] Varför är blixthalka så svår att upptäcka? | 0) Isen är genomskinlig / 1) Isen är täckt av snö / 2) Isen bildas bara på natten / 3) Isen är grå som betong
+vetd-0237 [Vatten överallt] Varför blir utsidan av ett glas med iskall dryck blöt en varm dag? | 0) Vattenånga i luften kondenserar / 1) Drycken läcker genom glaset / 2) Glaset svettas ut salt / 3) Isen avdunstar inifrån
+vetd-0238 [Vatten överallt] Vad är frost på en bilruta gjord av? | 0) Snö som har smält / 1) Frusen luftfuktighet / 2) Fruset regn / 3) Salt från vägen
+vetd-0239 [Glid och gnid] Vilken kraft vill man minska när man smörjer en cykelkedja? | 0) Tyngdkraften / 1) Magnetkraften / 2) Flytkraften / 3) Friktionen
+vetd-0240 [Glid och gnid] Vad kallas läran om friktion? | 0) Reologi / 1) Statik / 2) Kinematik / 3) Tribologi
+vetd-0241 [Ordet bakom] Vad betyder förledet ultra i ordet ultraviolett? | 0) Extra stark / 1) Osynlig / 2) Bortom / 3) Under
+vetd-0242 [Atmosfären] Ungefär hur mycket kallare vore jorden utan växthusgaserna? | 0) 3 grader / 1) 30 grader / 2) 10 grader / 3) 100 grader
+vetd-0243 [Miljö i vardagen] Vilken är den största källan till buller i vår omgivning? | 0) Flygplanen / 1) Biltrafiken / 2) Tågen / 3) Byggarbetena
+vetd-0244 [Miljö i vardagen] Vilket av detta ska lämnas som farligt avfall? | 0) Mjölkkartonger / 1) Glasburkar / 2) Kaffesump / 3) Batterier
+vetd-0245 [Miljö i vardagen] Vad kallas det när man delar upp avfallet redan där det uppstår, till exempel hemma? | 0) Deponering / 1) Förbränning / 2) Källsortering / 3) Kompostering
+vetd-0246 [Bakom mörka glas] Varför bar kinesiska domare på 1100-talet mörka glasögon? | 0) För att skydda sig mot solen / 1) För att se bättre i mörker / 2) För att dölja sina känslor / 3) För att visa sorg
+vetd-0247 [Hårt eller mjukt?] Vad bildas när vanlig tvål används i hårt vatten? | 0) Såpsten / 1) Lutfett / 2) Kalktvål / 3) Glycerin
+vetd-0248 [Ädelt värre] Hur stor del rent guld innehåller ett smycke av 18 karat? | 0) 75 procent / 1) 18 procent / 2) 50 procent / 3) 90 procent
+vetd-0249 [Gaser i vardagen] Vilken giftig gas tillsätts ibland i rött kött och tonfisk för att färgen ska se fräschare ut? | 0) Svaveldioxid / 1) Kolmonoxid / 2) Klorgas / 3) Ozon
+vetd-0250 [Tiden rinner] Vad har man ibland fyllt timglas med i stället för sand? | 0) Malet kaffe / 1) Strösocker / 2) Finmalen peppar / 3) Pulveriserade äggskal
