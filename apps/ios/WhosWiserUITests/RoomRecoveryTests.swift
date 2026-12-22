@@ -1,6 +1,31 @@
 import XCTest
 
 final class RoomRecoveryTests: XCTestCase {
+    @MainActor
+    func testSuspensionCanRestartTheSameMoveWithoutSendingItTwice() async throws {
+        let move = RoomMove(code: "ABC123", game: 2, index: 4, choice: 1)
+        var link = RoomRecovery()
+        var sent: [RoomMove] = []
+        let send: @MainActor (RoomMove) async -> Void = { sent.append($0) }
+        link.received(socket: true)
+        let first = try XCTUnwrap(link.deliver(move, send: send))
+        XCTAssertEqual(first, link.deliver(move, send: send))
+        // Suspend before the queued send starts. A reconnect may happen within
+        // the same view update, so it must not depend on observing an empty slot.
+        link.suspend()
+        XCTAssertTrue(first.isCancelled)
+        XCTAssertNil(link.deliver(move, send: send))
+        link.received(socket: false)
+        let resumed = try XCTUnwrap(link.deliver(move, send: send))
+        XCTAssertNotEqual(first, resumed)
+        link.received(socket: true)
+        XCTAssertEqual(resumed, link.deliver(move, send: send))
+        await first.value
+        await resumed.value
+        XCTAssertEqual(sent, [move])
+        link.cancelDelivery()
+    }
+
     func testResumeRequiresNewSnapshotEvenWithPendingMove() {
         let next = RoomMove(code: "ABC123", game: 2, index: 4)
         var link = RoomRecovery()

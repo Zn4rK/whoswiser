@@ -24,6 +24,7 @@ private struct Removal {
 
 struct HostView: View {
     @Environment(Game.self) private var game
+    @Environment(\.accessibilityReduceMotion) private var reduced
     @Environment(\.scenePhase) private var phase
     @Environment(\.isSceneCaptured) private var captured
     @Environment(\.dismiss) private var dismiss
@@ -179,10 +180,6 @@ struct HostView: View {
             .task(id: activeCode) {
                 guard let code = activeCode else { return }
                 await watch(code)
-            }
-            .task(id: deliverable) {
-                guard let move = deliverable else { return }
-                await send(move)
             }
             .task(id: activeCode != nil && room?.phase == .question ? clock : nil) {
                 guard activeCode != nil, let clock, room?.phase == .question else { return }
@@ -647,6 +644,8 @@ struct HostView: View {
         let content = CGSize(width: size.width - 2 * inset, height: size.height)
         let title = TopicHeading(question, content: content, compact: wide, size: compact ? 0.92 : 1)
         let font: CGFloat = compact || question.question.count > 85 ? 22 : 24
+        let showDetails = started && !captured && !presenting && (room.phase == .reveal ||
+            (room.you != nil && room.choice != nil && room.yourAnswerCorrect != nil))
         return VStack(spacing: spacing) {
             HStack {
                 Label("\(room.answered)/\(room.players.count)", systemImage: "person.2.fill")
@@ -667,8 +666,7 @@ struct HostView: View {
                             .lineLimit(wide ? 3 : 6).minimumScaleFactor(0.72)
                             .frame(maxWidth: .infinity, maxHeight: wide ? 59 : compact ? 120 : 170, alignment: .leading)
                             .topicEntrance(motion.question).accessibilityHidden(!started)
-                        if started, !captured, !presenting, room.phase == .reveal ||
-                            (room.you != nil && room.choice != nil && room.yourAnswerCorrect != nil) {
+                        if showDetails {
                             AnswerDetails(elapsed: room.answerTime, explanation: room.details?.explanation, prefix: "room")
                         }
                     }
@@ -686,6 +684,7 @@ struct HostView: View {
                         }
                     }.accessibilityHidden(!started)
                 }
+                .animation(reduced || !showDetails ? nil : .easeOut(duration: 0.17), value: showDetails)
             }
             if started, let name = room.you {
                 HStack(spacing: 9) {
@@ -714,7 +713,7 @@ struct HostView: View {
         let names = room.names(for: index)
         return Button { answer(room, choice: index) } label: {
             HStack(spacing: Space.item) {
-                AnswerKey(index: index, mark: mark, pending: pending, size: 32,
+                AnswerKey(index: index, mark: mark, size: 32,
                           celebrate: mine && correct && !shared)
                     .pointSource(mine && correct && !shared)
                 VStack(alignment: .leading, spacing: 4) {
@@ -726,12 +725,15 @@ struct HostView: View {
                 .multilineTextAlignment(.leading).lineLimit(nil)
                 .fixedSize(horizontal: false, vertical: true)
                 Spacer(minLength: 0)
-                if mine && room.phase != .reveal { Image(systemName: "person.fill").accessibilityLabel("Ditt svar") }
+                if room.phase != .reveal {
+                    Image(systemName: "person.fill").accessibilityLabel("Ditt svar")
+                        .opacity(mine ? 1 : 0).accessibilityHidden(!mine)
+                }
             }.padding(.horizontal, compact ? Space.item : Space.row).padding(.vertical, 6)
                 // Leave room for one line of names without moving the next answer on reveal.
-                .frame(maxWidth: .infinity, minHeight: compact ? 56 : 64).answerPanel(mark, pending: pending)
+                .frame(maxWidth: .infinity, minHeight: compact ? 56 : 64).answerPanel(mark)
         }
-        .buttonStyle(AnswerPress(shared: shared))
+        .buttonStyle(AnswerPress(shared: shared, pending: pending))
         .disabled(!started || expired || room.you == nil || room.phase != .question || room.choice != nil || pick != nil)
         .accessibilityIdentifier("room-answer-\(index)")
         .accessibilityValue(correct ? String(localized: "Rätt svar") : wrong ? String(localized: "Fel svar") : mine ? String(localized: "Valt") : "")
@@ -754,6 +756,7 @@ struct HostView: View {
             Text(room.choice != nil ? String(localized: "Svar låst") : room.phase == .reveal || expired ? String(localized: "Tiden är ute") :
                     pick != nil ? String(localized: "Svar valt") : String(localized: "Välj ett svar"))
                 .font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
+                .pop(on: (captured || presenting) && (pick != nil || room.choice != nil))
         }
     }
 
@@ -782,6 +785,7 @@ struct HostView: View {
                let correct = value.yourAnswerCorrect, !captured && !presenting {
                 personalFeedback.notificationOccurred(correct ? .success : .error)
             }
+            recovery.cancelDelivery()
             pending = nil
             needsRetry = false
         }
@@ -850,8 +854,7 @@ struct HostView: View {
                 let update = try await game.api.roomSnapshot(code)
                 guard !Task.isCancelled, room == nil else { return }
                 guard update.code == code else { expire(); return }
-                apply(update)
-                recovery.received(socket: false)
+                receiveSnapshot(update, socket: false)
                 return
             } catch {
                 guard !Task.isCancelled, room == nil else { return }
@@ -985,8 +988,7 @@ struct HostView: View {
                         reconnecting = false
                         socket = task
                         // The standings stay live while guests leave or the host starts a rematch.
-                        apply(update)
-                        recovery.received(socket: true)
+                        receiveSnapshot(update, socket: true)
                     }
                 } onCancel: {
                     task.cancel(with: .goingAway, reason: nil)
@@ -1004,8 +1006,7 @@ struct HostView: View {
                     let update = try await game.api.roomSnapshot(code)
                     guard !Task.isCancelled, activeCode == code else { return }
                     guard update.code == code else { continue }
-                    apply(update)
-                    recovery.received(socket: false)
+                    receiveSnapshot(update, socket: false)
                 } catch {
                     guard !Task.isCancelled, activeCode == code else { return }
                     if (error as? Failure)?.code == "not_found" { expire(); return }
@@ -1033,22 +1034,37 @@ struct HostView: View {
     private func answer(_ room: Room, choice: Int) {
         let move = RoomMove(code: room.code, game: room.gameNumber, index: room.index, choice: choice)
         guard pending == nil, let current = self.room, move.stillOpen(in: current), clock?.isOpen() == true else { return }
+        pending = move
+        updateDelivery()
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
         personalFeedback.prepare()
-        pending = move
     }
 
     private func retry() {
         guard needsRetry, let pick, clock?.isOpen() == true else { return }
         needsRetry = false
         pending = RoomMove(code: pick.code, game: pick.game, index: pick.index, choice: pick.choice)
+        updateDelivery()
     }
 
     private func advance(_ room: Room) {
         let move = RoomMove(code: room.code, game: room.gameNumber, index: room.index)
         guard let current = self.room, canAdvance(current), move.stillOpen(in: current) else { return }
         pending = move
+        updateDelivery()
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
+    }
+
+    // Reconcile first. The server may already have accepted an interrupted move.
+    private func receiveSnapshot(_ update: Room, socket: Bool) {
+        apply(update)
+        recovery.received(socket: socket)
+        updateDelivery()
+    }
+
+    private func updateDelivery() {
+        guard let move = deliverable else { return }
+        recovery.deliver(move, send: send)
     }
 
     private func awaiting(_ move: RoomMove) -> Bool {

@@ -41,10 +41,33 @@ struct RoomRecovery {
     enum Route: Equatable { case wait, socket, http, expired }
     private(set) var ready = false
     private var lastFrame: ContinuousClock.Instant?
+    private var delivery: (move: RoomMove, task: Task<Void, Never>)?
 
     mutating func suspend() {
+        cancelDelivery()
         ready = false
         lastFrame = nil
+    }
+
+    mutating func cancelDelivery() {
+        delivery?.task.cancel()
+        delivery = nil
+    }
+
+    // Both taps and fresh snapshots may request the same move. Only a suspension
+    // or a new command should replace its in-flight socket/HTTP attempt.
+    @MainActor
+    @discardableResult
+    mutating func deliver(_ move: RoomMove, send: @escaping @MainActor (RoomMove) async -> Void) -> Task<Void, Never>? {
+        guard ready else { return nil }
+        if let delivery, delivery.move == move { return delivery.task }
+        cancelDelivery()
+        let task = Task(priority: .userInitiated) {
+            guard !Task.isCancelled else { return }
+            await send(move)
+        }
+        delivery = (move, task)
+        return task
     }
 
     mutating func received(socket: Bool, now: ContinuousClock.Instant = .now) {

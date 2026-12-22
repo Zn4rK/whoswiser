@@ -7,26 +7,32 @@ struct MirroredBackdrop: View {
     @Environment(\.scenePhase) private var phase
 
     var body: some View {
-        LinearGradient(colors: [Color(rgb: 0xEEE1FA), Color(rgb: 0xFAF7FC), Color(rgb: 0xF8E8EB)],
-                       startPoint: .topLeading, endPoint: .bottomTrailing).overlay {
+        LinearGradient.gameBackground.overlay {
             if !reduced && phase == .active {
                 TimelineView(.animation(minimumInterval: 1.0 / 24)) { frame in
                     let seconds = frame.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 16)
                     let t = CGFloat(seconds) * .pi / 8
                     Canvas { context, size in
                         let bounds = Path(CGRect(origin: .zero, size: size))
-                        let radius = max(size.width, size.height) * 0.50
-                        func glow(_ rgb: Int, _ x: CGFloat, _ y: CGFloat) {
-                            let color = Color(rgb: rgb)
+                        // Keep the 16 s loop in sync with make-tv-background.mjs and mirrorLight.
+                        let radius = min(size.width, size.height) * 0.72
+                        func glow(_ rgb: Int, _ alpha: Double, _ x: CGFloat, _ y: CGFloat) {
+                            let color = Color(rgb: rgb).opacity(alpha)
                             let center = CGPoint(x: x * size.width, y: y * size.height)
                             context.fill(bounds, with: .radialGradient(
-                                Gradient(colors: [color.opacity(0.90), color.opacity(0)]),
+                                Gradient(stops: [
+                                    .init(color: color, location: 0),
+                                    .init(color: color.opacity(0.73), location: 0.35),
+                                    .init(color: color.opacity(0.22), location: 0.70),
+                                    .init(color: color.opacity(0), location: 1)
+                                ]),
                                 center: center, startRadius: 0, endRadius: radius))
                         }
-                        glow(0xFFFDF7, 0.50 - 0.42 * cos(t), 0.02)
-                        glow(0xC5A2E7, 0.05 + 0.08 * sin(t), 0.46 - 0.43 * cos(t))
-                        glow(0xF8C7D0, 0.95 - 0.08 * sin(t), 0.46 + 0.43 * cos(t))
-                        glow(0xAEC5FA, 0.50 + 0.45 * cos(t), 0.98 + 0.05 * sin(t))
+                        let x = cos(t), y = sin(t)
+                        glow(0xFFCA84, 0.62, 0.04 + 0.06 * x, 0.40 + 0.38 * y)
+                        glow(0xD8B5F0, 0.55, 0.96 - 0.06 * y, 0.58 + 0.38 * x)
+                        glow(0xFFFDF6, 0.84, 0.50 - 0.48 * x, 0.01)
+                        glow(0xFFF7DA, 0.76, 0.50 + 0.48 * y, 0.99)
                     }
                 }
             }
@@ -268,6 +274,8 @@ struct SofaScreen: View {
                     // Shared screen. Never echo the host's private choice or result.
                     Text(room.choice != nil ? String(localized: "Svar låst") : sending ? String(localized: "Svar valt") : expired ? String(localized: "Tiden är ute") : String(localized: "Välj ett svar"))
                         .font(.gameLabel(16 * scale)).accessibilityIdentifier("shared-answer-status")
+                        .foregroundStyle(sending || room.choice != nil ? Color.accentPlum : .ink)
+                        .pop(on: sending || room.choice != nil)
                         .opacity(started ? 1 : 0)
                 }
             }.lineLimit(1).minimumScaleFactor(0.72).frame(height: max(Layout.target, 44 * scale))

@@ -334,22 +334,39 @@ extension Mark {
     }
 }
 
+extension EnvironmentValues {
+    @Entry var answerPressed = false
+}
+
+private struct AnswerBackground: View {
+    let shape: RoundedRectangle
+    let mark: Mark?
+    @Environment(\.answerPressed) private var pressed
+
+    var body: some View {
+        if pressed || mark != nil {
+            let highlight = LinearGradient(colors: [Color(rgb: 0xFAF5FF), Color(rgb: 0xEBD9FC)],
+                                           startPoint: .leading, endPoint: .trailing)
+            shape.fill(mark?.gradient ?? highlight)
+                .overlay(shape.strokeBorder(mark?.edge ?? Color(rgb: 0xB788D8), lineWidth: 1))
+                .background(shape.fill(mark?.lip ?? Color(rgb: 0xA06AC9)).offset(y: 2))
+        } else {
+            shape.fill(.white)
+                .overlay(shape.strokeBorder(Color.outline, lineWidth: 1))
+                .background(shape.fill(Color.lip).offset(y: 1))
+        }
+    }
+}
+
 extension View {
-    func answerPanel(_ mark: Mark?, pending: Bool = false, radius: CGFloat = Layout.buttonRadius) -> some View {
+    func answerPanel(_ mark: Mark?, radius: CGFloat = Layout.buttonRadius) -> some View {
         let shape = RoundedRectangle(cornerRadius: radius, style: .continuous)
         return foregroundStyle(Color.ink)
-            .background {
-                if let mark {
-                    shape.fill(mark.gradient)
-                        .overlay(shape.strokeBorder(mark.edge, lineWidth: 1))
-                        .background(shape.fill(mark.lip).offset(y: 2))
-                } else {
-                    shape.fill(pending ? Color.butter : .white)
-                        .overlay(shape.strokeBorder(pending ? Color.sun : .outline, lineWidth: 1))
-                        .background(shape.fill(Color.lip).offset(y: 1))
-                }
-            }
+            .background(AnswerBackground(shape: shape, mark: mark))
             .contentShape(shape)
+            // The question expands to reveal its explanation, but the verdict
+            // must change color on the first frame, at the original tap position.
+            .transaction { $0.animation = nil }
     }
 }
 
@@ -357,7 +374,7 @@ extension View {
 struct AnswerKey: View {
     let index: Int
     var mark: Mark? = nil
-    var pending = false
+    @Environment(\.answerPressed) private var pressed
     var size: CGFloat = 34
     var celebrate = false
     @Environment(\.accessibilityReduceMotion) private var reduced
@@ -368,12 +385,9 @@ struct AnswerKey: View {
                 Circle().fill(mark.symbol)
                 Image(systemName: mark == .right ? "checkmark" : "xmark")
                     .font(.system(size: size * 0.48, weight: .bold)).foregroundStyle(.white)
-            } else if pending {
-                Circle().fill(Color.white)
-                Circle().fill(Color.muted).frame(width: size * 0.32, height: size * 0.32)
             } else {
-                Circle().fill(Color.mist)
-                Text(["A", "B", "C", "D"][index]).foregroundStyle(Color.ink)
+                Circle().fill(pressed ? Color.accentPlum : .mist)
+                Text(["A", "B", "C", "D"][index]).foregroundStyle(pressed ? Color.white : .ink)
             }
         }
         .font(.gameLabel(size * 0.5)).frame(width: size, height: size)

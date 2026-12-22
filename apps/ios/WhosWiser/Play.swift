@@ -75,12 +75,12 @@ struct PlayView: View {
     @State private var result: Verdict?
     @State private var receipt: AnswerRuns.Receipt?
     @State private var choice: Int?
-    @State private var submission: UUID?
+    @State private var submission: Task<Void, Never>?
     @State private var impact = UIImpactFeedbackGenerator(style: .light)
     @State private var speaker = TelevisionSpeaker(personal: true)
     @AppStorage("gameplaySound") private var gameSound = true
     @State private var feedback = UINotificationFeedbackGenerator()
-    private var locked: Bool { submission != nil }
+    private var locked: Bool { submission != nil || result != nil }
     @State private var failed = false
     @State private var failedAnswer = false
     @State private var reportSheet = false
@@ -159,14 +159,14 @@ struct PlayView: View {
                                 if failedAnswer {
                                     Button {
                                         guard failedAnswer else { return }
-                                        failedAnswer = false
-                                        submission = UUID()
+                                        submit(question)
                                     } label: {
                                         ActionLabel(String(localized: "Skicka svaret igen"), "arrow.clockwise")
                                     }
                                 }
                                 if let result { details(result) }
                             }
+                            .animation(reduced || result == nil ? nil : .easeOut(duration: 0.17), value: result != nil)
                             .frame(width: width)
                             .padding(.horizontal, Space.page).padding(.top, Space.item).padding(.bottom, Space.bottom)
                         }
@@ -198,9 +198,9 @@ struct PlayView: View {
         .buttonStyle(Press())
         .pointFlight(receipt)
         .task(id: revealNumber) { await reveal() }
-        .task(id: submission) {
-            guard let submission, let question, result == nil, !failedAnswer else { return }
-            await send(question, attempt: submission)
+        .onDisappear {
+            submission?.cancel()
+            submission = nil
         }
         .confirmationDialog("Tiden fortsätter om du lämnar frågan.", isPresented: $showExit, titleVisibility: .visible) {
             Button("Lämna frågan", role: .destructive) { dismiss() }
@@ -243,12 +243,12 @@ struct PlayView: View {
         return Button {
             guard started, !locked, question?.index == q.index, question?.round == q.round else { return }
             choice = ContinuousClock.now < deadline ? i : nil
-            submission = UUID()
+            submit(q)
             impact.impactOccurred()
             feedback.prepare()
         } label: {
             HStack(spacing: Space.item) {
-                AnswerKey(index: i, mark: mark, pending: pending, size: compact ? 32 : 36,
+                AnswerKey(index: i, mark: mark, size: compact ? 32 : 36,
                           celebrate: picked && right)
                     .pointSource(picked && right)
                 Text(q.options[i]).font(.answerText(compact ? 17 : 18)).lineSpacing(1).multilineTextAlignment(.leading)
@@ -258,14 +258,13 @@ struct PlayView: View {
                 }
             }.padding(.horizontal, Space.row).padding(.vertical, compact ? Space.compact : Space.item)
                 .frame(minHeight: compact ? 52 : 64)
-                .answerPanel(mark, pending: pending)
+                .answerPanel(mark)
         }
-        .buttonStyle(AnswerPress())
+        .buttonStyle(AnswerPress(pending: pending))
         .disabled(!started || locked).accessibilityIdentifier("option-\(i)")
         .accessibilityLabel(q.options[i])
         .accessibilityValue([verdict, other].filter { !$0.isEmpty }.joined(separator: ". "))
         .opacity(result == nil || picked || right || opponentPicked ? 1 : 0.7)
-        .animation(reduced ? nil : .easeOut(duration: 0.1), value: result != nil)
     }
 
     private func nextButton(_ result: Verdict) -> some View {
@@ -320,6 +319,7 @@ struct PlayView: View {
             result = nil
             receipt = nil
             choice = nil
+            submission?.cancel()
             submission = nil
             failedAnswer = false
             reported = false
@@ -331,7 +331,7 @@ struct PlayView: View {
             started = true
             try await Task.sleep(until: deadline, clock: .continuous)
             try Task.checkCancellation()
-            if !locked { submission = UUID() }
+            if !locked { submit(opened.value) }
         } catch {
             guard !Task.isCancelled else { return }
             openingNext = false
@@ -342,23 +342,35 @@ struct PlayView: View {
         }
     }
 
-    private func send(_ q: Question, attempt: UUID) async {
+    // Lock the slot and start the request on the tap, before the next view update.
+    // Keep the handle after completion so neither a second tap nor the timer can resubmit.
+    private func submit(_ q: Question) {
+        guard result == nil, !locked || failedAnswer else { return }
+        failedAnswer = false
+        submission?.cancel()
+        submission = Task(priority: .userInitiated) { [choice] in
+            await send(q, choice: choice)
+        }
+    }
+
+    private func send(_ q: Question, choice: Int?) async {
         do {
+            try Task.checkCancellation()
             try await game.api.answer(path, round: q.round, index: q.index, choice: choice) { verdict in
-                guard !Task.isCancelled, submission == attempt else { return }
-                if result == nil {
-                    receipt = game.answerRuns.record(path, round: q.round, index: q.index, correct: verdict.correct)
-                    feedback.notificationOccurred(verdict.correct ? .success : verdict.timedOut ? .warning : .error)
-                    if gameSound && !verdict.timedOut {
-                        let notes: [Double] = !verdict.correct ? [64, 59]
-                            : (receipt?.count ?? 0) >= 3 ? [74, 78, 81, 86] : [74, 81]
-                        Task { await speaker.play(notes, duration: 0.25, step: 0.07, volume: 0.095) }
-                    }
-                }
+                guard !Task.isCancelled else { return }
+                let first = result == nil
                 result = verdict
+                guard first else { return } // A later stats update must not replay effects.
+                receipt = game.answerRuns.record(path, round: q.round, index: q.index, correct: verdict.correct)
+                feedback.notificationOccurred(verdict.correct ? .success : verdict.timedOut ? .warning : .error)
+                if gameSound && !verdict.timedOut {
+                    let notes: [Double] = !verdict.correct ? [64, 59]
+                        : (receipt?.count ?? 0) >= 3 ? [74, 78, 81, 86] : [74, 81]
+                    Task { await speaker.play(notes, duration: 0.25, step: 0.07, volume: 0.095) }
+                }
             }
         } catch {
-            guard !Task.isCancelled, submission == attempt, result == nil else { return }
+            guard !Task.isCancelled, result == nil else { return }
             failedAnswer = true
             game.handle(error)
         }
@@ -654,16 +666,16 @@ struct FactPanel: View {
 
 struct AnswerPress: ButtonStyle {
     var shared = false
+    var pending = false
     @Environment(\.accessibilityReduceMotion) private var reduced
 
     func makeBody(configuration: Configuration) -> some View {
-        configuration.label.overlay {
-            if configuration.isPressed && !shared {
-                RoundedRectangle(cornerRadius: Layout.buttonRadius).strokeBorder(Color.sun, lineWidth: 2)
+        let down = !shared && (configuration.isPressed || pending)
+        return configuration.label
+            .environment(\.answerPressed, down)
+            .animation(reduced || down || shared ? nil : .snappy(duration: 0.18)) { view in
+                view.scaleEffect(down && !reduced ? 0.974 : 1)
             }
-        }
-        .scaleEffect(configuration.isPressed && !shared && !reduced ? 0.988 : 1)
-        .animation(reduced || configuration.isPressed || shared ? nil : .easeOut(duration: 0.12), value: configuration.isPressed)
     }
 }
 
