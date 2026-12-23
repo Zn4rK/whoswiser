@@ -123,6 +123,35 @@ class AccountTest : SwedishTextTest() {
         assertEquals(Screen.Account(AfterLogin.JoinDuel), unknown.nextScreen("ABC23", AfterLogin.Home))
     }
 
+    @Test fun bothKindsOfDuelLinkRequireAnAccountAndSurviveTheSignInRoundTrip() {
+        val guest = User("id", "Maj")
+        val links = listOf(
+            inviteCodeFrom("https", "whoswiser.com", listOf("join", "abc23")),
+            inviteCodeFrom("whoswiser", "join", listOf("ABC23")),
+        )
+        for (invite in links) {
+            val gate = Screen.Account(AfterLogin.JoinDuel)
+            assertEquals(gate, guest.nextScreen(requireNotNull(invite), AfterLogin.Home))
+            for (provider in listOf("apple", "google")) {
+                val request = login.copy(invite = invite, provider = provider, destination = gate.destination)
+                val restored = wire.decodeFromString<PendingLogin>(wire.encodeToString(request))
+                assertEquals("ABC23", restored.invite)
+                assertEquals(Screen.Join, guest.copy(provider = provider).nextScreen(restored.invite, restored.destination))
+                assertEquals(gate, guest.nextScreen(restored.invite, restored.destination))
+            }
+        }
+    }
+
+    @Test fun roomLinksAndSixCharacterCodesAreNeverTruncatedToADuel() {
+        for (text in listOf(" abc23 ", "whoswiser://join/abc23", "$origin/join/ABC23")) {
+            assertEquals("ABC23", duelCodeInput(text, origin))
+        }
+        for (text in listOf("ABC234", guestLink(origin, "ABC234"), "whoswiser://play/ABC234",
+            "https://other.example/join/ABC23", "$origin/join/ABC234", "ABC10")) {
+            assertFalse(invitationCode.matches(duelCodeInput(text, origin)))
+        }
+    }
+
     @Test fun switchingToExistingAccountPreservesGuestAndLinkingReplacesIt() {
         val record = Credentials(token = "guest", pending = login)
         val switched = record.replace("account", saveGuest = true, room = "ABC234")

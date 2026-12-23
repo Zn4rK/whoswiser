@@ -43,7 +43,7 @@
     <string name="account_for_friends">Vänner kräver konto</string>
     <string name="account_for_duels">Dueller kräver konto</string>
     <string name="friends_login_prompt">Logga in för att lägga till vänner, chatta och utmana varandra.</string>
-    <string name="duels_login_prompt">Logga in för att utmana vänner och fortsätta spela på en annan enhet.</string>
+    <string name="duels_login_prompt">Båda spelarna behöver ett konto. Logga in med Apple eller Google för att fortsätta.</string>
     <string name="invite_code">Din duellkod är %1$s</string>
     <string name="play_as_guest_hint">Du kan spela Mot alla och Soffquiz som gäst.</string>
     <string name="account_exists">Du har redan ett konto</string>
@@ -122,8 +122,9 @@
     <string name="copied">Kopierad</string>
     <string name="copy_code">Kopiera kod %1$s</string>
     <string name="share_invite">Dela inbjudan</string>
-    <string name="invite_text">Spela med mig i %1$s Använd duellkod %2$s\n%3$s</string>
-    <string name="play_now">Du kan börja spela direkt.</string>
+    <string name="invite_text">Jag utmanar dig i %1$s\nÖppna länken på mobilen och ladda ner appen om du saknar den. Logga in med Apple eller Google och ange duellkoden %2$s.\n%3$s</string>
+    <string name="duel_waiting_hint">Första ronden öppnas när din vän har loggat in och tackat ja.</string>
+    <string name="duel_code_hint">Duellkoden har fem tecken. Använd Soffquiz för en rumskod med sex tecken.</string>
     <string name="emulator_link">Länken fungerar i emulatorn. Byt server i Profil för att spela över wifi.</string>
     <string name="correct">Rätt</string>
     <string name="incorrect">Fel</string>

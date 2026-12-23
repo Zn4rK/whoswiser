@@ -240,7 +240,14 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (!code.matches(invitationCode)) return
         sofaPrompt = null
         inviteCode = code
-        if (!busy && name.isNotEmpty()) join()
+        if (!busy && name.isNotEmpty()) {
+            join()
+            if (screen == Screen.Join) lookup(code)
+        }
+    }
+
+    fun dismissInvite() {
+        if (!busy && screen == Screen.Welcome) inviteCode = ""
     }
 
     internal fun resumeSession(result: BrowserResult? = null) = perform {
@@ -304,7 +311,10 @@ class Game(app: Application) : AndroidViewModel(app) {
         show(user.nextScreen(inviteCode, destination))
         if (guest) {
             duels = emptyList()
-        } else if (destination == AfterLogin.CreateDuel && inviteCode.isEmpty()) {
+        } else if (inviteCode.isNotEmpty()) {
+            // Show who sent the link after sign-in. Joining still requires an explicit acceptance.
+            previewInvite(inviteCode)
+        } else if (destination == AfterLogin.CreateDuel) {
             show(Screen.Match(api.call("duels", emptyBody)))
         }
     }
@@ -568,14 +578,16 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun join() { if (!busy && canDuel(AfterLogin.JoinDuel)) show(Screen.Join) }
-    fun lookup(code: String) = perform {
-        if (!canDuel(AfterLogin.JoinDuel)) return@perform
+    fun lookup(code: String) = perform { previewInvite(code) }
+    private suspend fun previewInvite(code: String) {
+        if (!canDuel(AfterLogin.JoinDuel) || !invitationCode.matches(code)) return
         val invite = api.call<Invite>("invites/${Uri.encode(code)}")
         if (invite.yours) show(Screen.Match(api.call("duels/${invite.duelId}")))
         else show(Screen.Challenge(invite, screen as? Screen.Chat))
     }
     fun accept(code: String) = perform {
-        if (canDuel(AfterLogin.JoinDuel)) show(Screen.Match(api.call("invites/$code/join", emptyBody)))
+        if (!canDuel(AfterLogin.JoinDuel) || (screen as? Screen.Challenge)?.invite?.code != code) return@perform
+        show(Screen.Match(api.call("invites/$code/join", emptyBody)))
     }
     fun create() = perform(HomeAction.Duel) {
         if (canDuel(AfterLogin.CreateDuel)) show(Screen.Match(api.call("duels", emptyBody)))
@@ -711,7 +723,13 @@ class Game(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun reveal(route: String, opponent: String? = null) = perform { openQuestion(route, opponent) }
+    fun reveal(route: String, opponent: String? = null) = perform {
+        if (route.startsWith("duels/")) {
+            val current = (screen as? Screen.Match)?.duel ?: return@perform
+            if (route != "duels/${current.id}" || current.action != "play") return@perform
+        }
+        openQuestion(route, opponent)
+    }
 
     private suspend fun openQuestion(
         route: String, opponent: String?, first: Question? = null, fromHome: Boolean = false,

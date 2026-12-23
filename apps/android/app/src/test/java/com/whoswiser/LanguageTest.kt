@@ -29,6 +29,19 @@ abstract class SwedishTextTest {
 }
 
 class LanguageTest : SwedishTextTest() {
+    @Test fun sharedDuelInviteIncludesInstallAndAccountStepsAndCanBePastedBack() {
+        val origin = "https://whoswiser.com"
+        val link = duelLink(origin, "ABC23")
+        for ((language, install) in listOf(sv to "ladda ner", en to "download")) {
+            val invite = GameText(language::getValue)(R.string.invite_text, "Who’s Wiser?", "ABC23", link)
+            assertTrue(invite.contains(install))
+            assertTrue(invite.contains("Apple") && invite.contains("Google"))
+            assertTrue(invite.substringBeforeLast('\n').contains("ABC23"))
+            assertEquals(link, invite.substringAfterLast('\n'))
+            assertEquals("ABC23", duelCodeInput(invite, origin))
+        }
+    }
+
     @Test fun catalogsHaveTheSameKeysAndArguments() {
         assertEquals(sv.keys, en.keys)
         val placeholder = Regex("%[1-9]\\$" + "s")

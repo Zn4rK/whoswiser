@@ -43,7 +43,7 @@
     <string name="account_for_friends">Sign in for Friends</string>
     <string name="account_for_duels">Sign in to play duels</string>
     <string name="friends_login_prompt">Sign in to add friends, chat and challenge each other.</string>
-    <string name="duels_login_prompt">Sign in to challenge friends and continue playing on another device.</string>
+    <string name="duels_login_prompt">Both players need an account. Sign in with Apple or Google to continue.</string>
     <string name="invite_code">Your duel code is %1$s</string>
     <string name="play_as_guest_hint">Guests can join Play Everyone and Couch Quiz.</string>
     <string name="account_exists">You already have an account</string>
@@ -122,8 +122,9 @@
     <string name="copied">Copied</string>
     <string name="copy_code">Copy code %1$s</string>
     <string name="share_invite">Share invitation</string>
-    <string name="invite_text">Join me in %1$s Use duel code %2$s\n%3$s</string>
-    <string name="play_now">You can start playing now.</string>
+    <string name="invite_text">I challenge you to a duel in %1$s\nOpen the link on your phone and download the app if you need it. Sign in with Apple or Google and enter duel code %2$s.\n%3$s</string>
+    <string name="duel_waiting_hint">The first round opens when your friend signs in and accepts.</string>
+    <string name="duel_code_hint">Duel codes have five characters. For a six-character room code, choose Couch Quiz.</string>
     <string name="emulator_link">The link works in the emulator. Change servers in Profile to play over Wi-Fi.</string>
     <string name="correct">Correct</string>
     <string name="incorrect">Incorrect</string>

@@ -1,5 +1,5 @@
 # Who’s Wiser? för Android
-I Android-bygge 44 kan du både leda och delta i ett soffquiz direkt i appen.
+Från Android-bygge 44 kan du både leda och delta i ett soffquiz direkt i appen.
 Öppna **Soffquiz** och välj **Skapa rum** på den ena telefonen. På den andra väljer du
 **Gå med i rum** och anger de sex tecknen som värden visar. Ni kan båda spela med gästprofiler.
 Länken `whoswiser://home` öppnar appen.
@@ -142,7 +142,8 @@ De 24 ämnena, **Blandat** och reservsymbolen har var sin transparent PNG på 19
 
 ## Spela
 
-* **Ny duell** skapar en duell. Dela länken eller ange koden under **Duellkod**. Appen delar exempelvis `https://whoswiser.com/join/ABCDE`. Både den adressen och djuplänken `whoswiser://join/ABCDE` fyller i koden när de öppnas i appen. Android verifierar webbdomänens koppling till den signerade appen med `/.well-known/assetlinks.json`. Utan verifiering öppnas delade webblänkar normalt i webbläsaren. Spelarna väljer kategori varannan rond. Efter sex ronder kan de begära revansch.
+* **Ny duell** skapar en inbjudan. Välj **Dela inbjudan** för att skicka koden, länken och instruktioner för att ladda ner appen och logga in. Båda behöver ett konto. När din vän har tackat ja öppnas första ronden och du kan välja kategori. Spelarna väljer kategori varannan rond. Efter sex ronder kan de begära revansch.
+* **Duellkod** tar emot en kod med fem tecken eller en inbjudningslänk. Länkarna `https://whoswiser.com/join/ABCDE` och `whoswiser://join/ABCDE` fyller i koden i appen. Den följer med genom inloggningen med Apple eller Google. Android verifierar domänens koppling till den signerade appen med `/.well-known/assetlinks.json`. Utan verifiering öppnas webblänken normalt i webbläsaren.
 * **Mot alla** ger en omgång med tio frågor. Välj samma kategori igen för att fortsätta en pausad omgång. Efter varje svar går det att läsa källan och rapportera frågan.
 * **Soffquiz → Skapa rum** låter dig leda och spela samtidigt. Nya rum har **Jag spelar också** aktiverat med ditt profilnamn. Slå av reglaget i lobbyn om du bara vill leda spelet. Tryck på **Visa på tv** för helskärm med skärmspegling eller **Välj tv** om Google Cast är konfigurerat. På en separat skärm går det också att visa `https://whoswiser.com/tv/ABC234`. Tryck på start när alla är med. Välj **Fortsätt som värd** för att återvända till ditt rum.
 * **Soffquiz → Gå med i rum** öppnar ett formulär med ditt namn ifyllt. Skriv rumskoden eller klistra in en länk som `https://whoswiser.com/play/ABC234`. Du kan byta namn för just den här omgången innan du trycker på **Gå med**. Djuplänken `whoswiser://play/ABC234` fyller i rumskoden. Om du redan spelar väljer du själv om du vill öppna inbjudan. Den som vill spela på webben kan skanna värdens QR-kod med mobilkameran.

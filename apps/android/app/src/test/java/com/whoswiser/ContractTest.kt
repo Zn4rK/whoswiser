@@ -119,11 +119,34 @@ class ContractTest : SwedishTextTest() {
         assertNull(legacyPlan.question)
         assertEquals(1650L, plan.question?.startTime(1000L))
         val duel = wire.decodeFromString<Duel>("""
-            {"id":"d","code":"ABC23","status":"playing","players":[],"you":0,"action":"play",
+            {"id":"d","code":"ABC23","status":"active","players":[{"id":"a","name":"A"},{"id":"b","name":"B"}],"you":0,"action":"play",
              "round":0,"totalRounds":6,"rounds":[],"scores":[0,0],"winner":null,"forfeited":false,
              "categoryChoices":[],"deadline":null,"rematchId":null,"question":$q}
         """.trimIndent())
         assertEquals(plan.question, duel.question)
+        assertEquals("play", duel.action)
+    }
+
+    @Test fun anOpenInvitationNeverOffersATurnEvenWithAnOlderServerReply() {
+        val invite = wire.decodeFromString<Duel>("""
+            {"id":"d","code":"ABC23","status":"open","players":[{"id":"a","name":"A"}],
+             "you":0,"action":"wait","round":0,"totalRounds":6,"rounds":[],
+             "scores":[0,0],"winner":null,"forfeited":false,"categoryChoices":[],"deadline":null,"rematchId":null}
+        """.trimIndent())
+        assertTrue(invite.waitingForOpponent)
+        assertNull(invite.deadline)
+        assertTrue(invite.categoryChoices.isEmpty())
+        for (action in listOf("wait", "pick", "play")) {
+            val older = invite.copy(serverAction = action, deadline = 100L, categoryChoices = listOf("Film"))
+            assertEquals("wait", older.action)
+            assertEquals("wait", older.copy(status = "active").action)
+            val joined = older.copy(status = "active", players = invite.players + User("b", "B"))
+            assertFalse(joined.waitingForOpponent)
+            assertEquals(action, joined.action)
+        }
+        val expired = invite.copy(status = "finished", serverAction = "done", forfeited = true)
+        assertFalse(expired.waitingForOpponent)
+        assertEquals("done", expired.action)
     }
 
     @Test fun roomCodeAndCurrentQuestionDecode() {

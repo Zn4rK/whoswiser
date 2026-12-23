@@ -37,8 +37,9 @@ import androidx.compose.ui.unit.dp
 
 @Composable
 fun Welcome(game: Game) {
-    var guest by rememberSaveable(game.origin) { mutableStateOf(false) }
-    var demo by remember { mutableStateOf(false) }
+    val invited = game.inviteCode.isNotEmpty()
+    var guest by rememberSaveable(game.origin, invited) { mutableStateOf(false) }
+    var demo by remember(invited) { mutableStateOf(false) }
     val showSignIn = game.sessionReady && !game.hasSession && !game.awaitingName && !game.retryLogin
     LaunchedEffect(game.origin, showSignIn) {
         if (showSignIn) game.loadProviders()
@@ -50,7 +51,9 @@ fun Welcome(game: Game) {
         demo = false
         if (game.awaitingName) game.cancelLogin()
     }
-    BackHandler(enabled = naming || demo) { if (!game.busy) back() }
+    BackHandler(enabled = naming || demo || (invited && showSignIn)) {
+        if (naming || demo) { if (!game.busy) back() } else game.dismissInvite()
+    }
     Wordmark(Modifier.fillMaxWidth().padding(top = Space.tight).arrive(), large = true)
     Owl(if (compactWidth() || naming || demo) 140.dp else 196.dp, Modifier.background(
         androidx.compose.ui.graphics.Brush.radialGradient(listOf(Apricot, Apricot.copy(alpha = 0f))),
@@ -72,8 +75,15 @@ fun Welcome(game: Game) {
                     PlayerName(game, account = game.awaitingName)
                     TextButton(onClick = back, enabled = !game.busy) { Text(txt(R.string.back)) }
                 }
+                invited -> {
+                    Title(txt(R.string.challenged), 26, centered = true)
+                    Title(txt(R.string.invite_code, game.inviteCode), 17, Accent, style = QuizType.label)
+                    Copy(txt(R.string.duels_login_prompt), centered = true)
+                    ProviderOptions(game)
+                    TextButton(onClick = game::dismissInvite, enabled = !game.busy) { Text(txt(R.string.cancel)) }
+                }
                 else -> {
-                    Title(if (game.inviteCode.isNotEmpty()) txt(R.string.challenged) else txt(R.string.play_together), 26, centered = true)
+                    Title(txt(R.string.play_together), 26, centered = true)
                     if (game.checkingProviders && game.providers == null) {
                         ProviderOptions(game)
                         CTA(txt(R.string.guest_play), enabled = !game.busy) { guest = true }
@@ -477,19 +487,21 @@ private fun ActiveDuels(game: Game, priority: Duel?) {
 @Composable
 fun Join(game: Game) {
     var code by rememberSaveable(game.inviteCode) { mutableStateOf(game.inviteCode) }
+    val valid = invitationCode.matches(code)
+    val invalid = code.length >= 5 && !valid
     Header(txt(R.string.join), game::back)
     FeatureRow(Mint, { GameArt(R.drawable.code, it) }) {
         Title(txt(R.string.got_code), 25)
         Copy(txt(R.string.code_help_duel), Ink)
     }
-    OutlinedTextField(code, {
-        code = it.substringAfterLast('/').trim().uppercase().filter { c -> c.isLetterOrDigit() }.take(5)
-    }, Modifier.fillMaxWidth(), shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true,
+    OutlinedTextField(code, { code = duelCodeInput(it, game.origin) },
+        Modifier.fillMaxWidth(), shape = RoundedCornerShape(ShapeSize.field.dp), singleLine = true, isError = invalid,
         label = { Text(txt(R.string.duel_code)) },
         colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
         keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Characters, imeAction = ImeAction.Done),
-        keyboardActions = KeyboardActions { if (code.length == 5) game.lookup(code) })
-    CTA(if (game.busy) txt(R.string.searching) else txt(R.string.find_duel), enabled = code.length == 5 && !game.busy) { game.lookup(code) }
+        keyboardActions = KeyboardActions { if (valid) game.lookup(code) })
+    if (invalid) Copy(txt(R.string.duel_code_hint), ErrorText, size = 15)
+    CTA(if (game.busy) txt(R.string.searching) else txt(R.string.find_duel), enabled = valid && !game.busy) { game.lookup(code) }
 }
 
 @Composable

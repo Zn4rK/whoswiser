@@ -44,7 +44,16 @@ private fun RowScope.Seat(name: String?, caption: String, color: Color, avatar: 
 @Composable
 fun Match(game: Game, duel: Duel) {
     Header(txt(R.string.duel), game::home) {
-        Tag(txt(R.string.round_of, duel.round + 1, duel.totalRounds))
+        if (!duel.waitingForOpponent) Tag(txt(R.string.round_of, duel.round + 1, duel.totalRounds))
+    }
+    if (duel.waitingForOpponent) {
+        FeatureRow(Mint, { GameArt(R.drawable.duel, it) }) {
+            Title(txt(R.string.wait_friend), 25)
+            Copy(txt(R.string.duel_waiting_hint), Ink)
+        }
+        DuelInvitation(duel, game.origin)
+        Copy(txt(R.string.auto_refresh), centered = true)
+        return
     }
     Column(Modifier.fillMaxWidth().featurePanel(Mint).padding(Space.group),
         verticalArrangement = Arrangement.spacedBy(Space.item)) {
@@ -67,7 +76,6 @@ fun Match(game: Game, duel: Duel) {
             Copy(txt(R.string.play_by, time), Ink, size = 14, centered = true, modifier = Modifier.fillMaxWidth())
         }
     }
-    if (duel.status == "open") DuelInvitation(duel, game.origin)
     when (duel.action) {
         "pick" -> {
             Title(txt(R.string.choose_category, duel.round + 1), 21, modifier = Modifier.fillMaxWidth())
@@ -153,7 +161,6 @@ private fun DuelInvitation(duel: Duel, origin: String) {
         else CTA(txt(R.string.share_invite)) {
             context.share(txt(R.string.invite_text, context.getString(R.string.app_name), duel.code, duelLink(origin, duel.code)))
         }
-        if (duel.action in listOf("pick", "play")) Copy(txt(R.string.play_now), size = 15)
     }
     if (BuildConfig.DEBUG && origin.startsWith("http://10.0.2.2")) Copy(txt(R.string.emulator_link), size = 13)
 }

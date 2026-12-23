@@ -1,5 +1,6 @@
 package com.whoswiser
 
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.JsonPrimitive
 
@@ -9,12 +10,15 @@ import kotlinx.serialization.json.JsonPrimitive
 @Serializable data class Invite(val code: String, val duelId: String, val hostName: String, val joinable: Boolean, val yours: Boolean)
 @Serializable data class Duel(
     val id: String, val code: String, val status: String, val players: List<User>, val you: Int,
-    val action: String, val round: Int, val totalRounds: Int, val rounds: List<Round>,
+    @SerialName("action") private val serverAction: String, val round: Int, val totalRounds: Int, val rounds: List<Round>,
     val scores: List<Int>, val winner: JsonPrimitive?, val forfeited: Boolean,
     val categoryChoices: List<String>, val deadline: Long?, val rematchId: String?,
     val question: Question? = null,
 ) {
     val other get() = players.getOrNull(1 - you)?.name
+    // Older servers advertised a turn while an invitation was still open.
+    val waitingForOpponent get() = status == "open" || (status != "finished" && other == null)
+    val action get() = if (waitingForOpponent) "wait" else serverAction
     val score get() = "${scores[you]} – ${scores[1 - you]}"
     val verdict get() = when (winner?.content) {
         "draw" -> txt(R.string.draw)
