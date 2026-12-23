@@ -8,6 +8,53 @@ final class OAuthTests: XCTestCase {
         OAuthStart(url: origin.appending(path: "api/auth/authorize"), state: state)
     }
 
+    func testSharedDuelInstructionsIncludeLinkCodeAndSignInInBothLanguages() {
+        let api = API(token: ReviewAccount.prefix + state)
+        for language in [AppLanguage.sv, .en] {
+            let message = api.duelInvitation("ABC23", language: language)
+            XCTAssertTrue(message.contains(language == .sv ? "ladda ner appen" : "download the app"))
+            XCTAssertTrue(message.contains(language == .sv ? "Apple eller Google" : "Apple or Google"))
+            XCTAssertTrue(message.contains(language == .sv ? "duellkoden ABC23" : "duel code ABC23"))
+            XCTAssertTrue(message.hasSuffix("\n" + api.invite("ABC23").absoluteString))
+            XCTAssertEqual(Invite.parse(message, origin: api.origin), "ABC23")
+            XCTAssertNil(Invite.parse(message, origin: origin))
+            XCTAssertFalse(message.contains(state))
+        }
+    }
+
+    func testDuelCodeAndLinkStaySeparateFromRoomAndAccountLinks() {
+        for input in [" abc23 ", "https://whoswiser.com/join/abc23", "whoswiser://join/ABC23"] {
+            XCTAssertEqual(Invite.parse(input, origin: origin), "ABC23")
+        }
+        for input in ["ABC234", "AB1CD", "ABOCD", "ABCß", "whoswiser://play/ABC23", "whoswiser://auth/ABC23",
+                      "whoswiser://join/a/ABC23", "whoswiser://join/ABC23?key=x", "https://elsewhere.invalid/join/ABC23",
+                      "https://whoswiser.com/play/ABC23", "http://whoswiser.com/join/ABC23"] {
+            XCTAssertNil(Invite.parse(input, origin: origin), input)
+        }
+    }
+
+    func testDuelWaitsForSecondPlayerEvenWithAnOlderFirstTurnSnapshot() throws {
+        func snapshot(_ status: String, _ action: String, players: Int) throws -> Duel {
+            let data = try JSONSerialization.data(withJSONObject: [
+                "id": "test", "code": "ABC23", "status": status, "action": action,
+                "players": (0..<players).map { ["id": String($0), "name": "Player \($0)"] },
+                "you": 0, "round": 0, "totalRounds": 6, "rounds": [], "scores": [0, 0],
+                "forfeited": false, "categoryChoices": ["Djur"]
+            ] as [String: Any])
+            return try JSONDecoder().decode(Duel.self, from: data)
+        }
+        for action in ["wait", "pick", "play"] {
+            let duel = try snapshot("open", action, players: 1)
+            XCTAssertTrue(duel.awaitingOpponent)
+            XCTAssertFalse(duel.mine)
+            XCTAssertEqual(duel.action, .wait)
+        }
+        XCTAssertFalse(try snapshot("active", "pick", players: 1).mine)
+        XCTAssertTrue(try snapshot("active", "pick", players: 2).mine)
+        XCTAssertEqual(try snapshot("active", "play", players: 2).action, .play)
+        XCTAssertEqual(try snapshot("finished", "done", players: 1).action, .done)
+    }
+
     func testLanguageOverrideTravelsOnEveryRequest() throws {
         let defaults = UserDefaults.standard
         let key = QuestionLanguage.key

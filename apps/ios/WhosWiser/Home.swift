@@ -7,7 +7,8 @@ struct WelcomeView: View {
     @State private var demo = false
     private var trimmed: String { name.trimmingCharacters(in: .whitespacesAndNewlines) }
     private var valid: Bool { (1...16).contains(trimmed.utf16.count) }
-    private var naming: Bool { guest || game.registration != nil }
+    private var invited: Bool { !game.pendingCode.isEmpty }
+    private var naming: Bool { (guest && !invited) || game.registration != nil }
 
     var body: some View {
         GeometryReader { geo in
@@ -25,10 +26,10 @@ struct WelcomeView: View {
                                 .allowsHitTesting(false)
                         }
                     VStack(spacing: Space.row) {
-                        if !game.pendingCode.isEmpty {
+                        if invited {
                             HStack(spacing: Space.compact) {
                                 GameIcon.duel.art(40)
-                                Text("Du är inbjuden till en duell!").font(.gameLabel(17))
+                                Text(String(localized: "Din duellkod är \(game.pendingCode)")).font(.gameLabel(17))
                             }
                             .frame(maxWidth: .infinity).padding(Space.item)
                             .panel(.sea, radius: Layout.buttonRadius)
@@ -36,21 +37,33 @@ struct WelcomeView: View {
                         if naming {
                             nickname
                         } else {
-                            Text("Spela tillsammans").font(.pageHeading).tracking(-0.4)
+                            if invited {
+                                Text("Du är inbjuden till en duell!").font(.sectionHeading)
+                                Text("Båda spelarna behöver ett konto. Logga in med Apple eller Google för att fortsätta.")
+                                    .font(.gameBody).foregroundStyle(Color.muted)
+                            } else {
+                                Text("Spela tillsammans").font(.pageHeading).tracking(-0.4)
+                            }
                             ProviderChoices()
-                            Button { guest = true } label: {
-                                ActionLabel(String(localized: "Spela som gäst"), "arrow.right")
-                            }.accessibilityIdentifier("play-guest")
-                            Text("Som gäst kan du spela Mot alla och Soffquiz.")
-                                .font(.gameCaption).foregroundStyle(Color.muted)
-                                .fixedSize(horizontal: false, vertical: true)
+                            if invited {
+                                Button("Inte nu") { game.pendingCode = "" }
+                                    .font(.gameLabel(16)).foregroundStyle(Color.accentPlum)
+                                    .frame(minHeight: Layout.target).accessibilityIdentifier("cancel-duel-invite")
+                            } else {
+                                Button { guest = true } label: {
+                                    ActionLabel(String(localized: "Spela som gäst"), "arrow.right")
+                                }.accessibilityIdentifier("play-guest")
+                                Text("Som gäst kan du spela Mot alla och Soffquiz.")
+                                    .font(.gameCaption).foregroundStyle(Color.muted)
+                                    .fixedSize(horizontal: false, vertical: true)
+                            }
                         }
                     }
                     .multilineTextAlignment(.center)
                     .padding(Space.card).padding(.vertical, Space.compact)
                     .panel().arrive(delay: 0.06)
                     VStack(spacing: Space.detail) {
-                        if !naming && game.canUseDemo {
+                        if !invited && !naming && game.canUseDemo {
                             Button("Demokonto") { demo = true }
                                 .font(.gameLabel(15)).foregroundStyle(Color.muted)
                                 .frame(minHeight: Layout.target).accessibilityIdentifier("demo-account")
@@ -67,6 +80,9 @@ struct WelcomeView: View {
             .background(LinearGradient.gameBackground.ignoresSafeArea())
         }
         .sheet(isPresented: $demo) { DemoSignIn() }
+        .onChange(of: game.pendingCode) {
+            if invited { guest = false; demo = false }
+        }
     }
 
     private var nickname: some View {
@@ -528,6 +544,7 @@ struct JoinView: View {
     @Environment(Game.self) private var game
     @State private var code: String
     @State private var invite: Invite?
+    private var parsedCode: String? { Invite.parse(code, origin: game.api.origin) }
     init(code: String) { _code = State(initialValue: code) }
 
     var body: some View {
@@ -542,6 +559,7 @@ struct JoinView: View {
                 if invite.joinable || invite.yours {
                     Button {
                         game.perform {
+                            guard game.signedIn else { throw Failure("account_required") }
                             if !invite.yours {
                                 game.showDuel(try await game.api.post("invites/\(invite.code)/join"))
                             } else {
@@ -554,13 +572,13 @@ struct JoinView: View {
                 }
             } else {
                 Button(action: lookup) { ActionLabel(game.busy ? String(localized: "Söker …") : String(localized: "Hitta duellen"), "magnifyingglass") }
-                    .disabled(inviteCode(code) == nil)
+                    .disabled(parsedCode == nil)
             }
-        }.onAppear { if inviteCode(code) != nil { lookup() } }
+        }.onAppear { if parsedCode != nil { lookup() } }
     }
 
     private func lookup() {
-        guard game.signedIn, let code = inviteCode(code) else { return }
+        guard game.signedIn, let code = parsedCode else { return }
         game.perform { invite = try await game.api.get("invites/\(code)") }
     }
 }

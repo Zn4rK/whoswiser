@@ -39,7 +39,7 @@
 "Kontrollera uppgifterna och försök igen." = "Check your details and try again.";
 "Kunde inte nå spelet. Kontrollera anslutningen och försök igen." = "Couldn’t reach the game. Check your connection and try again.";
 "Kunde inte spara spelaren på din enhet." = "Couldn’t save your profile on this device.";
-"Logga in med Apple eller Google för att spela dueller." = "Sign in with Apple or Google to play duels.";
+"Båda spelarna behöver ett konto. Logga in med Apple eller Google för att fortsätta." = "Both players need an account. Sign in with Apple or Google to continue.";
 "Spelet hittades inte. Kontrollera koden." = "Game not found. Check the code.";
 "Uppdatera appen för att leda soffquizet." = "Update the app to host Couch Quiz.";
 
@@ -51,6 +51,7 @@
 "Avbryt" = "Cancel";
 "Demokonto" = "Demo account";
 "Demokonto · Separat spelmiljö" = "Demo account · Separate game";
+"Koderna fungerar bara mellan demokonton." = "These codes only work with other demo accounts.";
 "Din duellkod är %@" = "Your duel code is %@";
 "Din profil och dina resultat i Who’s Wiser? tas bort permanent. Det går inte att ångra." = "Your Who’s Wiser? profile and results will be permanently deleted. You can’t undo this.";
 "Du kan logga in igen med samma konto." = "You can sign back in with the same account.";
@@ -73,7 +74,7 @@
 "Kunde inte nå demomiljön. Försök igen." = "Couldn’t reach the demo server. Please try again.";
 "Logga in för att lägga till vänner, chatta och utmana varandra." = "Add friends, chat and challenge each other to a duel.";
 "Logga in för att spela dueller, chatta med vänner och behålla dina poäng när du byter mobil." = "Sign in to play duels, chat with friends and keep your scores when you switch phones.";
-"Logga in för att utmana vänner och fortsätta spela på en annan enhet." = "Challenge friends and keep playing on another device.";
+"Inte nu" = "Not now";
 "Logga in på demokontot" = "Sign in to demo account";
 "Logga ut" = "Sign out";
 "Logga ut?" = "Sign out?";
@@ -150,7 +151,7 @@
 "Bjud in en vän" = "Invite a friend";
 "Dela inbjudan" = "Share invite";
 "Du" = "You";
-"Du kan börja spela direkt." = "You can start playing right away.";
+"Första ronden öppnas när din vän har loggat in och tackat ja." = "The first round opens when your friend signs in and accepts.";
 "Fråga %lld" = "Question %lld";
 "Hämtar duellen …" = "Loading duel…";
 "Kopiera kod %@" = "Copy code %@";
@@ -158,7 +159,8 @@
 "Rond %lld" = "Round %lld";
 "Rond %lld / %lld" = "Round %lld / %lld";
 "Spela fråga %lld av %lld" = "Play question %lld of %lld";
-"Spela med mig i %@ Använd duellkod %@." = "Join me in %@ Use duel code %@.";
+"Jag utmanar dig i %@\nÖppna länken på mobilen och ladda ner appen om du saknar den. Logga in med Apple eller Google och ange duellkoden %@." = "I challenge you to a duel in %@\nOpen the link on your phone and download the app if you need it. Sign in with Apple or Google and enter duel code %@.";
+"Duellen uppdateras automatiskt." = "The duel updates automatically.";
 "Spela revansch" = "Rematch";
 "Spela rond %lld" = "Play round %lld";
 "Spela senast %@" = "Play by %@";

@@ -3,6 +3,50 @@ import CoreImage
 
 /// A full-stack simulator smoke test. Use a disposable local Worker on port 8787.
 final class SmokeTests: XCTestCase {
+    /// An independent local player. The test account endpoint is never called on a remote server.
+    private func peerPost<T: Decodable>(_ path: String, token: String? = nil,
+                                         body: [String: String] = [:], status: Int = 200) async throws -> T {
+        let loopback = try XCTUnwrap(URL(string: "http://127.0.0.1:8787"))
+        let request = API.request(origin: loopback, token: token, path: path, body: try JSONEncoder().encode(body))
+        let (data, response) = try await URLSession.shared.data(for: request)
+        XCTAssertEqual((response as? HTTPURLResponse)?.statusCode, status, path)
+        return try JSONDecoder().decode(T.self, from: data)
+    }
+
+    @MainActor
+    func testInvitationSurvivesSignInAndNeverOffersGuestPlay() async throws {
+        continueAfterFailure = false
+        let peer: Session = try await peerPost("users", body: ["name": "Mira"])
+        let account: Session = try await peerPost("auth/test-account", token: peer.token)
+        let duel: Duel = try await peerPost("duels", token: account.token)
+        XCTAssertTrue(duel.awaitingOpponent)
+        let link = try XCTUnwrap(URL(string: "whoswiser://join/\(duel.code)"))
+        let app = XCUIApplication()
+        app.launchArguments = ["--local-smoke-test", "-AppleLanguages", "(sv)"]
+        app.launch()
+        let guest = app.buttons["play-guest"]
+        XCTAssertTrue(guest.waitForExistence(timeout: 10))
+        app.open(link)
+        let invitation = app.staticTexts["Din duellkod är \(duel.code)"]
+        XCTAssertTrue(invitation.waitForExistence(timeout: 5))
+        XCTAssertFalse(guest.exists)
+        app.buttons["cancel-duel-invite"].tap()
+        XCTAssertTrue(guest.waitForExistence(timeout: 5))
+        guest.tap()
+        let name = app.textFields["nickname"]
+        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        name.tap()
+        name.typeText("Saga\n")
+        XCTAssertTrue(app.buttons["challenge"].waitForExistence(timeout: 8))
+        app.open(link)
+        XCTAssertTrue(invitation.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.buttons["Anta utmaningen"].exists)
+        app.buttons["test-account"].tap()
+        XCTAssertTrue(app.staticTexts["Mira utmanar dig!"].waitForExistence(timeout: 8))
+        app.buttons["Anta utmaningen"].tap()
+        XCTAssertTrue(app.staticTexts["Väntar på svar"].waitForExistence(timeout: 8))
+    }
+
     @MainActor
     func testWelcomeInBothLanguages() {
         continueAfterFailure = false
@@ -527,7 +571,26 @@ final class SmokeTests: XCTestCase {
         XCTAssertFalse(app.buttons["duel-category"].firstMatch.exists)
         capture("Duellinloggning")
         button("test-account").tap()
+        let invitation = button("copy-duel-code")
+        let duelCode = try XCTUnwrap(invitation.label.split(separator: " ").last)
+        XCTAssertEqual(duelCode.count, 5)
+        XCTAssertTrue(button("share-duel").isEnabled)
+        XCTAssertTrue(app.staticTexts["Väntar på en vän"].exists)
+        XCTAssertFalse(app.buttons["duel-category"].firstMatch.exists)
+        capture("Duellinbjudan")
+
+        let peer: Session = try await peerPost("users", body: ["name": "Mira"])
+        let join = "invites/\(duelCode)/join"
+        let blocked: API.ErrorBody = try await peerPost(join, token: peer.token, status: 403)
+        XCTAssertEqual(blocked.error.code, "account_required")
+        XCTAssertFalse(app.buttons["duel-category"].firstMatch.exists)
+        let account: Session = try await peerPost("auth/test-account", token: peer.token)
+        let joined: Duel = try await peerPost(join, token: account.token)
+        XCTAssertEqual(joined.status, "active")
+        XCTAssertEqual(joined.players.count, 2)
+        XCTAssertNotNil(joined.deadline)
         let category = button("duel-category")
+        XCTAssertFalse(invitation.exists)
         capture("Duell")
         category.tap()
         // The player picking a category goes straight into their round.

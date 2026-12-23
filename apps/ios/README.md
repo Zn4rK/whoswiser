@@ -34,7 +34,11 @@ Apptexter och kategorinamn finns i [svenska](WhosWiser/sv.lproj/Localizable.stri
 
 ## Konton och gästspel
 
-Välj **Spela som gäst** för att spela Mot alla, leda ett soffquiz eller gå med i någon annans rum. Dueller, vänner och chatt kräver ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. Om du öppnar en duellinbjudan före inloggningen följer koden med. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
+Välj **Spela som gäst** för att spela Mot alla, leda ett soffquiz eller gå med i någon annans rum. Dueller, vänner och chatt kräver ett konto. Du kan fortsätta med Apple eller Google direkt från välkomstvyn eller spara en gästprofil från **Profil**. När du skapar ett nytt konto väljer du ett spelarnamn. Nästa gång loggar du in med samma leverantör. I profilen kan du logga ut eller bekräfta att kontot ska raderas.
+
+I en duell behöver båda spelarna var sitt konto. Välj **Ny duell → Dela inbjudan** för att skicka koden, länken och instruktioner för nedladdning och inloggning i samma meddelande. Den som får länken öppnar den på mobilen och väljer **Öppna i appen**. Vid en ny installation kan spelaren öppna länken igen eller ange de fem tecknen under **Duellkod**. Koden följer med genom inloggningen. **Inte nu** på välkomstsidan stänger inbjudan och visar gästalternativet igen.
+
+Medan du väntar på din vän visas ingen rond eller tidsgräns för ditt drag. När din vän har loggat in och valt **Anta utmaningen** visas kategorierna automatiskt och första turens 48 timmar börjar räknas.
 
 Appen hämtar tillgängliga inloggningsalternativ från `GET /api/auth/providers`. [Apples systemknapp](https://developer.apple.com/documentation/authenticationservices/asauthorizationappleidbutton) och [Googles inloggningsknapp](https://developers.google.com/identity/branding-guidelines) öppnar [ASWebAuthenticationSession](https://developer.apple.com/documentation/authenticationservices/aswebauthenticationsession). Workern hanterar leverantörernas OAuth-inställningar och nycklar. Appen öppnar bara HTTPS-adresser på samma server under `/api/auth/` och kontrollerar att svaret på `whoswiser://auth` har rätt engångsvärde. Den lokala verifieraren finns bara i minnet. Avbryts inloggningen kan spelaren försöka igen.
 
@@ -219,7 +223,7 @@ Kör hela sviten utan ansluten extraskärm för att testa helskärm och AirPlay-
 
 `SocialTests` kontrollerar vänkoder, olästa meddelanden och historik. Testet med två lokala konton öppnar Vänner från gästläget, godkänner reglerna, skickar och drar tillbaka en förfrågan, accepterar en inkommande förfrågan och provar meddelanden och duellinbjudningar i båda riktningarna. Den andra spelaren använder HTTP mot samma lokala Worker som appen.
 
-`OAuthTests` kontrollerar verifieraren, startadressen, engångskoden och avbruten inloggning. I appens lokala simulatortest verifieras att gästläget spärrar både nya dueller och anslutning med kod. Testet använder sedan `POST /api/auth/test-account` på den lokala Workern för att prova en duell. Kör också en riktig inloggning med varje konfigurerad leverantör från ett HTTPS-bygge.
+`OAuthTests` kontrollerar verifieraren, startadressen, engångskoden och avbruten inloggning. Testerna täcker också svenska och engelska inbjudningar och att gamla dueller med en enda spelare saknar valbara frågor. I simulatortesterna får en gäst varken skapa eller gå med i en duell. Testerna använder `POST /api/auth/test-account` på den lokala Workern för att kontrollera att inbjudan följer med genom inloggningen och att första spelaren får välja kategori först när ett andra konto har gått med. Kör också en riktig inloggning med varje konfigurerad leverantör från ett HTTPS-bygge.
 
 `SmokeTests` verifierar namnet på välkomstvyn och startsidan och skapar en lokal spelare. I Mot alla kontrollerar det att svarstiden och en eventuell förklaring visas mellan frågan och svaren när facit kommer. Det öppnar rapportformuläret, väljer en orsak, sparar en skärmbild och stänger utan att skicka. Därefter provar det nästa fråga, växlar mellan de tre flikarna och kontrollerar att en duell startar direkt efter kategorivalet.
 

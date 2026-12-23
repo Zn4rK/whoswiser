@@ -29,6 +29,18 @@ struct Session: Decodable { let user: Player; let token: String }
 struct Invite: Decodable {
     let code, duelId, hostName: String
     let joinable, yours: Bool
+
+    /// Accept a code, an app link, or the final URL from the shared invitation.
+    /// Never change the API origin or interpret a Couch Quiz link as a duel.
+    static func parse(_ input: String, origin: URL) -> String? {
+        let value = input.trimmingCharacters(in: .whitespacesAndNewlines)
+        let link = value.split(whereSeparator: \.isWhitespace).last.map(String.init) ?? ""
+        let prefixes = ["whoswiser://join/", origin.appending(path: "join").absoluteString + "/"]
+        let code = prefixes.first(where: { link.hasPrefix($0) }).map { String(link.dropFirst($0.count)) } ?? value
+        guard code.utf8.count == 5, code.utf8.allSatisfy({ $0 < 128 }) else { return nil }
+        let upper = code.uppercased()
+        return upper.range(of: "^[A-HJKMNP-Z2-9]{5}$", options: .regularExpression) == nil ? nil : upper
+    }
 }
 
 enum Winner: Decodable, Equatable {
@@ -53,8 +65,12 @@ struct Duel: Decodable, Identifiable {
         let questions: [Slot]
     }
     enum Action: String, Decodable { case pick, play, wait, done }
+    private enum CodingKeys: String, CodingKey {
+        case id, code, status, players, you, round, totalRounds, rounds, scores, winner, forfeited
+        case categoryChoices, deadline, rematchId, question, serverAction = "action"
+    }
     let id, code, status: String
-    let action: Action
+    private let serverAction: Action
     let players: [Player]
     let you, round, totalRounds: Int
     let rounds: [Round]
@@ -65,13 +81,17 @@ struct Duel: Decodable, Identifiable {
     let deadline: Double?
     let rematchId: String?
     let question: OpeningQuestion?
+    // Older snapshots could allow the host to play alone. Keep invitations
+    // out of “Your turn” and wait for an active, two-player snapshot.
+    var awaitingOpponent: Bool { status != "finished" && (status != "active" || players.count != 2) }
+    var action: Action { awaitingOpponent ? .wait : serverAction }
     var opponent: String? { players.count == 2 ? players[1 - you].name : nil }
     var score: String { "\(scores[you])–\(scores[1 - you])" }
     var mine: Bool { action == .play || action == .pick }
     var statusLine: String {
         switch action {
         case .pick, .play: String(localized: "Din tur")
-        case .wait: opponent == nil ? String(localized: "Väntar på en vän") : String(localized: "Väntar på svar")
+        case .wait: awaitingOpponent ? String(localized: "Väntar på en vän") : String(localized: "Väntar på svar")
         case .done:
             switch winner {
             case .draw: String(localized: "Oavgjort")

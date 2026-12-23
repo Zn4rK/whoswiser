@@ -15,12 +15,17 @@ struct DuelView: View {
     }
 
     var body: some View {
-        Page(title: String(localized: "Duell"), badge: duel.map { String(localized: "Rond \($0.round + 1) / \($0.totalRounds)") }) {
+        Page(title: String(localized: "Duell"), badge: duel.flatMap { $0.awaitingOpponent ? nil : String(localized: "Rond \($0.round + 1) / \($0.totalRounds)") }) {
             if let duel {
-                scoreboard(duel)
-                if duel.status == "open" { invitation(duel) }
-                controls(duel)
-                rounds(duel)
+                if duel.awaitingOpponent {
+                    FeatureHeading(title: duel.statusLine, icon: .duel, color: .sea,
+                                   detail: String(localized: "Första ronden öppnas när din vän har loggat in och tackat ja."))
+                    invitation(duel)
+                } else {
+                    scoreboard(duel)
+                    controls(duel)
+                    rounds(duel)
+                }
             } else if !failed { Label("Hämtar duellen …", systemImage: "person.2").font(.gameBody) }
             if failed { RetryView { await load() } }
         }
@@ -110,16 +115,20 @@ struct DuelView: View {
                         .foregroundStyle(Color.accentPlum)
                         .frame(minHeight: Layout.target).contentShape(Rectangle())
                     }.accessibilityLabel(String(localized: "Kopiera kod \(duel.code)"))
+                        .accessibilityIdentifier("copy-duel-code")
                 }
                 Spacer(minLength: 0)
                 GameIcon.code.art(76)
             }
-            ShareLink(item: game.api.invite(duel.code), message: Text(String(localized: "Spela med mig i \(Settings.title) Använd duellkod \(duel.code)."))) {
-                ActionLabel(String(localized: "Dela inbjudan"), "square.and.arrow.up")
+            if game.api.isReview {
+                Text("Koderna fungerar bara mellan demokonton.").font(.gameCaption).foregroundStyle(Color.muted)
+            } else {
+                ShareLink(item: game.api.duelInvitation(duel.code)) {
+                    ActionLabel(String(localized: "Dela inbjudan"), "square.and.arrow.up")
+                }
+                .accessibilityIdentifier("share-duel")
             }
-            if duel.mine {
-                Text("Du kan börja spela direkt.").font(.gameCaption).foregroundStyle(Color.muted)
-            }
+            Text("Duellen uppdateras automatiskt.").font(.gameCaption).foregroundStyle(Color.muted)
         }.padding(Space.card).panel()
     }
 
@@ -182,6 +191,7 @@ struct DuelView: View {
     }
 
     private func play(_ duel: Duel, opening: OpeningQuestion? = nil) {
+        guard game.signedIn, duel.action == .play else { return }
         game.play(path: "duels/\(id)", opponent: duel.opponent, opening: opening, from: game.path)
     }
 

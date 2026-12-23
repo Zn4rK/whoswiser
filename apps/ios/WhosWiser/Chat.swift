@@ -205,7 +205,7 @@ private struct Conversation: View {
         return HStack(alignment: .bottom, spacing: Space.compact) {
             if mine { Spacer(minLength: Layout.target) }
             VStack(alignment: mine ? .trailing : .leading, spacing: Space.detail) {
-                if let code = message.duelCode, inviteCode(code) == code {
+                if let code = message.duelCode, Invite.parse(code, origin: game.api.origin) == code {
                     invitation(code: code, mine: mine)
                 } else {
                     Text(verbatim: message.text).font(.gameBody)

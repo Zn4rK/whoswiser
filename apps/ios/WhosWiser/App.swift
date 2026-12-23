@@ -394,9 +394,9 @@ struct WhosWiserApp: App {
                     game.openInvite()
                     return
                 }
-                guard url.host == "join",
+                guard url.host == "join", !game.api.isReview,
                       !game.showRoomMenu, game.guestRoom == nil, !game.path.contains(.host),
-                      let code = inviteCode(url.lastPathComponent) else { return }
+                      let code = Invite.parse(url.absoluteString, origin: game.api.origin) else { return }
                 game.pendingRoomCode = ""
                 game.pendingCode = code
                 game.openInvite()
@@ -415,9 +415,4 @@ struct WhosWiserApp: App {
             }
         }
     }
-}
-
-func inviteCode(_ input: String) -> String? {
-    let code = (input.split(separator: "/").last.map(String.init) ?? "").trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
-    return code.range(of: "^[A-HJKMNP-Z2-9]{5}$", options: .regularExpression) == nil ? nil : code
 }

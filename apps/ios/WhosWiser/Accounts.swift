@@ -454,7 +454,7 @@ struct AccountGate: View {
                            color: intent == .friends ? .lavender : .sea)
             VStack(alignment: .leading, spacing: Space.row) {
                 Text(intent == .friends ? String(localized: "Logga in för att lägga till vänner, chatta och utmana varandra.") :
-                        String(localized: "Logga in för att utmana vänner och fortsätta spela på en annan enhet."))
+                        String(localized: "Båda spelarna behöver ett konto. Logga in med Apple eller Google för att fortsätta."))
                     .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
                 if case .join(let code) = intent, !code.isEmpty {
                     Text(String(localized: "Din duellkod är \(code)")).font(.gameLabel(17)).foregroundStyle(Color.accentPlum)

@@ -44,7 +44,7 @@ struct Failure: LocalizedError {
         switch code {
         case "app_required": String(localized: "Uppdatera appen för att leda soffquizet.")
         case "unauthorized": String(localized: "Din spelsession har gått ut. Logga in igen.")
-        case "account_required": String(localized: "Logga in med Apple eller Google för att spela dueller.")
+        case "account_required": String(localized: "Båda spelarna behöver ett konto. Logga in med Apple eller Google för att fortsätta.")
         case "account_exists": String(localized: "Du har redan ett konto med den inloggningen. Din gästprofil finns kvar.")
         case "auth_unavailable": String(localized: "Den här inloggningen är inte tillgänglig än.")
         case "auth_failed": String(localized: "Inloggningen kunde inte slutföras. Försök igen.")
@@ -158,6 +158,14 @@ struct API {
     private var network: URLSession { isReview ? ReviewAccount.network : .shared }
 
     func invite(_ code: String) -> URL { origin.appending(path: "join").appending(component: code) }
+    // Some share extensions drop the separate message field of a URL.
+    // Send instructions, code and clickable URL as one text item.
+    func duelInvitation(_ code: String, language: AppLanguage = .current) -> String {
+        let instructions = String(localized: "Jag utmanar dig i \(Settings.title)\nÖppna länken på mobilen och ladda ner appen om du saknar den. Logga in med Apple eller Google och ange duellkoden \(code).",
+                                  bundle: language.bundle)
+        return instructions + "\n" + invite(code).absoluteString
+    }
+
     func guest(_ code: String) -> URL { origin.appending(path: "play").appending(component: code) }
 
     func get<T: Decodable>(_ path: String) async throws -> T {
