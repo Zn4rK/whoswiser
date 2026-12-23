@@ -33,6 +33,13 @@ export class Player {
     return response.json();
   }
 
+  /** Return the host's first actionable view, after a second account accepts. */
+  async startDuel(opponent: Player): Promise<DuelView> {
+    const invite = await this.call<DuelView>("POST", "/duels");
+    await opponent.call("POST", `/invites/${invite.code}/join`);
+    return this.call("GET", `/duels/${invite.id}`);
+  }
+
   /** Picks (when needed) and answers until the turn passes. Always chooses option 0. */
   async playTurn(duelId: string): Promise<DuelView> {
     for (;;) {

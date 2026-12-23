@@ -2,7 +2,7 @@ import { env, exports } from "cloudflare:workers";
 import { runInDurableObject } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
 import { ChatHistory, ChatMessage, FriendList, SocialReview, type DuelView } from "@whoswiser/shared";
-import { socialStub } from "../src/env";
+import { accountStub, socialStub } from "../src/env";
 import { Player } from "./client";
 import app from "../src/index";
 
@@ -236,7 +236,9 @@ describe("friends and chat", () => {
     await send(a, b, m.text);
     expect((await list(b)).people[0]?.latestDuel).toBeUndefined();
     expect(await a.call("POST",challenge,{nonce})).toEqual(m);
-    expect((await a.call<DuelView[]>("GET","/duels")).length).toBe(1);
+    const waiting = await a.call<DuelView[]>("GET","/duels");
+    expect(waiting).toMatchObject([{ status: "open", action: "wait", deadline: null }]);
+    expect((await a.raw("POST","/duels/"+waiting[0]!.id+"/category", { category: "Blandat" })).status).toBe(409);
     const invite = "/invites/"+m.duelCode;
     expect((await other.raw("GET",invite)).status).toBe(404);
     expect((await other.raw("POST",invite+"/join")).status).toBe(404);
@@ -249,6 +251,16 @@ describe("friends and chat", () => {
     await act(b,a,"accept");
     expect((await a.raw("POST","/duels/"+duel.id+"/rematch")).status).toBe(404);
     expect((await b.raw("POST","/invites/"+next.duelCode+"/join")).status).toBe(404);
+  });
+
+  it("does not send a challenge to a stale friendship after the recipient deletes their account", async () => {
+    const { a, b } = await two();
+    await runInDurableObject(accountStub(env), (_, state) => {
+      state.storage.sql.exec("DELETE FROM accounts WHERE id=?", b.id);
+    });
+    expect((await a.raw("POST", path(b, "challenge"), { nonce: crypto.randomUUID() })).status).toBe(404);
+    expect(await a.call("GET", "/duels")).toEqual([]);
+    expect((await messages(a, b)).messages).toEqual([]);
   });
 
   it("notifies only the account socket, excludes message content and closes on logout", async () => {

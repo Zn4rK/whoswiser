@@ -106,7 +106,8 @@ it("gates every duel operation, including invite acceptance, while guests can pl
   expect((await guest.raw("GET", "/pool")).status).toBe(200);
   expect((await guest.raw("POST", "/rooms", {play:true})).status).toBe(200);
   for (const [method, path] of [["POST","/duels"], ["POST","/invites/ABCDE/join"], ["GET","/duels/123"],
-    ["GET","/duels/123/ws"], ["POST","/duels/123/rematch"], ["POST","/duels/123/category"]]) {
+    ["GET","/duels/123/ws"], ["POST","/duels/123/rematch"], ["POST","/duels/123/category"],
+    ["POST","/duels/123/reveal"], ["POST","/duels/123/answer"]]) {
     const response = await guest.raw(method!, path!);
     expect(response.status, path).toBe(403);
     expect(await response.json()).toMatchObject({ error: { code: "account_required" } });

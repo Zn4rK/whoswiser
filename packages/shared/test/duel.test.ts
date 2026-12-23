@@ -22,14 +22,31 @@ const code = (fn: () => unknown) => {
 };
 
 describe("turn order", () => {
-  it("lets the host pick and play round 1 before anyone has joined", () => {
+  it("keeps an invitation idle until a different player accepts, then grants the full turn", () => {
     const state = newDuel("d1", "ABCDE", anna, 0);
+    joinDuel(state, anna, 50);
+    expect(turnOf(state)).toBeNull();
+    expect(viewFor(state, 0, bank)).toMatchObject({
+      status: "open", action: "wait", round: 0, rounds: [], categoryChoices: [], deadline: null, winner: null,
+    });
+    expect(code(() => pickCategory(state, 0, "Cat 0", bank, new Set(), 100))).toBe("not_your_turn");
+    expect(code(() => revealQuestion(state, 0, bank, 100))).toBe("not_your_turn");
+    expect(code(() => answerQuestion(state, 0, { round: 0, index: 0, choice: 1 }, bank, 100))).toBe("not_your_turn");
+    joinDuel(state, bo, TURN_TIME_MS - 1);
     expect(turnOf(state)).toEqual({ seat: 0, action: "pick", round: 0 });
-    playTurn(state, 0, bank, 0);
+    expect(state.deadline).toBe(2 * TURN_TIME_MS - 1);
+    joinDuel(state, bo, TURN_TIME_MS + 1);
+    expect(state.deadline).toBe(2 * TURN_TIME_MS - 1);
+  });
+
+  it("pauses a legacy solo round and rejects even retries until acceptance", () => {
+    const state = start();
+    playTurn(state, 0, bank, 3000);
+    state.players.pop();
+    expect(viewFor(state, 0, bank)).toMatchObject({ status: "open", action: "wait", deadline: null });
+    expect(code(() => answerQuestion(state, 0, { round: 0, index: 0, choice: 1 }, bank, 7000))).toBe("not_your_turn");
+    joinDuel(state, bo, 8000);
     expect(turnOf(state)).toEqual({ seat: 1, action: "play", round: 0 });
-    const view = viewFor(state, 0, bank);
-    expect(view.status).toBe("open");
-    expect(view.action).toBe("wait");
   });
 
   it("takes seven turns: the second to play a round picks the next", () => {
@@ -192,8 +209,8 @@ describe("ending", () => {
 
   it("has no winner when nobody joined in time", () => {
     const state = newDuel("d1", "ABCDE", anna, 0);
-    const now = playTurn(state, 0, bank, 0);
-    settle(state, bank, now + TURN_TIME_MS + 1);
+    expect(code(() => joinDuel(state, bo, TURN_TIME_MS + 1))).toBe("duel_finished");
+    expect(settle(state, bank, TURN_TIME_MS + 1)).toBe(true);
     expect(viewFor(state, 0, bank)).toMatchObject({ status: "finished", winner: null, forfeited: true });
   });
 });

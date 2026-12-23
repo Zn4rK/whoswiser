@@ -27,7 +27,7 @@ export interface DuelState {
   rounds: RoundState[];
   createdAt: number;
   updatedAt: number;
-  /** When the current turn is forfeited. */
+  /** While open this expires the invitation. After acceptance it belongs to the current turn. */
   deadline: number | null;
   forfeitBy: Seat | null;
   rematchId: string | null;
@@ -62,7 +62,7 @@ export function newDuel(id: string, code: string, host: User, now: number): Duel
 
 /** The picker plays a round first, then the other player; the last one to play picks the next round. */
 export function turnOf(state: DuelState): Turn | null {
-  if (state.forfeitBy !== null) return null;
+  if (state.forfeitBy !== null || state.players.length < 2) return null;
   for (let r = 0; r < DUEL_ROUNDS; r++) {
     const round = state.rounds[r];
     const picker = pickerOf(r);
@@ -73,7 +73,8 @@ export function turnOf(state: DuelState): Turn | null {
   return null;
 }
 
-export const isFinished = (state: DuelState) => turnOf(state) === null;
+export const isFinished = (state: DuelState) =>
+  state.forfeitBy !== null || (state.players.length === 2 && turnOf(state) === null);
 export const seatOf = (state: DuelState, userId: string): Seat | null => {
   const index = state.players.findIndex((p) => p.id === userId);
   return index === 0 || index === 1 ? index : null;
@@ -107,7 +108,7 @@ function touch(state: DuelState, before: Turn | null, now: number): void {
 
 function requireTurn(state: DuelState, seat: Seat, action: Turn["action"]): Turn {
   const turn = turnOf(state);
-  if (!turn) throw new GameError("duel_finished");
+  if (!turn) throw new GameError(isFinished(state) ? "duel_finished" : "not_your_turn");
   if (turn.seat !== seat || turn.action !== action) throw new GameError("not_your_turn");
   return turn;
 }
@@ -115,10 +116,10 @@ function requireTurn(state: DuelState, seat: Seat, action: Turn["action"]): Turn
 export function joinDuel(state: DuelState, user: User, now: number): void {
   if (seatOf(state, user.id) !== null) return;
   if (state.players.length >= 2) throw new GameError("duel_full");
-  if (isFinished(state)) throw new GameError("duel_finished");
+  if (isFinished(state) || (state.deadline !== null && now > state.deadline)) throw new GameError("duel_finished");
   state.players.push(user);
   state.updatedAt = now;
-  if (turnOf(state)?.seat === 1) state.deadline = now + TURN_TIME_MS;
+  state.deadline = now + TURN_TIME_MS;
 }
 
 export function offeredCategories(state: DuelState, bank: Bank, round: number): string[] {
@@ -151,6 +152,13 @@ export function pickCategory(
  * Returns true when the state changed.
  */
 export function settle(state: DuelState, bank: Bank, now: number): boolean {
+  if (state.players.length < 2) {
+    if (state.deadline === null || now <= state.deadline) return false;
+    state.forfeitBy = 0;
+    state.deadline = null;
+    state.updatedAt = now;
+    return true;
+  }
   const before = turnOf(state);
   if (!before) return false;
   let changed = false;
@@ -188,6 +196,8 @@ export function revealQuestion(state: DuelState, seat: Seat, bank: Bank, now: nu
 }
 
 export function answerQuestion(state: DuelState, seat: Seat, request: AnswerRequest, bank: Bank, now: number): AnswerResult {
+  // Even a retry of an old, previously opened question needs both seats.
+  if (state.players.length < 2) throw new GameError("not_your_turn");
   const round = state.rounds[request.round];
   const slot = round?.slots[seat][request.index];
   if (!round || !slot) throw new GameError("no_open_question");
@@ -226,13 +236,13 @@ export function winnerOf(state: DuelState): Seat | "draw" | null {
 /** Projects the state for one player, hiding whatever they must not know yet. */
 export function viewFor(state: DuelState, seat: Seat, bank: Bank, draw: Bank = bank): DuelView {
   const turn = turnOf(state);
-  const finished = turn === null;
+  const finished = isFinished(state);
   const them = other(seat);
   const visible = state.rounds.filter((round) => finished || roundDone(round, seat));
   const scores: [number, number] = [0, 0];
   scores[seat] = correctCount(state, seat);
   scores[them] = correctCount(state, them, visible);
-  const action = finished ? "done" : turn.seat === seat ? turn.action : "wait";
+  const action = finished ? "done" : turn?.seat === seat ? turn.action : "wait";
   return {
     id: state.id,
     code: state.code,
@@ -240,7 +250,7 @@ export function viewFor(state: DuelState, seat: Seat, bank: Bank, draw: Bank = b
     players: state.players,
     you: seat,
     action,
-    round: turn?.round ?? DUEL_ROUNDS - 1,
+    round: turn?.round ?? (finished ? DUEL_ROUNDS - 1 : 0),
     totalRounds: DUEL_ROUNDS,
     rounds: state.rounds.map((round) => ({
       category: round.category,
@@ -255,7 +265,7 @@ export function viewFor(state: DuelState, seat: Seat, bank: Bank, draw: Bank = b
     winner: winnerOf(state),
     forfeited: state.forfeitBy !== null,
     categoryChoices: action === "pick" ? offeredCategories(state, draw, turn!.round) : [],
-    deadline: state.deadline,
+    deadline: turn ? state.deadline : null,
     rematchId: state.rematchId,
     updatedAt: state.updatedAt,
   };

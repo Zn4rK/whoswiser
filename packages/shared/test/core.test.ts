@@ -86,6 +86,7 @@ describe("sources and evidence", () => {
   it("shows the source after the answer and never the evidence", () => {
     const bank = loadBank(rows);
     const state = newDuel("d", "AAAAA", { id: "a", name: "A" }, 0);
+    joinDuel(state, { id: "b", name: "B" }, 0);
     state.rounds.push({ category: "C", pickedBy: 0, questionIds: ["a", "b", "c"], slots: [[null, null, null], [null, null, null]] });
     const q = revealQuestion(state, 0, bank, 0);
     expect(JSON.stringify(q)).not.toMatch(/SECRET|wikipedia|Why|ALIASWORD/);
@@ -104,8 +105,8 @@ describe("contract", () => {
   it("engine output matches the wire schemas and never leaks the answer", () => {
     const bank = makeBank();
     const state = newDuel("d", "AAAAA", { id: "a", name: "A" }, 0);
-    playTurn(state, 0, bank, 0);
     joinDuel(state, { id: "b", name: "B" }, 0);
+    playTurn(state, 0, bank, 0);
     DuelViewSchema.parse(viewFor(state, 0, bank));
     DuelViewSchema.parse(viewFor(state, 1, bank));
     const q = revealQuestion(state, 1, bank, 0);

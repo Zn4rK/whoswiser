@@ -69,10 +69,13 @@ describe("a duel in two languages", () => {
     expect([...shown.keys()].some((id) => !texts.has(id))).toBe(true);
   });
 
-  it("only draws questions everybody could read while the opponent is unknown", () => {
+  it("waits for the opponent before drawing for both languages", () => {
     const duel = newDuel("open", "ABCDE", { id: "a", name: "Anna" }, 0);
     setLanguage(duel, 0, "sv");
     expect(roundLanguages(duel)).toEqual(ALL_LANGUAGES);
+    expect(viewFor(duel, 0, library.bankIn("sv")).categoryChoices).toEqual([]);
+    joinDuel(duel, { id: "b", name: "Amy" }, 1);
+    setLanguage(duel, 1, "en");
     const bank = library.sharedBank(roundLanguages(duel));
     const ids = pickCategory(duel, 0, offeredCategories(duel, bank, 0)[0]!, bank, new Set(), 0);
     expect(ids.every((id) => texts.has(id))).toBe(true);

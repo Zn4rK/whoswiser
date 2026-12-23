@@ -41,8 +41,8 @@ letter refers to the same answer across phones and the TV.
 
 - The client sends `X-Question-Language: en` with its requests. Without it the player gets Swedish. The server ignores
   `Accept-Language`: many Swedes have their phone in English. `GET /api/languages` lists the choices.
-- A duel between Swedish players uses the whole Swedish bank. Until an opponent joins or if anyone
-  chooses English, rounds use the international selection. This requires a current translation,
+- A duel between Swedish players uses the whole Swedish bank. No rounds start before the opponent joins.
+  If anyone chooses English, rounds use the international selection. This requires a current translation,
   global scope and the [editorial checks](../../questions/README.md#languages).
 - **Which text** a player sees follows that player. In Soffquiz the TV shows the host's language and a guest may
   pick another one when joining.
@@ -56,7 +56,8 @@ Worker running to test the Swedish TV and English phone, including a reconnect.
 
 ## Duel rules in one paragraph
 
-Six rounds of three questions. Seat 0 picks a category and plays round 1; seat 1 plays
+The invitation waits up to 48 hours for another account to accept. Only then does the first
+turn start. Each duel has six rounds of three questions. Seat 0 picks a category and plays round 1; seat 1 plays
 round 1, then picks and plays round 2; and so on, seven turns in all. One point per right
 answer; a tie goes to the lower total answer time. Each question allows 20 s, starting
 `TOPIC_INTRO_MS` after it was revealed so the client can show the topic first. A question

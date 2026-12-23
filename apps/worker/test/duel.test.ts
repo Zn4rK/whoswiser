@@ -3,6 +3,7 @@ import { runDurableObjectAlarm, runInDurableObject } from "cloudflare:test";
 import { describe, expect, it } from "vitest";
 import { DuelViewSchema, PickCategoryResultSchema, QuestionViewSchema, TURN_TIME_MS, type AnswerResult, type DuelView, type InviteInfo, type QuestionView } from "@whoswiser/shared";
 import type { DuelDO } from "../src/duel-do";
+import { accountStub, directoryStub, duelStub, userStub } from "../src/env";
 import { Player } from "./client";
 
 describe("accounts", () => {
@@ -28,16 +29,14 @@ describe("duel over HTTP", () => {
     const bo = await Player.signUp("Bo");
 
     const created = DuelViewSchema.parse(await anna.call("POST", "/duels"));
-    expect(created).toMatchObject({ status: "open", action: "pick", you: 0 });
+    expect(created).toMatchObject({ status: "open", action: "wait", you: 0, categoryChoices: [], deadline: null });
     expect(created.code).toMatch(/^[A-Z2-9]{5}$/);
-
-    // The host can play round 1 before anyone has joined.
-    expect(await anna.playTurn(created.id)).toMatchObject({ status: "open", action: "wait" });
 
     const invite = await bo.call<InviteInfo>("GET", `/invites/${created.code.toLowerCase()}`);
     expect(invite).toMatchObject({ duelId: created.id, hostName: "Anna", joinable: true, yours: false });
     const joined = await bo.call<DuelView>("POST", `/invites/${created.code}/join`);
-    expect(joined).toMatchObject({ status: "active", action: "play", you: 1 });
+    expect(joined).toMatchObject({ status: "active", action: "wait", you: 1 });
+    expect(await anna.playTurn(created.id)).toMatchObject({ status: "active", action: "wait" });
     expect(JSON.stringify(joined)).not.toMatch(/"(right|wrong)"/);
 
     // The invite itself is readable without an account.
@@ -73,9 +72,64 @@ describe("duel over HTTP", () => {
     expect(await anna.call<DuelView[]>("GET", "/duels")).toHaveLength(2);
   });
 
+  it("allows an invite preview but no questions, even on a self-join or forged client payload", async () => {
+    const host = await Player.signUp("Anna");
+    const guest = await Player.guest("Bo");
+    const waiting = await host.call<DuelView>("POST", "/duels");
+    const invite = "/invites/" + waiting.code;
+    const path = "/duels/" + waiting.id;
+    expect(await (await exports.default.fetch("http://test/api" + invite)).json()).toMatchObject({
+      hostName: "Anna", joinable: true, yours: false,
+    });
+    expect((await guest.raw("POST", invite + "/join", { provider: "apple" })).status).toBe(403);
+    expect((await exports.default.fetch("http://test/api" + invite + "/join", { method: "POST" })).status).toBe(401);
+    expect(await host.call("POST", invite + "/join")).toMatchObject({
+      status: "open", players: [{ id: host.id }], action: "wait",
+    });
+    for (const [action, body] of [
+      ["category", { category: "Blandat", open: true }], ["reveal", {}], ["answer", { round: 0, index: 0, choice: 1 }],
+    ] as const) {
+      const response = await host.raw("POST", path + "/" + action, body);
+      expect(response.status).toBe(409);
+      expect(await response.json()).toMatchObject({ error: { code: "not_your_turn" } });
+    }
+    expect((await host.raw("POST", path + "/rematch")).status).toBe(400);
+    expect(await host.call("GET", path)).toMatchObject({ action: "wait", rounds: [] });
+    expect(await host.call("GET", "/duels")).toMatchObject([{ action: "wait", categoryChoices: [] }]);
+  });
+
+  it("rejects an old guest host even with a valid profile and an unused code", async () => {
+    const guest = await Player.guest("Kim");
+    const challenger = await Player.signUp("Eli");
+    const id = crypto.randomUUID();
+    const code = await directoryStub(env).claim(id);
+    await duelStub(env, id).create(id, code, [guest.session.user]);
+    expect((await challenger.raw("GET", "/invites/" + code)).status).toBe(404);
+    expect((await challenger.raw("POST", "/invites/" + code + "/join")).status).toBe(404);
+    expect(await guest.call("GET", "/duels")).toEqual([]);
+  });
+
+  it("stops a running duel immediately when the opponent's account disappears before profile cleanup", async () => {
+    const host = await Player.signUp("Anna");
+    const opponent = await Player.signUp("Bo");
+    const duel = await host.startDuel(opponent);
+    const path = "/duels/" + duel.id;
+    await host.call("POST", path + "/category", { category: duel.categoryChoices[0], open: true });
+    // Simulate the gap between deleting the identity and draining the async erasure queue.
+    await runInDurableObject(accountStub(env), (_, state) => {
+      state.storage.sql.exec("DELETE FROM accounts WHERE id=?", opponent.id);
+    });
+    expect(await userStub(env, opponent.id).profile()).not.toBeNull();
+    expect((await host.raw("GET", path)).status).toBe(404);
+    expect((await host.raw("POST", path + "/reveal")).status).toBe(404);
+    expect((await host.raw("POST", path + "/answer", { round: 0, index: 0, choice: 1 })).status).toBe(404);
+    expect((await host.raw("POST", path + "/rematch")).status).toBe(404);
+    expect(await host.call("GET", "/profile")).toMatchObject({ answered: 0 });
+  });
+
   it("keeps the answer away from the client until it has answered", async () => {
     const anna = await Player.signUp("Anna");
-    const duel = await anna.call<DuelView>("POST", "/duels");
+    const duel = await anna.startDuel(await Player.signUp("Bo"));
     expect((await anna.raw("POST", `/duels/${duel.id}/reveal`)).status).toBe(409);
     expect((await anna.raw("POST", `/duels/${duel.id}/category`, { category: "Finns inte" })).status).toBe(400);
     const picked = PickCategoryResultSchema.parse(await anna.call("POST", `/duels/${duel.id}/category`, { category: duel.categoryChoices[0], open: true }));
@@ -122,8 +176,8 @@ describe("duel over HTTP", () => {
     const anna = await Player.signUp("Anna");
     const bo = await Player.signUp("Bo");
     const duel = await anna.call<DuelView>("POST", "/duels");
-    await anna.playTurn(duel.id);
     await bo.call("POST", `/invites/${duel.code}/join`);
+    await anna.playTurn(duel.id);
 
     const stub = env.DUEL.get(env.DUEL.idFromName(duel.id));
     await runInDurableObject(stub, async (instance: DuelDO, state) => {

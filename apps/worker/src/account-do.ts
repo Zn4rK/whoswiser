@@ -47,6 +47,14 @@ export class AccountDO extends SqliteDurableObject<Env> {
     return !this.sql.exec("SELECT 1 FROM retired_guests WHERE id=?", id).toArray().length;
   }
 
+  /** A profile alone can be a guest, or still be awaiting deletion. No session is needed for an offline opponent. */
+  hasAccounts(first: string, second?: string) {
+    const { n } = this.sql.exec<{ n: number }>(
+      "SELECT count(*) AS n FROM accounts WHERE id IN (?, ?)", first, second ?? null
+    ).one();
+    return n === (second === undefined ? 1 : 2);
+  }
+
   session(hash: string): Viewer | null {
     return this.sql.exec<Required<Viewer>>(
       "SELECT id, provider FROM sessions JOIN accounts ON accounts.id=sessions.user_id WHERE hash=? AND expires>?", hash, Date.now()

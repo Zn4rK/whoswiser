@@ -232,7 +232,16 @@ export class UserDO extends SqliteDurableObject<Env> {
     return this.sql
       .exec<{ view: string }>("SELECT view FROM duels ORDER BY updated_at DESC LIMIT 60")
       .toArray()
-      .map((row) => JSON.parse(row.view) as DuelView);
+      .map((row) => {
+        const view = JSON.parse(row.view) as DuelView;
+        // Old home indexes may still offer solo play before a friend accepts.
+        if (view.status === "open") {
+          view.action = "wait";
+          view.categoryChoices = [];
+          view.deadline = null;
+        }
+        return view;
+      });
   }
 
   seen(): string[] {

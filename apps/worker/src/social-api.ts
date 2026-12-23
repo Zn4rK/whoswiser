@@ -2,7 +2,7 @@ import { Hono, type Context } from "hono";
 import { z } from "zod";
 import { type Language, GameError, socialRoutes as api, socialAdminRoutes } from "@whoswiser/shared";
 import { digest, type Viewer } from "./auth";
-import { socialStub, type Env } from "./env";
+import { accountStub, socialStub, type Env } from "./env";
 import { unwrap } from "./result";
 
 type App = { Bindings: Env; Variables: { userId: string; viewer: Viewer; language: Language } };
@@ -45,7 +45,9 @@ friends.post("/:id/messages", async c => {
 });
 friends.post("/:id/challenge", async c => {
   const { nonce } = api.inviteFriend.body.parse(await body(c));
-  return c.json(await unwrap(service(c).challenge(c.var.userId, peer(c), nonce, c.var.language)));
+  const other = peer(c);
+  if (!await accountStub(c.env).hasAccounts(c.var.userId, other)) throw new GameError("not_found");
+  return c.json(await unwrap(service(c).challenge(c.var.userId, other, nonce, c.var.language)));
 });
 friends.post("/:id/read", async c => {
   const { through } = api.readChat.body.parse(await body(c));

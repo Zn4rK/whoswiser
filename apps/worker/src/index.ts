@@ -101,7 +101,7 @@ const duelIdFor = async (env: Env, code: string) => {
   return duelId;
 };
 
-/** Public on purpose: a newcomer sees who is challenging them before picking a name. */
+/** A public code previews the host before sign-in. Joining always needs an account. */
 app.get("/invites/:code", async (c) => {
   const duelId = await duelIdFor(c.env, c.req.param("code"));
   const viewer = await verifyToken(c.req.header("Authorization")?.replace(/^Bearer /, ""), c.env);
@@ -284,7 +284,7 @@ app.post("/rooms/:code/next", async (c) => {
 });
 
 app.get("/me", async (c) => c.json({ ...await me(c), provider: c.var.viewer.provider }));
-app.get("/duels", async (c) => c.json(await userStub(c.env, c.var.userId).listDuels()));
+app.get("/duels", async (c) => c.json(c.var.viewer.provider ? await userStub(c.env, c.var.userId).listDuels() : []));
 
 // Guests may still fetch the home list, but no match, invite acceptance or
 // duel socket can be opened until this exact session has a verified identity.

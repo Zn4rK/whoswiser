@@ -235,6 +235,11 @@ and loopback address.
 ## Auth
 
 Duels require a verified account for both players, including invitations and rematches.
+An open invitation shows the host's name but has no playable turn, category choices or
+turn clock. A friend challenge also requires an active friendship. When a different account
+accepts within 48 hours, the host gets a full 48 hours to play the first turn.
+Before each move, the duel checks both IDs against the account registry. This catches
+deleted accounts before cleanup reaches each duel, while allowing an opponent to be offline.
 `POST /api/users` creates a guest profile for Mot alla and Soffquiz. A player joining
 via QR uses a room ticket and never needs an account. Guests can save their progress
 by linking a provider that has no existing account. A successful link retires the guest token.
@@ -303,8 +308,9 @@ exercise a fresh constructor against populated storage.
 - The question bank, answers included, is bundled into the Worker, about 3 MB per language.
   Two languages make a 12 MB upload, and the limit is 64 MB.
 - No rate limiting, no cheating-suspicion score for players, no device attestation.
-- An answer costs three object calls after the duel or set itself. Fine at prototype
-  scale; at volume the statistics should go through a Queue.
+- A duel answer checks both accounts with one object call before locking the answer.
+  Recording an answer in either mode makes three more object calls. At volume the
+  statistics should go through a Queue.
 - `LadderDO` is a single object and computes a percentile by reading a category's rows.
   It needs sharding or periodic histograms before it sees many thousands of players.
 - Changing `STATS_SHARDS` orphans existing statistics.

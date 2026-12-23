@@ -1,8 +1,9 @@
 /// <reference types="vite/client" />
 import { env } from "cloudflare:workers";
-import { createExecutionContext } from "cloudflare:test";
+import { createExecutionContext, runInDurableObject } from "cloudflare:test";
 import { expect, it } from "vitest";
 import { digest, randomKey } from "../src/auth";
+import { directoryStub, duelStub } from "../src/env";
 import game from "../src/index";
 import review, { type ReviewEnv } from "../src/review";
 import { Player } from "./client";
@@ -142,7 +143,16 @@ it("seeds two separate demo players once, allows a real duel and preserves block
   expect(chat.messages).toHaveLength(2);
   const invite = chat.messages.at(-1)?.duelCode;
   expect(invite).toBeTruthy();
-  expect((await call("invites/" + invite + "/join", a.token, {})).status).toBe(200);
+  // The local harness shares a DUEL namespace between deployments. Wire this
+  // instance to the same account namespace as its isolated review router.
+  const duel = await directoryStub(env).lookup(invite!);
+  await runInDurableObject(duelStub(env, duel!), instance => {
+    Object.assign(instance, { env: { ...env, ACCOUNTS: env.REVIEW_ACCOUNTS } });
+  });
+  expect(await (await call("invites/" + invite + "/join", a.token, {})).json()).toMatchObject({
+    status: "active", players: [{ id: b.user.id }, { id: a.user.id }],
+  });
+  expect(await (await call("duels/" + duel, b.token)).json()).toMatchObject({ action: "pick" });
   expect((await call(t + "/action", a.token, {action:"block"})).status).toBe(200);
   expect((await call("auth/logout", a.token, {})).ok).toBe(true);
   expect((await call("me", a.token)).status).toBe(401);

@@ -48,7 +48,7 @@ describe("answer statistics", () => {
 
   it("also records duel answers", async () => {
     const anna = await Player.signUp("Anna");
-    const duel = await anna.call<{ id: string; categoryChoices: string[] }>("POST", "/duels");
+    const duel = await anna.startDuel(await Player.signUp("Bo"));
     await anna.call("POST", `/duels/${duel.id}/category`, { category: duel.categoryChoices[0] });
     const q = await anna.call<QuestionView>("POST", `/duels/${duel.id}/reveal`);
     const result = AnswerResultSchema.parse(await anna.call("POST", `/duels/${duel.id}/answer`, { round: 0, index: q.index, choice: 0 }));

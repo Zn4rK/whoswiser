@@ -27,7 +27,7 @@ import {
   type User,
 } from "@whoswiser/shared";
 import { bankIn, bankSv, sharedBank } from "./catalog";
-import { directoryStub, duelStub, socialStub, userStub, type Env } from "./env";
+import { accountStub, directoryStub, duelStub, socialStub, userStub, type Env } from "./env";
 import { answerResponse, peekStats, recordAnswer } from "./record";
 import { attempt, type Result } from "./result";
 
@@ -93,21 +93,36 @@ export class DuelDO extends SqliteDurableObject<Env> {
     await this.commit(true, false);
   }
 
-  private async hostActive(): Promise<boolean> {
-    const host = this.state?.players[0];
-    return !!host && !!await userStub(this.env, host.id).profile();
+  /** Check only the current two IDs. Never rely on a cached profile or require the other player to be online. */
+  private async accountsActive(joining?: string): Promise<boolean> {
+    const state = this.state;
+    if (!state) return false;
+    const host = state.players[0]!.id;
+    const other = state.players[1]?.id ?? (joining === host ? undefined : joining);
+    const active = await accountStub(this.env).hasAccounts(host, other);
+    return active && this.state === state;
   }
 
-  private async permits(userId: string) {
+  private moveError(userId: string): Result<never> | undefined {
+    if (!this.state || seatOf(this.state, userId) === null) return unknownDuel;
+    if (this.state.players.length < 2) return { ok: false, code: "not_your_turn", message: "Waiting for an opponent" };
+  }
+
+  private async permits(userId: string, joining = false) {
     const host = this.state?.players[0]?.id;
     if (!host) return false;
+    const [active, profile] = await Promise.all([
+      this.accountsActive(joining ? userId : undefined),
+      userStub(this.env, host).profile(),
+    ]);
+    if (!active || !profile) return false;
     if (host === userId) return true;
     if (!userId) return !this.state?.friendLink;
     return socialStub(this.env).permitsDuel(host, userId, this.state?.friendLink);
   }
 
   async invite(userId: string): Promise<Result<InviteInfo>> {
-    if (!await this.hostActive() || !await this.permits(userId)) return unknownDuel;
+    if (!await this.permits(userId)) return unknownDuel;
     return attempt(() => {
       const state = this.loaded();
       const view = viewFor(state, 0, bankSv);
@@ -115,14 +130,14 @@ export class DuelDO extends SqliteDurableObject<Env> {
         code: state.code,
         duelId: state.id,
         hostName: state.players[0]!.name,
-        joinable: view.status === "open",
+        joinable: view.status === "open" && (state.deadline === null || state.deadline >= Date.now()),
         yours: seatOf(state, userId) !== null,
       };
     });
   }
 
   async join(user: User, language: Language): Promise<Result<DuelView>> {
-    if (!await this.hostActive() || !await this.permits(user.id)) return unknownDuel;
+    if (!await this.permits(user.id, true)) return unknownDuel;
     return this.mutate((state) => {
       joinDuel(state, user, Date.now());
       const seat = this.seat(user.id);
@@ -134,6 +149,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
   async view(userId: string, language?: Language): Promise<Result<DuelView>> {
     const seat = attempt(() => this.seat(userId));
     if (!seat.ok) return seat;
+    if (!await this.accountsActive()) return unknownDuel;
     const changed = language !== undefined && setLanguage(this.loaded(), seat.value, language);
     if (settle(this.loaded(), bankSv, Date.now())) await this.commit();
     else if (changed) await this.commit(false, false);
@@ -141,11 +157,14 @@ export class DuelDO extends SqliteDurableObject<Env> {
   }
 
   async pick(userId: string, category: string, language: Language, open = false): Promise<Result<PickCategoryResult>> {
-    if (!this.state) return unknownDuel;
-    const [seenLists, quarantined] = await Promise.all([
+    const denied = this.moveError(userId);
+    if (denied) return denied;
+    const [active, seenLists, quarantined] = await Promise.all([
+      this.accountsActive(),
       Promise.all(this.loaded().players.map((p) => userStub(this.env, p.id).seen())),
       directoryStub(this.env).quarantined(),
     ]);
+    if (!active) return unknownDuel;
     let picked: string[] = [];
     const result = await this.mutate((state) => {
       const seat = this.seat(userId);
@@ -162,6 +181,9 @@ export class DuelDO extends SqliteDurableObject<Env> {
   }
 
   async reveal(userId: string, language: Language): Promise<Result<QuestionView>> {
+    const denied = this.moveError(userId);
+    if (denied) return denied;
+    if (!await this.accountsActive()) return unknownDuel;
     return this.mutate((state) => {
       const seat = this.seat(userId);
       setLanguage(state, seat, language);
@@ -170,7 +192,11 @@ export class DuelDO extends SqliteDurableObject<Env> {
   }
 
   async answer(userId: string, request: AnswerRequest, language: Language, stream = false): Promise<Result<Response>> {
-    if (!this.state) return unknownDuel;
+    const denied = this.moveError(userId);
+    if (denied) return denied;
+    // Time the answer when it arrives, before checking both accounts.
+    const receivedAt = Date.now();
+    if (!await this.accountsActive()) return unknownDuel;
     const slotOf = () => {
       const seat = seatOf(this.loaded(), userId);
       return seat === null ? undefined : this.loaded().rounds[request.round]?.slots[seat][request.index];
@@ -178,7 +204,7 @@ export class DuelDO extends SqliteDurableObject<Env> {
     const fresh = isPending(slotOf());
     // Lock the choice and the turn alarm here. Neither player's home index
     // should add a remote round trip to the first line of the answer.
-    const result = await this.mutate((state) => answerQuestion(state, this.seat(userId), request, bankIn(language), Date.now()), !stream);
+    const result = await this.mutate((state) => answerQuestion(state, this.seat(userId), request, bankIn(language), receivedAt), !stream);
     if (!result.ok) return result;
     if (!this.state) return unknownDuel;
     if (stream) this.ctx.waitUntil(this.notifyPlayers(this.state));
@@ -199,8 +225,11 @@ export class DuelDO extends SqliteDurableObject<Env> {
     // Keep a second request from allocating another code while the first awaits the new duel.
     const rematchId = await this.ctx.blockConcurrencyWhile(async () => {
       // The account can already be gone while this duel is still queued for cleanup.
-      const players = await Promise.all(state.players.map((player) => userStub(this.env, player.id).profile()));
-      if (players.some((player) => !player)) return null;
+      const [active, players] = await Promise.all([
+        this.accountsActive(),
+        Promise.all(state.players.map((player) => userStub(this.env, player.id).profile())),
+      ]);
+      if (!active || players.some((player) => !player)) return null;
       if (!await socialStub(this.env).permitsDuel(state.players[0]!.id, state.players[1]!.id, state.friendLink)) return null;
       if (state.rematchId) return state.rematchId;
       const newId = crypto.randomUUID();
@@ -222,7 +251,9 @@ export class DuelDO extends SqliteDurableObject<Env> {
   /** WebSocket upgrade (already authenticated by the router). Hibernates between messages. */
   async fetch(request: Request): Promise<Response> {
     const userId = new URL(request.url).searchParams.get("user") ?? "";
-    if (!this.state || seatOf(this.state, userId) === null) return new Response("Not a player", { status: 403 });
+    if (!this.state || seatOf(this.state, userId) === null || !await this.accountsActive()) {
+      return new Response("Not a player", { status: 403 });
+    }
     const pair = new WebSocketPair();
     this.ctx.acceptWebSocket(pair[1], [userId]);
     return new Response(null, { status: 101, webSocket: pair[0] });

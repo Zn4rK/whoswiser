@@ -28,8 +28,7 @@ it("sends a verdict before stats resolve, and keeps the recording alive after di
 it("streams a locked duel answer while the opponent's home index is blocked", async () => {
   const anna = await Player.signUp("Anna");
   const bo = await Player.signUp("Bo");
-  const duel = await anna.call<DuelView>("POST", "/duels");
-  await bo.call("POST", `/invites/${duel.code}/join`);
+  const duel = await anna.startDuel(bo);
   const path = "/duels/" + duel.id;
   await anna.call("POST", path + "/category", { category: duel.categoryChoices[0], open: true });
 
@@ -84,7 +83,7 @@ for (const mode of ["pool", "duel"]) {
     const user = await Player.signUp("Alva");
     let path: string;
     if (mode === "duel") {
-      const duel = await user.call<DuelView>("POST", "/duels");
+      const duel = await user.startDuel(await Player.signUp("Bo"));
       path = "/duels/" + duel.id;
       await user.call("POST", path + "/category", { category: duel.categoryChoices[0] });
     } else {
