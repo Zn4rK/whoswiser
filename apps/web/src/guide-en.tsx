@@ -27,13 +27,21 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
     {
       id: "duell", label: "Duels", title: "Challenge a friend",
       body: <>
-        <p>Both players need to sign in. Choose <strong>New duel</strong> and share the link or the
-          five-character code. The other player can select <strong>Duel code</strong> in the app and enter the code.</p>
+        <p>Both players need the app and their own account. Sign in with Apple or Google, choose <strong>New duel</strong>
+          and share the invitation. The first round starts when the other player signs in and accepts.</p>
+        <p>Got an invitation? Open the link on your phone for download instructions. If you only have the five
+          characters, enter them on the <a href="/">home page</a>. Once you’re signed in, choose <strong>Duel code</strong>
+          in the app and enter the code. Invitations expire after 48 hours.</p>
+        <details>
+          <summary>I have a duel code but can’t download the app</summary>
+          <p>During the private beta you also need an invitation to test the app through TestFlight or Google Play.
+            If you haven’t received one, you can contact us at {contact}.</p>
+        </details>
         <details>
           <summary>Can we play in different languages?</summary>
           <p>Yes. Choose <strong>Question language</strong> in <strong>Profile</strong>. If one of you plays in
             Swedish and the other in English, you get the same questions in your own language. We pick questions
-            for an international audience. This also applies if you start before your opponent joins.</p>
+            for an international audience. If you both play in Swedish, you can also get questions specific to Sweden.</p>
         </details>
         <details>
           <summary>How do I add a friend?</summary>

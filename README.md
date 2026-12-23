@@ -6,7 +6,7 @@ A quiz in Swedish and English with native clients for [Android](apps/android/REA
 Jetpack Compose, Android 8+) and [iOS](apps/ios/README.md) (SwiftUI, iOS 17+).
 The apps, [Soffquiz website](https://whoswiser.com/) and TV share one [Cloudflare Worker](apps/worker/README.md).
 
-- **Duell** pairs two signed-in players for six rounds of three questions. Share a link or a five-character invitation code. Both players need an [Apple or Google login](apps/worker/README.md#auth).
+- **Duell** pairs two signed-in players for six rounds of three questions. Share a link or a five-character invitation code. Both players need [accounts](apps/worker/README.md#auth). The invitation expires after 48 hours. The first turn and its timer only start once a second account accepts.
 - **Vänner** lets signed-in players exchange a private friend code, approve requests, chat one-to-one and invite a friend to a duel. [Community rules](https://whoswiser.com/regler) cover consent, reporting, blocking and deletion.
 - **Mot alla** ranks players on a fixed set of ten questions. Choose a category or play a mixed set.
 - **Soffquiz** lets one phone host a room and optionally show questions on TV. Others can vote and answer in the app or their browser without an account.
@@ -31,7 +31,7 @@ Account deletion is available in Profile and [on the web](https://whoswiser.com/
 
 Players can choose their interface and question languages independently in **Profile**.
 Each question has one id and answer key. In a bilingual duel, each player reads the same
-questions in their own language. Until the opponent joins, and whenever someone plays in English,
+questions in their own language. Whenever someone plays in English,
 new rounds use the international selection. A Swedish-only match can also include local questions.
 Soffquiz guests use their app's question language or choose one when joining on the web. The TV uses the host's question language.
 [How it works](packages/shared/README.md#languages) ·
@@ -305,7 +305,7 @@ expanding cards use the result already on the phone.
 | `/play/ABC456` | Join from a QR code |
 | [TV](https://whoswiser.com/tv) or `/tv/ABC456` | Show questions and votes on a screen |
 | `/cast` | Google Cast Web Receiver |
-| `/join/ABC45` | Open or copy a five-character duel invitation |
+| `/join/ABC45` | Install the app, open a duel invitation or copy its five-character code |
 
 ## Run it
 

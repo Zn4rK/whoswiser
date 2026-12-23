@@ -1,8 +1,12 @@
 import type { Language } from "@whoswiser/shared";
 
 // Duel invitations are app links. Only the six-character room code opens a web game.
+export function duelCode(input: string) {
+  return /^[A-HJKMNP-Z2-9]{5}$/i.test(input) ? input.toUpperCase() : undefined;
+}
+
 export function duelInvite(path: string) {
-  return /^\/join\/([A-HJKMNP-Z2-9]{5})\/?$/i.exec(path)?.[1]?.toUpperCase();
+  return duelCode(/^\/join\/([^/]+)\/?$/i.exec(path)?.[1] ?? "");
 }
 
 export function roomPath(path: string) {

@@ -718,7 +718,23 @@ async function play(browser, client) {
   await mira.goto("/join/abc45");
   const invitation = mira.getByRole("link", { name: "Öppna i appen" });
   assert.equal(await invitation.getAttribute("href"), "whoswiser://join/ABC45");
+  await mira.getByRole("button", { name: "Android" }).click();
+  await mira.getByRole("link", { name: "Google Play" }).waitFor();
+  await mira.getByText(/Ni behöver varsitt konto/).waitFor();
   await shot(mira, "invite");
+  for (const entry of ["/", "/play"]) {
+    await mira.goto(entry);
+    await mira.getByRole("textbox", { name: "Rumskod" }).fill("abc45");
+    await mira.locator("form button").click();
+    await mira.waitForURL(base + "/join/ABC45");
+    assert.equal(await invitation.getAttribute("href"), "whoswiser://join/ABC45");
+  }
+  await tv.goto("/join/abc45?lang=sv&ignored=1");
+  const scan = tv.locator(".invite-qr img");
+  await scan.evaluate(image => image.decode());
+  const invitePNG = PNG.sync.read(await scan.screenshot());
+  assert.equal(decode(new Uint8ClampedArray(invitePNG.data), invitePNG.width, invitePNG.height)?.data,
+    base + "/join/ABC45?lang=sv", "A duel QR code keeps only the code and language");
   const host = await nativeHost(client);
   const { code } = host;
   for (const path of ["/pool", "/host", "/host/" + code]) {

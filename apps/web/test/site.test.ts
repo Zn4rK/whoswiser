@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { duelInvite, roomPath } from "../src/site";
+import { duelCode, duelInvite, roomPath } from "../src/site";
 
 it("keeps the web game limited to rooms and the Cast receiver", () => {
   for (const mode of ["play", "tv"]) {
@@ -13,6 +13,10 @@ it("keeps the web game limited to rooms and the Cast receiver", () => {
 });
 
 it("only forwards valid app invitation codes", () => {
+  expect(duelCode("abc45")).toBe("ABC45");
+  for (const raw of ["ABC456", "ABC4", "ABC4L", "ABC4O", "A0C45", "ABC45/", "ABC45?"]) {
+    expect(duelCode(raw)).toBeUndefined();
+  }
   expect(duelInvite("/join/abc45/")).toBe("ABC45");
   for (const path of ["/join/ABC456", "/join/abc", "/join/AB015", "/join/ABC45/foo", "/join/%20", "/play/ABC456"]) {
     expect(duelInvite(path)).toBeUndefined();

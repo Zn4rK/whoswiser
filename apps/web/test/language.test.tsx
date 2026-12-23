@@ -130,7 +130,7 @@ it("hands only a valid public room code to the app and keeps review rooms isolat
   expect(render(action)).toBe("");
 });
 
-it("uses playable English counts on the landing page and preserves the duel link", () => {
+it("uses playable English counts on the landing page", () => {
   const html = renderToStaticMarkup(<Landing/>);
   expect(html).toContain('href="?lang=sv">Svenska</a>');
   expect(render(<Landing/>, "sv")).toContain('href="?lang=en">English</a>');
@@ -139,9 +139,33 @@ it("uses playable English counts on the landing page and preserves the duel link
   for (const { en } of CATEGORIES) expect(html).toContain(">" + en + "</strong>");
   expect(html).toContain("Join quiz");
   expect(html).toContain("Play Everyone");
+});
+
+it("guides both players to the right beta installation without creating a web duel", () => {
+  vi.stubGlobal("navigator", { userAgent: "Mozilla/5.0 (iPhone)" });
   const invite = render(<Landing invite="ABC23"/>);
   expect(invite).toContain("Copy duel code ABC23");
   expect(invite).toContain('href="whoswiser://join/ABC23"');
+  expect(invite).toContain("Both players need their own account");
+  expect(invite).toContain("Apple or Google");
+  expect(invite).toContain("separate beta invitation");
+  expect(invite).toContain("apps.apple.com/app/testflight/id899247664");
+  expect(invite).toContain('href="?lang=sv"');
+  expect(invite).not.toContain("<form");
+  vi.stubGlobal("navigator", { userAgent: "Mozilla/5.0 (Linux; Android 14)" });
+  const swedish = render(<Landing invite="ABC23"/>, "sv");
+  expect(swedish).toContain("Ni behöver varsitt konto");
+  expect(swedish).toContain("Kopiera duellkod ABC23");
+  expect(swedish).toContain("play.google.com/store/apps/details?id=com.eagerpatch.whoswiser");
+  expect(swedish).toContain('href="/sv/support#duell"');
+  expect(swedish).not.toContain("TestFlight");
+  expect(render(<Landing invalid/>)).not.toContain("whoswiser://join/");
+  for (const host of ["whoswiser-review", "whoswiser-play-review"]) {
+    vi.stubGlobal("location", new URL("https://" + host + ".eagerpatch.workers.dev/join/ABC23"));
+    const demo = render(<Landing invite="ABC23"/>);
+    expect(demo).toContain("demo accounts");
+    expect(demo).not.toMatch(/whoswiser:\/\/join|play\.google\.com|apps\.apple\.com/);
+  }
 });
 
 it("preserves help links and section anchors in both sets of standalone guides", () => {

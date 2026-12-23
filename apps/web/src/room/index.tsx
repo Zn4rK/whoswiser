@@ -3,6 +3,7 @@ import { LanguageContext, locales, localizeDocument, useLocale } from "../locale
 import { guestPreference, roomLocale, type Preference } from "./language";
 import { APP_NAME, RoomCodeSchema, RoomTicketSchema, type RoomView } from "@whoswiser/shared";
 import { safeStorage } from "../backend/storage";
+import { duelCode } from "../site";
 import { connectRoom, type Move, type Notice } from "./connection";
 import { tvWakeLock } from "./awake";
 import { castSounds } from "./sound";
@@ -248,7 +249,12 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     else if (receiver) content = <Intro tv><p>{t("Välj ett rum på mobilen.", "Choose a room on your phone.")}</p></Intro>;
     else content = <Intro tv={tv} ticket>
       <p>{tv ? t("Ange koden från värdens app för att visa quizet här.", "Enter the code from the host’s app to show the quiz here.") : t("Hämta rumskoden från tv:n eller den som leder quizet.", "Find the room code on the TV or ask the host.")}</p>
-      <Entry code label={t("Rumskod", "Room code")} submit={tv ? t("Visa på skärmen", "Show quiz") : t("Gå vidare", "Continue")} send={open} />
+      <Entry code label={t("Rumskod", "Room code")} submit={tv ? t("Visa på skärmen", "Show quiz") : t("Gå vidare", "Continue")}
+        send={input => {
+          const invite = guest && duelCode(input);
+          if (invite) location.assign("/join/" + invite);
+          else open(input);
+        }} />
       <a className="sofa-link" href="/">{t("Till startsidan", "Back to home")}</a>
     </Intro>;
   } else if (guest && !room.you && room.phase === "lobby") {

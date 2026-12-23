@@ -6,7 +6,9 @@ import { checkIcon, svg } from "./ui/dom";
 import { SiteFooter } from "./ui/site-footer";
 import { subjectIcon } from "./ui/subjects";
 import { SubjectModel, TopicModels } from "./ui/topic-art";
-import { arrow, FeatureHeading, ModeArt, phoneIcon, Playroom, tvIcon } from "./ui/playroom";
+import { DuelInvite } from "./duel-invite";
+import { duelCode } from "./site";
+import { arrow, ModeArt, phoneIcon, Playroom, tvIcon } from "./ui/playroom";
 
 declare const __CATEGORY_TOTALS__: Record<"sv" | "en", Record<string, number>>;
 
@@ -16,6 +18,8 @@ function JoinRoom() {
   const [error, setError] = useState(false);
   return <form className="join-room" onSubmit={event => {
     event.preventDefault();
+    const invite = duelCode(code);
+    if (invite) return location.assign("/join/" + invite);
     const parsed = RoomCodeSchema.safeParse(code);
     if (parsed.success) location.assign("/play/" + parsed.data);
     else setError(true);
@@ -34,32 +38,6 @@ function JoinRoom() {
   </form>;
 }
 
-function Invitation({ code }: { code: string }) {
-  const { t } = useLocale();
-  const [feedback, setFeedback] = useState("");
-  async function copy() {
-    try {
-      await navigator.clipboard.writeText(code);
-      setFeedback(t("Koden är kopierad!", "Code copied!"));
-    } catch {
-      setFeedback(t("Ange koden i appen.", "Enter the code in the app."));
-    }
-  }
-  return <>
-    <FeatureHeading mode="duel" title={t("Du har blivit utmanad på duell!", "You’ve been challenged to a duel!")}/>
-    <button className="invite-code" onClick={copy} aria-label={t("Kopiera duellkod ", "Copy duel code ") + code}>
-      {code} {svg(<path d="M7 6V3h14v14h-3M3 7h13v14H3Z"/>, 2)}
-    </button>
-    {feedback && <span role="status">{feedback}</span>}
-    <a className="sun-button" href={"whoswiser://join/" + code}>{t("Öppna i appen", "Open in app")} {arrow}</a>
-    <p>{t(
-      <>Logga in med Apple eller Google i appen. Du kan också välja <b>Duellkod</b> och skriva in koden ovan.</>,
-      <>Sign in with Apple or Google in the app. You can also select <b>Duel code</b> and enter the code above.</>,
-    )}</p>
-    <a href="/">{t("Till soffquiz", "Back to Couch Quiz")}</a>
-  </>;
-}
-
 const modes = (t: Localize) => [
   { id: "sofa", name: t("Soffquiz", "Couch Quiz"), label: t("Upp till 100 spelare", "Up to 100 players"), text: t("Rösta på ämnen, svara på mobilen och se vem som prickade rätt på tv:n.", "Vote on categories, answer on your phone and see who got it right on the TV.") },
   { id: "duel", name: t("Duell", "Duel"), label: t("1 mot 1", "1 vs 1"), text: t("Utmana en vän i sex ronder. Ni turas om att välja kategori och får tre frågor per rond.", "Challenge a friend to six rounds. Take turns picking a category and answer three questions per round.") },
@@ -71,7 +49,7 @@ const faq = (t: Localize) => [
     t("Ja. Välj frågespråk i din profil eller när du går med på webben. Ni får samma frågor på svenska eller engelska. Tv:n följer värdens språk.",
       "Yes. Pick your question language in your profile or when joining on the web. You’ll get the same questions in English or Swedish. The TV uses the host’s language.")],
   [t("Behöver alla ladda ner appen?", "Does everyone need the app?"),
-    t("Bara värden behöver appen. Har du den också? Välj Soffquiz och ange rumskoden. Du kan också skanna QR-koden och spela direkt i webbläsaren. Inget konto behövs för Soffquiz.", "Only the host needs the app. If you have it too, choose Couch Quiz and enter the room code. You can also scan the QR code and play in your browser. Couch Quiz works without an account.")],
+    t("I en duell behöver båda appen och varsitt konto. I Soffquiz räcker det att värden har appen. Gäster kan skanna QR-koden och spela i webbläsaren utan konto.", "For a duel, both players need the app and their own account. For Couch Quiz, only the host needs the app. Guests can scan the QR code and play in their browser without an account.")],
   [t("När behöver jag ett konto?", "When do I need an account?"),
     t("För att spela dueller, lägga till vänner och chatta loggar du in med Apple eller Google i appen. Du kan spela Mot alla och Soffquiz som gäst.", "Sign in with Apple or Google in the app to play duels, add friends and chat. You can play Couch Quiz and Play Everyone as a guest.")],
   [t("Hur lägger jag till en vän?", "How do I add a friend?"),
@@ -236,14 +214,13 @@ export function Landing({ invite, invalid, offline, formerHost }: LandingProps) 
     const target = location.hash.slice(1);
     if (target) document.getElementById(target)?.scrollIntoView();
   }, []);
-  if (offline || invalid || invite) return <main className="front handoff">
+  if (invite) return <DuelInvite code={invite}/>;
+  if (offline || invalid) return <main className="front handoff">
     <section>
-      {!invite && <Playroom/>}
+      <Playroom/>
       <a href="/">{wordmark()}</a>
-      {invite ? <Invitation code={invite}/> : <>
-        <h1>{offline ? t("Det gick inte att ladda quizet.", "Couldn’t load the quiz.") : t("Duellkoden i länken är ogiltig.", "This link has an invalid duel code.")}</h1>
-        <a className="sun-button" href={offline ? location.href : "/"}>{offline ? t("Försök igen", "Try again") : t("Till soffquiz", "Back to Couch Quiz")}</a>
-      </>}
+      <h1>{offline ? t("Det gick inte att ladda quizet.", "Couldn’t load the quiz.") : t("Duellkoden i länken är ogiltig.", "This link has an invalid duel code.")}</h1>
+      <a className="sun-button" href={offline ? location.href : "/"}>{offline ? t("Försök igen", "Try again") : t("Till soffquiz", "Back to Couch Quiz")}</a>
     </section>
   </main>;
 

@@ -15,7 +15,7 @@ live in the [Android](../android/README.md) and [iOS](../ios/README.md) apps.
 | `/host`, `/host/:code` | Retired links return to the guest entrance and explain how to host in the app |
 | `/tv`, `/tv/:code` | Large-screen display with a QR code and live updates |
 | `/cast` | Web Receiver for Google Cast application `DF92C4B2` |
-| `/join/:code` | Validate a duel code locally and offer `whoswiser://join/:code` plus a copy button |
+| `/join/:code` | Install instructions, code copy, `whoswiser://join/:code` on phones and a local QR code on desktop |
 | `/support`, `/en/support`, `/sv/support` | Get help with accounts, challenges, Soffquiz or reporting and contact Eagerpatch AB |
 | `/integritet`, `/en/privacy`, `/sv/integritet` | Read the privacy policy, who can see data, how long we keep it and how to request deletion |
 | `/regler` | Read the in-app friends and chat rules. Link to `#anmal` for reporting and blocking, or `#sparas` for data retention |
@@ -30,6 +30,13 @@ The [Worker](../worker/README.md#soffquiz-traffic-and-cost) rejects browser atte
 to create and control a room. Each guest gets a random
 ticket stored per room. Neither the host token nor that ticket appears in the URL or
 QR code. The receiver only gets a room code and a sound preference.
+
+The home and guest entry forms also recognize five-character duel codes. They open
+the app invitation page without contacting the game API. Both players need their
+own account, and the first turn starts when the second player accepts in the app.
+During private testing the page explains how to install through an existing
+TestFlight or Google Play invitation. The code grants no beta access. Update
+`InstallGame` in `src/duel-invite.tsx` and both support guides at public launch.
 
 On whoswiser.com a player can choose **Open in app** before joining. The link
 `whoswiser://play/ABC234` fills in the room code. The player confirms a name in

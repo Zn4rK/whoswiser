@@ -74,6 +74,14 @@ async function boot() {
   const invalid = !invite && (path === "/join" || path.startsWith("/join/"));
   if (!invite && !invalid && (path !== "/" || location.hash.startsWith("#/") || location.search.includes("backend="))) history.replaceState(null, "", "/");
   document.title = (invite || invalid ? t("Duellinbjudan", "Duel invitation") : t("Soffquiz", "Couch Quiz")) + " · " + APP_NAME;
+  if (invite) {
+    const description = t("Ladda ner appen och logga in för att tacka ja till duellen. Ni behöver varsitt konto.",
+      "Download the app and sign in to accept the duel. Each player needs their own account.");
+    document.querySelector('meta[property="og:title"]')?.setAttribute("content", document.title);
+    for (const meta of document.querySelectorAll('meta[name="description"], meta[property="og:description"]')) {
+      meta.setAttribute("content", description);
+    }
+  }
   render(<Landing invite={invite} invalid={invalid} formerHost={/^\/host(?:\/|$)/.test(path)} />);
 }
 

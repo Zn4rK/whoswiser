@@ -35,13 +35,21 @@ const support: Section[] = [
   {
     id: "duell", label: "Dueller", title: "Utmana en vän",
     body: <>
-      <p>Båda behöver vara inloggade. Välj <strong>Ny duell</strong> och dela länken eller koden med
-        fem tecken. Den andra spelaren kan välja <strong>Duellkod</strong> i appen och skriva in koden.</p>
+      <p>Ni behöver appen och varsitt konto. Logga in med Apple eller Google, välj <strong>Ny duell</strong>
+        och dela inbjudan. Första ronden börjar när den andra spelaren har loggat in och tackat ja.</p>
+      <p>Har du fått en inbjudan? Öppna länken på mobilen för att se hur du laddar ner appen.
+        Om du bara har de fem tecknen kan du ange dem på <a href="/">startsidan</a>. När du är inloggad
+        i appen väljer du <strong>Duellkod</strong> och anger koden. Inbjudan gäller i 48 timmar.</p>
+      <details>
+        <summary>Jag har en duellkod men kan inte ladda ner appen</summary>
+        <p>Under den privata betan behöver du också en testinbjudan till TestFlight eller Google Play.
+          Har du ingen testinbjudan kan du kontakta oss på {contact}.</p>
+      </details>
       <details>
         <summary>Kan vi spela på olika språk?</summary>
         <p>Ja. Välj <strong>Frågornas språk</strong> under <strong>Profil</strong>. Med svenska och engelska i samma
           duell får ni samma frågor på varsitt språk. Vi väljer frågor som fungerar internationellt.
-          Om du spelar första rundan innan din motståndare går med använder vi också det urvalet.</p>
+          Spelar ni båda på svenska kan ni även få frågor om svenska förhållanden.</p>
       </details>
       <details>
         <summary>Hur lägger jag till någon som vän?</summary>
