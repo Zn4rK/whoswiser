@@ -1,7 +1,7 @@
 import SwiftUI
 
 enum AccountIntent: Hashable {
-    case start, join(String), existing(String), friends
+    case start, join(String), existing(String), friends, quizzes
 }
 
 enum MainTab { case play, friends, profile }
@@ -9,7 +9,7 @@ enum MainTab { case play, friends, profile }
 enum Screen: Hashable {
     case account(AccountIntent)
     case friends, chat(String, challenge: Bool)
-    case duel(String), pool, profile, join(String), host, guest(String), results(String)
+    case duel(String), pool, profile, join(String), host, guest(String), quizzes, results(String)
     case play(path: String, opponent: String?, opening: OpeningQuestion?, press: TopicPress?)
 }
 
@@ -206,6 +206,8 @@ final class Game {
             path = [.duel(id)]
         case .friends:
             path = [.friends]
+        case .quizzes:
+            path = [.quizzes]
         }
     }
 
@@ -339,6 +341,9 @@ struct WhosWiserApp: App {
                         if game.signedIn { JoinView(code: code) }
                         else { AccountGate(intent: .join(code)) }
                     case .host: LiveRoom()
+                    case .quizzes:
+                        if game.signedIn { RoomQuizzes().id(game.player?.id) }
+                        else { AccountGate(intent: .quizzes) }
                     case .guest(let code):
                         if let guest = game.guestRoom, guest.seat.code == code {
                             LiveRoom(guest: guest.seat, initial: guest.snapshot)

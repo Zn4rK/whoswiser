@@ -130,11 +130,21 @@ Varje kort visar frågans kategori och rätt svar. Vid en miss ser du också dit
 
 Tryck på ett kort med pil för att fälla ut förklaringen, källan och andelen rätt när uppgifterna finns. Appen läser allt från det hämtade resultatet. **Byt ämne** och **Spela igen** ligger kvar längst ned när du rullar. Om alla omgångar är spelade kan du välja ett annat ämne.
 
+## Egna frågor och Året 2026
+
+Välj **Soffquiz → Mina quiz → Skapa quiz**. Logga in med Apple eller Google om du spelar som gäst. Du kan förbereda upp till 12 quiz med 1–20 frågor per quiz utan att öppna ett rum.
+
+Ge quizet ett namn. Tryck på **Lägg till fråga**, fyll i fyra olika svar och markera bokstaven för rätt svar. Lägg gärna till en förklaring som visas efter svaret. Tryck på **Klar** för varje fråga och sedan **Spara quiz**. För att ändra ett sparat quiz trycker du på det i listan. Menyn med tre punkter låter dig också radera det.
+
+Som värd öppnar du **Välj quiz** i lobbyn. Välj ett sparat quiz, skapa ett nytt med **Spara och välj**, eller välj **Året 2026** med 20 frågor om bland annat Sverige och musik. Årsquizet finns på svenska och engelska och kräver inget konto. Dina egna frågor visas precis som du skrev dem. Alla med rumskoden kan se dem under spelet. Den som bara spelar behöver aldrig logga in.
+
+Rummet använder en kopia av det valda quizet. Om du redigerar det utanför lobbyn behöver du välja det på nytt för att få med ändringarna. Vill ni rösta igen före start trycker du på quizets namn i lobbyn och väljer **Röstning**. Spelarna behåller sina tidigare röster.
+
 ## Spela i någon annans rum
 
 Välj **Soffquiz → Gå med i rum**. Kontrollera koden och ditt namn innan du trycker på **Gå med**. Du får använda ett eget namn på 1–16 tecken för just det här rummet. Om någon redan har samma namn kan du ändra det direkt. Ditt profilnamn förblir detsamma.
 
-I lobbyn kan du rösta och se dina egna val. När värden startar kommer frågorna automatiskt till din telefon. Svara på skärmen för att få din egen återkoppling. Efter varje fråga ser du facit och poängställningen. Stanna kvar vid slutresultatet om ni ska spela igen.
+I lobbyn kan du rösta och se dina egna val eller se vilket färdigt quiz värden har valt. När värden startar kommer frågorna automatiskt till din telefon. Svara på skärmen för att få din egen återkoppling. Efter varje fråga ser du facit och poängställningen. Stanna kvar vid slutresultatet om ni ska spela igen.
 
 **Tillbaka** tar dig till startsidan med platsen kvar. Välj **Soffquiz** och tryck på genvägen med rumskoden för att fortsätta, även efter en omstart. Genvägen döljs efter fyra timmar. Du kan skriva in koden igen för att återuppta ett aktivt rum bland dina 32 senaste. **Lämna rummet** tar bort din plats och dina poäng efter att du bekräftat.
 
@@ -144,7 +154,7 @@ Länken `whoswiser://home` öppnar appen. `whoswiser://play/ABC234` fyller i rum
 
 Som värd leder du quizet och spelar med ditt profilnamn i samma app. Välj **Byt namn** i lobbyn för att använda ett annat namn på 1–16 tecken i just det här rummet. Namnet följer med vid omspel och din profil behåller sitt vanliga namn. Vill du enbart vara spelledare kan du slå av **Jag spelar också** i lobbyn. Valet går att ändra tills du startar. Visa rumskoden för appspelarna eller låt vännerna skanna QR-koden med sina mobilkameror.
 
-I lobbyn kan alla spelare rösta på antal frågor, ämnen eller båda. Välj ett förslag eller ange **Eget antal** inom intervallet som visas. Välj upp till tre ämnen eller **Blandat** för hela frågebanken. Tryck på **Spara min röst** för att skicka valen. Du kan ändra rösten eller välja **Rensa** och **Ta bort min röst** fram till start. Värdens lobby visar löpande vilket antal och vilka ämnen som leder. Utan röster får ni tio blandade frågor.
+Med **Röstning** vald kan alla spelare rösta på antal frågor, ämnen eller båda. Välj ett förslag eller ange **Eget antal** inom intervallet som visas. Välj upp till tre ämnen eller **Blandat** för hela frågebanken. Tryck på **Spara min röst** för att skicka valen. Du kan ändra rösten eller välja **Rensa** och **Ta bort min röst** fram till start. Värdens lobby visar löpande vilket antal och vilka ämnen som leder. Utan röster får ni tio blandade frågor.
 
 Ämnesbilden, kategorin och rubriken flyttar upp ovanför frågan och ligger kvar under facit även i Soffquiz. Det gäller både när du spelar själv och när du bara leder quizet. I liggande helskärm delar kategori och rubrik en rad på mindre skärmar. Med **Minska rörelse** visas rubriken direkt på sin slutliga plats.
 

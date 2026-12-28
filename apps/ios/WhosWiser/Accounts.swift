@@ -71,7 +71,7 @@ extension Game {
             case .join, .existing:
                 openFeature(intent)
                 pendingCode = ""
-            case .friends:
+            case .friends, .quizzes:
                 openFeature(intent)
             }
         } else {
@@ -444,17 +444,40 @@ struct AccountGate: View {
         case .friends: .friends
         case .join: .code
         case .start, .existing: .duel
+        case .quizzes: .sofa
+        }
+    }
+
+    private var title: String {
+        switch intent {
+        case .friends: String(localized: "Vänner")
+        case .quizzes: String(localized: "Mina quiz")
+        default: String(localized: "Duell")
+        }
+    }
+
+    private var heading: String {
+        switch intent {
+        case .friends: String(localized: "Vänner kräver konto")
+        case .quizzes: String(localized: "Egna frågor i Soffquiz")
+        default: String(localized: "Dueller kräver konto")
+        }
+    }
+
+    private var detail: String {
+        switch intent {
+        case .friends: String(localized: "Logga in för att lägga till vänner, chatta och utmana varandra.")
+        case .quizzes: String(localized: "Logga in för att skapa och spara egna quiz. Vännerna kan spela som gäster.")
+        default: String(localized: "Båda spelarna behöver ett konto. Logga in med Apple eller Google för att fortsätta.")
         }
     }
 
     var body: some View {
-        Page(title: intent == .friends ? String(localized: "Vänner") : String(localized: "Duell"), root: game.activeTab == .friends) {
-            FeatureHeading(title: intent == .friends ? String(localized: "Vänner kräver konto") : String(localized: "Dueller kräver konto"),
-                           icon: illustration,
+        Page(title: title, root: game.activeTab == .friends) {
+            FeatureHeading(title: heading, icon: illustration,
                            color: intent == .friends ? .lavender : .sea)
             VStack(alignment: .leading, spacing: Space.row) {
-                Text(intent == .friends ? String(localized: "Logga in för att lägga till vänner, chatta och utmana varandra.") :
-                        String(localized: "Båda spelarna behöver ett konto. Logga in med Apple eller Google för att fortsätta."))
+                Text(detail)
                     .font(.gameBody).lineSpacing(2).foregroundStyle(Color.muted)
                 if case .join(let code) = intent, !code.isEmpty {
                     Text(String(localized: "Din duellkod är \(code)")).font(.gameLabel(17)).foregroundStyle(Color.accentPlum)

@@ -211,6 +211,17 @@ struct API {
         try socket("rooms/\(code)/ws")
     }
 
+    func saveQuiz(_ quiz: SofaQuiz) async throws -> SofaQuiz {
+        guard quiz.isValid else { throw Failure("bad_request") }
+        let payload = SofaQuiz(id: quiz.id, title: quiz.trimmedTitle, questions: quiz.questions.map(\.trimmed))
+        return try await request("rooms/quizzes", body: JSONEncoder().encode(payload))
+    }
+
+    func selectQuiz(_ id: String?, in room: Room) async throws -> Room {
+        let value: Any = id.map { $0 as Any } ?? NSNull()
+        return try await post("rooms/\(room.code)/quiz", ["game": room.gameNumber, "quizId": value])
+    }
+
     // Keep recovery well within the timer. These operations are safe to retry.
     func roomSnapshot(_ code: String) async throws -> Room {
         try await roomRequest("rooms/\(code)", body: nil)

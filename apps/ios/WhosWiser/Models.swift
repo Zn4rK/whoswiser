@@ -289,7 +289,64 @@ struct Profile: Decodable {
     let categories: [Category]
     let scopes: Scopes
 }
+/// The account library is private. A room only receives QuizInfo, never a draft.
+struct SofaQuiz: Codable, Equatable, Identifiable {
+    struct Item: Codable, Equatable {
+        var text = ""
+        var choices = Array(repeating: "", count: 4)
+        var correct = -1
+        var explanation: String?
+
+        var trimmed: Self {
+            let detail = explanation?.trimmingCharacters(in: .whitespacesAndNewlines) ?? ""
+            return Self(text: text.trimmingCharacters(in: .whitespacesAndNewlines),
+                        choices: choices.map { $0.trimmingCharacters(in: .whitespacesAndNewlines) },
+                        correct: correct, explanation: detail.isEmpty ? nil : detail)
+        }
+
+        var issue: String? {
+            let item = trimmed
+            if !SofaQuiz.valid(item.text, limit: 180) {
+                return String(localized: "Skriv en fråga med 1–180 tecken.")
+            }
+            if item.choices.count != 4 || !item.choices.allSatisfy({ SofaQuiz.valid($0, limit: 80) }) {
+                return String(localized: "Fyll i fyra svar med högst 80 tecken var.")
+            }
+            let distinct = Set(item.choices.map {
+                $0.precomposedStringWithCompatibilityMapping
+                    .replacingOccurrences(of: #"[\s\p{Cf}]+"#, with: " ", options: .regularExpression)
+                    .trimmingCharacters(in: .whitespaces).lowercased()
+            })
+            if distinct.count < 4 { return String(localized: "Alla fyra svar måste vara olika.") }
+            if !item.choices.indices.contains(correct) { return String(localized: "Markera rätt svar.") }
+            if let detail = item.explanation, !SofaQuiz.valid(detail, limit: 240) {
+                return String(localized: "Skriv förklaringen på en rad med högst 240 tecken.")
+            }
+            return nil
+        }
+    }
+
+    static let maxQuizzes = 12
+    static let maxItems = 20
+    var id: String?
+    var title = ""
+    var questions: [Item] = []
+    var trimmedTitle: String { title.trimmingCharacters(in: .whitespacesAndNewlines) }
+    var validTitle: Bool { Self.valid(trimmedTitle, limit: 48) }
+    var isValid: Bool {
+        validTitle && (1...Self.maxItems).contains(questions.count) && questions.allSatisfy { $0.issue == nil }
+    }
+    private static func valid(_ text: String, limit: Int) -> Bool {
+        (1...limit).contains(text.utf16.count) &&
+            text.rangeOfCharacter(from: .controlCharacters.union(.newlines)) == nil
+    }
+}
+
 struct Room: Decodable {
+    struct QuizInfo: Decodable {
+        let kind, title: String
+        let id: String?
+    }
     enum Phase: String, Decodable { case lobby, question, reveal, finished }
     struct Award: Decodable {
         let kind: String
@@ -359,6 +416,7 @@ struct Room: Decodable {
     let serverNow: Double
     var awards: [Award]? = nil
     var language: String? = nil
+    var quiz: QuizInfo? = nil
     var boardLanguage: AppLanguage { language.flatMap(AppLanguage.init(rawValue:)) ?? .current }
 
     /// Never infer personal time from the public clock or from a pending tap.
@@ -385,8 +443,9 @@ struct Room: Decodable {
                     answered: hasQuestion ? answered : 0, players: standings,
                     question: hasQuestion ? question : nil, correctChoice: revealed ? correctChoice : nil,
                     you: nil, choice: nil, yourAnswerCorrect: nil, yourElapsedMs: nil, details: revealed ? details : nil,
-                    voting: phase == .lobby ? ballot : nil, serverNow: serverNow,
-                    awards: phase == .finished ? awards : nil, language: language)
+                    voting: phase == .lobby && quiz == nil ? ballot : nil, serverNow: serverNow,
+                    awards: phase == .finished ? awards : nil, language: language,
+                    quiz: quiz.map { QuizInfo(kind: $0.kind, title: $0.title, id: nil) })
     }
 
     /// Scores arrive in descending order. Equal scores share a place on both displays.

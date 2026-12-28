@@ -132,7 +132,11 @@ struct SofaScreen: View {
                 if !names.isEmpty {
                     roster(names, size: min(27, span * 0.073))
                 }
-                if let voting = room.voting {
+                if let quiz = room.quiz {
+                    Text(verbatim: "\(quiz.title) • \(room.questionCount)")
+                        .font(.gameLabel(min(25, span * 0.065)))
+                        .lineLimit(2).minimumScaleFactor(0.70)
+                } else if let voting = room.voting {
                     Text("\(room.questionCount) • \(voting.summary)")
                         .font(.gameText(min(25, span * 0.065)))
                         .lineLimit(2).minimumScaleFactor(0.75)
@@ -144,7 +148,8 @@ struct SofaScreen: View {
                 let height = size.height * (wide ? 0.98 : 0.53)
                 let side = min(width * 0.90, height * 0.81)
                 VStack(spacing: height * 0.025) {
-                    Text("Skanna för att spela och rösta").font(.heading(min(32, height * 0.077)))
+                    Text(room.quiz == nil ? LocalizedStringKey("Skanna för att spela och rösta") : "Skanna för att spela")
+                        .font(.heading(min(32, height * 0.077)))
                         .lineLimit(1).minimumScaleFactor(0.68).padding(.horizontal, Space.item)
                     RoomQR(image: qr, code: room.code, side: side)
                 }

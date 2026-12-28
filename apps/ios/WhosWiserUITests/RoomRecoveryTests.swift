@@ -88,6 +88,42 @@ final class RoomRecoveryTests: XCTestCase {
 }
 
 final class RoomDisplayTests: XCTestCase {
+    func testLibraryIsPrivateAndAChosenQuizReplacesVotingOnAirPlay() throws {
+        var lobby = host(.lobby)
+        lobby.quiz = .init(kind: "custom", title: "Familjekampen", id: UUID().uuidString)
+        let board = lobby.publicDisplay
+        XCTAssertNil(board.voting)
+        XCTAssertEqual(board.quiz?.title, "Familjekampen")
+        XCTAssertNil(board.quiz?.id)
+        XCTAssertNil(board.question)
+        XCTAssertNil(board.correctChoice)
+        XCTAssertNil(board.details)
+        XCTAssertEqual(board.questionCount(in: .sv), "7 frågor")
+    }
+
+    func testLibraryValidatesAndEncodesDraft() throws {
+        var item = SofaQuiz.Item(text: " Vem? ", choices: ["A A", "B", "C", " a  a "], correct: 0)
+        XCTAssertNotNil(item.issue)
+        item.choices[3] = "D"
+        XCTAssertNil(item.issue)
+        item.correct = -1
+        XCTAssertNotNil(item.issue)
+        item.correct = 3
+        item.explanation = "  "
+        XCTAssertNil(item.trimmed.explanation)
+        XCTAssertEqual(item.trimmed.text, "Vem?")
+        var quiz = SofaQuiz(title: "Kul", questions: [item.trimmed])
+        XCTAssertTrue(quiz.isValid)
+        let data = try JSONEncoder().encode(quiz)
+        XCTAssertEqual(try JSONDecoder().decode(SofaQuiz.self, from: data), quiz)
+        XCTAssertFalse(String(decoding: data, as: UTF8.self).contains(#""id""#))
+        quiz.title = String(repeating: "a", count: 49)
+        XCTAssertFalse(quiz.isValid)
+        quiz.title = "Kul"
+        quiz.questions = Array(repeating: item, count: 21)
+        XCTAssertFalse(quiz.isValid)
+    }
+
     // Include private fields and stale data from other phases deliberately.
     // The display should trust the server phase, even on a late snapshot.
     private func host(_ phase: Room.Phase, players: [Room.Guest] = [

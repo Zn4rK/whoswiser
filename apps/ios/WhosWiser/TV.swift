@@ -55,6 +55,8 @@ struct LiveRoom: View {
     private let television = Television.shared
 
     @State private var showVote = false
+    @State private var showQuizzes = false
+    @State private var quizSignIn = false
     @State private var showName = false
     @State private var preferredName: String?
     @State private var cancelTarget: Room?
@@ -141,6 +143,19 @@ struct LiveRoom: View {
             Text(String(localized: "\(target.name) lämnar rummet och försvinner från poänglistan."))
         }
         .sheet(isPresented: $displayOptions) { televisionOptions }
+        .sheet(isPresented: $showQuizzes, onDismiss: {
+            if quizSignIn {
+                quizSignIn = false
+                game.openFeature(.quizzes)
+            }
+        }) {
+            if hosting, let room {
+                RoomQuizzes(room: room, changed: { updated in
+                    if updated.code == self.room?.code { apply(updated) }
+                }, signIn: { quizSignIn = true; showQuizzes = false })
+                .presentationDragIndicator(.visible)
+            }
+        }
         .sheet(isPresented: $showVote) {
             if let room, let voting = room.voting {
                 RoomBallot(code: room.code, gameNumber: room.gameNumber, voting: voting,
@@ -157,6 +172,7 @@ struct LiveRoom: View {
             }
         }
         .onChange(of: room?.you) { if room?.you == nil { showVote = false } }
+        .onChange(of: room?.voting == nil) { if room?.voting == nil { showVote = false } }
     }
 
     var body: some View {
@@ -221,6 +237,7 @@ struct LiveRoom: View {
                 if room?.phase != .lobby {
                     showVote = false
                     showName = false
+                    showQuizzes = false
                 }
             }
     }
@@ -240,9 +257,15 @@ struct LiveRoom: View {
                 if let room {
                     controls(room)
                     if room.phase == .lobby {
-                        if hosting { lobby(room) }
-                        else { guestLobby(room) }
-                        if let voting = room.voting { ballotSummary(room, voting) }
+                        if hosting {
+                            Button { showQuizzes = true } label: { quizTile(room) }
+                                .disabled(advancing).accessibilityIdentifier("room-select-quiz")
+                            lobby(room)
+                        } else {
+                            guestLobby(room)
+                            if room.quiz != nil { quizTile(room) }
+                        }
+                        if room.quiz == nil, let voting = room.voting { ballotSummary(room, voting) }
                     } else if room.phase == .finished {
                         RoomFinaleHeader(room: room)
                         ScorePodium(room: room)
@@ -534,6 +557,20 @@ struct LiveRoom: View {
             .accessibilityLabel(castSound ? String(localized: "Stäng av tv-ljud") : String(localized: "Slå på tv-ljud"))
             .accessibilityIdentifier("cast-sound")
         }.disabled(cast.state == .stopping)
+    }
+
+    private func quizTile(_ room: Room) -> some View {
+        HStack(spacing: Space.item) {
+            QuizSymbol(kind: room.quiz?.kind)
+            VStack(alignment: .leading, spacing: Space.detail) {
+                Text(verbatim: room.quiz?.title ?? String(localized: "Välj quiz")).font(.heading(19))
+                Text(room.quiz != nil ? room.questionCount : String(localized: "Röstning, Året 2026 eller egna frågor"))
+                    .font(.gameCaption).foregroundStyle(Color.muted)
+            }.multilineTextAlignment(.leading)
+            Spacer(minLength: 0)
+            if hosting { RowIndicator() }
+        }
+        .padding(.horizontal, Space.row).padding(.vertical, Space.item).panel()
     }
 
     private func lobby(_ room: Room) -> some View {

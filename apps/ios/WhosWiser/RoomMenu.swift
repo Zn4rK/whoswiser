@@ -62,7 +62,7 @@ struct RoomMenu: View {
         }
         .scrollDismissesKeyboard(.interactively).scrollBounceBehavior(.basedOnSize)
         .presentationBackground(Color.paper).presentationDragIndicator(.visible)
-        .presentationDetents([.height(joining ? 442 : saved == nil ? 318 : 408), .large])
+        .presentationDetents([.height(joining ? 442 : saved == nil ? 412 : 502), .large])
         .onAppear { saved = game.roomSeats?.recent }
         .disabled(busy).interactiveDismissDisabled(busy)
     }
@@ -93,6 +93,19 @@ struct RoomMenu: View {
             row(String(localized: "Gå med i rum"), String(localized: "Ange värdens kod och spela på mobilen."),
                 .code, .sea)
         }.accessibilityIdentifier("room-join")
+        Button { open(game.signedIn ? .quizzes : .account(.quizzes)) } label: {
+            HStack(spacing: Space.item) {
+                QuizSymbol(kind: "custom")
+                VStack(alignment: .leading, spacing: Space.detail) {
+                    Text("Mina quiz").font(.heading(20))
+                    Text(game.signedIn ? String(localized: "Skapa och redigera egna frågor.")
+                         : String(localized: "Logga in och skriv egna frågor.")).font(.gameCaption)
+                }.multilineTextAlignment(.leading)
+                Spacer(minLength: 0)
+                RowIndicator(locked: !game.signedIn)
+            }
+            .padding(Space.row).panel()
+        }.accessibilityIdentifier("room-quizzes")
     }
 
     private func row(_ title: String, _ detail: String, _ icon: GameIcon, _ tint: Color) -> some View {

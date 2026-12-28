@@ -59,7 +59,17 @@ struct ExternalBoard: View {
                     if !room.players.isEmpty {
                         NamePages(names: room.players.map(\.name), width: 528, style: .roster)
                     }
-                    if let voting = room.voting {
+                    if let quiz = room.quiz {
+                        HStack(spacing: Space.row) {
+                            QuizSymbol(kind: quiz.kind)
+                            VStack(alignment: .leading, spacing: 6) {
+                                Text(verbatim: quiz.title).font(.heading(26)).foregroundStyle(Color.accentPlum)
+                                    .lineLimit(2).minimumScaleFactor(0.65)
+                                Text(room.questionCount(in: room.boardLanguage)).font(.gameLabel(24))
+                            }
+                        }
+                        .padding(.horizontal, 12).frame(width: 528, height: 116).panel(.mist)
+                    } else if let voting = room.voting {
                         VStack(spacing: 8) {
                             HStack(spacing: 12) {
                                 CategoryIcon(category: voting.leaders.first?.category, size: 40)
@@ -76,7 +86,7 @@ struct ExternalBoard: View {
             }
             .frame(width: 600)
             VStack(spacing: 22) {
-                Text("Skanna för att\nspela och rösta")
+                Text(room.quiz == nil ? LocalizedStringKey("Skanna för att\nspela och rösta") : "Skanna för att spela")
                     .font(.heading(36)).multilineTextAlignment(.center)
                 if let qr {
                     // RoomQR rounds module widths in physical display pixels.

@@ -48,6 +48,62 @@ final class SmokeTests: XCTestCase {
     }
 
     @MainActor
+    func testCouchQuizLibraryAndYearPack() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["--local-smoke-test", "-AppleLanguages", "(sv)", "-questionLanguage", "sv"]
+        app.launch()
+        func button(_ id: String) -> XCUIElement {
+            let element = app.buttons[id].firstMatch
+            XCTAssertTrue(element.exists || element.waitForExistence(timeout: 10), id)
+            return element
+        }
+        func type(_ id: String, _ text: String) {
+            let element = app.descendants(matching: .any)[id].firstMatch
+            XCTAssertTrue(element.exists || element.waitForExistence(timeout: 5), id)
+            element.tap()
+            element.typeText(text)
+        }
+        button("play-guest").tap()
+        type("nickname", "Saga\n")
+        button("host").tap()
+        button("room-quizzes").tap()
+        XCTAssertFalse(app.buttons["quiz-new"].exists)
+        button("test-account").tap()
+        button("quiz-new").tap()
+        type("quiz-title", "Familjekampen\n")
+        button("quiz-add").tap()
+        type("quiz-text", "Hur många dagar har en vecka?")
+        type("quiz-choice-0", "Fem\n")
+        for answer in ["Sex\n", "Sju\n", "Åtta"] { app.typeText(answer) }
+        XCTAssertFalse(button("question-submit").isEnabled)
+        button("quiz-correct-2").tap()
+        button("question-submit").tap()
+        XCTAssertTrue(app.buttons["question-submit"].waitForNonExistence(timeout: 4))
+        XCTAssertTrue(app.buttons["quiz-question-0"].waitForExistence(timeout: 5))
+        button("quiz-submit").tap()
+        let item = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'quiz-item-'")).firstMatch
+        XCTAssertTrue(item.waitForExistence(timeout: 6))
+        button("Tillbaka").tap()
+        button("host").tap()
+        button("room-host").tap()
+        button("room-select-quiz").tap()
+        button("quiz-2026").tap()
+        XCTAssertTrue(button("room-select-quiz").label.contains("2026"))
+        XCTAssertFalse(app.buttons["room-vote"].exists)
+        button("room-select-quiz").tap()
+        button("quiz-voting").tap()
+        XCTAssertTrue(button("room-vote").isEnabled)
+        button("room-select-quiz").tap()
+        XCTAssertTrue(item.waitForExistence(timeout: 6))
+        item.tap()
+        XCTAssertTrue(button("room-select-quiz").label.contains("Familjekampen"))
+        button("room-next").tap()
+        XCTAssertTrue(app.staticTexts["question-text"].waitForExistence(timeout: 6))
+        XCTAssertEqual(app.staticTexts["question-text"].label, "Hur många dagar har en vecka?")
+    }
+
+    @MainActor
     func testWelcomeInBothLanguages() {
         continueAfterFailure = false
         let app = XCUIApplication()
