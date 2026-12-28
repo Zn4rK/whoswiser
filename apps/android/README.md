@@ -4,9 +4,14 @@ Från Android-bygge 44 kan du både leda och delta i ett soffquiz direkt i appen
 **Gå med i rum** och anger de sex tecknen som värden visar. Ni kan båda spela med gästprofiler.
 Länken `whoswiser://home` öppnar appen.
 
-Från bygge 46 kan värden trycka på **Välj quiz** i lobbyn. Välj **Röstning** för att
-låta alla rösta som vanligt eller **Året 2026** för att spela 20 färdiga frågor på svenska
-och engelska. Båda valen fungerar med en gästprofil.
+Som värd trycker du på **Välj quiz** i lobbyn. Välj **Röstning** för att låta alla rösta
+som vanligt eller **Året 2026** för att spela ett färdigt quiz på svenska och engelska.
+Båda valen fungerar med en gästprofil.
+
+Från bygge 47 kan du välja 1–50 frågor under **Året 2026**. Använd ett snabbval
+(5, 10, 20, 30, 40 eller **Alla**), justera med minus och plus eller skriv ett eget antal.
+Bekräfta med **Välj 20 frågor** eller det antal du valt. Du kan ändra antalet via
+**Byt quiz** fram tills spelet börjar. Frågorna lottas utan upprepning inom omgången.
 
 Skapa egna frågor med **Soffquiz → Mina quiz → Skapa quiz** efter inloggning. Du kan spara
 upp till 12 quiz med 1–20 frågor per quiz. Skriv fyra olika svar, markera det rätta och

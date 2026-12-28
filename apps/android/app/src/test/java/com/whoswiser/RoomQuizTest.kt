@@ -1,5 +1,6 @@
 package com.whoswiser
 
+import androidx.compose.ui.text.input.TextFieldValue
 import kotlinx.serialization.json.*
 import org.junit.Assert.*
 import org.junit.Test
@@ -65,15 +66,41 @@ class RoomQuizTest : SwedishTextTest() {
 
     @Test fun selectionUsesTheCurrentGameAndNullExplicitlyRestoresVoting() {
         assertEquals(wire.parseToJsonElement("""{"game":7,"quizId":null}"""), quizSelection(7, null))
-        assertEquals(wire.parseToJsonElement("""{"game":2,"quizId":"2026"}"""), quizSelection(2, YEAR_QUIZ))
         assertEquals(wire.parseToJsonElement("""{"game":3,"quizId":"$id"}"""), quizSelection(3, id))
+    }
+
+    @Test fun yearSelectionSendsEveryValidCountAndRejectsMissingOrOutOfRangeValues() {
+        val library = QuizLibrary()
+        assertEquals(20, library.yearCount)
+        for (count in 1..50) {
+            library.yearInput = TextFieldValue(count.toString())
+            assertEquals(count, library.yearCount)
+            assertEquals(wire.parseToJsonElement("""{"game":2,"quizId":"2026","count":$count}"""),
+                quizSelection(2, YEAR_QUIZ, library.yearCount))
+        }
+        for (invalid in listOf("", "0", "-1", "51", "999", "3.5", "fem")) {
+            library.yearInput = TextFieldValue(invalid)
+            assertNull(library.yearCount)
+            assertThrows(IllegalArgumentException::class.java) {
+                quizSelection(2, YEAR_QUIZ, invalid.toIntOrNull())
+            }
+        }
+    }
+
+    @Test fun reopeningThePickerReflectsTheYearSelectionOnly() {
         val room = wire.decodeFromString<Room>("""
-            {"code":"ABC234","phase":"lobby","index":-1,"total":20,"serverNow":400,"answered":0,
+            {"code":"ABC234","phase":"lobby","index":-1,"total":13,"serverNow":400,"answered":0,
             "question":null,"correctChoice":null,"players":[],"quiz":{"kind":"2026","title":"Året 2026"}}
         """)
         assertTrue(room.quiz!!.year)
         assertNull(room.quiz.id)
-        assertEquals("20 frågor", room.questionCount)
+        assertEquals(13, QuizLibrary(room).yearCount)
+        assertEquals(20, QuizLibrary(room.copy(quiz = null)).yearCount)
+        assertEquals(20, QuizLibrary(room.copy(quiz = RoomQuiz("Mitt quiz", "custom", id))).yearCount)
+        assertEquals("13 frågor", room.questionCount)
+        assertEquals("Välj 1 fråga", txt(R.string.quiz_choose_count, room.copy(total = 1).questionCount))
+        assertEquals("Välj 50 frågor", txt(R.string.quiz_choose_count, room.copy(total = 50).questionCount))
+        assertEquals("Fråga 50 av 50", questionLabel(50, 50))
         assertNull(room.voting)
     }
 }

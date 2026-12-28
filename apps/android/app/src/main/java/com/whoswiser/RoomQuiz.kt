@@ -1,11 +1,14 @@
 package com.whoswiser
 
 import androidx.compose.runtime.*
+import androidx.compose.ui.text.input.TextFieldValue
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.*
 import java.text.Normalizer
 
 internal const val YEAR_QUIZ = "2026"
+internal const val YEAR_QUESTIONS = 50
+internal const val DEFAULT_YEAR_COUNT = 20
 internal const val MAX_QUIZZES = 12
 internal const val MAX_QUESTIONS = 20
 internal const val MAX_QUIZ_TITLE = 48
@@ -18,9 +21,13 @@ internal const val MAX_EXPLANATION = 240
     val year get() = kind == YEAR_QUIZ
 }
 
-internal fun quizSelection(game: Int, id: String?) = buildJsonObject {
+internal fun quizSelection(game: Int, id: String?, count: Int? = null) = buildJsonObject {
     put("game", game)
     put("quizId", id)
+    if (id == YEAR_QUIZ) {
+        require(count != null && count in 1..YEAR_QUESTIONS)
+        put("count", count)
+    }
 }
 
 @Serializable internal data class CustomQuestion(
@@ -56,7 +63,11 @@ private fun String.fits(limit: Int) = length in 1..limit && none { it.isISOContr
 internal data class PendingQuestion(val index: Int, val content: CustomQuestion)
 
 /** Preserve unsaved changes in memory across rotation and lobby updates, never in the guest seat store. */
-internal class QuizLibrary {
+internal class QuizLibrary(room: Room? = null) {
+    var yearInput by mutableStateOf(TextFieldValue(
+        (room?.takeIf { it.quiz?.year == true }?.total ?: DEFAULT_YEAR_COUNT).toString()
+    ))
+    val yearCount get() = yearInput.text.toIntOrNull()?.takeIf { it in 1..YEAR_QUESTIONS }
     var saved by mutableStateOf<List<CustomQuiz>?>(null)
     var failed by mutableStateOf(false)
     var draft by mutableStateOf<CustomQuiz?>(null)

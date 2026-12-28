@@ -568,7 +568,11 @@
     <string name="quiz_voting_hint">Alla röstar om ämnen och antal frågor.</string>
     <string name="delete_selected_quiz_hint">Quizet raderas från ditt konto och rummet återgår till röstning. Det går inte att ångra.</string>
     <string name="quiz_2026">Året 2026</string>
-    <string name="quiz_2026_hint">20 frågor om Sverige, musiken och året som gått.</string>
+    <string name="quiz_2026_hint">Vi lottar bland %1$s frågor om Sverige, musik och mer. Inga upprepningar.</string>
+    <string name="quiz_all">Alla</string>
+    <string name="quiz_fewer">En fråga färre</string>
+    <string name="quiz_more">En fråga till</string>
+    <string name="quiz_choose_count">Välj %1$s</string>
     <string name="quiz_fetch_error">Kunde inte hämta dina quiz.</string>
     <string name="my_quizzes_play">Starta ett rum och tryck på Välj quiz för att spela.</string>
     <string name="quiz_limit">Du har sparat %1$s quiz. Radera ett för att skapa ett nytt.</string>

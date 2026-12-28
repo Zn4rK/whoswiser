@@ -568,7 +568,11 @@
     <string name="quiz_voting_hint">Everyone votes on topics and the number of questions.</string>
     <string name="delete_selected_quiz_hint">This deletes the quiz from your account and returns the room to voting. You can’t undo this.</string>
     <string name="quiz_2026">2026 in review</string>
-    <string name="quiz_2026_hint">20 questions about Sweden, music and the past year.</string>
+    <string name="quiz_2026_hint">A random draw from %1$s questions about Sweden, music and more. No repeats.</string>
+    <string name="quiz_all">All</string>
+    <string name="quiz_fewer">One fewer question</string>
+    <string name="quiz_more">One more question</string>
+    <string name="quiz_choose_count">Choose %1$s</string>
     <string name="quiz_fetch_error">Couldn’t load your quizzes.</string>
     <string name="my_quizzes_play">Create a room and tap Choose quiz to play.</string>
     <string name="quiz_limit">You’ve saved %1$s quizzes. Delete one to create another.</string>

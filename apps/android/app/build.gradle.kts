@@ -97,7 +97,7 @@ android {
         applicationId = "com.eagerpatch.whoswiser"
         minSdk = 26
         targetSdk = 36
-        versionCode = 46
+        versionCode = 47
         versionName = "1.0"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")

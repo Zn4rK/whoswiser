@@ -2,7 +2,11 @@ package com.whoswiser
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.*
@@ -10,8 +14,16 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.semantics.*
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
@@ -139,9 +151,11 @@ internal fun QuizLibraryView(game: Game, library: QuizLibrary, room: Room?) {
 private fun QuizList(game: Game, library: QuizLibrary, room: Room?) {
     if (room != null) {
         ReadyQuiz(txt(R.string.quiz_voting), txt(R.string.quiz_voting_hint), MIXED, Color.White,
-            room.quiz == null, !game.busy) { game.chooseQuiz(room, null) }
-        ReadyQuiz(txt(R.string.quiz_2026), txt(R.string.quiz_2026_hint), "Vardag och traditioner", Butter,
-            room.quiz?.year == true, !game.busy) { game.chooseQuiz(room, YEAR_QUIZ) }
+            room.quiz == null, !game.busy, onSelect = { game.chooseQuiz(room, null) })
+        ReadyQuiz(txt(R.string.quiz_2026), txt(R.string.quiz_2026_hint, YEAR_QUESTIONS), "Vardag och traditioner",
+            Butter, room.quiz?.year == true, !game.busy) {
+            YearCountPicker(library, !game.busy) { game.chooseQuiz(room, YEAR_QUIZ) }
+        }
         Title(txt(R.string.my_quizzes), 21, modifier = Modifier.padding(top = Space.tight).semantics { heading() })
     }
     val quizzes = library.saved
@@ -176,7 +190,7 @@ private fun QuizList(game: Game, library: QuizLibrary, room: Room?) {
                                 if (room == null) library.edit(quiz) else game.chooseQuiz(room, quiz.id)
                             }, !game.busy)) {
                             Title(quiz.title, 18)
-                            Copy(quiz.countLabel, size = 15)
+                            Copy(questionCountLabel(quiz.questions.size), size = 15)
                         }
                         if (selected) Icon(Icons.Rounded.CheckCircle, txt(R.string.quiz_selected), tint = Accent)
                         IconButton({ library.edit(quiz) }, enabled = !game.busy) {
@@ -190,7 +204,10 @@ private fun QuizList(game: Game, library: QuizLibrary, room: Room?) {
 }
 
 @Composable
-private fun ReadyQuiz(label: String, hint: String, topic: String, color: Color, active: Boolean, enabled: Boolean, onSelect: () -> Unit) {
+private fun ReadyQuiz(
+    label: String, hint: String, topic: String, color: Color, active: Boolean, enabled: Boolean,
+    onSelect: (() -> Unit)? = null, controls: (@Composable ColumnScope.() -> Unit)? = null,
+) {
     Tile(Modifier.semantics { selected = active }, color, action = onSelect, enabled = enabled,
         radius = ShapeSize.action, padding = Space.item) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(Space.item)) {
@@ -199,10 +216,84 @@ private fun ReadyQuiz(label: String, hint: String, topic: String, color: Color, 
                 Title(label, 18)
                 Copy(hint, Ink, size = 15)
             }
-            if (active) Icon(Icons.Rounded.CheckCircle, null, tint = Accent) else RowIndicator()
+            if (active) Icon(Icons.Rounded.CheckCircle, txt(R.string.quiz_selected), tint = Accent)
+            else if (onSelect != null) RowIndicator()
         }
+        controls?.invoke(this)
     }
 }
 
-private val CustomQuiz.countLabel get() =
-    if (questions.size == 1) txt(R.string.one_question) else txt(R.string.questions, questions.size)
+private val yearPresets = listOf(5, 10, DEFAULT_YEAR_COUNT, 30, 40, YEAR_QUESTIONS)
+
+@Composable
+private fun YearCountPicker(library: QuizLibrary, enabled: Boolean, onSelect: () -> Unit) {
+    val focus = LocalFocusManager.current
+    val count = library.yearCount
+    var editing by remember { mutableStateOf(false) }
+    LaunchedEffect(editing) {
+        // Select once when entering the field so typing replaces the current count.
+        if (editing) library.yearInput = library.yearInput.copy(selection = TextRange(0, library.yearInput.text.length))
+    }
+    fun pick(value: Int) {
+        focus.clearFocus()
+        library.yearInput = TextFieldValue(value.toString())
+    }
+
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(Space.tight)) {
+        Title(txt(R.string.question_count), 16, style = QuizType.label, modifier = Modifier.weight(1f))
+        CountStep("−", txt(R.string.quiz_fewer), enabled && count != null && count > 1) {
+            count?.let { pick(it - 1) }
+        }
+        OutlinedTextField(library.yearInput, { library.yearInput = it },
+            Modifier.width(80.dp).onFocusChanged { editing = it.isFocused }
+                .semantics { contentDescription = txt(R.string.question_count) },
+            enabled = enabled, singleLine = true, isError = count == null && library.yearInput.text.isNotEmpty(),
+            shape = RoundedCornerShape(ShapeSize.field.dp),
+            colors = OutlinedTextFieldDefaults.colors(unfocusedContainerColor = Color.White, focusedContainerColor = Color.White),
+            textStyle = QuizType.topBar.copy(textAlign = TextAlign.Center),
+            placeholder = { Text("1–$YEAR_QUESTIONS", Modifier.fillMaxWidth(), textAlign = TextAlign.Center) },
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Done),
+            keyboardActions = KeyboardActions(onDone = { focus.clearFocus() }))
+        CountStep("+", txt(R.string.quiz_more), enabled && count != null && count < YEAR_QUESTIONS) {
+            count?.let { pick(it + 1) }
+        }
+    }
+
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val minimum = 48.dp * LocalDensity.current.fontScale.coerceAtLeast(1f)
+        val columns = if (maxWidth >= minimum * 6 + Space.micro * 5) 6 else 3
+        Column(Modifier.selectableGroup(), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+            yearPresets.chunked(columns).forEach { row ->
+                Row(horizontalArrangement = Arrangement.spacedBy(Space.micro)) {
+                    row.forEach { value ->
+                        val active = count == value
+                        Tile(Modifier.weight(1f).semantics {
+                            selected = active
+                            contentDescription = questionCountLabel(value)
+                        }, color = if (active) Ink else Color.White, enabled = enabled, action = { pick(value) },
+                            padding = Space.item, horizontalPadding = Space.micro, radius = ShapeSize.field) {
+                            Title(if (value == YEAR_QUESTIONS) txt(R.string.quiz_all) else value.toString(),
+                                17, if (active) Color.White else Ink, centered = true,
+                                modifier = Modifier.fillMaxWidth(), style = QuizType.action)
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (count == null) Copy(txt(R.string.count_limit, YEAR_QUESTIONS), ErrorText, size = 14)
+    CTA(if (count == null) txt(R.string.choose_quiz) else txt(R.string.quiz_choose_count, questionCountLabel(count)),
+        enabled = enabled && count != null) {
+        focus.clearFocus()
+        onSelect()
+    }
+}
+
+@Composable
+private fun CountStep(symbol: String, label: String, enabled: Boolean, step: () -> Unit) {
+    Box(Modifier.size(48.dp).semantics { contentDescription = label }
+        .tilePress(step, enabled).surfaceFace(Color.White, CircleShape), contentAlignment = Alignment.Center) {
+        Title(symbol, 24)
+    }
+}

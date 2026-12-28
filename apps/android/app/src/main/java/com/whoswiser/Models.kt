@@ -149,6 +149,8 @@ internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
     else -> null
 }
 
+internal fun questionCountLabel(total: Int) = if (total == 1) txt(R.string.one_question) else txt(R.string.questions, total)
+
 @Serializable data class Room(
     val code: String, val phase: String, val index: Int, val total: Int, val players: List<Player>,
     val answered: Int, val question: Question?, val correctChoice: Int?, val serverNow: Long,
@@ -158,7 +160,7 @@ internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
     val yourElapsedMs: Long? = null,
     val quiz: RoomQuiz? = null,
 ) {
-    val questionCount get() = if (total == 1) txt(R.string.one_question) else txt(R.string.questions, total)
+    val questionCount get() = questionCountLabel(total)
     val winnerTitle: String get() {
         val first = players.firstOrNull() ?: return txt(R.string.quiz_over)
         return if (players.getOrNull(1)?.score == first.score) txt(R.string.tied) else txt(R.string.wins, first.name)

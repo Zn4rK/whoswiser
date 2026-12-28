@@ -1016,7 +1016,7 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (page != Screen.Home && !(page is Screen.Couch && page.hosting && page.room.phase == "lobby")) return
         sofaPrompt = null
         if (guest && page == Screen.Home) return signInForQuizzes()
-        val library = QuizLibrary()
+        val library = QuizLibrary((page as? Screen.Couch)?.room)
         quizLibrary = library
         if (guest) return // Built-in sets and voting need no account or private data.
         viewModelScope.launch {
@@ -1050,15 +1050,16 @@ class Game(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    private suspend fun selectQuiz(room: Room, id: String?): Boolean {
+    private suspend fun selectQuiz(room: Room, id: String?, count: Int? = null): Boolean {
         val current = screen as? Screen.Couch ?: return false
         if (!current.hosting || current.room.phase != "lobby" || !onTurn(room)) return false
         if (guest && id != null && id != YEAR_QUIZ) return false
-        return roomPost(room, "quiz", quizSelection(room.game, id))
+        return roomPost(room, "quiz", quizSelection(room.game, id, count))
     }
 
-    internal fun chooseQuiz(room: Room, id: String?) = quizAction {
-        if (selectQuiz(room, id)) quizLibrary = null
+    internal fun chooseQuiz(room: Room, id: String?) = quizAction { library ->
+        val count = if (id == YEAR_QUIZ) library.yearCount ?: return@quizAction else null
+        if (selectQuiz(room, id, count)) quizLibrary = null
         else if (onTurn(room)) error = txt(R.string.quiz_not_confirmed)
     }
 
