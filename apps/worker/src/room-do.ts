@@ -133,8 +133,9 @@ export class RoomDO extends SqliteDurableObject<Env> {
     return this.move(host, (room, now) => cancelRoom(room, host, game, bankIn(roomLanguage(room)), new Set(blocked), Math.random, now));
   }
 
-  selectQuiz(host: string, game: number, quiz: SavedQuiz | "2026" | null) {
-    return this.move(host, room => selectRoomQuiz(room, host, quiz && prepareQuiz(quiz, roomLanguage(room))), game, true);
+  selectQuiz(host: string, game: number, quiz: SavedQuiz | "2026" | null, count?: number) {
+    return this.move(host, room => selectRoomQuiz(room, host,
+      quiz && prepareQuiz(quiz, roomLanguage(room), count, room.yearSeen)), game, true);
   }
 
   vote(ticket: string, vote: RoomVote, game: number) {

@@ -282,10 +282,10 @@ app.post("/rooms/quizzes/:id/delete", requireAccount, async (c) => {
 
 app.post("/rooms/:code/quiz", async (c) => {
   const code = RoomCodeSchema.parse(c.req.param("code"));
-  const { game, quizId } = SelectQuizSchema.parse(await c.req.json());
+  const { game, quizId, count } = SelectQuizSchema.parse(await c.req.json());
   const { id, provider } = c.var.viewer;
   const stub = roomStub(c.env, code);
-  if (quizId === null || quizId === "2026") return c.json(await unwrap(stub.selectQuiz(id, game, quizId)));
+  if (quizId === null || quizId === "2026") return c.json(await unwrap(stub.selectQuiz(id, game, quizId, count)));
   if (!provider) throw new GameError("account_required");
   const quiz = await unwrap(userStub(c.env, id).savedQuiz(quizId));
   return c.json(await unwrap(stub.selectQuiz(id, game, quiz)));

@@ -62,8 +62,10 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
           The TV uses the host’s question language.</p>
         <details>
           <summary>How do I choose a quiz or write my own?</summary>
-          <p>In the lobby, the host can let everyone vote or pick a ready-made quiz like <strong>2026 in review</strong>.
-            To create your own, sign in with Apple or Google in the app. Add a title and up to 20 questions.
+          <p>As host, open <strong>Choose quiz</strong> in the lobby. Let everyone vote or pick <strong>2026 in review</strong>
+            and choose how many of the 50 questions to play. Stay in the same room and you’ll get fresh questions
+            until you’ve seen all 50.</p>
+          <p>To create your own quiz, sign in with Apple or Google in the app. Add a title and up to 20 questions.
             Give each question four options, mark the correct one and add an optional explanation.</p>
           <p>Save your quiz and select it in the room. Guests can play without an account. Everyone sees your
             questions as written, even if they choose a different language.</p>

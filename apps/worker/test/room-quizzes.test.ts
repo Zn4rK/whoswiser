@@ -2,9 +2,10 @@ import { env, exports } from "cloudflare:workers";
 import { evictDurableObject } from "cloudflare:test";
 import { expect, it } from "vitest";
 import {
-  CATEGORIES, MAX_SAVED_QUIZZES, MIXED_CATEGORY, RoomViewSchema, SaveQuizSchema, TOPIC_INTRO_MS,
-  type RoomView, type SavedQuiz,
+  ANSWER_TIME_MS, CATEGORIES, MAX_SAVED_QUIZZES, MIXED_CATEGORY, QuizQuestionSchema, RoomViewSchema, TOPIC_INTRO_MS,
+  YEAR_QUIZ_SIZE, advanceRoom, cancelRoom, createRoom, joinRoom, rematchRoom, selectRoomQuiz, type RoomView, type SavedQuiz,
 } from "@whoswiser/shared";
+import { bankSv } from "../src/catalog";
 import { roomStub, userStub } from "../src/env";
 import { prepareQuiz } from "../src/room-quizzes";
 import year from "../src/year-2026.json";
@@ -94,6 +95,31 @@ it("keeps the room copy stable through edits, deletion and eviction and drops it
   expect((await host.raw("POST", path + "/quiz", { game: 2, quizId: id })).status).toBe(404);
 });
 
+it("accepts a host's exact year count only in the lobby and defaults to 20 for older apps", async () => {
+  const host = await Player.guest("Eli");
+  const other = await Player.guest("Max");
+  const { code } = await host.call<RoomView>("POST", "/rooms", { play: true });
+  const path = "/rooms/" + code;
+  const choose = { game: 1, quizId: "2026" };
+  expect(await host.call("POST", path + "/quiz", choose)).toMatchObject({ total: 20 });
+  for (const count of [1, 13, 50]) {
+    expect(await host.call("POST", path + "/quiz", { ...choose, count })).toMatchObject({ total: count });
+  }
+  for (const count of [0, -1, 51, 2.5, "12", null]) {
+    expect((await host.raw("POST", path + "/quiz", { ...choose, count })).status).toBe(400);
+  }
+  for (const quizId of [null, crypto.randomUUID()]) {
+    expect((await host.raw("POST", path + "/quiz", { game: 1, quizId, count: 2 })).status).toBe(400);
+  }
+  expect((await other.raw("POST", path + "/quiz", { ...choose, count: 1 })).status).toBe(401);
+  await evictDurableObject(roomStub(env, code));
+  const first = await host.call<RoomView>("POST", path + "/next", { game: 1, index: -1 });
+  expect(first).toMatchObject({ total: 50, question: { total: 50, index: 0 } });
+  expect(first).not.toHaveProperty("yearSeen");
+  expect(first.question).not.toHaveProperty("yearIndex");
+  expect((await host.raw("POST", path + "/quiz", { ...choose, count: 13 })).status).toBe(409);
+});
+
 it("serves the same year quiz in both languages and keeps answers and sources off the TV until reveal", async () => {
   const host = await Player.guest("Ella");
   const { code } = await host.call<RoomView>("POST", "/rooms", { play: true });
@@ -101,14 +127,13 @@ it("serves the same year quiz in both languages and keeps answers and sources of
   const seat = "a".repeat(64);
   const room = roomStub(env, code);
   await room.join(seat, "Li", "en");
-  const view = await host.call<RoomView>("POST", path + "/quiz", { game: 1, quizId: "2026" });
-  expect(view).toMatchObject({ quiz: { kind: "2026", title: "Året 2026" }, total: 20 });
+  const view = await host.call<RoomView>("POST", path + "/quiz", { game: 1, quizId: "2026", count: 13 });
+  expect(view).toMatchObject({ quiz: { kind: "2026", title: "Året 2026" }, total: 13 });
   expect(view.voting).toBeUndefined();
   const first = await host.call<RoomView>("POST", path + "/next", { game: 1, index: -1 });
-  const item = year[0]!;
+  const item = year.find(q => q.sv.text === first.question!.question)!;
   const guest = await room.view(seat);
-  expect(guest).toMatchObject({ ok: true, value: { quiz: { title: "2026 in review" }, question: { question: item.en.text } } });
-  expect(first.question?.question).toBe(item.sv.text);
+  expect(guest).toMatchObject({ ok: true, value: { quiz: { title: "2026 in review" }, question: { question: item.en.text, total: 13 } } });
   await new Promise(resolve => setTimeout(resolve, TOPIC_INTRO_MS + 5));
   const correct = first.question!.options.indexOf(item.sv.choices[item.correct]!);
   expect(await room.answer(seat, 0, correct, 1)).toMatchObject({ ok: true, value: {
@@ -124,16 +149,40 @@ it("serves the same year quiz in both languages and keeps answers and sources of
   expect(reset.players).toHaveLength(2);
 });
 
-it("includes 20 independently sourced bilingual questions with aligned answers in either host language", () => {
-  expect(year).toHaveLength(20);
-  expect(new Set(year.map(q => q.source)).size).toBe(20);
+it("uses up the year pack across rematches and cancellations without repeating within a round", () => {
+  const room = createRoom("ABC234", "host", bankSv, new Set(), Math.random, 0);
+  joinRoom(room, "host", "Eli");
+  const played: string[] = [];
+  for (const [count, play] of [[50, 3], [12, 12], [40, 40], [50, 50]] as const) {
+    selectRoomQuiz(room, "host", prepareQuiz("2026", "sv", count, room.yearSeen));
+    expect(new Set(room.questions.map(q => q.question)).size).toBe(count);
+    for (let i = 0; i < play; i++) {
+      advanceRoom(room, "host", i - 1, room.startsAt + ANSWER_TIME_MS);
+      played.push(room.questions[i]!.question);
+    }
+    if (play < count) {
+      cancelRoom(room, "host", room.game!, bankSv, new Set(), Math.random, room.startsAt);
+    } else {
+      advanceRoom(room, "host", play - 1, room.startsAt + ANSWER_TIME_MS);
+      rematchRoom(room, "host", room.game!, bankSv, new Set(), Math.random, room.startsAt);
+    }
+  }
+  expect(new Set(played.slice(0, 50)).size).toBe(50);
+  expect(new Set(played.slice(50, 100)).size).toBe(50);
+});
+
+it("includes 50 sourced bilingual questions with aligned answers in either host language", () => {
+  expect(year).toHaveLength(YEAR_QUIZ_SIZE);
+  expect(new Set(year.map(q => q.source)).size).toBe(YEAR_QUIZ_SIZE);
   for (const lang of ["en", "sv"] as const) {
     const other = lang === "en" ? "sv" : "en";
-    const { quiz, questions } = prepareQuiz("2026", lang);
-    SaveQuizSchema.parse({ title: quiz.title, questions: year.map(item => ({ ...item[lang], correct: item.correct })) });
-    expect(new Set(questions.map(q => q.question)).size).toBe(20);
-    questions.forEach((q, index) => {
-      const item = year[index]!;
+    const { questions } = prepareQuiz("2026", lang, YEAR_QUIZ_SIZE);
+    expect(new Set(questions.map(q => q.question)).size).toBe(YEAR_QUIZ_SIZE);
+    questions.forEach(q => {
+      const item = year[q.yearIndex!]!;
+      QuizQuestionSchema.parse({ ...item[lang], correct: item.correct });
+      expect(q.question).toBe(item[lang].text);
+      expect(q.translation?.question).toBe(item[other].text);
       expect([MIXED_CATEGORY, ...CATEGORIES.map(c => c.sv)]).toContain(q.category);
       expect(new URL(item.source).protocol).toBe("https:");
       expect(q.options[q.answer]).toBe(item[lang].choices[item.correct]);

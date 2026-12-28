@@ -362,25 +362,30 @@ export const RoomCreateSchema = z.object({ play: z.boolean().optional() });
 // Only the author's library crosses the wire with answers. Rooms expose a
 // title, a count, and one question at a time through the ordinary game view.
 export const MAX_SAVED_QUIZZES = 12;
+export const YEAR_QUIZ_SIZE = 50;
 const quizLine = (max: number) => z.string().trim().min(1).max(max).regex(/^[^\r\n\u2028\u2029]+$/u);
 const quizTitle = quizLine(48);
 const quizId = z.uuid();
+export const QuizQuestionSchema = z.strictObject({
+  text: quizLine(180),
+  choices: z.array(quizLine(80)).length(4).refine(choices =>
+    new Set(choices.map(s => s.normalize("NFKC").replace(/[\s\p{Cf}]+/gu, " ").trim().toLowerCase())).size === 4),
+  correct: z.number().int().min(0).max(3),
+  explanation: z.string().trim().max(240).regex(/^[^\r\n\u2028\u2029]*$/u).optional(),
+});
 export const SaveQuizSchema = z.strictObject({
   id: quizId.optional(),
   title: quizTitle,
-  questions: z.array(z.strictObject({
-    text: quizLine(180),
-    choices: z.array(quizLine(80)).length(4).refine(choices =>
-      new Set(choices.map(s => s.normalize("NFKC").replace(/[\s\p{Cf}]+/gu, " ").trim().toLowerCase())).size === 4),
-    correct: z.number().int().min(0).max(3),
-    explanation: z.string().trim().max(240).regex(/^[^\r\n\u2028\u2029]*$/u).optional(),
-  })).min(1).max(20),
+  questions: z.array(QuizQuestionSchema).min(1).max(20),
 });
 export const SavedQuizSchema = SaveQuizSchema.extend({ id: quizId });
 export type SavedQuiz = z.infer<typeof SavedQuizSchema>;
 export type SaveQuiz = z.infer<typeof SaveQuizSchema>;
 const roomQuizId = z.union([z.literal("2026"), quizId]);
-export const SelectQuizSchema = CurrentGame.extend({ quizId: roomQuizId.nullable() }).strict();
+export const SelectQuizSchema = CurrentGame.extend({
+  quizId: roomQuizId.nullable(),
+  count: z.number().int().min(1).max(YEAR_QUIZ_SIZE).optional(),
+}).strict().refine(({ quizId, count }) => count === undefined || quizId === "2026");
 export const DeleteQuizSchema = z.strictObject({});
 export const RoomParticipationSchema = InRoom.extend({ play: z.boolean(), name: NameSchema.optional() });
 export const RoomVoteSchema = z.object({

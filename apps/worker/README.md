@@ -71,7 +71,10 @@ out of the answer path.
   from the verified host's library. Any host can pick `"2026"` or resume voting with `null`.
   The RoomDO persists a snapshot with shuffled options so later edits and deletions cannot change
   a live game. One broadcast updates the lobby. There are no library calls per player or answer.
-  The year pack lives in [year-2026.json](src/year-2026.json) outside all random draws.
+  Only `"2026"` accepts an optional integer `count` from 1 to 50. Omitting it selects 20 for older hosts.
+  Questions are drawn without replacement from [year-2026.json](src/year-2026.json), separate
+  from the general question bank. Each room tracks the indices actually shown across games.
+  A draw uses unseen entries first and never repeats an entry within the same game.
 - Open `/api/rooms/:code/ws` once per screen. The native host sends its bearer token
   on upgrade. The room validates the token and checks ownership before granting host
   controls. A socket cannot become a host by sending a message. Browser guests use

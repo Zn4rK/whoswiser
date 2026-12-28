@@ -518,5 +518,785 @@
     "correct": 2,
     "sourceTitle": "SVT Nyheter",
     "source": "https://www.svt.se/nyheter/inrikes/de-vinner-pa-sparet-2026"
+  },
+  {
+    "category": "Natur och väder",
+    "sv": {
+      "text": "På två dygn ökade snödjupet från 4 till 101 cm i Härnebo i Hälsingland. Vad hette ovädret som inledde januari?",
+      "choices": [
+        "Agnes",
+        "Anna",
+        "Amanda",
+        "Astrid"
+      ],
+      "explanation": "När Anna drog förbi ökade snödjupet med nästan en meter från nyårsdagen till morgonen den 3 januari."
+    },
+    "en": {
+      "text": "Snow depth in Härnebo, Sweden, jumped from 4 to 101 cm in two days. Which storm kicked off January?",
+      "choices": [
+        "Agnes",
+        "Anna",
+        "Amanda",
+        "Astrid"
+      ],
+      "explanation": "Storm Anna added nearly a metre of snow between New Year’s Day and the morning of 3 January."
+    },
+    "correct": 1,
+    "sourceTitle": "SMHI",
+    "source": "https://www.smhi.se/klimat/klimatet-da-och-nu/manadens-vader-och-vatten-i-sverige/manadens-vader-och-vatten-i-sverige/2026-01-30-januari-2026---en-riktig-vintermanad"
+  },
+  {
+    "category": "Barn och unga",
+    "sv": {
+      "text": "Bamse firade jämnt med ett nytt snällhetspris. Hur många år fyllde världens starkaste björn?",
+      "choices": [
+        "40 år",
+        "50 år",
+        "60 år",
+        "70 år"
+      ],
+      "explanation": "Bamse dök upp både på film och i tryck 1966. Först 1973 fick han en egen serietidning."
+    },
+    "en": {
+      "text": "Bamse, Sweden’s famously strong bear, celebrated a big birthday with a new kindness award. How old did he turn?",
+      "choices": [
+        "40",
+        "50",
+        "60",
+        "70"
+      ],
+      "explanation": "Bamse first appeared on screen and in print in 1966. He got his own comic book in 1973."
+    },
+    "correct": 2,
+    "sourceTitle": "Bamse",
+    "source": "https://www.bamse.se/blogg/bamse-fyller-60-ar/"
+  },
+  {
+    "category": "Film",
+    "sv": {
+      "text": "Göteborg Film Festival delade ut biobiljetter i Nordstan. Vilket test fick besökarna klara för att vinna en?",
+      "choices": [
+        "Ett lögndetektortest",
+        "Ett syntest",
+        "Ett prov i filmhistoria",
+        "Ett kameratest"
+      ],
+      "explanation": "Festivalen tog temat sanning på orden. Besökare kunde sätta sig mitt i Nordstan och bli testade med polygraf."
+    },
+    "en": {
+      "text": "What test could shoppers take at Nordstan to win a free ticket to the Gothenburg Film Festival?",
+      "choices": [
+        "A lie detector test",
+        "An eye test",
+        "A film history quiz",
+        "A screen test"
+      ],
+      "explanation": "The festival took its theme of truth literally. Shoppers could sit down for a polygraph test right in the mall."
+    },
+    "correct": 0,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/vast/goteborg-film-festival-testar-besokarna-med-logndetektor"
+  },
+  {
+    "category": "Film",
+    "sv": {
+      "text": "Vilken film gav Stellan Skarsgård hans allra första Oscarsnominering?",
+      "choices": [
+        "Dune",
+        "Sinners",
+        "The Secret Agent",
+        "Sentimental Value"
+      ],
+      "explanation": "Skarsgård nominerades för bästa manliga biroll som Gustav, en frånvarande pappa och filmregissör i Joachim Triers film."
+    },
+    "en": {
+      "text": "Which film earned Stellan Skarsgård his first Oscar nomination?",
+      "choices": [
+        "Dune",
+        "Sinners",
+        "The Secret Agent",
+        "Sentimental Value"
+      ],
+      "explanation": "He was nominated for Best Supporting Actor for playing Gustav, a film director and absent father in Joachim Trier’s film."
+    },
+    "correct": 3,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/kultur/just-nu-de-far-chans-att-vinna-en-oscar"
+  },
+  {
+    "category": "Spel",
+    "sv": {
+      "text": "Vilket spel från Embark Studios tog hem både Årets spel och priset för bästa ljud på Swedish Game Awards?",
+      "choices": [
+        "Split Fiction",
+        "Battlefield 6",
+        "PEAK",
+        "ARC Raiders"
+      ],
+      "explanation": "ARC Raiders tog båda priserna den 18 februari. Även Battlefield 6 och Split Fiction var nominerade i båda kategorierna."
+    },
+    "en": {
+      "text": "Which Embark Studios title won both Game of the Year and Best Audio at the Swedish Game Awards?",
+      "choices": [
+        "Split Fiction",
+        "Battlefield 6",
+        "PEAK",
+        "ARC Raiders"
+      ],
+      "explanation": "ARC Raiders won both awards on 18 February. Battlefield 6 and Split Fiction were also nominated in both categories."
+    },
+    "correct": 3,
+    "sourceTitle": "Swedish Game Awards",
+    "source": "https://www.swedishgameawards.se/post/the-winners-of-the-swedish-game-awards-2026"
+  },
+  {
+    "category": "Konst och design",
+    "sv": {
+      "text": "Nationalmuseum ägnade en stor utställning åt en skulptör som gett namn åt ett torg i Stockholm. Vem?",
+      "choices": [
+        "Carl Milles",
+        "Johan Peter Molin",
+        "Johan Tobias Sergel",
+        "Carl Eldh"
+      ],
+      "explanation": "I utställningen fick man också möta tecknaren Sergel. Han var vän med Bellman och fick uppdrag av Gustav III."
+    },
+    "en": {
+      "text": "Which sculptor, namesake of a Stockholm square, was the subject of a major show at Nationalmuseum?",
+      "choices": [
+        "Carl Milles",
+        "Johan Peter Molin",
+        "Johan Tobias Sergel",
+        "Carl Eldh"
+      ],
+      "explanation": "The show also featured Sergel’s drawings. He was a friend of the poet Bellman and received commissions from King Gustav III."
+    },
+    "correct": 2,
+    "sourceTitle": "Nationalmuseum",
+    "source": "https://www.nationalmuseum.se/sergel-fantasi-och-verklighet"
+  },
+  {
+    "category": "Sport",
+    "sv": {
+      "text": "Oskar Kardin vann Vasaloppet. Hur långt efter honom kom tvåan Alvar Myhlback i mål i Mora?",
+      "choices": [
+        "En sekund",
+        "Fyra sekunder",
+        "Sjutton sekunder",
+        "En minut"
+      ],
+      "explanation": "Med tre kilometer kvar ledde Kardin med 17 sekunder. När han nådde målet återstod bara fyra."
+    },
+    "en": {
+      "text": "Oskar Kardin won the Vasaloppet ski race. How far behind him did runner-up Alvar Myhlback finish in Mora?",
+      "choices": [
+        "One second",
+        "Four seconds",
+        "Seventeen seconds",
+        "One minute"
+      ],
+      "explanation": "Kardin was 17 seconds ahead with three kilometres to go. By the finish, his lead was down to four."
+    },
+    "correct": 1,
+    "sourceTitle": "Vasaloppet",
+    "source": "https://vasaloppet.se/nyheter/oskar-kardin-och-emilie-fleten-vann-vasaloppet-2026/"
+  },
+  {
+    "category": "Företag och varumärken",
+    "sv": {
+      "text": "Vad inspirerade smaken på godisklubban som IKEA och Chupa Chups först presenterade som ett aprilskämt?",
+      "choices": [
+        "Köttbullar och lingon",
+        "Kanelbulle och kaffe",
+        "Dillchips och gräddfil",
+        "Pepparkakor och glögg"
+      ],
+      "explanation": "Två veckor efter aprilskämtet berättade företagen att det faktiskt skulle bli en klubba med smak av köttbullar och lingon."
+    },
+    "en": {
+      "text": "What inspired the flavour of the lollipop IKEA and Chupa Chups first announced as an April Fool’s joke?",
+      "choices": [
+        "Meatballs and lingonberries",
+        "Cinnamon buns and coffee",
+        "Dill crisps and sour cream",
+        "Gingerbread and mulled wine"
+      ],
+      "explanation": "Two weeks after the prank the companies announced that the meatball and lingonberry lollipop was going into production."
+    },
+    "correct": 0,
+    "sourceTitle": "Ingka Group",
+    "source": "https://www.ingka.com/newsroom/the-swedish-meatball-lollipop-becomes-a-reality/"
+  },
+  {
+    "category": "Fordon och resor",
+    "sv": {
+      "text": "Vilken elbil började Volvo Cars bygga i Torslandafabriken den 22 april?",
+      "choices": [
+        "EX30",
+        "EX60",
+        "EX90",
+        "ES90"
+      ],
+      "explanation": "EX60 är en mellanstor eldriven SUV. Volvo Cars hade redan höjt produktionsplanen när tillverkningen drog i gång."
+    },
+    "en": {
+      "text": "Which electric car did Volvo Cars start building at its Torslanda plant on 22 April?",
+      "choices": [
+        "EX30",
+        "EX60",
+        "EX90",
+        "ES90"
+      ],
+      "explanation": "The EX60 is a midsize electric SUV. Volvo Cars had already raised its production target by the time the line started rolling."
+    },
+    "correct": 1,
+    "sourceTitle": "Volvo Cars",
+    "source": "https://www.volvocars.com/se/media/press-releases/E30FB800C43AE15A/"
+  },
+  {
+    "category": "Sport",
+    "sv": {
+      "text": "Vilket lag vann först SHL:s grundserie och slog sedan Rögle i SM-finalen i ishockey?",
+      "choices": [
+        "Skellefteå AIK",
+        "Luleå HF",
+        "Brynäs IF",
+        "Färjestad BK"
+      ],
+      "explanation": "Skellefteå vann samtliga slutspelsserier med 4–1 i matcher och säkrade guldet på hemmaplan."
+    },
+    "en": {
+      "text": "Which team won the Swedish Hockey League regular season and then beat Rögle in the championship final?",
+      "choices": [
+        "Skellefteå AIK",
+        "Luleå HF",
+        "Brynäs IF",
+        "Färjestad BK"
+      ],
+      "explanation": "Skellefteå won every playoff series 4–1 and clinched the title on home ice."
+    },
+    "correct": 0,
+    "sourceTitle": "SHL",
+    "source": "https://www.shl.se/article/3a2atef-403dd/view-1"
+  },
+  {
+    "category": "Musik",
+    "sv": {
+      "text": "Med Bangaranga tog DARA hem landets första seger i Eurovision. Vilket land representerade hon?",
+      "choices": [
+        "Rumänien",
+        "Moldavien",
+        "Bulgarien",
+        "Albanien"
+      ],
+      "explanation": "Bulgarien gjorde comeback i Wien efter att ha stått över tre år. DARA vann med hela 173 poängs marginal."
+    },
+    "en": {
+      "text": "DARA’s Bangaranga gave which country its first Eurovision win?",
+      "choices": [
+        "Romania",
+        "Moldova",
+        "Bulgaria",
+        "Albania"
+      ],
+      "explanation": "Bulgaria returned in Vienna after missing three years of the contest. DARA won by a margin of 173 points."
+    },
+    "correct": 2,
+    "sourceTitle": "Eurovision",
+    "source": "https://www.eurovision.com/eurovision-song-contest/vienna-2026/"
+  },
+  {
+    "category": "Kungligheter och makthavare",
+    "sv": {
+      "text": "Den 19 juni hade det gått ett jämnt antal år sedan Silvia blev Sveriges drottning. Hur många?",
+      "choices": [
+        "25 år",
+        "35 år",
+        "40 år",
+        "50 år"
+      ],
+      "explanation": "På kungaparets guldbröllopsdag släppte hovet bilder av Silvia i Ölandsdräkt, tagna i slottsparken på Drottningholm."
+    },
+    "en": {
+      "text": "On 19 June, Silvia reached a milestone as Queen of Sweden. How many years had she held the title?",
+      "choices": [
+        "25 years",
+        "35 years",
+        "40 years",
+        "50 years"
+      ],
+      "explanation": "To mark the royal couple’s golden wedding anniversary, the court released portraits of Silvia in traditional Öland dress at Drottningholm."
+    },
+    "correct": 3,
+    "sourceTitle": "Kungahuset",
+    "source": "https://www.kungahuset.se/arkiv/nyheter/2026-06-19-drottning-i-50-ar"
+  },
+  {
+    "category": "Historia",
+    "sv": {
+      "text": "Vilket jubileum firade det svenska flygvapnet den 1 juli?",
+      "choices": [
+        "75 år",
+        "100 år",
+        "125 år",
+        "150 år"
+      ],
+      "explanation": "Flygvapnet bildades den 1 juli 1926. Redan 1912 genomförde Olle Dahlbeck Sveriges första militära flygning."
+    },
+    "en": {
+      "text": "Which anniversary did the Swedish Air Force mark on 1 July?",
+      "choices": [
+        "75th",
+        "100th",
+        "125th",
+        "150th"
+      ],
+      "explanation": "The Swedish Air Force was established on 1 July 1926. Olle Dahlbeck had made Sweden’s first military flight back in 1912."
+    },
+    "correct": 1,
+    "sourceTitle": "Försvarsmakten",
+    "source": "https://www.forsvarsmakten.se/aktuellt/nyheter/flygvapnet-firar-100-ar/"
+  },
+  {
+    "category": "Geografi",
+    "sv": {
+      "text": "Vilken ö vann Solligan när sommarens soltimmar räknades ihop i augusti?",
+      "choices": [
+        "Nordkoster",
+        "Öland",
+        "Gotland",
+        "Visingsö"
+      ],
+      "explanation": "Nordkoster i norra Bohuslän knep förstaplatsen. Karlskrona fick nöja sig med silver."
+    },
+    "en": {
+      "text": "Which island topped Swedish broadcaster SVT’s sunshine chart when the hours of sun were tallied in August?",
+      "choices": [
+        "Nordkoster",
+        "Öland",
+        "Gotland",
+        "Visingsö"
+      ],
+      "explanation": "Nordkoster in northern Bohuslän came out on top. Karlskrona took second place."
+    },
+    "correct": 0,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/blekinge/solligan-2026-avgjord-karlskrona-snubblar-pa-mallinjen"
+  },
+  {
+    "category": "Vardag och traditioner",
+    "sv": {
+      "text": "Vems Sommar i P1 hade flest starter och nedladdningar som podd när Sveriges Radio summerade säsongen?",
+      "choices": [
+        "Helena Bergström",
+        "Sebastian Ingrosso",
+        "Ginna Lindberg",
+        "Martin Kragh"
+      ],
+      "explanation": "Rysslandsexperten Martin Kragh toppade poddlistan. I själva radiosändningen hade brandmannen Robin Larmérus flest lyssnare."
+    },
+    "en": {
+      "text": "Whose episode of Sweden’s Sommar i P1 led the podcast chart for plays and downloads in the season recap?",
+      "choices": [
+        "Helena Bergström",
+        "Sebastian Ingrosso",
+        "Ginna Lindberg",
+        "Martin Kragh"
+      ],
+      "explanation": "Russia expert Martin Kragh topped the podcast chart. Firefighter Robin Larmérus had the biggest audience on live radio."
+    },
+    "correct": 3,
+    "sourceTitle": "Sveriges Radio",
+    "source": "https://www.sverigesradio.se/artikel/har-ar-de-mest-lyssnade-sommarvardarna-2026"
+  },
+  {
+    "category": "Vetenskap",
+    "sv": {
+      "text": "Vilken svensk isbrytare återvände till Longyearbyen i september efter sex veckor i Norra ishavet?",
+      "choices": [
+        "Frej",
+        "Ymer",
+        "Oden",
+        "Atle"
+      ],
+      "explanation": "På den svensk-kanadensiska expeditionen samlade forskarna bland annat in data om havsbottnen och studerade havsisen."
+    },
+    "en": {
+      "text": "Which Swedish icebreaker returned to Longyearbyen in September after six weeks in the Arctic Ocean?",
+      "choices": [
+        "Frej",
+        "Ymer",
+        "Oden",
+        "Atle"
+      ],
+      "explanation": "On the joint Canadian and Swedish expedition, researchers collected data on the seabed and studied sea ice."
+    },
+    "correct": 2,
+    "sourceTitle": "Polarforskningssekretariatet",
+    "source": "https://www.polar.se/en/news/2026/oden-back-in-longyearbyen/"
+  },
+  {
+    "category": "Fordon och resor",
+    "sv": {
+      "text": "I september visade Liseberg upp sin nya vattenvärld med både träd och vattenfall på plats. Vad heter den?",
+      "choices": [
+        "Oceana",
+        "Atlantis",
+        "Aqua Nova",
+        "Poseidon"
+      ],
+      "explanation": "Under taket hade nära hundra träd och växter planterats. Luften var över 30 grader varm när Liseberg bjöd på en första titt."
+    },
+    "en": {
+      "text": "In September, Liseberg showed off its new water park with trees and waterfalls in place. What’s it called?",
+      "choices": [
+        "Oceana",
+        "Atlantis",
+        "Aqua Nova",
+        "Poseidon"
+      ],
+      "explanation": "Almost a hundred trees and plants were in place under the roof. The air temperature topped 30°C at the first preview."
+    },
+    "correct": 0,
+    "sourceTitle": "Liseberg",
+    "source": "https://app.liseberg.se/nyheter/sa-blir-oceana-trad-och-vatten-pa-plats-i-lisebergs-nya-vattenvarld/"
+  },
+  {
+    "category": "Mat och dryck",
+    "sv": {
+      "text": "Årets kock Evelina Änggren grillade en plattfisk på ben och gjorde smörsås på skrovet. Vilken fisk?",
+      "choices": [
+        "Rödspätta",
+        "Sjötunga",
+        "Piggvar",
+        "Hälleflundra"
+      ],
+      "explanation": "Fiskrätten var ett moment som finalisterna inte hade fått träna på. Änggren vann med 711 av 800 poäng."
+    },
+    "en": {
+      "text": "Sweden’s Chef of the Year Evelina Änggren grilled a flatfish on the bone and made a butter sauce. Which fish did she use?",
+      "choices": [
+        "Plaice",
+        "Dover sole",
+        "Turbot",
+        "Halibut"
+      ],
+      "explanation": "The finalists had no chance to practise the fish course in advance. Änggren won with 711 points out of 800."
+    },
+    "correct": 2,
+    "sourceTitle": "Årets Kock",
+    "source": "https://www.aretskock.se/vinnare-2026"
+  },
+  {
+    "category": "Fordon och resor",
+    "sv": {
+      "text": "Flera av Göteborgs gamla M29-spårvagnar fick en ny destination i höst. Till vilket land gick den första?",
+      "choices": [
+        "Polen",
+        "Ukraina",
+        "Rumänien",
+        "Estland"
+      ],
+      "explanation": "Den första vagnen skickades till Mykolajiv i Ukraina. Totalt omfattade donationen 40 spårvagnar."
+    },
+    "en": {
+      "text": "Several of Gothenburg’s old M29 trams got a new destination this autumn. Which country received the first one?",
+      "choices": [
+        "Poland",
+        "Ukraine",
+        "Romania",
+        "Estonia"
+      ],
+      "explanation": "The first tram went to Mykolaiv in Ukraine. Gothenburg pledged 40 trams in all."
+    },
+    "correct": 1,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/vast/forsta-sparvagnen-fran-goteborg-pa-plats-i-ukraina-har-rullas-den-ivag"
+  },
+  {
+    "category": "Litteratur",
+    "sv": {
+      "text": "Karolina Ramqvist vann Augustpriset för årets svenska skönlitterära bok. Vad heter boken?",
+      "choices": [
+        "Vinter",
+        "Under sjöarna",
+        "Skönheten",
+        "Nattsäsong"
+      ],
+      "explanation": "Nattsäsong vann i den skönlitterära klassen. De andra tre böckerna var också nominerade till samma pris."
+    },
+    "en": {
+      "text": "Which book earned Karolina Ramqvist Sweden’s August Prize for fiction?",
+      "choices": [
+        "Vinter",
+        "Under sjöarna",
+        "Skönheten",
+        "Nattsäsong"
+      ],
+      "explanation": "Nattsäsong took the fiction prize. The other three books were also shortlisted in the same category."
+    },
+    "correct": 3,
+    "sourceTitle": "Augustpriset",
+    "source": "https://augustpriset.se/prisnom/2026/"
+  },
+  {
+    "category": "Sport",
+    "sv": {
+      "text": "Vem fick Bragdguldet efter att ha vunnit New York Marathon i sitt livs första maratonlopp?",
+      "choices": [
+        "David Nilsson",
+        "Suldan Hassan",
+        "Andreas Almgren",
+        "Samuel Tsegay"
+      ],
+      "explanation": "Almgren tog EM-guld på 10 000 meter i augusti, blev världsmästare i halvmaraton i september och vann i New York i november."
+    },
+    "en": {
+      "text": "Who won Sweden’s Bragdguldet sporting award after winning the New York City Marathon on his marathon debut?",
+      "choices": [
+        "David Nilsson",
+        "Suldan Hassan",
+        "Andreas Almgren",
+        "Samuel Tsegay"
+      ],
+      "explanation": "Almgren won European 10,000 m gold in August, the world half marathon title in September and the New York race in November."
+    },
+    "correct": 2,
+    "sourceTitle": "SVT Sport",
+    "source": "https://www.svt.se/sport/friidrott/andreas-almgren-tilldelas-bragdguldet-efter-trippla-bragder"
+  },
+  {
+    "category": "Musik",
+    "sv": {
+      "text": "Vilken låt spelades mest i hela världen enligt Spotify Wrapped 2026?",
+      "choices": [
+        "End of Beginning",
+        "Babydoll",
+        "Back to Friends",
+        "Beauty and a Beat"
+      ],
+      "explanation": "Djo tog förstaplatsen med End of Beginning. Dominic Fikes Babydoll blev tvåa och sombr kom trea med Back to Friends."
+    },
+    "en": {
+      "text": "Which song was the most streamed worldwide according to Spotify Wrapped 2026?",
+      "choices": [
+        "End of Beginning",
+        "Babydoll",
+        "Back to Friends",
+        "Beauty and a Beat"
+      ],
+      "explanation": "Djo topped the chart with End of Beginning. Dominic Fike’s Babydoll came second and sombr’s Back to Friends was third."
+    },
+    "correct": 0,
+    "sourceTitle": "Spotify",
+    "source": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-top-artists-songs-albums-podcasts-audiobooks/"
+  },
+  {
+    "category": "Historia",
+    "sv": {
+      "text": "Marinarkeologer kartlade i december platsen där ett skepp sjönk för nästan 400 år sedan. Vilket skepp bärgades där 1961?",
+      "choices": [
+        "Kronan",
+        "Äpplet",
+        "Mars",
+        "Vasa"
+      ],
+      "explanation": "Forskarna använde fotografier för att skapa en 3D-modell av bottnen. Där finns ännu spår efter lyften vid bärgningen av Vasa."
+    },
+    "en": {
+      "text": "In December, archaeologists mapped the site of a shipwreck nearly 400 years old. Which ship was raised there in 1961?",
+      "choices": [
+        "Kronan",
+        "Äpplet",
+        "Mars",
+        "Vasa"
+      ],
+      "explanation": "The team used photographs to build a 3D model of the seabed. It still bears marks left by the lifting of Vasa."
+    },
+    "correct": 3,
+    "sourceTitle": "Vasamuseet",
+    "source": "https://www.vasamuseet.se/om-vasamuseet/pressrum/pressmeddelanden/avancerad-teknik-ger-ny-bild-av-vasas-forlisningsplats--nya-fynd-lokaliserade"
+  },
+  {
+    "category": "Tv-serier",
+    "sv": {
+      "text": "Petra Sjödin från Umeå vann höstens Robinson. Utanför vilket lands kust tävlade deltagarna?",
+      "choices": [
+        "Filippinerna",
+        "Panama",
+        "Fiji",
+        "Malaysia"
+      ],
+      "explanation": "På öarna utanför Panama kämpade 20 deltagare om Robinsonstatyetten och en halv miljon kronor."
+    },
+    "en": {
+      "text": "Petra Sjödin from Umeå won the autumn season of Sweden’s Robinson. Off which country’s coast did the contestants compete?",
+      "choices": [
+        "The Philippines",
+        "Panama",
+        "Fiji",
+        "Malaysia"
+      ],
+      "explanation": "On the islands off Panama, 20 contestants competed for the Robinson trophy and 500,000 Swedish kronor."
+    },
+    "correct": 1,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/vasterbotten/sa-vinner-du-robinson-segraren-petras-basta-tips"
+  },
+  {
+    "category": "Vardag och traditioner",
+    "sv": {
+      "text": "I Åkeholm fick Gävlebocken en konkurrent i halm. Vem fick ge den nya julbocken Rune sitt namn?",
+      "choices": [
+        "En hund som var med vid bygget",
+        "Byns äldsta invånare",
+        "En lokal brevbärare",
+        "En pensionerad brandman"
+      ],
+      "explanation": "Hunden Rune var med när fyra grannar byggde bocken. Nu hoppas de att Åkeholm har fått en ny jultradition."
+    },
+    "en": {
+      "text": "Åkeholm built a straw Yule goat to rival Gävle’s. Who was the new goat, Rune, named after?",
+      "choices": [
+        "A dog at the building site",
+        "The village’s oldest resident",
+        "A local postman",
+        "A retired firefighter"
+      ],
+      "explanation": "Rune the dog was there as four neighbours built the goat. They hope it will become an Åkeholm Christmas tradition."
+    },
+    "correct": 0,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/blekinge/har-ar-gavlebockens-konkurrent-i-akeholm-lite-galet"
+  },
+  {
+    "category": "Geografi",
+    "sv": {
+      "text": "Var stod Musikhjälpens glasbur när Farah Abadi, Assia Dahir och Hampus Hedström klev ut efter 144 timmar?",
+      "choices": [
+        "Växjö",
+        "Linköping",
+        "Uppsala",
+        "Örebro"
+      ],
+      "explanation": "På Stora torget i Linköping sände trion i sex dygn. När de kom ut hade insamlingen passerat 71 miljoner kronor."
+    },
+    "en": {
+      "text": "In which city did Farah Abadi, Assia Dahir and Hampus Hedström spend 144 hours in the Musikhjälpen glass studio?",
+      "choices": [
+        "Växjö",
+        "Linköping",
+        "Uppsala",
+        "Örebro"
+      ],
+      "explanation": "The trio broadcast for six days from Stora torget in Linköping. By the time they left, donations topped 71 million Swedish kronor."
+    },
+    "correct": 1,
+    "sourceTitle": "Sveriges Radio",
+    "source": "https://press.sverigesradio.se/post/hela-sverige-har-bidragit-71-5-miljoner-kronor-till-musikhjalpen"
+  },
+  {
+    "category": "Mat och dryck",
+    "sv": {
+      "text": "På Nobelmiddagen serverades ett skaldjur från Halland inlindat i gurka. Vad gömde sig under gurkan?",
+      "choices": [
+        "Hummer",
+        "Havskräfta",
+        "Räka",
+        "Krabba"
+      ],
+      "explanation": "Till förrätten gick det åt 25 000 bitar gurka. Den halländska krabban fick också sällskap av gräddfil och örter."
+    },
+    "en": {
+      "text": "At the Nobel banquet, which shellfish from Halland was served wrapped in cucumber?",
+      "choices": [
+        "Lobster",
+        "Langoustine",
+        "Prawn",
+        "Crab"
+      ],
+      "explanation": "The starter used 25,000 pieces of cucumber. The crab from Halland was also served with sour cream and herbs."
+    },
+    "correct": 3,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/inrikes/sa-tillagas-nobelmiddagen-2026"
+  },
+  {
+    "category": "Tv-serier",
+    "sv": {
+      "text": "Vem fick i uppdrag att tända ljuset som SVT:s julvärd på julafton 2026?",
+      "choices": [
+        "Gina Dirawi",
+        "Marianne Mörck",
+        "Carina Bergfeldt",
+        "Tareq Taylor"
+      ],
+      "explanation": "Carina Bergfeldt har både rapporterat från USA som korrespondent och lett en egen pratshow i SVT."
+    },
+    "en": {
+      "text": "Who was chosen to light the candle as Swedish broadcaster SVT’s Christmas Eve host in 2026?",
+      "choices": [
+        "Gina Dirawi",
+        "Marianne Mörck",
+        "Carina Bergfeldt",
+        "Tareq Taylor"
+      ],
+      "explanation": "Carina Bergfeldt has worked as a US correspondent and hosted her own talk show on SVT."
+    },
+    "correct": 2,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/kultur/nu-presenteras-vem-som-blir-arets-julvard-2026"
+  },
+  {
+    "category": "Musik",
+    "sv": {
+      "text": "Vilken låt hördes flest gånger i Sveriges Radios P3 under 2026?",
+      "choices": [
+        "Storm II",
+        "Homewrecker",
+        "Fear Me",
+        "Bara mellan oss"
+      ],
+      "explanation": "Storm II med Yung Lean och franske producenten Gener8ion toppade listan. Svenska artister låg bakom 26 av de 50 mest spelade låtarna."
+    },
+    "en": {
+      "text": "Which song got the most airplay on Sweden’s P3 radio in 2026?",
+      "choices": [
+        "Storm II",
+        "Homewrecker",
+        "Fear Me",
+        "Bara mellan oss"
+      ],
+      "explanation": "Yung Lean and French producer Gener8ion topped the chart with Storm II. Swedish acts accounted for 26 of the top 50 songs."
+    },
+    "correct": 0,
+    "sourceTitle": "Sveriges Radio",
+    "source": "https://press.sverigesradio.se/post/yung-lean-toppar-listan-over-arets-mest-spelade-latar-i-p3"
+  },
+  {
+    "category": "Språk och ord",
+    "sv": {
+      "text": "Om du ”moggar” alla andra i quizet, vad gör du då enligt årets svenska nyordslista?",
+      "choices": [
+        "Du härmar dem",
+        "Du överglänser dem",
+        "Du hjälper dem",
+        "Du stör dem"
+      ],
+      "explanation": "Verbet mogga kommer från engelskans mog. På nyordslistan fanns också matbrus, en översättning av food noise."
+    },
+    "en": {
+      "text": "Your friends say you “moggar” everyone at quiz night. What does that mean on Sweden’s list of new words?",
+      "choices": [
+        "You copy them",
+        "You outshine them",
+        "You help them",
+        "You distract them"
+      ],
+      "explanation": "The Swedish verb mogga comes from the English verb mog. The list also featured matbrus, a translation of food noise."
+    },
+    "correct": 1,
+    "sourceTitle": "Isof",
+    "source": "https://www.isof.se/om-oss/pressrum/arkiv-pressmeddelanden/2026-12-28-politik-och-teknik-praglar-2026-ars-nyordslista"
   }
 ]

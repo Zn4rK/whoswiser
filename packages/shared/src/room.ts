@@ -1,5 +1,5 @@
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS } from "./config";
-import type { RoomAward, RoomView, RoomVote, User } from "./contract";
+import { YEAR_QUIZ_SIZE, type RoomAward, type RoomView, type RoomVote, type User } from "./contract";
 import { conflicts, exclude } from "./conflicts";
 import { GameError } from "./errors";
 import { SOURCE_LANGUAGE, type Language } from "./language";
@@ -42,11 +42,14 @@ export interface Room {
   voting?: { categories: string[]; counts: number[]; maxCount: number; blocked: string[] };
   /** While a host's selection is active we retain earlier ballots, but freeze voting. */
   quiz?: { id: string; kind: "2026" | "custom"; title: string };
+  /** Played 2026 questions in this room, retained across rematches and cancellations. */
+  yearSeen?: number[];
   /** A snapshot keeps ongoing games stable across deployments. */
   questions: (Pick<Question, "category" | "question" | "topic" | "options" | "answer">
     & Pick<RoomView, "details"> & {
       /** Finds the same question in a guest's language. Missing in rooms saved before there was a choice. */
       id?: string; order?: number[];
+      yearIndex?: number;
       /** Fixed editions travel with their translation, outside the regular question pool. */
       translation?: { question: string; options: string[]; explanation: string };
     })[];
@@ -337,6 +340,14 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
     delete player.elapsedMs;
   }
   room.index++;
+  // Only a question shown to the players counts. Editing the lobby or cancelling
+  // a long round leaves all unplayed questions available for the next draw.
+  const yearIndex = room.questions[room.index]?.yearIndex;
+  if (yearIndex !== undefined) {
+    const seen = room.yearSeen ??= [];
+    if (seen.length >= YEAR_QUIZ_SIZE) seen.length = 0;
+    seen.push(yearIndex);
+  }
   // Broadcast the whole question once. Clients animate against this clock, including on reconnect.
   room.startsAt = now + TOPIC_INTRO_MS;
 }

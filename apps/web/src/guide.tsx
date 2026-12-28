@@ -70,8 +70,10 @@ const support: Section[] = [
         Tv:n följer värdens frågespråk.</p>
       <details>
         <summary>Hur väljer jag quiz eller skriver egna frågor?</summary>
-        <p>I lobbyn kan värden låta gruppen rösta eller välja ett färdigt quiz som <strong>Året 2026</strong>.
-          För att skapa ett eget quiz loggar du in med Apple eller Google i appen. Skriv en titel och upp till 20 frågor.
+        <p>Öppna <strong>Välj quiz</strong> i lobbyn som värd. Låt alla rösta eller välj <strong>Året 2026</strong>
+          och ställ in hur många av de 50 frågorna ni vill spela. Fortsätt i samma rum så får ni nya frågor
+          tills ni har sett alla 50.</p>
+        <p>För att skapa ett eget quiz loggar du in med Apple eller Google i appen. Skriv en titel och upp till 20 frågor.
           Ge varje fråga fyra svarsalternativ, markera rätt svar och lägg gärna till en förklaring.</p>
         <p>Spara quizet och välj det i rummet. Alla kan spela utan konto. Dina frågor visas som du skrev dem,
           även när en spelare har valt ett annat språk.</p>

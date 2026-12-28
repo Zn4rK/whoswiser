@@ -964,15 +964,21 @@ async function play(browser, client) {
   // open ballot must also close and stay closed when the host reverts.
   await mira.getByText("Ändra min röst").click();
   await mira.locator(".sofa-ballot").waitFor();
-  await host.move("quiz", { quizId: "2026" });
+  await host.move("quiz", { quizId: "2026", count: 13 });
   for (const screen of [mira, otto, ...displays]) {
     await screen.locator(".sofa-poll").getByText("Året 2026").waitFor();
-    assert.match(await screen.locator(".sofa-poll").innerText(), /20 frågor/);
+    assert.match(await screen.locator(".sofa-poll").innerText(), /13 frågor/);
     assert.doesNotMatch(await screen.locator("main").innerText(), /rösta|din röst/i);
     assert.equal(await screen.locator(".sofa-ballot, footer .sofa-cta").count(), 0);
   }
   await shot(receiver, "cast-year");
   await shot(mira, "guest-year");
+  for (const count of [1, 50]) {
+    await host.move("quiz", { quizId: "2026", count });
+    for (const screen of [mira, otto, ...displays]) {
+      await screen.locator(".sofa-poll").getByText(count === 1 ? /1 fråga ·/ : /50 frågor ·/).waitFor();
+    }
+  }
   await host.move("quiz", { quizId: null });
   for (const display of displays) await display.getByText("7 frågor · 3 har röstat").waitFor();
   await mira.getByText("Ändra min röst").waitFor();
