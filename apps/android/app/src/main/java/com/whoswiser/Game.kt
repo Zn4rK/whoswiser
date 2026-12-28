@@ -316,11 +316,15 @@ class Game(app: Application) : AndroidViewModel(app) {
             previewInvite(inviteCode)
         } else if (destination == AfterLogin.CreateDuel) {
             show(Screen.Match(api.call("duels", emptyBody)))
+        } else if (destination == AfterLogin.MyQuizzes) {
+            openQuizzes()
         }
     }
 
     private fun show(next: Screen) {
         disconnected = false
+        if (next !is Screen.Couch || !next.hosting || next.room.phase != "lobby" || !onTurn(next.room))
+            quizLibrary = null
         if (screen is Screen.Chat && next !is Screen.Chat) social?.leaveChat()
         screen = next
     }
@@ -998,8 +1002,92 @@ class Game(app: Application) : AndroidViewModel(app) {
     }
 
     fun vote(room: Room, ballot: RoomVote, saved: () -> Unit) = perform {
-        if (!onTurn(room) || room.phase != "lobby" || !room.playing) return@perform
+        if (!onTurn(room) || room.phase != "lobby" || room.quiz != null || !room.playing) return@perform
         if (roomPost(room, "vote", ballot.payload(room.game))) saved()
+    }
+
+    internal var quizLibrary by mutableStateOf<QuizLibrary?>(null)
+        private set
+
+    internal fun closeQuizzes() { if (!busy) quizLibrary = null }
+
+    internal fun openQuizzes() {
+        val page = screen
+        if (page != Screen.Home && !(page is Screen.Couch && page.hosting && page.room.phase == "lobby")) return
+        sofaPrompt = null
+        if (guest && page == Screen.Home) return signInForQuizzes()
+        val library = QuizLibrary()
+        quizLibrary = library
+        if (guest) return // Built-in sets and voting need no account or private data.
+        viewModelScope.launch {
+            try {
+                library.saved = api.call<List<CustomQuiz>>("rooms/quizzes")
+            } catch (e: IOException) {
+                library.failed = true
+                if (e is ApiError && e.code == "unauthorized" && quizLibrary === library) perform { throw e }
+            } catch (_: SerializationException) {
+                library.failed = true
+            }
+        }
+    }
+
+    internal fun signInForQuizzes() {
+        if (!busy && guest) show(Screen.Account(AfterLogin.MyQuizzes))
+    }
+
+    private fun quizAction(action: suspend (QuizLibrary) -> Unit) = perform {
+        val library = quizLibrary ?: return@perform
+        try {
+            action(library)
+        } catch (e: ApiError) {
+            error = txt(when (e.code) {
+                "social_content" -> R.string.quiz_content
+                "account_required" -> R.string.quiz_sign_in
+                "bad_request" -> R.string.quiz_invalid
+                "not_found" -> R.string.quiz_missing
+                else -> throw e
+            })
+        }
+    }
+
+    private suspend fun selectQuiz(room: Room, id: String?): Boolean {
+        val current = screen as? Screen.Couch ?: return false
+        if (!current.hosting || current.room.phase != "lobby" || !onTurn(room)) return false
+        if (guest && id != null && id != YEAR_QUIZ) return false
+        return roomPost(room, "quiz", quizSelection(room.game, id))
+    }
+
+    internal fun chooseQuiz(room: Room, id: String?) = quizAction {
+        if (selectQuiz(room, id)) quizLibrary = null
+        else if (onTurn(room)) error = txt(R.string.quiz_not_confirmed)
+    }
+
+    internal fun saveQuiz(room: Room?) = quizAction { library ->
+        val draft = library.draft ?: return@quizAction
+        if (guest || !draft.valid || library.pending != null) return@quizAction
+        val saved = api.call<CustomQuiz>("rooms/quizzes", draft.payload())
+        val id = saved.id ?: throw SerializationException("Missing quiz id")
+        if (quizLibrary !== library) return@quizAction
+        // A failed selection is retried from the list, never by creating a second copy.
+        library.saved = listOf(saved) + library.saved.orEmpty().filterNot { it.id == id }
+        library.draft = null
+        if (room != null) {
+            if (selectQuiz(room, id)) quizLibrary = null
+            else if (onTurn(room)) error = txt(R.string.quiz_not_confirmed)
+        }
+    }
+
+    internal fun deleteQuiz(room: Room?) = quizAction { library ->
+        val id = library.draft?.id ?: return@quizAction
+        if (guest) return@quizAction
+        if (room != null && room.quiz?.id == id && !selectQuiz(room, null)) {
+            if (onTurn(room)) error = txt(R.string.quiz_not_confirmed)
+            return@quizAction
+        }
+        if (!api.call<Acknowledgement>("rooms/quizzes/$id/delete", emptyBody).ok)
+            throw SerializationException("Delete not confirmed")
+        library.saved = library.saved.orEmpty().filterNot { it.id == id }
+        library.draft = null
     }
 
     fun replay(room: Room) = perform {

@@ -156,6 +156,7 @@ internal fun difficultyLabel(difficulty: String?) = when (difficulty) {
     val details: RoomDetails? = null, val game: Int = 1, val voting: Voting? = null,
     val awards: List<RoomAward> = emptyList(),
     val yourElapsedMs: Long? = null,
+    val quiz: RoomQuiz? = null,
 ) {
     val questionCount get() = if (total == 1) txt(R.string.one_question) else txt(R.string.questions, total)
     val winnerTitle: String get() {

@@ -186,7 +186,8 @@ private fun Party(room: Room, guest: String, wide: Boolean) {
             else Box(Modifier.fillMaxWidth().heightIn(max = 62.dp)) {
                 MirroredNames(guests, big = true, onColor = false, lobby = true)
             }
-            FitText(room.voting?.let { "${room.questionCount} · ${it.summary}" } ?: room.questionCount,
+            FitText(room.quiz?.let { "${it.title} · ${room.questionCount}" }
+                ?: room.voting?.let { "${room.questionCount} · ${it.summary}" } ?: room.questionCount,
                 Modifier.heightIn(max = 55.dp), 18, Good, style = QuizType.metadata)
         }
     }

@@ -92,12 +92,13 @@ internal fun Host(game: Game, page: Screen.Couch, cast: HostCast?, points: Point
         ScreenControls(cast) { instructions = true }
         if (game.reviewing) Copy(txt(R.string.demo_cast), centered = true, size = 14)
         Participation(game, room)
+        RoomQuizTile(room, game)
         if (BuildConfig.DEBUG && game.origin.startsWith("http://10.0.2.2")) Copy(
             txt(R.string.local_server), size = 14)
         Invitation(room, guest) {
             context.share(txt(R.string.share_room, context.getString(R.string.app_name), guest))
         }
-        room.voting?.let { VoteSummary(game, room, it) } ?: Copy(room.questionCount)
+        if (room.quiz == null) room.voting?.let { VoteSummary(game, room, it) } ?: Copy(room.questionCount)
         if (room.players.isEmpty()) Copy(txt(R.string.first_player), size = 15)
         CTA(room.advanceLabel(game.advancing), enabled = room.players.isNotEmpty() && !game.busy) { game.advance(room) }
     } else {

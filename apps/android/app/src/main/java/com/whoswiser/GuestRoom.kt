@@ -25,8 +25,9 @@ internal fun GuestRoom(game: Game, page: Screen.Couch, points: PointAnchors, rec
                 Title(txt(R.string.room_code, room.code), 24)
                 Copy(txt(R.string.player_you, room.you), Ink)
             }
+            if (room.quiz != null) RoomQuizTile(room)
+            else room.voting?.let { GuestBallot(game, room, it) }
             GuestStatus(R.string.wait_host_start)
-            room.voting?.let { GuestBallot(game, room, it) }
             LeaveRoom(game, room)
         } else {
             RoomWinner(room)

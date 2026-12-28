@@ -240,7 +240,7 @@ private fun Quiz(game: Game) {
                             when (page) {
                                 Screen.Welcome -> Welcome(game)
                                 Screen.Home -> Unit // Fixed navigation is outside the scrolling content.
-                                is Screen.Account -> DuelSignIn(game, page.destination)
+                                is Screen.Account -> AccountSignIn(game, page.destination)
                                 Screen.Join -> Join(game)
                                 is Screen.Challenge -> Challenge(game, page.invite)
                                 is Screen.Match -> Match(game, page.duel)
@@ -264,6 +264,9 @@ private fun Quiz(game: Game) {
                 if (page == Screen.Home && pick == null) SofaMenu(game, code)
                 else if (page != Screen.Welcome && code.isNotEmpty() && !game.busy)
                     ConfirmRoomInvitation(game, code)
+            }
+            game.quizLibrary?.let { library ->
+                QuizLibraryView(game, library, (page as? Screen.Couch)?.room)
             }
             if (game.disconnected && pick == null) {
                 // Skip the banner on quick Wi-Fi handoffs.

@@ -21,7 +21,7 @@ internal data class Providers(val apple: Boolean, val google: Boolean) {
 @Serializable internal data class BrowserStart(val url: String, val state: String)
 @Serializable internal data class Acknowledgement(val ok: Boolean)
 
-enum class AfterLogin { Home, CreateDuel, JoinDuel, Friends }
+enum class AfterLogin { Home, CreateDuel, JoinDuel, Friends, MyQuizzes }
 
 internal fun String?.isLoginProvider() = this == "apple" || this == "google"
 

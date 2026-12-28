@@ -307,25 +307,35 @@ internal fun ProfileAccount(game: Game) {
 }
 
 @Composable
-internal fun DuelSignIn(game: Game, destination: AfterLogin) {
+internal fun AccountSignIn(game: Game, destination: AfterLogin) {
     LaunchedEffect(game.origin) { game.loadProviders() }
     val friends = destination == AfterLogin.Friends
+    val quizzes = destination == AfterLogin.MyQuizzes
     val joining = destination == AfterLogin.JoinDuel || game.inviteCode.isNotEmpty()
-    if (friends) TabHeading(txt(R.string.friends)) else Header(txt(R.string.duel), game::home)
-    FeatureRow(if (friends) Lavender else Mint, {
+    if (friends) TabHeading(txt(R.string.friends))
+    else Header(txt(if (quizzes) R.string.my_quizzes else R.string.duel), game::home)
+    FeatureRow(if (friends) Lavender else if (quizzes) Pink else Mint, {
         GameArt(when {
             friends -> R.drawable.friends
+            quizzes -> R.drawable.sofa
             joining -> R.drawable.code
             else -> R.drawable.duel
         }, it)
     }) {
-        Title(if (friends) txt(R.string.account_for_friends) else txt(R.string.account_for_duels), 26)
+        Title(txt(when {
+            friends -> R.string.account_for_friends
+            quizzes -> R.string.quiz_sign_in
+            else -> R.string.account_for_duels
+        }), 26)
     }
     Tile {
         if (game.retryLogin) RetryLogin(game)
         else {
-            Copy(if (friends) txt(R.string.friends_login_prompt)
-                else txt(R.string.duels_login_prompt), size = 17)
+            Copy(txt(when {
+                friends -> R.string.friends_login_prompt
+                quizzes -> R.string.quiz_account_prompt
+                else -> R.string.duels_login_prompt
+            }), size = 17)
             if (joining && game.inviteCode.isNotEmpty()) Title(txt(R.string.invite_code, game.inviteCode), 17, Accent, style = QuizType.label)
             ProviderOptions(game)
         }

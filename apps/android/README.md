@@ -4,6 +4,18 @@ Från Android-bygge 44 kan du både leda och delta i ett soffquiz direkt i appen
 **Gå med i rum** och anger de sex tecknen som värden visar. Ni kan båda spela med gästprofiler.
 Länken `whoswiser://home` öppnar appen.
 
+Från bygge 46 kan värden trycka på **Välj quiz** i lobbyn. Välj **Röstning** för att
+låta alla rösta som vanligt eller **Året 2026** för att spela 20 färdiga frågor på svenska
+och engelska. Båda valen fungerar med en gästprofil.
+
+Skapa egna frågor med **Soffquiz → Mina quiz → Skapa quiz** efter inloggning. Du kan spara
+upp till 12 quiz med 1–20 frågor per quiz. Skriv fyra olika svar, markera det rätta och
+lägg till en förklaring om du vill. Tryck på **Lägg till fråga**, sedan **Spara quiz**.
+Öppna **Välj quiz** som värd och tryck på namnet för att spela. Pennan öppnar redigering
+och där kan du också radera quizet. Väljer du **Spara och välj** i lobbyn uppdateras
+rummets kopia direkt. Ändringar i **Mina quiz** utanför rummet kräver att du väljer
+quizet igen. Alla med rumskoden ser frågorna under spelet på språket du skrev dem på.
+
 Native Kotlin och Jetpack Compose, Android 8 (API 26) eller senare. Appen använder samma Worker och frågor som iOS och webbklienten. Appnamnet finns i `app/src/main/res/values/styles.xml`. Gradle paketerar spelgrafik, inloggningsikoner, typsnitten Familjen Grotesk och Google Sans samt deras licenser från `../../brand`. Typsnitten finns lokalt i appen.
 
 Startikonen byggs av `prepareLauncherIcon` från [samma porträtt som iOS](../ios/WhosWiser/Assets.xcassets/AppIcon.appiconset/Icon.png). Android lägger själv på ikonens form. Den enfärgade varianten för temaikoner finns i `app/src/main/res/drawable/launcher_owl_mono.xml`. Spelet använder fortfarande helfiguren i `brand/owl.png`.

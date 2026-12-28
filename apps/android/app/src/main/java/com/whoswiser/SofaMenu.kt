@@ -82,6 +82,8 @@ internal fun SofaMenu(game: Game, invitation: String) {
                     issue = null
                     joining = true
                 }
+                RoomAction(txt(R.string.my_quizzes), txt(if (game.guest) R.string.quiz_sign_in else R.string.my_quizzes_hint),
+                    Mist, R.drawable.topic_litteratur, !game.busy, game::openQuizzes)
                 if (game.busy) Copy(txt(R.string.opening))
                 issue?.let { RoomIssue(it) }
             }
