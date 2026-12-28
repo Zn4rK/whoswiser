@@ -359,6 +359,29 @@ export const RoomLeaveSchema = CurrentGame;
 // Commands without an edition number are safe only in a room's first game.
 const InRoom = z.object({ game: RoomGame.default(1) });
 export const RoomCreateSchema = z.object({ play: z.boolean().optional() });
+// Only the author's library crosses the wire with answers. Rooms expose a
+// title, a count, and one question at a time through the ordinary game view.
+export const MAX_SAVED_QUIZZES = 12;
+const quizLine = (max: number) => z.string().trim().min(1).max(max).regex(/^[^\r\n\u2028\u2029]+$/u);
+const quizTitle = quizLine(48);
+const quizId = z.uuid();
+export const SaveQuizSchema = z.strictObject({
+  id: quizId.optional(),
+  title: quizTitle,
+  questions: z.array(z.strictObject({
+    text: quizLine(180),
+    choices: z.array(quizLine(80)).length(4).refine(choices =>
+      new Set(choices.map(s => s.normalize("NFKC").replace(/[\s\p{Cf}]+/gu, " ").trim().toLowerCase())).size === 4),
+    correct: z.number().int().min(0).max(3),
+    explanation: z.string().trim().max(240).regex(/^[^\r\n\u2028\u2029]*$/u).optional(),
+  })).min(1).max(20),
+});
+export const SavedQuizSchema = SaveQuizSchema.extend({ id: quizId });
+export type SavedQuiz = z.infer<typeof SavedQuizSchema>;
+export type SaveQuiz = z.infer<typeof SaveQuizSchema>;
+const roomQuizId = z.union([z.literal("2026"), quizId]);
+export const SelectQuizSchema = CurrentGame.extend({ quizId: roomQuizId.nullable() }).strict();
+export const DeleteQuizSchema = z.strictObject({});
 export const RoomParticipationSchema = InRoom.extend({ play: z.boolean(), name: NameSchema.optional() });
 export const RoomVoteSchema = z.object({
   categories: z.array(z.string().min(1).max(64)).max(3)
@@ -398,6 +421,8 @@ export const RoomViewSchema = z.object({
   awards: z.array(RoomAwardSchema).max(2).optional(),
   index: z.number().int(),
   total: z.number().int(),
+  /** A fixed quiz replaces voting. Only the authenticated host sees the library id. */
+  quiz: z.object({ kind: z.enum(["custom", "2026"]), title: quizTitle, id: roomQuizId.optional() }).optional(),
   /** Lobby only. The caller's ballot is private, standings are shared. */
   voting: z.object({
     categories: z.array(z.string()),
@@ -437,6 +462,10 @@ export const routes = {
   ...socialRoutes,
   watchRoom: { method: "GET", path: "/api/rooms/:code/ws", response: z.union([RoomViewSchema, ErrorBodySchema]) },
   createRoom: { method: "POST", path: "/api/rooms", body: RoomCreateSchema.optional(), response: RoomViewSchema },
+  savedQuizzes: { method: "GET", path: "/api/rooms/quizzes", response: z.array(SavedQuizSchema) },
+  saveQuiz: { method: "POST", path: "/api/rooms/quizzes", body: SaveQuizSchema, response: SavedQuizSchema },
+  deleteQuiz: { method: "POST", path: "/api/rooms/quizzes/:id/delete", body: DeleteQuizSchema, response: z.object({ ok: z.literal(true) }) },
+  selectQuiz: { method: "POST", path: "/api/rooms/:code/quiz", body: SelectQuizSchema, response: RoomViewSchema },
   roomParticipation: { method: "POST", path: "/api/rooms/:code/participation", body: RoomParticipationSchema, response: RoomViewSchema },
   roomVote: { method: "POST", path: "/api/rooms/:code/vote", body: RoomVoteRequestSchema, response: RoomViewSchema },
   roomRematch: { method: "POST", path: "/api/rooms/:code/rematch", body: RoomRematchSchema, response: RoomViewSchema },

@@ -9,7 +9,7 @@ import { Owl, Piece } from "../ui/owl";
 import { arrowOutIcon, checkIcon, crossIcon, lockIcon, stopwatchIcon, svg } from "../ui/dom";
 import { subjectIcon } from "../ui/subjects";
 import { SubjectModel } from "../ui/topic-art";
-import { VoteSummary } from "./ballot";
+import { QuizSummary, VoteSummary } from "./ballot";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
 import { playerVerdict, playPoint } from "./feedback";
 import couch from "../../../../brand/play-sofa.webp";
@@ -121,7 +121,7 @@ function Players({ room, tv, scores = false }: { room: RoomView; tv: boolean; sc
       {room.players.map(({ name, score }) => scores ?
         <span key={name} style={name === room.you ? undefined : playerColor(name)} data-self={name === room.you}>
           <span className="score-name">{name}{name === room.you && t(" (du)", " (you)")}</span>
-          <b key={score}>{score}<span className="sofa-sr-only">{t(" poäng", " points")}</span></b>
+          <b key={score}>{score}<span className="sofa-sr-only">{t(" poäng", score === 1 ? " point" : " points")}</span></b>
         </span> :
         <span className="arriving" style={playerColor(name)} key={name}>{name}</span>)}
     </span>
@@ -138,11 +138,12 @@ export function Lobby({ room }: { room: RoomView }) {
       <div className="sofa-roster">
         <p><Piece src={couch} clip="sofa" delay={2000}/>{players.length ? players.length + t(" i soffan", " on the couch") : t("Vem tar första platsen?", "Who’s joining first?")}</p>
         <Players room={room} tv/>
+        {room.quiz && <QuizSummary quiz={room.quiz} total={room.total}/>}
         {voting && <VoteSummary voting={voting} total={room.total} />}
       </div>
     </div>
     <div className="sofa-invite">
-      <h2>{t("Skanna för att spela och rösta", "Scan to join and vote")}</h2>
+      <h2>{voting ? t("Skanna för att spela och rösta", "Scan to join and vote") : t("Skanna för att spela", "Scan to join")}</h2>
       <a href={url} target="_blank" rel="noopener"><img src={image} alt={t("Gå med i spelet via QR-kod", "Scan the QR code to join")} /></a>
       <div className="sofa-manual">
         <p>{t("Ange koden i appen eller på", "Enter the code in the app or at")} <b>{location.host}/play</b></p>
@@ -394,6 +395,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
   const verdict = personal ? playerVerdict(room) : null;
   // Open snapshots exclude this question's point. The reveal already includes it.
   const me = personal && room.players.find(p => p.name === room.you);
+  const score = (me ? me.score : 0) + Number(!revealed && verdict);
   const streak = verdict && run >= 2 ? run + 1 : 0;
   const classes = ["sofa-stage", revealed && "show-picks", choice !== null && "just-picked"];
   const status = !personal ? room.answered + t(" av ", " of ") + room.players.length + t(" har svarat", " answered")
@@ -443,7 +445,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
       <header>
         {me ? <div className="sofa-me" aria-label={t("Dina poäng, ", "Your score, ") + me.name} role="group">
           <span style={playerColor(me.name)} aria-hidden="true">{Array.from(me.name)[0]?.toLocaleUpperCase(language)}</span>
-          <b>{me.score + Number(!revealed && verdict)}{t(" p", " pts")}</b>
+          <b>{score}{t(" p", score === 1 ? " pt" : " pts")}</b>
         </div> : wordmark()}
         <QuestionCount index={q.index} total={q.total} />
         <div className="sofa-clock">

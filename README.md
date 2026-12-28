@@ -331,9 +331,21 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 1. Choose **Soffquiz → Skapa rum**. Pick a Google Cast device in the app, or select an AirPlay TV in iOS Control Center under **Skärmdubblering**. When AirPlay has a separate display, the app shows **Egen vy på tv:n**. You can also open the TV page in a browser and enter the room code.
 2. On another phone, open **Soffquiz**, enter the six-character room code and confirm a nickname. Guests can also scan the QR code or enter the code on [the player page](http://127.0.0.1:8787/play). The app and browser have separate seats, so reconnect in the same client. To test locally, open a separate browser profile for each guest.
 3. The host plays too by default. Use **Byt namn** to set a room nickname, or turn off **Jag spelar också** to moderate. Up to 100 players can take part.
-4. Vote in the lobby from the app or web. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Use a preset or enter a custom number. Without votes the quiz has ten mixed questions. The TV shows how many votes each leading topic received. Guests can change their vote until the quiz starts.
+4. The host can open **Välj quiz** to choose [Året 2026](docs/year-2026.md) or one of their saved quizzes. Otherwise players vote from the app or web. Each player gets one ballot for **Blandat** or up to three topics, a question count, or both. The host's vote has the same weight as a guest's. The most popular count wins. Without votes the quiz has ten mixed questions. Choosing a fixed quiz pauses voting. Switching back before start restores the ballots.
 5. The host starts the game. The heading shows the category of each question, including in **Blandat**. Each question closes after 20 seconds or when everyone has answered. Players see their own verdict, source and any available explanation as soon as they lock an answer. At reveal, the TV and phones show who picked each option, who timed out and how many got it right. Each correct answer earns one point.
 6. **Nästa fråga** becomes available as soon as the answers are public. Advance through the questions, then choose **Spela igen** for a fresh vote and another quiz with the same players and TV. **Skapa nytt rum** starts a separate room with a new code. A room expires four hours after creation or the last rematch.
+
+### Writing your own questions
+
+Sign in with Apple or Google and open **Soffquiz → Mina quiz → Skapa quiz** in either app.
+Save up to 12 private quizzes with 1–20 questions each. Give each question four distinct choices,
+mark one correct answer and optionally write an explanation. The library follows your account.
+You can prepare a quiz before opening a room or save and select it from the lobby.
+
+People with the room code can see the title and the questions as you play. Keep personal information
+out of the text. Custom questions stay in the author's language. The year quiz has Swedish and English
+versions with a shared answer order and sources. Both use the normal timers and scoring. Only the host
+needs the updated app to choose a quiz.
 
 [![Example TV question](screens/native/tv-question.png)](screens/native/tv.png)
 

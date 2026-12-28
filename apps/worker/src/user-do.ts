@@ -3,6 +3,7 @@ import {
   applyAnswer,
   buildProfile,
   GameError,
+  MAX_SAVED_QUIZZES,
   newSkillRow,
   POOL_SET_SIZE,
   type DuelView,
@@ -11,6 +12,8 @@ import {
   type Progress,
   type ReportRequest,
   type ReportResult,
+  type SaveQuiz,
+  type SavedQuiz,
   type ScopeTally,
   type SkillRow,
   type User,
@@ -69,6 +72,9 @@ export class UserDO extends SqliteDurableObject<Env> {
       "ALTER TABLE profile ADD COLUMN name_window INTEGER NOT NULL DEFAULT 0",
       "ALTER TABLE profile ADD COLUMN name_changes INTEGER NOT NULL DEFAULT 0",
       "CREATE TABLE name_sync (target TEXT PRIMARY KEY, retry_at INTEGER NOT NULL DEFAULT 0)",
+    ]] },
+    "0006_saved_quizzes": { chunks: [[
+      "CREATE TABLE saved_quizzes (id TEXT PRIMARY KEY, data TEXT NOT NULL)",
     ]] },
   };
 
@@ -144,6 +150,39 @@ export class UserDO extends SqliteDurableObject<Env> {
     finally { if (this.syncing === batch) this.syncing = Promise.resolve(); }
   }
 
+  // Only this player's Durable Object is consulted. Never resolve a supplied
+  // quiz id globally or accept an owner id from a client.
+  listQuizzes(): SavedQuiz[] {
+    return this.sql.exec<{ data: string }>("SELECT data FROM saved_quizzes ORDER BY rowid DESC")
+      .toArray().map(row => JSON.parse(row.data));
+  }
+
+  savedQuiz(id: string): Result<SavedQuiz> {
+    return attempt(() => {
+      const row = this.sql.exec<{ data: string }>("SELECT data FROM saved_quizzes WHERE id=?", id).toArray()[0];
+      if (!row) throw new GameError("not_found");
+      return JSON.parse(row.data) as SavedQuiz;
+    });
+  }
+
+  saveQuiz(input: SaveQuiz): Result<SavedQuiz> {
+    return attempt(() => {
+      if (!this.profile()) throw new GameError("unauthorized");
+      if (input.id) {
+        if (!this.sql.exec("SELECT 1 FROM saved_quizzes WHERE id=?", input.id).toArray().length) throw new GameError("not_found");
+      } else if (this.sql.exec<{ n: number }>("SELECT COUNT(*) AS n FROM saved_quizzes").one().n >= MAX_SAVED_QUIZZES) {
+        throw new GameError("bad_request");
+      }
+      const quiz = { ...input, id: input.id ?? crypto.randomUUID() };
+      this.sql.exec("INSERT OR REPLACE INTO saved_quizzes (id, data) VALUES (?, ?)", quiz.id, JSON.stringify(quiz));
+      return quiz;
+    });
+  }
+
+  deleteQuiz(id: string): void {
+    this.sql.exec("DELETE FROM saved_quizzes WHERE id=?", id);
+  }
+
   trackRoom(code: string): boolean {
     if (!this.profile()) return false;
     this.sql.exec("INSERT OR IGNORE INTO hosted_rooms VALUES (?)", code);
@@ -169,7 +208,7 @@ export class UserDO extends SqliteDurableObject<Env> {
           userId, userId, userId, userId);
         // A Durable Object accepts at most five terms per compound SELECT.
         this.sql.exec("INSERT OR IGNORE INTO erase_queue (kind, target, owner) SELECT 'report', question_id, ? FROM reports WHERE note != ''", userId);
-        for (const table of ["profile", "name_sync", "hosted_rooms", "duels", "pool_started", "pool_played", "seen", "answers", "skills", "reports"]) {
+        for (const table of ["profile", "name_sync", "hosted_rooms", "saved_quizzes", "duels", "pool_started", "pool_played", "seen", "answers", "skills", "reports"]) {
           this.sql.exec(`DELETE FROM ${table}`);
         }
       });

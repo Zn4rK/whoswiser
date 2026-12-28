@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { RoomView, RoomVote } from "@whoswiser/shared";
 import { useLocale } from "../locale";
 import { Ballot } from "./ballot";
@@ -18,6 +18,9 @@ export function GuestControls({ view, leave, vote, voting }: GuestControlsProps)
   const [leaving, setLeaving] = useState(false);
   const close = () => setDialog(undefined);
   const ballot = view.phase === "lobby" && view.voting;
+  useEffect(() => {
+    if (!ballot && dialog === "ballot") setDialog(undefined);
+  }, [ballot, dialog]);
   return <footer>
     {ballot && <button className="sofa-cta" disabled={voting} aria-live="polite" onClick={() => setDialog("ballot")}>
       {voting ? t("Sparar röst …", "Saving vote…") : ballot.mine ? t("Ändra min röst", "Change my vote") : t("Rösta på quizet", "Vote on the quiz")}{!voting && arrow}

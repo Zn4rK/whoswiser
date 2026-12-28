@@ -13,9 +13,9 @@ export const ballot = defineGlobalStyles({
     color: "var(--colors-accent)", gap: space.tight, "--subject-size": "1.625em",
   },
   ".sofa-poll strong": { fontWeight: "inherit" },
-  ".sofa-poll > span": { ...typography.label, fontSize: ".9em" },
+  ".sofa-poll > span": { ...typography.label, fontSize: ".9em", textAlign: "center" },
   ".sofa-voted": { padding: space.item },
-  ".sofa-voted strong svg": { width: "1.15em", height: "1.15em", flex: "none" },
+  ".sofa-voted strong svg, .sofa-poll > div > svg": { width: "1.15em", height: "1.15em", flex: "none" },
   ".sofa-voted div": { display: "flex", flexWrap: "wrap", justifyContent: "center", gap: space.tight },
   ".sofa-voted div > span": {
     ...typography.label, display: "inline-flex", alignItems: "center", gap: space.tight,

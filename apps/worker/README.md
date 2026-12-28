@@ -56,13 +56,22 @@ answers affect only the room scoreboard, keeping the statistics and profile obje
 out of the answer path.
 
 - The native app creates a room with `POST /api/rooms`. Creation and host-only HTTP
-  commands (`participation`, `next`, `rematch`, `cancel`, `kick`) require a signed
+  commands (`participation`, `quiz`, `next`, `rematch`, `cancel`, `kick`) require a signed
   user token and `X-WhosWiser-Client: android` or `X-WhosWiser-Client: ios`.
   The Worker rejects missing or unknown app markers and requests containing
   `Origin` or `Sec-Fetch-*` with HTTP 403 `app_required` after authentication.
   This blocks ordinary browser hosting without additional network calls. Custom clients
   can set their own headers. Verifying a genuine app installation would require a
   separate attestation system such as Play Integrity or App Attest.
+- `GET` and `POST /api/rooms/quizzes` read and save the signed-in author's private library.
+  Supply a saved UUID to update or omit the id to create. `POST /api/rooms/quizzes/:id/delete`
+  removes an entry. Each UserDO stores at most 12 quizzes and erases them on account deletion.
+  Only the save endpoint accepts 96 KiB requests to fit 20 questions with explanations.
+- `POST /api/rooms/:code/quiz` takes `game` and `quizId` in the lobby. A UUID selects a copy
+  from the verified host's library. Any host can pick `"2026"` or resume voting with `null`.
+  The RoomDO persists a snapshot with shuffled options so later edits and deletions cannot change
+  a live game. One broadcast updates the lobby. There are no library calls per player or answer.
+  The year pack lives in [year-2026.json](src/year-2026.json) outside all random draws.
 - Open `/api/rooms/:code/ws` once per screen. The native host sends its bearer token
   on upgrade. The room validates the token and checks ownership before granting host
   controls. A socket cannot become a host by sending a message. Browser guests use

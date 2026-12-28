@@ -40,11 +40,15 @@ export interface Room {
   players: Participant[];
   /** Lobby only. Older rooms retain their original question list without voting. */
   voting?: { categories: string[]; counts: number[]; maxCount: number; blocked: string[] };
+  /** While a host's selection is active we retain earlier ballots, but freeze voting. */
+  quiz?: { id: string; kind: "2026" | "custom"; title: string };
   /** A snapshot keeps ongoing games stable across deployments. */
   questions: (Pick<Question, "category" | "question" | "topic" | "options" | "answer">
     & Pick<RoomView, "details"> & {
       /** Finds the same question in a guest's language. Missing in rooms saved before there was a choice. */
       id?: string; order?: number[];
+      /** Fixed editions travel with their translation, outside the regular question pool. */
+      translation?: { question: string; options: string[]; explanation: string };
     })[];
   index: number;
   startsAt: number;
@@ -139,6 +143,7 @@ function resetRoom(
   fresh.lastReset = action;
   if (room.language) fresh.language = room.language;
   fresh.players = room.players.map(({ name, ticket, language }) => ({ name, ticket, ...(language && { language }), score: 0, choice: null }));
+  delete room.quiz;
   Object.assign(room, fresh);
   return true;
 }
@@ -199,11 +204,28 @@ export function setHostParticipation(room: Room, host: User, play: boolean, name
   return true;
 }
 
+export type FixedQuiz = { quiz: NonNullable<Room["quiz"]>; questions: Room["questions"] };
+
+export function selectRoomQuiz(room: Room, host: string, selection: FixedQuiz | null): boolean {
+  if (host !== room.host) throw new GameError("unauthorized");
+  if (room.index !== -1 || !room.voting) throw new GameError("not_your_turn");
+  if (selection) {
+    room.quiz = selection.quiz;
+    room.questions = selection.questions;
+  } else {
+    if (!room.quiz) return false;
+    delete room.quiz;
+    // Discard the private copy immediately. The normal draw runs on start.
+    room.questions = [];
+  }
+  return true;
+}
+
 export function voteRoom(room: Room, ticket: string, { categories, count }: RoomVote): boolean {
   const player = room.players.find((p) => p.ticket === ticket);
   if (!player) throw new GameError("unauthorized");
   const ballot = room.voting;
-  if (room.index !== -1 || !ballot) throw new GameError("not_your_turn");
+  if (room.index !== -1 || !ballot || room.quiz) throw new GameError("not_your_turn");
   if (categories.length > 3 || new Set(categories).size !== categories.length ||
     (categories.length > 1 && categories.includes(MIXED_CATEGORY)) ||
     categories.some((name) => !ballot.categories.includes(name)) ||
@@ -228,7 +250,7 @@ export const roomLanguages = (room: Room): Language[] =>
 
 /** Use the same result for the live preview and the final draw. */
 function tally(room: Room): Pick<RoomView, "total" | "voting"> {
-  if (room.index !== -1 || !room.voting) return { total: room.questions.length };
+  if (room.index !== -1 || !room.voting || room.quiz) return { total: room.questions.length };
   const { categories, counts, maxCount } = room.voting;
   const byCategory = new Map<string, number>();
   const byCount = new Map<number, number>();
@@ -292,12 +314,14 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
   const current = phase(room, now);
   if (current === "finished" || current === "question") throw new GameError("not_your_turn");
   if (current === "lobby" && room.voting) {
-    const { total, voting } = tally(room);
-    const categories = voting!.leaders.map((entry) => entry.category).filter((name) => name !== MIXED_CATEGORY);
-    // The first draw was made for the host's language alone.
-    if (categories.length || total !== room.questions.length || roomLanguages(room).length > 1) {
-      if (!draw) throw new Error("Starting a voted room requires a question bank");
-      room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total, categories);
+    if (!room.quiz) {
+      const { total, voting } = tally(room);
+      const categories = voting!.leaders.map((entry) => entry.category).filter((name) => name !== MIXED_CATEGORY);
+      // The first draw was made for the host's language alone.
+      if (categories.length || total !== room.questions.length || roomLanguages(room).length > 1) {
+        if (!draw) throw new Error("Starting a voted room requires a question bank");
+        room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total, categories);
+      }
     }
     delete room.voting;
     for (const player of room.players) delete player.vote;
@@ -318,19 +342,28 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
 }
 
 /** Reuse the same sorted board for all screens without copying another player's answer. */
-export function roomPersonalView(room: Room, view: RoomView, me?: Participant, bankIn?: (language: Language) => Bank): RoomView {
+export const yearQuizTitle = (language: Language) => language === "en" ? "2026 in review" : "Året 2026";
+
+export function roomPersonalView(room: Room, view: RoomView, me?: Participant, bankIn?: (language: Language) => Bank, host = false): RoomView {
   let q = room.questions[room.index];
+  const language = me?.language ?? roomLanguage(room);
+  const title = room.quiz?.kind === "2026" ? yearQuizTitle(language) : room.quiz?.title;
   // The view carries the room's language. A guest with another one gets the same question and option order in theirs.
   const own = me?.ticket !== room.host && me?.language && me.language !== roomLanguage(room) && q?.id && q.order
     ? bankIn?.(me.language).byId.get(q.id) : undefined;
-  if (own && q && view.question) {
+  if (q?.translation && view.question && language !== roomLanguage(room)) {
+    const { question, options, explanation } = q.translation;
+    q = { ...q, details: q.details && { ...q.details, explanation } };
+    view = { ...view, question: { ...view.question, topic: title!, question, options: [...options] } };
+  } else if (own && q && view.question) {
     const options = q.order!.map((i) => own.options[i]!);
     q = { ...q, details: q.details && { ...q.details, explanation: own.explanation ?? null } };
     view = { ...view, question: { ...view.question, topic: own.topic, question: own.question, options } };
   }
-  const { details: _private, yourElapsedMs: _time, voting, ...common } = view;
+  const { details: _private, yourElapsedMs: _time, quiz: _quiz, voting, ...common } = view;
   return {
-    ...common, language: me?.language ?? roomLanguage(room), you: me?.name ?? null, choice: me?.choice ?? null,
+    ...common, language, you: me?.name ?? null, choice: me?.choice ?? null,
+    ...(room.quiz && { quiz: { kind: room.quiz.kind, title: title!, ...(host && { id: room.quiz.id }) } }),
     yourAnswerCorrect: me?.choice == null ? null : me.choice === q?.answer,
     ...(me?.choice != null && me.elapsedMs != null ? { yourElapsedMs: me.elapsedMs } : {}),
     ...(voting ? { voting: { ...voting, mine: me?.vote ?? null } } : {}),
@@ -358,5 +391,5 @@ export function roomView(room: Room, now: number, ticket?: string, bankIn?: (lan
       timeLimitMs: ANSWER_TIME_MS, serverNow: now,
     } : null,
     correctChoice: current === "reveal" ? q!.answer : null,
-  }, me, bankIn);
+  }, me, bankIn, ticket === room.host);
 }

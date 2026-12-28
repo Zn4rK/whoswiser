@@ -7,7 +7,7 @@ import { duelCode } from "../site";
 import { connectRoom, type Move, type Notice } from "./connection";
 import { tvWakeLock } from "./awake";
 import { castSounds } from "./sound";
-import { MyVote } from "./ballot";
+import { MyVote, QuizSummary } from "./ballot";
 import { GuestControls } from "./controls";
 import { listenForRoom } from "./cast";
 import { Board, Entry, Intro, LanguageChoice, Lobby, OpenRoomInApp, Stage } from "./views";
@@ -62,7 +62,7 @@ function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
   return <Intro lobby code={room.code}>
     <h2>{t("Välkommen", "Welcome")}, {room.you}!</h2>
     <p>{cancelled ? t("Värden avbröt quizet. Du är kvar i rummet.", "The host stopped the quiz. You’re still in the room.") : t("Första frågan dyker upp här när värden startar.", "The first question will appear here when the host starts the quiz.")}</p>
-    {mine ? <MyVote vote={mine} /> :
+    {room.quiz ? <QuizSummary quiz={room.quiz} total={room.total} /> : mine ? <MyVote vote={mine} /> : room.voting &&
       <p className="sofa-hint">{t("Rösta på ämnen och antal frågor medan du väntar.", "Vote for categories and the number of questions while you wait.")}</p>}
   </Intro>;
 }
@@ -259,8 +259,10 @@ export function Room({ root, mode, code: initial }: RoomProps) {
     </Intro>;
   } else if (guest && !room.you && room.phase === "lobby") {
     content = <Intro code={code}>
+      {room.quiz && <QuizSummary quiz={room.quiz} total={room.total}/>}
       <Entry pending={pending?.type === "join"} label={t("Vad heter du?", "What’s your name?")} submit={t("Hoppa in", "Join quiz")} send={name => connection.current?.send({ type: "join", name, ...(language && { language }) })}>
         <LanguageChoice value={language} onChange={choose} disabled={pending?.type === "join"} />
+        {room.quiz?.kind === "custom" && <p className="sofa-hint">{t("Värdens egna frågor visas på originalspråket.", "The host’s questions stay in their original language.")}</p>}
       </Entry>
       {pending?.type !== "join" && <OpenRoomInApp code={code}/>}
     </Intro>;

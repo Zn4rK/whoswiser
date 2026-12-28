@@ -1,13 +1,14 @@
 import { SqliteDurableObject } from "durable-db/db";
 import {
   ANSWER_TIME_MS, advanceRoom, cancelRoom, createRoom, GameError, joinRoom, rematchRoom, removeRoomGuest, roomAnswer,
-  parseLanguage, roomLanguage, roomLanguages, RoomCommandSchema, roomPersonalView, roomView, setHostParticipation, voteRoom,
-  type Bank, type Language, type Room, type RoomDeparture, type RoomView, type User, type RoomVote,
+  parseLanguage, roomLanguage, roomLanguages, RoomCommandSchema, roomPersonalView, roomView, selectRoomQuiz, setHostParticipation, voteRoom,
+  type Bank, type Language, type Room, type RoomDeparture, type RoomView, type User, type RoomVote, type SavedQuiz,
 } from "@whoswiser/shared";
 import { bankIn, sharedBank } from "./catalog";
 import { verifyToken } from "./auth";
 import { directoryStub, userStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
+import { prepareQuiz } from "./room-quizzes";
 
 interface Seat { ticket?: string; host?: string }
 
@@ -46,7 +47,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
   }
 
   private save(room: Room) {
-    // The question list changes only at creation and when votes change the draw.
+    // The question list changes only on creation, quiz selection or a new draw.
     // Keep an answer write small even for a long quiz with hundreds of facts.
     const { questions, ...state } = room;
     if (questions !== this.savedQuestions) {
@@ -132,6 +133,10 @@ export class RoomDO extends SqliteDurableObject<Env> {
     return this.move(host, (room, now) => cancelRoom(room, host, game, bankIn(roomLanguage(room)), new Set(blocked), Math.random, now));
   }
 
+  selectQuiz(host: string, game: number, quiz: SavedQuiz | "2026" | null) {
+    return this.move(host, room => selectRoomQuiz(room, host, quiz && prepareQuiz(quiz, roomLanguage(room))), game, true);
+  }
+
   vote(ticket: string, vote: RoomVote, game: number) {
     return this.move(ticket, (room) => voteRoom(room, ticket, vote), game);
   }
@@ -142,7 +147,8 @@ export class RoomDO extends SqliteDurableObject<Env> {
 
   next(host: string, index: number, game: number) {
     return this.move(host, (room, now) => {
-      advanceRoom(room, host, index, now, { bank: textsOf(room), rng: Math.random });
+      const draw = room.index === -1 && !room.quiz ? { bank: textsOf(room), rng: Math.random } : undefined;
+      advanceRoom(room, host, index, now, draw);
       return true;
     }, game);
   }
@@ -185,7 +191,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
     const screen = JSON.stringify(snapshot);
     // Both receive live counts. Only a verified host may see their own locked answer.
     const player = room.players.find((p) => p.ticket === room.host);
-    const hostScreen = player ? JSON.stringify(roomPersonalView(room, snapshot, player)) : screen;
+    const hostScreen = player || room.quiz ? JSON.stringify(roomPersonalView(room, snapshot, player, undefined, true)) : screen;
     for (const ws of this.ctx.getWebSockets("display")) {
       const seat = ws.deserializeAttachment() as Seat;
       this.send(ws, seat.host === room.host ? hostScreen : screen);

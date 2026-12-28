@@ -16,6 +16,9 @@ import {
   RoomRematchSchema,
   RoomTicketSchema,
   RoomVoteRequestSchema,
+  SaveQuizSchema,
+  SelectQuizSchema,
+  DeleteQuizSchema,
   GameError,
   HTTP_STATUS,
   LANGUAGE_HEADER,
@@ -65,11 +68,15 @@ app.onError((error) => {
 });
 app.notFound(() => fail("not_found"));
 
-// All commands are small JSON payloads. Stop oversized requests before parsing them.
-app.use("*", bodyLimit({
-  maxSize: 16 * 1024,
+// Only a complete, multi-question quiz can exceed the normal command budget.
+const limit = (maxSize: number) => bodyLimit({
+  maxSize,
   onError: () => fail("bad_request", "Request too large"),
-}));
+});
+const commandLimit = limit(16 * 1024);
+const quizLimit = limit(96 * 1024);
+app.use("*", (c, next) => c.req.method === "POST" && c.req.path === "/api/rooms/quizzes"
+  ? quizLimit(c, next) : commandLimit(c, next));
 app.use("*", async (c, next) => {
   if (!c.env.AUTH_SECRET) return c.json({ error: { code: "bad_request", message: "Missing server configuration" } }, 503);
   await next();
@@ -156,7 +163,8 @@ async function roomSeat(headers: Headers, env: Env): Promise<string | undefined>
   return id;
 }
 
-app.get("/rooms/:code", async (c) => {
+app.get("/rooms/:code", async (c, next) => {
+  if (c.req.param("code") === "quizzes") return next(); // Private library below the app and account gates.
   const ticket = await roomSeat(c.req.raw.headers, c.env);
   return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).view(ticket)));
 });
@@ -252,6 +260,35 @@ app.on("POST", ["/rooms", "/rooms/"], async (c) => {
     return c.json(room);
   }
   throw new Error("Unable to allocate a room");
+});
+
+app.get("/rooms/quizzes", requireAccount, async (c) => c.json(await userStub(c.env, c.var.userId).listQuizzes()));
+
+app.post("/rooms/quizzes", requireAccount, async (c) => {
+  const input = SaveQuizSchema.parse(await c.req.json());
+  if (!permittedText(input.title) || input.questions.some(q =>
+    !permittedText(q.text) || !q.choices.every(permittedText) || (q.explanation && !permittedText(q.explanation)))) {
+    throw new GameError("social_content");
+  }
+  return c.json(await unwrap(userStub(c.env, c.var.userId).saveQuiz(input)));
+});
+
+app.post("/rooms/quizzes/:id/delete", requireAccount, async (c) => {
+  const id = SaveQuizSchema.shape.id.unwrap().parse(c.req.param("id"));
+  DeleteQuizSchema.parse(await c.req.json());
+  await userStub(c.env, c.var.userId).deleteQuiz(id);
+  return c.json({ ok: true });
+});
+
+app.post("/rooms/:code/quiz", async (c) => {
+  const code = RoomCodeSchema.parse(c.req.param("code"));
+  const { game, quizId } = SelectQuizSchema.parse(await c.req.json());
+  const { id, provider } = c.var.viewer;
+  const stub = roomStub(c.env, code);
+  if (quizId === null || quizId === "2026") return c.json(await unwrap(stub.selectQuiz(id, game, quizId)));
+  if (!provider) throw new GameError("account_required");
+  const quiz = await unwrap(userStub(c.env, id).savedQuiz(quizId));
+  return c.json(await unwrap(stub.selectQuiz(id, game, quiz)));
 });
 
 app.post("/rooms/:code/participation", async (c) => {

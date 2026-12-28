@@ -61,6 +61,14 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
           Choose <strong>Open in app</strong> or enter your name and select a language to play in your browser.
           The TV uses the host’s question language.</p>
         <details>
+          <summary>How do I choose a quiz or write my own?</summary>
+          <p>In the lobby, the host can let everyone vote or pick a ready-made quiz like <strong>2026 in review</strong>.
+            To create your own, sign in with Apple or Google in the app. Add a title and up to 20 questions.
+            Give each question four options, mark the correct one and add an optional explanation.</p>
+          <p>Save your quiz and select it in the room. Guests can play without an account. Everyone sees your
+            questions as written, even if they choose a different language.</p>
+        </details>
+        <details>
           <summary>My TV isn’t on the list</summary>
           <p>Connect your phone and TV to the same Wi-Fi network. Select Google Cast in the app,
             or open Control Centre on iPhone and choose <strong>Screen Mirroring</strong> for AirPlay.
@@ -133,6 +141,10 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
           choose in the room, your vote, answers, response times and score. Anyone with the room code can
           see names, vote totals and results. Once a question closes, everyone can see who picked each answer.
           We may show the fastest player’s name and response time at the end. Consider using a nickname.</p>
+        <p><strong>Your own quizzes.</strong> We keep your quizzes in your account until you delete them or the account.
+          Choosing a quiz copies it into the room. Anyone with the code can see its title, then the questions, answers
+          and explanations as you play. Leave out private information. If you edit or delete a saved quiz, an existing
+          room copy remains until the host changes the selection, returns to the lobby after play or the room expires.</p>
         <p>The room expires after four hours. When the host chooses <strong>Play again</strong>, a new
           four-hour period starts. We delete the room data when it expires.</p>
       </>,

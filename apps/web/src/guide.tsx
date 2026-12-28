@@ -69,6 +69,14 @@ const support: Section[] = [
         Välj <strong>Öppna i appen</strong> eller skriv ditt namn och välj språk för att spela i webbläsaren.
         Tv:n följer värdens frågespråk.</p>
       <details>
+        <summary>Hur väljer jag quiz eller skriver egna frågor?</summary>
+        <p>I lobbyn kan värden låta gruppen rösta eller välja ett färdigt quiz som <strong>Året 2026</strong>.
+          För att skapa ett eget quiz loggar du in med Apple eller Google i appen. Skriv en titel och upp till 20 frågor.
+          Ge varje fråga fyra svarsalternativ, markera rätt svar och lägg gärna till en förklaring.</p>
+        <p>Spara quizet och välj det i rummet. Alla kan spela utan konto. Dina frågor visas som du skrev dem,
+          även när en spelare har valt ett annat språk.</p>
+      </details>
+      <details>
         <summary>Tv:n syns inte i listan</summary>
         <p>Anslut mobilen och tv:n till samma wifi. Välj Google Cast i appen eller
           öppna Kontrollcenter på iPhone och välj <strong>Skärmdubblering</strong> för AirPlay.
@@ -141,6 +149,10 @@ const privacy: Section[] = [
         din röst, dina svar, svarstider och poäng. Den som har rumskoden kan se namn, sammanräknade
         röster och resultat. När frågan stängs ser alla vem som valde vilket svar. Vid avslutningen kan
         den snabbaste spelarens namn och svarstid visas. Välj gärna ett smeknamn.</p>
+      <p><strong>Egna quiz.</strong> Dina quiz sparas på ditt konto tills du tar bort dem eller kontot.
+        När du väljer ett quiz får rummet en kopia. Den som har koden kan se titeln och under spelets gång
+        frågorna, svaren och förklaringarna. Undvik privata uppgifter. Om du ändrar eller tar bort ett sparat quiz
+        finns en redan vald kopia kvar tills värden byter quiz, återgår till lobbyn efter spel eller rummet löper ut.</p>
       <p>Rummet löper ut efter fyra timmar. När värden väljer <strong>Spela igen</strong> börjar en ny
         fyratimmarsperiod. Därefter tar vi bort rumsuppgifterna.</p>
     </>,

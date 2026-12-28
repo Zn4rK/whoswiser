@@ -1,0 +1,522 @@
+[
+  {
+    "category": "Film",
+    "sv": {
+      "text": "Vilken film tog hem sex guldbaggar i januari, inklusive priset för bästa film?",
+      "choices": [
+        "Kevlarsjäl",
+        "Filmen om Siw",
+        "Eagles of the Republic",
+        "Rörelser"
+      ],
+      "explanation": "På Cirkus i Stockholm vann Eagles of the Republic bland annat Bästa film. Publikpriset gick till Filmen om Siw."
+    },
+    "en": {
+      "text": "Which film won six Guldbagge Awards in January, including Best Film?",
+      "choices": [
+        "Kevlarsjäl",
+        "Filmen om Siw",
+        "Eagles of the Republic",
+        "Rörelser"
+      ],
+      "explanation": "Eagles of the Republic won Best Film at Cirkus in Stockholm. Filmen om Siw won the audience award."
+    },
+    "correct": 2,
+    "sourceTitle": "Svenska Filminstitutet",
+    "source": "https://pressroom.filminstitutet.se/pressreleases/2025-aars-guldbaggevinnare-3426645"
+  },
+  {
+    "category": "Sport",
+    "sv": {
+      "text": "I vilken sport tog syskonen Isabella och Rasmus Wranå OS-guld tillsammans?",
+      "choices": [
+        "Curling",
+        "Konståkning",
+        "Skidskytte",
+        "Rodel"
+      ],
+      "explanation": "Sverige mötte USA i finalen i mixed dubbel. Syskonen avgjorde med matchens sista sten."
+    },
+    "en": {
+      "text": "In which sport did Swedish siblings Isabella and Rasmus Wranå win Olympic gold together?",
+      "choices": [
+        "Curling",
+        "Figure skating",
+        "Biathlon",
+        "Luge"
+      ],
+      "explanation": "Sweden faced the US in the mixed doubles final. The siblings won it with the very last stone."
+    },
+    "correct": 0,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/stockholm/har-firar-isabella-wranas-lagkamrater-os-guldet"
+  },
+  {
+    "category": "Musik",
+    "sv": {
+      "text": "Felicia behöll masken på i Melodifestivalens final. Vilken låt vann hon med?",
+      "choices": [
+        "Half of Me",
+        "Viva L’Amor",
+        "Hollow",
+        "My System"
+      ],
+      "explanation": "My System fick 161 poäng. Greczula kom tvåa med Half of Me, 27 poäng bakom Felicia."
+    },
+    "en": {
+      "text": "Felicia kept her mask on in the Melodifestivalen final. Which song won her the contest?",
+      "choices": [
+        "Half of Me",
+        "Viva L’Amor",
+        "Hollow",
+        "My System"
+      ],
+      "explanation": "My System scored 161 points. Greczula finished second with Half of Me, 27 points behind Felicia."
+    },
+    "correct": 3,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/kultur/felicia-vinner-melodifestivalen-2026"
+  },
+  {
+    "category": "Sport",
+    "sv": {
+      "text": "Det står 2–2 mot Polen. Vem skjuter Sveriges fotbollsherrar till VM i 88:e minuten?",
+      "choices": [
+        "Lucas Bergvall",
+        "Viktor Gyökeres",
+        "Besfort Zeneli",
+        "Yasin Ayari"
+      ],
+      "explanation": "Zenelis lobb tog i stolpen. Bollen studsade ut till Gyökeres som satte 3–2 i nättaket."
+    },
+    "en": {
+      "text": "It’s 2–2 against Poland. Who scores in the 88th minute to send Sweden to the men’s football World Cup?",
+      "choices": [
+        "Lucas Bergvall",
+        "Viktor Gyökeres",
+        "Besfort Zeneli",
+        "Yasin Ayari"
+      ],
+      "explanation": "Zeneli’s lob hit the post. Gyökeres pounced on the rebound and fired into the roof of the net to make it 3–2."
+    },
+    "correct": 1,
+    "sourceTitle": "Svenska Fotbollförbundet",
+    "source": "https://www.svenskfotboll.se/nyheter/landslag/2026/03/playoff-swe-pol/"
+  },
+  {
+    "category": "Rymden",
+    "sv": {
+      "text": "Fyra astronauter rundade månen med Artemis II i april. Vilken typ av rymdkapsel reste de i?",
+      "choices": [
+        "Dragon",
+        "Orion",
+        "Starliner",
+        "Sojuz"
+      ],
+      "explanation": "Efter tio dagar i rymden landade Orion i Stilla havet utanför Kalifornien den 10 april."
+    },
+    "en": {
+      "text": "Four astronauts flew around the Moon on Artemis II in April. Which spacecraft carried them?",
+      "choices": [
+        "Dragon",
+        "Orion",
+        "Starliner",
+        "Soyuz"
+      ],
+      "explanation": "After ten days in space, Orion splashed down in the Pacific Ocean off California on 10 April."
+    },
+    "correct": 1,
+    "sourceTitle": "NASA",
+    "source": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+  },
+  {
+    "category": "Musik",
+    "sv": {
+      "text": "Vilken låt utsågs till Årets låt på Grammisgalan i april?",
+      "choices": [
+        "Lys på mig",
+        "Tusen spänn",
+        "Bara bada bastu",
+        "Svagare än jag"
+      ],
+      "explanation": "KAJ vann med Bara bada bastu på Annexet i Stockholm. Samma kväll blev Zara Larsson Årets artist."
+    },
+    "en": {
+      "text": "Which song won Song of the Year at Sweden’s Grammis awards in April?",
+      "choices": [
+        "Lys på mig",
+        "Tusen spänn",
+        "Bara bada bastu",
+        "Svagare än jag"
+      ],
+      "explanation": "KAJ won with Bara bada bastu at Annexet in Stockholm. Zara Larsson was named Artist of the Year that same night."
+    },
+    "correct": 2,
+    "sourceTitle": "Grammis",
+    "source": "https://grammis.se/news/har-ar-alla-vinnare-fran-grammis-2026/"
+  },
+  {
+    "category": "Kungligheter och makthavare",
+    "sv": {
+      "text": "När kungen fyllde 80 på valborg önskade han sig gåvor till en särskild rörelse. Vilken?",
+      "choices": [
+        "Scoutrörelsen",
+        "Friluftsfrämjandet",
+        "Svenska Livräddningssällskapet",
+        "Naturskyddsföreningen"
+      ],
+      "explanation": "Kungen har varit scout sedan barnsben. Inför födelsedagen startade han en stiftelse för scouter i Sverige och utomlands."
+    },
+    "en": {
+      "text": "Which movement did Sweden’s king ask people to support when he turned 80 on 30 April?",
+      "choices": [
+        "Scouting",
+        "Outdoor recreation",
+        "Water safety",
+        "Nature conservation"
+      ],
+      "explanation": "The king has been a Scout since childhood. Ahead of his birthday he set up a foundation for Scouting in Sweden and abroad."
+    },
+    "correct": 0,
+    "sourceTitle": "Kungahuset",
+    "source": "https://www.kungahuset.se/ovrigt/temasidor/h.m.-konungen-80-ar"
+  },
+  {
+    "category": "Djur",
+    "sv": {
+      "text": "Varför avslutade SVT Den stora älgvandringen tidigare än planerat i maj?",
+      "choices": [
+        "Vårfloden tog en kamera",
+        "En ny bro öppnade för trafik",
+        "Myggen täckte linserna",
+        "För få älgar passerade"
+      ],
+      "explanation": "Våren kom tidigt, så sändningen drog i gång tidigare än vanligt. I början av maj kom bara enstaka älgar förbi."
+    },
+    "en": {
+      "text": "Why did SVT end its live broadcast of The Great Moose Migration early in May?",
+      "choices": [
+        "A flood swept away a camera",
+        "A bridge opened to traffic",
+        "Mosquitoes covered the lenses",
+        "Too few moose were passing by"
+      ],
+      "explanation": "An early spring brought the start of the broadcast forward. By early May only the occasional moose was passing by."
+    },
+    "correct": 3,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/vasterbotten/nu-slutar-den-stora-algvandringen-sandas-tidigare-an-planerat"
+  },
+  {
+    "category": "Natur och väder",
+    "sv": {
+      "text": "Termometern visade 36,8 grader i Osby den 27 juni. Vilket landskap fick därmed nytt värmerekord?",
+      "choices": [
+        "Småland",
+        "Blekinge",
+        "Skåne",
+        "Halland"
+      ],
+      "explanation": "Osby var varmast i landet den sommaren. Bara Målilla har haft en högre juninotering i Sverige, med 38 grader 1947."
+    },
+    "en": {
+      "text": "Osby hit 36.8°C on 27 June. Which Swedish province set a new heat record that day?",
+      "choices": [
+        "Småland",
+        "Blekinge",
+        "Skåne",
+        "Halland"
+      ],
+      "explanation": "Osby in Skåne was Sweden’s hottest spot that summer. The only higher June reading on record in Sweden was in Målilla in 1947."
+    },
+    "correct": 2,
+    "sourceTitle": "SMHI",
+    "source": "https://www.smhi.se/klimat/klimatet-da-och-nu/arets-och-arstidernas-vader/arets-och-arstidernas-vader-och-vatten/2026-08-28-sommaren-2026---en-tudelad-svensk-vadersommar"
+  },
+  {
+    "category": "Djur",
+    "sv": {
+      "text": "Nordens Ark berättade i juli om tre ungar som vågat sig ut ur lyan. Vilka kattdjur var det?",
+      "choices": [
+        "Snöleoparder",
+        "Lodjur",
+        "Amurtigrar",
+        "Persiska leoparder"
+      ],
+      "explanation": "Det var leopardparets andra kull. Vid den första veterinärkontrollen visade sig ungarna vara två hanar och en hona."
+    },
+    "en": {
+      "text": "In July, Sweden’s Nordens Ark announced that three wild cat cubs had started exploring outside their den. What were they?",
+      "choices": [
+        "Snow leopards",
+        "Lynx",
+        "Amur tigers",
+        "Persian leopards"
+      ],
+      "explanation": "This was the leopard pair’s second litter. At the cubs’ first check-up, the vets found two males and a female."
+    },
+    "correct": 3,
+    "sourceTitle": "Nordens Ark",
+    "source": "https://nordensark.se/nyhetsarkiv/tre-persiska-leopardungar-fodda-pa-nordens-ark/"
+  },
+  {
+    "category": "Rymden",
+    "sv": {
+      "text": "I vilket av de här länderna kunde man se en total solförmörkelse den 12 augusti?",
+      "choices": [
+        "Italien",
+        "Spanien",
+        "Grekland",
+        "Tyskland"
+      ],
+      "explanation": "I staden León i Spanien skymde månen hela solen i en minut och 45 sekunder."
+    },
+    "en": {
+      "text": "Which of these countries had a total solar eclipse on 12 August?",
+      "choices": [
+        "Italy",
+        "Spain",
+        "Greece",
+        "Germany"
+      ],
+      "explanation": "In the Spanish city of León, the Moon completely covered the Sun for one minute and 45 seconds."
+    },
+    "correct": 1,
+    "sourceTitle": "ESA",
+    "source": "https://www.esa.int/media/totality-in-leon-12-august-2026"
+  },
+  {
+    "category": "Musik",
+    "sv": {
+      "text": "Vilken låt fanns i två versioner på Spotifys svenska topp tio i somras?",
+      "choices": [
+        "När vi gräver guld i USA",
+        "Sommartider",
+        "Öppna landskap",
+        "Sommaren är kort"
+      ],
+      "explanation": "Den nya versionen med bland andra Tjuvjakt kom trea. Originalet med GES blev sexa på listan för 1 juni–13 augusti."
+    },
+    "en": {
+      "text": "Which song made Spotify’s summer top ten in Sweden in two different versions?",
+      "choices": [
+        "När vi gräver guld i USA",
+        "Sommartider",
+        "Öppna landskap",
+        "Sommaren är kort"
+      ],
+      "explanation": "The new version featuring Tjuvjakt came third. The original by GES was sixth on the chart covering 1 June to 13 August."
+    },
+    "correct": 0,
+    "sourceTitle": "Musikindustrin",
+    "source": "https://www.musikindustrin.se/2026/08/18/de-spelades-mest-pa-spotify-under-sommaren/"
+  },
+  {
+    "category": "Vardag och traditioner",
+    "sv": {
+      "text": "Ungefär hur stor andel av de röstberättigade röstade i riksdagsvalet i september?",
+      "choices": [
+        "65 procent",
+        "75 procent",
+        "85 procent",
+        "95 procent"
+      ],
+      "explanation": "Valdeltagandet var 84,9 procent. Drygt 6,8 miljoner väljare röstade i riksdagsvalet den 13 september."
+    },
+    "en": {
+      "text": "Roughly what share of eligible voters turned out for Sweden’s parliamentary election in September?",
+      "choices": [
+        "65%",
+        "75%",
+        "85%",
+        "95%"
+      ],
+      "explanation": "Turnout was 84.9%. Just over 6.8 million people voted in the election on 13 September."
+    },
+    "correct": 2,
+    "sourceTitle": "Valmyndigheten",
+    "source": "https://www.val.se/valresultat-och-statistik/riksdags--region--och-kommunval/valresultat-2026"
+  },
+  {
+    "category": "Litteratur",
+    "sv": {
+      "text": "Vilken kanadensisk författare fick Nobelpriset i litteratur 2026?",
+      "choices": [
+        "Margaret Atwood",
+        "Anne Carson",
+        "Michael Ondaatje",
+        "Yann Martel"
+      ],
+      "explanation": "Svenska Akademien lyfte fram hur Anne Carson låter antiken inspirera nya sätt att skriva."
+    },
+    "en": {
+      "text": "Which Canadian writer won the 2026 Nobel Prize in Literature?",
+      "choices": [
+        "Margaret Atwood",
+        "Anne Carson",
+        "Michael Ondaatje",
+        "Yann Martel"
+      ],
+      "explanation": "The Swedish Academy highlighted how Anne Carson draws on the classical tradition to invent new literary forms."
+    },
+    "correct": 1,
+    "sourceTitle": "Svenska Akademien",
+    "source": "https://www.svenskaakademien.se/press/nobelpriset-i-litteratur-2026"
+  },
+  {
+    "category": "Natur och väder",
+    "sv": {
+      "text": "Fredrik Linderson i Gamleby odlade Sveriges största pumpa 2026. Vad stannade vågen på?",
+      "choices": [
+        "168 kg",
+        "318 kg",
+        "468 kg",
+        "668 kg"
+      ],
+      "explanation": "Pumpan vägde 668 kilo och växte utomhus. Det var nordiskt rekord för en pumpa odlad på friland."
+    },
+    "en": {
+      "text": "Fredrik Linderson in Gamleby grew Sweden’s biggest pumpkin of 2026. How much did it weigh?",
+      "choices": [
+        "168 kg",
+        "318 kg",
+        "468 kg",
+        "668 kg"
+      ],
+      "explanation": "The 668 kg pumpkin grew outdoors, setting a Nordic record for a pumpkin grown without a greenhouse."
+    },
+    "correct": 3,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/smaland/hans-pumpa-blev-storst-i-sverige-och-norden"
+  },
+  {
+    "category": "Vardag och traditioner",
+    "sv": {
+      "text": "Vad utsåg HUI till Årets julklapp i Sverige?",
+      "choices": [
+        "Startnumret",
+        "Stegräknaren",
+        "Vandringskängan",
+        "Yogamattan"
+      ],
+      "explanation": "Med startnumret ger man bort en plats i ett motionslopp. Den som öppnar paketet får ett mål att träna inför."
+    },
+    "en": {
+      "text": "What did Swedish retail research institute HUI choose as its Christmas Gift of the Year?",
+      "choices": [
+        "A race entry",
+        "A step counter",
+        "Hiking boots",
+        "A yoga mat"
+      ],
+      "explanation": "The idea is to give someone a place in a race. The recipient gets a goal to train for."
+    },
+    "correct": 0,
+    "sourceTitle": "Sveriges Radio",
+    "source": "https://www.sverigesradio.se/artikel/darfor-valdes-startnumret-till-arets-julklapp"
+  },
+  {
+    "category": "Tv-serier",
+    "sv": {
+      "text": "I julkalendern Den ofrivillige tomten får Per ett extrajobb på Nordpolen. Vilket är hans vanliga yrke?",
+      "choices": [
+        "Tandläkare",
+        "Advokat",
+        "Busschaufför",
+        "Lärare"
+      ],
+      "explanation": "Advokaten Per tar en genväg genom skogen för att hinna hem till dotterns födelsedag. Han hamnar på Nordpolen."
+    },
+    "en": {
+      "text": "In SVT’s Christmas series Den ofrivillige tomten, Per takes a second job at the North Pole. What’s his day job?",
+      "choices": [
+        "Dentist",
+        "Lawyer",
+        "Bus driver",
+        "Teacher"
+      ],
+      "explanation": "Per, a lawyer, takes a shortcut through the woods to get home for his daughter’s birthday. He ends up at the North Pole."
+    },
+    "correct": 1,
+    "sourceTitle": "SVT",
+    "source": "https://omoss.svt.se/arkiv/nyhetsarkiv/2026-11-16-julen-i-svt-2026.html"
+  },
+  {
+    "category": "Musik",
+    "sv": {
+      "text": "Vilken Zara Larsson-låt blev Sveriges mest spelade låt enligt Spotify Wrapped 2026?",
+      "choices": [
+        "Midnight Sun",
+        "Never Forget You",
+        "Symphony",
+        "Lush Life"
+      ],
+      "explanation": "Lush Life toppade listan. Zara Larsson hördes också på plats tre med PinkPantheress och på plats fyra med Midnight Sun."
+    },
+    "en": {
+      "text": "Which Zara Larsson track was Sweden’s most streamed song overall in Spotify Wrapped 2026?",
+      "choices": [
+        "Midnight Sun",
+        "Never Forget You",
+        "Symphony",
+        "Lush Life"
+      ],
+      "explanation": "Lush Life topped the chart. Zara Larsson also came third with PinkPantheress and fourth with Midnight Sun."
+    },
+    "correct": 3,
+    "sourceTitle": "Musikindustrin",
+    "source": "https://www.musikindustrin.se/2026/12/02/spotify-summerar-aret-sport-och-nostalgi-paverkade-lyssningen/"
+  },
+  {
+    "category": "Fordon och resor",
+    "sv": {
+      "text": "I vilken stad fick pendlarna en ny underjordisk station när Västlänkens första etapp öppnade i december?",
+      "choices": [
+        "Göteborg",
+        "Malmö",
+        "Stockholm",
+        "Uppsala"
+      ],
+      "explanation": "Göteborg fick fyra nya spår under marken. Först ut var pendeltågen till och från Älvängen och Alingsås."
+    },
+    "en": {
+      "text": "Which city welcomed its first commuters at the new underground Västlänken station in December?",
+      "choices": [
+        "Gothenburg",
+        "Malmö",
+        "Stockholm",
+        "Uppsala"
+      ],
+      "explanation": "Gothenburg gained four underground tracks. Commuter trains to and from Älvängen and Alingsås were the first to use them."
+    },
+    "correct": 0,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/lokalt/vast/trainspottern-william-akte-premiarturen-genom-vastlanken-9-av-10"
+  },
+  {
+    "category": "Tv-serier",
+    "sv": {
+      "text": "På juldagen avgjordes På spåret. Vem satt bredvid Lotta Lundgren i den vinnande buren?",
+      "choices": [
+        "Filip Hammar",
+        "Fredrik Wikingsson",
+        "Erik Haag",
+        "Kristian Luuk"
+      ],
+      "explanation": "Lotta Lundgren och Erik Haag tävlade ihop för första gången i På spåret. De slog de regerande mästarna med 41–35."
+    },
+    "en": {
+      "text": "Who teamed up with Lotta Lundgren to win the Swedish travel quiz På spåret on Christmas Day?",
+      "choices": [
+        "Filip Hammar",
+        "Fredrik Wikingsson",
+        "Erik Haag",
+        "Kristian Luuk"
+      ],
+      "explanation": "Lotta Lundgren and Erik Haag teamed up on På spåret for the first time and beat the defending champions 41–35."
+    },
+    "correct": 2,
+    "sourceTitle": "SVT Nyheter",
+    "source": "https://www.svt.se/nyheter/inrikes/de-vinner-pa-sparet-2026"
+  }
+]

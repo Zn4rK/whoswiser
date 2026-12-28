@@ -1,5 +1,5 @@
 import { Fragment, useLayoutEffect, useRef, useState } from "react";
-import { MIXED_CATEGORY, TOPIC_INTRO_MS, type RoomView, type RoomVote } from "@whoswiser/shared";
+import { MIXED_CATEGORY, TOPIC_INTRO_MS, yearQuizTitle, type RoomView, type RoomVote } from "@whoswiser/shared";
 import { useLocale } from "../locale";
 import { checkIcon, svg } from "../ui/dom";
 import { Piece } from "../ui/owl";
@@ -8,6 +8,19 @@ import couch from "../../../../brand/play-sofa.webp";
 
 type Voting = NonNullable<RoomView["voting"]>;
 const plusIcon = svg(<><circle cx="12" cy="12" r="10"/><path d="M7 12h10M12 7v10"/></>);
+const editIcon = svg(<path d="M12 5H6a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-6M9 15l.8-3.7 8.5-8.5a2 2 0 0 1 2.9 2.9l-8.5 8.5L9 15Zm7.8-10.7 2.9 2.9"/>);
+
+export function QuizSummary({ quiz, total }: { quiz: NonNullable<RoomView["quiz"]>; total: number }) {
+  const { t, language, questions } = useLocale();
+  const year = quiz.kind === "2026";
+  return <div className="sofa-poll" role="status">
+    <div>
+      {year ? <SubjectModel category="Vardag och traditioner"/> : editIcon}
+      <strong dir="auto">{year ? yearQuizTitle(language) : quiz.title}</strong>
+    </div>
+    <span>{questions(total)} · {year ? t("Sverige och världen", "Sweden and the world") : t("Värdens quiz", "Host’s quiz")}</span>
+  </div>;
+}
 
 export function VoteSummary({ voting, total }: { voting: Voting; total: number }) {
   const { t, category: label, questions } = useLocale();

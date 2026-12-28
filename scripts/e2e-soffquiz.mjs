@@ -960,6 +960,23 @@ async function play(browser, client) {
   await shot(tv, "tv");
   await shot(receiver, "cast-lobby");
   await checkTV(tv);
+  // Selecting a fixed set overrides voting on all connected screens. An
+  // open ballot must also close and stay closed when the host reverts.
+  await mira.getByText("Ändra min röst").click();
+  await mira.locator(".sofa-ballot").waitFor();
+  await host.move("quiz", { quizId: "2026" });
+  for (const screen of [mira, otto, ...displays]) {
+    await screen.locator(".sofa-poll").getByText("Året 2026").waitFor();
+    assert.match(await screen.locator(".sofa-poll").innerText(), /20 frågor/);
+    assert.doesNotMatch(await screen.locator("main").innerText(), /rösta|din röst/i);
+    assert.equal(await screen.locator(".sofa-ballot, footer .sofa-cta").count(), 0);
+  }
+  await shot(receiver, "cast-year");
+  await shot(mira, "guest-year");
+  await host.move("quiz", { quizId: null });
+  for (const display of displays) await display.getByText("7 frågor · 3 har röstat").waitFor();
+  await mira.getByText("Ändra min röst").waitFor();
+  assert.equal(await mira.locator(".sofa-ballot").count(), 0);
   if (hosted) {
     for (const display of displays) {
       assert.ok(await display.locator(".sofa-invite p b").evaluate((el) =>

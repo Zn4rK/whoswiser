@@ -115,7 +115,7 @@ it("requires a signed-in app for room creation and controls while web guests sti
   expect(room).toMatchObject({ phase: "lobby", you: "Alma" });
   expect(await read(await post("/", android))).toMatchObject({ phase: "lobby", you: "Alma" });
   const path = "/" + room.code;
-  for (const action of ["participation", "next", "cancel", "rematch", "kick"]) {
+  for (const action of ["participation", "next", "cancel", "rematch", "kick", "quiz"]) {
     await appRequired(await post(path + "/" + action, auth));
     await appRequired(await post(path + "/" + action, { ...browser, ...android }));
   }
@@ -125,6 +125,40 @@ it("requires a signed-in app for room creation and controls while web guests sti
   expect(await read(await post(path + "/next", ios, { index: -1 }))).toMatchObject({ phase: "question", total: 3 });
   await waitForIntro();
   expect(await read(await post(path + "/answer", guest, { index: 0, choice: 1 }))).toMatchObject({ choice: 1 });
+});
+
+it("pushes the selected quiz to every seat without leaking the library or losing an open ballot", async () => {
+  const host = await Player.signUp("Alma");
+  const quiz = await host.call<{ id: string }>("POST", "/rooms/quizzes", {
+    title: "Hos oss", questions: [{ text: "Vilken månad?", choices: ["Maj", "Juni", "Juli", "Mars"], correct: 2 }],
+  });
+  const { code } = await read(await host.raw("POST", "/rooms"));
+  const path = "/rooms/" + code;
+  const call = (action: string, body: unknown) => host.raw("POST", path + action, body).then(read);
+  const join = guests(path);
+  await read(await join("a", "/join", { name: "Liv" }));
+  await read(await join("a", "/vote", { categories: ["Blandat"], count: 3 }));
+  const { open } = sockets(code);
+  const guest = await open("guest"), tv = await open("display"), control = await open("host", host.session.token);
+  guest.send({ type: "guest", ticket: "a".repeat(64) });
+  for (const ws of [guest, tv, control]) expect(await ws.read()).toHaveProperty("voting");
+  const selected = await call("/quiz", { game: 1, quizId: quiz.id });
+  expect(selected).toMatchObject({ quiz: { id: quiz.id }, total: 1, you: null });
+  expect(await control.read()).toHaveProperty("quiz.id", quiz.id);
+  for (const ws of [guest, tv]) {
+    const view = await ws.read();
+    expect(view).toMatchObject({ quiz: { title: "Hos oss", kind: "custom" }, total: 1, question: null });
+    expect(view).not.toHaveProperty("voting");
+    expect(JSON.stringify(view)).not.toContain(quiz.id);
+    expect(JSON.stringify(view)).not.toContain("Vilken månad?");
+  }
+  guest.send({ type: "vote", game: 1, categories: [], count: 1 });
+  expect(await guest.read()).toHaveProperty("error.code", "not_your_turn");
+  await call("/quiz", { game: 1, quizId: null });
+  expect(await guest.read()).toHaveProperty("voting.mine.count", 3);
+  for (const ws of [tv, control]) expect(await ws.read()).toMatchObject({ total: 3, voting: { voters: 1 } });
+  for (const ws of [guest, tv, control]) ws.close();
+  expect(await call("/next", { game: 1, index: -1 })).toMatchObject({ total: 3, phase: "question" });
 });
 
 it("keeps an iOS guest's seat and private answer across retries in an Android-hosted room", async () => {

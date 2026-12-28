@@ -51,7 +51,7 @@ const faq = (t: Localize) => [
   [t("Behöver alla ladda ner appen?", "Does everyone need the app?"),
     t("I en duell behöver båda appen och varsitt konto. I Soffquiz räcker det att värden har appen. Gäster kan skanna QR-koden och spela i webbläsaren utan konto.", "For a duel, both players need the app and their own account. For Couch Quiz, only the host needs the app. Guests can scan the QR code and play in their browser without an account.")],
   [t("När behöver jag ett konto?", "When do I need an account?"),
-    t("För att spela dueller, lägga till vänner och chatta loggar du in med Apple eller Google i appen. Du kan spela Mot alla och Soffquiz som gäst.", "Sign in with Apple or Google in the app to play duels, add friends and chat. You can play Couch Quiz and Play Everyone as a guest.")],
+    t("Logga in med Apple eller Google för att skriva egna soffquiz, spela dueller, lägga till vänner och chatta. Du kan spela Mot alla och Soffquiz som gäst.", "Sign in with Apple or Google to write your own quizzes, play duels, add friends and chat. You can play Couch Quiz and Play Everyone as a guest.")],
   [t("Hur lägger jag till en vän?", "How do I add a friend?"),
     t("Välj Vänner i appen. Dela din vänkod med åtta tecken eller skriv in din kompis kod och skicka en vänförfrågan. När ni båda har sagt ja kan ni chatta och utmana varandra på duell.", "Open Friends in the app. Share your eight-character friend code or enter your friend’s code and send a friend request. Once you both accept, you can chat and challenge each other to a duel.")],
   [t("Hur hittar jag rumskoden?", "Where can I find the room code?"),
@@ -190,7 +190,7 @@ function GameInfo() {
             <>Anslut via Google Cast eller AirPlay. Ni kan också öppna <a href="/tv">tv-vyn</a> på en större skärm.</>,
             <>Connect with Google Cast or AirPlay, or open the <a href="/tv">TV view</a> on a bigger screen.</>,
           )}</p></li>
-          <li><h3>{t("Bjud in och kör!", "Invite your friends")}</h3><p>{t("Vännerna anger rumskoden i appen eller skannar QR-koden. Alla kan rösta innan ni börjar.", "Friends can enter the room code in the app or scan the QR code. Everyone can vote before you start.")}</p></li>
+          <li><h3>{t("Bjud in och kör!", "Invite your friends")}</h3><p>{t("Vännerna anger rumskoden eller skannar QR-koden. Låt alla rösta, välj ett färdigt quiz eller skriv egna frågor.", "Friends enter the room code or scan the QR code. Let everyone vote, choose a ready-made quiz or write your own questions.")}</p></li>
         </ol>
         <a className="open-app" href="whoswiser://home">{phoneIcon} {t("Öppna appen", "Open the app")} {arrow}</a>
       </div>
