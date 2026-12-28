@@ -136,7 +136,9 @@ Välj **Soffquiz → Mina quiz → Skapa quiz**. Logga in med Apple eller Google
 
 Ge quizet ett namn. Tryck på **Lägg till fråga**, fyll i fyra olika svar och markera bokstaven för rätt svar. Lägg gärna till en förklaring som visas efter svaret. Tryck på **Klar** för varje fråga och sedan **Spara quiz**. För att ändra ett sparat quiz trycker du på det i listan. Menyn med tre punkter låter dig också radera det.
 
-Som värd öppnar du **Välj quiz** i lobbyn. Välj ett sparat quiz, skapa ett nytt med **Spara och välj**, eller välj **Året 2026** med 20 frågor om bland annat Sverige och musik. Årsquizet finns på svenska och engelska och kräver inget konto. Dina egna frågor visas precis som du skrev dem. Alla med rumskoden kan se dem under spelet. Den som bara spelar behöver aldrig logga in.
+Som värd öppnar du **Välj quiz** i lobbyn. Välj ett sparat quiz, skapa ett nytt med **Spara och välj** eller välj **Året 2026**. Dina egna frågor visas precis som du skrev dem. Alla med rumskoden kan se dem under spelet. Den som bara spelar behöver aldrig logga in.
+
+**Året 2026** innehåller 50 frågor om bland annat Sverige och musik. Välj mellan 1 och 50 frågor med snabbvalen, minus- och plusknapparna eller genom att skriva in antalet. Första gången föreslås 20 frågor. **Alla** väljer samtliga 50. Bekräfta med knappen under snabbvalen. Servern lottar frågorna utan upprepning inom omgången. Öppnar du kortet igen visas det antal du valt. Årsquizet finns på svenska och engelska och kräver inget konto.
 
 Rummet använder en kopia av det valda quizet. Om du redigerar det utanför lobbyn behöver du välja det på nytt för att få med ändringarna. Vill ni rösta igen före start trycker du på quizets namn i lobbyn och väljer **Röstning**. Spelarna behåller sina tidigare röster.
 

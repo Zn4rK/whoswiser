@@ -6,7 +6,7 @@ struct QuizSymbol: View {
     var body: some View {
         Group {
             switch kind {
-            case "2026": CategoryIcon(category: "Vardag och traditioner", size: 42)
+            case YearQuiz.id: CategoryIcon(category: "Vardag och traditioner", size: 42)
             case "custom":
                 Image(systemName: "square.and.pencil").font(.system(size: 23, weight: .medium))
                     .frame(width: 44, height: 44).foregroundStyle(Color.accentPlum).background(Color.mist, in: Circle())
@@ -36,13 +36,18 @@ struct RoomQuizzes: View {
         Page(title: room == nil ? String(localized: "Mina quiz") : String(localized: "Välj quiz")) {
             if let room {
                 Button { choose(nil) } label: {
-                    choice(title: String(localized: "Röstning"), subtitle: String(localized: "Alla röstar om ämnen och antal frågor."),
-                           kind: nil, active: room.quiz == nil)
+                    quizHeader(title: String(localized: "Röstning"), subtitle: String(localized: "Alla röstar om ämnen och antal frågor."),
+                               kind: nil, active: room.quiz == nil)
+                        .padding(Space.row).panel(edge: room.quiz == nil ? .accentPlum : nil)
                 }.accessibilityIdentifier("quiz-voting")
-                Button { choose("2026") } label: {
-                    choice(title: String(localized: "Året 2026"), subtitle: String(localized: "20 frågor om Sverige, musik och året som gått."),
-                           kind: "2026", active: room.quiz?.kind == "2026")
-                }.accessibilityIdentifier("quiz-2026")
+                VStack(spacing: Space.row) {
+                    quizHeader(title: String(localized: "Året 2026"),
+                               subtitle: String(localized: "Vi lottar bland 50 frågor om Sverige, musik och mer. Inga upprepningar."),
+                               kind: YearQuiz.id, active: room.selectedYearCount != nil)
+                    YearQuizPicker(selected: room.selectedYearCount) { choose(YearQuiz.id, count: $0) }
+                        .id(room.selectedYearCount)
+                }
+                .padding(Space.row).panel(.butter, edge: room.selectedYearCount == nil ? nil : .accentPlum)
                 Text("Mina quiz").font(.sectionHeading).accessibilityAddTraits(.isHeader)
             }
             if game.signedIn {
@@ -87,7 +92,7 @@ struct RoomQuizzes: View {
         } message: { Text(issue ?? "") }
     }
 
-    private func choice(title: String, subtitle: String, kind: String?, active: Bool) -> some View {
+    private func quizHeader(title: String, subtitle: String, kind: String?, active: Bool) -> some View {
         HStack(spacing: Space.item) {
             QuizSymbol(kind: kind)
             VStack(alignment: .leading, spacing: Space.detail) {
@@ -97,9 +102,8 @@ struct RoomQuizzes: View {
             Spacer(minLength: 0)
             if active {
                 Image(systemName: "checkmark.circle.fill").font(.title2).foregroundStyle(Color.accentPlum).accessibilityLabel("Valt")
-            } else { RowIndicator() }
+            } else if kind == nil { RowIndicator() }
         }
-        .padding(Space.row).panel(kind == "2026" ? .sun : .white, edge: active ? .accentPlum : nil)
     }
 
     @ViewBuilder private var library: some View {
@@ -161,13 +165,13 @@ struct RoomQuizzes: View {
         } catch { failed = !Task.isCancelled }
     }
 
-    private func choose(_ id: String?, justSaved: Bool = false) {
+    private func choose(_ id: String?, count: Int? = nil, justSaved: Bool = false) {
         guard let room, !busy else { return }
         busy = true
         Task {
             defer { busy = false }
             do {
-                let updated = try await game.api.selectQuiz(id, in: room)
+                let updated = try await game.api.selectQuiz(id, in: room, count: count)
                 changed?(updated)
                 dismiss()
             } catch {
@@ -191,6 +195,111 @@ struct RoomQuizzes: View {
                 let _: Deleted = try await api.post("rooms/quizzes/\(id)/delete")
                 quizzes?.removeAll { $0.id == id }
             } catch { issue = String(localized: "Kunde inte radera quizet. Försök igen.") }
+        }
+    }
+}
+
+/// Live player and vote updates must not reset the host's pending selection.
+/// Only the confirmation button makes a request and changes the shared lobby.
+private struct YearQuizPicker: View {
+    let choose: (Int) -> Void
+    @State private var input: String
+    @FocusState private var typing: Bool
+
+    init(selected: Int?, choose: @escaping (Int) -> Void) {
+        self.choose = choose
+        _input = State(initialValue: String(selected ?? YearQuiz.standard))
+    }
+
+    private var count: Int? {
+        guard let value = Int(input), YearQuiz.available.contains(value) else { return nil }
+        return value
+    }
+
+    private var confirm: String {
+        guard let count else { return String(localized: "Välj quiz") }
+        return count == 1 ? String(localized: "Välj 1 fråga") : String(localized: "Välj \(count) frågor")
+    }
+
+    var body: some View {
+        VStack(spacing: Space.item) {
+            HStack(spacing: Space.compact) {
+                Text("Antal frågor").font(.gameLabel(16)).fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 0)
+                step(-1)
+                TextField("1–50", text: $input)
+                    .keyboardType(.numberPad).focused($typing).multilineTextAlignment(.center)
+                    .font(.scoreNumber(19)).frame(width: 60, height: Layout.target)
+                    .panel(radius: Layout.fieldRadius, edge: typing ? .accentPlum : nil)
+                    .accessibilityLabel("Antal frågor").accessibilityIdentifier("year-count")
+                    .onChange(of: typing) {
+                        // Typing replaces the preset regardless of which digit was tapped.
+                        guard typing else { return }
+                        UIApplication.shared.sendAction(#selector(UIResponderStandardEditActions.selectAll(_:)),
+                                                        to: nil, from: nil, for: nil)
+                    }
+                step(1)
+            }
+            ViewThatFits(in: .horizontal) {
+                presets(YearQuiz.presets[...])
+                VStack(spacing: Space.compact) {
+                    presets(YearQuiz.presets.prefix(3))
+                    presets(YearQuiz.presets.suffix(3))
+                }
+            }
+            if count == nil && !input.isEmpty {
+                Text(String(localized: "Ange ett heltal mellan 1 och \(YearQuiz.available.upperBound)."))
+                    .font(.gameCaption).foregroundStyle(Mark.wrong.text)
+            }
+            Button {
+                guard let count else { return }
+                typing = false
+                choose(count)
+            } label: { ActionLabel(confirm, "checkmark") }
+                .disabled(count == nil).accessibilityLabel(confirm).accessibilityIdentifier("quiz-2026")
+        }
+        .sensoryFeedback(.selection, trigger: count)
+        .toolbar {
+            ToolbarItemGroup(placement: .keyboard) {
+                Spacer()
+                Button("Klar") { typing = false }.font(.gameLabel(17))
+            }
+        }
+    }
+
+    private func step(_ delta: Int) -> some View {
+        let next = (count ?? 0) + delta
+        let enabled = count != nil && YearQuiz.available.contains(next)
+        return Button {
+            typing = false
+            input = String(next)
+        } label: {
+            Image(systemName: delta < 0 ? "minus" : "plus")
+                .font(.system(size: 17, weight: .semibold)).frame(width: Layout.target, height: Layout.target)
+                .panel(radius: Layout.target / 2)
+        }
+        .disabled(!enabled).opacity(enabled ? 1 : 0.45)
+        .accessibilityLabel(delta < 0 ? String(localized: "En fråga färre") : String(localized: "En fråga till"))
+        .accessibilityIdentifier(delta < 0 ? "year-minus" : "year-plus")
+    }
+
+    private func presets(_ values: ArraySlice<Int>) -> some View {
+        HStack(spacing: 6) {
+            ForEach(values, id: \.self) { value in
+                let active = value == count
+                Button {
+                    typing = false
+                    input = String(value)
+                } label: {
+                    Text(value == YearQuiz.available.upperBound ? String(localized: "Alla") : String(value))
+                        .font(.gameLabel(17)).foregroundStyle(active ? Color.white : .ink)
+                        .frame(minWidth: Layout.target, maxWidth: .infinity, minHeight: Layout.target)
+                        .panel(active ? .ink : .white, radius: Layout.fieldRadius)
+                }
+                .accessibilityLabel(String(localized: "\(value) frågor"))
+                .accessibilityAddTraits(active ? .isSelected : [])
+                .accessibilityIdentifier("year-count-\(value)")
+            }
         }
     }
 }

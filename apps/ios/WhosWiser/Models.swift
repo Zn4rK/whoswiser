@@ -342,6 +342,13 @@ struct SofaQuiz: Codable, Equatable, Identifiable {
     }
 }
 
+enum YearQuiz {
+    static let id = "2026"
+    static let available = 1...50
+    static let standard = 20
+    static let presets = [5, 10, 20, 30, 40, available.upperBound]
+}
+
 struct Room: Decodable {
     struct QuizInfo: Decodable {
         let kind, title: String
@@ -418,6 +425,11 @@ struct Room: Decodable {
     var language: String? = nil
     var quiz: QuizInfo? = nil
     var boardLanguage: AppLanguage { language.flatMap(AppLanguage.init(rawValue:)) ?? .current }
+
+    var selectedYearCount: Int? {
+        guard quiz?.kind == YearQuiz.id, YearQuiz.available.contains(total) else { return nil }
+        return total
+    }
 
     /// Never infer personal time from the public clock or from a pending tap.
     var answerTime: Double? {

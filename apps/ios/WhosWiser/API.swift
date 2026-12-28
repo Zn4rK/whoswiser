@@ -217,9 +217,19 @@ struct API {
         return try await request("rooms/quizzes", body: JSONEncoder().encode(payload))
     }
 
-    func selectQuiz(_ id: String?, in room: Room) async throws -> Room {
+    static func quizFields(game: Int, id: String?, count: Int?) throws -> [String: Any] {
         let value: Any = id.map { $0 as Any } ?? NSNull()
-        return try await post("rooms/\(room.code)/quiz", ["game": room.gameNumber, "quizId": value])
+        var fields: [String: Any] = ["game": game, "quizId": value]
+        if id == YearQuiz.id {
+            guard let count, YearQuiz.available.contains(count) else { throw Failure("bad_request") }
+            fields["count"] = count
+        }
+        return fields
+    }
+
+    func selectQuiz(_ id: String?, in room: Room, count: Int? = nil) async throws -> Room {
+        let fields = try Self.quizFields(game: room.gameNumber, id: id, count: count)
+        return try await post("rooms/\(room.code)/quiz", fields)
     }
 
     // Keep recovery well within the timer. These operations are safe to retry.

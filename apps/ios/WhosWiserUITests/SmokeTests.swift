@@ -88,10 +88,20 @@ final class SmokeTests: XCTestCase {
         button("host").tap()
         button("room-host").tap()
         button("room-select-quiz").tap()
+        XCTAssertEqual(button("quiz-2026").label, "Välj 20 frågor")
+        button("year-count-10").tap()
+        for _ in 0..<3 { button("year-plus").tap() }
+        XCTAssertEqual(button("quiz-2026").label, "Välj 13 frågor")
+        let picker = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+        picker.name = "Året 2026"
+        picker.lifetime = .keepAlways
+        add(picker)
         button("quiz-2026").tap()
         XCTAssertTrue(button("room-select-quiz").label.contains("2026"))
+        XCTAssertTrue(button("room-select-quiz").label.contains("13 frågor"))
         XCTAssertFalse(app.buttons["room-vote"].exists)
         button("room-select-quiz").tap()
+        XCTAssertEqual(button("quiz-2026").label, "Välj 13 frågor")
         button("quiz-voting").tap()
         XCTAssertTrue(button("room-vote").isEnabled)
         button("room-select-quiz").tap()
@@ -101,6 +111,44 @@ final class SmokeTests: XCTestCase {
         button("room-next").tap()
         XCTAssertTrue(app.staticTexts["question-text"].waitForExistence(timeout: 6))
         XCTAssertEqual(app.staticTexts["question-text"].label, "Hur många dagar har en vecka?")
+    }
+
+    @MainActor
+    func testGuestHostCanPlayAllYearQuestions() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments = ["--local-smoke-test", "-AppleLanguages", "(en)", "-questionLanguage", "en"]
+        app.launch()
+        func button(_ id: String) -> XCUIElement {
+            let element = app.buttons[id].firstMatch
+            XCTAssertTrue(element.exists || element.waitForExistence(timeout: 10), id)
+            return element
+        }
+        button("play-guest").tap()
+        let name = app.textFields["nickname"]
+        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        name.tap()
+        name.typeText("Mira\n")
+        button("host").tap()
+        button("room-host").tap()
+        button("room-select-quiz").tap()
+        XCTAssertEqual(button("quiz-2026").label, "Choose 20 questions")
+        let count = app.textFields["year-count"].firstMatch
+        XCTAssertTrue(count.waitForExistence(timeout: 4))
+        count.tap()
+        count.typeText("1")
+        XCTAssertEqual(button("quiz-2026").label, "Choose 1 question")
+        XCTAssertFalse(button("year-minus").isEnabled)
+        button("year-plus").tap()
+        button("year-count-50").tap()
+        XCTAssertFalse(button("year-plus").isEnabled)
+        XCTAssertEqual(button("quiz-2026").label, "Choose 50 questions")
+        button("quiz-2026").tap()
+        XCTAssertTrue(button("room-select-quiz").label.contains("50 questions"))
+        button("room-next").tap()
+        let counter = app.staticTexts["room-progress"].firstMatch
+        XCTAssertTrue(counter.waitForExistence(timeout: 6))
+        XCTAssertEqual(counter.label, "Question 1 of 50")
     }
 
     @MainActor

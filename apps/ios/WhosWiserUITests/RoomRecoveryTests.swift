@@ -88,6 +88,39 @@ final class RoomRecoveryTests: XCTestCase {
 }
 
 final class RoomDisplayTests: XCTestCase {
+    func testYearQuizCountOnlyTravelsWithTheYearSelection() throws {
+        XCTAssertEqual(YearQuiz.standard, 20)
+        XCTAssertEqual(YearQuiz.presets, [5, 10, 20, 30, 40, 50])
+        for count in 1...50 {
+            let fields = try API.quizFields(game: 3, id: "2026", count: count)
+            XCTAssertEqual(fields["game"] as? Int, 3)
+            XCTAssertEqual(fields["quizId"] as? String, "2026")
+            XCTAssertEqual(fields["count"] as? Int, count)
+        }
+        for count: Int? in [nil, 0, 51] {
+            XCTAssertThrowsError(try API.quizFields(game: 3, id: "2026", count: count))
+        }
+        let voting = try API.quizFields(game: 3, id: nil, count: 13)
+        XCTAssertNil(voting["count"])
+        XCTAssertTrue(voting["quizId"] is NSNull)
+        let saved = try API.quizFields(game: 3, id: UUID().uuidString, count: 13)
+        XCTAssertNil(saved["count"])
+    }
+
+    func testYearQuizRestoresCountAndAirPlayKeepsFiftiethQuestion() throws {
+        let data = Data(#"{"code":"ABC234","phase":"question","game":3,"index":49,"total":50,"answered":0,"players":[],"serverNow":3000,"quiz":{"kind":"2026","title":"Året 2026","id":"2026"}}"#.utf8)
+        let room = try JSONDecoder().decode(Room.self, from: data)
+        XCTAssertNil(host(.lobby).selectedYearCount)
+        XCTAssertEqual(room.selectedYearCount, 50)
+        let board = room.publicDisplay
+        XCTAssertEqual(board.index + 1, 50)
+        XCTAssertEqual(board.questionCount(in: .sv), "50 frågor")
+        XCTAssertEqual(board.questionCount(in: .en), "50 questions")
+        XCTAssertNil(board.quiz?.id)
+        XCTAssertEqual(board.quiz?.title, "Året 2026")
+        XCTAssertNil(board.voting)
+    }
+
     func testLibraryIsPrivateAndAChosenQuizReplacesVotingOnAirPlay() throws {
         var lobby = host(.lobby)
         lobby.quiz = .init(kind: "custom", title: "Familjekampen", id: UUID().uuidString)

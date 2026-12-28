@@ -612,7 +612,12 @@
 "Röstning" = "Voting";
 "Alla röstar om ämnen och antal frågor." = "Everyone votes on topics and how many questions to play.";
 "Året 2026" = "2026 in review";
-"20 frågor om Sverige, musik och året som gått." = "20 questions about Sweden, music and the past year.";
+"Vi lottar bland 50 frågor om Sverige, musik och mer. Inga upprepningar." = "A random draw from 50 questions about Sweden, music and more. No repeats.";
+"Välj 1 fråga" = "Choose 1 question";
+"Välj %lld frågor" = "Choose %lld questions";
+"Alla" = "All";
+"En fråga färre" = "One fewer question";
+"En fråga till" = "One more question";
 "Radera quizet?" = "Delete this quiz?";
 "Rummet återgår till röstning." = "The room will switch back to voting.";
 "Förbered ditt quiz här. Välj det sedan i rummet när du är värd." = "Prepare your quiz here, then select it when you host a room.";

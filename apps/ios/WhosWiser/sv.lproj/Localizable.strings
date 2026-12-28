@@ -612,7 +612,12 @@
 "Röstning" = "Röstning";
 "Alla röstar om ämnen och antal frågor." = "Alla röstar om ämnen och antal frågor.";
 "Året 2026" = "Året 2026";
-"20 frågor om Sverige, musik och året som gått." = "20 frågor om Sverige, musik och året som gått.";
+"Vi lottar bland 50 frågor om Sverige, musik och mer. Inga upprepningar." = "Vi lottar bland 50 frågor om Sverige, musik och mer. Inga upprepningar.";
+"Välj 1 fråga" = "Välj 1 fråga";
+"Välj %lld frågor" = "Välj %lld frågor";
+"Alla" = "Alla";
+"En fråga färre" = "En fråga färre";
+"En fråga till" = "En fråga till";
 "Radera quizet?" = "Radera quizet?";
 "Rummet återgår till röstning." = "Rummet återgår till röstning.";
 "Förbered ditt quiz här. Välj det sedan i rummet när du är värd." = "Förbered ditt quiz här. Välj det sedan i rummet när du är värd.";
