@@ -13,10 +13,14 @@ Från bygge 47 kan du välja 1–50 frågor under **Året 2026**. Använd ett sn
 Bekräfta med **Välj 20 frågor** eller det antal du valt. Du kan ändra antalet via
 **Byt quiz** fram tills spelet börjar. Frågorna lottas utan upprepning inom omgången.
 
-Från bygge 48 kan värden slå på **Kartfrågor** i en lobby med röstning. Valet visas
-när servern har stöd för kartor. Om någon deltagare har en äldre klient behöver
-den uppdateras innan kartfrågor kan aktiveras. I nya rum är kartorna avstängda. Med kartor på får ni ungefär
-fyra kartfrågor av tio, som mest en per tillgänglig plats. Antalet frågor i omgången ändras inte.
+Välj **Röstning** och tryck på **Kartfrågor** i lobbyn. Kartor är avstängda i nya rum.
+Slår du på dem får ni fyra kartfrågor i en omgång med tio frågor. Egna quiz och
+**Året 2026** behåller sina ordinarie frågor.
+
+Från bygge 49 går det att trycka på hela kortet. Om reglaget är grått ser värden vilka
+spelare som saknar kartstöd. Be dem ladda om webbsidan eller uppdatera appen och öppna
+samma rum igen. Rösterna finns kvar. Den som inte kan uppdatera kan lämna rummet
+och skanna QR-koden med mobilkameran för att gå med i webbläsaren.
 
 Tryck på kartan för att sätta eller flytta nålen och tryck på **Lås svar** inom
 30 sekunder. En träff inom 75 km i Sverige eller 250 km på världskartan ger en poäng.
