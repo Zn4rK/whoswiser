@@ -9,9 +9,32 @@ import world from "../src/map-world.json";
 
 const places = [...sweden, ...world];
 
+it("offers forty ten-question games with two fresh Swedish and two fresh world maps each", () => {
+  for (const language of ["sv", "en"] as const) {
+    const history: string[] = [];
+    for (let game = 0; game < 40; game++) {
+      const draw = drawMaps(language, history, 4);
+      expect(draw.filter(q => q.map!.region === "se")).toHaveLength(2);
+      expect(draw.filter(q => q.map!.region === "world")).toHaveLength(2);
+      for (const q of draw) {
+        const place = places.find(p => p.source === q.map!.key)!;
+        expect(q.question).toBe(place[language].question);
+        expect(q.details?.explanation).toBe(place[language].fact);
+        history.push(q.map!.key);
+      }
+    }
+    expect(new Set(history).size).toBe(160);
+  }
+});
+
 it("has a full bilingual rotation of distinct, sourced landmarks", () => {
   const sources = new Set(places.map(p => p.source));
   expect(sources.size).toBe(places.length);
+  expect(new Set(places.map(p => p.lat + "," + p.lon)).size).toBe(places.length);
+  for (const language of ["sv", "en"] as const) {
+    expect(new Set(places.map(p => p[language].question)).size).toBe(places.length);
+    expect(new Set(places.map(p => p[language].name)).size).toBe(places.length);
+  }
   const history: string[] = [];
   while (history.length < places.length) {
     const draw = drawMaps("sv", history, 5);

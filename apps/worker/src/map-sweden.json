@@ -448,5 +448,755 @@
       "question": "Where is the ski slope in Tärnaby named after ski legend Ingemar Stenmark?",
       "fact": "In 2006 Storuman Municipality proposed putting a roof over the slope, inspired in part by an indoor ski resort in Dubai."
     }
+  },
+  {
+    "lat": 60.67472,
+    "lon": 17.14444,
+    "source": "https://sv.wikipedia.org/wiki/G%C3%A4vle",
+    "sv": {
+      "name": "Gävle",
+      "question": "Var ligger staden som varje jul reser en jättelik bock av halm?",
+      "fact": "Den första bocken restes 1966 på Slottstorget i Gävle i Gästrikland."
+    },
+    "en": {
+      "name": "Gävle",
+      "question": "Where does a giant straw Christmas goat go up every winter?",
+      "fact": "The first goat went up in 1966 on Slottstorget, a square in the city of Gävle in Gästrikland."
+    }
+  },
+  {
+    "lat": 62.3985,
+    "lon": 17.294,
+    "source": "https://sv.wikipedia.org/wiki/Norra_berget",
+    "sv": {
+      "name": "Norra Berget",
+      "question": "Var ligger friluftsmuseet Norra Berget ovanför Sundsvall?",
+      "fact": "En promenad på ungefär 1,5 kilometer från Stenstan tar dig till ett fyrtiotal historiska byggnader från Medelpad."
+    },
+    "en": {
+      "name": "Norra Berget",
+      "question": "Where is the Norra Berget open-air museum above Sundsvall?",
+      "fact": "A walk of about 1.5 kilometres from the city centre takes you to some 40 historic buildings from the province of Medelpad."
+    }
+  },
+  {
+    "lat": 63.283889,
+    "lon": 18.725,
+    "source": "https://sv.wikipedia.org/wiki/H%C3%A4gglunds_Arena",
+    "sv": {
+      "name": "Hägglunds Arena",
+      "question": "Var spelar Modo Hockey sina hemmamatcher?",
+      "fact": "Arenan vid hamnen i Örnsköldsvik öppnade 2006. Den har också hetat Fjällräven Center."
+    },
+    "en": {
+      "name": "Hägglunds Arena",
+      "question": "Where does Modo Hockey play its home games?",
+      "fact": "The arena by the harbour in Örnsköldsvik opened in 2006. Fans may also remember it as Fjällräven Center."
+    }
+  },
+  {
+    "lat": 63.825067,
+    "lon": 20.260044,
+    "source": "https://sv.wikipedia.org/wiki/V%C3%A4ven",
+    "sv": {
+      "name": "Väven",
+      "question": "Var ligger kulturhuset Väven vid Umeälven?",
+      "fact": "Väven öppnade hösten 2014, samma år som Umeå var en av Europas två kulturhuvudstäder."
+    },
+    "en": {
+      "name": "Väven",
+      "question": "Where is the Väven cultural centre on the banks of the Ume River?",
+      "fact": "Väven opened in autumn 2014, the year Umeå was one of two European Capitals of Culture."
+    }
+  },
+  {
+    "lat": 65.23778,
+    "lon": 21.54778,
+    "source": "https://sv.wikipedia.org/wiki/Pite_havsbad",
+    "sv": {
+      "name": "Pite Havsbad",
+      "question": "Var kan du bada på den kilometerlånga stranden som kallas Norrbottens riviera?",
+      "fact": "Pite Havsbad utanför Piteå fick sitt smeknamn på 1950-talet efter tre somrar i rad med Sveriges varmaste badvatten."
+    },
+    "en": {
+      "name": "Pite Havsbad",
+      "question": "Where can you swim at the kilometre-long beach nicknamed the Riviera of Norrbotten?",
+      "fact": "Pite Havsbad near Piteå earned its nickname in the 1950s after three summers in a row with Sweden’s warmest bathing water."
+    }
+  },
+  {
+    "lat": 65.828,
+    "lon": 24.1309,
+    "source": "https://sv.wikipedia.org/wiki/Haparanda_station",
+    "sv": {
+      "name": "Haparanda station",
+      "question": "Var ligger Haparanda station, där svenska och finska järnvägsspår möts?",
+      "fact": "På bangården vid gränsen lastas gods om eftersom tågen i Finland går på bredare spår än i Sverige."
+    },
+    "en": {
+      "name": "Haparanda Station",
+      "question": "Where is Haparanda Station, where Swedish and Finnish railway tracks meet?",
+      "fact": "Freight changes trains at the border because the rails in Finland are farther apart than those in Sweden."
+    }
+  },
+  {
+    "lat": 68.441778,
+    "lon": 22.481639,
+    "source": "https://sv.wikipedia.org/wiki/Karesuando_kyrka",
+    "sv": {
+      "name": "Karesuando kyrka",
+      "question": "Var står Sveriges nordligaste kyrka?",
+      "fact": "Träkyrkan i Karesuando invigdes 1905. Alldeles intill rinner Muonioälven som bildar gräns mot Finland."
+    },
+    "en": {
+      "name": "Karesuando Church",
+      "question": "Where is Sweden’s northernmost church?",
+      "fact": "The wooden church in Karesuando opened in 1905. The nearby Muonio River marks the border with Finland."
+    }
+  },
+  {
+    "lat": 67.067,
+    "lon": 20.95,
+    "source": "https://sv.wikipedia.org/wiki/Aitikgruvan",
+    "sv": {
+      "name": "Aitikgruvan",
+      "question": "Var bryts koppar i Aitik, Skandinaviens största dagbrott?",
+      "fact": "Gruvan ligger ungefär 15 kilometer från Gällivare i Lappland. De väldiga trappstegen i berget är spår av brytningen."
+    },
+    "en": {
+      "name": "Aitik Mine",
+      "question": "Where is Aitik, Scandinavia’s largest open-pit copper mine?",
+      "fact": "The copper mine is about 15 kilometres from Gällivare in Swedish Lapland. Mining has left giant steps in the rock."
+    }
+  },
+  {
+    "lat": 66.60528,
+    "lon": 19.82806,
+    "source": "https://sv.wikipedia.org/wiki/Jokkmokk",
+    "sv": {
+      "name": "Jokkmokk",
+      "question": "Var hålls den samiska vintermarknaden som firade 400 år 2005?",
+      "fact": "I Jokkmokk strax norr om polcirkeln finns också fjäll- och samemuseet Ájtte."
+    },
+    "en": {
+      "name": "Jokkmokk",
+      "question": "Where is the Sámi winter market that celebrated its 400th anniversary in 2005?",
+      "fact": "Jokkmokk, just north of the Arctic Circle, is also home to Ájtte, the Swedish Mountain and Sámi Museum."
+    }
+  },
+  {
+    "lat": 66.051111,
+    "lon": 17.886667,
+    "source": "https://sv.wikipedia.org/wiki/Silvermuseet",
+    "sv": {
+      "name": "Silvermuseet",
+      "question": "Var ligger Silvermuseet i Arjeplog?",
+      "fact": "Museet öppnade 1965. I ett enda rum finns en av världens största samlingar av samiska silverföremål."
+    },
+    "en": {
+      "name": "Silvermuseet",
+      "question": "Where is the Silver Museum in Arjeplog?",
+      "fact": "The museum opened in 1965. A single room holds one of the world’s largest collections of Sámi silver."
+    }
+  },
+  {
+    "lat": 67.9,
+    "lon": 18.51667,
+    "source": "https://sv.wikipedia.org/wiki/Kebnekaise",
+    "sv": {
+      "name": "Kebnekaise",
+      "question": "Var ligger Sveriges högsta berg?",
+      "fact": "Kebnekaises nordtopp är högst. Sydtoppen ändrar höjd eftersom den täcks av Sveriges enda toppglaciär."
+    },
+    "en": {
+      "name": "Kebnekaise",
+      "question": "Where is Sweden’s highest mountain?",
+      "fact": "Kebnekaise’s north summit is the higher one. The south summit changes height because it is capped by a glacier."
+    }
+  },
+  {
+    "lat": 67.1675,
+    "lon": 18.19833,
+    "source": "https://sv.wikipedia.org/wiki/Skierfe",
+    "sv": {
+      "name": "Skierfe",
+      "question": "Var ligger Skierfe, klippan med milsvid utsikt i Sarek?",
+      "fact": "Från toppen i sydöstra Sarek stupar bergets västra sida nästan lodrätt i 700 meter."
+    },
+    "en": {
+      "name": "Skierfe",
+      "question": "Where is Skierfe, the cliff with sweeping views across Sarek?",
+      "fact": "In south-eastern Sarek, the western face of Skierfe drops almost vertically for 700 metres."
+    }
+  },
+  {
+    "lat": 67.21194,
+    "lon": 23.3675,
+    "source": "https://sv.wikipedia.org/wiki/Pajala",
+    "sv": {
+      "name": "Pajala",
+      "question": "Var ligger orten där Mikael Niemis roman Populärmusik från Vittula utspelar sig?",
+      "fact": "I centrala Pajala kan du läsa av tiden på ett solur som är drygt 38 meter i diameter."
+    },
+    "en": {
+      "name": "Pajala",
+      "question": "Where is the town where most of Mikael Niemi’s novel Popular Music from Vittula is set?",
+      "fact": "In the centre of Pajala you can tell the time on a sundial over 38 metres across."
+    }
+  },
+  {
+    "lat": 64.57167,
+    "lon": 18.6634,
+    "source": "https://sv.wikipedia.org/wiki/Lycksele_djurpark",
+    "sv": {
+      "name": "Lycksele Djurpark",
+      "question": "Var ligger Lycksele Djurpark, som bara visar nordiska djur?",
+      "fact": "Djurparken började på Gammplatsen i Lycksele 1959. Sju år senare flyttade djuren till Brännberget."
+    },
+    "en": {
+      "name": "Lycksele Zoo",
+      "question": "Where is Lycksele Zoo, which only keeps Nordic animals?",
+      "fact": "The zoo began at Gammplatsen in Lycksele in 1959. Seven years later the animals moved to Brännberget."
+    }
+  },
+  {
+    "lat": 63.053091,
+    "lon": 16.517785,
+    "source": "https://sv.wikipedia.org/wiki/D%C3%B6da_fallet",
+    "sv": {
+      "name": "Döda fallet",
+      "question": "Var ligger Döda fallet, vattenfallet som blev torrlagt över en natt?",
+      "fact": "Natten till den 7 juni 1796 tog Indalsälven en ny väg genom landskapet i Ragunda i Jämtland."
+    },
+    "en": {
+      "name": "Döda fallet",
+      "question": "Where is Döda fallet, the waterfall that ran dry overnight?",
+      "fact": "On the night of 6 June 1796, the Indalsälven River carved a new course through Ragunda in Jämtland."
+    }
+  },
+  {
+    "lat": 65.0895,
+    "lon": 14.463111,
+    "source": "https://sv.wikipedia.org/wiki/Stekenjokk",
+    "sv": {
+      "name": "Stekenjokk",
+      "question": "Var passerar Vildmarksvägen över kalfjället vid Stekenjokk?",
+      "fact": "Nästan framme vid norska gränsen når vägen 876 meter över havet. Här kan du köra bil ovanför trädgränsen."
+    },
+    "en": {
+      "name": "Stekenjokk",
+      "question": "Where does the Wilderness Road cross the treeless plateau at Stekenjokk?",
+      "fact": "Just a few kilometres from Norway, the road climbs to 876 metres above sea level."
+    }
+  },
+  {
+    "lat": 64.350681,
+    "lon": 14.390908,
+    "source": "https://sv.wikipedia.org/wiki/H%C3%A4llings%C3%A5fallet",
+    "sv": {
+      "name": "Hällingsåfallet",
+      "question": "Var kastar sig Hällingsåfallet ner i en djup kanjon i Jämtland?",
+      "fact": "Efter det 42 meter höga fallet fortsätter vattnet genom en 800 meter lång kanjon i Strömsunds kommun."
+    },
+    "en": {
+      "name": "Hällingsåfallet",
+      "question": "Where does Hällingsåfallet plunge into a deep canyon in Jämtland?",
+      "fact": "After the 42-metre drop, the water rushes through an 800-metre canyon in Strömsund Municipality."
+    }
+  },
+  {
+    "lat": 62.03472,
+    "lon": 14.36472,
+    "source": "https://sv.wikipedia.org/wiki/Sveg",
+    "sv": {
+      "name": "Sveg",
+      "question": "Var ligger orten i Härjedalen med en 13 meter hög träbjörn?",
+      "fact": "Det tog två år att bygga björnen i Sveg. Härjedalens största tätort ligger vid Ljusnan."
+    },
+    "en": {
+      "name": "Sveg",
+      "question": "Where is the town in Härjedalen with a 13-metre wooden bear?",
+      "fact": "It took two years to build the bear in Sveg. The largest town in Härjedalen sits on the banks of the Ljusnan River."
+    }
+  },
+  {
+    "lat": 62.73333,
+    "lon": 12.73333,
+    "source": "https://sv.wikipedia.org/wiki/Flatruet",
+    "sv": {
+      "name": "Flatruet",
+      "question": "Var ligger Flatruet, fjället som Sveriges högst belägna landsväg går över?",
+      "fact": "Vägen över Flatruet i Härjedalen binder ihop Mittådalen och Ljungdalen. På vintern är den stängd på nätterna."
+    },
+    "en": {
+      "name": "Flatruet",
+      "question": "Where is Flatruet, the mountain crossed by Sweden’s highest public road?",
+      "fact": "The road across Flatruet in Härjedalen connects Mittådalen and Ljungdalen. It closes at night in winter."
+    }
+  },
+  {
+    "lat": 60.13889,
+    "lon": 16.18361,
+    "source": "https://sv.wikipedia.org/wiki/Avesta",
+    "sv": {
+      "name": "Avesta",
+      "question": "Var ligger staden i Dalarna med världens största dalahäst?",
+      "fact": "Jättehästen i Avesta är gjord av betong. Staden ligger vid Dalälven i södra Dalarna."
+    },
+    "en": {
+      "name": "Avesta",
+      "question": "Where is the town in Dalarna with the world’s largest Dala horse?",
+      "fact": "The giant horse in Avesta is made of concrete. The town sits on the Dalälven River in southern Dalarna."
+    }
+  },
+  {
+    "lat": 60.40333,
+    "lon": 18.16667,
+    "source": "https://sv.wikipedia.org/wiki/Forsmarks_k%C3%A4rnkraftverk",
+    "sv": {
+      "name": "Forsmarks kärnkraftverk",
+      "question": "Var ligger Forsmark, där man upptäckte nedfallet från Tjernobyl?",
+      "fact": "Den 28 april 1986 upptäckte personalen vid kärnkraftverket i Uppland förhöjd strålning. Samma kväll medgav Sovjetunionen olyckan."
+    },
+    "en": {
+      "name": "Forsmark Nuclear Power Plant",
+      "question": "Where did radiation detectors at Forsmark pick up fallout from Chernobyl?",
+      "fact": "On 28 April 1986, staff at the plant in Uppland detected elevated radiation. The Soviet Union acknowledged the accident that evening."
+    }
+  },
+  {
+    "lat": 59.70639,
+    "lon": 14.53167,
+    "source": "https://sv.wikipedia.org/wiki/Grythyttan",
+    "sv": {
+      "name": "Grythyttan",
+      "question": "Var ligger orten i Bergslagen med Måltidens hus och ett känt gästgiveri?",
+      "fact": "Innan Måltidens hus flyttade till Grythyttan var byggnaden Sveriges paviljong på världsutställningen i Sevilla 1992."
+    },
+    "en": {
+      "name": "Grythyttan",
+      "question": "Where is the town in Bergslagen known for its inn and the culinary centre Måltidens Hus?",
+      "fact": "Before it came to Grythyttan, the building was Sweden’s pavilion at the 1992 World’s Fair in Seville."
+    }
+  },
+  {
+    "lat": 59.93076,
+    "lon": 12.24115,
+    "source": "https://sv.wikipedia.org/wiki/Morokulien",
+    "sv": {
+      "name": "Morokulien",
+      "question": "Var ligger Morokulien på gränsen mellan Värmland och Norge?",
+      "fact": "Namnet lanserades i radio 1959. Norska ”moro” och svenska ”kul” betyder samma sak."
+    },
+    "en": {
+      "name": "Morokulien",
+      "question": "Where is Morokulien on the border between Värmland and Norway?",
+      "fact": "The name made its radio debut in 1959. It combines the Norwegian word “moro” and the Swedish word “kul”, both meaning fun."
+    }
+  },
+  {
+    "lat": 61.71361,
+    "lon": 16.16667,
+    "source": "https://sv.wikipedia.org/wiki/J%C3%A4rvs%C3%B6",
+    "sv": {
+      "name": "Järvsö",
+      "question": "Var ligger Järvsö, sångerskan Lill-Babs hemort i Hälsingland?",
+      "fact": "I Järvsö går skidliften ända ner i byn. Sedan 2010 finns här också en park för utförscykling."
+    },
+    "en": {
+      "name": "Järvsö",
+      "question": "Where is Järvsö, the home village of Swedish singer Lill-Babs?",
+      "fact": "In Järvsö in Hälsingland, the chairlift runs right down to the village. A downhill mountain bike park opened here in 2010."
+    }
+  },
+  {
+    "lat": 60.51,
+    "lon": 14.22722,
+    "source": "https://sv.wikipedia.org/wiki/Vansbro",
+    "sv": {
+      "name": "Vansbro",
+      "question": "Var simmar deltagarna i Vansbrosimningen sina 3 000 meter?",
+      "fact": "I Vansbro i Dalarna simmar deltagarna först med strömmen i Vanån. Sedan får de kämpa mot strömmen i Västerdalälven."
+    },
+    "en": {
+      "name": "Vansbro",
+      "question": "Where do swimmers tackle the 3,000-metre Vansbrosimningen race?",
+      "fact": "In Vansbro in Dalarna, swimmers start downstream in the Vanån River. Then they fight the current in the Västerdalälven."
+    }
+  },
+  {
+    "lat": 56.301028,
+    "lon": 12.4515,
+    "source": "https://sv.wikipedia.org/wiki/Kullens_fyr",
+    "sv": {
+      "name": "Kullens fyr",
+      "question": "Var står Kullens fyr vid norra inloppet till Öresund?",
+      "fact": "Tornet på Kullaberg är bara 15 meter högt. Tillsammans med danska Nakkehoved fyr visar det vägen in i Öresund."
+    },
+    "en": {
+      "name": "Kullen Lighthouse",
+      "question": "Where is Kullen Lighthouse at the northern entrance to the Øresund strait?",
+      "fact": "The tower on Kullaberg is just 15 metres tall. Across the strait, Denmark’s Nakkehoved Lighthouse marks the other side."
+    }
+  },
+  {
+    "lat": 55.90509,
+    "lon": 12.69703,
+    "source": "https://sv.wikipedia.org/wiki/Uraniborg",
+    "sv": {
+      "name": "Uraniborg",
+      "question": "På vilken ö byggde Tycho Brahe sitt observatorium Uraniborg?",
+      "fact": "På Ven kombinerade Tycho Brahe ett slott med ett observatorium. Runt det planterades 300 fruktträd."
+    },
+    "en": {
+      "name": "Uraniborg",
+      "question": "On which island did Tycho Brahe build his observatory, Uraniborg?",
+      "fact": "On Ven, Tycho Brahe combined a castle with an observatory. An orchard of 300 fruit trees surrounded it."
+    }
+  },
+  {
+    "lat": 57.433333,
+    "lon": 13.611111,
+    "source": "https://sv.wikipedia.org/wiki/Isaberg",
+    "sv": {
+      "name": "Isaberg",
+      "question": "Var ligger Isaberg, där man kan åka slalom i Småland?",
+      "fact": "Backen vid Hestra stod klar vintern 1936–1937. Skidåkarna fick vänta till 1968 på den första liften."
+    },
+    "en": {
+      "name": "Isaberg",
+      "question": "Where is Isaberg, the ski resort in Småland?",
+      "fact": "The slope near Hestra opened for the winter of 1936–37. Skiers had to wait until 1968 for the first lift."
+    }
+  },
+  {
+    "lat": 57.78465,
+    "lon": 14.159617,
+    "source": "https://sv.wikipedia.org/wiki/T%C3%A4ndsticksmuseet",
+    "sv": {
+      "name": "Tändsticksmuseet",
+      "question": "Var ligger Tändsticksmuseet vid Vätterns södra strand?",
+      "fact": "Trähuset i Jönköping är en del av den gamla tändsticksfabriken från 1848."
+    },
+    "en": {
+      "name": "Match Museum",
+      "question": "Where is the Match Museum on the southern shore of Lake Vättern?",
+      "fact": "The wooden museum building in Jönköping was part of a match factory built in 1848."
+    }
+  },
+  {
+    "lat": 58.675,
+    "lon": 13.22,
+    "source": "https://sv.wikipedia.org/wiki/L%C3%A4ck%C3%B6_slott",
+    "sv": {
+      "name": "Läckö slott",
+      "question": "Var vid Vänern ligger Läckö slott?",
+      "fact": "Slottet ligger på Kållandsö. Under medeltiden tillhörde det biskoparna i Skara."
+    },
+    "en": {
+      "name": "Läckö Castle",
+      "question": "Where does Läckö Castle stand on a headland in Lake Vänern?",
+      "fact": "The castle stands on the island of Kållandsö. In the Middle Ages it belonged to the bishops of Skara."
+    }
+  },
+  {
+    "lat": 58.833,
+    "lon": 11.017,
+    "source": "https://sv.wikipedia.org/wiki/Kosterhavets_nationalpark",
+    "sv": {
+      "name": "Kosterhavets nationalpark",
+      "question": "Var ligger Kosterhavet, Sveriges första marina nationalpark?",
+      "fact": "Större delen av nationalparken utanför Bohuslän ligger under vatten. Här finns till och med ett korallrev."
+    },
+    "en": {
+      "name": "Kosterhavet National Park",
+      "question": "Where is Kosterhavet, Sweden’s first marine national park?",
+      "fact": "Most of this park off the coast of Bohuslän is underwater. It even has a coral reef."
+    }
+  },
+  {
+    "lat": 58.36056,
+    "lon": 19.24806,
+    "source": "https://sv.wikipedia.org/wiki/Gotska_Sand%C3%B6n",
+    "sv": {
+      "name": "Gotska Sandön",
+      "question": "Var ligger Gotska Sandön, ön med sanddyner mitt i Östersjön?",
+      "fact": "Delar av ön blev nationalpark redan 1909. Till Fårö i söder är det ungefär 40 kilometer."
+    },
+    "en": {
+      "name": "Gotska Sandön",
+      "question": "Where is Gotska Sandön, the island with sand dunes in the Baltic Sea?",
+      "fact": "Part of the island became a national park in 1909. Fårö lies about 40 kilometres to the south."
+    }
+  },
+  {
+    "lat": 56.870556,
+    "lon": 16.643333,
+    "source": "https://sv.wikipedia.org/wiki/Borgholms_slottsruin",
+    "sv": {
+      "name": "Borgholms slottsruin",
+      "question": "Var ligger slottsruinen där Roxette spelade in videon till ”Listen to Your Heart”?",
+      "fact": "Roxette spelade i Borgholms slottsruin på västra Öland. Slottet blev en ruin efter en brand 1806."
+    },
+    "en": {
+      "name": "Borgholm Castle",
+      "question": "In which castle ruins did Roxette film the video for “Listen to Your Heart”?",
+      "fact": "Roxette played at Borgholm Castle on the west coast of Öland. A fire left the castle in ruins in 1806."
+    }
+  },
+  {
+    "lat": 56.11472,
+    "lon": 14.68972,
+    "source": "https://sv.wikipedia.org/wiki/Norje",
+    "sv": {
+      "name": "Norje",
+      "question": "Var ligger Norje, orten som fylls av hårdrockare under Sweden Rock?",
+      "fact": "Festivalen flyttade till Norje i Blekinge 1998. Ortsnamnet har inget med vårt grannland Norge att göra."
+    },
+    "en": {
+      "name": "Norje",
+      "question": "Where is Norje, the village that hosts Sweden Rock Festival?",
+      "fact": "The festival moved to Norje in Blekinge in 1998. Despite the similar spelling, the village’s name has no link to Norway."
+    }
+  },
+  {
+    "lat": 56.552,
+    "lon": 14.134639,
+    "source": "https://sv.wikipedia.org/wiki/Ikea_museum",
+    "sv": {
+      "name": "IKEA Museum i Älmhult",
+      "question": "Var öppnade världens första Ikea-varuhus?",
+      "fact": "Varuhuset öppnade i Älmhult 1958. Sedan 2016 finns IKEA Museum i samma byggnad."
+    },
+    "en": {
+      "name": "IKEA Museum in Älmhult",
+      "question": "Where did the world’s first IKEA store open?",
+      "fact": "The store opened in Älmhult in 1958. The same building has housed the IKEA Museum since 2016."
+    }
+  },
+  {
+    "lat": 56.65,
+    "lon": 12.73333,
+    "source": "https://sv.wikipedia.org/wiki/Tyl%C3%B6sand",
+    "sv": {
+      "name": "Tylösand",
+      "question": "Var ligger badorten Tylösand med sin långa sandstrand?",
+      "fact": "Stranden är drygt fyra kilometer lång och ligger väster om Halmstad i Halland."
+    },
+    "en": {
+      "name": "Tylösand",
+      "question": "Where is the seaside resort of Tylösand with its long sandy beach?",
+      "fact": "The beach stretches for more than four kilometres just west of Halmstad in Halland."
+    }
+  },
+  {
+    "lat": 57.74167,
+    "lon": 12.94722,
+    "source": "https://sv.wikipedia.org/wiki/Bor%C3%A5s_djurpark",
+    "sv": {
+      "name": "Borås Djurpark",
+      "question": "Var ligger Borås Djurpark, som började med ett lejon vid namn Simba?",
+      "fact": "Redan innan parken öppnade 1962 hade Simba varit med i filmen ”Lejon på stan” med Nils Poppe."
+    },
+    "en": {
+      "name": "Borås Zoo",
+      "question": "Where is Borås Zoo, whose first resident was a lion called Simba?",
+      "fact": "Before the zoo opened in 1962, Simba had already appeared with Nils Poppe in the Swedish film Lejon på stan."
+    }
+  },
+  {
+    "lat": 58.82417,
+    "lon": 12.41417,
+    "source": "https://sv.wikipedia.org/wiki/H%C3%A5verud",
+    "sv": {
+      "name": "Håverud",
+      "question": "Var i Dalsland kan man åka båt över en fors på Håveruds akvedukt?",
+      "fact": "Akvedukten blev klar 1868. Både en väg och en järnväg går på broar ovanför båtarna."
+    },
+    "en": {
+      "name": "Håverud",
+      "question": "Where in Dalsland can boats cross the rapids on the Håverud aqueduct?",
+      "fact": "The aqueduct was completed in 1868. Boats on it pass beneath both a road bridge and a railway bridge."
+    }
+  },
+  {
+    "lat": 58.31722,
+    "lon": 13.54948,
+    "source": "https://sv.wikipedia.org/wiki/Hornborgasj%C3%B6n",
+    "sv": {
+      "name": "Hornborgasjön",
+      "question": "Var ligger Hornborgasjön, dit tusentals tranor kommer för att dansa?",
+      "fact": "Fågelsjön ligger sydost om Skara. Sjön och markerna runt den blev naturreservat 1999."
+    },
+    "en": {
+      "name": "Lake Hornborga",
+      "question": "Where is Lake Hornborga, where thousands of cranes gather to dance?",
+      "fact": "The lake is southeast of Skara. It became a nature reserve along with the surrounding land in 1999."
+    }
+  },
+  {
+    "lat": 58.281667,
+    "lon": 12.278333,
+    "source": "https://sv.wikipedia.org/wiki/Trollh%C3%A4ttefallen",
+    "sv": {
+      "name": "Trollhättefallen",
+      "question": "Var längs Göta älv ligger Trollhättefallen?",
+      "fact": "Här föll älven 32 meter. Det är större delen av höjdskillnaden på 44 meter mellan Vänern och havet."
+    },
+    "en": {
+      "name": "Trollhättan Falls",
+      "question": "Where along the Göta River are the Trollhättan Falls?",
+      "fact": "The river used to drop 32 metres here. That accounts for most of the 44-metre descent from Lake Vänern to the sea."
+    }
+  },
+  {
+    "lat": 59.340286,
+    "lon": 14.534647,
+    "source": "https://sv.wikipedia.org/wiki/Bj%C3%B6rkborns_herrg%C3%A5rd",
+    "sv": {
+      "name": "Björkborns herrgård",
+      "question": "Var ligger Björkborn, Alfred Nobels sista hem i Sverige?",
+      "fact": "Alfred Nobel bodde här i Karlskoga 1894–1896. Herrgården byggdes redan i början av 1800-talet."
+    },
+    "en": {
+      "name": "Björkborn Manor",
+      "question": "Where is Björkborn Manor, Alfred Nobel’s last home in Sweden?",
+      "fact": "Nobel lived here in Karlskoga from 1894 to 1896. The manor dates back to the early 19th century."
+    }
+  },
+  {
+    "lat": 58.71667,
+    "lon": 14.6,
+    "source": "https://sv.wikipedia.org/wiki/Tivedens_nationalpark",
+    "sv": {
+      "name": "Tivedens nationalpark",
+      "question": "Var ligger Tivedens nationalpark med vandringsleden Trollkyrkerundan?",
+      "fact": "I skogarna mellan Laxå och Karlsborg har stora flyttblock bildat grottor. Nationalparken invigdes 1983."
+    },
+    "en": {
+      "name": "Tiveden National Park",
+      "question": "Where is Tiveden National Park, home to the Trollkyrkerundan hiking trail?",
+      "fact": "Boulders left by glaciers form caves in the woods of Tiveden, between Laxå and Karlsborg. The park opened in 1983."
+    }
+  },
+  {
+    "lat": 59.28722,
+    "lon": 18.91167,
+    "source": "https://sv.wikipedia.org/wiki/Sandhamn",
+    "sv": {
+      "name": "Sandhamn",
+      "question": "Var ligger seglarorten som gav namn åt tv-serien ”Morden i Sandhamn”?",
+      "fact": "Sandhamn ligger på ön Sandön i Värmdö kommun. Seglare samlas här för Sandhamnsregattan."
+    },
+    "en": {
+      "name": "Sandhamn",
+      "question": "Where is the island village featured in the TV series The Sandhamn Murders?",
+      "fact": "Sandhamn sits on the island of Sandön in the Stockholm archipelago. Sailors gather here for the Sandhamn regatta."
+    }
+  },
+  {
+    "lat": 58.64889,
+    "lon": 17.108472,
+    "source": "https://sv.wikipedia.org/wiki/Fem%C3%B6refortet",
+    "sv": {
+      "name": "Femörefortet",
+      "question": "Var ligger Femörefortet, det underjordiska museet från kalla kriget?",
+      "fact": "Kustartilleriet lät spränga ut fortet i berget utanför Oxelösund. Det öppnade som museum 2003."
+    },
+    "en": {
+      "name": "Femöre Fort",
+      "question": "Where is Femöre Fort, an underground Cold War museum?",
+      "fact": "The coastal artillery fort was blasted into solid rock near Oxelösund. It opened as a museum in 2003."
+    }
+  },
+  {
+    "lat": 56.9206,
+    "lon": 18.12603,
+    "source": "https://sv.wikipedia.org/wiki/Hoburgen",
+    "sv": {
+      "name": "Hoburgen",
+      "question": "Var på Gotland kan du se rauken Hoburgsgubben?",
+      "fact": "Hoburgen ligger längst ner på södra Gotland. I kalkstensklipporna finns både grottor och raukar."
+    },
+    "en": {
+      "name": "Hoburgen",
+      "question": "Where on Gotland can you see the sea stack known as Hoburgsgubben?",
+      "fact": "Hoburgen is at the southern end of Gotland. Its limestone cliffs are dotted with caves and sea stacks."
+    }
+  },
+  {
+    "lat": 58.0225,
+    "lon": 14.46556,
+    "source": "https://sv.wikipedia.org/wiki/Gr%C3%A4nna",
+    "sv": {
+      "name": "Gränna",
+      "question": "Var ligger Gränna, staden som är känd för sina polkagrisar?",
+      "fact": "Amalia Eriksson började tillverka de rödvita pepparmintskaramellerna här vid Vättern 1859."
+    },
+    "en": {
+      "name": "Gränna",
+      "question": "Where is Gränna, the town famous for its striped peppermint sticks?",
+      "fact": "Amalia Eriksson started making the red and white sweets, called polkagrisar, here on Lake Vättern in 1859."
+    }
+  },
+  {
+    "lat": 56.853333,
+    "lon": 15.392778,
+    "source": "https://sv.wikipedia.org/wiki/Kosta_glasbruk",
+    "sv": {
+      "name": "Kosta glasbruk",
+      "question": "Var i Glasriket ligger Kosta glasbruk?",
+      "fact": "Namnet Kosta bildades av de första bokstäverna i ägarnas efternamn, Koskull och Staël von Holstein."
+    },
+    "en": {
+      "name": "Kosta Glassworks",
+      "question": "Where in Sweden’s Kingdom of Crystal is Kosta Glassworks?",
+      "fact": "Kosta takes its name from the first letters of its owners’ surnames, Koskull and Staël von Holstein."
+    }
+  },
+  {
+    "lat": 58.41,
+    "lon": 15.523611,
+    "source": "https://sv.wikipedia.org/wiki/Flygvapenmuseum",
+    "sv": {
+      "name": "Flygvapenmuseum",
+      "question": "Var ligger Flygvapenmuseum, där du kan se DC-3:an som sköts ner 1952?",
+      "fact": "Planet låg på havsbotten i över 50 år. År 2004 bärgades det och nu visas det i Malmslätt utanför Linköping."
+    },
+    "en": {
+      "name": "Swedish Air Force Museum",
+      "question": "Where is the Swedish Air Force Museum, home to the wreck of a DC-3 shot down in 1952?",
+      "fact": "The plane spent over 50 years on the seabed. It was brought up in 2004 and is on display in Malmslätt near Linköping."
+    }
+  },
+  {
+    "lat": 57.38722,
+    "lon": 15.81111,
+    "source": "https://sv.wikipedia.org/wiki/M%C3%A5lilla",
+    "sv": {
+      "name": "Målilla",
+      "question": "Var ligger Målilla, där termometern visade 38 grader sommaren 1947?",
+      "fact": "I juli 2022 var det nästan lika hett i den småländska orten. Då steg temperaturen till 37,2 grader."
+    },
+    "en": {
+      "name": "Målilla",
+      "question": "Where is Målilla, the town that recorded 38°C in the summer of 1947?",
+      "fact": "This town in Småland came close again in July 2022, when the temperature hit 37.2°C."
+    }
+  },
+  {
+    "lat": 59.151111,
+    "lon": 16.039167,
+    "source": "https://sv.wikipedia.org/wiki/Julita_g%C3%A5rd",
+    "sv": {
+      "name": "Julita gård",
+      "question": "Var ligger Julita gård, herrgården vid sjön Öljaren?",
+      "fact": "Nordiska museet tog över gården i Södermanland 1944. Till godset hör också fyra öar i Hjälmaren."
+    },
+    "en": {
+      "name": "Julita Manor",
+      "question": "Where is Julita Manor on the shore of Lake Öljaren?",
+      "fact": "The Nordic Museum took over this estate in Södermanland in 1944. It also includes four islands in Lake Hjälmaren."
+    }
   }
 ]

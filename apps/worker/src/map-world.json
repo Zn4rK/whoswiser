@@ -493,5 +493,710 @@
       "question": "Where is Suva, the capital of Fiji in the Pacific Ocean?",
       "fact": "Suva lies on the south-east coast of Viti Levu. It is also Fiji’s main port."
     }
+  },
+  {
+    "lat": 38.69167,
+    "lon": -9.21611,
+    "source": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower",
+    "sv": {
+      "name": "Belémtornet",
+      "question": "Var står Belémtornet vid floden Tejo i Portugal?",
+      "fact": "Tornet byggdes på 1500-talet på en liten ö i floden, alldeles intill Lissabons strand."
+    },
+    "en": {
+      "name": "Belém Tower",
+      "question": "Where does Belém Tower stand on Portugal’s Tagus River?",
+      "fact": "The tower was built in the 16th century on a tiny island in the river, just off the Lisbon shore."
+    }
+  },
+  {
+    "lat": 37.1775,
+    "lon": -3.59,
+    "source": "https://en.wikipedia.org/wiki/Alhambra",
+    "sv": {
+      "name": "Alhambra",
+      "question": "Var i Spanien ligger palatset Alhambra med sin berömda Lejongård?",
+      "fact": "Tolv marmorlejon omger fontänen på Lejongården i Granada. Längs kanten på bassängen löper en dikt."
+    },
+    "en": {
+      "name": "Alhambra",
+      "question": "Where in Spain is the Alhambra palace with its famous Court of the Lions?",
+      "fact": "Twelve marble lions surround the fountain in this Granada courtyard. A poem runs around the rim of the basin."
+    }
+  },
+  {
+    "lat": 52.97175056,
+    "lon": -9.42633389,
+    "source": "https://en.wikipedia.org/wiki/Cliffs_of_Moher",
+    "sv": {
+      "name": "Cliffs of Moher",
+      "question": "Var stupar Irlands Cliffs of Moher ner i Atlanten?",
+      "fact": "I filmen Harry Potter och Halvblodsprinsen syns klipporna när Harry och Dumbledore söker efter en horrokrux."
+    },
+    "en": {
+      "name": "Cliffs of Moher",
+      "question": "Where do Ireland’s Cliffs of Moher plunge into the Atlantic?",
+      "fact": "In Harry Potter and the Half-Blood Prince, the cliffs appear as Harry and Dumbledore search for a Horcrux."
+    }
+  },
+  {
+    "lat": 57.3,
+    "lon": -4.45,
+    "source": "https://en.wikipedia.org/wiki/Loch_Ness",
+    "sv": {
+      "name": "Loch Ness",
+      "question": "Var ligger den skotska sjö där sjöodjuret Nessie sägs gömma sig?",
+      "fact": "Loch Ness är så djup att den rymmer mer vatten än alla sjöar i England och Wales tillsammans."
+    },
+    "en": {
+      "name": "Loch Ness",
+      "question": "Where in Scotland is the lake said to be home to Nessie?",
+      "fact": "Loch Ness is so deep that it holds more water than all the lakes of England and Wales combined."
+    }
+  },
+  {
+    "lat": 52.5163,
+    "lon": 13.3777,
+    "source": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+    "sv": {
+      "name": "Brandenburger Tor",
+      "question": "Var står Brandenburger Tor med sitt berömda fyrspann?",
+      "fact": "Napoleon tog med sig fyrspannet från Berlin till Paris 1806. Åtta år senare kom det tillbaka."
+    },
+    "en": {
+      "name": "Brandenburg Gate",
+      "question": "Where is the Brandenburg Gate with its four-horse chariot?",
+      "fact": "Napoleon took the chariot from Berlin to Paris in 1806. Eight years later it returned to Berlin."
+    }
+  },
+  {
+    "lat": 47.50694,
+    "lon": 19.04556,
+    "source": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building",
+    "sv": {
+      "name": "Parlamentshuset i Budapest",
+      "question": "Var vid Donau ligger Ungerns parlamentshus?",
+      "fact": "I parlamentshuset i Budapest finns 691 rum, 29 trappor och 10 innergårdar."
+    },
+    "en": {
+      "name": "Hungarian Parliament Building",
+      "question": "Where on the Danube is the Hungarian Parliament Building?",
+      "fact": "The parliament building in Budapest has 691 rooms, 29 staircases and 10 courtyards."
+    }
+  },
+  {
+    "lat": 45.515,
+    "lon": 25.36722,
+    "source": "https://en.wikipedia.org/wiki/Bran_Castle",
+    "sv": {
+      "name": "Slottet Bran",
+      "question": "Var ligger det rumänska slottet Bran som ofta kallas Draculas slott?",
+      "fact": "Det finns inga belägg för att Bram Stoker ens kände till slottet i Transsylvanien när han skrev Dracula."
+    },
+    "en": {
+      "name": "Bran Castle",
+      "question": "Where in Romania is Bran Castle, often called Dracula’s Castle?",
+      "fact": "There’s no evidence that Bram Stoker even knew about Bran Castle in Transylvania when he wrote Dracula."
+    }
+  },
+  {
+    "lat": 45.97639,
+    "lon": 7.65861,
+    "source": "https://en.wikipedia.org/wiki/Matterhorn",
+    "sv": {
+      "name": "Matterhorn",
+      "question": "Var i Alperna reser sig den pyramidformade toppen Matterhorn?",
+      "fact": "Matterhorn har faktiskt två toppar. Mellan dem löper en hundra meter lång bergskam på gränsen mellan Schweiz och Italien."
+    },
+    "en": {
+      "name": "Matterhorn",
+      "question": "Where in the Alps is the pyramid-shaped Matterhorn?",
+      "fact": "The Matterhorn actually has two summits. A 100-metre ridge links them along the border between Switzerland and Italy."
+    }
+  },
+  {
+    "lat": 60.14361,
+    "lon": 24.98444,
+    "source": "https://en.wikipedia.org/wiki/Suomenlinna",
+    "sv": {
+      "name": "Sveaborg",
+      "question": "Var ligger Sveaborg, sjöfästningen utanför Finlands huvudstad?",
+      "fact": "Sverige började bygga fästningen utanför Helsingfors 1748. På finska heter den Suomenlinna."
+    },
+    "en": {
+      "name": "Suomenlinna",
+      "question": "Where is Suomenlinna, the island fortress off Finland’s capital?",
+      "fact": "Sweden began building the fortress off Helsinki in 1748. Its Swedish name is Sveaborg."
+    }
+  },
+  {
+    "lat": 71.1725,
+    "lon": 25.78444,
+    "source": "https://en.wikipedia.org/wiki/North_Cape_(Norway)",
+    "sv": {
+      "name": "Nordkap",
+      "question": "Var kan du se midnattssolen från den norska klippan Nordkap?",
+      "fact": "Klippan på ön Magerøya reser sig 307 meter över havet. Norrut ser du ut över Barents hav."
+    },
+    "en": {
+      "name": "North Cape",
+      "question": "Where can you watch the midnight sun from Norway’s North Cape?",
+      "fact": "The cliff on the island of Magerøya rises 307 metres above the sea. Look north and you’ll see the Barents Sea."
+    }
+  },
+  {
+    "lat": 55.75417,
+    "lon": 37.62,
+    "source": "https://en.wikipedia.org/wiki/Red_Square",
+    "sv": {
+      "name": "Röda torget",
+      "question": "Var ligger Röda torget intill Kreml?",
+      "fact": "Torget i Moskva är 330 meter långt. Vid ena änden står Vasilijkatedralen."
+    },
+    "en": {
+      "name": "Red Square",
+      "question": "Where is Red Square, right by the Kremlin?",
+      "fact": "The square in Moscow stretches for 330 metres. St Basil’s Cathedral stands at one end."
+    }
+  },
+  {
+    "lat": 41.00833,
+    "lon": 28.98,
+    "source": "https://en.wikipedia.org/wiki/Hagia_Sophia",
+    "sv": {
+      "name": "Hagia Sofia",
+      "question": "Var ligger Hagia Sofia, som har varit både kyrka, moské och museum?",
+      "fact": "Byggnaden stod klar år 537 när staden ännu hette Konstantinopel. I dag är den en moské i Istanbul."
+    },
+    "en": {
+      "name": "Hagia Sophia",
+      "question": "Where is Hagia Sophia, which has served as a church, a mosque and a museum?",
+      "fact": "The building was completed in AD 537 when the city was still called Constantinople. Today it’s a mosque in Istanbul."
+    }
+  },
+  {
+    "lat": 31.62583,
+    "lon": -7.98944,
+    "source": "https://en.wikipedia.org/wiki/Jemaa_el-Fnaa",
+    "sv": {
+      "name": "Jemaa el-Fna",
+      "question": "Var i Marocko kan du lyssna på sagoberättare på torget Jemaa el-Fna?",
+      "fact": "Torget ligger i gamla stan i Marrakech. Här samsas musiker och sagoberättare med försäljare av färskpressad apelsinjuice."
+    },
+    "en": {
+      "name": "Jemaa el-Fnaa",
+      "question": "Where in Morocco can you listen to storytellers in Jemaa el-Fnaa square?",
+      "fact": "The square is in the old city of Marrakesh. Musicians and storytellers share it with vendors selling fresh orange juice."
+    }
+  },
+  {
+    "lat": 36.8528,
+    "lon": 10.3233,
+    "source": "https://en.wikipedia.org/wiki/Carthage",
+    "sv": {
+      "name": "Karthago",
+      "question": "Var i Nordafrika låg Karthago, Roms stora rival?",
+      "fact": "Romarna förstörde staden i dagens Tunisien år 146 f.Kr. Ett sekel senare byggde de en egen stad på samma plats."
+    },
+    "en": {
+      "name": "Carthage",
+      "question": "Where in North Africa was Carthage, Rome’s great rival?",
+      "fact": "The Romans destroyed the city in what is now Tunisia in 146 BC. A century later they built a city of their own on the same spot."
+    }
+  },
+  {
+    "lat": 16.77583,
+    "lon": -3.00944,
+    "source": "https://en.wikipedia.org/wiki/Timbuktu",
+    "sv": {
+      "name": "Timbuktu",
+      "question": "Var i Mali ligger den gamla handelsstaden Timbuktu?",
+      "fact": "Karavaner har fraktat stensalt till Timbuktu från gruvorna i Taoudenni, över 660 kilometer norrut i Sahara."
+    },
+    "en": {
+      "name": "Timbuktu",
+      "question": "Where in Mali is the old trading city of Timbuktu?",
+      "fact": "Caravans have brought slabs of rock salt to Timbuktu from the mines of Taoudenni, over 660 kilometres to the north in the Sahara."
+    }
+  },
+  {
+    "lat": 5.55,
+    "lon": -0.2,
+    "source": "https://en.wikipedia.org/wiki/Accra",
+    "sv": {
+      "name": "Accra",
+      "question": "Var vid Guineabukten ligger Ghanas huvudstad?",
+      "fact": "År 1877 ersatte Accra staden Cape Coast som huvudstad i den brittiska kolonin Guldkusten."
+    },
+    "en": {
+      "name": "Accra",
+      "question": "Where on the Gulf of Guinea is the capital of Ghana?",
+      "fact": "In 1877 Accra took over from Cape Coast as the capital of the British colony known as the Gold Coast."
+    }
+  },
+  {
+    "lat": 9.067,
+    "lon": 7.483,
+    "source": "https://en.wikipedia.org/wiki/Abuja",
+    "sv": {
+      "name": "Abuja",
+      "question": "Var ligger staden som tog över efter Lagos som Nigerias huvudstad?",
+      "fact": "Abuja ligger nära Nigerias mitt. Ett mål med flytten 1991 var att få fart på ekonomin i inlandet."
+    },
+    "en": {
+      "name": "Abuja",
+      "question": "Where is the city that replaced Lagos as Nigeria’s capital?",
+      "fact": "Abuja is near the centre of Nigeria. One aim of the 1991 move was to give the inland economy a boost."
+    }
+  },
+  {
+    "lat": 12.03167,
+    "lon": 39.04111,
+    "source": "https://en.wikipedia.org/wiki/Lalibela",
+    "sv": {
+      "name": "Lalibela",
+      "question": "Var i Etiopien finns de elva kyrkorna som höggs ut ur berget i Lalibela?",
+      "fact": "Kyrkorna ligger ungefär 2 500 meter över havet. De har stått på Unescos världsarvslista sedan 1978."
+    },
+    "en": {
+      "name": "Lalibela",
+      "question": "Where in Ethiopia are the eleven churches carved into the rock at Lalibela?",
+      "fact": "The churches sit about 2,500 metres above sea level. They’ve been on UNESCO’s World Heritage List since 1978."
+    }
+  },
+  {
+    "lat": -20.25,
+    "lon": 44.41944,
+    "source": "https://en.wikipedia.org/wiki/Avenue_of_the_Baobabs",
+    "sv": {
+      "name": "Baobaballén",
+      "question": "Var på Madagaskar kantas en grusväg av de väldiga träden i Baobaballén?",
+      "fact": "Träden på västra Madagaskar är omkring 30 meter höga. En gång stod de mitt i en tät skog."
+    },
+    "en": {
+      "name": "Avenue of the Baobabs",
+      "question": "Where in Madagascar do giant trees line the dirt road called the Avenue of the Baobabs?",
+      "fact": "The trees in western Madagascar stand about 30 metres tall. They once grew in the middle of a dense forest."
+    }
+  },
+  {
+    "lat": -24.73983,
+    "lon": 15.28765,
+    "source": "https://en.wikipedia.org/wiki/Sossusvlei",
+    "sv": {
+      "name": "Sossusvlei",
+      "question": "Var i Namibia hittar du de höga röda sanddynerna vid Sossusvlei?",
+      "fact": "Mellan dynerna ligger en sänka med salt och lera. Det kan gå flera år mellan floden Tsauchabs översvämningar här."
+    },
+    "en": {
+      "name": "Sossusvlei",
+      "question": "Where in Namibia are the towering red dunes of Sossusvlei?",
+      "fact": "The dunes surround a pan of salt and clay. It can take years for the Tsauchab River to flood the pan again."
+    }
+  },
+  {
+    "lat": -20.16444,
+    "lon": 57.50417,
+    "source": "https://en.wikipedia.org/wiki/Port_Louis",
+    "sv": {
+      "name": "Port Louis",
+      "question": "Var i Indiska oceanen ligger Port Louis, huvudstad i öriket Mauritius?",
+      "fact": "Hamnen fick sitt namn efter Ludvig XV av Frankrike. Nederländska nybyggare kallade platsen Sköldpaddshamnen."
+    },
+    "en": {
+      "name": "Port Louis",
+      "question": "Where in the Indian Ocean is Port Louis, the capital of Mauritius?",
+      "fact": "The port was named after King Louis XV of France. Dutch settlers had called the spot the Harbour of Tortoises."
+    }
+  },
+  {
+    "lat": 4.21667,
+    "lon": 9.1725,
+    "source": "https://en.wikipedia.org/wiki/Mount_Cameroon",
+    "sv": {
+      "name": "Kamerunberget",
+      "question": "Var vid Guineabukten ligger den aktiva vulkanen Kamerunberget?",
+      "fact": "Varje år springer deltagarna i Race of Hope uppför vulkanen. Sarah Etonge har vunnit loppet sju gånger."
+    },
+    "en": {
+      "name": "Mount Cameroon",
+      "question": "Where near the Gulf of Guinea is the active volcano Mount Cameroon?",
+      "fact": "Runners climb the volcano in the annual Race of Hope. Sarah Etonge has won the race seven times."
+    }
+  },
+  {
+    "lat": -26.20444,
+    "lon": 28.04556,
+    "source": "https://en.wikipedia.org/wiki/Johannesburg",
+    "sv": {
+      "name": "Johannesburg",
+      "question": "Var ligger den sydafrikanska staden som kallas både Jozi och Joburg?",
+      "fact": "Johannesburg grundades efter ett guldfynd 1886. På bara tio år växte befolkningen till över 100 000."
+    },
+    "en": {
+      "name": "Johannesburg",
+      "question": "Where is the South African city nicknamed both Jozi and Joburg?",
+      "fact": "Johannesburg was founded after gold was discovered in 1886. Within a decade the city had more than 100,000 residents."
+    }
+  },
+  {
+    "lat": -15.92444,
+    "lon": -5.71806,
+    "source": "https://en.wikipedia.org/wiki/Jamestown,_Saint_Helena",
+    "sv": {
+      "name": "Jamestown",
+      "question": "Var ligger Jamestown på Sankta Helena, ön dit Napoleon förvisades 1815?",
+      "fact": "Från Jamestown leder trappan Jakobs stege upp mot det gamla fortet på Ladder Hill. Den har 699 steg."
+    },
+    "en": {
+      "name": "Jamestown",
+      "question": "Where is Jamestown on Saint Helena, the island where Napoleon was exiled in 1815?",
+      "fact": "Jacob’s Ladder connects Jamestown to the old fort on Ladder Hill. It’s a climb of 699 steps."
+    }
+  },
+  {
+    "lat": 63.06917,
+    "lon": -151.00639,
+    "source": "https://en.wikipedia.org/wiki/Denali",
+    "sv": {
+      "name": "Denali",
+      "question": "Var reser sig Nordamerikas högsta berg, Denali?",
+      "fact": "Denali når 6 190 meter över havet i Alaska. Berget är också känt som Mount McKinley."
+    },
+    "en": {
+      "name": "Denali",
+      "question": "Where is Denali, the highest mountain in North America?",
+      "fact": "Denali rises 6,190 metres above sea level in Alaska. It is also known as Mount McKinley."
+    }
+  },
+  {
+    "lat": 44.46047,
+    "lon": -110.82814,
+    "source": "https://en.wikipedia.org/wiki/Old_Faithful",
+    "sv": {
+      "name": "Old Faithful",
+      "question": "Var sprutar gejsern Old Faithful hett vatten i Yellowstone?",
+      "fact": "Redan 1870 fick gejsern sitt namn för sina regelbundna utbrott. Ändå varierar väntetiden mellan dem."
+    },
+    "en": {
+      "name": "Old Faithful",
+      "question": "Where does Yellowstone’s Old Faithful geyser erupt?",
+      "fact": "The geyser got its name in 1870 for its regular eruptions. The wait between them still varies."
+    }
+  },
+  {
+    "lat": 43.87889,
+    "lon": -103.45917,
+    "source": "https://en.wikipedia.org/wiki/Mount_Rushmore",
+    "sv": {
+      "name": "Mount Rushmore",
+      "question": "Var finns de fyra presidentansiktena som huggits ut i Mount Rushmore?",
+      "fact": "Varje ansikte i graniten i South Dakota är ungefär 18 meter högt."
+    },
+    "en": {
+      "name": "Mount Rushmore",
+      "question": "Where are four US presidents carved into the rock at Mount Rushmore?",
+      "fact": "Each face carved into the South Dakota granite is about 18 metres tall."
+    }
+  },
+  {
+    "lat": 28.52472,
+    "lon": -80.64861,
+    "source": "https://en.wikipedia.org/wiki/Kennedy_Space_Center",
+    "sv": {
+      "name": "Kennedy Space Center",
+      "question": "Varifrån lyfte Apollo 11 på sin resa till månen?",
+      "fact": "Apollo 11 lyfte från Merritt Island i Florida den 16 juli 1969. Fyra dagar senare landade månlandaren."
+    },
+    "en": {
+      "name": "Kennedy Space Center",
+      "question": "Where did Apollo 11 lift off on its journey to the Moon?",
+      "fact": "Apollo 11 left Merritt Island in Florida on 16 July 1969. Four days later the lunar module touched down."
+    }
+  },
+  {
+    "lat": 29.95861,
+    "lon": -90.065,
+    "source": "https://en.wikipedia.org/wiki/French_Quarter",
+    "sv": {
+      "name": "Franska kvarteren",
+      "question": "Var ligger Bourbon Street i de franska kvarteren i New Orleans?",
+      "fact": "Trots namnet är många av husen i stadens äldsta kvarter från tiden då Spanien styrde här."
+    },
+    "en": {
+      "name": "French Quarter",
+      "question": "Where is Bourbon Street in the French Quarter of New Orleans?",
+      "fact": "Despite the name, many buildings in the city’s oldest neighbourhood date back to Spanish rule."
+    }
+  },
+  {
+    "lat": 46.81194,
+    "lon": -71.205,
+    "source": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Frontenac",
+    "sv": {
+      "name": "Château Frontenac",
+      "question": "Var ligger det slottslika hotellet Château Frontenac i staden Québec?",
+      "fact": "Hotellet öppnade 1893. Järnvägsbolaget Canadian Pacific lät bygga det för att locka resenärer."
+    },
+    "en": {
+      "name": "Château Frontenac",
+      "question": "Where is the castle-like Château Frontenac hotel in Québec City?",
+      "fact": "The hotel opened in 1893. The Canadian Pacific Railway had it built to attract travellers."
+    }
+  },
+  {
+    "lat": 51.41167,
+    "lon": -116.22806,
+    "source": "https://en.wikipedia.org/wiki/Lake_Louise_(Alberta)",
+    "sv": {
+      "name": "Lake Louise",
+      "question": "Var ligger den turkosa sjön Lake Louise i kanadensiska Klippiga bergen?",
+      "fact": "Glaciärer mal berget till ett fint mjöl. Partiklarna följer med smältvattnet och ger sjön dess färg."
+    },
+    "en": {
+      "name": "Lake Louise",
+      "question": "Where is turquoise Lake Louise in the Canadian Rockies?",
+      "fact": "Glaciers grind rock to a fine powder. Meltwater carries the particles into the lake, giving it its colour."
+    }
+  },
+  {
+    "lat": -27.12,
+    "lon": -109.35,
+    "source": "https://en.wikipedia.org/wiki/Easter_Island",
+    "sv": {
+      "name": "Påskön",
+      "question": "Var i Stilla havet står Påsköns stora stenstatyer, moai?",
+      "fact": "Rapa nui-folket högg ut närmare tusen statyer. Ön tillhör i dag Chile."
+    },
+    "en": {
+      "name": "Easter Island",
+      "question": "Where in the Pacific are the huge moai statues of Easter Island?",
+      "fact": "The Rapa Nui people carved nearly a thousand statues. The island is now part of Chile."
+    }
+  },
+  {
+    "lat": 5.9675,
+    "lon": -62.53556,
+    "source": "https://en.wikipedia.org/wiki/Angel_Falls",
+    "sv": {
+      "name": "Angelfallen",
+      "question": "Var i Sydamerika finns Angelfallen, världens högsta vattenfall?",
+      "fact": "Av fallhöjden på 979 meter i Venezuela utgörs hela 807 meter av ett enda fritt fall."
+    },
+    "en": {
+      "name": "Angel Falls",
+      "question": "Where in South America is Angel Falls, the world’s tallest waterfall?",
+      "fact": "Of the waterfall’s total drop of 979 metres in Venezuela, 807 metres come in a single plunge."
+    }
+  },
+  {
+    "lat": -0.22,
+    "lon": -78.5125,
+    "source": "https://en.wikipedia.org/wiki/Quito",
+    "sv": {
+      "name": "Quito",
+      "question": "Var ligger Quito, huvudstaden närmast ekvatorn?",
+      "fact": "Trots närheten till ekvatorn är klimatet milt. Ecuadors huvudstad ligger på cirka 2 850 meters höjd."
+    },
+    "en": {
+      "name": "Quito",
+      "question": "Where is Quito, the capital city closest to the equator?",
+      "fact": "Despite its proximity to the equator, Ecuador’s capital has a mild climate at around 2,850 metres above sea level."
+    }
+  },
+  {
+    "lat": -34.60361,
+    "lon": -58.38167,
+    "source": "https://en.wikipedia.org/wiki/Obelisco_de_Buenos_Aires",
+    "sv": {
+      "name": "Obelisken i Buenos Aires",
+      "question": "Var står obelisken mitt på Avenida 9 de Julio i Buenos Aires?",
+      "fact": "Obelisken restes 1936 för att fira 400 år sedan staden grundades för första gången."
+    },
+    "en": {
+      "name": "Obelisk of Buenos Aires",
+      "question": "Where is the obelisk on Avenida 9 de Julio in Buenos Aires?",
+      "fact": "The obelisk went up in 1936 to mark 400 years since the city was first founded."
+    }
+  },
+  {
+    "lat": -3.13028,
+    "lon": -60.02333,
+    "source": "https://en.wikipedia.org/wiki/Amazon_Theatre",
+    "sv": {
+      "name": "Teatro Amazonas",
+      "question": "Var ligger operahuset i Manaus mitt i Amazonas regnskog?",
+      "fact": "Gummiboomen gjorde bygget möjligt. Kupolen täcks av 36 000 plattor i den brasilianska flaggans färger."
+    },
+    "en": {
+      "name": "Amazon Theatre",
+      "question": "Where is the opera house in Manaus in the heart of the Amazon rainforest?",
+      "fact": "The rubber boom paid for the opera house. Its dome has 36,000 tiles in the colours of the Brazilian flag."
+    }
+  },
+  {
+    "lat": 27.98833,
+    "lon": 86.92528,
+    "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "sv": {
+      "name": "Mount Everest",
+      "question": "Var går gränsen mellan Nepal och Kina över världens högsta bergstopp?",
+      "fact": "År 2020 enades Nepal och Kina om höjden på Mount Everest. Med snötäcket är den 8 848,86 meter."
+    },
+    "en": {
+      "name": "Mount Everest",
+      "question": "Where does the Nepal–China border cross the world’s highest summit?",
+      "fact": "In 2020 Nepal and China agreed on the height of Mount Everest. Including the snow, it measures 8,848.86 metres."
+    }
+  },
+  {
+    "lat": 30.32861,
+    "lon": 35.44194,
+    "source": "https://en.wikipedia.org/wiki/Petra",
+    "sv": {
+      "name": "Petra",
+      "question": "Var ligger klippstaden Petra med sina fasader i rosaröd sandsten?",
+      "fact": "Följ den smala ravinen Siq genom berget i Jordanien så kommer du ut precis framför fasaden som kallas Skattkammaren."
+    },
+    "en": {
+      "name": "Petra",
+      "question": "Where is the ancient city of Petra, carved into rose-red sandstone?",
+      "fact": "Follow the narrow Siq gorge through the rock in Jordan and you come face to face with the façade known as the Treasury."
+    }
+  },
+  {
+    "lat": -7.608,
+    "lon": 110.204,
+    "source": "https://en.wikipedia.org/wiki/Borobudur",
+    "sv": {
+      "name": "Borobudur",
+      "question": "Var på ön Java ligger det buddhistiska templet Borobudur?",
+      "fact": "Templet från 800-talet har nio terrasser. De sex nedersta är fyrkantiga och de tre översta runda."
+    },
+    "en": {
+      "name": "Borobudur",
+      "question": "Where on the island of Java is the Buddhist temple of Borobudur?",
+      "fact": "The ninth-century temple has nine terraces. The lower six are square and the upper three are circular."
+    }
+  },
+  {
+    "lat": 39.65472,
+    "lon": 66.97556,
+    "source": "https://en.wikipedia.org/wiki/Registan",
+    "sv": {
+      "name": "Registan",
+      "question": "Var längs Sidenvägen ligger torget Registan i Samarkand?",
+      "fact": "Tre praktfulla skolor, så kallade madrasor, ramar in torget i dagens Uzbekistan."
+    },
+    "en": {
+      "name": "Registan",
+      "question": "Where along the Silk Road is Registan Square in Samarkand?",
+      "fact": "Three ornate Islamic schools known as madrasas frame the square in modern-day Uzbekistan."
+    }
+  },
+  {
+    "lat": 25.0336,
+    "lon": 121.5647,
+    "source": "https://en.wikipedia.org/wiki/Taipei_101",
+    "sv": {
+      "name": "Taipei 101",
+      "question": "Var står den 508 meter höga skyskrapan Taipei 101?",
+      "fact": "En jättelik pendel högt uppe i tornet på Taiwan dämpar svängningarna när det blåser."
+    },
+    "en": {
+      "name": "Taipei 101",
+      "question": "Where is the 508-metre skyscraper Taipei 101?",
+      "fact": "A giant pendulum high inside the tower in Taiwan reduces the building’s sway in strong winds."
+    }
+  },
+  {
+    "lat": 37.551216,
+    "lon": 126.988276,
+    "source": "https://en.wikipedia.org/wiki/N_Seoul_Tower",
+    "sv": {
+      "name": "N Seoul Tower",
+      "question": "Var står tv-tornet på berget Namsan i Seoul?",
+      "fact": "Tornet är 236 meter högt. På utsiktsplatsen har par satt upp mängder av kärlekslås."
+    },
+    "en": {
+      "name": "N Seoul Tower",
+      "question": "Where is the TV tower on Mount Namsan in Seoul?",
+      "fact": "The tower stands 236 metres tall. Couples have left countless love locks at the lookout."
+    }
+  },
+  {
+    "lat": 20.9,
+    "lon": 107.2,
+    "source": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay",
+    "sv": {
+      "name": "Ha Long-bukten",
+      "question": "Var i Vietnam sticker kalkstensöarna i Ha Long-bukten upp ur havet?",
+      "fact": "Namnet Hạ Long betyder ungefär ”draken som stiger ner”. Bukten ligger i nordöstra Vietnam."
+    },
+    "en": {
+      "name": "Hạ Long Bay",
+      "question": "Where in Vietnam do the limestone islands of Hạ Long Bay rise from the sea?",
+      "fact": "Hạ Long means roughly “descending dragon”. The bay lies in the northeast of Vietnam."
+    }
+  },
+  {
+    "lat": -16.92,
+    "lon": 145.78,
+    "source": "https://en.wikipedia.org/wiki/Cairns",
+    "sv": {
+      "name": "Cairns",
+      "question": "Var ligger Cairns, en populär utgångspunkt för turer till Stora barriärrevet?",
+      "fact": "Cairns grundades 1876 som hamn för guldfälten vid Hodgkinson River i Queensland."
+    },
+    "en": {
+      "name": "Cairns",
+      "question": "Where is Cairns, a popular starting point for trips to the Great Barrier Reef?",
+      "fact": "Cairns was founded in 1876 as a port for the goldfields along the Hodgkinson River in Queensland."
+    }
+  },
+  {
+    "lat": -30.60583,
+    "lon": 115.1575,
+    "source": "https://en.wikipedia.org/wiki/The_Pinnacles_(Western_Australia)",
+    "sv": {
+      "name": "The Pinnacles",
+      "question": "Var i Australien står tusentals gula kalkstenspelare i nationalparken Nambung?",
+      "fact": "Vissa pelare är upp till 3,5 meter höga. De står i sanden nära kustorten Cervantes i Western Australia."
+    },
+    "en": {
+      "name": "The Pinnacles",
+      "question": "Where in Australia are the thousands of yellow limestone pillars in Nambung National Park?",
+      "fact": "Some pillars rise up to 3.5 metres out of the sand near the coastal town of Cervantes in Western Australia."
+    }
+  },
+  {
+    "lat": -44.64806,
+    "lon": 167.90556,
+    "source": "https://en.wikipedia.org/wiki/Milford_Sound",
+    "sv": {
+      "name": "Milford Sound",
+      "question": "Var ligger fjorden Milford Sound på Nya Zeelands sydö?",
+      "fact": "Två vattenfall rinner året om i Milford Sound. Efter kraftigt regn dyker dussintals fler upp längs branterna."
+    },
+    "en": {
+      "name": "Milford Sound",
+      "question": "Where is the fiord of Milford Sound on New Zealand’s South Island?",
+      "fact": "Two waterfalls flow year-round at Milford Sound. After heavy rain, dozens more appear on the cliffs."
+    }
+  },
+  {
+    "lat": 21.26194,
+    "lon": -157.80556,
+    "source": "https://en.wikipedia.org/wiki/Diamond_Head,_Hawaii",
+    "sv": {
+      "name": "Diamond Head",
+      "question": "Var ligger vulkankratern Diamond Head vid Honolulu?",
+      "fact": "Brittiska sjömän misstog kalcitkristaller för diamanter. På hawaiiska heter kratern Lēʻahi."
+    },
+    "en": {
+      "name": "Diamond Head",
+      "question": "Where is the Diamond Head volcanic crater near Honolulu?",
+      "fact": "British sailors mistook calcite crystals for diamonds. The crater’s Hawaiian name is Lēʻahi."
+    }
   }
 ]
