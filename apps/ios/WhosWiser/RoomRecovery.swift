@@ -1,25 +1,32 @@
 import Foundation
 
-/// Only these two commands can be replayed. The Worker checks both game and
+/// Only advance and answer commands can be replayed. The Worker checks both game and
 /// index before advancing, and the first answer is final for a particular slot.
 struct RoomMove: Equatable {
     let code: String
     let game, index: Int
     let choice: Int?
+    let pin: RoomMap.Pin?
     let created: ContinuousClock.Instant
 
-    init(code: String, game: Int, index: Int, choice: Int? = nil, now: ContinuousClock.Instant = .now) {
+    init(code: String, game: Int, index: Int, choice: Int? = nil, pin: RoomMap.Pin? = nil,
+         now: ContinuousClock.Instant = .now) {
         self.code = code
         self.game = game
         self.index = index
         self.choice = choice
+        self.pin = pin
         self.created = now
     }
 
-    var action: String { choice == nil ? "next" : "answer" }
-    var fields: [String: Int] {
-        var body = ["game": game, "index": index]
-        body["choice"] = choice
+    var isAnswer: Bool { choice != nil || pin != nil }
+    var action: String { pin != nil ? "pin" : choice == nil ? "next" : "answer" }
+    var fields: [String: Any] {
+        var body: [String: Any] = ["game": game, "index": index]
+        if let pin {
+            body["x"] = pin.x
+            body["y"] = pin.y
+        } else if let choice { body["choice"] = choice }
         return body
     }
 
@@ -31,7 +38,7 @@ struct RoomMove: Equatable {
 
     func stillOpen(code: String, game: Int, index: Int, canAnswer: Bool, canAdvance: Bool) -> Bool {
         self.code == code && self.game == game && self.index == index &&
-            (choice == nil ? canAdvance : canAnswer)
+            (isAnswer ? canAnswer : canAdvance)
     }
 }
 
@@ -77,7 +84,7 @@ struct RoomRecovery {
 
     func route(for move: RoomMove, now: ContinuousClock.Instant = .now) -> Route {
         // Never start or advance a quiz unexpectedly after a long interruption.
-        if move.choice == nil && move.created.duration(to: now) >= .seconds(10) { return .expired }
+        if !move.isAnswer && move.created.duration(to: now) >= .seconds(10) { return .expired }
         guard ready else { return .wait }
         if let lastFrame, lastFrame.duration(to: now) < .seconds(45) { return .socket }
         return .http

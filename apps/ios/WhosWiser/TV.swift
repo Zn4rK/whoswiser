@@ -4,7 +4,8 @@ import CoreImage.CIFilterBuiltins
 private extension RoomMove {
     func stillOpen(in room: Room) -> Bool {
         stillOpen(code: room.code, game: room.gameNumber, index: room.index,
-                  canAnswer: room.phase == .question && room.choice == nil && room.you != nil,
+                  canAnswer: room.phase == .question && room.choice == nil && room.you != nil &&
+                      ((room.map != nil) == (pin != nil)),
                   canAdvance: (room.phase == .lobby || room.phase == .reveal) && !room.players.isEmpty)
     }
 }
@@ -36,6 +37,7 @@ struct LiveRoom: View {
     @State private var room: Room?
     @State private var receipt: AnswerRuns.Receipt?
     @State private var pending: RoomMove?
+    @State private var draftPin: RoomMap.Pin?
     @State private var recovery = RoomRecovery()
     @State private var needsRetry = false
     @State private var personalFeedback = UINotificationFeedbackGenerator()
@@ -85,7 +87,7 @@ struct LiveRoom: View {
         return room?.code
     }
 
-    private var pick: RoomMove? { pending?.choice != nil ? pending : nil }
+    private var pick: RoomMove? { pending?.isAnswer == true ? pending : nil }
     private var advancing: Bool { pending != nil && pick == nil }
 
     private var deliverable: RoomMove? {
@@ -260,10 +262,14 @@ struct LiveRoom: View {
                         if hosting {
                             Button { showQuizzes = true } label: { quizTile(room) }
                                 .disabled(advancing).accessibilityIdentifier("room-select-quiz")
+                            if room.quiz == nil, room.voting != nil, let available = room.mapAvailable {
+                                mapSetting(room, available: available)
+                            }
                             lobby(room)
                         } else {
                             guestLobby(room)
                             if room.quiz != nil { quizTile(room) }
+                            else if room.maps == true { mapLabel(available: true).padding(Space.row).panel() }
                         }
                         if room.quiz == nil, let voting = room.voting { ballotSummary(room, voting) }
                     } else if room.phase == .finished {
@@ -313,7 +319,17 @@ struct LiveRoom: View {
             GeometryReader { geo in
                 ScrollView {
                     VStack(alignment: .leading, spacing: Space.section) {
-                        prompt(room, question, clock, size: geo.size)
+                        if let map = room.map {
+                            RoomMapPlay(room: room, question: question, map: map, clock: clock,
+                                        started: started, expired: expired, shared: captured,
+                                        pending: pick != nil, retrying: needsRetry,
+                                        draft: $draftPin, lock: { lockPin(room) }, retry: retry)
+                                .frame(height: max(geo.size.width > 460 && geo.size.height < 450 ? 310 : 550,
+                                                   geo.size.height - (room.phase == .reveal ? 98 : 4)))
+                            if room.phase == .reveal {
+                                mapResults(room)
+                            }
+                        } else { prompt(room, question, clock, size: geo.size) }
                         if started { ranking(room) }
                     }
                     .frame(width: geo.size.width).padding(.bottom, Space.bottom)
@@ -559,6 +575,47 @@ struct LiveRoom: View {
         }.disabled(cast.state == .stopping)
     }
 
+    private func mapLabel(available: Bool) -> some View {
+        HStack(spacing: Space.item) {
+            CategoryIcon(category: "Geografi", size: 42)
+            VStack(alignment: .leading, spacing: Space.detail) {
+                Text("Kartfrågor").font(.heading(18))
+                Text(available ? String(localized: "Peka ut platser i Sverige och världen.") :
+                     String(localized: "Alla behöver uppdatera appen för att spela med karta."))
+                    .font(.gameCaption).foregroundStyle(Color.muted).fixedSize(horizontal: false, vertical: true)
+            }.frame(maxWidth: .infinity, alignment: .leading)
+        }
+    }
+
+    private func mapSetting(_ lobby: Room, available: Bool) -> some View {
+        Toggle(isOn: Binding(get: { lobby.maps == true }, set: { enabled in
+            guard !advancing, available || !enabled else { return }
+            game.perform {
+                let updated: Room = try await game.api.post("rooms/\(lobby.code)/maps",
+                                                            ["game": lobby.gameNumber, "enabled": enabled])
+                if updated.code == room?.code { apply(updated) }
+            }
+        })) { mapLabel(available: available) }
+        .tint(.accentPlum).padding(Space.row).panel()
+        .disabled(game.busy || advancing || (!available && lobby.maps != true))
+        .accessibilityIdentifier("room-maps")
+    }
+
+    private func mapResults(_ room: Room) -> some View {
+        let guesses = room.revealedGuesses
+        return VStack(alignment: .leading, spacing: Space.compact) {
+            if !captured {
+                AnswerDetails(elapsed: room.answerTime, explanation: nil, prefix: "room")
+            }
+            if !guesses.isEmpty {
+                Text("Närmast först").font(.sectionHeading).accessibilityAddTraits(.isHeader)
+                ForEach(guesses.indices, id: \.self) { i in
+                    MapGuessRow(index: i, guess: guesses[i], mine: !captured && room.you == guesses[i].name)
+                }
+            }
+        }
+    }
+
     private func quizTile(_ room: Room) -> some View {
         HStack(spacing: Space.item) {
             QuizSymbol(kind: room.quiz?.kind)
@@ -665,7 +722,9 @@ struct LiveRoom: View {
     @ViewBuilder private func ranking(_ room: Room) -> some View {
         if room.phase == .lobby || room.phase == .reveal {
             if hosting && room.phase == .lobby { nextButton(room) }
-            if room.phase == .reveal { RoomFact(room: room, showExplanation: captured || presenting) }
+            if room.phase == .reveal {
+                RoomFact(room: room, showExplanation: room.map != nil || captured || presenting)
+            }
             let missed = room.names(for: nil)
             if !missed.isEmpty {
                 VStack(alignment: .leading, spacing: 5) {
@@ -725,8 +784,8 @@ struct LiveRoom: View {
                     }
                     if room.phase == .reveal {
                         HStack(spacing: 7) {
-                            if let choice = guest.choice {
-                                MarkView(value: choice == room.correctChoice ? .right : .wrong)
+                            if let mark = room.mark(for: guest) {
+                                MarkView(value: mark)
                             } else { Image(systemName: "timer").foregroundStyle(Color.muted) }
                             Text(room.answerText(for: guest)).font(.gameCaption)
                         }
@@ -896,7 +955,7 @@ struct LiveRoom: View {
             receipt = nil
         }
         if let move = pending, !move.stillOpen(in: value) {
-            if move.choice != nil, value.code == move.code, value.gameNumber == move.game, value.index == move.index,
+            if move.isAnswer, value.code == move.code, value.gameNumber == move.game, value.index == move.index,
                let correct = value.yourAnswerCorrect, !captured && !presenting {
                 personalFeedback.notificationOccurred(correct ? .success : .error)
             }
@@ -936,6 +995,9 @@ struct LiveRoom: View {
         if let target = cancelTarget, value.code != target.code || value.gameNumber != target.gameNumber ||
             value.phase == .lobby || value.phase == .finished { cancelTarget = nil }
         if let target = removal, !target.isValid(in: value) { removal = nil }
+        if value.code != room?.code || value.gameNumber != room?.gameNumber || value.index != room?.index || value.phase != .question {
+            draftPin = nil
+        }
         room = value
         if hosting { channel.publish(value, qr: qr, clock: clock, origin: game.api.origin) }
         failed = false
@@ -1218,7 +1280,15 @@ struct LiveRoom: View {
     }
 
     private func answer(_ room: Room, choice: Int) {
-        let move = RoomMove(code: room.code, game: room.gameNumber, index: room.index, choice: choice)
+        submit(RoomMove(code: room.code, game: room.gameNumber, index: room.index, choice: choice))
+    }
+
+    private func lockPin(_ room: Room) {
+        guard let draftPin else { return }
+        submit(RoomMove(code: room.code, game: room.gameNumber, index: room.index, pin: draftPin))
+    }
+
+    private func submit(_ move: RoomMove) {
         guard pending == nil, let current = self.room, move.stillOpen(in: current), clock?.isOpen() == true else { return }
         pending = move
         updateDelivery()
@@ -1229,7 +1299,7 @@ struct LiveRoom: View {
     private func retry() {
         guard needsRetry, let pick, clock?.isOpen() == true else { return }
         needsRetry = false
-        pending = RoomMove(code: pick.code, game: pick.game, index: pick.index, choice: pick.choice)
+        pending = RoomMove(code: pick.code, game: pick.game, index: pick.index, choice: pick.choice, pin: pick.pin)
         updateDelivery()
     }
 
@@ -1256,7 +1326,7 @@ struct LiveRoom: View {
     private func awaiting(_ move: RoomMove) -> Bool {
         guard !Task.isCancelled, deliverable == move, let room, move.stillOpen(in: room) else { return false }
         if recovery.route(for: move) == .expired { pending = nil; return false }
-        return move.choice == nil || clock?.isOpen() == true
+        return !move.isAnswer || clock?.isOpen() == true
     }
 
     private func send(_ move: RoomMove) async {
@@ -1309,7 +1379,7 @@ struct LiveRoom: View {
             }
         }
         guard awaiting(move) else { return }
-        if move.choice != nil { needsRetry = true }
+        if move.isAnswer { needsRetry = true }
         else { pending = nil }
     }
 }

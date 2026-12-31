@@ -20,7 +20,13 @@ struct ExternalBoard: View {
                 case .lobby: lobby(scale)
                 case .question, .reveal:
                     if let question = room.question, let clock {
-                        ExternalQuestion(room: room, question: question, clock: clock, reconnecting: reconnecting)
+                        if let map = room.map {
+                            ExternalMapQuestion(room: room, question: question, map: map, clock: clock,
+                                                reconnecting: reconnecting)
+                                .id("\(room.gameNumber)-\(room.index)")
+                        } else {
+                            ExternalQuestion(room: room, question: question, clock: clock, reconnecting: reconnecting)
+                        }
                     } else { ReconnectingLabel() }
                 case .finished: podium
                 }
@@ -76,7 +82,12 @@ struct ExternalBoard: View {
                                 Text(voting.summary(in: room.boardLanguage)).font(.heading(26)).foregroundStyle(Color.accentPlum)
                                     .lineLimit(2).minimumScaleFactor(0.64)
                             }
-                            Text("\(room.questionCount(in: room.boardLanguage)) · \(voting.voters) har röstat").font(.gameLabel(24))
+                            HStack(spacing: 10) {
+                                Text("\(room.questionCount(in: room.boardLanguage)) · \(voting.voters) har röstat")
+                                if room.maps == true {
+                                    Label("Kartfrågor", systemImage: "map.fill").foregroundStyle(Color.accentPlum)
+                                }
+                            }.font(.gameLabel(24)).lineLimit(1).minimumScaleFactor(0.7)
                         }
                         .multilineTextAlignment(.center)
                         .padding(.horizontal, 12).frame(width: 528, height: 116).panel(.mist)
@@ -144,6 +155,84 @@ struct ExternalBoard: View {
                 }
             }
             RoomAwards(room: room, scale: 1.65, wide: true, language: room.boardLanguage)
+        }
+    }
+}
+
+/// Render only the public geometry on the remote display. Names are native
+/// and numbered in the same order as the server's nearest-first ranking.
+private struct ExternalMapQuestion: View {
+    let room: Room
+    let question: Question
+    let map: RoomMap
+    let clock: RoomQuestionClock
+    let reconnecting: Bool
+    @State private var opened = false
+
+    var body: some View {
+        let revealed = room.phase == .reveal
+        let started = revealed || opened || ContinuousClock.now >= clock.start
+        let title = TopicHeading(question, content: CGSize(width: 530, height: 420), compact: true,
+                                 size: 1.5, language: room.boardLanguage)
+        TopicTimeline(start: clock.start, started: started) { motion in
+            HStack(spacing: 24) {
+                QuizMap(drawing: .init(map: map, revealed: revealed, shared: true, interactive: false),
+                        language: room.boardLanguage)
+                    .frame(width: 554, height: 648).opacity(motion.question)
+                VStack(alignment: .leading, spacing: 12) {
+                    HStack {
+                        QuestionCounter(index: room.index, total: room.total, scale: 1.55, room: true)
+                        Spacer()
+                        if reconnecting { ReconnectingLabel() }
+                        RoomTime(room: room, clock: clock, size: 66)
+                    }
+                    VStack(alignment: .leading, spacing: 8) {
+                        title.view(motion)
+                        Text(question.question).font(.questionText(35)).lineLimit(3).minimumScaleFactor(0.66)
+                            .topicEntrance(motion.question)
+                        Text("1 poäng inom \(map.radiusKm) km").font(.gameLabel(23)).foregroundStyle(Color.muted)
+                            .opacity(motion.question)
+                    }
+                    .padding(22).frame(maxWidth: .infinity, alignment: .leading).questionPanel(motion, radius: 32)
+                    if revealed {
+                        result
+                    } else {
+                        Label("\(room.answered) av \(room.players.count) har svarat", systemImage: "person.2.fill")
+                            .font(.questionText(29)).foregroundStyle(Color.accentPlum)
+                            .padding(22).panel().pop(on: room.answered).opacity(motion.question)
+                        NamePages(names: room.players.map(\.name), width: 574, style: .roster)
+                            .opacity(motion.question)
+                    }
+                }.frame(width: 574)
+            }
+        }
+        .task {
+            try? await Task.sleep(until: clock.start, clock: .continuous)
+            if !Task.isCancelled { opened = true }
+        }
+    }
+
+    @ViewBuilder private var result: some View {
+        if let target = map.target {
+            Label(target.name, systemImage: "mappin.circle.fill")
+                .font(.heading(32)).lineLimit(1).minimumScaleFactor(0.65)
+        }
+        if let fact = room.details?.explanation {
+            Text(verbatim: fact).font(.gameText(23)).lineLimit(3).minimumScaleFactor(0.73)
+        }
+        let guesses = room.revealedGuesses
+        if guesses.isEmpty {
+            Text("Inget svar").font(.gameLabel(25))
+        } else {
+            Text("Närmast först").font(.gameLabel(21)).foregroundStyle(Color.accentPlum)
+            TVPages(count: (guesses.count + 2) / 3, interval: .milliseconds(3500)) { page in
+                VStack(spacing: 8) {
+                    ForEach(guesses.indices.dropFirst(3 * page).prefix(3), id: \.self) { i in
+                        MapGuessRow(index: i, guess: guesses[i], tv: true, language: room.boardLanguage)
+                    }
+                }
+            }
+            .frame(height: CGFloat(min(3, guesses.count) * 63 - 8), alignment: .top)
         }
     }
 }

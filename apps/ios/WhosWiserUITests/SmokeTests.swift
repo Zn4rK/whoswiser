@@ -114,6 +114,76 @@ final class SmokeTests: XCTestCase {
     }
 
     @MainActor
+    func testMapQuestion() {
+        continueAfterFailure = false
+        XCUIDevice.shared.orientation = .portrait
+        let app = XCUIApplication()
+        app.launchArguments = ["--local-smoke-test", "-AppleLanguages", "(sv)", "-questionLanguage", "sv"]
+        app.launch()
+        func button(_ id: String) -> XCUIElement {
+            let element = app.buttons[id].firstMatch
+            XCTAssertTrue(element.waitForExistence(timeout: 10), id)
+            return element
+        }
+        func capture(_ name: String) {
+            let image = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
+            image.name = name
+            image.lifetime = .keepAlways
+            add(image)
+        }
+        button("play-guest").tap()
+        let name = app.textFields["nickname"]
+        XCTAssertTrue(name.waitForExistence(timeout: 5))
+        name.tap()
+        name.typeText("Mira\n")
+        button("host").tap()
+        button("room-host").tap()
+        let maps = app.switches["room-maps"].firstMatch
+        XCTAssertTrue(maps.waitForExistence(timeout: 6))
+        maps.coordinate(withNormalizedOffset: CGVector(dx: 0.92, dy: 0.5)).tap()
+        let enabled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "value == '1'"), object: maps)
+        wait(for: [enabled], timeout: 5)
+        button("room-vote").tap()
+        button("vote-custom").tap()
+        let count = app.textFields["vote-number"].firstMatch
+        XCTAssertTrue(count.waitForExistence(timeout: 4))
+        count.tap()
+        count.typeText("1")
+        button("vote-save").tap()
+        let tally = app.staticTexts["room-voting-result"]
+        let saved = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label BEGINSWITH '1 fråga'"), object: tally)
+        wait(for: [saved], timeout: 6)
+        button("room-next").tap()
+        let lock = button("map-lock")
+        XCTAssertFalse(lock.isEnabled)
+        let map = app.webViews.firstMatch
+        XCTAssertTrue(map.waitForExistence(timeout: 6))
+        for _ in 0..<4 where !lock.isEnabled {
+            map.coordinate(withNormalizedOffset: CGVector(dx: 0.53, dy: 0.55)).tap()
+        }
+        XCTAssertTrue(lock.isEnabled)
+        map.coordinate(withNormalizedOffset: CGVector(dx: 0.49, dy: 0.64)).tap()
+        capture("Kartfråga")
+        lock.tap()
+        XCTAssertTrue(app.descendants(matching: .any)["map-target"].firstMatch.waitForExistence(timeout: 7))
+        XCTAssertTrue(app.descendants(matching: .any)["map-guess-0"].firstMatch.waitForExistence(timeout: 3))
+        XCTAssertTrue(app.staticTexts["room-verdict"].exists)
+        capture("Kartfacit")
+        if app.buttons["present-room"].exists {
+            button("present-room").tap()
+            defer { XCUIDevice.shared.orientation = .portrait }
+            XCUIDevice.shared.orientation = .landscapeLeft
+            XCTAssertTrue(app.webViews.firstMatch.links["OpenFreeMap"].firstMatch.waitForExistence(timeout: 7))
+            XCTAssertFalse(app.staticTexts["room-verdict"].exists)
+            capture("Kartfacit i helskärm")
+            button("room-review").tap()
+            XCTAssertTrue(app.descendants(matching: .any)["map-guess-0"].firstMatch.waitForExistence(timeout: 4))
+            button("close-presentation").tap()
+        }
+        button("room-next").tap()
+        _ = button("room-rematch")
+    }
+
     func testGuestHostCanPlayAllYearQuestions() {
         continueAfterFailure = false
         let app = XCUIApplication()

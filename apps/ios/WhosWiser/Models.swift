@@ -349,6 +349,67 @@ enum YearQuiz {
     static let presets = [5, 10, 20, 30, 40, available.upperBound]
 }
 
+/// Map coordinates are normalised by the shared renderer. Only the server scores them.
+struct RoomMap: Decodable {
+    struct Pin: Codable, Equatable {
+        let x, y: Double
+    }
+
+    struct Target: Decodable {
+        let x, y: Double
+        let name: String
+    }
+    struct Guess: Decodable {
+        let x, y: Double
+        let name: String
+        let km: Double
+        let correct: Bool
+        func distance(in language: AppLanguage) -> String {
+            km.formatted(.number.locale(language.locale).precision(.fractionLength(0...1))) + " km"
+        }
+    }
+    let region: String
+    let radiusKm: Int
+    let pin: Pin?
+    let target: Target?
+    let guesses: [Guess]?
+
+    func publicView(revealed: Bool) -> Self {
+        Self(region: region, radiusKm: radiusKm, pin: nil, target: revealed ? target : nil, guesses: revealed ? guesses : nil)
+    }
+
+    /// Whitelist only the geometry needed to draw this view. The isolated web
+    /// map never gets the room, names, credentials or answer explanations.
+    struct Drawing: Encodable, Equatable {
+        struct Marker: Encodable, Equatable {
+            let x, y: Double
+            let correct: Bool
+        }
+        let region: String
+        let interactive: Bool
+        let pin: Pin?
+        let target: Pin?
+        let guesses: [Marker]?
+
+        init(map: RoomMap, revealed: Bool, shared: Bool, interactive: Bool, draft: Pin? = nil) {
+            region = map.region
+            self.interactive = interactive && !shared && !revealed && map.pin == nil
+            // A private reveal keeps only the submitted pin, so the map can
+            // highlight the player's rank. A timed-out draft is never shown.
+            pin = shared ? nil : (map.pin ?? (revealed ? nil : draft))
+            target = revealed ? map.target.map { Pin(x: $0.x, y: $0.y) } : nil
+            guesses = revealed ? map.guesses?.map { Marker(x: $0.x, y: $0.y, correct: $0.correct) } : nil
+        }
+
+        func readPin(_ message: String) -> Pin? {
+            guard interactive, message.utf8.count <= 256,
+                  let point = try? JSONDecoder().decode(Pin.self, from: Data(message.utf8)),
+                  (0...1).contains(point.x), (0...1).contains(point.y) else { return nil }
+            return point
+        }
+    }
+}
+
 struct Room: Decodable {
     struct QuizInfo: Decodable {
         let kind, title: String
@@ -424,6 +485,9 @@ struct Room: Decodable {
     var awards: [Award]? = nil
     var language: String? = nil
     var quiz: QuizInfo? = nil
+    var maps: Bool? = nil
+    var mapAvailable: Bool? = nil
+    var map: RoomMap? = nil
     var boardLanguage: AppLanguage { language.flatMap(AppLanguage.init(rawValue:)) ?? .current }
 
     var selectedYearCount: Int? {
@@ -457,7 +521,8 @@ struct Room: Decodable {
                     you: nil, choice: nil, yourAnswerCorrect: nil, yourElapsedMs: nil, details: revealed ? details : nil,
                     voting: phase == .lobby && quiz == nil ? ballot : nil, serverNow: serverNow,
                     awards: phase == .finished ? awards : nil, language: language,
-                    quiz: quiz.map { QuizInfo(kind: $0.kind, title: $0.title, id: nil) })
+                    quiz: quiz.map { QuizInfo(kind: $0.kind, title: $0.title, id: nil) },
+                    maps: maps, map: hasQuestion ? map?.publicView(revealed: revealed) : nil)
     }
 
     /// Scores arrive in descending order. Equal scores share a place on both displays.
@@ -483,14 +548,35 @@ struct Room: Decodable {
         if pending { return phase == .lobby ? String(localized: "Startar …") : String(localized: "Hämtar …") }
         return phase == .lobby ? String(localized: "Starta quizet") : index + 1 == total ? String(localized: "Visa resultat") : String(localized: "Nästa fråga")
     }
-    var numberCorrect: Int { players.filter { $0.choice != nil && $0.choice == correctChoice }.count }
+    var revealedGuesses: [RoomMap.Guess] {
+        phase == .reveal ? map?.guesses ?? [] : []
+    }
+    var numberCorrect: Int {
+        if map != nil { return revealedGuesses.filter(\.correct).count }
+        return players.filter { $0.choice != nil && $0.choice == correctChoice }.count
+    }
+    func mark(for guest: Guest) -> Mark? {
+        if map != nil {
+            guard let guess = revealedGuesses.first(where: { $0.name == guest.name }) else { return nil }
+            return guess.correct ? .right : .wrong
+        }
+        return guest.choice.map { $0 == correctChoice ? .right : .wrong }
+    }
     func names(for choice: Int?) -> [String] {
         // A missing choice is only a timeout once everyone's answers are public.
         guard phase == .reveal else { return [] }
+        if map != nil {
+            guard choice == nil else { return [] }
+            let answered = Set(revealedGuesses.map(\.name))
+            return players.map(\.name).filter { !answered.contains($0) }
+        }
         return players.compactMap { $0.choice == choice ? $0.name : nil }
     }
 
     func answerText(for guest: Guest) -> String {
+        if map != nil, let guess = revealedGuesses.first(where: { $0.name == guest.name }) {
+            return guess.distance(in: .current)
+        }
         guard let choice = guest.choice, let question, question.options.indices.contains(choice) else {
             return String(localized: "Inget svar")
         }

@@ -66,11 +66,22 @@ struct SofaScreen: View {
                     switch room.phase {
                     case .lobby: welcome(content.size)
                     case .question, .reveal:
-                        if let q = room.question, let clock { board(q, clock, size: content.size, scale: scale) }
+                        if let q = room.question, let clock {
+                            if let map = room.map {
+                                if showAnswers { review(scale) }
+                                else {
+                                    RoomMapPlay(room: room, question: q, map: map, clock: clock,
+                                                started: started, expired: expired, shared: true, mirrored: true,
+                                                pending: sending, retrying: needsRetry,
+                                                draft: .constant(nil), lock: close, retry: retry)
+                                        .id("\(room.gameNumber)-\(room.index)")
+                                }
+                            } else { board(q, clock, size: content.size, scale: scale) }
+                        }
                     case .finished: podium(scale, size: content.size)
                     }
                 }
-                footer(scale)
+                if room.map == nil || room.phase != .question { footer(scale) }
             }
             .padding(.horizontal, Space.page * scale)
             .padding(.vertical, (compact ? 4 : 8) * scale)
@@ -140,6 +151,9 @@ struct SofaScreen: View {
                     Text("\(room.questionCount) • \(voting.summary)")
                         .font(.gameText(min(25, span * 0.065)))
                         .lineLimit(2).minimumScaleFactor(0.75)
+                    if room.maps == true {
+                        Label("Kartfrågor", systemImage: "map.fill").font(.gameLabel(min(23, span * 0.06)))
+                    }
                 }
             }
             .multilineTextAlignment(.center).frame(maxWidth: .infinity)
@@ -324,15 +338,27 @@ struct SofaScreen: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 10) {
                 RoomFact(room: room)
-                ForEach(room.players.indices, id: \.self) { i in
-                    let guest = room.players[i]
-                    HStack(spacing: 10) {
-                        MarkView(value: guest.choice == nil ? nil : guest.choice == room.correctChoice ? .right : .wrong)
-                        VoterPill(name: guest.name).fixedSize(horizontal: false, vertical: true)
-                        Text(room.answerText(for: guest)).font(.gameText(16 * scale))
-                        Spacer()
-                        Text(String(localized: "\(guest.score) p")).font(.gameLabel(17 * scale)).fixedSize()
-                    }.foregroundStyle(Color.ink).padding(10).panel(.white, radius: 15)
+                if room.map != nil {
+                    let guesses = room.revealedGuesses
+                    ForEach(guesses.indices, id: \.self) { i in
+                        MapGuessRow(index: i, guess: guesses[i])
+                    }
+                    let missed = room.names(for: nil)
+                    if !missed.isEmpty {
+                        Label("Inget svar", systemImage: "timer").font(.gameCaption).foregroundStyle(Color.muted)
+                        VoterNames(names: missed, mirrored: true)
+                    }
+                } else {
+                    ForEach(room.players.indices, id: \.self) { i in
+                        let guest = room.players[i]
+                        HStack(spacing: 10) {
+                            MarkView(value: room.mark(for: guest))
+                            VoterPill(name: guest.name).fixedSize(horizontal: false, vertical: true)
+                            Text(room.answerText(for: guest)).font(.gameText(16 * scale))
+                            Spacer()
+                            Text(String(localized: "\(guest.score) p")).font(.gameLabel(17 * scale)).fixedSize()
+                        }.foregroundStyle(Color.ink).padding(10).panel(.white, radius: 15)
+                    }
                 }
             }.padding(.bottom, 6)
         }

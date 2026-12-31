@@ -70,11 +70,11 @@ struct RoomGuest: Equatable {
         switch action {
         case .join(let name):
             path += "/join"
-            fields = ["name": name]
+            fields = ["name": name, "mapSupport": true]
         case .snapshot: break
         case .answer(let move):
-            guard move.code == code, move.choice != nil else { throw Failure("wrong_question") }
-            path += "/answer"
+            guard move.code == code, move.isAnswer else { throw Failure("wrong_question") }
+            path += "/\(move.action)"
             fields = move.fields
         case .vote(let game, let categories, let count):
             path += "/vote"

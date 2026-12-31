@@ -142,6 +142,14 @@ Som värd öppnar du **Välj quiz** i lobbyn. Välj ett sparat quiz, skapa ett n
 
 Rummet använder en kopia av det valda quizet. Om du redigerar det utanför lobbyn behöver du välja det på nytt för att få med ändringarna. Vill ni rösta igen före start trycker du på quizets namn i lobbyn och väljer **Röstning**. Spelarna behåller sina tidigare röster.
 
+## Kartfrågor
+
+I lobbyn med **Röstning** kan värden slå på **Kartfrågor**. Då ersätts ungefär var femte fråga av en kartfråga, minst en och högst fem per spel. Alla i rummet behöver en version som stöder kartor. För **Året 2026** och egna quiz används alltid de ordinarie frågorna.
+
+Tryck på kartan för att placera nålen. Zooma, dra kartan och tryck igen för att flytta nålen. Du har 30 sekunder på dig att trycka på **Lås svar**. En gissning inom 75 km i Sverige eller 250 km på världskartan ger en poäng. När frågan stängs ser ni rätt plats och numrerade gissningar med avstånd, närmast först.
+
+Appen hämtar kartan från **/map** i en separat WebKit-vy utan beständiga kakor. Kartan får bara områdeskod, koordinater, träffmarkeringar och besked om spelaren får sätta en nål. Namn, rumskod och biljetter stannar i appen. AirPlay visar aldrig värdens privata nål. Kör `SmokeTests/testMapQuestion` mot den lokala Worker-servern med webbbygget för att prova hela flödet.
+
 ## Spela i någon annans rum
 
 Välj **Soffquiz → Gå med i rum**. Kontrollera koden och ditt namn innan du trycker på **Gå med**. Du får använda ett eget namn på 1–16 tecken för just det här rummet. Om någon redan har samma namn kan du ändra det direkt. Ditt profilnamn förblir detsamma.

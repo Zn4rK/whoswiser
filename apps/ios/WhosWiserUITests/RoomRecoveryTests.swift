@@ -68,15 +68,24 @@ final class RoomRecoveryTests: XCTestCase {
         XCTAssertTrue(pick.stillOpen(code: "ABC123", game: 3, index: 1, canAnswer: true, canAdvance: false))
         XCTAssertFalse(pick.stillOpen(code: "ABC123", game: 3, index: 1, canAnswer: false, canAdvance: false))
         XCTAssertFalse(pick.stillOpen(code: "ABC123", game: 3, index: 2, canAnswer: true, canAdvance: false))
-        XCTAssertEqual(pick.fields, ["game": 3, "index": 1, "choice": 2])
+        XCTAssertEqual(pick.fields as? [String: Int], ["game": 3, "index": 1, "choice": 2])
         let next = RoomMove(code: pick.code, game: 3, index: 1)
-        XCTAssertEqual(next.fields, ["game": 3, "index": 1])
+        XCTAssertEqual(next.fields as? [String: Int], ["game": 3, "index": 1])
         for move in [pick, next] {
             let body = try JSONSerialization.jsonObject(with: Data(move.message().utf8))
             var socket = try XCTUnwrap(body as? [String: Any])
             XCTAssertEqual(socket.removeValue(forKey: "type") as? String, move.choice == nil ? "next" : "answer")
-            XCTAssertEqual(socket as? [String: Int], move.fields)
+            XCTAssertEqual(socket as NSDictionary, move.fields as NSDictionary)
         }
+    }
+
+    func testPinRetriesAsAnAnswerAndNeverAdvances() throws {
+        let move = RoomMove(code: "ABC123", game: 3, index: 1, pin: .init(x: 0.125, y: 0.75))
+        XCTAssertTrue(move.stillOpen(code: "ABC123", game: 3, index: 1, canAnswer: true, canAdvance: false))
+        XCTAssertFalse(move.stillOpen(code: "ABC123", game: 3, index: 1, canAnswer: false, canAdvance: true))
+        XCTAssertFalse(move.stillOpen(code: "ABC123", game: 3, index: 2, canAnswer: true, canAdvance: false))
+        let body = try JSONSerialization.jsonObject(with: Data(move.message().utf8))
+        XCTAssertEqual(body as? NSDictionary, ["type": "pin", "game": 3, "index": 1, "x": 0.125, "y": 0.75])
     }
 
     func testReconnectBackoffIsBounded() {
@@ -172,6 +181,49 @@ final class RoomDisplayTests: XCTestCase {
              voting: .init(categories: ["Musik", "Djur"], counts: [5, 10],
                            leaders: [.init(category: "Musik", votes: 2)], voters: 3, maxCount: 30,
                            mine: .init(categories: ["Djur"], count: 7)), serverNow: 3000)
+    }
+
+    func testAirPlayAndMapRendererNeverReceivePrivateCoordinatesOrNames() throws {
+        let map = RoomMap(region: "world", radiusKm: 250, pin: .init(x: 0.41, y: 0.6),
+                          target: .init(x: 0.42, y: 0.6, name: "Lisbon"),
+                          guesses: [.init(x: 0.41, y: 0.6, name: "Alex", km: 121.5, correct: true)])
+        var room = host(.question)
+        room.map = map
+        let live = try XCTUnwrap(room.publicDisplay.map)
+        XCTAssertNil(live.pin)
+        XCTAssertNil(live.target)
+        XCTAssertNil(live.guesses)
+        XCTAssertEqual(room.numberCorrect, 0)
+        let mirror = RoomMap.Drawing(map: map, revealed: false, shared: true, interactive: true, draft: map.pin)
+        XCTAssertNil(mirror.pin)
+        XCTAssertNil(mirror.target)
+        XCTAssertFalse(mirror.interactive)
+        room = host(.reveal)
+        room.map = map
+        let result = try XCTUnwrap(room.publicDisplay.map)
+        XCTAssertNil(result.pin)
+        XCTAssertEqual(result.guesses?.first?.name, "Alex")
+        XCTAssertEqual(result.target?.name, "Lisbon")
+        XCTAssertEqual(room.numberCorrect, 1)
+        XCTAssertEqual(room.names(for: nil), ["Mira"])
+        let geometry = RoomMap.Drawing(map: map, revealed: true, shared: true, interactive: true)
+        let json = String(decoding: try JSONEncoder().encode(geometry), as: UTF8.self)
+        XCTAssertFalse(json.contains("Alex"))
+        XCTAssertFalse(json.contains("Lisbon"))
+        XCTAssertFalse(json.contains("121.5"))
+        XCTAssertEqual(geometry.target?.x, 0.42)
+        XCTAssertEqual(geometry.guesses?.first?.x, 0.41)
+    }
+
+    func testAcceptsOnlyValidTapsOnAnInteractiveMap() {
+        let map = RoomMap(region: "se", radiusKm: 75, pin: nil, target: nil, guesses: nil)
+        let drawing = RoomMap.Drawing(map: map, revealed: false, shared: false, interactive: true)
+        XCTAssertEqual(drawing.readPin(#"{"x":0.5,"y":1}"#), .init(x: 0.5, y: 1))
+        for invalid in [#"{"x":-0.1,"y":0.5}"#, #"{"x":0,"y":1.1}"#, #"{"x":0}"#, "null"] {
+            XCTAssertNil(drawing.readPin(invalid))
+        }
+        let closed = RoomMap.Drawing(map: map, revealed: true, shared: false, interactive: true)
+        XCTAssertNil(closed.readPin(#"{"x":0.5,"y":1}"#))
     }
 
     func testAirPlayUsesTheRoomLanguageAndKeepsNamesAndIds() throws {
@@ -365,7 +417,9 @@ final class RoomGuestTests: XCTestCase {
         XCTAssertEqual(get.httpMethod, "GET")
         let answer = RoomMove(code: guest.code, game: 3, index: 4, choice: 2)
         let commands: [(RoomGuest.Action, String, [String: Any])] = [
-            (.join("Nora"), "join", ["name": "Nora"]),
+            (.join("Nora"), "join", ["name": "Nora", "mapSupport": true]),
+            (.answer(RoomMove(code: guest.code, game: 3, index: 4, pin: .init(x: 0.25, y: 0.5))),
+             "pin", ["game": 3, "index": 4, "x": 0.25, "y": 0.5]),
             (.vote(game: 3, categories: ["Musik"], count: nil), "vote",
              ["game": 3, "categories": ["Musik"], "count": NSNull()]),
             (.answer(answer), "answer", answer.fields),
