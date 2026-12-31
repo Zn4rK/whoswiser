@@ -71,6 +71,14 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
             questions as written, even if they choose a different language.</p>
         </details>
         <details>
+          <summary>How do we play with maps?</summary>
+          <p>Enable <strong>Map questions</strong> in the voting lobby. A ten-question game includes two maps.
+            If the switch is unavailable, someone may need to update the app or join on the web.</p>
+          <p>Zoom in, tap the location and lock your guess within 30 seconds. Tap again to move the pin before
+            locking. Score a point within 75 km on the map of Sweden or 250 km on the world map.
+            Once everyone answers or time runs out, you’ll see all pins and distances.</p>
+        </details>
+        <details>
           <summary>My TV isn’t on the list</summary>
           <p>Connect your phone and TV to the same Wi-Fi network. Select Google Cast in the app,
             or open Control Centre on iPhone and choose <strong>Screen Mirroring</strong> for AirPlay.
@@ -143,6 +151,8 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
           choose in the room, your vote, answers, response times and score. Anyone with the room code can
           see names, vote totals and results. Once a question closes, everyone can see who picked each answer.
           We may show the fastest player’s name and response time at the end. Consider using a nickname.</p>
+        <p>To avoid repeats, we keep the IDs of questions and map locations shown in the host’s profile
+          across rooms. Deleting the profile removes this history. It excludes custom quizzes.</p>
         <p><strong>Your own quizzes.</strong> We keep your quizzes in your account until you delete them or the account.
           Choosing a quiz copies it into the room. Anyone with the code can see its title, then the questions, answers
           and explanations as you play. Leave out private information. If you edit or delete a saved quiz, an existing
@@ -173,6 +183,9 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
         <p>We use Cloudflare to deliver the website, run the game and store game data. When you connect,
           technical data such as your IP address is processed to route traffic to the right device.
           The game uses encrypted connections to the server.</p>
+        <p>Map questions load map data from <a href="https://openfreemap.org/">OpenFreeMap</a>.
+          The service receives your IP address and the areas you view. We don’t send names or answers to it.
+          A pin represents your guess. The game doesn’t use your device location.</p>
         <p>Apple or Google handles your chosen sign-in method. When you show the game on TV using Google Cast
           or AirPlay, you also use that service. We don’t use advertising tools in the game.</p>
         <p>Google Cast in the iOS app may collect device IDs, diagnostics and information about how you

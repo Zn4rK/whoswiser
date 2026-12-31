@@ -4,7 +4,7 @@ import { connectRoom } from "../src/room/connection";
 
 const code = "ABC234";
 const ticket = "a".repeat(64);
-const identify = JSON.stringify({ type: "guest", ticket });
+const identify = JSON.stringify({ type: "guest", ticket, mapSupport: true });
 const answer = { type: "answer", game: 1, index: 0, choice: 2 } as const;
 const lobby: RoomView = {
   code, game: 1, index: -1, serverNow: 1, phase: "lobby", players: [], total: 3, answered: 0,

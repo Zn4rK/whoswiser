@@ -11,6 +11,7 @@ import { MyVote, QuizSummary } from "./ballot";
 import { GuestControls } from "./controls";
 import { listenForRoom } from "./cast";
 import { Board, Entry, Intro, LanguageChoice, Lobby, OpenRoomInApp, Stage } from "./views";
+import { MapNotice } from "./map-round";
 import { priorRun } from "./feedback";
 import { DisplayVisible } from "../ui/owl";
 import { TopicModels } from "../ui/topic-art";
@@ -62,6 +63,7 @@ function Welcome({ room, cancelled }: { room: RoomView; cancelled: boolean }) {
   return <Intro lobby code={room.code}>
     <h2>{t("Välkommen", "Welcome")}, {room.you}!</h2>
     <p>{cancelled ? t("Värden avbröt quizet. Du är kvar i rummet.", "The host stopped the quiz. You’re still in the room.") : t("Första frågan dyker upp här när värden startar.", "The first question will appear here when the host starts the quiz.")}</p>
+    {room.maps && <MapNotice/>}
     {room.quiz ? <QuizSummary quiz={room.quiz} total={room.total} /> : mine ? <MyVote vote={mine} /> : room.voting &&
       <p className="sofa-hint">{t("Rösta på ämnen och antal frågor medan du väntar.", "Vote for categories and the number of questions while you wait.")}</p>}
   </Intro>;
@@ -260,7 +262,8 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   } else if (guest && !room.you && room.phase === "lobby") {
     content = <Intro code={code}>
       {room.quiz && <QuizSummary quiz={room.quiz} total={room.total}/>}
-      <Entry pending={pending?.type === "join"} label={t("Vad heter du?", "What’s your name?")} submit={t("Hoppa in", "Join quiz")} send={name => connection.current?.send({ type: "join", name, ...(language && { language }) })}>
+      {room.maps && <MapNotice/>}
+      <Entry pending={pending?.type === "join"} label={t("Vad heter du?", "What’s your name?")} submit={t("Hoppa in", "Join quiz")} send={name => connection.current?.send({ type: "join", name, mapSupport: true, ...(language && { language }) })}>
         <LanguageChoice value={language} onChange={choose} disabled={pending?.type === "join"} />
         {room.quiz?.kind === "custom" && <p className="sofa-hint">{t("Värdens egna frågor visas på originalspråket.", "The host’s questions stay in their original language.")}</p>}
       </Entry>
@@ -275,6 +278,8 @@ export function Room({ root, mode, code: initial }: RoomProps) {
   else if (room.phase === "lobby") content = guest ? <Welcome room={room} cancelled={session.cancelled} /> : <Lobby room={room} />;
   else content = <Stage key={room.code + "-" + room.game + "-" + room.index} room={room} tv={tv}
     deadline={session.deadline} run={session.run} onTick={sounds?.tick ?? noTick}
+    pendingPin={pending?.type === "pin"}
+    onPin={({ x, y }) => connection.current?.send({ type: "pin", game: room.game, index: room.index, x, y })}
     pendingAnswer={pending?.type === "answer" ? pending.choice : null}
     answer={choice => connection.current?.send({ type: "answer", game: room.game, index: room.index, choice })} />;
 

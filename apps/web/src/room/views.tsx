@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
-import { LANGUAGES, RoomCodeSchema, SITE_ORIGIN, type RoomView } from "@whoswiser/shared";
+import { LANGUAGES, RoomCodeSchema, SITE_ORIGIN, type MapPoint, type RoomView } from "@whoswiser/shared";
 import { useLocale, type Localize } from "../locale";
 import type { Preference } from "./language";
 import { invitationQR } from "./qr";
@@ -10,6 +10,7 @@ import { arrowOutIcon, checkIcon, crossIcon, lockIcon, stopwatchIcon, svg } from
 import { subjectIcon } from "../ui/subjects";
 import { SubjectModel } from "../ui/topic-art";
 import { QuizSummary, VoteSummary } from "./ballot";
+import { MapNotice, MapRound } from "./map-round";
 import { playTopicIntro, questionPhase, remainingTime } from "./topic-motion";
 import { playerVerdict, playPoint } from "./feedback";
 import couch from "../../../../brand/play-sofa.webp";
@@ -138,6 +139,7 @@ export function Lobby({ room }: { room: RoomView }) {
       <div className="sofa-roster">
         <p><Piece src={couch} clip="sofa" delay={2000}/>{players.length ? players.length + t(" i soffan", " on the couch") : t("Vem tar första platsen?", "Who’s joining first?")}</p>
         <Players room={room} tv/>
+        {room.maps && <MapNotice/>}
         {room.quiz && <QuizSummary quiz={room.quiz} total={room.total}/>}
         {voting && <VoteSummary voting={voting} total={room.total} />}
       </div>
@@ -374,9 +376,9 @@ function TopicHeading({ category, topic, opens }: { category: string; topic: str
   </div>;
 }
 
-export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run = 0 }: {
+export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, onPin, pendingPin = false, run = 0 }: {
   room: RoomView; tv: boolean; deadline: number; answer: (i: number) => void; onTick: (n: number) => void;
-  pendingAnswer: number | null; run?: number;
+  pendingAnswer: number | null; onPin?: (pin: MapPoint) => void; pendingPin?: boolean; run?: number;
 }) {
   const { t, language } = useLocale();
   const q = room.question!;
@@ -391,13 +393,13 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
   const choice = personal ? room.choice : null;
   const showDetails = revealed || choice !== null;
   const sending = personal && !revealed && choice === null && pendingAnswer !== null;
-  const locked = revealed || phase !== "open" || choice !== null || sending;
+  const locked = revealed || phase !== "open" || choice !== null || sending || pendingPin || !!room.map?.pin;
   const verdict = personal ? playerVerdict(room) : null;
   // Open snapshots exclude this question's point. The reveal already includes it.
   const me = personal && room.players.find(p => p.name === room.you);
   const score = (me ? me.score : 0) + Number(!revealed && verdict);
   const streak = verdict && run >= 2 ? run + 1 : 0;
-  const classes = ["sofa-stage", revealed && "show-picks", choice !== null && "just-picked"];
+  const classes = ["sofa-stage", room.map && "sofa-map-stage", revealed && "show-picks", choice !== null && "just-picked"];
   const status = !personal ? room.answered + t(" av ", " of ") + room.players.length + t(" har svarat", " answered")
     : sending ? t("Svar valt", "Answer selected") : statusText(t, room, verdict, phase === "expired");
 
@@ -455,9 +457,17 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
       </header>
       <TopicHeading category={q.category} topic={q.topic} opens={start} />
       <h1 aria-hidden={intro}>{q.question}</h1>
-      {personal && showDetails && <AnswerNote room={room}/>}
+      {room.map && <p className="sofa-map-rule" aria-hidden={intro}>
+        {t("1 poäng inom ", "1 point within ")}{room.map.radiusKm} km
+      </p>}
+      {!room.map && personal && showDetails && <AnswerNote room={room}/>}
     </div>
-    <div className="sofa-options" aria-hidden={intro}>
+    {room.map ? <MapRound room={room} map={room.map} tv={tv} intro={intro} pending={pendingPin}
+      expired={phase === "expired"} canGuess={personal && !locked} onLock={pin => {
+        if (!locked && questionPhase(performance.now(), deadline, q.timeLimitMs) === "open") onPin?.(pin);
+      }}>
+      {tv && <Players room={room} tv/>}
+    </MapRound> : <div className="sofa-options" aria-hidden={intro}>
       {q.options.map((option, i) => {
         const picked = i === choice;
         const state = (revealed && i === room.correctChoice) || (picked && verdict === true) ? "right"
@@ -479,8 +489,8 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
               onClick={() => { if (!locked && questionPhase(performance.now(), deadline, q.timeLimitMs) === "open") answer(i); }}>{content}</button>
           : <div className={style} key={i}>{content}</div>;
       })}
-    </div>
-    <div className="sofa-summary">
+    </div>}
+    {!room.map && <div className="sofa-summary">
       {(!revealed || personal) && <div className="sofa-response">
         <p className="sofa-status" role="status" data-correct={verdict} aria-hidden={intro}
           aria-label={streak ? status + ". " + streak + t(" i rad!", " in a row!") : undefined}>
@@ -493,7 +503,7 @@ export function Stage({ room, tv, deadline, answer, onTick, pendingAnswer, run =
       {showDetails && <Facts room={room} tv={tv} />}
       {/* As on AirPlay, the missed-answer row takes the scoreboard's slot on a timed-out TV question. */}
       {(tv ? !missed : revealed) && <Players room={room} tv={tv} scores/>}
-    </div>
+    </div>}
     {verdict === true && <div className="sofa-flight" ref={flight} aria-hidden="true">
       <span className="sofa-point">+1</span>
       {streak > 0 && Array.from({ length: 10 }, (_, i) => <i key={i} />)}

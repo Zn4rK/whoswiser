@@ -12,7 +12,7 @@ interface ConnectionOptions {
   removed: (kicked: boolean) => void;
 }
 
-export type Move = Extract<RoomCommand, { type: "answer" | "join" | "vote" }>;
+export type Move = Extract<RoomCommand, { type: "answer" | "pin" | "join" | "vote" }>;
 
 function awaitingVote(view: RoomView, move: Extract<Move, { type: "vote" }>) {
   if (!view.voting || !view.you) return false;
@@ -26,6 +26,7 @@ function canSend(view: RoomView, move: Move) {
   if (move.type === "join") return !view.you && view.phase === "lobby";
   if (view.game !== move.game) return false;
   if (move.type === "vote") return view.phase === "lobby" && awaitingVote(view, move);
+  if ((move.type === "pin") !== !!view.map || view.map?.pin) return false;
   return !!view.you && view.phase === "question" && view.index === move.index && view.choice === null;
 }
 
@@ -133,7 +134,7 @@ export function connectRoom({ code, ticket, show, onPending, notice, expired, un
     timeout(8000);
     ws.onopen = () => {
       if (socket !== ws) return;
-      if (ticket) ws.send(JSON.stringify({ type: "guest", ticket }));
+      if (ticket) ws.send(JSON.stringify({ type: "guest", ticket, mapSupport: true }));
     };
     ws.onmessage = ({ data }) => {
       if (socket !== ws) return;

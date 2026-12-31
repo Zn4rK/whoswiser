@@ -1,7 +1,9 @@
 import type { RoomView } from "@whoswiser/shared";
 
 export function playerVerdict(room: RoomView) {
-  if (!room.you || room.choice === null) return null;
+  if (!room.you) return null;
+  if (room.map) return room.phase === "reveal" ? room.yourAnswerCorrect : null;
+  if (room.choice === null) return null;
   if (room.phase === "reveal" && room.correctChoice !== null) return room.choice === room.correctChoice;
   return room.phase === "question" ? room.yourAnswerCorrect : null;
 }
@@ -40,7 +42,7 @@ export function playPoint(layer: HTMLElement) {
   if (!stage || !layer.animate || document.hidden) return;
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   if (reduced.matches) return;
-  const choice = stage.querySelector(".sofa-option.chosen.right b");
+  const choice = stage.querySelector(".sofa-option.chosen.right b, .sofa-map-rank[data-self=true] .sofa-map-point");
   const status = stage.querySelector(".sofa-status[data-correct=true] .owl");
   const score = stage.querySelector(".sofa-me b")?.getBoundingClientRect();
   const target = score && score.top >= 0 && score.bottom <= window.innerHeight ? score : status?.getBoundingClientRect();

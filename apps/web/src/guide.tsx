@@ -79,6 +79,14 @@ const support: Section[] = [
           även när en spelare har valt ett annat språk.</p>
       </details>
       <details>
+        <summary>Hur spelar vi med kartfrågor?</summary>
+        <p>Slå på <strong>Kartfrågor</strong> i lobbyn när alla kan rösta. I en runda med tio frågor får ni två kartor.
+          Om valet är spärrat behöver någon uppdatera appen eller gå med via webben.</p>
+        <p>Zooma in, tryck där du tror att platsen ligger och lås svaret inom 30 sekunder. Tryck igen för att flytta
+          nålen innan du låser. Du får en poäng inom 75 km på Sverigekartan eller 250 km på världskartan.
+          När tiden är ute eller alla har svarat ser ni allas nålar och avstånd.</p>
+      </details>
+      <details>
         <summary>Tv:n syns inte i listan</summary>
         <p>Anslut mobilen och tv:n till samma wifi. Välj Google Cast i appen eller
           öppna Kontrollcenter på iPhone och välj <strong>Skärmdubblering</strong> för AirPlay.
@@ -151,6 +159,8 @@ const privacy: Section[] = [
         din röst, dina svar, svarstider och poäng. Den som har rumskoden kan se namn, sammanräknade
         röster och resultat. När frågan stängs ser alla vem som valde vilket svar. Vid avslutningen kan
         den snabbaste spelarens namn och svarstid visas. Välj gärna ett smeknamn.</p>
+      <p>För att undvika upprepningar sparar vi vilka frågor och kartplatser som visats i värdens spelprofil,
+        även efter att rummet stängts. Historiken raderas med profilen. Egna quiz ingår inte i historiken.</p>
       <p><strong>Egna quiz.</strong> Dina quiz sparas på ditt konto tills du tar bort dem eller kontot.
         När du väljer ett quiz får rummet en kopia. Den som har koden kan se titeln och under spelets gång
         frågorna, svaren och förklaringarna. Undvik privata uppgifter. Om du ändrar eller tar bort ett sparat quiz
@@ -182,6 +192,9 @@ const privacy: Section[] = [
       <p>Vi använder Cloudflare för att leverera webbplatsen, driva spelet och lagra speldata.
         När du ansluter behandlas tekniska uppgifter som din IP-adress för att trafiken ska nå rätt enhet.
         Spelet använder krypterade anslutningar till servern.</p>
+      <p>Kartfrågor hämtar kartdata från <a href="https://openfreemap.org/">OpenFreeMap</a>.
+        Tjänsten tar emot din IP-adress och vilka kartområden du visar. Vi skickar inga namn eller svar till tjänsten.
+        Kartnålen är en gissning och spelet använder inte enhetens position.</p>
       <p>Apple eller Google hanterar den inloggning du väljer. Om du visar spelet på tv med Google Cast
         eller AirPlay används även den tjänsten. Vi använder inga annonsverktyg i spelet.</p>
       <p>Google Cast i iOS-appen kan samla in enhets-ID, diagnostik och uppgifter om hur du använder

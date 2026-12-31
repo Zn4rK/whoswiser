@@ -54,7 +54,7 @@ export function playTopicIntro(stage: HTMLElement, start: number) {
       { opacity: 0, transform: "translateY(.82em) scale(.96)" },
       { opacity: 1, transform: "none" }, "cubic-bezier(.24,1.46,.42,1)");
   });
-  stage.querySelectorAll(".sofa-timer > *, .sofa-status, .sofa-guests").forEach(el => cue(el, 560, TOPIC_INTRO_MS, { opacity: 0 }, { opacity: 1 }));
+  stage.querySelectorAll(".sofa-timer > *, .sofa-status, .sofa-guests, .sofa-map-body > *, .sofa-map-rule").forEach(el => cue(el, 560, TOPIC_INTRO_MS, { opacity: 0 }, { opacity: 1 }));
 
   const cancel = () => animations.forEach(animation => animation.cancel());
   reduced.addEventListener?.("change", cancel);

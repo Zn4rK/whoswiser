@@ -47,6 +47,6 @@ export default defineConfig({
       this.emitFile({ type: "asset", fileName: "owl.png", source: readFileSync(new URL("../../brand/owl.png", import.meta.url)) });
     },
   }],
-  build: { target: "es2022" },
+  build: { target: "es2022", rollupOptions: { input: ["index.html", "map.html"] } },
   server: { proxy: { "/api": { target: "http://localhost:8787", ws: true } } },
 });
