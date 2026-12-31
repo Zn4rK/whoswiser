@@ -161,6 +161,39 @@ it("pushes the selected quiz to every seat without leaking the library or losing
   expect(await call("/next", { game: 1, index: -1 })).toMatchObject({ total: 3, phase: "question" });
 });
 
+it("unlocks the host's map switch as existing seats upgrade without losing names or votes", async () => {
+  const host = await Player.guest("Alma");
+  const { code, mapAvailable } = await read(await host.raw("POST", "/rooms", { play: true }));
+  expect(mapAvailable).toBe(true);
+  const path = "/rooms/" + code;
+  const request = guests(path);
+  await read(await request("a", "/join", { name: "Liv" }));
+  await read(await request("a", "/vote", { game: 1, categories: [], count: 6 }));
+  await read(await request("b", "/join", { name: "Sam" }));
+  const { open } = sockets(code);
+  const control = await open("host", host.session.token);
+  expect(await control.read()).toMatchObject({ mapAvailable: false, mapUnsupported: ["Liv", "Sam"] });
+  const tv = await open("display");
+  expect(await tv.read()).not.toHaveProperty("mapUnsupported");
+  const retry = await read(await request("b", "/join", { name: "Other", mapSupport: true }));
+  expect(retry.you).toBe("Sam");
+  expect(retry).not.toHaveProperty("mapUnsupported");
+  expect(await control.read()).toMatchObject({ mapAvailable: false, mapUnsupported: ["Liv"] });
+  expect(await tv.read()).not.toHaveProperty("mapUnsupported");
+  const phone = await open("guest");
+  phone.send({ type: "guest", ticket: "a".repeat(64), mapSupport: true });
+  expect(await phone.read()).toMatchObject({ you: "Liv", voting: { mine: { count: 6 } } });
+  expect(await control.read()).toMatchObject({ mapAvailable: true });
+  expect((await read(await request("b", "/join", { name: "Sam" }))).mapAvailable).toBe(true);
+  await read(await host.raw("POST", path + "/maps", { enabled: true, game: 1 }));
+  expect(await phone.read()).toMatchObject({ maps: true });
+  tv.close();
+  phone.close();
+  control.close();
+  await evictDurableObject(env.ROOM.get(env.ROOM.idFromName(code)));
+  expect(await read(await host.raw("GET", path))).toMatchObject({ mapAvailable: true, maps: true });
+});
+
 it("keeps an iOS guest's seat and private answer across retries in an Android-hosted room", async () => {
   const host = await Player.signUp("Alma");
   const room = await read(await host.raw("POST", "/rooms", { play: true }));

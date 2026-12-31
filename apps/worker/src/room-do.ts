@@ -1,6 +1,6 @@
 import { SqliteDurableObject } from "durable-db/db";
 import {
-  setRoomMaps, type MapPoint, advanceRoom, cancelRoom, createRoom, GameError, joinRoom, rematchRoom, removeRoomGuest, roomAnswer,
+  setRoomMaps, type MapPoint, advanceRoom, cancelRoom, confirmMapSupport, createRoom, GameError, joinRoom, rematchRoom, removeRoomGuest, roomAnswer,
   parseLanguage, roomLanguage, roomLanguages, RoomCommandSchema, roomPersonalView, roomView, selectRoomQuiz, setHostParticipation, voteRoom,
   type Bank, type Language, type Room, type RoomDeparture, type RoomView, type User, type RoomVote, type SavedQuiz,
 } from "@whoswiser/shared";
@@ -11,7 +11,7 @@ import { attempt, type Result } from "./result";
 import { drawMaps } from "./map-questions";
 import { prepareQuiz } from "./room-quizzes";
 
-interface Seat { ticket?: string; host?: string }
+interface Seat { ticket?: string; host?: string; mapSupport?: boolean }
 
 /** Draws what everybody in the room can read, with the text for the TV. */
 const textsOf = (room: Room): Bank => ({ ...pick(sharedBank(roomLanguages(room))), byId: bankIn(roomLanguage(room)).byId });
@@ -215,7 +215,8 @@ export class RoomDO extends SqliteDurableObject<Env> {
     const screen = JSON.stringify(snapshot);
     // Both receive live counts. Only a verified host may see their own locked answer.
     const player = room.players.find((p) => p.ticket === room.host);
-    const hostScreen = player || room.quiz ? JSON.stringify(roomPersonalView(room, snapshot, player, undefined, true)) : screen;
+    const hostScreen = player || room.quiz || snapshot.mapAvailable === false
+      ? JSON.stringify(roomPersonalView(room, snapshot, player, undefined, true)) : screen;
     for (const ws of this.ctx.getWebSockets("display")) {
       const seat = ws.deserializeAttachment() as Seat;
       this.send(ws, seat.host === room.host ? hostScreen : screen);
@@ -264,9 +265,10 @@ export class RoomDO extends SqliteDurableObject<Env> {
         if (!guest || seat.ticket) return fail("unauthorized");
         const code = this.room && this.departureCode(command.ticket);
         if (code) return this.closeGuest(ws, code);
-        ws.serializeAttachment({ ticket: command.ticket });
-        const now = Date.now();
-        result = attempt(() => roomView(this.loaded(now), now, command.ticket, bankIn));
+        result = this.move(command.ticket, room =>
+          confirmMapSupport(room.players.find(p => p.ticket === command.ticket), command.mapSupport));
+        // Attach after any broadcast so identification gets exactly one snapshot.
+        if (result.ok) ws.serializeAttachment({ ticket: command.ticket, mapSupport: command.mapSupport });
         break;
       }
       case "next":
@@ -276,7 +278,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
         break;
       case "join":
         if (!seat.ticket) return fail("unauthorized");
-        result = this.join(seat.ticket, command.name, command.language === undefined ? undefined : parseLanguage(command.language), command.mapSupport);
+        result = this.join(seat.ticket, command.name, command.language === undefined ? undefined : parseLanguage(command.language), command.mapSupport ?? seat.mapSupport);
         break;
       case "vote": {
         const ticket = seat.host ?? seat.ticket;

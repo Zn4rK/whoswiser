@@ -171,8 +171,12 @@ function checkName(room: Room, ticket: string, name: string) {
   }
 }
 
+function needsMapUpdate(room: Room, player: Participant) {
+  return player.ticket !== room.host && !player.mapSupport;
+}
+
 function mapsAvailable(room: Room) {
-  return room.players.every(p => p.ticket === room.host || p.mapSupport);
+  return !room.players.some(p => needsMapUpdate(room, p));
 }
 
 export function setRoomMaps(room: Room, host: string, enabled: boolean) {
@@ -184,8 +188,17 @@ export function setRoomMaps(room: Room, host: string, enabled: boolean) {
   return true;
 }
 
+// An updated client can reclaim a pre-map seat. Older identification frames
+// omit this flag even when the join request already advertised map support.
+export function confirmMapSupport(player: Participant | undefined, supported?: boolean): boolean {
+  if (!player || !supported || player.mapSupport) return false;
+  player.mapSupport = true;
+  return true;
+}
+
 export function joinRoom(room: Room, ticket: string, name: string, language?: Language, mapSupport?: boolean): boolean {
-  if (room.players.some((p) => p.ticket === ticket)) return false;
+  const existing = room.players.find(p => p.ticket === ticket);
+  if (existing) return confirmMapSupport(existing, mapSupport);
   if (room.index !== -1) throw new GameError("not_your_turn", "Spelet har redan börjat.");
   if (room.players.length >= 100) throw new GameError("duel_full", "Rummet är fullt.");
   if (room.maps && ticket !== room.host && !mapSupport) throw new GameError("bad_request", "Uppdatera appen för kartfrågor.");
@@ -415,10 +428,13 @@ export function roomPersonalView(room: Room, view: RoomView, me?: Participant, b
     q = { ...q, details: q.details && { ...q.details, explanation: own.explanation ?? null } };
     view = { ...view, question: { ...view.question, topic: own.topic, question: own.question, options } };
   }
-  const { details: _private, yourElapsedMs: _time, quiz: _quiz, voting, map, ...common } = view;
+  const { details: _private, yourElapsedMs: _time, quiz: _quiz, mapUnsupported: _unsupported, voting, map, ...common } = view;
   const disclose = view.phase === "reveal" || (!map && me?.choice != null);
   return {
     ...common, language, you: me?.name ?? null, choice: me?.choice ?? null,
+    ...(host && view.mapAvailable === false && {
+      mapUnsupported: room.players.filter(p => needsMapUpdate(room, p)).map(p => p.name),
+    }),
     ...(room.quiz && { quiz: { kind: room.quiz.kind, title: title!, ...(host && { id: room.quiz.id }) } }),
     ...(map && q?.map && { map: {
       region: map.region, radiusKm: map.radiusKm, ...(me?.pin && { pin: me.pin }),

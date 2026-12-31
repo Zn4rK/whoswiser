@@ -458,6 +458,8 @@ export const RoomViewSchema = z.object({
   answered: z.number().int(),
   maps: z.boolean().optional(),
   mapAvailable: z.boolean().optional(),
+  /** Host lobby only. Guests who must update or rejoin in a browser. */
+  mapUnsupported: z.array(NameSchema).optional(),
   map: MapViewSchema.optional(),
   question: QuestionViewSchema.extend({ options: z.array(z.string()) }).nullable(),
   correctChoice: z.number().int().nullable(),
