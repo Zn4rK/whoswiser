@@ -651,7 +651,13 @@
 "Släng" = "Släng";
 "Kartfrågor" = "Kartfrågor";
 "Peka ut platser i Sverige och världen." = "Peka ut platser i Sverige och världen.";
-"Alla behöver uppdatera appen för att spela med karta." = "Alla behöver uppdatera appen för att spela med karta.";
+"På" = "På";
+"Av" = "Av";
+"Väntar på %@" = "Väntar på %@";
+"Väntar på %@ och %@" = "Väntar på %@ och %@";
+"Väntar på %@ och %lld till" = "Väntar på %@ och %lld till";
+"Minst en spelare saknar stöd för kartfrågor." = "Minst en spelare saknar stöd för kartfrågor.";
+"Be spelarna uppdatera appen och öppna rummet igen. De kan också lämna rummet och skanna QR-koden med mobilkameran för att spela i webbläsaren." = "Be spelarna uppdatera appen och öppna rummet igen. De kan också lämna rummet och skanna QR-koden med mobilkameran för att spela i webbläsaren.";
 "Närmast först" = "Närmast först";
 "Kartan kunde inte laddas." = "Kartan kunde inte laddas.";
 "1 poäng inom %lld km" = "1 poäng inom %lld km";

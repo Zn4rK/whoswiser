@@ -183,6 +183,22 @@ final class RoomDisplayTests: XCTestCase {
                            mine: .init(categories: ["Djur"], count: 7)), serverNow: 3000)
     }
 
+    func testOnlyTheHostSeesWhoNeedsMapSupport() throws {
+        let data = Data(#"{"code":"ABC234","phase":"lobby","index":-1,"total":10,"answered":0,"players":[],"serverNow":0,"mapAvailable":false,"mapUnsupported":["Mira","Alex","Kim","Liv"]}"#.utf8)
+        var lobby = try JSONDecoder().decode(Room.self, from: data)
+        XCTAssertEqual(lobby.mapWaitMessage(in: .sv), "Väntar på Mira, Alex och 2 till")
+        XCTAssertEqual(lobby.mapWaitMessage(in: .en), "Waiting for Mira, Alex and 2 more")
+        XCTAssertNil(lobby.publicDisplay.mapUnsupported)
+        lobby.mapUnsupported = ["Mira", "Alex"]
+        XCTAssertEqual(lobby.mapWaitMessage(in: .sv), "Väntar på Mira och Alex")
+        lobby.mapUnsupported = ["Mira"]
+        XCTAssertEqual(lobby.mapWaitMessage(in: .en), "Waiting for Mira")
+        lobby.mapUnsupported = nil
+        XCTAssertEqual(lobby.mapWaitMessage(in: .sv), "Minst en spelare saknar stöd för kartfrågor.")
+        lobby.mapAvailable = true
+        XCTAssertNil(lobby.mapWaitMessage())
+    }
+
     func testAirPlayAndMapRendererNeverReceivePrivateCoordinatesOrNames() throws {
         let map = RoomMap(region: "world", radiusKm: 250, pin: .init(x: 0.41, y: 0.6),
                           target: .init(x: 0.42, y: 0.6, name: "Lisbon"),
@@ -402,9 +418,12 @@ final class RoomGuestTests: XCTestCase {
         XCTAssertNil(socket.value(forHTTPHeaderField: "X-Room-Ticket"))
         XCTAssertEqual(socket.value(forHTTPHeaderField: QuestionLanguage.header), QuestionLanguage.current)
         guard case .string(let text) = try guest.identify() else { return XCTFail("Expected a text frame") }
-        let fields = try JSONDecoder().decode([String: String].self, from: Data(text.utf8))
+        let fields = try JSONSerialization.jsonObject(with: Data(text.utf8))
         let ticket = try XCTUnwrap(guest.request(.snapshot).value(forHTTPHeaderField: "X-Room-Ticket"))
-        XCTAssertEqual(fields, ["type": "guest", "ticket": ticket])
+        let expected: [String: Any] = ["type": "guest", "ticket": ticket, "mapSupport": true]
+        // Compare JSON types too: NSDictionary equality treats true and 1 as equal.
+        XCTAssertEqual(try JSONSerialization.data(withJSONObject: fields, options: .sortedKeys),
+                       try JSONSerialization.data(withJSONObject: expected, options: .sortedKeys))
     }
 
     @MainActor

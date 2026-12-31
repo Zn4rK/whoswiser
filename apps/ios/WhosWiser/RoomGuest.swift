@@ -56,7 +56,8 @@ struct RoomGuest: Equatable {
     }
 
     func identify() throws -> URLSessionWebSocketTask.Message {
-        let data = try JSONEncoder().encode(["type": "guest", "ticket": ticket])
+        let fields: [String: Any] = ["type": "guest", "ticket": ticket, "mapSupport": true]
+        let data = try JSONSerialization.data(withJSONObject: fields)
         return .string(String(decoding: data, as: UTF8.self))
     }
 

@@ -651,7 +651,13 @@
 "Släng" = "Discard";
 "Kartfrågor" = "Map questions";
 "Peka ut platser i Sverige och världen." = "Find places in Sweden and around the world.";
-"Alla behöver uppdatera appen för att spela med karta." = "Everyone needs the latest app to play with maps.";
+"På" = "On";
+"Av" = "Off";
+"Väntar på %@" = "Waiting for %@";
+"Väntar på %@ och %@" = "Waiting for %@ and %@";
+"Väntar på %@ och %lld till" = "Waiting for %@ and %lld more";
+"Minst en spelare saknar stöd för kartfrågor." = "At least one player can’t play map questions yet.";
+"Be spelarna uppdatera appen och öppna rummet igen. De kan också lämna rummet och skanna QR-koden med mobilkameran för att spela i webbläsaren." = "Ask those players to update the app and reopen the room. They can also leave the room and scan the QR code with their phone camera to play in a browser.";
 "Närmast först" = "Closest first";
 "Kartan kunde inte laddas." = "The map couldn’t load.";
 "1 poäng inom %lld km" = "1 point within %lld km";

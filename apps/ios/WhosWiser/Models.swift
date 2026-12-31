@@ -487,8 +487,24 @@ struct Room: Decodable {
     var quiz: QuizInfo? = nil
     var maps: Bool? = nil
     var mapAvailable: Bool? = nil
+    var mapUnsupported: [String]? = nil
     var map: RoomMap? = nil
     var boardLanguage: AppLanguage { language.flatMap(AppLanguage.init(rawValue:)) ?? .current }
+
+    func mapWaitMessage(in language: AppLanguage = .current) -> String? {
+        guard mapAvailable == false else { return nil }
+        guard let names = mapUnsupported, !names.isEmpty else {
+            return String(localized: "Minst en spelare saknar stöd för kartfrågor.", bundle: language.bundle)
+        }
+        if names.count == 2 {
+            return String(localized: "Väntar på \(names[0]) och \(names[1])", bundle: language.bundle)
+        }
+        let shown = names.prefix(2)
+        let list = shown.joined(separator: ", ")
+        let more = names.count - shown.count
+        return more > 0 ? String(localized: "Väntar på \(list) och \(more) till", bundle: language.bundle)
+            : String(localized: "Väntar på \(list)", bundle: language.bundle)
+    }
 
     var selectedYearCount: Int? {
         guard quiz?.kind == YearQuiz.id, YearQuiz.available.contains(total) else { return nil }

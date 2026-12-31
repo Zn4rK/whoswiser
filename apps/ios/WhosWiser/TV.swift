@@ -269,7 +269,7 @@ struct LiveRoom: View {
                         } else {
                             guestLobby(room)
                             if room.quiz != nil { quizTile(room) }
-                            else if room.maps == true { mapLabel(available: true).padding(Space.row).panel() }
+                            else if room.maps == true { mapLabel(enabled: true).padding(Space.row).panel() }
                         }
                         if room.quiz == nil, let voting = room.voting { ballotSummary(room, voting) }
                     } else if room.phase == .finished {
@@ -575,28 +575,45 @@ struct LiveRoom: View {
         }.disabled(cast.state == .stopping)
     }
 
-    private func mapLabel(available: Bool) -> some View {
+    private func mapLabel(enabled: Bool, waiting: String? = nil) -> some View {
         HStack(spacing: Space.item) {
             CategoryIcon(category: "Geografi", size: 42)
             VStack(alignment: .leading, spacing: Space.detail) {
                 Text("Kartfrågor").font(.heading(18))
-                Text(available ? String(localized: "Peka ut platser i Sverige och världen.") :
-                     String(localized: "Alla behöver uppdatera appen för att spela med karta."))
-                    .font(.gameCaption).foregroundStyle(Color.muted).fixedSize(horizontal: false, vertical: true)
+                Text(verbatim: waiting ?? String(localized: "Peka ut platser i Sverige och världen."))
+                    .font(.gameCaption).foregroundStyle(waiting == nil ? Color.muted : .accentPlum)
+                    .fixedSize(horizontal: false, vertical: true)
             }.frame(maxWidth: .infinity, alignment: .leading)
+            Label(enabled ? String(localized: "På") : String(localized: "Av"),
+                  systemImage: enabled ? "checkmark.circle.fill" : "circle")
+                .font(.gameLabel(15)).fixedSize()
+                .foregroundStyle(enabled ? Color.white : .muted)
+                .padding(.horizontal, Space.compact).padding(.vertical, Space.detail)
+                .background(enabled ? Color.accentPlum : .mist, in: Capsule())
         }
     }
 
     private func mapSetting(_ lobby: Room, available: Bool) -> some View {
-        Toggle(isOn: Binding(get: { lobby.maps == true }, set: { enabled in
+        let waiting = lobby.mapWaitMessage()
+        return Toggle(isOn: Binding(get: { lobby.maps == true }, set: { enabled in
             guard !advancing, available || !enabled else { return }
             game.perform {
                 let updated: Room = try await game.api.post("rooms/\(lobby.code)/maps",
                                                             ["game": lobby.gameNumber, "enabled": enabled])
                 if updated.code == room?.code { apply(updated) }
             }
-        })) { mapLabel(available: available) }
-        .tint(.accentPlum).padding(Space.row).panel()
+        })) {
+            VStack(alignment: .leading, spacing: Space.compact) {
+                mapLabel(enabled: lobby.maps == true, waiting: waiting)
+                if waiting != nil {
+                    Text("Be spelarna uppdatera appen och öppna rummet igen. De kan också lämna rummet och skanna QR-koden med mobilkameran för att spela i webbläsaren.")
+                        .font(.gameCaption).foregroundStyle(Color.muted).fixedSize(horizontal: false, vertical: true)
+                }
+            }
+            .multilineTextAlignment(.leading).padding(Space.row)
+            .panel(edge: lobby.maps == true ? .accentPlum : nil)
+        }
+        .toggleStyle(.button)
         .disabled(game.busy || advancing || (!available && lobby.maps != true))
         .accessibilityIdentifier("room-maps")
     }
