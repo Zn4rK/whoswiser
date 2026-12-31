@@ -1,3 +1,5 @@
+import { distanceKm, mapRadius, mapTopic, type MapTarget } from "./room-map";
+import type { MapPoint } from "./contract";
 import { ANSWER_TIME_MS, TOPIC_INTRO_MS } from "./config";
 import { YEAR_QUIZ_SIZE, type RoomAward, type RoomView, type RoomVote, type User } from "./contract";
 import { conflicts, exclude } from "./conflicts";
@@ -20,6 +22,8 @@ interface Participant {
   score: number;
   choice: number | null;
   vote?: RoomVote;
+  mapSupport?: boolean;
+  pin?: MapPoint;
   /** Current question only. Older saved rooms may have a choice without a time. */
   elapsedMs?: number;
   fastestMs?: number;
@@ -44,12 +48,16 @@ export interface Room {
   quiz?: { id: string; kind: "2026" | "custom"; title: string };
   /** Played 2026 questions in this room, retained across rematches and cancellations. */
   yearSeen?: number[];
+  maps?: boolean;
+  seen?: string[];
+  mapSeen?: string[];
   /** A snapshot keeps ongoing games stable across deployments. */
   questions: (Pick<Question, "category" | "question" | "topic" | "options" | "answer">
     & Pick<RoomView, "details"> & {
       /** Finds the same question in a guest's language. Missing in rooms saved before there was a choice. */
       id?: string; order?: number[];
       yearIndex?: number;
+      map?: MapTarget;
       /** Fixed editions travel with their translation, outside the regular question pool. */
       translation?: { question: string; options: string[]; explanation: string };
     })[];
@@ -57,12 +65,15 @@ export interface Room {
   startsAt: number;
 }
 
-function pickQuestions(bank: Bank, blocked: Set<string>, rng: Rng, count: number, categories: string[]) {
+function pickQuestions(bank: Bank, blocked: Set<string>, rng: Rng, count: number, categories: string[], history: string[] = []) {
   // Deal one question per winning category per pass. Exhaust the other winners
   // before drawing from the rest of the bank if a small category runs out.
-  const pools = categories.map((name) =>
-    shuffled((bank.byCategory.get(name) ?? []).filter((q) => !blocked.has(q.id)), rng),
-  );
+  const seen = new Set(history);
+  const pools = categories.map((name) => {
+    const pool = shuffled((bank.byCategory.get(name) ?? []).filter(q => !blocked.has(q.id)), rng);
+    // We pop from the end. Exhaust unseen questions in the chosen topic before recycling old ones.
+    return [...pool.filter(q => seen.has(q.id)), ...pool.filter(q => !seen.has(q.id))];
+  });
   const graph = conflicts(bank.all);
   const skipped = new Set<string>();
   const ids: string[] = [];
@@ -78,7 +89,7 @@ function pickQuestions(bank: Bank, blocked: Set<string>, rng: Rng, count: number
     }
   }
   if (ids.length < count) {
-    const filter = { used: new Set(ids), seen: new Set<string>(), blocked };
+    const filter = { used: new Set(ids), seen, blocked };
     ids.push(...selectRound(bank, MIXED_CATEGORY, filter, rng, count - ids.length));
   }
   return ids.map((id) => {
@@ -109,10 +120,12 @@ export function createRoom(code: string, host: string, bank: Bank, blocked: Set<
   return { code, host, game: 1, expiresAt: now + ROOM_LIFETIME_MS, players: [], voting, questions, index: -1, startsAt: 0 };
 }
 
+const duration = (room: Room) => room.questions[room.index]?.map ? 30_000 : ANSWER_TIME_MS;
+
 function phase(room: Room, now: number): RoomView["phase"] {
   if (room.index < 0) return "lobby";
   if (room.index >= room.questions.length) return "finished";
-  if (now >= room.startsAt + ANSWER_TIME_MS || room.players.every((p) => p.choice !== null)) return "reveal";
+  if (now >= room.startsAt + duration(room) || room.players.every((p) => p.choice !== null)) return "reveal";
   return "question";
 }
 
@@ -145,7 +158,7 @@ function resetRoom(
   fresh.game = game + 1;
   fresh.lastReset = action;
   if (room.language) fresh.language = room.language;
-  fresh.players = room.players.map(({ name, ticket, language }) => ({ name, ticket, ...(language && { language }), score: 0, choice: null }));
+  fresh.players = room.players.map(({ name, ticket, language, mapSupport }) => ({ name, ticket, ...(mapSupport && { mapSupport }), ...(language && { language }), score: 0, choice: null }));
   delete room.quiz;
   Object.assign(room, fresh);
   return true;
@@ -158,12 +171,26 @@ function checkName(room: Room, ticket: string, name: string) {
   }
 }
 
-export function joinRoom(room: Room, ticket: string, name: string, language?: Language): boolean {
+function mapsAvailable(room: Room) {
+  return room.players.every(p => p.ticket === room.host || p.mapSupport);
+}
+
+export function setRoomMaps(room: Room, host: string, enabled: boolean) {
+  if (host !== room.host) throw new GameError("unauthorized");
+  if (room.index !== -1 || room.quiz || !room.voting) throw new GameError("not_your_turn");
+  if (enabled && !mapsAvailable(room)) throw new GameError("bad_request");
+  if (enabled === !!room.maps) return false;
+  room.maps = enabled;
+  return true;
+}
+
+export function joinRoom(room: Room, ticket: string, name: string, language?: Language, mapSupport?: boolean): boolean {
   if (room.players.some((p) => p.ticket === ticket)) return false;
   if (room.index !== -1) throw new GameError("not_your_turn", "Spelet har redan börjat.");
   if (room.players.length >= 100) throw new GameError("duel_full", "Rummet är fullt.");
+  if (room.maps && ticket !== room.host && !mapSupport) throw new GameError("bad_request", "Uppdatera appen för kartfrågor.");
   checkName(room, ticket, name);
-  room.players.push({ ticket, name, ...(language && { language }), score: 0, choice: null });
+  room.players.push({ ticket, name, ...(mapSupport && { mapSupport }), ...(language && { language }), score: 0, choice: null });
   return true;
 }
 
@@ -213,6 +240,7 @@ export function selectRoomQuiz(room: Room, host: string, selection: FixedQuiz | 
   if (host !== room.host) throw new GameError("unauthorized");
   if (room.index !== -1 || !room.voting) throw new GameError("not_your_turn");
   if (selection) {
+    delete room.maps;
     room.quiz = selection.quiz;
     room.questions = selection.questions;
   } else {
@@ -276,15 +304,17 @@ function tally(room: Room): Pick<RoomView, "total" | "voting"> {
   return { total, voting: { categories, counts, maxCount, leaders, voters, mine: null } };
 }
 
-export function roomAnswer(room: Room, ticket: string, index: number, choice: number, now: number): boolean {
+export function roomAnswer(room: Room, ticket: string, index: number, choice: number, now: number, pin?: MapPoint): boolean {
   const player = room.players.find((p) => p.ticket === ticket);
   if (!player) throw new GameError("unauthorized");
   if (room.index !== index) throw new GameError("wrong_question");
-  if (player.choice === choice) return false;
+  if (!!room.questions[index]?.map !== !!pin) throw new GameError("bad_request");
+  if (player.choice === choice && player.pin?.x === pin?.x && player.pin?.y === pin?.y) return false;
   if (now < room.startsAt || phase(room, now) !== "question" || player.choice !== null) throw new GameError("no_open_question");
   player.choice = choice;
+  if (pin) player.pin = pin;
   player.elapsedMs = now - room.startsAt;
-  if (choice === room.questions[index]?.answer) {
+  if (point(room, player)) {
     player.fastestMs = Math.min(player.fastestMs ?? Infinity, player.elapsedMs);
   }
   return true;
@@ -307,10 +337,12 @@ function awards(players: Participant[]): RoomAward[] {
 
 /** Post points only after a reveal so the public standings don't give away the answer. */
 function point(room: Room, player: Participant): number {
-  return Number(player.choice === room.questions[room.index]?.answer);
+  const q = room.questions[room.index];
+  if (q?.map) return Number(!!player.pin && distanceKm(q.map, player.pin) <= mapRadius(q.map.region));
+  return Number(player.choice === q?.answer);
 }
 
-export function advanceRoom(room: Room, host: string, index: number, now: number, draw?: { bank: Bank; rng: Rng }): void {
+export function advanceRoom(room: Room, host: string, index: number, now: number, draw?: { bank: Bank; rng: Rng; history?: string[]; maps?: Room["questions"] }): void {
   if (host !== room.host) throw new GameError("unauthorized");
   if (room.index !== index) throw new GameError("wrong_question");
   if (!room.players.length) throw new GameError("bad_request", "Vänta på en spelare.");
@@ -321,9 +353,18 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
       const { total, voting } = tally(room);
       const categories = voting!.leaders.map((entry) => entry.category).filter((name) => name !== MIXED_CATEGORY);
       // The first draw was made for the host's language alone.
-      if (categories.length || total !== room.questions.length || roomLanguages(room).length > 1) {
+      const history = [...(draw?.history ?? []), ...(room.seen ?? [])];
+      if (categories.length || total !== room.questions.length || roomLanguages(room).length > 1 || (history.length && draw)) {
         if (!draw) throw new Error("Starting a voted room requires a question bank");
-        room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total, categories);
+        room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total, categories, history);
+      }
+      if (room.maps && draw?.maps?.length) {
+        const count = Math.min(draw.maps.length, Math.max(1, Math.round(total / 5)));
+        room.questions = [...room.questions];
+        for (let i = 0; i < count; i++) {
+          const slot = Math.ceil((i + 1) * total / (count + .5)) - 1;
+          room.questions[slot] = draw.maps[i]!;
+        }
       }
     }
     delete room.voting;
@@ -337,12 +378,16 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
   for (const player of room.players) {
     player.score += point(room, player);
     player.choice = null;
+    delete player.pin;
     delete player.elapsedMs;
   }
   room.index++;
   // Only a question shown to the players counts. Editing the lobby or cancelling
   // a long round leaves all unplayed questions available for the next draw.
-  const yearIndex = room.questions[room.index]?.yearIndex;
+  const shown = room.questions[room.index];
+  if (shown?.id) (room.seen ??= []).push(shown.id);
+  if (shown?.map) (room.mapSeen ??= []).push(shown.map.key);
+  const yearIndex = shown?.yearIndex;
   if (yearIndex !== undefined) {
     const seen = room.yearSeen ??= [];
     if (seen.length >= YEAR_QUIZ_SIZE) seen.length = 0;
@@ -365,20 +410,25 @@ export function roomPersonalView(room: Room, view: RoomView, me?: Participant, b
   if (q?.translation && view.question && language !== roomLanguage(room)) {
     const { question, options, explanation } = q.translation;
     q = { ...q, details: q.details && { ...q.details, explanation } };
-    view = { ...view, question: { ...view.question, topic: title!, question, options: [...options] } };
+    view = { ...view, question: { ...view.question, topic: q.map ? mapTopic(q.map.region, language) : title!, question, options: [...options] } };
   } else if (own && q && view.question) {
     const options = q.order!.map((i) => own.options[i]!);
     q = { ...q, details: q.details && { ...q.details, explanation: own.explanation ?? null } };
     view = { ...view, question: { ...view.question, topic: own.topic, question: own.question, options } };
   }
-  const { details: _private, yourElapsedMs: _time, quiz: _quiz, voting, ...common } = view;
+  const { details: _private, yourElapsedMs: _time, quiz: _quiz, voting, map, ...common } = view;
+  const disclose = view.phase === "reveal" || (!map && me?.choice != null);
   return {
     ...common, language, you: me?.name ?? null, choice: me?.choice ?? null,
     ...(room.quiz && { quiz: { kind: room.quiz.kind, title: title!, ...(host && { id: room.quiz.id }) } }),
-    yourAnswerCorrect: me?.choice == null ? null : me.choice === q?.answer,
+    ...(map && q?.map && { map: {
+      region: map.region, radiusKm: map.radiusKm, ...(me?.pin && { pin: me.pin }),
+      ...(map.target && { target: { ...map.target, name: q.map[language] }, guesses: map.guesses }),
+    } }),
+    yourAnswerCorrect: me?.choice == null || !disclose ? null : !!point(room, me),
     ...(me?.choice != null && me.elapsedMs != null ? { yourElapsedMs: me.elapsedMs } : {}),
     ...(voting ? { voting: { ...voting, mine: me?.vote ?? null } } : {}),
-    ...(q?.details && (view.phase === "reveal" || me?.choice != null) ? { details: q.details } : {}),
+    ...(q?.details && disclose ? { details: q.details } : {}),
   };
 }
 
@@ -394,13 +444,24 @@ export function roomView(room: Room, now: number, ticket?: string, bankIn?: (lan
   return roomPersonalView(room, {
     code: room.code, game: room.game ?? 1, phase: current, index: room.index, ...tally(room),
     serverNow: now, players, answered: room.players.filter((p) => p.choice !== null).length,
+    ...(room.voting && !room.quiz && { mapAvailable: mapsAvailable(room) }),
+    ...(room.maps && { maps: true }),
+    ...(q?.map && { map: {
+      region: q.map.region, radiusKm: mapRadius(q.map.region),
+      ...(current === "reveal" && {
+        target: { x: q.map.x, y: q.map.y, name: q.map[roomLanguage(room)] },
+        guesses: room.players.flatMap(p => p.pin ? [{
+          x: p.pin.x, y: p.pin.y, name: p.name, km: distanceKm(p.pin, q.map!), correct: !!point(room, p),
+        }] : []).sort((a, b) => a.km - b.km),
+      }),
+    } }),
     ...(current === "finished" ? { awards: awards(room.players) } : {}),
     you: null, choice: null, yourAnswerCorrect: null,
     question: q ? {
       round: 0, index: room.index, total: room.questions.length, category: q.category,
       topic: q.topic, question: q.question, options: [...q.options], startsAt: room.startsAt,
-      timeLimitMs: ANSWER_TIME_MS, serverNow: now,
+      timeLimitMs: duration(room), serverNow: now,
     } : null,
-    correctChoice: current === "reveal" ? q!.answer : null,
+    correctChoice: current === "reveal" && !q?.map ? q!.answer : null,
   }, me, bankIn, ticket === room.host);
 }

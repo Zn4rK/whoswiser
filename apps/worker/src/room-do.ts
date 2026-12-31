@@ -1,6 +1,6 @@
 import { SqliteDurableObject } from "durable-db/db";
 import {
-  ANSWER_TIME_MS, advanceRoom, cancelRoom, createRoom, GameError, joinRoom, rematchRoom, removeRoomGuest, roomAnswer,
+  setRoomMaps, type MapPoint, advanceRoom, cancelRoom, createRoom, GameError, joinRoom, rematchRoom, removeRoomGuest, roomAnswer,
   parseLanguage, roomLanguage, roomLanguages, RoomCommandSchema, roomPersonalView, roomView, selectRoomQuiz, setHostParticipation, voteRoom,
   type Bank, type Language, type Room, type RoomDeparture, type RoomView, type User, type RoomVote, type SavedQuiz,
 } from "@whoswiser/shared";
@@ -8,6 +8,7 @@ import { bankIn, sharedBank } from "./catalog";
 import { verifyToken } from "./auth";
 import { directoryStub, userStub, type Env } from "./env";
 import { attempt, type Result } from "./result";
+import { drawMaps } from "./map-questions";
 import { prepareQuiz } from "./room-quizzes";
 
 interface Seat { ticket?: string; host?: string }
@@ -86,10 +87,10 @@ export class RoomDO extends SqliteDurableObject<Env> {
     });
   }
 
-  join(ticket: string, name: string, language?: Language) {
+  join(ticket: string, name: string, language?: Language, mapSupport?: boolean) {
     return this.move(ticket, (room) => {
       if (this.departureCode(ticket)) throw new GameError("unauthorized");
-      return joinRoom(room, ticket, name, language);
+      return joinRoom(room, ticket, name, language, mapSupport);
     });
   }
 
@@ -133,9 +134,18 @@ export class RoomDO extends SqliteDurableObject<Env> {
     return this.move(host, (room, now) => cancelRoom(room, host, game, bankIn(roomLanguage(room)), new Set(blocked), Math.random, now));
   }
 
-  selectQuiz(host: string, game: number, quiz: SavedQuiz | "2026" | null, count?: number) {
+  async selectQuiz(host: string, game: number, quiz: SavedQuiz | "2026" | null, count?: number) {
+    const history = quiz === "2026" && this.room?.host === host ? await userStub(this.env, host).roomHistory() : undefined;
     return this.move(host, room => selectRoomQuiz(room, host,
-      quiz && prepareQuiz(quiz, roomLanguage(room), count, room.yearSeen)), game, true);
+      quiz && prepareQuiz(quiz, roomLanguage(room), count, [...(history?.yearSeen ?? []), ...(room.yearSeen ?? [])])), game, true);
+  }
+
+  maps(host: string, enabled: boolean, game: number) {
+    return this.move(host, room => setRoomMaps(room, host, enabled), game, true);
+  }
+
+  pin(ticket: string, index: number, pin: MapPoint, game: number) {
+    return this.move(ticket, (room, now) => roomAnswer(room, ticket, index, 0, now, pin), game);
   }
 
   vote(ticket: string, vote: RoomVote, game: number) {
@@ -146,10 +156,23 @@ export class RoomDO extends SqliteDurableObject<Env> {
     return this.move(ticket, (room, now) => roomAnswer(room, ticket, index, choice, now), game);
   }
 
-  next(host: string, index: number, game: number) {
+  async next(host: string, index: number, game: number) {
+    // One history read per draw. Recheck the room and game after the RPC.
+    const history = index === -1 && this.room?.host === host && this.room.index === -1 && !this.room.quiz
+      ? await userStub(this.env, host).roomHistory() : undefined;
     return this.move(host, (room, now) => {
-      const draw = room.index === -1 && !room.quiz ? { bank: textsOf(room), rng: Math.random } : undefined;
+      const draw = room.index === -1 && !room.quiz ? {
+        bank: textsOf(room), rng: Math.random, history: history?.seen,
+        maps: room.maps ? drawMaps(roomLanguage(room), [...(history?.mapSeen ?? []), ...(room.mapSeen ?? [])]) : undefined,
+      } : undefined;
       advanceRoom(room, host, index, now, draw);
+      const shown = room.questions[room.index];
+      if (shown?.id || shown?.map || shown?.yearIndex !== undefined) {
+        const owner = userStub(this.env, host);
+        this.ctx.waitUntil(shown.map ? owner.rememberRoomQuestion("map", shown.map.key)
+          : shown.id ? owner.rememberRoomQuestion("regular", shown.id)
+          : owner.rememberRoomQuestion("year", String(shown.yearIndex)));
+      }
       return true;
     }, game);
   }
@@ -175,7 +198,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
   }
 
   private schedule(room: Room, view: RoomView) {
-    const deadline = view.phase === "question" ? room.startsAt + ANSWER_TIME_MS : room.expiresAt;
+    const deadline = view.phase === "question" ? room.startsAt + view.question!.timeLimitMs : room.expiresAt;
     this.ctx.waitUntil(this.ctx.storage.setAlarm(Math.min(deadline, room.expiresAt)));
   }
 
@@ -248,12 +271,12 @@ export class RoomDO extends SqliteDurableObject<Env> {
       }
       case "next":
         if (!seat.host) return fail("unauthorized");
-        result = this.next(seat.host, command.index, command.game);
+        result = await this.next(seat.host, command.index, command.game);
         if (result.ok) return; // the broadcast is the ack
         break;
       case "join":
         if (!seat.ticket) return fail("unauthorized");
-        result = this.join(seat.ticket, command.name, command.language === undefined ? undefined : parseLanguage(command.language));
+        result = this.join(seat.ticket, command.name, command.language === undefined ? undefined : parseLanguage(command.language), command.mapSupport);
         break;
       case "vote": {
         const ticket = seat.host ?? seat.ticket;
@@ -266,11 +289,14 @@ export class RoomDO extends SqliteDurableObject<Env> {
         if (result.ok && changed && seat.host) return;
         break;
       }
+      case "pin":
       case "answer": {
         const ticket = seat.host ?? seat.ticket;
         if (!ticket) return fail("unauthorized");
         const previous = this.room?.players.find((p) => p.ticket === ticket)?.choice;
-        result = this.answer(ticket, command.index, command.choice, command.game);
+        result = command.type === "pin"
+          ? this.pin(ticket, command.index, { x: command.x, y: command.y }, command.game)
+          : this.answer(ticket, command.index, command.choice, command.game);
         // A new host answer is acknowledged by the live count. Guests only
         // receive a broadcast on reveal. A retry always needs a direct reply.
         if (previous === null && result.ok && (seat.host || result.value.phase === "reveal")) return;

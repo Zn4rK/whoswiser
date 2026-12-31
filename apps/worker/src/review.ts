@@ -80,7 +80,7 @@ function publicRoom(request: Request, url: URL) {
     return /^\/api\/rooms\/[A-Za-z2-9]{6}(?:\/ws)?$/.test(url.pathname) &&
       url.searchParams.get("role") !== "host";
   }
-  return request.method === "POST" && /^\/api\/rooms\/[A-Za-z2-9]{6}\/(?:join|leave|vote|answer)$/.test(url.pathname);
+  return request.method === "POST" && /^\/api\/rooms\/[A-Za-z2-9]{6}\/(?:join|leave|vote|answer|pin)$/.test(url.pathname);
 }
 
 export default {

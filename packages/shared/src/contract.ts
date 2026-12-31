@@ -352,6 +352,18 @@ export const RoomCodeSchema = z.string().toUpperCase().regex(/^[A-HJKMNP-Z2-9]{6
 export const RoomTicketSchema = z.string().regex(/^[0-9a-f]{64}$/);
 const RoomGame = z.number().int().positive();
 const CurrentGame = z.object({ game: RoomGame });
+export const RoomJoinSchema = SignUpRequestSchema.extend({ mapSupport: z.boolean().optional() });
+export const RoomMapsSchema = CurrentGame.extend({ enabled: z.boolean() });
+const MapPointSchema = z.object({ x: z.number().min(0).max(1), y: z.number().min(0).max(1) });
+export type MapPoint = z.infer<typeof MapPointSchema>;
+export const RoomPinSchema = CurrentGame.extend({ index: z.number().int().nonnegative(), ...MapPointSchema.shape });
+const MapViewSchema = z.object({
+  region: z.enum(["se", "world"]),
+  radiusKm: z.number().positive(),
+  pin: MapPointSchema.optional(),
+  target: MapPointSchema.extend({ name: z.string() }).optional(),
+  guesses: z.array(MapPointSchema.extend({ name: NameSchema, km: z.number().nonnegative(), correct: z.boolean() })).optional(),
+});
 export const RoomRematchSchema = CurrentGame;
 export const RoomCancelSchema = CurrentGame;
 export const RoomKickSchema = CurrentGame.extend({ name: NameSchema });
@@ -399,11 +411,12 @@ export const RoomNextSchema = InRoom.extend({ index: z.number().int().min(-1) })
 export const RoomAnswerSchema = InRoom.extend({ index: z.number().int().min(0), choice: z.number().int().min(0).max(3) });
 /** Hosts authenticate on upgrade. Only guest tickets travel in a socket message. */
 export const RoomCommandSchema = z.discriminatedUnion("type", [
-  z.object({ type: z.literal("guest"), ticket: RoomTicketSchema }),
+  z.object({ type: z.literal("guest"), ticket: RoomTicketSchema, mapSupport: z.boolean().optional() }),
   // An unknown language falls back to the room's, so a newer page can still join an older server.
-  SignUpRequestSchema.extend({ type: z.literal("join"), language: z.string().max(16).optional() }),
+  RoomJoinSchema.extend({ type: z.literal("join"), language: z.string().max(16).optional() }),
   RoomVoteRequestSchema.extend({ type: z.literal("vote") }),
   RoomNextSchema.extend({ type: z.literal("next") }),
+  RoomPinSchema.extend({ type: z.literal("pin") }),
   RoomAnswerSchema.extend({ type: z.literal("answer") }),
 ]);
 export type RoomCommand = z.infer<typeof RoomCommandSchema>;
@@ -443,7 +456,10 @@ export const RoomViewSchema = z.object({
     choice: RoomAnswerSchema.shape.choice.nullable().optional(),
   })),
   answered: z.number().int(),
-  question: QuestionViewSchema.nullable(),
+  maps: z.boolean().optional(),
+  mapAvailable: z.boolean().optional(),
+  map: MapViewSchema.optional(),
+  question: QuestionViewSchema.extend({ options: z.array(z.string()) }).nullable(),
   correctChoice: z.number().int().nullable(),
   serverNow: z.number(),
   /** Available after locking a personal answer, or publicly when the timer closes. */
@@ -458,7 +474,9 @@ export const RoomViewSchema = z.object({
   yourAnswerCorrect: z.boolean().nullable(),
   /** Only the caller's locked answer, measured from the server's start signal. */
   yourElapsedMs: z.number().int().nonnegative().optional(),
-});
+}).refine(view => view.map
+  ? view.question?.options.length === 0 && view.correctChoice === null
+  : !view.question || view.question.options.length === 4);
 export type RoomView = z.infer<typeof RoomViewSchema>;
 
 /** Host commands use normal bearer auth. Reading the TV screen is public.
@@ -478,7 +496,9 @@ export const routes = {
   roomKick: { method: "POST", path: "/api/rooms/:code/kick", body: RoomKickSchema, response: RoomViewSchema },
   roomLeave: { method: "POST", path: "/api/rooms/:code/leave", body: RoomLeaveSchema, response: RoomViewSchema },
   getRoom: { method: "GET", path: "/api/rooms/:code", response: RoomViewSchema },
-  joinRoom: { method: "POST", path: "/api/rooms/:code/join", body: SignUpRequestSchema, response: RoomViewSchema },
+  joinRoom: { method: "POST", path: "/api/rooms/:code/join", body: RoomJoinSchema, response: RoomViewSchema },
+  roomMaps: { method: "POST", path: "/api/rooms/:code/maps", body: RoomMapsSchema, response: RoomViewSchema },
+  roomPin: { method: "POST", path: "/api/rooms/:code/pin", body: RoomPinSchema, response: RoomViewSchema },
   roomAnswer: { method: "POST", path: "/api/rooms/:code/answer", body: RoomAnswerSchema, response: RoomViewSchema },
   advanceRoom: { method: "POST", path: "/api/rooms/:code/next", body: RoomNextSchema, response: RoomViewSchema },
   /** Public. Send the chosen id as X-Question-Language on every request. */

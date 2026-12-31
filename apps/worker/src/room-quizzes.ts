@@ -11,7 +11,7 @@ export function prepareQuiz(input: SavedQuiz | "2026", language: Language, count
     // the previously played set so even a 50-question round has no repeats.
     const seen = new Set(yearSeen);
     const pool = shuffled([...year.keys()], Math.random);
-    const draw = [...pool.filter(i => !seen.has(i)), ...pool.filter(i => seen.has(i))].slice(0, count);
+    const draw = [...pool.filter(i => !seen.has(i)), ...pool.filter(i => seen.has(i)).sort((a, b) => yearSeen.lastIndexOf(a) - yearSeen.lastIndexOf(b))].slice(0, count);
     return {
       quiz: { kind: "2026", id: input, title: topic },
       questions: draw.map(yearIndex => {

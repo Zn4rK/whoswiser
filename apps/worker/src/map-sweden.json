@@ -1,0 +1,452 @@
+[
+  {
+    "lat": 55.613333,
+    "lon": 12.976389,
+    "source": "https://sv.wikipedia.org/wiki/Turning_Torso",
+    "sv": {
+      "name": "Turning Torso",
+      "question": "Var står den vridna skyskrapan Turning Torso?",
+      "fact": "Tornet i Västra Hamnen i Malmö är 193 meter högt. Det var högst i Sverige fram till 2022."
+    },
+    "en": {
+      "name": "Turning Torso",
+      "question": "Where is the twisting skyscraper called Turning Torso?",
+      "fact": "The 193-metre tower in Malmö’s Western Harbour was Sweden’s tallest building until 2022."
+    }
+  },
+  {
+    "lat": 62.797778,
+    "lon": 17.938611,
+    "source": "https://sv.wikipedia.org/wiki/H%C3%B6gakustenbron",
+    "sv": {
+      "name": "Högakustenbron",
+      "question": "Var korsar E4:an Ångermanälven på Högakustenbron?",
+      "fact": "Bron mellan Härnösands och Kramfors kommuner har Golden Gate-bron i San Francisco som förebild."
+    },
+    "en": {
+      "name": "High Coast Bridge",
+      "question": "Where does the E4 cross the Ångerman River on the High Coast Bridge?",
+      "fact": "The bridge between Härnösand and Kramfors municipalities was inspired by San Francisco’s Golden Gate Bridge."
+    }
+  },
+  {
+    "lat": 59.293611,
+    "lon": 18.083333,
+    "source": "https://sv.wikipedia.org/wiki/Globen",
+    "sv": {
+      "name": "Avicii Arena",
+      "question": "Var ligger Globen, där Eurovision avgjordes 2016?",
+      "fact": "Globen i Johanneshov i Stockholm fick namnet Avicii Arena 2021 för att hedra Tim Bergling."
+    },
+    "en": {
+      "name": "Avicii Arena",
+      "question": "Where is the giant globe that hosted the 2016 Eurovision Song Contest?",
+      "fact": "Stockholm’s Globe was renamed Avicii Arena in 2021 in honour of Swedish DJ Tim Bergling."
+    }
+  },
+  {
+    "lat": 67.850139,
+    "lon": 20.290278,
+    "source": "https://sv.wikipedia.org/wiki/Kiruna_kyrka",
+    "sv": {
+      "name": "Kiruna kyrka",
+      "question": "Var står Kiruna kyrka efter den stora flytten 2025?",
+      "fact": "Den 19 och 20 augusti flyttades hela kyrkan till Kirunas nya centrum, cirka 2,5 kilometer från den gamla platsen."
+    },
+    "en": {
+      "name": "Kiruna Church",
+      "question": "Where does Kiruna Church stand after its big move in 2025?",
+      "fact": "On 19 and 20 August, the entire church travelled about 2.5 kilometres to Kiruna’s new town centre."
+    }
+  },
+  {
+    "lat": 57.705833,
+    "lon": 11.987222,
+    "source": "https://sv.wikipedia.org/wiki/Ullevi",
+    "sv": {
+      "name": "Ullevi",
+      "question": "Var ligger Ullevi, arenan som byggdes för fotbolls-VM 1958?",
+      "fact": "På samma arena i Göteborg tävlade världens bästa friidrottare om VM-medaljer 1995."
+    },
+    "en": {
+      "name": "Ullevi",
+      "question": "Where is Ullevi, the stadium built for the 1958 FIFA World Cup?",
+      "fact": "The same stadium in Gothenburg hosted the World Athletics Championships in 1995."
+    }
+  },
+  {
+    "lat": 61.10556,
+    "lon": 13.30417,
+    "source": "https://sv.wikipedia.org/wiki/Berga,_Malung-S%C3%A4lens_kommun",
+    "sv": {
+      "name": "Berga by",
+      "question": "Var ligger byn där skidåkarna startar i Vasaloppet?",
+      "fact": "Sedan 1961 går starten i Berga by, strax söder om Sälen i Dalarna."
+    },
+    "en": {
+      "name": "Berga village",
+      "question": "Where is the village where skiers start the Vasaloppet race?",
+      "fact": "Since 1961 the race has started in Berga, just south of Sälen in the province of Dalarna."
+    }
+  },
+  {
+    "lat": 56.197983,
+    "lon": 16.3988,
+    "source": "https://sv.wikipedia.org/wiki/L%C3%A5nge_Jan",
+    "sv": {
+      "name": "Långe Jan",
+      "question": "Var lyser Långe Jan, Sveriges högsta fyr?",
+      "fact": "Den 41,6 meter höga fyren på Ölands södra udde tändes för första gången den 1 november 1785."
+    },
+    "en": {
+      "name": "Långe Jan",
+      "question": "Where is Långe Jan, Sweden’s tallest lighthouse?",
+      "fact": "The 41.6-metre lighthouse at the southern tip of Öland first shone on 1 November 1785."
+    }
+  },
+  {
+    "lat": 57.13417,
+    "lon": 12.71417,
+    "source": "https://sv.wikipedia.org/wiki/Gek%C3%A5s",
+    "sv": {
+      "name": "Gekås Ullared",
+      "question": "Var ligger lågprisvaruhuset från tv-serien Ullared?",
+      "fact": "Göran Karlsson grundade Gekås 1963 i Ullared i Halland."
+    },
+    "en": {
+      "name": "Gekås Ullared",
+      "question": "Where is the giant discount store featured in the Swedish reality show Ullared?",
+      "fact": "Göran Karlsson founded Gekås in 1963 in the village of Ullared in Halland."
+    }
+  },
+  {
+    "lat": 59.858131,
+    "lon": 17.633578,
+    "source": "https://sv.wikipedia.org/wiki/Uppsala_domkyrka",
+    "sv": {
+      "name": "Uppsala domkyrka",
+      "question": "Var ligger domkyrkan där Gustav Vasa är begravd?",
+      "fact": "Uppsala domkyrka är lika lång som tornen är höga. Båda måtten är 118,7 meter."
+    },
+    "en": {
+      "name": "Uppsala Cathedral",
+      "question": "Where is the cathedral where King Gustav Vasa is buried?",
+      "fact": "Uppsala Cathedral is as long as its towers are tall. Both measurements come to 118.7 metres."
+    }
+  },
+  {
+    "lat": 69.059969,
+    "lon": 20.548636,
+    "source": "https://sv.wikipedia.org/wiki/Treriksr%C3%B6set",
+    "sv": {
+      "name": "Treriksröset",
+      "question": "Var möts Sverige, Norge och Finland?",
+      "fact": "Vid Sveriges nordligaste punkt står ett gränsmärke i sjön Koltajaure. Det göts i betong 1926."
+    },
+    "en": {
+      "name": "Three-Country Cairn",
+      "question": "Where do the borders of Sweden, Norway and Finland meet?",
+      "fact": "A concrete marker cast in 1926 stands in Lake Koltajaure at Sweden’s northernmost point."
+    }
+  },
+  {
+    "lat": 57.6745,
+    "lon": 15.8435,
+    "source": "https://sv.wikipedia.org/wiki/Astrid_Lindgrens_v%C3%A4rld",
+    "sv": {
+      "name": "Astrid Lindgrens Värld",
+      "question": "Var ligger Astrid Lindgrens Värld, där du kan träffa Pippi och Emil?",
+      "fact": "Parken i Vimmerby hette först Sagobyn. Där byggde tre familjer en miniatyr av Katthult 1981."
+    },
+    "en": {
+      "name": "Astrid Lindgren’s World",
+      "question": "Where is Astrid Lindgren’s World, the theme park where you can meet Pippi Longstocking?",
+      "fact": "Three families in Vimmerby built a miniature version of Emil’s farm, Katthult, in 1981. The park was first called Sagobyn."
+    }
+  },
+  {
+    "lat": 60.948528,
+    "lon": 15.104306,
+    "source": "https://sv.wikipedia.org/wiki/Dalhalla",
+    "sv": {
+      "name": "Dalhalla",
+      "question": "Var ligger Dalhalla, konsertscenen i ett gammalt kalkbrott?",
+      "fact": "1990 slutade man bryta kalk utanför Rättvik. Tre år senare invigdes utomhusscenen."
+    },
+    "en": {
+      "name": "Dalhalla",
+      "question": "Where is Dalhalla, the concert venue in a former limestone quarry?",
+      "fact": "Quarrying outside Rättvik stopped in 1990. Three years later, the open-air venue opened."
+    }
+  },
+  {
+    "lat": 63.19028,
+    "lon": 14.65806,
+    "source": "https://sv.wikipedia.org/wiki/%C3%96stersunds_skidstadion",
+    "sv": {
+      "name": "Östersunds skidstadion",
+      "question": "Var ligger Sveriges nationalarena för skidskytte?",
+      "fact": "Två kilometer från centrala Östersund kan du åka skidor året runt. På sommaren är det rullskidor som gäller."
+    },
+    "en": {
+      "name": "Östersund Ski Stadium",
+      "question": "Where is Sweden’s national biathlon stadium?",
+      "fact": "Just two kilometres from central Östersund, you can ski all year round. In summer, you switch to roller skis."
+    }
+  },
+  {
+    "lat": 55.3825,
+    "lon": 14.05417,
+    "source": "https://sv.wikipedia.org/wiki/Ales_stenar",
+    "sv": {
+      "name": "Ales stenar",
+      "question": "Var bildar 59 stenar ett skepp med utsikt över havet?",
+      "fact": "Skeppet vid Kåseberga på Skånes sydkust är 67 meter långt. Varje sten väger omkring fem ton."
+    },
+    "en": {
+      "name": "Ale’s Stones",
+      "question": "Where do 59 boulders form the outline of a ship overlooking the sea?",
+      "fact": "The stone ship at Kåseberga on the south coast of Skåne is 67 metres long. Each boulder weighs about five tonnes."
+    }
+  },
+  {
+    "lat": 59.25611,
+    "lon": 17.21917,
+    "source": "https://sv.wikipedia.org/wiki/Gripsholms_slott",
+    "sv": {
+      "name": "Gripsholms slott",
+      "question": "Var ligger slottet där det uppstoppade lejonet Leo bor?",
+      "fact": "På Gripsholms slott i Mariefred finns också Statens porträttsamling med över 5 000 verk."
+    },
+    "en": {
+      "name": "Gripsholm Castle",
+      "question": "Where is the royal castle that’s home to a stuffed lion called Leo?",
+      "fact": "Gripsholm Castle in Mariefred also houses Sweden’s National Portrait Collection, with over 5,000 works."
+    }
+  },
+  {
+    "lat": 65.64611,
+    "lon": 22.02861,
+    "source": "https://sv.wikipedia.org/wiki/Gammelstads_kyrkstad",
+    "sv": {
+      "name": "Gammelstads kyrkstad",
+      "question": "Var ligger Gammelstad, Sveriges största kyrkstad?",
+      "fact": "Runt Nederluleå kyrka utanför Luleå ligger 404 kyrkstugor. Kyrkstaden blev världsarv 1996."
+    },
+    "en": {
+      "name": "Gammelstad Church Town",
+      "question": "Where is Gammelstad, Sweden’s largest church town?",
+      "fact": "The 404 cottages around Nederluleå Church near Luleå became part of a UNESCO World Heritage Site in 1996."
+    }
+  },
+  {
+    "lat": 58.65444,
+    "lon": 16.46639,
+    "source": "https://sv.wikipedia.org/wiki/Kolm%C3%A5rdens_djurpark",
+    "sv": {
+      "name": "Kolmårdens djurpark",
+      "question": "Var ligger Nordens största djurpark, där du också kan besöka Bamses Värld?",
+      "fact": "Kolmårdens djurpark öppnade 1965 på norra sidan av Bråviken nära Norrköping."
+    },
+    "en": {
+      "name": "Kolmården Wildlife Park",
+      "question": "Where is Kolmården, the largest zoo in the Nordic countries?",
+      "fact": "The zoo opened in 1965 on the north shore of Bråviken Bay near Norrköping."
+    }
+  },
+  {
+    "lat": 60.59889,
+    "lon": 15.61222,
+    "source": "https://sv.wikipedia.org/wiki/Falu_koppargruva",
+    "sv": {
+      "name": "Falu gruva",
+      "question": "Var ligger den gamla koppargruvan som gjorde Falun känt?",
+      "fact": "1992 tog gruvbrytningen i Falun slut. Nio år senare blev gruvan en del av ett världsarv."
+    },
+    "en": {
+      "name": "Falun Mine",
+      "question": "Where is the historic copper mine that put Falun on the map?",
+      "fact": "Mining in Falun came to an end in 1992. Nine years later, the mine became part of a World Heritage Site."
+    }
+  },
+  {
+    "lat": 63.43083,
+    "lon": 13.09306,
+    "source": "https://sv.wikipedia.org/wiki/%C3%85reskutan",
+    "sv": {
+      "name": "Åreskutan",
+      "question": "Var ligger Åreskutans topp, 1 420 meter över havet?",
+      "fact": "Enligt en jämtländsk sägen härskar jätten Rut i Skut över fjället på nätterna."
+    },
+    "en": {
+      "name": "Åreskutan",
+      "question": "Where is the summit of Åreskutan, 1,420 metres above sea level?",
+      "fact": "A legend from Jämtland says that a giant named Rut i Skut rules the mountain at night."
+    }
+  },
+  {
+    "lat": 57.64167,
+    "lon": 18.2975,
+    "source": "https://sv.wikipedia.org/wiki/Visby_domkyrka",
+    "sv": {
+      "name": "Visby domkyrka",
+      "question": "Var på Gotland ligger den medeltida domkyrkan Sankta Maria?",
+      "fact": "När kyrkan i Visby invigdes 1225 hade den två kyrkoherdar, en för de tysktalande och en för gutarna."
+    },
+    "en": {
+      "name": "Visby Cathedral",
+      "question": "Where on Gotland is the medieval Cathedral of Saint Mary?",
+      "fact": "When the church in Visby was consecrated in 1225, it had two vicars, one for German speakers and one for the local islanders."
+    }
+  },
+  {
+    "lat": 59.4075,
+    "lon": 13.500833,
+    "source": "https://sv.wikipedia.org/wiki/L%C3%B6fbergs_Arena",
+    "sv": {
+      "name": "Löfbergs Arena",
+      "question": "Var spelar Färjestad BK sina hemmamatcher i ishockey?",
+      "fact": "Färjestad slog Djurgården med 6–1 i den första hockeymatchen på Löfbergs Arena i Karlstad 2001."
+    },
+    "en": {
+      "name": "Löfbergs Arena",
+      "question": "Where does Färjestad BK play its home ice hockey games?",
+      "fact": "Färjestad beat Djurgården 6–1 in the first ice hockey game at Löfbergs Arena in Karlstad in 2001."
+    }
+  },
+  {
+    "lat": 56.1614,
+    "lon": 15.5995,
+    "source": "https://sv.wikipedia.org/wiki/Marinmuseum",
+    "sv": {
+      "name": "Marinmuseum",
+      "question": "Var kan du se ubåtarna Hajen och Neptun på Marinmuseum?",
+      "fact": "På Stumholmen i Karlskrona byggde man en hel utställningshall runt Neptun och Sveriges första ubåt, Hajen."
+    },
+    "en": {
+      "name": "Swedish Naval Museum",
+      "question": "Where can you see the submarines Hajen and Neptun at the Swedish Naval Museum?",
+      "fact": "On Stumholmen island in Karlskrona, an entire exhibition hall was built around Neptun and Sweden’s first submarine, Hajen."
+    }
+  },
+  {
+    "lat": 61.63611,
+    "lon": 12.68833,
+    "source": "https://sv.wikipedia.org/wiki/Njupesk%C3%A4r",
+    "sv": {
+      "name": "Njupeskär",
+      "question": "Var ligger Njupeskär, vattenfallet med 70 meters fritt fall?",
+      "fact": "Njupeskär i Fulufjällets nationalpark i nordvästra Dalarna har en total fallhöjd på 93 meter."
+    },
+    "en": {
+      "name": "Njupeskär",
+      "question": "Where does the Njupeskär waterfall plunge 70 metres in a single drop?",
+      "fact": "The total drop at Njupeskär in Fulufjället National Park in north-western Dalarna is 93 metres."
+    }
+  },
+  {
+    "lat": 64.75194,
+    "lon": 20.95417,
+    "source": "https://sv.wikipedia.org/wiki/Sara_kulturhus",
+    "sv": {
+      "name": "Sara kulturhus",
+      "question": "Var ligger kulturhuset som fått namn efter författaren Sara Lidman?",
+      "fact": "Sara kulturhus i Skellefteå invigdes 2021. Sara Lidman växte upp i det som i dag är Skellefteå kommun."
+    },
+    "en": {
+      "name": "Sara Cultural Centre",
+      "question": "Where is the cultural centre named after Swedish writer Sara Lidman?",
+      "fact": "The Sara Cultural Centre opened in Skellefteå in 2021. Lidman grew up in what is now Skellefteå Municipality."
+    }
+  },
+  {
+    "lat": 59.288056,
+    "lon": 15.225278,
+    "source": "https://sv.wikipedia.org/wiki/Svampen,_%C3%96rebro",
+    "sv": {
+      "name": "Svampen",
+      "question": "Var står Svampen, vattentornet som rymmer nio miljoner liter?",
+      "fact": "Svampen i Örebro är 58 meter hög. År 1971 byggdes en ännu större kopia i Saudiarabiens huvudstad Riyadh."
+    },
+    "en": {
+      "name": "Svampen",
+      "question": "Where is the mushroom-shaped water tower that holds nine million litres?",
+      "fact": "Svampen in Örebro is 58 metres tall. An even larger copy was built in Riyadh, Saudi Arabia, in 1971."
+    }
+  },
+  {
+    "lat": 58.35306,
+    "lon": 11.22694,
+    "source": "https://sv.wikipedia.org/wiki/Sm%C3%B6genbryggan",
+    "sv": {
+      "name": "Smögenbryggan",
+      "question": "Var kan du strosa längs den 640 meter långa Smögenbryggan?",
+      "fact": "Bryggan i Bohuslän börjar vid Smögens fiskauktion. Fortsätter du förbi träbryggan kommer du till badplatsen Vallevik."
+    },
+    "en": {
+      "name": "Smögen Boardwalk",
+      "question": "Where can you stroll along the 640-metre wooden boardwalk in Smögen?",
+      "fact": "The boardwalk in Bohuslän starts at the Smögen fish auction. Walk past the end of the wooden section to reach Vallevik beach."
+    }
+  },
+  {
+    "lat": 68.35833,
+    "lon": 18.78417,
+    "source": "https://sv.wikipedia.org/wiki/Abisko_turiststation",
+    "sv": {
+      "name": "Abisko turiststation",
+      "question": "Var ligger fjällstationen vid Kungsledens norra ände?",
+      "fact": "Kungsleden går från Abisko till Hemavan. Turiststationen i Abisko började som bostäder för ingenjörer vid järnvägsbygget."
+    },
+    "en": {
+      "name": "Abisko Tourist Station",
+      "question": "Where is the mountain lodge at the northern end of the Kungsleden hiking trail?",
+      "fact": "The trail runs from Abisko to Hemavan. The lodge in Abisko started out as housing for engineers building the railway."
+    }
+  },
+  {
+    "lat": 56.65806,
+    "lon": 16.35556,
+    "source": "https://sv.wikipedia.org/wiki/Kalmar_slott",
+    "sv": {
+      "name": "Kalmar slott",
+      "question": "Var ligger slottet som stod i centrum när Kalmarunionen bildades 1397?",
+      "fact": "På Slottsholmen i Kalmar byggdes troligen ett försvarstorn redan i slutet av 1100-talet."
+    },
+    "en": {
+      "name": "Kalmar Castle",
+      "question": "Where is the castle where the Kalmar Union took shape in 1397?",
+      "fact": "A defensive tower probably stood on the island of Slottsholmen in Kalmar as early as the late 1100s."
+    }
+  },
+  {
+    "lat": 59.781267,
+    "lon": 13.233208,
+    "source": "https://sv.wikipedia.org/wiki/M%C3%A5rbacka",
+    "sv": {
+      "name": "Mårbacka",
+      "question": "Var ligger Mårbacka, gården där Selma Lagerlöf föddes?",
+      "fact": "Med prispengarna från Nobelpriset i litteratur 1909 kunde Selma Lagerlöf köpa tillbaka hela gården i Värmland året därpå."
+    },
+    "en": {
+      "name": "Mårbacka",
+      "question": "Where is Mårbacka, the estate where author Selma Lagerlöf was born?",
+      "fact": "After winning the 1909 Nobel Prize in Literature, Lagerlöf used the prize money to buy back the whole estate in Värmland."
+    }
+  },
+  {
+    "lat": 65.7178,
+    "lon": 15.2925,
+    "source": "https://sv.wikipedia.org/wiki/Ingemarbacken",
+    "sv": {
+      "name": "Ingemarbacken",
+      "question": "Var ligger skidbacken i Tärnaby som fått sitt namn efter Ingemar Stenmark?",
+      "fact": "År 2006 ville Storumans kommun bygga tak över Ingemarbacken. En av förebilderna var en skidanläggning i Dubai."
+    },
+    "en": {
+      "name": "Ingemarbacken",
+      "question": "Where is the ski slope in Tärnaby named after ski legend Ingemar Stenmark?",
+      "fact": "In 2006 Storuman Municipality proposed putting a roof over the slope, inspired in part by an indoor ski resort in Dubai."
+    }
+  }
+]

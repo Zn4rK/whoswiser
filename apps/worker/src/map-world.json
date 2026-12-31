@@ -1,0 +1,497 @@
+[
+  {
+    "lat": 48.858222,
+    "lon": 2.2945,
+    "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+    "sv": {
+      "name": "Eiffeltornet",
+      "question": "Var står järntornet som byggdes till världsutställningen 1889?",
+      "fact": "Högt uppe i Eiffeltornet i Paris hade Gustave Eiffel en egen lägenhet. Där tog han emot gäster som Thomas Edison."
+    },
+    "en": {
+      "name": "Eiffel Tower",
+      "question": "Where is the iron tower built for the 1889 World’s Fair?",
+      "fact": "Gustave Eiffel had his own apartment high up in the Eiffel Tower in Paris. His guests included Thomas Edison."
+    }
+  },
+  {
+    "lat": 41.8903,
+    "lon": 12.4922,
+    "source": "https://en.wikipedia.org/wiki/Colosseum",
+    "sv": {
+      "name": "Colosseum",
+      "question": "Var kämpade gladiatorerna i Colosseum?",
+      "fact": "När Colosseum i Rom stod klart år 80 var det antikens största amfiteater."
+    },
+    "en": {
+      "name": "Colosseum",
+      "question": "Where did gladiators fight in the Colosseum?",
+      "fact": "Completed in AD 80, the Colosseum in Rome was the largest amphitheatre of the ancient world."
+    }
+  },
+  {
+    "lat": 51.5007,
+    "lon": -0.1245,
+    "source": "https://en.wikipedia.org/wiki/Big_Ben",
+    "sv": {
+      "name": "Big Ben",
+      "question": "Var hör du Big Ben slå vid parlamentet?",
+      "fact": "Big Ben är egentligen smeknamnet på den stora klockan. Själva tornet i London heter Elizabeth Tower sedan 2012."
+    },
+    "en": {
+      "name": "Big Ben",
+      "question": "Where can you hear Big Ben chime beside the Houses of Parliament?",
+      "fact": "Big Ben is really the nickname of the great bell. The London tower itself was renamed Elizabeth Tower in 2012."
+    }
+  },
+  {
+    "lat": 41.40369,
+    "lon": 2.17433,
+    "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+    "sv": {
+      "name": "Sagrada Família",
+      "question": "Var ligger Gaudís basilika Sagrada Família?",
+      "fact": "Bygget i Barcelona började 1882. Först året därpå tog Antoni Gaudí över och ritade om kyrkan."
+    },
+    "en": {
+      "name": "Sagrada Família",
+      "question": "Where is Gaudí’s basilica, the Sagrada Família?",
+      "fact": "Construction began in Barcelona in 1882. A year later, Antoni Gaudí took over and radically changed the design."
+    }
+  },
+  {
+    "lat": 37.9715,
+    "lon": 23.7266,
+    "source": "https://en.wikipedia.org/wiki/Parthenon",
+    "sv": {
+      "name": "Parthenon",
+      "question": "Var står templet Parthenon på Akropolis?",
+      "fact": "Templet i Aten var helgat åt gudinnan Athena."
+    },
+    "en": {
+      "name": "Parthenon",
+      "question": "Where does the Parthenon stand on the Acropolis?",
+      "fact": "The temple in Athens was dedicated to the goddess Athena."
+    }
+  },
+  {
+    "lat": 64.14583,
+    "lon": -21.9425,
+    "source": "https://en.wikipedia.org/wiki/Reykjav%C3%ADk",
+    "sv": {
+      "name": "Reykjavík",
+      "question": "Var ligger den nordligaste huvudstaden i ett självständigt land?",
+      "fact": "Reykjavík ligger på sydvästra Island. Grönlands huvudstad Nuuk ligger faktiskt lite längre norrut."
+    },
+    "en": {
+      "name": "Reykjavík",
+      "question": "Where is the world’s northernmost capital of an independent country?",
+      "fact": "Reykjavík is in south-western Iceland. Greenland’s capital, Nuuk, is actually a little farther north."
+    }
+  },
+  {
+    "lat": 40.68917,
+    "lon": -74.04444,
+    "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+    "sv": {
+      "name": "Frihetsgudinnan",
+      "question": "Var höjer Frihetsgudinnan sin fackla på Liberty Island?",
+      "fact": "Kopparstatyn i New Yorks hamn var en gåva från det franska folket till USA."
+    },
+    "en": {
+      "name": "Statue of Liberty",
+      "question": "Where does the Statue of Liberty hold her torch aloft on Liberty Island?",
+      "fact": "The copper-clad statue in New York Harbor was a gift from the people of France to the United States."
+    }
+  },
+  {
+    "lat": 37.81972,
+    "lon": -122.47861,
+    "source": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+    "sv": {
+      "name": "Golden Gate-bron",
+      "question": "Var kan du köra över den orangeröda Golden Gate-bron?",
+      "fact": "Färgen på bron vid San Francisco heter International Orange. Den gör det lättare att se bron i dimma."
+    },
+    "en": {
+      "name": "Golden Gate Bridge",
+      "question": "Where can you drive across the orange-red Golden Gate Bridge?",
+      "fact": "The San Francisco bridge is painted International Orange. The colour helps it stand out in fog."
+    }
+  },
+  {
+    "lat": 43.642556,
+    "lon": -79.387083,
+    "source": "https://en.wikipedia.org/wiki/CN_Tower",
+    "sv": {
+      "name": "CN Tower",
+      "question": "Var står CN Tower, Kanadas 553 meter höga utsiktstorn?",
+      "fact": "CN Tower i Toronto stod klart 1976. Bokstäverna kommer från järnvägsbolaget Canadian National som byggde tornet."
+    },
+    "en": {
+      "name": "CN Tower",
+      "question": "Where is Canada’s 553-metre CN Tower?",
+      "fact": "Toronto’s CN Tower was completed in 1976. Its initials come from Canadian National, the railway company that built it."
+    }
+  },
+  {
+    "lat": 20.68306,
+    "lon": -88.56861,
+    "source": "https://en.wikipedia.org/wiki/Chichen_Itza",
+    "sv": {
+      "name": "Chichén Itzá",
+      "question": "Var ligger mayastaden Chichén Itzá med sin berömda trappyramid?",
+      "fact": "Pyramiden på Yucatánhalvön i Mexiko är ett tempel åt Kukulcán. På spanska kallas den El Castillo."
+    },
+    "en": {
+      "name": "Chichén Itzá",
+      "question": "Where is Chichén Itzá, the Maya city with a famous stepped pyramid?",
+      "fact": "The pyramid on Mexico’s Yucatán Peninsula is the Temple of Kukulcán. Its Spanish name is El Castillo."
+    }
+  },
+  {
+    "lat": 23.13667,
+    "lon": -82.35889,
+    "source": "https://en.wikipedia.org/wiki/Havana",
+    "sv": {
+      "name": "Havanna",
+      "question": "Var ligger Kubas huvudstad Havanna?",
+      "fact": "På spanska heter staden La Habana. Här ligger också Kubas viktigaste hamn."
+    },
+    "en": {
+      "name": "Havana",
+      "question": "Where is Havana, the capital of Cuba?",
+      "fact": "Known as La Habana in Spanish, the city is also Cuba’s main port."
+    }
+  },
+  {
+    "lat": 8.9711,
+    "lon": -79.5347,
+    "source": "https://en.wikipedia.org/wiki/Panama_City",
+    "sv": {
+      "name": "Panama City",
+      "question": "Var ligger huvudstaden vid Panamakanalens inlopp från Stilla havet?",
+      "fact": "Panama City grundades redan 1519 och är landets största stad."
+    },
+    "en": {
+      "name": "Panama City",
+      "question": "Where is the capital city at the Pacific entrance to the Panama Canal?",
+      "fact": "Founded in 1519, Panama City is also the country’s largest city."
+    }
+  },
+  {
+    "lat": -22.95194,
+    "lon": -43.21056,
+    "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+    "sv": {
+      "name": "Kristusstatyn i Rio",
+      "question": "Var breder den stora Kristusstatyn ut armarna på berget Corcovado?",
+      "fact": "Statyn i Rio de Janeiro i Brasilien är 30 meter hög utan sockel. Mellan fingertopparna är det 28 meter."
+    },
+    "en": {
+      "name": "Christ the Redeemer",
+      "question": "Where does Christ the Redeemer stretch out his arms on Mount Corcovado?",
+      "fact": "The statue in Rio de Janeiro, Brazil, stands 30 metres tall without its pedestal. Its arms span 28 metres."
+    }
+  },
+  {
+    "lat": -13.16333,
+    "lon": -72.54556,
+    "source": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "sv": {
+      "name": "Machu Picchu",
+      "question": "Var ligger inkastaden Machu Picchu högt uppe i Anderna?",
+      "fact": "På 2 430 meters höjd i Peru byggde inkafolket bland annat Soltemplet och De tre fönstrens tempel."
+    },
+    "en": {
+      "name": "Machu Picchu",
+      "question": "Where is Machu Picchu, the Inca settlement high in the Andes?",
+      "fact": "At 2,430 metres above sea level in Peru, the Inca built the Temple of the Sun and the Temple of the Three Windows."
+    }
+  },
+  {
+    "lat": -25.68667,
+    "lon": -54.44472,
+    "source": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+    "sv": {
+      "name": "Iguazúfallen",
+      "question": "Var dånar Iguazúfallen på gränsen mellan Brasilien och Argentina?",
+      "fact": "Vattenfallen ligger mellan den brasilianska delstaten Paraná och den argentinska provinsen Misiones."
+    },
+    "en": {
+      "name": "Iguazú Falls",
+      "question": "Where do the Iguazú Falls thunder over the border between Brazil and Argentina?",
+      "fact": "The falls lie between the Brazilian state of Paraná and the Argentine province of Misiones."
+    }
+  },
+  {
+    "lat": -20.133775,
+    "lon": -67.4891333,
+    "source": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+    "sv": {
+      "name": "Salar de Uyuni",
+      "question": "Var ligger Salar de Uyuni, världens största saltöken?",
+      "fact": "Saltöknen i sydvästra Bolivia är så platt att forskare använder den för att kalibrera satellitinstrument."
+    },
+    "en": {
+      "name": "Salar de Uyuni",
+      "question": "Where is Salar de Uyuni, the world’s largest salt flat?",
+      "fact": "This part of south-western Bolivia is so flat that scientists use it to calibrate satellite instruments."
+    }
+  },
+  {
+    "lat": -64.77423,
+    "lon": -64.052718,
+    "source": "https://en.wikipedia.org/wiki/Palmer_Station",
+    "sv": {
+      "name": "Palmerstationen",
+      "question": "Var ligger Palmerstationen vid den del av Antarktis som pekar mot Sydamerika?",
+      "fact": "På ön Anvers ligger den enda amerikanska forskningsstationen i Antarktis norr om södra polcirkeln."
+    },
+    "en": {
+      "name": "Palmer Station",
+      "question": "Where is Palmer Station, off the part of Antarctica that points towards South America?",
+      "fact": "Anvers Island hosts the only US research station in Antarctica that lies north of the Antarctic Circle."
+    }
+  },
+  {
+    "lat": -33.96218,
+    "lon": 18.409883,
+    "source": "https://en.wikipedia.org/wiki/Table_Mountain",
+    "sv": {
+      "name": "Taffelberget",
+      "question": "Var ligger Taffelberget med sin nästan platta topp?",
+      "fact": "Redan 1929 öppnade linbanan till platån ovanför Kapstaden i Sydafrika."
+    },
+    "en": {
+      "name": "Table Mountain",
+      "question": "Where is the famously flat summit of Table Mountain?",
+      "fact": "The first cable car up to the plateau overlooking Cape Town, South Africa, opened in 1929."
+    }
+  },
+  {
+    "lat": 29.97917,
+    "lon": 31.13417,
+    "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "sv": {
+      "name": "Cheopspyramiden",
+      "question": "Var finns det enda av antikens sju underverk som ännu står kvar?",
+      "fact": "Den största pyramiden i Giza i Egypten byggdes som grav åt farao Cheops, även känd som Khufu."
+    },
+    "en": {
+      "name": "Great Pyramid of Giza",
+      "question": "Where is the only one of the Seven Wonders of the Ancient World still standing?",
+      "fact": "The largest pyramid at Giza in Egypt was built as a tomb for Pharaoh Khufu, also known as Cheops."
+    }
+  },
+  {
+    "lat": -3.07583,
+    "lon": 37.35333,
+    "source": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "sv": {
+      "name": "Kilimanjaro",
+      "question": "Var ligger Kilimanjaro, Afrikas högsta berg?",
+      "fact": "Vulkanen i Tanzania når 5 895 meter över havet och reser sig ungefär 4 900 meter över platån runt omkring."
+    },
+    "en": {
+      "name": "Mount Kilimanjaro",
+      "question": "Where is Mount Kilimanjaro, Africa’s highest mountain?",
+      "fact": "The volcano in Tanzania reaches 5,895 metres above sea level and rises about 4,900 metres above the surrounding plateau."
+    }
+  },
+  {
+    "lat": -17.92444,
+    "lon": 25.85667,
+    "source": "https://en.wikipedia.org/wiki/Victoria_Falls",
+    "sv": {
+      "name": "Victoriafallen",
+      "question": "Var störtar Zambezifloden ner över Victoriafallen?",
+      "fact": "Här på gränsen mellan Zambia och Zimbabwe är vattenfallet över 1,7 kilometer brett."
+    },
+    "en": {
+      "name": "Victoria Falls",
+      "question": "Where does the Zambezi River plunge over Victoria Falls?",
+      "fact": "On the border between Zambia and Zimbabwe, the waterfall stretches more than 1.7 kilometres across."
+    }
+  },
+  {
+    "lat": 14.69278,
+    "lon": -17.44667,
+    "source": "https://en.wikipedia.org/wiki/Dakar",
+    "sv": {
+      "name": "Dakar",
+      "question": "Var ligger Senegals huvudstad, som ofta var mål för Paris–Dakar-rallyt?",
+      "fact": "Dakar ligger på Cap Vert-halvön vid den västligaste punkten på Afrikas fastland."
+    },
+    "en": {
+      "name": "Dakar",
+      "question": "Where is Senegal’s capital, once a frequent finish for the Paris–Dakar Rally?",
+      "fact": "Dakar sits on the Cap-Vert peninsula at the westernmost tip of mainland Africa."
+    }
+  },
+  {
+    "lat": 27.175,
+    "lon": 78.0419,
+    "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "sv": {
+      "name": "Taj Mahal",
+      "question": "Var ligger det vita marmormausoleet Taj Mahal?",
+      "fact": "Shah Jahan lät bygga Taj Mahal i indiska Agra till minne av sin hustru Mumtaz Mahal."
+    },
+    "en": {
+      "name": "Taj Mahal",
+      "question": "Where is the white marble mausoleum called the Taj Mahal?",
+      "fact": "Shah Jahan commissioned the Taj Mahal in Agra, India, in memory of his wife Mumtaz Mahal."
+    }
+  },
+  {
+    "lat": 25.1972,
+    "lon": 55.2742,
+    "source": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "sv": {
+      "name": "Burj Khalifa",
+      "question": "Var står Burj Khalifa, världens högsta byggnad?",
+      "fact": "Skyskrapan i Dubai i Förenade Arabemiraten invigdes den 4 januari 2010. Den är 828 meter hög."
+    },
+    "en": {
+      "name": "Burj Khalifa",
+      "question": "Where is the Burj Khalifa, the world’s tallest building?",
+      "fact": "The 828-metre skyscraper in Dubai, United Arab Emirates, opened on 4 January 2010."
+    }
+  },
+  {
+    "lat": 35.36083,
+    "lon": 138.7275,
+    "source": "https://en.wikipedia.org/wiki/Mount_Fuji",
+    "sv": {
+      "name": "Fuji",
+      "question": "Var ligger vulkanen Fuji, Japans högsta berg?",
+      "fact": "Fuji är en aktiv vulkan på ön Honshu. Toppen når 3 776 meter över havet."
+    },
+    "en": {
+      "name": "Mount Fuji",
+      "question": "Where is Mount Fuji, Japan’s highest mountain?",
+      "fact": "Mount Fuji is an active volcano on the island of Honshu. Its summit is 3,776 metres above sea level."
+    }
+  },
+  {
+    "lat": 13.4125,
+    "lon": 103.86667,
+    "source": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "sv": {
+      "name": "Angkor Wat",
+      "question": "Var ligger Angkor Wat, templet som pryder Kambodjas flagga?",
+      "fact": "Angkor Wat vid Siem Reap byggdes som ett hinduiskt tempel men blev senare en buddhistisk helgedom."
+    },
+    "en": {
+      "name": "Angkor Wat",
+      "question": "Where is Angkor Wat, the temple on Cambodia’s flag?",
+      "fact": "Angkor Wat near Siem Reap was built as a Hindu temple and later became a Buddhist place of worship."
+    }
+  },
+  {
+    "lat": 39.91583,
+    "lon": 116.39083,
+    "source": "https://en.wikipedia.org/wiki/Forbidden_City",
+    "sv": {
+      "name": "Förbjudna staden",
+      "question": "Var ligger Förbjudna staden, palatset där Kinas kejsare bodde?",
+      "fact": "Förbjudna staden i Peking har varit hem åt 24 kejsare från dynastierna Ming och Qing."
+    },
+    "en": {
+      "name": "Forbidden City",
+      "question": "Where is the Forbidden City, the palace complex where China’s emperors lived?",
+      "fact": "The Forbidden City in Beijing was home to 24 emperors from the Ming and Qing dynasties."
+    }
+  },
+  {
+    "lat": 53.5,
+    "lon": 108,
+    "source": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "sv": {
+      "name": "Bajkalsjön",
+      "question": "Var ligger världens djupaste sjö?",
+      "fact": "Bajkalsjön i Sibirien är 1 642 meter djup och rymmer mer vatten än Nordamerikas fem stora sjöar tillsammans."
+    },
+    "en": {
+      "name": "Lake Baikal",
+      "question": "Where is the world’s deepest lake?",
+      "fact": "Siberia’s Lake Baikal is 1,642 metres deep and holds more water than all five of North America’s Great Lakes combined."
+    }
+  },
+  {
+    "lat": 1.283,
+    "lon": 103.833,
+    "source": "https://en.wikipedia.org/wiki/Singapore",
+    "sv": {
+      "name": "Singapore",
+      "question": "Var ligger Singapore, stadsstaten i Sydostasien?",
+      "fact": "Till Singapore hör förutom huvudön över 60 mindre öar och skär."
+    },
+    "en": {
+      "name": "Singapore",
+      "question": "Where is Singapore, the island city-state in Southeast Asia?",
+      "fact": "Besides its main island, Singapore includes more than 60 smaller islands and islets."
+    }
+  },
+  {
+    "lat": -33.85681,
+    "lon": 151.21514,
+    "source": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+    "sv": {
+      "name": "Operahuset i Sydney",
+      "question": "Var ligger det australiska operahuset med tak som liknar vita segel?",
+      "fact": "Dansken Jørn Utzon vann arkitekttävlingen 1957. Sexton år senare invigde drottning Elizabeth II operahuset i Sydney."
+    },
+    "en": {
+      "name": "Sydney Opera House",
+      "question": "Where is the Australian opera house with roofs that look like white sails?",
+      "fact": "Danish architect Jørn Utzon won the design competition in 1957. Sixteen years later, Queen Elizabeth II opened the Sydney Opera House."
+    }
+  },
+  {
+    "lat": -25.345,
+    "lon": 131.03611,
+    "source": "https://en.wikipedia.org/wiki/Uluru",
+    "sv": {
+      "name": "Uluru",
+      "question": "Var ligger den röda klippan Uluru, också känd som Ayers Rock?",
+      "fact": "Sandstensklippan i Australien reser sig 348 meter över marken. Större delen av den ligger under jord."
+    },
+    "en": {
+      "name": "Uluru",
+      "question": "Where is the red rock formation Uluru, also known as Ayers Rock?",
+      "fact": "This Australian sandstone formation rises 348 metres above the ground. Most of it is hidden underground."
+    }
+  },
+  {
+    "lat": -36.84847,
+    "lon": 174.76231,
+    "source": "https://en.wikipedia.org/wiki/Sky_Tower_(Auckland)",
+    "sv": {
+      "name": "Sky Tower",
+      "question": "Var står Sky Tower, det 328 meter höga utsiktstornet i Nya Zeeland?",
+      "fact": "Sky Tower i centrala Auckland används också för telekommunikation. Masten på toppen ingår i höjden."
+    },
+    "en": {
+      "name": "Sky Tower",
+      "question": "Where is Sky Tower, New Zealand’s 328-metre observation tower?",
+      "fact": "The tower in central Auckland also serves as a telecommunications hub. Its height includes the entire mast."
+    }
+  },
+  {
+    "lat": -18.1416,
+    "lon": 178.4419,
+    "source": "https://en.wikipedia.org/wiki/Suva",
+    "sv": {
+      "name": "Suva",
+      "question": "Var ligger Suva, Fijis huvudstad i Stilla havet?",
+      "fact": "Suva ligger på sydöstra sidan av ön Viti Levu. Här finns också Fijis viktigaste hamn."
+    },
+    "en": {
+      "name": "Suva",
+      "question": "Where is Suva, the capital of Fiji in the Pacific Ocean?",
+      "fact": "Suva lies on the south-east coast of Viti Levu. It is also Fiji’s main port."
+    }
+  }
+]

@@ -5,7 +5,7 @@ import {
   AnswerRequestSchema,
   CODE_ALPHABET,
   randomCode,
-  RoomAnswerSchema,
+  RoomAnswerSchema, RoomJoinSchema, RoomPinSchema, RoomMapsSchema,
   RoomCancelSchema,
   RoomCodeSchema,
   RoomCreateSchema,
@@ -171,8 +171,8 @@ app.get("/rooms/:code", async (c, next) => {
 
 app.post("/rooms/:code/join", async (c) => {
   const ticket = RoomTicketSchema.parse(c.req.header("X-Room-Ticket"));
-  const { name } = SignUpRequestSchema.parse(await c.req.json());
-  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).join(ticket, name, c.req.header(LANGUAGE_HEADER) ? c.var.language : undefined)));
+  const { name, mapSupport } = RoomJoinSchema.parse(await c.req.json());
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).join(ticket, name, c.req.header(LANGUAGE_HEADER) ? c.var.language : undefined, mapSupport)));
 });
 
 app.post("/rooms/:code/leave", async (c) => {
@@ -189,6 +189,13 @@ app.post("/rooms/:code/vote", async (c) => {
   if (!ticket) throw new GameError("unauthorized");
   const { game, ...vote } = RoomVoteRequestSchema.parse(await c.req.json());
   return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).vote(ticket, vote, game)));
+});
+
+app.post("/rooms/:code/pin", async (c) => {
+  const ticket = await roomSeat(c.req.raw.headers, c.env);
+  if (!ticket) throw new GameError("unauthorized");
+  const { index, x, y, game } = RoomPinSchema.parse(await c.req.json());
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).pin(ticket, index, { x, y }, game)));
 });
 
 app.post("/rooms/:code/answer", async (c) => {
@@ -289,6 +296,11 @@ app.post("/rooms/:code/quiz", async (c) => {
   if (!provider) throw new GameError("account_required");
   const quiz = await unwrap(userStub(c.env, id).savedQuiz(quizId));
   return c.json(await unwrap(stub.selectQuiz(id, game, quiz)));
+});
+
+app.post("/rooms/:code/maps", async (c) => {
+  const { game, enabled } = RoomMapsSchema.parse(await c.req.json());
+  return c.json(await unwrap(roomStub(c.env, RoomCodeSchema.parse(c.req.param("code"))).maps(c.var.userId, enabled, game)));
 });
 
 app.post("/rooms/:code/participation", async (c) => {

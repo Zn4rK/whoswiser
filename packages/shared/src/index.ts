@@ -17,3 +17,4 @@ export * from "./profile";
 export * from "./room";
 export * from "./international";
 export * from "./conflicts";
+export * from "./room-map";

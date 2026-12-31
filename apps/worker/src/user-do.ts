@@ -76,6 +76,9 @@ export class UserDO extends SqliteDurableObject<Env> {
     "0006_saved_quizzes": { chunks: [[
       "CREATE TABLE saved_quizzes (id TEXT PRIMARY KEY, data TEXT NOT NULL)",
     ]] },
+    "0007_room_history": { chunks: [[
+      "CREATE TABLE room_history (kind TEXT NOT NULL, item TEXT NOT NULL, PRIMARY KEY (kind, item))",
+    ]] },
   };
 
   constructor(ctx: DurableObjectState, env: Env) {
@@ -183,6 +186,22 @@ export class UserDO extends SqliteDurableObject<Env> {
     this.sql.exec("DELETE FROM saved_quizzes WHERE id=?", id);
   }
 
+  // Store only the ids actually shown. Replacing moves a repeated item to the
+  // end of its rotation without keeping opponents, guesses or the room code.
+  rememberRoomQuestion(kind: "regular" | "map" | "year", item: string): void {
+    this.sql.exec("INSERT OR REPLACE INTO room_history SELECT ?, ? WHERE EXISTS (SELECT 1 FROM profile)", kind, item);
+  }
+
+  roomHistory() {
+    const seen: string[] = [], mapSeen: string[] = [], yearSeen: number[] = [];
+    for (const { kind, item } of this.sql.exec<{ kind: string; item: string }>("SELECT kind, item FROM room_history ORDER BY rowid")) {
+      if (kind === "regular") seen.push(item);
+      else if (kind === "map") mapSeen.push(item);
+      else yearSeen.push(Number(item));
+    }
+    return { seen, mapSeen, yearSeen };
+  }
+
   trackRoom(code: string): boolean {
     if (!this.profile()) return false;
     this.sql.exec("INSERT OR IGNORE INTO hosted_rooms VALUES (?)", code);
@@ -208,7 +227,7 @@ export class UserDO extends SqliteDurableObject<Env> {
           userId, userId, userId, userId);
         // A Durable Object accepts at most five terms per compound SELECT.
         this.sql.exec("INSERT OR IGNORE INTO erase_queue (kind, target, owner) SELECT 'report', question_id, ? FROM reports WHERE note != ''", userId);
-        for (const table of ["profile", "name_sync", "hosted_rooms", "saved_quizzes", "duels", "pool_started", "pool_played", "seen", "answers", "skills", "reports"]) {
+        for (const table of ["profile", "name_sync", "hosted_rooms", "room_history", "saved_quizzes", "duels", "pool_started", "pool_played", "seen", "answers", "skills", "reports"]) {
           this.sql.exec(`DELETE FROM ${table}`);
         }
       });
