@@ -3,7 +3,7 @@ import * as L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import type { Language, MapPoint } from "@whoswiser/shared";
 import { mapLocation, mapPoint } from "../../../packages/shared/src/room-map";
-import { QuizTiles } from "./map-tiles";
+import { MAX_MAP_ZOOM, QuizTiles } from "./map-tiles";
 import fallback from "../../../brand/world.webp";
 
 export interface QuizMapProps {
@@ -32,15 +32,17 @@ function marker(at: L.LatLngExpression, text: string, color: string, priority: n
 export function QuizMap(props: QuizMapProps) {
   const ref = useRef<HTMLDivElement>(null);
   const latest = useRef(props);
-  const instance = useRef<L.Map | null>(null);
+  const instance = useRef<{ map: L.Map; tiles: QuizTiles } | null>(null);
   const { region, language, interactive, target, guesses, pin } = props;
   latest.current = props;
   useLayoutEffect(() => {
     const node = ref.current!;
-    const map = instance.current = L.map(node, {
-      maxBounds: world, maxBoundsViscosity: 1, minZoom: 0, maxZoom: 9, zoomSnap: .25,
+    const map = L.map(node, {
+      maxBounds: world, maxBoundsViscosity: 1, minZoom: 0, maxZoom: MAX_MAP_ZOOM, zoomSnap: .25,
       zoomControl: false, scrollWheelZoom: false, doubleClickZoom: false, attributionControl: false,
-      zoomAnimation: false, fadeAnimation: false, markerZoomAnimation: false,
+      // Retain the previous zoom level until the new tiles are ready.
+      zoomAnimation: !window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+      bounceAtZoomLimits: false,
     });
     function fit() {
       map.invalidateSize({ pan: false });
@@ -56,7 +58,8 @@ export function QuizMap(props: QuizMapProps) {
     // Public-domain Natural Earth overview underneath: visible immediately,
     // including when a tile fails or a TV cannot reach the tile service.
     L.imageOverlay(fallback, world, { pane: "tilePane", zIndex: 0 }).addTo(map);
-    new QuizTiles().addTo(map);
+    const tiles = new QuizTiles(() => latest.current.interactive).addTo(map);
+    instance.current = { map, tiles };
     const credits = L.control.attribution({ prefix: false }).addTo(map);
     credits.addAttribution(attribution);
     const creditBox = credits.getContainer()!;
@@ -74,17 +77,18 @@ export function QuizMap(props: QuizMapProps) {
   }, [region, !!target]);
 
   useLayoutEffect(() => {
-    const map = instance.current!;
+    const { map, tiles } = instance.current!;
     if (!interactive) return;
+    tiles.previews.addTo(map);
     const zoom = L.control.zoom({
       zoomInTitle: language === "sv" ? "Zooma in" : "Zoom in",
       zoomOutTitle: language === "sv" ? "Zooma ut" : "Zoom out",
     }).addTo(map);
-    return () => { zoom.remove(); };
+    return () => { zoom.remove(); tiles.previews.remove(); };
   }, [interactive, region, !!target, language]);
 
   useLayoutEffect(() => {
-    const map = instance.current!;
+    const { map } = instance.current!;
     const pins = L.layerGroup().addTo(map);
     function paint() {
       pins.clearLayers();
@@ -121,7 +125,9 @@ export function QuizMap(props: QuizMapProps) {
       });
     }
     paint();
-    map.on("moveend", paint);
+    // Leaflet already moves a draft pin. Only ranked guesses need to be
+    // laid out again when the viewport changes.
+    if (target && guesses?.length) map.on("moveend", paint);
     return () => { map.off("moveend", paint); pins.remove(); };
   }, [region, target, guesses, pin]);
   return <div ref={ref} aria-label={language === "sv" ? "Karta" : "Map"} style={{

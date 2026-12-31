@@ -345,6 +345,8 @@ Players have 30 seconds to zoom, place a pin and lock it. The Worker measures gr
 
 Android and iPhone embed the same React map at `/map` as the browser and TV. The bridge passes coordinates only. Leaflet draws unlabeled [OpenFreeMap](https://openfreemap.org/) vector tiles (© [OpenMapTiles](https://openmaptiles.org/), data from [OpenStreetMap](https://www.openstreetmap.org/copyright)) over a [Natural Earth](https://www.naturalearthdata.com/) overview in Web Mercator. Run `node scripts/e2e-maps.mjs` against the local Worker after building the web app.
 
+Players can zoom to level 12. During a drag, the phone loads tiles just beyond the viewport and reuses small previews from earlier zoom levels. Run `node scripts/e2e-map-gestures.mjs` to check touch input and tile loading with a simulated tile server.
+
 The host’s profile remembers the IDs of questions actually shown, including landmarks, across rooms and languages. It prioritizes unseen questions in the selected categories. The two map sets cover 80 locations in Sweden and 80 around the world, enough for 80 ten-question games with a fresh history. Cancelling leaves unplayed items available. Custom quizzes always play as written.
 
 ### Writing your own questions
