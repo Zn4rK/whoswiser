@@ -97,7 +97,7 @@ android {
         applicationId = "com.eagerpatch.whoswiser"
         minSdk = 26
         targetSdk = 36
-        versionCode = 47
+        versionCode = 48
         versionName = "1.0"
         buildConfigField("String", "ORIGIN", "\"$origin\"")
         buildConfigField("String", "CAST_ID", "\"$castId\"")
@@ -134,6 +134,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.9.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.browser:browser:1.8.0")
+    implementation("androidx.webkit:webkit:1.12.1")
     implementation("com.google.android.gms:play-services-cast-framework:22.0.0")
     implementation("com.google.zxing:core:3.5.3")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")

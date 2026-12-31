@@ -51,6 +51,7 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
             if (ticket != null) webSocket.send(buildJsonObject {
                 put("type", "guest")
                 put("ticket", ticket)
+                put("mapSupport", true)
             }.toString())
         }
 
@@ -81,20 +82,23 @@ internal class RoomSocket(origin: String, private val code: String, token: Strin
 
     suspend fun advance(index: Int, game: Int = 1) = send(index, null, game)
     suspend fun answer(index: Int, choice: Int, game: Int = 1) = send(index, choice, game)
+    suspend fun pin(index: Int, point: MapPin, game: Int) = send(index, null, game, point)
 
     /** False means the command was never queued and it is safe to use the HTTP fallback. */
-    private suspend fun send(index: Int, choice: Int?, game: Int): Boolean {
-        if (ticket != null && choice == null) return false
+    private suspend fun send(index: Int, choice: Int?, game: Int, pin: MapPin? = null): Boolean {
+        val answering = choice != null || pin != null
+        if (ticket != null && !answering) return false
         val active = socket ?: return false
         check(pending == null)
-        val move = Pending(game, index, choice != null)
+        val move = Pending(game, index, answering)
         pending = move
         try {
             val command = buildJsonObject {
-                put("type", if (choice == null) "next" else "answer")
+                put("type", if (pin != null) "pin" else if (answering) "answer" else "next")
                 put("index", index)
                 if (choice != null) put("choice", choice)
-                if (ticket != null || game > 1) put("game", game)
+                if (pin != null) putPin(pin)
+                if (ticket != null || game > 1 || pin != null) put("game", game)
             }
             if (!active.send(command.toString())) return false
             // A stale connection can accept a write locally without ever delivering it.

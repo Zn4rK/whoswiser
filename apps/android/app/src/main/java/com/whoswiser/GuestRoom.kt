@@ -27,6 +27,7 @@ internal fun GuestRoom(game: Game, page: Screen.Couch, points: PointAnchors, rec
             }
             if (room.quiz != null) RoomQuizTile(room)
             else room.voting?.let { GuestBallot(game, room, it) }
+            if (room.maps && room.quiz == null) Copy(txt(R.string.map_enabled), Ink, size = 15)
             GuestStatus(R.string.wait_host_start)
             LeaveRoom(game, room)
         } else {

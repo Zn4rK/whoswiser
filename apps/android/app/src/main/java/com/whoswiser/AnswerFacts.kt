@@ -31,6 +31,7 @@ internal fun Answer.feedback() = Feedback(elapsedMs.takeUnless { timedOut }, exp
 /** Pending taps never unlock facts. Even with a host snapshot, a shared display
  * gets only the public explanation after reveal and no personal clock. */
 internal fun Room.feedback(shared: Boolean): Feedback? {
+    if (map != null && phase != "reveal") return null
     val mine = !shared && playing && choice != null
     if (phase != "reveal" && !(phase == "question" && mine && yourAnswerCorrect != null)) return null
     return Feedback(yourElapsedMs.takeIf { mine }, details?.explanation)

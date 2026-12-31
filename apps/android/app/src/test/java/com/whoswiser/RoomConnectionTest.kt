@@ -99,6 +99,27 @@ class RoomConnectionTest : SwedishTextTest() {
         job.cancelAndJoin()
     }
 
+    @Test fun pinFallbackSendsOnlyTheSameCoordinatesAfterAFreshSnapshot() {
+        val map = asking.copy(map = RoomMap("se", 75))
+        val pin = MapPin(.25, .75)
+        visit(map) { visit ->
+            val committed = map.copy(choice = 0, answered = 1, map = map.map!!.copy(pin = pin))
+            visit.socket(map)
+            visit.socket(map)
+            visit.server.enqueue(MockResponse().setBody(wire.encodeToString(committed)))
+            val job = visit.resume(this, map)
+            visit.link.move(map, pin = pin)
+            assertEquals("""{"type":"pin","index":0,"x":0.25,"y":0.75,"game":2}""", visit.commands.receive())
+            assertEquals(map, visit.snapshots.receive())
+            assertEquals(committed, visit.snapshots.receive())
+            assertEquals("/api/rooms/ABC234/ws", visit.server.takeRequest().path)
+            val retry = visit.server.takeRequest()
+            assertEquals("/api/rooms/ABC234/pin", retry.path)
+            assertEquals("""{"game":2,"index":0,"x":0.25,"y":0.75}""", retry.body.readUtf8())
+            job.cancelAndJoin()
+        }
+    }
+
     @Test fun upgradeOutageUsesFreshSnapshotAndRetriesOnlySameUncommittedChoice() = visit(asking) { visit ->
         val committed = asking.copy(choice = 1, answered = 1)
         visit.socket(asking)

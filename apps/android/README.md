@@ -13,6 +13,22 @@ Från bygge 47 kan du välja 1–50 frågor under **Året 2026**. Använd ett sn
 Bekräfta med **Välj 20 frågor** eller det antal du valt. Du kan ändra antalet via
 **Byt quiz** fram tills spelet börjar. Frågorna lottas utan upprepning inom omgången.
 
+Från bygge 48 kan värden slå på **Kartfrågor** i en lobby med röstning. Valet visas
+när servern har stöd för kartor. Om någon deltagare har en äldre klient behöver
+den uppdateras innan kartfrågor kan aktiveras. En del av de vanliga frågorna byts
+ut mot platser i Sverige eller världen. Antalet frågor i omgången ändras inte.
+
+Tryck på kartan för att sätta eller flytta nålen och tryck på **Lås svar** inom
+30 sekunder. En träff inom 75 km i Sverige eller 250 km på världskartan ger en poäng.
+Efteråt visas rätt plats och numrerade gissningar med avstånd i ordning från närmast
+till längst bort. Vid skärmspegling hålls även värdens nål dold tills frågan stängs.
+
+Kartan på `https://whoswiser.com/map` visas i Android System WebView. Den får bara
+kartregion, interaktionsläge och kartkoordinater med resultat, aldrig spelarnamn,
+rumskod eller inloggningsuppgifter. Appen begär inte enhetens position. Vid lokal
+testning laddar debugversionen kartan från samma utvecklingsserver om appen är
+ansluten via `http://10.0.2.2:8787` eller `http://127.0.0.1:8787`.
+
 Skapa egna frågor med **Soffquiz → Mina quiz → Skapa quiz** efter inloggning. Du kan spara
 upp till 12 quiz med 1–20 frågor per quiz. Skriv fyra olika svar, markera det rätta och
 lägg till en förklaring om du vill. Tryck på **Lägg till fråga**, sedan **Spara quiz**.

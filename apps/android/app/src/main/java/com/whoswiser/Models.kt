@@ -159,6 +159,7 @@ internal fun questionCountLabel(total: Int) = if (total == 1) txt(R.string.one_q
     val awards: List<RoomAward> = emptyList(),
     val yourElapsedMs: Long? = null,
     val quiz: RoomQuiz? = null,
+    val maps: Boolean = false, val mapAvailable: Boolean? = null, val map: RoomMap? = null,
 ) {
     val questionCount get() = questionCountLabel(total)
     val winnerTitle: String get() {
@@ -180,12 +181,18 @@ internal fun questionCountLabel(total: Int) = if (total == 1) txt(R.string.one_q
     val playing get() = you != null
     val canCancel get() = phase == "question" || phase == "reveal"
     fun canRemove(name: String) = name != you && players.any { it.name == name }
-    val canAnswer get() = playing && phase == "question" && choice == null
+    val canAnswer get() = playing && phase == "question" && choice == null && map?.pin == null
     val ownScore get() = players.firstOrNull { it.name == you }?.score ?: 0
+    val correctCount get() = when {
+        phase != "reveal" -> 0
+        map != null -> map.guesses.count { it.correct }
+        correctChoice != null -> players.count { it.choice == correctChoice }
+        else -> 0
+    }
 
     val tally: String? get() {
-        if (phase != "reveal" || correctChoice == null) return null
-        return txt(R.string.tally, players.count { it.choice == correctChoice }, players.size)
+        if (phase != "reveal" || (correctChoice == null && map == null)) return null
+        return txt(R.string.tally, correctCount, players.size)
     }
 
     /** A locked personal answer alone is never permission to show the other players' picks. */
@@ -200,6 +207,10 @@ internal fun questionCountLabel(total: Int) = if (total == 1) txt(R.string.one_q
     fun namesFor(option: Int?, shared: Boolean = false) = votersFor(option, shared).map { it.label }
 
     fun playerAnswer(player: Player): String? {
+        if (phase == "reveal" && map != null) {
+            val guess = map.guesses.find { it.name == player.name } ?: return txt(R.string.no_answer)
+            return guess.label
+        }
         if (phase != "reveal" || correctChoice == null) return null
         val choice = player.choice ?: return txt(R.string.no_answer)
         val option = question?.options?.getOrNull(choice) ?: return null

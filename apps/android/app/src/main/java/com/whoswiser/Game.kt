@@ -34,13 +34,19 @@ sealed interface Screen {
         val room: Room, val deadline: Long?, val pendingChoice: Int? = null,
         val start: Long? = room.question?.let { deadline?.minus(it.timeLimitMs) },
         val hosting: Boolean = true,
+        val draftPin: MapPin? = null, val pendingPin: MapPin? = null,
     ) : Screen {
         // A reveal can be the first snapshot after a reconnect. Never replay its entrance.
         val introStart get() = start?.takeIf { room.phase == "question" } ?: 0L
 
-        fun accepts(index: Int, now: Long) = room.canAnswer && start != null && now >= start &&
-            deadline != null && now < deadline &&
+        private fun open(now: Long) = room.canAnswer && start != null && now >= start &&
+            deadline != null && now < deadline
+
+        fun accepts(index: Int, now: Long) = open(now) && room.map == null &&
             index in 0..3 && (pendingChoice == null || pendingChoice == index)
+
+        fun accepts(pin: MapPin, now: Long) = open(now) && room.map != null && pin.valid &&
+            (pendingPin == null || pendingPin == pin)
 
         fun canCancel(request: Room) = hosting && request.canCancel && room.canCancel && room.sameTurn(request)
         fun canKick(request: Room, name: String) =
@@ -55,7 +61,8 @@ sealed interface Screen {
             }
             // A new count may shorten the remaining deadline, never shift an ongoing entrance.
             if (!same) return Couch(next, clock, hosting = hosting)
-            return copy(room = next, deadline = clock, pendingChoice = pendingChoice.takeIf { next.canAnswer })
+            return copy(room = next, deadline = clock, pendingChoice = pendingChoice.takeIf { next.canAnswer },
+                draftPin = draftPin.takeIf { next.canAnswer }, pendingPin = pendingPin.takeIf { next.canAnswer })
         }
     }
     data class Play(
@@ -829,7 +836,8 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (room.playing && room.question != null && room.choice != null) {
             val correct = room.yourAnswerCorrect ?: if (room.phase == "reveal") room.choice == room.correctChoice else null
             if (correct != null) {
-                val submitted = current != null && current.pendingChoice == room.choice && current.room.sameTurn(room)
+                val submitted = current != null && current.room.sameTurn(room) &&
+                    (if (room.map != null) current.pendingPin != null else current.pendingChoice == room.choice)
                 answerRuns.record(room.runKey, 0, room.index, correct, now.takeIf { submitted })
             }
         }
@@ -1006,6 +1014,12 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (roomPost(room, "vote", ballot.payload(room.game))) saved()
     }
 
+    fun mapQuestions(room: Room, enabled: Boolean) = perform {
+        val page = screen as? Screen.Couch ?: return@perform
+        if (!page.hosting || !page.room.sameTurn(room) || !page.room.canToggleMaps || page.room.maps == enabled) return@perform
+        roomPost(room, "maps", buildJsonObject { put("game", room.game); put("enabled", enabled) })
+    }
+
     internal var quizLibrary by mutableStateOf<QuizLibrary?>(null)
         private set
 
@@ -1125,9 +1139,27 @@ class Game(app: Application) : AndroidViewModel(app) {
         if (busy || !current.room.sameTurn(room) ||
             !current.accepts(choice, SystemClock.elapsedRealtime())) return
         screen = current.copy(pendingChoice = choice)
+        submitRoomAnswer(current, room, choice)
+    }
+
+    fun dropPin(room: Room, pin: MapPin) {
+        val current = screen as? Screen.Couch ?: return
+        if (!current.room.sameTurn(room) || current.pendingPin != null || !current.accepts(pin, SystemClock.elapsedRealtime())) return
+        screen = current.copy(draftPin = pin)
+    }
+
+    fun lockPin(room: Room) {
+        val current = screen as? Screen.Couch ?: return
+        val pin = current.pendingPin ?: current.draftPin ?: return
+        if (busy || !current.room.sameTurn(room) || !current.accepts(pin, SystemClock.elapsedRealtime())) return
+        screen = current.copy(pendingPin = pin)
+        submitRoomAnswer(current, room, pin = pin)
+    }
+
+    private fun submitRoomAnswer(current: Screen.Couch, room: Room, choice: Int? = null, pin: MapPin? = null) {
         perform {
             try {
-                roomConnection?.move(room, choice)
+                roomConnection?.move(room, choice, pin)
             } catch (e: ApiError) {
                 val seat = if (current.hosting) null else seats?.get(room.code)
                 if (seat == null || !e.endsRoom()) throw e

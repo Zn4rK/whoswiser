@@ -37,10 +37,10 @@ internal class GuestSeat private constructor(
     fun socket(origin: String) = RoomSocket(origin, code, token = null, ticket = ticket)
 
     suspend fun join(origin: String, name: String): Room =
-        request(origin, "join", buildJsonObject { put("name", name) })
+        request(origin, "join", buildJsonObject { put("name", name); put("mapSupport", true) })
 
     suspend fun request(origin: String, action: String? = null, body: JsonObject? = null): Room {
-        require(action in listOf(null, "join", "vote", "answer", "leave") && (action == null) == (body == null))
+        require(action in listOf(null, "join", "vote", "answer", "pin", "leave") && (action == null) == (body == null))
         val url = URL("$origin/api/rooms/$code" + (action?.let { "/$it" } ?: ""))
         try {
             return exchange(url, bearer = null, body, roomTicket = ticket) { http ->

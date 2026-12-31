@@ -586,4 +586,15 @@
     <string name="quiz_choice">Answer %1$s</string>
     <string name="quiz_duplicates">All four answers must be different.</string>
     <string name="quiz_explanation">Explanation after answering (optional)</string>
+    <string name="map_questions">Map questions</string>
+    <string name="map_hint">Find places in Sweden and around the world.</string>
+    <string name="map_update">Everyone needs the latest app to play with maps.</string>
+    <string name="map_enabled">Map questions are on.</string>
+    <string name="map_tap">Tap the map to drop a pin.</string>
+    <string name="map_move">Tap again to move the pin.</string>
+    <string name="map_lock">Lock answer</string>
+    <string name="map_score">1 point within %1$s km</string>
+    <string name="map_target">Answer · %1$s</string>
+    <string name="map_closest">Closest</string>
+    <string name="map_failed">Could not load the map.</string>
 </resources>

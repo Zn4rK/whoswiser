@@ -78,16 +78,18 @@ class GuestRoomTest : SwedishTextTest() {
             val vote = RoomVote(listOf("Djur"), 1).payload(1)
             val answer = buildJsonObject { put("game", 1); put("index", 0); put("choice", 2) }
             val leave = buildJsonObject { put("game", 1) }
-            for (room in listOf(lobby, lobby, lobby, answered, lobby.copy(you = null))) {
+            val pin = buildJsonObject { put("game", 1); put("index", 1); putPin(MapPin(.5, .25)) }
+            for (room in listOf(lobby, lobby, lobby, answered, answered, lobby.copy(you = null))) {
                 server.enqueue(MockResponse().setBody(wire.encodeToString(room)))
             }
             assertEquals(lobby, seat.join(origin, "Kim"))
             assertEquals(lobby, seat.request(origin))
             assertEquals(lobby, seat.request(origin, "vote", vote))
             assertEquals(answered, seat.request(origin, "answer", answer))
+            assertEquals(answered, seat.request(origin, "pin", pin))
             assertNull(seat.request(origin, "leave", leave).you)
-            val paths = listOf("/join", "", "/vote", "/answer", "/leave")
-            val bodies = listOf("""{"name":"Kim"}""", "", vote.toString(), answer.toString(), leave.toString())
+            val paths = listOf("/join", "", "/vote", "/answer", "/pin", "/leave")
+            val bodies = listOf("""{"name":"Kim","mapSupport":true}""", "", vote.toString(), answer.toString(), pin.toString(), leave.toString())
             var ticket: String? = null
             paths.forEachIndexed { index, suffix ->
                 val request = server.takeRequest()
@@ -102,11 +104,11 @@ class GuestRoomTest : SwedishTextTest() {
                 assertFalse(seat.toString().contains(header))
                 assertEquals(bodies[index], request.body.readUtf8())
             }
-            for (action in listOf("participation", "kick", "rematch", "next", "cancel")) {
+            for (action in listOf("participation", "kick", "rematch", "next", "cancel", "maps")) {
                 val denied = runCatching { seat.request(origin, action, leave) }.exceptionOrNull()
                 assertTrue(denied is IllegalArgumentException)
             }
-            assertEquals(5, server.requestCount)
+            assertEquals(paths.size, server.requestCount)
         }
     }
 
@@ -165,7 +167,8 @@ class GuestRoomTest : SwedishTextTest() {
                 assertNull(request.getHeader("Authorization"))
                 assertNull(request.getHeader("X-Room-Ticket"))
                 val auth = wire.parseToJsonElement(frames.receive()).jsonObject
-                assertEquals(setOf("type","ticket"), auth.keys)
+                assertEquals(setOf("type","ticket","mapSupport"), auth.keys)
+                assertEquals("true", auth.getValue("mapSupport").jsonPrimitive.content)
                 assertEquals("guest", auth.getValue("type").jsonPrimitive.content)
                 assertTrue(auth.getValue("ticket").jsonPrimitive.content.matches(Regex("[0-9a-f]{64}")))
                 assertFalse(page.canCancel(question))

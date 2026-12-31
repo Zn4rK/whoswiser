@@ -93,6 +93,7 @@ internal fun Host(game: Game, page: Screen.Couch, cast: HostCast?, points: Point
         if (game.reviewing) Copy(txt(R.string.demo_cast), centered = true, size = 14)
         Participation(game, room)
         RoomQuizTile(room, game)
+        if (room.quiz == null && room.mapAvailable != null) MapToggle(game, room)
         if (BuildConfig.DEBUG && game.origin.startsWith("http://10.0.2.2")) Copy(
             txt(R.string.local_server), size = 14)
         Invitation(room, guest) {
@@ -174,7 +175,11 @@ internal fun RoomStandings(room: Room, host: Game? = null, personal: Boolean = h
             "reveal" -> txt(R.string.all_answers)
             else -> txt(R.string.standings)
         }, 20)
-        room.players.forEachIndexed { index, player ->
+        val guesses = room.revealedMap?.guesses
+        val players = if (guesses == null) room.players else room.players.sortedBy { player ->
+            guesses.indexOfFirst { it.name == player.name }.takeIf { it >= 0 } ?: Int.MAX_VALUE
+        }
+        players.forEachIndexed { index, player ->
             if (!finished && index > 0) HorizontalDivider(color = Edge)
             val me = personal && player.name == room.you
             // The server sorts by descending score. Use each score's first place for ties.
@@ -191,6 +196,7 @@ internal fun RoomStandings(room: Room, host: Game? = null, personal: Boolean = h
             Row(row.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(if (finished) Space.tight else Space.item)) {
                 if (room.phase == "lobby") Avatar(player.name, lobbyColor(player.name), 36)
+                if (guesses != null && index < guesses.size) Tag((index + 1).toString())
                 if (place != null) Box(
                     Modifier.defaultMinSize(34.dp, 34.dp).background(if (place == 1) Sun else Color.White, CircleShape)
                         .padding(Space.micro).clearAndSetSemantics { contentDescription = txt(R.string.place, place) },
@@ -202,9 +208,10 @@ internal fun RoomStandings(room: Room, host: Game? = null, personal: Boolean = h
                     Title(if (me) txt(R.string.player_you, player.name) else player.name, 17, if (me) Accent else Ink)
                     if (stacked) Copy(txt(R.string.points, player.score), Ink, size = 15)
                     room.playerAnswer(player)?.let { text ->
-                        Copy(text, when (player.choice) {
-                            null -> Muted
-                            room.correctChoice -> Good
+                        Copy(text, when {
+                            player.choice == null -> Muted
+                            room.map != null -> if (room.map.guesses.any { it.name == player.name && it.correct }) Good else ErrorText
+                            player.choice == room.correctChoice -> Good
                             else -> ErrorText
                         }, size = 15)
                     }
@@ -294,7 +301,17 @@ internal fun RoomQuestion(game: Game, page: Screen.Couch, q: Question, turn: Roo
             originTop = if (wide) 80.dp else 152.dp)
         FitText(q.question, Modifier.fillMaxWidth().heightIn(max = if (wide) 68.dp else if (compact) 80.dp else 116.dp)
             .then(turn.reveal()), prompt, align = androidx.compose.ui.text.style.TextAlign.Start, style = QuizType.question)
+        if (room.revealedMap != null) {
+            MapSummary(room)
+            room.revealedMap?.guesses?.find { it.name == room.you }?.let {
+                Title(txt(R.string.player_you, it.name) + " · " + it.label, 17, if (it.correct) Good else ErrorText)
+            }
+        }
         QuestionFeedback(room.feedback(shared = false), gap)
+    }
+    if (room.map != null) {
+        PhoneMap(game, page, turn)
+        return
     }
     val columns = if (wide || LocalConfiguration.current.screenHeightDp < 600) 2 else 1
     Column(verticalArrangement = Arrangement.spacedBy(gap)) {

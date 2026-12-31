@@ -586,4 +586,15 @@
     <string name="quiz_choice">Svar %1$s</string>
     <string name="quiz_duplicates">Alla fyra svar måste vara olika.</string>
     <string name="quiz_explanation">Förklaring efter svar (valfritt)</string>
+    <string name="map_questions">Kartfrågor</string>
+    <string name="map_hint">Peka ut platser i Sverige och världen.</string>
+    <string name="map_update">Alla behöver uppdatera appen för att spela med karta.</string>
+    <string name="map_enabled">Kartfrågor är på.</string>
+    <string name="map_tap">Tryck på kartan för att sätta en nål.</string>
+    <string name="map_move">Flytta nålen genom att trycka igen.</string>
+    <string name="map_lock">Lås svar</string>
+    <string name="map_score">1 poäng inom %1$s km</string>
+    <string name="map_target">Rätt plats · %1$s</string>
+    <string name="map_closest">Närmast</string>
+    <string name="map_failed">Kartan kunde inte visas.</string>
 </resources>

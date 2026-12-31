@@ -101,6 +101,7 @@ fun Presentation(game: Game, page: Screen.Couch, close: () -> Unit) {
                                 FitText(txt(R.string.correct_option, q.options[index]), Modifier.fillMaxWidth(), 24, Good, TextAlign.Start)
                             }
                             UnansweredVoters(room, shared = true)
+                            MapSummary(room)
                             if (wide) {
                                 Row(horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                                     if (room.details != null) Column(Modifier.weight(1f)) { RoomInfo(room) }
@@ -111,7 +112,8 @@ fun Presentation(game: Game, page: Screen.Couch, close: () -> Unit) {
                                 RoomStandings(room)
                             }
                         }
-                    } else StageQuestion(game, page, q, turn, columns, wide, big, short)
+                    } else if (room.map != null) StageMap(game, page, q, turn, wide, big)
+                    else StageQuestion(game, page, q, turn, columns, wide, big, short)
                     Row(Modifier.fillMaxWidth().height(48.dp), verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(Space.item)) {
                         if (!cancelInHeader) CancelQuiz(game, room, mirrored = true)
@@ -133,11 +135,16 @@ fun Presentation(game: Game, page: Screen.Couch, close: () -> Unit) {
                             val prompt = when {
                                 !room.playing -> ""
                                 room.choice != null -> txt(R.string.host_locked)
+                                room.map != null -> txt(if (page.draftPin == null) R.string.map_tap else R.string.map_move)
                                 page.pendingChoice != null -> if (game.busy) txt(R.string.busy_prompt) else txt(R.string.retry_prompt)
                                 else -> txt(R.string.host_prompt)
                             }
                             FitText(txt(R.string.answer_progress, prompt, room.answered, room.players.size),
-                                Modifier.fillMaxSize().then(turn.reveal()), 21, style = QuizType.metadata)
+                                Modifier.weight(1f).fillMaxHeight().then(turn.reveal()), 21, style = QuizType.metadata)
+                            if (room.map != null && room.canAnswer) StageButton(
+                                txt(if (page.pendingPin == null) R.string.map_lock else R.string.resend_answer),
+                                turn.canAnswer && page.draftPin != null && !game.busy, Modifier.width(110.dp)
+                            ) { game.lockPin(room) }
                         }
                     }
                 }

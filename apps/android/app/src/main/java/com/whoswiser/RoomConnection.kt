@@ -95,9 +95,10 @@ internal class RoomConnection(
         }
     }
 
-    private fun outstanding(turn: Room, choice: Int?): Boolean {
+    private fun outstanding(turn: Room, choice: Int?, pin: MapPin?): Boolean {
         val page = current() ?: return false
         if (!active || !page.room.sameTurn(turn)) return false
+        if (pin != null) return page.accepts(pin, now())
         return if (choice == null) page.hosting && page.room.phase == turn.phase &&
             (turn.phase == "lobby" || turn.phase == "reveal") && page.room.players.isNotEmpty()
         else page.accepts(choice, now())
@@ -107,34 +108,39 @@ internal class RoomConnection(
      * The server checks game and index atomically, accepting an identical
      * answer only once. Never replay a different pick, a kick, or a fresh room.
      */
-    suspend fun move(turn: Room, choice: Int? = null) {
-        if (!outstanding(turn, choice)) return
+    suspend fun move(turn: Room, choice: Int? = null, pin: MapPin? = null) {
+        require(pin == null || choice == null)
+        if (!outstanding(turn, choice, pin)) return
         val initial = fresh.value
         val stream = live
         suspend fun submit() {
-            val snapshot = post(if (choice == null) "next" else "answer", buildJsonObject {
+            val snapshot = post(if (pin != null) "pin" else if (choice == null) "next" else "answer", buildJsonObject {
                 put("game", turn.game)
                 put("index", turn.index)
                 if (choice != null) put("choice", choice)
+                if (pin != null) putPin(pin)
             })
             if (active && current()?.room?.sameTurn(turn) == true) accept(snapshot)
         }
         try {
             try {
-                val sent = if (choice == null) stream?.advance(turn.index, turn.game)
-                    else stream?.answer(turn.index, choice, turn.game)
+                val sent = when {
+                    pin != null -> stream?.pin(turn.index, pin, turn.game)
+                    choice != null -> stream?.answer(turn.index, choice, turn.game)
+                    else -> stream?.advance(turn.index, turn.game)
+                }
                 if (sent != true) submit()
                 return
             } catch (e: IOException) {
                 if (e is ApiError) throw e
-                if (!outstanding(turn, choice)) return
+                if (!outstanding(turn, choice, pin)) return
                 // A failed socket is already rejoining. A failed HTTP fallback
                 // may need to interrupt a much longer offline backoff.
                 if (stream == null) reconnect()
             }
             // Give brief handoffs a chance, but never start a quiz minutes later.
             withTimeoutOrNull(4_000L) { fresh.first { it != initial } } ?: return
-            if (outstanding(turn, choice)) submit()
+            if (outstanding(turn, choice, pin)) submit()
         } catch (e: IOException) {
             if (!active || current()?.room?.sameTurn(turn) != true) return
             if (!e.refreshRoom()) throw e
