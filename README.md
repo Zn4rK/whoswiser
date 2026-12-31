@@ -337,7 +337,7 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 
 ### Map questions
 
-Turn on **Kartfrågor** in the voting lobby. A ten-question game replaces questions four and eight with map questions. For a quick smoke test, vote for one question. Everyone must use a map-capable client. Fixed quizzes keep their original questions.
+Turn on **Kartfrågor** in the voting lobby. New rooms start with maps off. With maps on, about 40% of questions use the map (2, 4, 7 and 9 in a ten-question game), up to the number of unique places available. For a quick smoke test, vote for one question. Everyone must use a map-capable client. Fixed quizzes keep their original questions.
 
 Players have 30 seconds to zoom, place a pin and lock it. The Worker measures great-circle distance and awards one point within 75 km in Sweden or 250 km worldwide. Only the player sees their locked pin before reveal. The numbered pins then match the distance ranking. Question text, facts, coordinates and Wikipedia sources live in [the Swedish set](apps/worker/src/map-sweden.json) and [the international set](apps/worker/src/map-world.json).
 

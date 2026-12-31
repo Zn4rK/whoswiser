@@ -1,5 +1,5 @@
 import { it, expect } from "vitest";
-import { advanceRoom, createRoom, createRng, distanceKm, joinRoom, mapPoint, mapLocation, roomAnswer, voteRoom } from "../src";
+import { advanceRoom, createRoom, createRng, distanceKm, joinRoom, mapPoint, mapLocation, roomAnswer, setRoomMaps, voteRoom } from "../src";
 import { makeBank } from "./helpers";
 
 it.each([{ categories: [] }, { categories: ["Cat 0"] }])("does not repeat the first 300 questions across rooms even with the same seed (%j)", ({ categories }) => {
@@ -28,4 +28,34 @@ it("round-trips the global projection and scores across the date line", () => {
     expect(b).toBeCloseTo(lon, 6);
   }
   expect(distanceKm(mapPoint(0,179.5), mapPoint(0,-179.5))).toBeCloseTo(111.195, 2);
+});
+
+it.each([
+  { total: 1, expected: 1 }, { total: 5, expected: 2 }, { total: 10, expected: 4 },
+  { total: 15, expected: 6 }, { total: 20, expected: 8 }, { total: 50, expected: 20 }, { total: 200, expected: 63 },
+])("only mixes maps when the host turns them on ($expected of $total)", ({ total, expected }) => {
+  const bank = makeBank(4, 60);
+  for (const enabled of [undefined, true, false]) {
+    const rng = createRng(7);
+    const room = createRoom("ABC234", "host", bank, new Set(), rng, 0);
+    joinRoom(room, "host", "Liv");
+    voteRoom(room, "host", { categories: ["Cat 0", "Cat 1"], count: total });
+    if (enabled !== undefined) {
+      setRoomMaps(room, "host", true);
+      setRoomMaps(room, "host", enabled);
+    }
+    const maps = (count: number) => {
+      expect(enabled).toBe(true);
+      return Array.from({ length: Math.min(count, 63) }, (_, i) => ({
+        category: "Geografi", topic: "Världskartan", question: "Var?", options: [], answer: -1,
+        map: { region: "world" as const, key: String(i), x: .5, y: .5, sv: "Här", en: "Here" },
+      }));
+    };
+    advanceRoom(room, "host", -1, 0, { bank, rng, maps });
+    expect(room.questions.length).toBe(total);
+    const slots = room.questions.flatMap((q,i) => q.map ? [i+1] : []);
+    expect(slots.length).toBe(enabled ? expected : 0);
+    if (enabled && total === 10) expect(slots).toEqual([2,4,7,9]);
+    if (total >= 5) expect(room.questions.map(q => q.category)).toEqual(expect.arrayContaining(["Cat 0", "Cat 1"]));
+  }
 });

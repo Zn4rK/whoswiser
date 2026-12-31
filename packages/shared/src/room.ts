@@ -342,7 +342,7 @@ function point(room: Room, player: Participant): number {
   return Number(player.choice === q?.answer);
 }
 
-export function advanceRoom(room: Room, host: string, index: number, now: number, draw?: { bank: Bank; rng: Rng; history?: string[]; maps?: Room["questions"] }): void {
+export function advanceRoom(room: Room, host: string, index: number, now: number, draw?: { bank: Bank; rng: Rng; history?: string[]; maps?: (count: number) => Room["questions"] }): void {
   if (host !== room.host) throw new GameError("unauthorized");
   if (room.index !== index) throw new GameError("wrong_question");
   if (!room.players.length) throw new GameError("bad_request", "Vänta på en spelare.");
@@ -354,17 +354,16 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
       const categories = voting!.leaders.map((entry) => entry.category).filter((name) => name !== MIXED_CATEGORY);
       // The first draw was made for the host's language alone.
       const history = [...(draw?.history ?? []), ...(room.seen ?? [])];
-      if (categories.length || total !== room.questions.length || roomLanguages(room).length > 1 || (history.length && draw)) {
+      // Only a host opt-in affects the mix. Draw exactly the ordinary questions
+      // we need so replacing a slot cannot remove a winning category.
+      const maps = room.maps ? draw?.maps?.(Math.max(1, Math.round(total * .4))) ?? [] : [];
+      if (maps.length || categories.length || total !== room.questions.length || roomLanguages(room).length > 1 || (history.length && draw)) {
         if (!draw) throw new Error("Starting a voted room requires a question bank");
-        room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total, categories, history);
-      }
-      if (room.maps && draw?.maps?.length) {
-        const count = Math.min(draw.maps.length, Math.max(1, Math.round(total / 5)));
-        room.questions = [...room.questions];
-        for (let i = 0; i < count; i++) {
-          const slot = Math.ceil((i + 1) * total / (count + .5)) - 1;
-          room.questions[slot] = draw.maps[i]!;
-        }
+        room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total - maps.length, categories, history);
+        // Space the landmarks evenly, including when a long round exhausts the map bank.
+        maps.forEach((question, i) => {
+          room.questions.splice(Math.floor((i + .5) * total / maps.length), 0, question);
+        });
       }
     }
     delete room.voting;

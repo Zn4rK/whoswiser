@@ -72,7 +72,7 @@ export function englishGuides(guide: Guide, contact: ReactNode): Section[] {
         </details>
         <details>
           <summary>How do we play with maps?</summary>
-          <p>Enable <strong>Map questions</strong> in the voting lobby. A ten-question game includes two maps.
+          <p>Enable <strong>Map questions</strong> in the voting lobby. A ten-question game includes four maps. Turn the switch off to play without maps.
             If the switch is unavailable, someone may need to update the app or join on the web.</p>
           <p>Zoom in, tap the location and lock your guess within 30 seconds. Tap again to move the pin before
             locking. Score a point within 75 km on the map of Sweden or 250 km on the world map.

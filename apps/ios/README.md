@@ -144,7 +144,7 @@ Rummet använder en kopia av det valda quizet. Om du redigerar det utanför lobb
 
 ## Kartfrågor
 
-I lobbyn med **Röstning** kan värden slå på **Kartfrågor**. Då ersätts ungefär var femte fråga av en kartfråga, minst en och högst fem per spel. Alla i rummet behöver en version som stöder kartor. För **Året 2026** och egna quiz används alltid de ordinarie frågorna.
+I lobbyn med **Röstning** kan värden slå på **Kartfrågor**. I nya rum är kartorna avstängda. Med kartor på får ni ungefär fyra kartfrågor av tio, som mest en per tillgänglig plats. Alla i rummet behöver en version som stöder kartor. För **Året 2026** och egna quiz används alltid de ordinarie frågorna.
 
 Tryck på kartan för att placera nålen. Zooma, dra kartan och tryck igen för att flytta nålen. Du har 30 sekunder på dig att trycka på **Lås svar**. En gissning inom 75 km i Sverige eller 250 km på världskartan ger en poäng. När frågan stängs ser ni rätt plats och numrerade gissningar med avstånd, närmast först.
 

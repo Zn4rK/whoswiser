@@ -14,7 +14,7 @@ it("has a full bilingual rotation of distinct, sourced landmarks", () => {
   expect(sources.size).toBe(places.length);
   const history: string[] = [];
   while (history.length < places.length) {
-    const draw = drawMaps("sv", history);
+    const draw = drawMaps("sv", history, 5);
     expect(new Set(draw.map(q => q.map!.key)).size).toBe(5);
     for (const q of draw.slice(0, places.length - history.length)) {
       expect(q.map!.key).toMatch(/^https:\/\/(sv|en)\.wikipedia\.org\//);
@@ -44,6 +44,8 @@ it("keeps locked locations private on reconnect and reveals ranked distances in 
   expect((await host.call<RoomView>("GET", path)).mapAvailable).toBe(false);
   expect((await host.raw("POST", path + "/maps", { enabled: true, game: 1 })).ok).toBe(false);
   await guest("/leave", { game: 1 }, "b");
+  expect((await post("/maps", { enabled: true })).maps).toBe(true);
+  expect((await post("/maps", { enabled: false })).maps).toBeFalsy();
   expect((await post("/maps", { enabled: true })).maps).toBe(true);
   expect((await guest("/join", { name: "Old" }, "c")).ok).toBe(false);
   expect((await guest("/join", { name: "Alex", mapSupport: true })).ok).toBe(true);

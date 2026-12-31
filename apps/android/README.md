@@ -15,8 +15,8 @@ Bekräfta med **Välj 20 frågor** eller det antal du valt. Du kan ändra antale
 
 Från bygge 48 kan värden slå på **Kartfrågor** i en lobby med röstning. Valet visas
 när servern har stöd för kartor. Om någon deltagare har en äldre klient behöver
-den uppdateras innan kartfrågor kan aktiveras. En del av de vanliga frågorna byts
-ut mot platser i Sverige eller världen. Antalet frågor i omgången ändras inte.
+den uppdateras innan kartfrågor kan aktiveras. I nya rum är kartorna avstängda. Med kartor på får ni ungefär
+fyra kartfrågor av tio, som mest en per tillgänglig plats. Antalet frågor i omgången ändras inte.
 
 Tryck på kartan för att sätta eller flytta nålen och tryck på **Lås svar** inom
 30 sekunder. En träff inom 75 km i Sverige eller 250 km på världskartan ger en poäng.

@@ -163,7 +163,7 @@ export class RoomDO extends SqliteDurableObject<Env> {
     return this.move(host, (room, now) => {
       const draw = room.index === -1 && !room.quiz ? {
         bank: textsOf(room), rng: Math.random, history: history?.seen,
-        maps: room.maps ? drawMaps(roomLanguage(room), [...(history?.mapSeen ?? []), ...(room.mapSeen ?? [])]) : undefined,
+        maps: (count: number) => drawMaps(roomLanguage(room), [...(history?.mapSeen ?? []), ...(room.mapSeen ?? [])], count),
       } : undefined;
       advanceRoom(room, host, index, now, draw);
       const shown = room.questions[room.index];

@@ -80,7 +80,7 @@ const support: Section[] = [
       </details>
       <details>
         <summary>Hur spelar vi med kartfrågor?</summary>
-        <p>Slå på <strong>Kartfrågor</strong> i lobbyn när alla kan rösta. I en runda med tio frågor får ni två kartor.
+        <p>Slå på <strong>Kartfrågor</strong> i lobbyn när alla kan rösta. I en runda med tio frågor får ni fyra kartor. Stäng av reglaget för att spela utan kartor.
           Om valet är spärrat behöver någon uppdatera appen eller gå med via webben.</p>
         <p>Zooma in, tryck där du tror att platsen ligger och lås svaret inom 30 sekunder. Tryck igen för att flytta
           nålen innan du låser. Du får en poäng inom 75 km på Sverigekartan eller 250 km på världskartan.
