@@ -160,6 +160,7 @@ internal fun questionCountLabel(total: Int) = if (total == 1) txt(R.string.one_q
     val yourElapsedMs: Long? = null,
     val quiz: RoomQuiz? = null,
     val maps: Boolean = false, val mapAvailable: Boolean? = null, val map: RoomMap? = null,
+    val mapUnsupported: List<String> = emptyList(),
 ) {
     val questionCount get() = questionCountLabel(total)
     val winnerTitle: String get() {

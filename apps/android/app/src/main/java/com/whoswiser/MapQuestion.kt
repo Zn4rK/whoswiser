@@ -2,11 +2,15 @@ package com.whoswiser
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.*
 import androidx.compose.ui.text.style.TextAlign
@@ -14,17 +18,31 @@ import androidx.compose.ui.unit.dp
 
 @Composable
 internal fun MapToggle(game: Game, room: Room) {
-    Tile(padding = Space.item, radius = ShapeSize.action) {
+    val available = room.canToggleMaps
+    val enabled = available && !game.busy
+    val state = txt(if (room.maps) R.string.map_on else R.string.map_off)
+    Tile(modifier = Modifier.clip(RoundedCornerShape(ShapeSize.action.dp))
+        .toggleable(value = room.maps, enabled = enabled, role = Role.Switch) { game.mapQuestions(room, it) }
+        .semantics { stateDescription = state },
+        padding = Space.item, radius = ShapeSize.action) {
         Row(horizontalArrangement = Arrangement.spacedBy(Space.item), verticalAlignment = Alignment.CenterVertically) {
-            TopicIcon("Geografi", 42)
+            TopicIcon("Geografi", if (compactWidth()) 32 else 42)
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(Space.micro)) {
                 Title(txt(R.string.map_questions), 19)
-                Copy(txt(if (room.canToggleMaps) R.string.map_hint else R.string.map_update), size = 15)
+                if (available) Copy(room.mapToggleHint, size = 15)
             }
-            Switch(checked = room.maps, enabled = room.canToggleMaps && !game.busy,
-                onCheckedChange = { game.mapQuestions(room, it) },
-                modifier = Modifier.semantics { contentDescription = txt(R.string.map_questions) })
+            // The whole card owns the toggle action and announces its state once.
+            Column(Modifier.clearAndSetSemantics { }, horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(Space.micro)) {
+                Switch(checked = room.maps, enabled = enabled, onCheckedChange = null,
+                    colors = SwitchDefaults.colors(
+                        checkedTrackColor = Accent, checkedThumbColor = Color.White,
+                        uncheckedTrackColor = Mist, uncheckedBorderColor = Accent, uncheckedThumbColor = Accent,
+                    ))
+                Title(state, 14, if (available) Accent else Muted, style = QuizType.label)
+            }
         }
+        if (!available) Copy(room.mapToggleHint, Ink, size = 15)
     }
 }
 

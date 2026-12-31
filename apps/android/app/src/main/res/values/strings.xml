@@ -588,7 +588,12 @@
     <string name="quiz_explanation">Explanation after answering (optional)</string>
     <string name="map_questions">Map questions</string>
     <string name="map_hint">Find places in Sweden and around the world.</string>
-    <string name="map_update">Everyone needs the latest app to play with maps.</string>
+    <string name="map_on">On</string>
+    <string name="map_off">Off</string>
+    <string name="map_update">Ask players on older versions to update the app and reopen the room. They can also leave and scan the QR code to play in a browser.</string>
+    <string name="map_update_named">Ask %1$s to update the app and reopen the room. They can also leave and scan the QR code to play in a browser.</string>
+    <string name="map_pair">%1$s and %2$s</string>
+    <string name="map_more">%1$s and %2$s more</string>
     <string name="map_enabled">Map questions are on.</string>
     <string name="map_tap">Tap the map to drop a pin.</string>
     <string name="map_move">Tap again to move the pin.</string>

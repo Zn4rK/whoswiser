@@ -588,7 +588,12 @@
     <string name="quiz_explanation">Förklaring efter svar (valfritt)</string>
     <string name="map_questions">Kartfrågor</string>
     <string name="map_hint">Peka ut platser i Sverige och världen.</string>
-    <string name="map_update">Alla behöver uppdatera appen för att spela med karta.</string>
+    <string name="map_on">På</string>
+    <string name="map_off">Av</string>
+    <string name="map_update">Be spelare med en äldre version uppdatera appen och öppna rummet igen. De kan också lämna rummet och skanna QR-koden för att spela i webbläsaren.</string>
+    <string name="map_update_named">Be %1$s uppdatera appen och öppna rummet igen. Det går också att lämna rummet och skanna QR-koden för att spela i webbläsaren.</string>
+    <string name="map_pair">%1$s och %2$s</string>
+    <string name="map_more">%1$s och %2$s till</string>
     <string name="map_enabled">Kartfrågor är på.</string>
     <string name="map_tap">Tryck på kartan för att sätta en nål.</string>
     <string name="map_move">Flytta nålen genom att trycka igen.</string>

@@ -19,6 +19,19 @@ import kotlinx.serialization.json.*
 )
 
 internal val Room.canToggleMaps get() = phase == "lobby" && quiz == null && (mapAvailable == true || maps)
+
+internal val Room.mapToggleHint: String get() {
+    if (canToggleMaps) return txt(R.string.map_hint)
+    // Display names are capped at 16 characters. Keep even a full lobby to two names.
+    val names = when (mapUnsupported.size) {
+        0 -> return txt(R.string.map_update)
+        1 -> mapUnsupported.first()
+        2 -> txt(R.string.map_pair, mapUnsupported[0], mapUnsupported[1])
+        else -> txt(R.string.map_more, mapUnsupported.take(2).joinToString(", "), mapUnsupported.size - 2)
+    }
+    return txt(R.string.map_update_named, names)
+}
+
 internal val Room.revealedMap get() = map?.takeIf { phase == "reveal" }
 internal fun JsonObjectBuilder.putPin(pin: MapPin) {
     put("x", pin.x)
