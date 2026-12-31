@@ -48,7 +48,9 @@ export function QuizMap(props: QuizMapProps) {
       if (now.target) {
         const group = [now.target, ...(now.guesses ?? [])].map(mapLocation);
         map.fitBounds(group, { padding: [32, 38], maxZoom: region === "se" ? 7 : 5, animate: false });
-      } else map.fitBounds(initial[region], { padding: [3, 10], animate: false });
+      } else map.fitBounds(initial[region], {
+        paddingTopLeft: [3, 6], paddingBottomRight: [3, 26], animate: false,
+      });
     }
     fit();
     // Public-domain Natural Earth overview underneath: visible immediately,
@@ -57,7 +59,10 @@ export function QuizMap(props: QuizMapProps) {
     new QuizTiles().addTo(map);
     const credits = L.control.attribution({ prefix: false }).addTo(map);
     credits.addAttribution(attribution);
-    credits.getContainer()!.style.cssText = "font:10px/16px system-ui;background:#ffffffeb;max-width:calc(100% - 32px);margin:0 16px 3px 0;border-radius:8px;text-align:center";
+    const creditBox = credits.getContainer()!;
+    // Keep copyright links inside the rounded crop and clear of southern Sweden.
+    creditBox.parentElement!.style.width = "100%";
+    creditBox.style.cssText = "font:10px/16px system-ui;background:#ffffffeb;max-width:calc(100% - 42px);margin:0 16px 3px 0;border-radius:8px;text-align:center";
     map.on("click", ({ latlng }) => {
       if (!latest.current.interactive || !world.contains(latlng)) return;
       const { x, y } = mapPoint(latlng.lat, latlng.lng);
