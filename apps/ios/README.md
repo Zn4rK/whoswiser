@@ -144,7 +144,7 @@ Rummet använder en kopia av det valda quizet. Om du redigerar det utanför lobb
 
 ## Kartfrågor
 
-Välj **Röstning** och tryck på **Kartfrågor** i lobbyn. Kartor är avstängda i nya rum. Slår du på dem får ni fyra kartfrågor i en omgång med tio frågor. Egna quiz och **Året 2026** behåller sina ordinarie frågor.
+Välj **Röstning** och tryck på **Kartfrågor** i lobbyn. Kartor är avstängda i nya rum. Slår du på dem blir ungefär var femte fråga en kartfråga. I en omgång med tio frågor kommer kartan på fråga 3 och 8. Väljer ni 1–5 frågor får ni alltid en kartfråga. Egna quiz och **Året 2026** behåller sina ordinarie frågor.
 
 Hela kortet går att trycka på. Om reglaget är grått ser värden vilka spelare som saknar kartstöd. Be dem ladda om webbsidan eller uppdatera appen och öppna samma rum igen. Rösterna finns kvar. Den som inte kan uppdatera kan lämna rummet och skanna QR-koden med mobilkameran för att gå med i webbläsaren.
 

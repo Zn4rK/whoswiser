@@ -9,13 +9,13 @@ import world from "../src/map-world.json";
 
 const places = [...sweden, ...world];
 
-it("offers forty ten-question games with two fresh Swedish and two fresh world maps each", () => {
+it("offers eighty ten-question games with one fresh Swedish and one fresh world map each", () => {
   for (const language of ["sv", "en"] as const) {
     const history: string[] = [];
-    for (let game = 0; game < 40; game++) {
-      const draw = drawMaps(language, history, 4);
-      expect(draw.filter(q => q.map!.region === "se")).toHaveLength(2);
-      expect(draw.filter(q => q.map!.region === "world")).toHaveLength(2);
+    for (let game = 0; game < 80; game++) {
+      const draw = drawMaps(language, history, 2);
+      expect(draw.filter(q => q.map!.region === "se")).toHaveLength(1);
+      expect(draw.filter(q => q.map!.region === "world")).toHaveLength(1);
       for (const q of draw) {
         const place = places.find(p => p.source === q.map!.key)!;
         expect(q.question).toBe(place[language].question);

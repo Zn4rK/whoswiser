@@ -31,10 +31,13 @@ it("round-trips the global projection and scores across the date line", () => {
 });
 
 it.each([
-  { total: 1, expected: 1 }, { total: 5, expected: 2 }, { total: 10, expected: 4 },
-  { total: 15, expected: 6 }, { total: 20, expected: 8 }, { total: 50, expected: 20 }, { total: 200, expected: 63 },
+  { total: 1, expected: 1 }, { total: 2, expected: 1 }, { total: 3, expected: 1 },
+  { total: 4, expected: 1 }, { total: 5, expected: 1 }, { total: 7, expected: 1 },
+  { total: 8, expected: 2 }, { total: 10, expected: 2 }, { total: 15, expected: 3 },
+  { total: 20, expected: 4 }, { total: 50, expected: 10 }, { total: 200, expected: 40 },
+  { total: 350, expected: 63 }, // Only 63 distinct landmarks available in this fixture.
 ])("only mixes maps when the host turns them on ($expected of $total)", ({ total, expected }) => {
-  const bank = makeBank(4, 60);
+  const bank = makeBank(4, 100);
   for (const enabled of [undefined, true, false]) {
     const rng = createRng(7);
     const room = createRoom("ABC234", "host", bank, new Set(), rng, 0);
@@ -55,7 +58,8 @@ it.each([
     expect(room.questions.length).toBe(total);
     const slots = room.questions.flatMap((q,i) => q.map ? [i+1] : []);
     expect(slots.length).toBe(enabled ? expected : 0);
-    if (enabled && total === 10) expect(slots).toEqual([2,4,7,9]);
+    if (enabled && total === 10) expect(slots).toEqual([3, 8]);
+    if (enabled && total === 20) expect(slots).toEqual([3, 8, 13, 18]);
     if (total >= 5) expect(room.questions.map(q => q.category)).toEqual(expect.arrayContaining(["Cat 0", "Cat 1"]));
   }
 });

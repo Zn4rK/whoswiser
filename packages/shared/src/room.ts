@@ -369,7 +369,7 @@ export function advanceRoom(room: Room, host: string, index: number, now: number
       const history = [...(draw?.history ?? []), ...(room.seen ?? [])];
       // Only a host opt-in affects the mix. Draw exactly the ordinary questions
       // we need so replacing a slot cannot remove a winning category.
-      const maps = room.maps ? draw?.maps?.(Math.max(1, Math.round(total * .4))) ?? [] : [];
+      const maps = room.maps ? draw?.maps?.(Math.max(1, Math.round(total / 5))) ?? [] : [];
       if (maps.length || categories.length || total !== room.questions.length || roomLanguages(room).length > 1 || (history.length && draw)) {
         if (!draw) throw new Error("Starting a voted room requires a question bank");
         room.questions = pickQuestions(draw.bank, new Set(room.voting.blocked), draw.rng, total - maps.length, categories, history);

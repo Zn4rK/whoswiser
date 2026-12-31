@@ -14,8 +14,9 @@ Bekräfta med **Välj 20 frågor** eller det antal du valt. Du kan ändra antale
 **Byt quiz** fram tills spelet börjar. Frågorna lottas utan upprepning inom omgången.
 
 Välj **Röstning** och tryck på **Kartfrågor** i lobbyn. Kartor är avstängda i nya rum.
-Slår du på dem får ni fyra kartfrågor i en omgång med tio frågor. Egna quiz och
-**Året 2026** behåller sina ordinarie frågor.
+Slår du på dem blir ungefär var femte fråga en kartfråga. I en omgång med tio frågor
+kommer kartan på fråga 3 och 8. Väljer ni 1–5 frågor får ni alltid en kartfråga.
+Egna quiz och **Året 2026** behåller sina ordinarie frågor.
 
 Från bygge 49 går det att trycka på hela kortet. Om reglaget är grått ser värden vilka
 spelare som saknar kartstöd. Be dem ladda om webbsidan eller uppdatera appen och öppna

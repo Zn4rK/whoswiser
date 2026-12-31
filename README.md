@@ -337,7 +337,7 @@ For Vite hot reload, run `npm run dev` in another terminal. Soffquiz requires th
 
 ### Map questions
 
-Turn on **Kartfrågor** in the voting lobby. New rooms start with maps off. With maps on, about 40% of questions use the map (2, 4, 7 and 9 in a ten-question game), up to the number of unique places available. For a quick smoke test, vote for one question. Everyone must use a map-capable client. Fixed quizzes keep their original questions.
+Turn on **Kartfrågor** in the voting lobby. New rooms start with maps off. When enabled, about one in five questions uses the map, up to the number of unique places available. In a ten-question game, questions 3 and 8 use the map. Games of one to five questions always include one map, so you can vote for a single question to try it out. Everyone must use a map-capable client. Fixed quizzes keep their original questions.
 
 Tap anywhere on the card. If the switch is disabled, only the host sees which players need to reconnect. Have them reload the browser page or update the app and reopen the same room. The server checks map support on reconnect without losing their votes. Players who cannot update can leave the room and scan the QR code to join in a browser.
 
@@ -345,7 +345,7 @@ Players have 30 seconds to zoom, place a pin and lock it. The Worker measures gr
 
 Android and iPhone embed the same React map at `/map` as the browser and TV. The bridge passes coordinates only. Leaflet draws unlabeled [OpenFreeMap](https://openfreemap.org/) vector tiles (© [OpenMapTiles](https://openmaptiles.org/), data from [OpenStreetMap](https://www.openstreetmap.org/copyright)) over a [Natural Earth](https://www.naturalearthdata.com/) overview in Web Mercator. Run `node scripts/e2e-maps.mjs` against the local Worker after building the web app.
 
-The host’s profile remembers the IDs of questions actually shown, including landmarks, across rooms and languages. It prioritizes unseen questions in the selected categories. The two map sets cover 80 locations in Sweden and 80 around the world, enough for 40 ten-question games with a fresh history. Cancelling leaves unplayed items available. Custom quizzes always play as written.
+The host’s profile remembers the IDs of questions actually shown, including landmarks, across rooms and languages. It prioritizes unseen questions in the selected categories. The two map sets cover 80 locations in Sweden and 80 around the world, enough for 80 ten-question games with a fresh history. Cancelling leaves unplayed items available. Custom quizzes always play as written.
 
 ### Writing your own questions
 
